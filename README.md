@@ -56,7 +56,7 @@ universal-health-1/
 |--------|---------------|--------|
 | `womens-health` | OB/GYN + Subspecialties | 🟢 Active |
 | `mens-health` | Urology + Andrology | 🟡 Planned |
-| `pediatric-health` | Pediatrics + Subspecialties | 🟡 Planned |
+| `pediatric-health` | Pediatrics + Subspecialties | 🟢 Active |
 | `geriatric-health` | Geriatric Medicine | 🟡 Planned |
 | `general-medicine` | Internal Medicine | 🟡 Planned |
 | `rare-diseases` | Medical Genetics | 🟡 Planned |
