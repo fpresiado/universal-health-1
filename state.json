@@ -29,6 +29,6 @@
     { "id": "B3", "item": "ICD-11 fetch", "status": "BLOCKED(icd.who.int not resolvable in session network)" },
     { "id": "B4", "item": "kit-sync.js push and backup", "status": "replaced by plain git push (lead decision); backup to Z: BLOCKED" }
   ],
-  "last_commit": null,
+  "last_commit": "004b4cc7599042e8d9033054c6166f0ab03c77bf (pushed to origin/ccr-8ffb3a5e-1spkyk; read back equal)",
   "next_action": "owner answers OWNER_QUESTIONS.md; then Phase 2 may start. No condition records until the schema decision is made."
 }
