@@ -1,0 +1,2 @@
+# Contributing
+Use a separate research branch and pull request. Preserve source history. Include source locators, licensing, claim-level evidence, jurisdiction and population. Record contradictions and uncertainties. Never claim clinician approval without documented independent review. Do not add patient information. Run structural validation before requesting review. Changes to clinical content require qualified review before release. Website and local AI implementation are outside this repository's scope.
