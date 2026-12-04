@@ -35,6 +35,39 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Symptom sentence read; the list of symptoms is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'benign prostatic hyperplasia' returned CG97; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ep-nice-scope",
+      "text": "NICE CG97 covers lower urinary tract symptoms in men, rather than enlarged prostate alone.",
+      "source_ids": [
+        "src-nice-cg97"
+      ],
+      "population": "Men with lower urinary tract symptoms",
+      "jurisdiction": "England, Wales and Northern Ireland (NICE guideline)",
+      "evidence": "insufficient",
+      "limitations": "Scope statement; the guideline is about symptoms, and the record's topic is the enlarged prostate. The 2010 dates on recommendations are as the page marks them. Not clinically reviewed. NICE chapter read 2026-12-04 (nice.org.uk/guidance/cg97/chapter/recommendations); the wording is paraphrased from the recommendation text read. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ep-nice-alpha-blocker",
+      "text": "NICE CG97 recommends offering an alpha blocker, such as alfuzosin, doxazosin, tamsulosin or terazosin, to men with moderate to severe lower urinary tract symptoms.",
+      "source_ids": [
+        "src-nice-cg97"
+      ],
+      "population": "Men with moderate to severe lower urinary tract symptoms",
+      "jurisdiction": "England, Wales and Northern Ireland (NICE guideline)",
+      "evidence": "insufficient",
+      "limitations": "First-line recommendation as the page states it; the 2010 date is marked on the recommendation. Not clinically reviewed. NICE chapter read 2026-12-04 (nice.org.uk/guidance/cg97/chapter/recommendations); the wording is paraphrased from the recommendation text read. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ep-nice-5ari-threshold",
+      "text": "NICE CG97 recommends offering a 5-alpha reductase inhibitor to men with lower urinary tract symptoms and a prostate estimated to be larger than 30 g or a PSA level greater than 1.4 ng/ml, who are at high risk of progression.",
+      "source_ids": [
+        "src-nice-cg97"
+      ],
+      "population": "Men with lower urinary tract symptoms at high risk of progression",
+      "jurisdiction": "England, Wales and Northern Ireland (NICE guideline)",
+      "evidence": "insufficient",
+      "limitations": "Threshold as the recommendation states it (30 g, PSA 1.4 ng/ml); the 2010 date is marked on the recommendation. Not clinically reviewed. NICE chapter read 2026-12-04 (nice.org.uk/guidance/cg97/chapter/recommendations); the wording is paraphrased from the recommendation text read. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -46,6 +79,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview read 2026-12-04: an enlarged prostate is when the prostate gets bigger; most common in men over 50; main symptoms are problems with peeing; the prostate controls the flow of urine from the bladder.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-cg97",
+      "title": "Lower urinary tract symptoms in men: management (NICE CG97)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Chapter recommendations: alpha blockers, 5-alpha reductase inhibitors, combination and anticholinergic treatment.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

@@ -46,6 +46,17 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the overview; the irritants are not named in the text read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'mouth ulcer' returned NG20, QS134, NG104, NG211; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mou-pm-first-aid",
+      "text": "A 2022 narrative review on recurrent aphthous stomatitis says topical corticosteroids, antibiotics and analgesics are highly recommended as first aid to relieve pain.",
+      "source_ids": [
+        "src-pubmed-35274547"
+      ],
+      "population": "People with recurrent aphthous stomatitis",
+      "jurisdiction": "International (narrative review, per the abstract)",
+      "evidence": "insufficient",
+      "limitations": "Narrative review abstract only, not a systematic review; the review's sources and grades were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read; the source is a narrative review. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -57,6 +68,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview read 2026-12-04: mouth ulcers are common and usually clear up on their own within a week or 2; see a GP or dentist if one lasts longer than 3 weeks or is different from usual; mouth ulcers are rarely a sign of anything serious; avoiding things that irritate the ulcer should help.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-35274547",
+      "title": "Recurrent aphthous stomatitis (RAS): guideline for differential diagnosis and management",
+      "issuer": "European journal of paediatric dentistry (PubMed PMID 35274547)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35274547/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 35274547). The PubMed page was not fetched. Full text not read. Year 2022. Guideline-style narrative review: recurrent aphthous stomatitis, differential diagnosis and management (European Journal of Paediatric Dentistry, 2022). Abstract read; full text not read. This is a narrative review, not a systematic review.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

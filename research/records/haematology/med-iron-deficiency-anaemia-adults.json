@@ -35,6 +35,28 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the treatment sentence; no dose is stated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'iron deficiency anaemia' returned QS138, NG106, NG180, NG203; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ida-pm-bsg-gi",
+      "text": "The BSG guideline notes that about one third of men and postmenopausal women presenting with iron deficiency anaemia have an underlying pathological abnormality, most commonly in the gastrointestinal tract.",
+      "source_ids": [
+        "src-pubmed-34497146"
+      ],
+      "population": "Men and postmenopausal women presenting with iron deficiency anaemia",
+      "jurisdiction": "United Kingdom (BSG guideline; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the investigation pathway and the recommendation wording were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ida-pm-bsg-scope",
+      "text": "The BSG guideline says iron deficiency anaemia can be remedied by iron replacement therapy, given orally or intravenously, combined with investigation to establish the underlying cause.",
+      "source_ids": [
+        "src-pubmed-34497146"
+      ],
+      "population": "Adults with iron deficiency anaemia",
+      "jurisdiction": "United Kingdom (BSG guideline; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the route and dose choices were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -46,6 +68,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview read on 2026-12-04: caused by lack of iron, often because of blood loss or pregnancy; treated with iron tablets and iron-rich foods; symptom list including tiredness and lack of energy.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-34497146",
+      "title": "British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults",
+      "issuer": "Gut (PubMed PMID 34497146)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34497146/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 34497146). The PubMed page was not fetched. Full text not read. Year 2021. Guideline: British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults (Gut, 2021). Abstract read; full guideline not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

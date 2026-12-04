@@ -24,6 +24,17 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the treatment section; the treatments are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'vascular dementia' returned NG97, NG16, NG71, NG77 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/dementia (not cited; not read); CDC https://www.cdc.gov/vascular-dementia/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vd-nice-reversible",
+      "text": "NICE NG97 recommends undertaking appropriate blood and urine tests at initial assessment of dementia to exclude reversible causes of cognitive decline.",
+      "source_ids": [
+        "src-nice-ng97"
+      ],
+      "population": "People being assessed for dementia",
+      "jurisdiction": "England, Wales and Northern Ireland (NICE guideline)",
+      "evidence": "insufficient",
+      "limitations": "This is a general dementia recommendation, not specific to vascular dementia; the vascular-specific content was not read. Not clinically reviewed. NICE chapter read 2026-12-04 (nice.org.uk/guidance/ng97/chapter/recommendations); the wording is paraphrased from the recommendation text read. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -35,6 +46,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview and treatment sections read on 2026-12-04.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng97",
+      "title": "Dementia: assessment, management and support (NICE NG97)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng97/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Chapter recommendations: initial assessment including blood and urine tests to exclude reversible causes of cognitive decline; medicines that may cause cognitive impairment.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

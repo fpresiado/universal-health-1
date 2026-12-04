@@ -46,6 +46,17 @@
       "jurisdiction": "US (MedlinePlus topic page)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the topic page; single source for this claim. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hives' returned CG183, CG116, QS97, NG182; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hive-pm-guideline",
+      "text": "The 2022 international urticaria guideline on definition, classification, diagnosis and management was developed using Cochrane and GRADE methods.",
+      "source_ids": [
+        "src-pubmed-34536239"
+      ],
+      "population": "People with urticaria",
+      "jurisdiction": "International (EAACI and partner societies; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Methods statement only; the guideline's recommendations and grades were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: GRADE methods used by the guideline; no grade for any single recommendation stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -66,6 +77,15 @@
       "accessed": "2026-12-04",
       "locator": "Topic page read directly 2026-12-04: hives are red and sometimes itchy bumps on the skin; an allergic reaction to a drug or food usually causes them; they are very common and usually go away on their own; in rare cases they can cause dangerous swelling in the airways.",
       "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-pubmed-34536239",
+      "title": "The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria",
+      "issuer": "Allergy (PubMed PMID 34536239)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34536239/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 34536239). The PubMed page was not fetched. Full text not read. Year 2022. Guideline: EAACI/GA2LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis and management of urticaria (Allergy, 2022). Abstract read; full guideline not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

@@ -46,6 +46,28 @@
       "jurisdiction": "US (MedlinePlus topic page)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the topic summary. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'osteoporosis' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "osp-pm-nogg-2022",
+      "text": "The UK National Osteoporosis Guideline Group 2022 guideline covers assessment and management of osteoporosis and prevention of fragility fractures in postmenopausal women and in men aged 50 years and older.",
+      "source_ids": [
+        "src-pubmed-35378630"
+      ],
+      "population": "Postmenopausal women and men aged 50 years and older",
+      "jurisdiction": "United Kingdom (NOGG guideline, NICE-accredited; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Scope statement from the abstract; the treatment recommendations and thresholds were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "osp-pm-nogg-2024",
+      "text": "The 2024 UK osteoporosis guideline is a minor update of the 2021 guideline, with the same scope of assessment, management and fragility-fracture prevention in postmenopausal women and men aged 50 years and older.",
+      "source_ids": [
+        "src-pubmed-40921943"
+      ],
+      "population": "Postmenopausal women and men aged 50 years and older",
+      "jurisdiction": "United Kingdom (NOGG guideline; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the content of the minor update was not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -66,6 +88,24 @@
       "accessed": "2026-12-04",
       "locator": "Topic summary read directly 2026-12-04: weak bones that are likely to fracture; called a silent disease; most common in the hip and spine; more common in women after menopause and in people over 50.",
       "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-pubmed-35378630",
+      "title": "UK clinical guideline for the prevention and treatment of osteoporosis",
+      "issuer": "Archives of osteoporosis (PubMed PMID 35378630)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35378630/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 35378630). The PubMed page was not fetched. Full text not read. Year 2022. Guideline: UK clinical guideline for the prevention and treatment of osteoporosis (NOGG, Archives of Osteoporosis, 2022; NICE-accredited). Abstract read; full guideline not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    },
+    {
+      "id": "src-pubmed-40921943",
+      "title": "The 2024 UK clinical guideline for the prevention and treatment of osteoporosis",
+      "issuer": "Archives of osteoporosis (PubMed PMID 40921943)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40921943/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 40921943). The PubMed page was not fetched. Full text not read. Year 2025. Guideline: The 2024 UK clinical guideline for the prevention and treatment of osteoporosis (NOGG, 2025). Abstract read; full guideline not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

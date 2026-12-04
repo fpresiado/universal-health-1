@@ -46,6 +46,17 @@
       "jurisdiction": "US (MedlinePlus topic page)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the topic summary. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'erectile dysfunction' returned NG131, QS91; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ed-pm-aua",
+      "text": "The 2018 AUA guideline on erectile dysfunction provides a clinical strategy for diagnosis and treatment, with shared decision-making as the cornerstone of care.",
+      "source_ids": [
+        "src-pubmed-29746858"
+      ],
+      "population": "Adults with erectile dysfunction",
+      "jurisdiction": "United States (AUA guideline; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the individual Strong, Moderate and Conditional recommendations were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: AUA body-of-evidence grades A, B and C are stated by the guideline; the abstract read gives no grade for a specific claim. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -66,6 +77,15 @@
       "accessed": "2026-12-04",
       "locator": "Topic summary read directly 2026-12-04: trouble getting or keeping an erection; more common with age but not a natural part of ageing; can be a sign of health problems such as clogged blood vessels or diabetes nerve damage.",
       "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-pubmed-29746858",
+      "title": "Erectile Dysfunction: AUA Guideline",
+      "issuer": "The Journal of urology (PubMed PMID 29746858)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29746858/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 29746858). The PubMed page was not fetched. Full text not read. Year 2018. Guideline: AUA guideline on erectile dysfunction (The Journal of Urology, 2018). Abstract read; full guideline not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

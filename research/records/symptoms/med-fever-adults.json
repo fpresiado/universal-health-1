@@ -35,6 +35,17 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the overview; no further advice is restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'fever adults' returned NG84, CG151, NG240, CG183; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fev-pm-fever-therapy",
+      "text": "A 2022 systematic review of randomised trials in febrile adults compared fever therapy with no fever therapy, with all-cause mortality and serious adverse events as primary outcomes.",
+      "source_ids": [
+        "src-pubmed-35820685"
+      ],
+      "population": "Adults with fever of any origin",
+      "jurisdiction": "International (systematic review with meta-analyses, per the abstract)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the pooled effect estimates were not transcribed, and the review does not cover children. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -46,6 +57,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview read on 2026-12-04: a high temperature is usually considered to be 38C or above; feeling hot, cold or shivery can mean a high temperature even if a thermometer reads below 38C.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-35820685",
+      "title": "Fever therapy in febrile adults: systematic review with meta-analyses and trial sequential analyses",
+      "issuer": "BMJ (Clinical research ed.) (PubMed PMID 35820685)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35820685/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 35820685). The PubMed page was not fetched. Full text not read. Year 2022. Systematic review with meta-analyses and trial sequential analyses: fever therapy in febrile adults (BMJ, 2022). Abstract read; full text not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

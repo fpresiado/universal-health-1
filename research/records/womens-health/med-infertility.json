@@ -24,6 +24,17 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'infertility fertility problems' returned NG257, QS73, NG73, QS55; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/infertility; CDC https://www.cdc.gov/infertility/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inf-pm-ui-guideline",
+      "text": "The ESHRE 2023 evidence-based guideline on unexplained infertility makes 52 recommendations on its definition, diagnosis and treatment.",
+      "source_ids": [
+        "src-pubmed-37599566"
+      ],
+      "population": "Couples with unexplained infertility",
+      "jurisdiction": "Europe (ESHRE guideline; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "This claim covers unexplained infertility only, not infertility in general; the recommendations were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: ESHRE structured guideline methodology; no grade for any single recommendation stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -35,6 +46,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview read on 2026-12-04: the conception statements for couples where the woman is under 40 and for couples trying for more than 3 years.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-37599566",
+      "title": "Evidence-based guideline: unexplained infertility†",
+      "issuer": "Human reproduction (Oxford, England) (PubMed PMID 37599566)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37599566/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 37599566). The PubMed page was not fetched. Full text not read. Year 2023. Guideline: ESHRE evidence-based guideline on unexplained infertility (Human Reproduction, 2023). Abstract read; full guideline not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

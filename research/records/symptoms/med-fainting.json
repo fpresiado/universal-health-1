@@ -46,6 +46,28 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the list on the overview; single source. The page's other listed causes are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'fainting' returned NG71, NG87, QS9, NG206; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "faint-nice-diagnosis",
+      "text": "NICE CG109 gives criteria for diagnosing uncomplicated faint, which is vasovagal syncope, on the basis of the initial assessment.",
+      "source_ids": [
+        "src-nice-cg109"
+      ],
+      "population": "Adults and people with transient loss of consciousness",
+      "jurisdiction": "England, Wales and Northern Ireland (NICE guideline)",
+      "evidence": "insufficient",
+      "limitations": "Diagnosis criteria as a summary; the full criteria list was not transcribed. Not clinically reviewed. NICE chapter read 2026-12-04 (nice.org.uk/guidance/cg109/chapter/recommendations); the wording is paraphrased from the recommendation text read. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "faint-nice-situational",
+      "text": "NICE CG109 says situational syncope is diagnosed on initial assessment when it is clearly and consistently provoked by straining during micturition, usually while standing, or by coughing or swallowing.",
+      "source_ids": [
+        "src-nice-cg109"
+      ],
+      "population": "Adults and people with transient loss of consciousness",
+      "jurisdiction": "England, Wales and Northern Ireland (NICE guideline)",
+      "evidence": "insufficient",
+      "limitations": "Diagnosis criteria only; treatment was not read. Not clinically reviewed. NICE chapter read 2026-12-04 (nice.org.uk/guidance/cg109/chapter/recommendations); the wording is paraphrased from the recommendation text read. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -57,6 +79,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview read 2026-12-04: fainting is when a person passes out for a short time; it is not usually a sign of something serious, but a person who faints should see a GP; fainting usually happens suddenly; standing up too quickly is listed as a possible sign of low blood pressure.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-cg109",
+      "title": "Transient loss of consciousness ('blackouts') (NICE CG109)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg109/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Chapter recommendations on diagnosis of uncomplicated faint (vasovagal syncope) and situational syncope at initial assessment.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

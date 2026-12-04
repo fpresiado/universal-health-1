@@ -46,6 +46,28 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the overview; the drug is named only as steroid medication in the text read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'nephrotic syndrome' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ns-pm-kdigo-children",
+      "text": "The KDIGO 2025 executive summary for children with nephrotic syndrome adds a treatment algorithm on kidney biopsy or genetic testing and on immunosuppressive therapy for children with steroid-sensitive nephrotic syndrome who relapse or become steroid dependent.",
+      "source_ids": [
+        "src-pubmed-40254362"
+      ],
+      "population": "Children with nephrotic syndrome",
+      "jurisdiction": "International (KDIGO guideline executive summary; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Executive summary abstract only; the algorithm itself and the recommendation grades were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ns-pm-ipna-incidence",
+      "text": "The IPNA recommendations describe idiopathic nephrotic syndrome as the most frequent paediatric glomerular disease, affecting 1.15 to 16.9 per 100,000 children per year globally.",
+      "source_ids": [
+        "src-pubmed-36269406"
+      ],
+      "population": "Children with idiopathic nephrotic syndrome",
+      "jurisdiction": "International (IPNA recommendations; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the incidence range is the range the abstract states, with its stated denominator. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -57,6 +79,24 @@
       "accessed": "2026-12-04",
       "locator": "Overview read 2026-12-04: nephrotic syndrome is a condition that causes the kidneys to leak large amounts of protein into the urine, which can lead to a range of problems including swelling of body tissues; it can affect people of any age but is usually first diagnosed in children aged 1 to 6 years; its symptoms can usually be controlled with steroid medication.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-40254362",
+      "title": "Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children",
+      "issuer": "Kidney international (PubMed PMID 40254362)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40254362/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 40254362). The PubMed page was not fetched. Full text not read. Year 2025. Guideline: executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children. Abstract read; full guideline not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    },
+    {
+      "id": "src-pubmed-36269406",
+      "title": "IPNA clinical practice recommendations for the diagnosis and management of children with steroid-sensitive nephrotic syndrome",
+      "issuer": "Pediatric nephrology (Berlin, Germany) (PubMed PMID 36269406)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36269406/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 36269406). The PubMed page was not fetched. Full text not read. Year 2023. Systematic review and clinical practice recommendations: IPNA recommendations for children with steroid-sensitive nephrotic syndrome (Pediatric Nephrology, 2023). Abstract read; full text not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }
