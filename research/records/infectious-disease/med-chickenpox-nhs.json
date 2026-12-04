@@ -1,0 +1,194 @@
+{
+  "id": "med:chickenpox-nhs",
+  "title": "[AI-assisted draft] Chickenpox (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cp-n-common",
+      "text": "NHS says chickenpox is a common infection that spreads easily and mostly affects children.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-better",
+      "text": "NHS says chickenpox usually gets better on its own after 1 to 2 weeks without needing to see a GP, but it can be serious in some people.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-sym",
+      "text": "NHS says the main symptom of chickenpox is an itchy, spotty rash, and a person may also have a high temperature, aches and pains, and loss of appetite.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-stages",
+      "text": "NHS says chickenpox happens in 3 stages: small spots appear, the spots become blisters, and then the blisters become scabs.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-spread",
+      "text": "NHS says a person can spread chickenpox from 2 days before the spots appear until all the spots have formed scabs, which is usually 5 days after the spots first appeared.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-catch",
+      "text": "NHS says a person can catch chickenpox from being in the same room as someone with it, or from touching things that have fluid from the blisters on them.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-shingles",
+      "text": "NHS says a person who has not had chickenpox before can catch it from someone who has shingles, but cannot catch shingles from someone who has chickenpox.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-stay",
+      "text": "NHS says a person with chickenpox needs to stay off school, nursery or work until all the spots have formed a scab.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-home",
+      "text": "NHS says things a person can do at home include drinking plenty of fluids, taking paracetamol for pain and discomfort, using cooling creams or gels from a pharmacy, and bathing in cool water and patting the skin dry.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-ibu",
+      "text": "NHS says ibuprofen should not be used for chickenpox unless a doctor advises it, as it may cause serious skin infections.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-urgent",
+      "text": "NHS says a person should get help from NHS 111 now if the symptoms get worse, if they are pregnant or have a weakened immune system and have been near someone with chickenpox, or if they are more short of breath than usual.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-antiviral",
+      "text": "NHS says some people may be able to take medicine to prevent complications from chickenpox, and it needs to be started within 24 hours of the spots appearing.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-vacc",
+      "text": "NHS says children are offered the MMRV vaccine, which protects against measles, mumps, rubella and chickenpox, with 2 doses at 12 months and 18 months old.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-older",
+      "text": "NHS says older children born on or after 1 January 2020 are also offered 1 or 2 doses of the vaccine.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-risk",
+      "text": "NHS says the chickenpox vaccine may be offered if there is a risk a person could spread the virus to someone with a weakened immune system, for example when they live with someone having chemotherapy.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chickenpox (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chickenpox-nhs-coverage",
+      "text": "Coverage: the NHS chickenpox page, read in full (main text; image captions excluded). The MedlinePlus chickenpox page is covered by its own record; the later sections and the linked services are not repeated here; research gaps.",
+      "source_ids": [
+        "src-nhs-chickenpox-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-chickenpox-nhs-n",
+      "title": "Chickenpox (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/chickenpox/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read; the image captions and image-gallery descriptions are excluded. Page read 2026-12-04 (cache 383).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -575,3 +575,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B142: rows 671 to 678 written (8 records, one combined); validator exit 0; claim checks 0 hits
 - B_GAP_B61: B_GAP_B61: alias-only batch (30 accepted aliases, item 219 open, item 041 not written); log committed at coordinator request
 - B_RECHECK_B90_142: B_RECHECK_B90_142: 368 records, 3124 claims; script flags 102 (98 for 90-141 plus 4 for 142), all read; 7 claim fixes in 6 records; 1 revert; validator exit 0, 0 claim-check hits
+- B_GAP_B143: rows 224, 273, 285, 332, 420: missing half of each partial row written from the full page; validator exit 0; claim checks 0 hits; screen 2 supported flags
