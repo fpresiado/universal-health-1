@@ -1,0 +1,95 @@
+{
+  "id": "med:mesothelioma-medlineplus",
+  "title": "[AI-assisted draft] Mesothelioma (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mes-c1-def",
+      "text": "MedlinePlus says mesothelioma, also known as malignant mesothelioma, is a cancer.",
+      "source_ids": [
+        "src-mp-mesothelioma-medlineplus-m"
+      ],
+      "population": "People with mesothelioma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mesothelioma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mes-c2-site",
+      "text": "MedlinePlus says mesothelioma usually starts in the lungs, but can also start in the abdomen or other organs.",
+      "source_ids": [
+        "src-mp-mesothelioma-medlineplus-m"
+      ],
+      "population": "People with mesothelioma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mesothelioma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mes-c3-asbestos",
+      "text": "MedlinePlus says most people who get mesothelioma have worked or lived in places where they inhaled or swallowed asbestos particles.",
+      "source_ids": [
+        "src-mp-mesothelioma-medlineplus-m"
+      ],
+      "population": "People with mesothelioma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page; the page gives no figure. Not clinically reviewed. Single source (Mesothelioma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mes-c4-latency",
+      "text": "MedlinePlus says after exposure to asbestos it usually takes a long time for the disease to form.",
+      "source_ids": [
+        "src-mp-mesothelioma-medlineplus-m"
+      ],
+      "population": "People exposed to asbestos",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mesothelioma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mes-c5-diagnosis",
+      "text": "MedlinePlus says a health care provider will likely use a physical exam, imaging tests and a biopsy to find out if a person has mesothelioma.",
+      "source_ids": [
+        "src-mp-mesothelioma-medlineplus-m"
+      ],
+      "population": "People being assessed for mesothelioma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mesothelioma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mes-c6-advanced",
+      "text": "MedlinePlus says malignant mesothelioma is often found when it is advanced.",
+      "source_ids": [
+        "src-mp-mesothelioma-medlineplus-m"
+      ],
+      "population": "People with mesothelioma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mesothelioma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mesothelioma-medlineplus-coverage",
+      "text": "Not written as claims in this record: treatment; survival figures; asbestos regulation; research gaps. The NHS index page for mesothelioma (a separate source for this item) is not restated here.",
+      "source_ids": [
+        "src-mp-mesothelioma-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-mesothelioma-medlineplus-m",
+      "title": "Mesothelioma (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/mesothelioma.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 966).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

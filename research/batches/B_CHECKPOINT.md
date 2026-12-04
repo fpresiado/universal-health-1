@@ -459,3 +459,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B25: B_GAP_B25: 6 records (182 to 186, 188), 187 and 189 not written (no usable NHS text)
 - B_GAP_B26: B_GAP_B26: 8 records (190 to 197); NHS index unusable for 194 and 196 (logged)
 - B_GAP_B27: B_GAP_B27: 6 records (198, 199, 201 to 204), 200 and 205 not written (no usable NHS text)
+- B_GAP_B28: B_GAP_B28: 4 records (206, 208, 209, 211); 207, 210, 212, 213 not written (no usable NHS text)

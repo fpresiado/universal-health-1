@@ -1,0 +1,84 @@
+{
+  "id": "med:multiple-myeloma-medlineplus",
+  "title": "[AI-assisted draft] Multiple myeloma (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mm-c1-def",
+      "text": "MedlinePlus says myeloma cells are part of the immune system, and that over time they collect in the bone marrow and in the solid parts of bones.",
+      "source_ids": [
+        "src-mp-multiple-myeloma-medlineplus-m"
+      ],
+      "population": "People with multiple myeloma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Multiple Myeloma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/multiplemyeloma.html (HTTP 200, cache 968); https://www.nhs.uk/conditions/multiple-myeloma/ (HTTP 200, cache 969); https://www.who.int/news-room/fact-sheets/detail/multiple-myeloma (HTTP 404 curl 0); https://www.who.int/health-topics/multiple-myeloma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/multiple-myeloma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mm-c2-causes",
+      "text": "MedlinePlus says no one knows the exact causes of multiple myeloma, but it is more common in older people and in African Americans.",
+      "source_ids": [
+        "src-mp-multiple-myeloma-medlineplus-m"
+      ],
+      "population": "People with multiple myeloma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Multiple Myeloma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/multiplemyeloma.html (HTTP 200, cache 968); https://www.nhs.uk/conditions/multiple-myeloma/ (HTTP 200, cache 969); https://www.who.int/news-room/fact-sheets/detail/multiple-myeloma (HTTP 404 curl 0); https://www.who.int/health-topics/multiple-myeloma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/multiple-myeloma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mm-c3-no-symptoms",
+      "text": "MedlinePlus says if a person has no symptoms of multiple myeloma, they may not need treatment right away.",
+      "source_ids": [
+        "src-mp-multiple-myeloma-medlineplus-m"
+      ],
+      "population": "People with multiple myeloma and no symptoms",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Multiple Myeloma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/multiplemyeloma.html (HTTP 200, cache 968); https://www.nhs.uk/conditions/multiple-myeloma/ (HTTP 200, cache 969); https://www.who.int/news-room/fact-sheets/detail/multiple-myeloma (HTTP 404 curl 0); https://www.who.int/health-topics/multiple-myeloma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/multiple-myeloma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mm-c4-treatment",
+      "text": "MedlinePlus says if a person has symptoms, they may have chemotherapy, stem cell transplantation, radiation or targeted therapy.",
+      "source_ids": [
+        "src-mp-multiple-myeloma-medlineplus-m"
+      ],
+      "population": "People with multiple myeloma and symptoms",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Multiple Myeloma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/multiplemyeloma.html (HTTP 200, cache 968); https://www.nhs.uk/conditions/multiple-myeloma/ (HTTP 200, cache 969); https://www.who.int/news-room/fact-sheets/detail/multiple-myeloma (HTTP 404 curl 0); https://www.who.int/health-topics/multiple-myeloma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/multiple-myeloma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mm-c5-targeted",
+      "text": "MedlinePlus says targeted therapy uses drugs or other substances that attack specific cancer cells with less harm to normal cells.",
+      "source_ids": [
+        "src-mp-multiple-myeloma-medlineplus-m"
+      ],
+      "population": "People receiving targeted therapy",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Multiple Myeloma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/multiplemyeloma.html (HTTP 200, cache 968); https://www.nhs.uk/conditions/multiple-myeloma/ (HTTP 200, cache 969); https://www.who.int/news-room/fact-sheets/detail/multiple-myeloma (HTTP 404 curl 0); https://www.who.int/health-topics/multiple-myeloma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/multiple-myeloma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "multiple-myeloma-medlineplus-coverage",
+      "text": "Not written as claims in this record: named drugs; survival figures; staging; research gaps. The NHS index page for multiple myeloma returned navigation text only and is not used here.",
+      "source_ids": [
+        "src-mp-multiple-myeloma-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/multiplemyeloma.html (HTTP 200, cache 968); https://www.nhs.uk/conditions/multiple-myeloma/ (HTTP 200, cache 969); https://www.who.int/news-room/fact-sheets/detail/multiple-myeloma (HTTP 404 curl 0); https://www.who.int/health-topics/multiple-myeloma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/multiple-myeloma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-multiple-myeloma-medlineplus-m",
+      "title": "Multiple Myeloma (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/multiplemyeloma.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 968).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
