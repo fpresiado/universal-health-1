@@ -569,3 +569,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B136: rows 623 to 630 written (8 rows; rows 628 and 630 as combined records); validator exit 0; claim checks 0 hits
 - B_GAP_B137: rows 631 to 638 written (8 records, 2 alias rows under target pages); validator exit 0; claim checks 0 hits
 - B_GAP_B138: rows 639 to 646 written (7 records, one combined; row 644 open as thin page); validator exit 0; claim checks 0 hits
+- B_GAP_B139: rows 647 to 654 written (6 records, one combined; rows 649 and 650 open as thin pages); validator exit 0; claim checks 0 hits
