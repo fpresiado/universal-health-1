@@ -1,0 +1,51 @@
+{
+  "id": "med:postnatal-care",
+  "title": "[AI-assisted draft] Postnatal care: first midwife visit, meconium advice and postnatal mental health (NICE NG194)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pnc-c1-first-visit",
+      "text": "NICE NG194 recommends that the first postnatal visit by a midwife takes place within 36 hours after transfer of care from the place of birth or after a home birth.",
+      "source_ids": [
+        "src-nice-ng194"
+      ],
+      "population": "Women after birth in the UK",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'postnatal care' returned NG194, QS37, NG4, QS115; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pnc-c2-meconium",
+      "text": "NICE NG194 says that if a baby has not passed meconium, parents should be advised to seek advice from a healthcare professional if this does not happen within 24 hours of birth.",
+      "source_ids": [
+        "src-nice-ng194"
+      ],
+      "population": "Parents of newborn babies",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'postnatal care' returned NG194, QS37, NG4, QS115; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pnc-c3-mental-health",
+      "text": "NICE NG194 says postnatal care should include information on the symptoms and signs of potential postnatal mental health problems and how to seek help.",
+      "source_ids": [
+        "src-nice-ng194"
+      ],
+      "population": "Women and their families after birth",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the list of risk factors for postnatal mental health is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'postnatal care' returned NG194, QS37, NG4, QS115; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng194",
+      "title": "Postnatal care (NICE NG194)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng194/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: first postnatal visit within 36 hours; meconium advice; postnatal mental health information.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

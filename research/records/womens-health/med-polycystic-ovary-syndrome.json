@@ -1,0 +1,71 @@
+{
+  "id": "med:polycystic-ovary-syndrome",
+  "title": "[AI-assisted draft] Polycystic ovary syndrome (PCOS, called PMOS by NHS): definition, prevalence and effect on fertility (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pcos-c1-definition",
+      "text": "The WHO polycystic ovary syndrome fact sheet describes PCOS as a common hormonal disorder in which higher than normal androgen levels lead to irregular menstrual periods, abnormal ovulation, infertility, excess facial or body hair and acne in women.",
+      "source_ids": [
+        "src-who-pcos"
+      ],
+      "population": "Women",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the definition on the fact sheet; the fact sheet's references are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'polycystic ovary syndrome' returned NG198, PH38, QS212, NG88; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome (cited); CDC https://www.cdc.gov/pcos/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pcos-c2-prevalence",
+      "text": "The WHO fact sheet says PCOS affects an estimated 10 to 13% of reproductive-aged women.",
+      "source_ids": [
+        "src-who-pcos"
+      ],
+      "population": "Reproductive-aged women, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'polycystic ovary syndrome' returned NG198, PH38, QS212, NG88; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome (cited); CDC https://www.cdc.gov/pcos/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pcos-c3-anovulation",
+      "text": "The WHO fact sheet says PCOS is the most common cause of anovulation among women globally and a leading cause of infertility.",
+      "source_ids": [
+        "src-who-pcos"
+      ],
+      "population": "Women, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'polycystic ovary syndrome' returned NG198, PH38, QS212, NG88; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome (cited); CDC https://www.cdc.gov/pcos/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pcos-c4-pmos-nhs",
+      "text": "The NHS page says polyendocrine metabolic ovarian syndrome (PMOS), which used to be called PCOS, is a hormone condition that can affect hair growth, periods, fertility and mood, and that there is no cure but treatments and lifestyle changes can help.",
+      "source_ids": [
+        "src-nhs-pmos"
+      ],
+      "population": "Women, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the page's name for the condition differs from the WHO name. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'polycystic ovary syndrome' returned NG198, PH38, QS212, NG88; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome (cited); CDC https://www.cdc.gov/pcos/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-pcos",
+      "title": "Polycystic ovary syndrome",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: definition; 10 to 13% of reproductive-aged women; most common cause of anovulation; leading cause of infertility.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Polycystic ovary syndrome, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-pmos",
+      "title": "Polyendocrine metabolic ovarian syndrome (PMOS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: the page is titled PMOS and states that it used to be called PCOS.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

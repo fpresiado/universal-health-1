@@ -1,0 +1,62 @@
+{
+  "id": "med:antenatal-care",
+  "title": "[AI-assisted draft] Antenatal care: booking appointment timing and early pregnancy information (NICE NG201)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "anc-c1-booking",
+      "text": "NICE NG201 recommends offering a first antenatal (booking) appointment with a midwife to take place by 10+0 weeks of pregnancy.",
+      "source_ids": [
+        "src-nice-ng201"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'antenatal care pregnancy' returned NG201, CG110, QS22, NG3; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anc-c2-late-referral",
+      "text": "NICE NG201 says that if women contact or are referred to maternity services later than 9+0 weeks of pregnancy, a first antenatal (booking) appointment should be offered within 2 weeks if possible.",
+      "source_ids": [
+        "src-nice-ng201"
+      ],
+      "population": "Pregnant women contacting maternity services after 9+0 weeks",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'antenatal care pregnancy' returned NG201, CG110, QS22, NG3; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anc-c3-early-information",
+      "text": "NICE NG201 recommends offering early pregnancy health and wellbeing information before the booking appointment.",
+      "source_ids": [
+        "src-nice-ng201"
+      ],
+      "population": "Pregnant women and people planning pregnancy",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the content of the information is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'antenatal care pregnancy' returned NG201, CG110, QS22, NG3; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anc-c4-risk-factors",
+      "text": "NICE NG201 lists risk factors that can potentially be addressed before the booking appointment, for example smoking.",
+      "source_ids": [
+        "src-nice-ng201"
+      ],
+      "population": "Pregnant women and people planning pregnancy",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Committee note read in the recommendations chapter; other risk factors are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'antenatal care pregnancy' returned NG201, CG110, QS22, NG3; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng201",
+      "title": "Antenatal care (NICE NG201)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng201/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: booking appointment recommendations (by 10+0 weeks; within 2 weeks if referred after 9+0 weeks); early pregnancy information; risk factors before booking.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

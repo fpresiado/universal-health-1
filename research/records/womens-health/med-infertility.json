@@ -1,0 +1,40 @@
+{
+  "id": "med:infertility",
+  "title": "[AI-assisted draft] Infertility: natural conception odds and when couples should seek help (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "inf-c1-conception",
+      "text": "The NHS infertility page says that more than 8 out of 10 couples, where the woman is under 40, will conceive naturally within a year if they have regular unprotected sex.",
+      "source_ids": [
+        "src-nhs-infertility"
+      ],
+      "population": "Couples where the woman is under 40",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview; the page states the regular sex pattern. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'infertility fertility problems' returned NG257, QS73, NG73, QS55; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/infertility; CDC https://www.cdc.gov/infertility/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inf-c2-three-years",
+      "text": "The NHS page says that for couples who have been trying to conceive for more than 3 years without success, the likelihood of getting pregnant naturally in the next year is 1 in 4 or less.",
+      "source_ids": [
+        "src-nhs-infertility"
+      ],
+      "population": "Couples trying to conceive for more than 3 years",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'infertility fertility problems' returned NG257, QS73, NG73, QS55; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/infertility; CDC https://www.cdc.gov/infertility/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-infertility",
+      "title": "Infertility",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/infertility/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: the conception statements for couples where the woman is under 40 and for couples trying for more than 3 years.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

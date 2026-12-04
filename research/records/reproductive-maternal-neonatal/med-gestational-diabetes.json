@@ -1,0 +1,93 @@
+{
+  "id": "med:gestational-diabetes",
+  "title": "[AI-assisted draft] Gestational diabetes: definition, insulin need, risk assessment and complications (NICE NG3, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "gdm-c1-definition",
+      "text": "The NHS gestational diabetes page says gestational diabetes is high blood sugar that develops during pregnancy and usually disappears after giving birth.",
+      "source_ids": [
+        "src-nhs-gestational-diabetes"
+      ],
+      "population": "Pregnant women, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gestational diabetes pregnancy' returned NG3, QS109, NG247, NG201; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/diabetes/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gdm-c2-mechanism",
+      "text": "The NHS page says gestational diabetes happens when the body cannot produce enough insulin to meet the extra needs of pregnancy.",
+      "source_ids": [
+        "src-nhs-gestational-diabetes"
+      ],
+      "population": "Pregnant women, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; insulin is described on the page as a hormone that helps control blood sugar. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gestational diabetes pregnancy' returned NG3, QS109, NG247, NG201; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/diabetes/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gdm-c3-early-detection",
+      "text": "The NHS page says the risks of gestational diabetes can be reduced if it is detected early and well managed.",
+      "source_ids": [
+        "src-nhs-gestational-diabetes"
+      ],
+      "population": "Pregnant women, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gestational diabetes pregnancy' returned NG3, QS109, NG247, NG201; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/diabetes/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gdm-c4-treatment-need",
+      "text": "NICE NG3 says women should be told that most women with gestational diabetes will need oral blood glucose-lowering agents or insulin, and that some find it can be controlled with changes in diet and exercise.",
+      "source_ids": [
+        "src-nice-ng3"
+      ],
+      "population": "Pregnant women with gestational diabetes",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Information for women read in section 1.2; the guideline's own wording is quoted in paraphrase. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gestational diabetes pregnancy' returned NG3, QS109, NG247, NG201; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/diabetes/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gdm-c5-complications",
+      "text": "NICE NG3 says that if gestational diabetes is not detected and controlled there is a small increase in the risk of serious adverse birth complications, such as shoulder dystocia.",
+      "source_ids": [
+        "src-nice-ng3"
+      ],
+      "population": "Pregnant women, and babies at birth",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation-section statement read; the size of the increase is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gestational diabetes pregnancy' returned NG3, QS109, NG247, NG201; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/diabetes/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gdm-c6-risk-assessment",
+      "text": "NICE NG3 says to assess the risk of gestational diabetes using risk factors in a healthy population.",
+      "source_ids": [
+        "src-nice-ng3"
+      ],
+      "population": "Pregnant women in a healthy population",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the list of risk factors is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gestational diabetes pregnancy' returned NG3, QS109, NG247, NG201; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/diabetes/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng3",
+      "title": "Diabetes in pregnancy: management from preconception to the postnatal period (NICE NG3)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng3/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: section 1.2 'Gestational diabetes' (information to give women; risk assessment; complications statement).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nhs-gestational-diabetes",
+      "title": "Gestational diabetes",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/gestational-diabetes/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and 'Who's at risk' sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
