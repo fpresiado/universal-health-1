@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1404 committed records at HEAD d70641f)
+## 4. Record review priority (generated 2026-12-04 from the 1437 committed records at HEAD 94b3b86)
 
-Priority counts: HIGH 1076, MEDIUM 0, LOW 328 (1404 records). GAP2 batches 26 and 27 (13 records added in this pass): HIGH 12, LOW 1, MEDIUM 0.
+Priority counts: HIGH 1105, MEDIUM 0, LOW 332 (1437 records). GAP2 batches 28 to 33 (33 records added in this pass): HIGH 29, LOW 4, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1090,30 +1090,58 @@ Priority counts: HIGH 1076, MEDIUM 0, LOW 328 (1404 records). GAP2 batches 26 an
 | med:pulmonary-hypertension-medlineplus | heart-and-circulation | HIGH | yes: keywords: drug | GP or relevant specialist | none | - | GAP2 batch 27 |
 | med:pulmonary-hypertension-nhs | heart-and-circulation | HIGH | yes: keywords: 999, medicine | GP or relevant specialist | none | - | GAP2 batch 27 |
 | med:pulmonary-rehabilitation-medlineplus | lungs-and-breathing | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 27 |
+| med:pyoderma-gangrenosum-nhs | dermatology | HIGH | yes: keywords: medicine | dermatologist | none | - | GAP2 batch 28 |
+| med:q-fever-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, pregnan, vaccin | infectious diseases physician or GP | none | - | GAP2 batch 28 |
+| med:quitting-smoking-medlineplus | substance-use | HIGH | yes: keywords: cancer, drug, medicine, pregnan | GP or relevant specialist | none | - | GAP2 batch 28 |
 | med:rabies | infectious-disease | HIGH | yes: keywords: child, vaccin; dose text | infectious diseases physician or GP | none | 1 | - |
+| med:rabies-medlineplus | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | GAP2 batch 28 |
 | med:radiation-emergencies | environmental-occupational | HIGH | yes: keywords: dose, emergency; dose text | occupational physician or public health clinician | none | 1 | B-GAP 1-20 |
+| med:radiation-exposure-medlineplus | environmental-health | HIGH | yes: keywords: cancer, dose, emergency, infant; dose text | GP or relevant specialist | none | - | GAP2 batch 28 |
+| med:radiation-therapy-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, dose; dose text | oncologist | none | - | GAP2 batch 29 |
 | med:radon-medlineplus | environmental-occupational | HIGH | yes: keywords: cancer | occupational physician or public health clinician | none | - | B-GAP 38-57 |
 | med:radon-who | environmental-occupational | HIGH | yes: keywords: cancer; dose text | occupational physician or public health clinician | none | 1 | B-GAP 64 |
+| med:rashes-medlineplus | dermatology | HIGH | yes: keywords: poison | dermatologist | none | - | GAP2 batch 29 |
+| med:raynaud-phenomenon-medlineplus | heart-and-circulation | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 29 |
+| med:raynauds-nhs | heart-and-circulation | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 29 |
+| med:reactive-arthritis-nhs | musculoskeletal | HIGH | yes: keywords: poison | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 29 |
+| med:rectal-disorders-medlineplus | gastrointestinal | HIGH | yes: keywords: cancer | gastroenterologist | none | - | GAP2 batch 30 |
 | med:reflux-in-babies | adolescent-paediatric | HIGH | yes: folder; keywords: babies, baby, medicine; dose text | paediatrician | none | - | B-GAP 1-20 |
 | med:reflux-in-children | gastrointestinal | HIGH | yes: keywords: child, medicine | gastroenterologist | none | - | B-GAP 1-20 |
 | med:reflux-in-infants | gastrointestinal | HIGH | yes: keywords: babies, baby, medicine | gastroenterologist | none | - | B-GAP 1-20 |
+| med:refractive-errors-medlineplus | ophthalmology | HIGH | yes: keywords: child | GP or relevant specialist | none | - | GAP2 batch 30 |
 | med:refugee-migrant-health-who | preventive-screening | HIGH | yes: keywords: child | public health clinician | none | 1 | B-GAP 38-57 |
 | med:refugee-migrant-mental-health-who | mental-health | HIGH | yes: dose text | psychiatrist or mental-health clinician | none | 1 | B-GAP 21-37 |
 | med:rehabilitation-who | rehabilitation | HIGH | yes: keywords: child; dose text | rehabilitation physician or physiotherapist | none | 1 | B-GAP 65 |
+| med:reproductive-hazards-medlineplus | environmental-occupational | HIGH | yes: keywords: cancer, child, drug, pregnan | occupational physician or public health clinician | none | - | GAP2 batch 30 |
+| med:respiratory-failure-medlineplus | lungs-and-breathing | HIGH | yes: keywords: drug, emergency, medicine | GP or relevant specialist | none | - | GAP2 batch 30 |
+| med:respiratory-syncytial-virus-infections-medlineplus | infectious-disease | HIGH | yes: keywords: child, infant, medicine, vaccin | infectious diseases physician or GP | none | - | GAP2 batch 30 |
+| med:respiratory-tract-infections-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, dose; dose text | infectious diseases physician or GP | none | - | GAP2 batch 31 |
+| med:restless-legs-medlineplus | neurological | HIGH | yes: keywords: medicine, pregnan | neurologist | none | - | GAP2 batch 31 |
+| med:restless-legs-syndrome-nhs | neurological | HIGH | yes: keywords: medicine, supplement | neurologist | none | - | GAP2 batch 31 |
 | med:restricted-growth-nhs | congenital-genetic | HIGH | yes: folder; keywords: child, medicine | clinical geneticist or paediatrician | none | - | - |
+| med:retinal-disorders-medlineplus | ophthalmology | HIGH | yes: keywords: cancer, medicine | GP or relevant specialist | none | - | GAP2 batch 31 |
 | med:retinal-ocular-migraine-nhs | ophthalmology | HIGH | yes: keywords: 999 | GP or relevant specialist | none | - | B-GAP batch 164 |
 | med:retinoblastoma | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 1-20 |
+| med:rett-syndrome-nhs | congenital-genetic | HIGH | yes: folder; keywords: child, medicine; dose text | clinical geneticist or paediatrician | none | - | GAP2 batch 31 |
+| med:reyes-syndrome-nhs | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | GAP2 batch 32 |
+| med:rh-incompatibility-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | GAP2 batch 32 |
+| med:rheumatic-fever-nhs | cardiovascular | HIGH | yes: keywords: antibiotic, child | cardiologist or GP | none | - | GAP2 batch 32 |
 | med:rheumatic-heart-disease-who | cardiovascular | HIGH | yes: keywords: child, pregnan | cardiologist or GP | none | 1 | B-GAP 38-57 |
 | med:rheumatoid-arthritis | musculoskeletal | HIGH | yes: keywords: breastfe, contraindicat, medicine, pregnan | rheumatologist or orthopaedic clinician | none | 1 | - |
+| med:rickets-medlineplus | musculoskeletal | HIGH | yes: keywords: child | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 32 |
 | med:rift-valley-fever-who | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
+| med:ringworm-nhs | dermatology | HIGH | yes: keywords: child, medicine | dermatologist | none | - | GAP2 batch 32 |
 | med:ringworm-who | dermatology | HIGH | yes: keywords: child, drug, medication; dose text | dermatologist | none | 1 | B-GAP 65 |
 | med:road-traffic-injuries | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 | - |
+| med:roseola-nhs | infectious-disease | HIGH | yes: keywords: 999, baby, child | infectious diseases physician or GP | none | - | GAP2 batch 33 |
+| med:rotavirus-infections-medlineplus | infectious-disease | HIGH | yes: keywords: child, vaccin | infectious diseases physician or GP | none | - | GAP2 batch 33 |
 | med:rsv-nhs | infectious-disease | HIGH | yes: keywords: babies, child, vaccin | infectious diseases physician or GP | none | - | B-GAP 38-57 |
 | med:rsv-who | infectious-disease | HIGH | yes: keywords: child, infant, paediatric, vaccin; dose text | infectious diseases physician or GP | none | 1 | B-GAP 65 |
 | med:rubella-medlineplus-who | infectious-disease | HIGH | yes: keywords: pregnan, vaccin | infectious diseases physician or GP | none | 1 | B-GAP 65 |
 | med:rubella-nhs | infectious-disease | HIGH | yes: keywords: pregnan | infectious diseases physician or GP | none | - | - |
 | med:safe-opioid-use | palliative-care | HIGH | yes: folder; keywords: dose, drug, medicine, overdos; dose text | palliative care physician | none | - | B-GAP 1-20 |
 | med:salivary-gland-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, tumour | oncologist | none | - | B-GAP 21-37 |
+| med:salivary-gland-disorders-medlineplus | ear-nose-throat | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | GAP2 batch 33 |
 | med:salmonella-who | gastrointestinal | HIGH | yes: keywords: child | gastroenterologist | none | 1 | B-GAP 65 |
 | med:sand-dust-storms-who | environmental-occupational | HIGH | yes: dose text | occupational physician or public health clinician | none | 1 | B-GAP 65 |
 | med:sanitation-who | environmental-occupational | HIGH | yes: dose text | occupational physician or public health clinician | none | 1 | B-GAP 65 |
@@ -1176,6 +1204,7 @@ Priority counts: HIGH 1076, MEDIUM 0, LOW 328 (1404 records). GAP2 batches 26 an
 | med:tobacco-use | mental-health | HIGH | yes: keywords: pregnan | psychiatrist or mental-health clinician | none | 1 | - |
 | med:toddler-development | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | B-GAP 1-20 |
 | med:toddler-health | adolescent-paediatric | HIGH | yes: folder; keywords: child, vaccin | paediatrician | none | - | B-GAP 1-20 |
+| med:tonsillitis-nhs | ear-nose-throat | HIGH | yes: keywords: 999, child, emergency | GP or relevant specialist | none | - | GAP2 batch 28 |
 | med:top-10-causes-of-death-who | epidemiology | HIGH | yes: dose text | GP or relevant specialist | none | 1 | B-GAP 68 |
 | med:toxic-shock-syndrome | infectious-disease | HIGH | yes: keywords: 999, antibiotic | infectious diseases physician or GP | none | - | B-GAP 1-20 |
 | med:traditional-medicine-who-overview | traditional | HIGH | yes: folder; keywords: medicine | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | 1 | - |
@@ -1512,8 +1541,12 @@ Priority counts: HIGH 1076, MEDIUM 0, LOW 328 (1404 records). GAP2 batches 26 an
 | med:pulmonary-embolism | respiratory | LOW | no | respiratory physician or GP | none | - | - |
 | med:quality-health-services-who | preventive-screening | LOW | no | public health clinician | none | 1 | B-GAP 38-57 |
 | med:rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |
+| med:repetitive-strain-injury-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 30 |
+| med:retinal-detachment-medlineplus | ophthalmology | LOW | no | GP or relevant specialist | none | - | GAP2 batch 31 |
 | med:rickets-osteomalacia-nhs | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP batch 166 |
 | med:rosacea | dermatology | LOW | no | dermatologist | none | - | - |
+| med:rotator-cuff-injuries-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 33 |
+| med:rural-health-concerns-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | GAP2 batch 33 |
 | med:scabies-medlineplus-nhs-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 66 |
 | med:schistosomiasis-nhs | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
 | med:schizophrenia | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 | - |

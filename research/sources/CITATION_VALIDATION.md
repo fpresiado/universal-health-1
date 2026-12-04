@@ -2162,3 +2162,46 @@ Scope: the 13 records added since pin c8683f1 (batch 26: 7; batch 27: 6), 13 uni
 | https://medlineplus.gov/primaryovarianinsufficiency.html | 200 | 2026-05-21 | medlineplus 'Last updated' |
 
 Result: 13 of 13 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 44. Citation check, GAP2 batches 28 to 33 (agent A, 2026-12-04; pin 94b3b86)
+
+Scope: the 33 records added since pin d70641f (batches 28 to 33; GAP2 batch 29 had two records moved to their folders before the pin, net zero), 33 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py (NHS JSON-LD dateModified; MedlinePlus 'Last updated').
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://www.nhs.uk/conditions/reyes-syndrome/ | 200 | 2025-10-01 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/rheumatic-fever/ | 200 | 2025-02-05 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/rett-syndrome/ | 200 | 2026-05-26 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/pyoderma-gangrenosum/ | 200 | 2026-08-24 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/rashes.html | 200 | 2025-06-17 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/ringworm/ | 200 | 2025-06-02 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/salivaryglanddisorders.html | 200 | 2025-12-03 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/tonsillitis/ | 200 | 2026-10-23 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/radiationexposure.html | 200 | 2025-11-17 | medlineplus 'Last updated' |
+| https://medlineplus.gov/reproductivehazards.html | 200 | 2024-03-22 | medlineplus 'Last updated' |
+| https://medlineplus.gov/rectaldisorders.html | 200 | 2025-12-01 | medlineplus 'Last updated' |
+| https://medlineplus.gov/ruralhealthconcerns.html | 200 | 2023-10-30 | medlineplus 'Last updated' |
+| https://medlineplus.gov/raynaudphenomenon.html | 200 | 2024-06-11 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/raynauds/ | 200 | 2026-06-10 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/q-fever/ | 200 | 2024-04-29 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/rabies.html | 200 | 2026-01-23 | medlineplus 'Last updated' |
+| https://medlineplus.gov/respiratorysyncytialvirusinfections.html | 200 | 2025-05-05 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/respiratory-tract-infection/ | 200 | 2026-12-01 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/roseola/ | 200 | 2026-09-25 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/rotavirusinfections.html | 200 | 2025-11-30 | medlineplus 'Last updated' |
+| https://medlineplus.gov/respiratoryfailure.html | 200 | 2024-01-22 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/reactive-arthritis/ | 200 | 2026-05-06 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/ | 200 | 2026-05-29 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/rickets.html | 200 | 2025-12-03 | medlineplus 'Last updated' |
+| https://medlineplus.gov/rotatorcuffinjuries.html | 200 | 2024-01-08 | medlineplus 'Last updated' |
+| https://medlineplus.gov/restlesslegs.html | 200 | 2025-12-09 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/restless-legs-syndrome/ | 200 | 2026-11-30 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/radiationtherapy.html | 200 | 2025-03-20 | medlineplus 'Last updated' |
+| https://medlineplus.gov/refractiveerrors.html | 200 | 2025-12-01 | medlineplus 'Last updated' |
+| https://medlineplus.gov/retinaldetachment.html | 200 | 2025-12-03 | medlineplus 'Last updated' |
+| https://medlineplus.gov/retinaldisorders.html | 200 | 2025-11-24 | medlineplus 'Last updated' |
+| https://medlineplus.gov/rhincompatibility.html | 200 | 2025-07-02 | medlineplus 'Last updated' |
+| https://medlineplus.gov/quittingsmoking.html | 200 | 2025-07-21 | medlineplus 'Last updated' |
+
+Result: 33 of 33 URLs HTTP 200, dates recorded. No link failures.

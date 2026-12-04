@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "d70641f",
+ "generated_from_commit": "a5fe60e",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -7248,8 +7248,10 @@
    "slug": "pyoderma-gangrenosum",
    "name": "Pyoderma gangrenosum",
    "url": "https://www.nhs.uk/conditions/pyoderma-gangrenosum/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pyoderma-gangrenosum-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7260,8 +7262,10 @@
    "slug": "q-fever",
    "name": "Q fever",
    "url": "https://www.nhs.uk/conditions/q-fever/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:q-fever-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7286,8 +7290,10 @@
    "slug": "raynauds",
    "name": "Raynaud's",
    "url": "https://www.nhs.uk/conditions/raynauds/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:raynauds-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7298,8 +7304,10 @@
    "slug": "reactive-arthritis",
    "name": "Reactive arthritis",
    "url": "https://www.nhs.uk/conditions/reactive-arthritis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:reactive-arthritis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7324,8 +7332,10 @@
    "slug": "repetitive-strain-injury-rsi",
    "name": "Repetitive strain injury (RSI)",
    "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:repetitive-strain-injury-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7350,8 +7360,10 @@
    "slug": "respiratory-tract-infection",
    "name": "Respiratory tract infections (RTIs)",
    "url": "https://www.nhs.uk/conditions/respiratory-tract-infection/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:respiratory-tract-infections-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7362,8 +7374,10 @@
    "slug": "restless-legs-syndrome",
    "name": "Restless legs syndrome",
    "url": "https://www.nhs.uk/conditions/restless-legs-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:restless-legs-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7416,8 +7430,10 @@
    "slug": "rett-syndrome",
    "name": "Rett syndrome",
    "url": "https://www.nhs.uk/conditions/rett-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rett-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7428,8 +7444,10 @@
    "slug": "reyes-syndrome",
    "name": "Reye's syndrome",
    "url": "https://www.nhs.uk/conditions/reyes-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:reyes-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7454,8 +7472,10 @@
    "slug": "rheumatic-fever",
    "name": "Rheumatic fever",
    "url": "https://www.nhs.uk/conditions/rheumatic-fever/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rheumatic-fever-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7494,8 +7514,10 @@
    "slug": "ringworm",
    "name": "Ringworm",
    "url": "https://www.nhs.uk/conditions/ringworm/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ringworm-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7520,8 +7542,10 @@
    "slug": "roseola",
    "name": "Roseola",
    "url": "https://www.nhs.uk/conditions/roseola/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:roseola-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7550,7 +7574,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:salivary-gland-cancer-medlineplus"
+    "med:salivary-gland-cancer-medlineplus",
+    "med:salivary-gland-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
@@ -8456,8 +8481,10 @@
    "slug": "tonsillitis",
    "name": "Quinsy, see Tonsillitis",
    "url": "https://www.nhs.uk/conditions/tonsillitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tonsillitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23274,8 +23301,10 @@
    "slug": "quittingsmoking",
    "name": "Quitting Smoking",
    "url": "https://medlineplus.gov/quittingsmoking.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:quitting-smoking-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23286,8 +23315,10 @@
    "slug": "rabies",
    "name": "Rabies",
    "url": "https://medlineplus.gov/rabies.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rabies-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23312,8 +23343,10 @@
    "slug": "radiationexposure",
    "name": "Radiation Exposure",
    "url": "https://medlineplus.gov/radiationexposure.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:radiation-exposure-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23324,8 +23357,10 @@
    "slug": "radiationtherapy",
    "name": "Radiation Therapy",
    "url": "https://medlineplus.gov/radiationtherapy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:radiation-therapy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23362,8 +23397,10 @@
    "slug": "rashes",
    "name": "Rashes",
    "url": "https://medlineplus.gov/rashes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rashes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23374,8 +23411,10 @@
    "slug": "raynaudphenomenon",
    "name": "Raynaud Phenomenon",
    "url": "https://medlineplus.gov/raynaudphenomenon.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:raynaud-phenomenon-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23386,8 +23425,10 @@
    "slug": "rectaldisorders",
    "name": "Rectal Disorders",
    "url": "https://medlineplus.gov/rectaldisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rectal-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23426,8 +23467,10 @@
    "slug": "refractiveerrors",
    "name": "Refractive Errors",
    "url": "https://medlineplus.gov/refractiveerrors.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:refractive-errors-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23452,8 +23495,10 @@
    "slug": "reproductivehazards",
    "name": "Reproductive Hazards",
    "url": "https://medlineplus.gov/reproductivehazards.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:reproductive-hazards-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23464,12 +23509,12 @@
    "slug": "respiratoryfailure",
    "name": "Respiratory Failure",
    "url": "https://medlineplus.gov/respiratoryfailure.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:bronchiolitis-children"
+   "covered": true,
+   "cited_by": [
+    "med:respiratory-failure-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "lungs and breathing"
   },
@@ -23478,13 +23523,12 @@
    "slug": "respiratorysyncytialvirusinfections",
    "name": "Respiratory Syncytial Virus Infections",
    "url": "https://medlineplus.gov/respiratorysyncytialvirusinfections.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:rsv-nhs",
-    "med:rsv-who"
+   "covered": true,
+   "cited_by": [
+    "med:respiratory-syncytial-virus-infections-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "infection"
   },
@@ -23493,8 +23537,10 @@
    "slug": "restlesslegs",
    "name": "Restless Legs",
    "url": "https://medlineplus.gov/restlesslegs.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:restless-legs-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23505,8 +23551,10 @@
    "slug": "retinaldetachment",
    "name": "Retinal Detachment",
    "url": "https://medlineplus.gov/retinaldetachment.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:retinal-detachment-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23517,8 +23565,10 @@
    "slug": "retinaldisorders",
    "name": "Retinal Disorders",
    "url": "https://medlineplus.gov/retinaldisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:retinal-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23532,7 +23582,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:rett-syndrome-nhs"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -23544,7 +23596,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:reyes-syndrome-nhs"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -23567,8 +23621,10 @@
    "slug": "rhincompatibility",
    "name": "Rh Incompatibility",
    "url": "https://medlineplus.gov/rhincompatibility.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rh-incompatibility-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23579,8 +23635,10 @@
    "slug": "rickets",
    "name": "Rickets",
    "url": "https://medlineplus.gov/rickets.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rickets-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23605,8 +23663,10 @@
    "slug": "rotatorcuffinjuries",
    "name": "Rotator Cuff Injuries",
    "url": "https://medlineplus.gov/rotatorcuffinjuries.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rotator-cuff-injuries-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23617,8 +23677,10 @@
    "slug": "rotavirusinfections",
    "name": "Rotavirus Infections",
    "url": "https://medlineplus.gov/rotavirusinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rotavirus-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23643,8 +23705,10 @@
    "slug": "ruralhealthconcerns",
    "name": "Rural Health Concerns",
    "url": "https://medlineplus.gov/ruralhealthconcerns.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rural-health-concerns-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23695,13 +23759,12 @@
    "slug": "salivaryglanddisorders",
    "name": "Salivary Gland Disorders",
    "url": "https://medlineplus.gov/salivaryglanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:adrenal-gland-disorders-medlineplus",
-    "med:salivary-gland-cancer-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:salivary-gland-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },

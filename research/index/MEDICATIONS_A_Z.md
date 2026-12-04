@@ -29,7 +29,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
-## aspirin (23 claims)
+## aspirin (27 claims)
+- `med:reyes-syndrome-nhs` / `rs-gp`
+- `med:reyes-syndrome-nhs` / `rs-cause`
+- `med:reyes-syndrome-nhs` / `rs-mcad`
+- `med:reyes-syndrome-nhs` / `reyes-syndrome-nhs-coverage`
 - `med:acute-coronary-syndromes` / `acs-c4-aspirin`
 - `med:atrial-fibrillation` / `af-g2-no-aspirin-monotherapy`
 - `med:stroke-and-tia` / `sat-c4-tia-aspirin`
@@ -111,7 +115,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (23 claims)
+## ibuprofen (25 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:laryngitis-nhs` / `lar-n-pharm`
@@ -122,6 +126,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pericarditis-nhs` / `peri-tx`
 - `med:chickenpox-nhs` / `cp-n-ibu`
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
+- `med:respiratory-tract-infections-nhs` / `rti-pharm`
+- `med:respiratory-tract-infections-nhs` / `respiratory-tract-infections-nhs-coverage`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:costochondritis-nhs` / `cost-c3-painkillers`
 - `med:leg-cramps-nhs` / `lc-n-para`
@@ -195,7 +201,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-tests`
 
-## iron (32 claims)
+## iron (33 claims)
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:haemochromatosis-nhs` / `hae-n-iron`
 - `med:haemochromatosis-nhs` / `hae-n-late`
@@ -214,6 +220,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:soil-transmitted-helminth-who` / `sth-c4-children`
 - `med:interstitial-lung-diseases-medlineplus` / `ild-m-types`
 - `med:porphyria-medlineplus` / `por-tx`
+- `med:restless-legs-syndrome-nhs` / `rlsn-tx`
 - `med:child-nutrition` / `cn-c3-needs`
 - `med:iron-medlineplus` / `iron-c1-def`
 - `med:iron-medlineplus` / `iron-c2-hb`
@@ -258,21 +265,24 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:strong-opioids-palliative` / `opi-c3-morphine`
 - `med:heroin-medlineplus` / `her-c2-source`
 
-## nifedipine (1 claims)
+## nifedipine (3 claims)
+- `med:raynauds-nhs` / `rn-nifedipine`
+- `med:raynauds-nhs` / `raynauds-nhs-coverage`
 - `med:pre-eclampsia` / `pe-p3-pregnancy-contraindication`
 
-## oral rehydration (5 claims)
+## oral rehydration (6 claims)
 - `med:diarrhoea` / `dia-c5-treatment-overview`
 - `med:diarrhoea` / `dia-c7-when-to-seek-help`
 - `med:diarrhoea` / `dia-g2-who-feeding-statement`
 - `med:diarrhoea` / `dia-g-not-covered-phase3`
 - `med:cholera` / `cho-c2-treatment`
+- `med:rotavirus-infections-medlineplus` / `rotavirus-infections-medlineplus-c7`
 
 ## oxycodone (2 claims)
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (28 claims)
+## paracetamol (30 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:pilonidal-sinus-nhs` / `pil-pain`
@@ -286,6 +296,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chickenpox-nhs` / `cp-n-home`
 - `med:chikungunya-who` / `chik-c4-treatment`
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
+- `med:respiratory-tract-infections-nhs` / `rti-pharm`
+- `med:respiratory-tract-infections-nhs` / `respiratory-tract-infections-nhs-coverage`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:growing-pains-nhs` / `gp-n-para`
 - `med:kyphosis-nhs` / `kyp-n-meds`
@@ -334,7 +346,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (17 claims)
+## vitamin d (19 claims)
 - `med:cholesterol-medlineplus` / `chol-m-c2-need`
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
@@ -342,6 +354,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bone-density-medlineplus` / `bdn-c6-prevent`
 - `med:pagets-disease-bone-medlineplus` / `pb-ex`
 - `med:pagets-disease-bone-medlineplus` / `pagets-disease-bone-medlineplus-coverage`
+- `med:rickets-medlineplus` / `rk-cause`
+- `med:rickets-medlineplus` / `rk-tx`
 - `med:malnutrition-medlineplus-nhs` / `mal-m-vit`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:rickets-osteomalacia-nhs` / `rk-cause`

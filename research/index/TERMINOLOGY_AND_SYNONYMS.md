@@ -581,8 +581,24 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:pubic-lice-medlineplus`
 - MedlinePlus — `med:pulmonary-hypertension-medlineplus`
 - MedlinePlus — `med:pulmonary-rehabilitation-medlineplus`
+- MedlinePlus — `med:quitting-smoking-medlineplus`
+- MedlinePlus — `med:rabies-medlineplus`
+- MedlinePlus — `med:radiation-exposure-medlineplus`
+- MedlinePlus — `med:radiation-therapy-medlineplus`
 - MedlinePlus — `med:radon-medlineplus`
+- MedlinePlus — `med:rashes-medlineplus`
+- MedlinePlus — `med:raynaud-phenomenon-medlineplus`
+- MedlinePlus — `med:rectal-disorders-medlineplus`
+- MedlinePlus — `med:refractive-errors-medlineplus`
 - MedlinePlus — `med:rehabilitation-medlineplus`
+- MedlinePlus — `med:reproductive-hazards-medlineplus`
+- MedlinePlus — `med:respiratory-failure-medlineplus`
+- MedlinePlus — `med:respiratory-syncytial-virus-infections-medlineplus`
+- MedlinePlus — `med:restless-legs-medlineplus`
+- MedlinePlus — `med:retinal-detachment-medlineplus`
+- MedlinePlus — `med:retinal-disorders-medlineplus`
+- MedlinePlus — `med:rh-incompatibility-medlineplus`
+- MedlinePlus — `med:rickets-medlineplus`
 - MedlinePlus — `med:salivary-gland-cancer-medlineplus`
 - MedlinePlus — `med:schizophrenia-medlineplus`
 - MedlinePlus — `med:self-harm-medlineplus`
@@ -1006,9 +1022,20 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:psoriatic-arthritis-nhs`
 - NHS — `med:pubic-lice-nhs`
 - NHS — `med:pulmonary-hypertension-nhs`
+- NHS — `med:pyoderma-gangrenosum-nhs`
+- NHS — `med:q-fever-nhs`
+- NHS — `med:raynauds-nhs`
+- NHS — `med:reactive-arthritis-nhs`
+- NHS — `med:repetitive-strain-injury-nhs`
+- NHS — `med:respiratory-tract-infections-nhs`
+- NHS — `med:restless-legs-syndrome-nhs`
 - NHS — `med:restricted-growth-nhs`
 - NHS — `med:retinal-ocular-migraine-nhs`
+- NHS — `med:rett-syndrome-nhs`
+- NHS — `med:reyes-syndrome-nhs`
+- NHS — `med:rheumatic-fever-nhs`
 - NHS — `med:rickets-osteomalacia-nhs`
+- NHS — `med:ringworm-nhs`
 - NHS — `med:rsv-nhs`
 - NHS — `med:rubella-nhs`
 - NHS — `med:schistosomiasis-nhs`
@@ -1022,6 +1049,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:tension-headaches`
 - NHS — `med:thalassaemia`
 - NHS — `med:tight-foreskin-phimosis-nhs`
+- NHS — `med:tonsillitis-nhs`
 - NHS — `med:umbilical-hernia-nhs`
 - NHS — `med:urinary-incontinence-nhs`
 - NHS — `med:varicose-eczema-nhs`
@@ -1107,8 +1135,11 @@ Terms in parentheses in record titles (as the record writes them).
 - premenstrual syndrome — `med:pms-nhs`
 - pressure sores — `med:pressure-ulcers-nhs`
 - prickly heat — `med:heat-rash-prickly-heat-nhs`
+- quinsy — `med:tonsillitis-nhs`
+- RSI — `med:repetitive-strain-injury-nhs`
 - RSV — `med:rsv-nhs`
 - RSV — `med:rsv-who`
+- RTIs — `med:respiratory-tract-infections-nhs`
 - SIDS — `med:sudden-infant-death-syndrome`
 - skin cancer — `med:melanoma-skin-cancer`
 - sleeping sickness — `med:trypanosomiasis-human-african-who`

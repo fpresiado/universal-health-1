@@ -228,6 +228,11 @@ DUPLICATE_PAIRS = [
     ("med:psoriatic-arthritis-medlineplus", "med:psoriatic-arthritis-nhs", "X-348"),
     ("med:pubic-lice-medlineplus", "med:pubic-lice-nhs", "X-349"),
     ("med:pulmonary-hypertension-medlineplus", "med:pulmonary-hypertension-nhs", "X-350"),
+    ("med:rabies", "med:rabies-medlineplus", "X-356"),
+    ("med:ringworm-who", "med:ringworm-nhs", "X-357"),
+    ("med:raynauds-nhs", "med:raynaud-phenomenon-medlineplus", "X-358"),
+    ("med:restless-legs-medlineplus", "med:restless-legs-syndrome-nhs", "X-359"),
+    ("med:rickets-osteomalacia-nhs", "med:rickets-medlineplus", "X-360"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -428,6 +433,11 @@ RELATED_PAIRS = [
     ("med:primary-ovarian-insufficiency-medlineplus", "med:menopause-medlineplus", "X-353"),
     ("med:puberty-medlineplus", "med:early-or-delayed-puberty-nhs", "X-354"),
     ("med:pubic-lice-medlineplus", "med:head-lice-medlineplus", "X-355"),
+    ("med:reactive-arthritis-nhs", "med:infectious-arthritis-medlineplus", "X-361"),
+    ("med:respiratory-syncytial-virus-infections-medlineplus", "med:respiratory-tract-infections-nhs", "X-362"),
+    ("med:radiation-exposure-medlineplus", "med:radiation-emergencies", "X-363"),
+    ("med:radiation-therapy-medlineplus", "med:ionizing-radiation-who", "X-364"),
+    ("med:retinal-detachment-medlineplus", "med:retinal-disorders-medlineplus", "X-365"),
 ]
 
 

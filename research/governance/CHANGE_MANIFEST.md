@@ -480,3 +480,10 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 - Checks: section 43 (citations), section 35 (fidelity sample, 10 claims, 0 mismatches; be75a13 wording verified), duplicate and related pairs X-347 to X-355 (CROSS_RECORD_CONTRADICTIONS.md, build_indexes.py), no-body list 85 items (GAP2-0153, 0159, 0160 added), CRQ section 4 regenerated at d70641f.
 - B-ACC-002 and B-ACC-003 ticked in .futureai/work_queue.md. Decision D-073.
 - Generated: research/index/*, state.json, research/COVERAGE_MEASURED.md, research/COVERAGE_CHECKLIST.md, research/batches/B_GAP_QUEUE.md, B_GAP_ASSIGNED.json, the B-GAP block in .futureai/work_queue.md.
+
+
+## Integration of GAP2 batches 28 to 33 (agent A, 2026-12-04; pin 94b3b86)
+
+- Records: 33 new record files (batch 28: 6; batch 29: 5 after a same-batch move; batch 30: 6; batch 31: 6; batch 32: 5; batch 33: 5). Committed records: 1437.
+- Checks: section 44 (citations), section 36 (fidelity sample, 30 claims, 0 mismatches), duplicate and related pairs X-356 to X-365 (CROSS_RECORD_CONTRADICTIONS.md, build_indexes.py), no-body list 89 items (GAP2-0170, 0186, 0187, 0197 added), CRQ section 4 regenerated at 94b3b86.
+- Generated: research/index/*, state.json, research/COVERAGE_MEASURED.md, research/COVERAGE_CHECKLIST.md, research/batches/B_GAP_QUEUE.md, B_GAP_ASSIGNED.json, the B-GAP block in .futureai/work_queue.md.
