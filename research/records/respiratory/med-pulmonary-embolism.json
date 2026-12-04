@@ -1,0 +1,40 @@
+{
+  "id": "med:pulmonary-embolism",
+  "title": "[AI-assisted draft] Pulmonary embolism: diagnosis and initial management (NICE NG158)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pe-c1-perc",
+      "text": "NICE NG158 says that if clinical suspicion of pulmonary embolism is low and other diagnoses are feasible, clinicians should consider using the pulmonary embolism rule-out criteria (PERC) to help decide whether further investigations are needed.",
+      "source_ids": [
+        "src-nice-ng158"
+      ],
+      "population": "Adults with suspected pulmonary embolism",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the PERC criteria themselves are not listed in this record. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'pulmonary embolism' returned NG89, NG158, QS201, CG95; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pe-c2-dvt-wells",
+      "text": "NICE NG158 uses the two-level DVT Wells score to estimate clinical probability of deep vein thrombosis, and recommends offering the listed investigations to people with a likely DVT Wells score of 2 points or more.",
+      "source_ids": [
+        "src-nice-ng158"
+      ],
+      "population": "Adults with suspected deep vein thrombosis",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation text read; the score's table is referenced, not reproduced. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'pulmonary embolism' returned NG89, NG158, QS201, CG95; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng158",
+      "title": "Venous thromboembolic diseases: diagnosis, management and thrombophilia testing (NICE NG158)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: DVT Wells score (table 1) and the pulmonary embolism rule-out criteria (PERC) recommendation; evidence review titles.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

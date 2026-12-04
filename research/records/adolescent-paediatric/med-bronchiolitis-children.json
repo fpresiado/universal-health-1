@@ -1,0 +1,82 @@
+{
+  "id": "med:bronchiolitis-children",
+  "title": "[AI-assisted draft] Bronchiolitis in babies and children: symptoms, oxygen measurement and when to suspect respiratory failure (NICE NG9, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bro-c1-definition",
+      "text": "The NHS bronchiolitis page describes bronchiolitis as a common chest infection that affects babies and children under 2, which is usually mild and can be treated at home but can be serious.",
+      "source_ids": [
+        "src-nhs-bronchiolitis"
+      ],
+      "population": "Babies and children under 2",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bronchiolitis children' returned NG9, QS122, NG120; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bro-c2-symptoms",
+      "text": "The NHS bronchiolitis page says the early symptoms are similar to a cold, such as sneezing, a runny or blocked nose and a slightly high temperature.",
+      "source_ids": [
+        "src-nhs-bronchiolitis"
+      ],
+      "population": "Babies and children under 2",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the symptom list; the later symptoms are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bronchiolitis children' returned NG9, QS122, NG120; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bro-c3-oxygen-saturation",
+      "text": "NICE NG9 recommends measuring oxygen saturation in every baby and child presenting with suspected bronchiolitis, including in primary care if pulse oximetry is available.",
+      "source_ids": [
+        "src-nice-ng9"
+      ],
+      "population": "Babies and children with suspected bronchiolitis",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bronchiolitis children' returned NG9, QS122, NG120; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bro-c4-respiratory-failure",
+      "text": "NICE NG9 says to suspect impending respiratory failure in babies and children who fail to maintain adequate oxygen saturation despite oxygen supplementation, because they may need intensive care.",
+      "source_ids": [
+        "src-nice-ng9"
+      ],
+      "population": "Babies and children with suspected bronchiolitis",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; other listed criteria are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bronchiolitis children' returned NG9, QS122, NG120; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bro-c5-oximeter",
+      "text": "NICE NG9 notes that some pulse oximeters can underestimate or overestimate oxygen saturation, especially when the saturation level is borderline.",
+      "source_ids": [
+        "src-nice-ng9"
+      ],
+      "population": "Babies and children with suspected bronchiolitis",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation note read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bronchiolitis children' returned NG9, QS122, NG120; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng9",
+      "title": "Bronchiolitis in children: diagnosis and management (NICE NG9)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng9/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: oxygen saturation measurement recommendation; impending respiratory failure criteria; pulse oximeter accuracy note.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nhs-bronchiolitis",
+      "title": "Bronchiolitis",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bronchiolitis/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptom sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

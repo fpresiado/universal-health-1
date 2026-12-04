@@ -396,3 +396,10 @@ Scripts used for the limitation text (scratchpad/a7/): rewrite_lim.py (250 claim
 ### Next
 
 The taxonomy list in the brief (12 new categories) is complete: 35 new records, rounds 1 to 4. The plan was about 36, so one planned record was not produced. No further enumerated taxonomy item is recorded in the work queue, the checkpoint or the coordinator's messages, so no new record was started. A further specialty or condition list from the coordinator is needed before more records are drafted.
+
+### Work queue (coordinator message, 2026-12-04)
+
+- Queue: research/batches/B_QUEUE.md (wave A to G, about 70 items; WHO top-10 causes of death used for ordering, page fetched 2026-12-04).
+- Batch Q1 done: research/batches/B_QUEUE_1.md. 7 records (acute coronary syndromes, stroke and TIA, CVD prevention, pulmonary embolism, bronchiolitis, Alzheimer's disease, obesity in adults). Validator 92 records exit 0; claim checker 690 claims 0 hits; content-word fidelity: the seven Q1 claims at or above 0.6.
+- Per-record second-source search: script scratchpad/q/search_new.py (NICE search, WHO index, CDC probes, MedlinePlus search). MedlinePlus search fails in every record: curl exit 56, "CONNECT tunnel failed, response 403".
+- Items 3 (the 175 single-source claims) and the remaining batches: pending, see B_QUEUE.md.

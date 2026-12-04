@@ -1,0 +1,91 @@
+{
+  "id": "med:stroke-and-tia",
+  "title": "[AI-assisted draft] Stroke and transient ischaemic attack: burden, emergency signs, initial management (NICE NG128, WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sat-c1-burden",
+      "text": "The WHO stroke fact sheet states that in 2021 stroke was the third leading cause of death and disability globally, with an estimated 93.8 million cases.",
+      "source_ids": [
+        "src-who-stroke"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's 2021 estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'stroke transient ischaemic attack' returned NG128, QS2, NG196, NG127; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/stroke (cited); CDC https://www.cdc.gov/stroke/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sat-c2-risk-factors",
+      "text": "The WHO stroke fact sheet says most of the stroke burden is attributable to 10 modifiable risk factors, including high blood pressure, air pollution, smoking, high LDL cholesterol, physical inactivity and harmful use of alcohol.",
+      "source_ids": [
+        "src-who-stroke"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "The fact sheet lists all ten factors; the six named here are a subset. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'stroke transient ischaemic attack' returned NG128, QS2, NG196, NG127; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/stroke (cited); CDC https://www.cdc.gov/stroke/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sat-c3-emergency",
+      "text": "The NHS stroke page says a stroke is when blood stops flowing to part of the brain and advises calling 999 if a stroke is suspected, because it can be serious if not treated quickly.",
+      "source_ids": [
+        "src-nhs-stroke"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the page's overview and emergency box. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'stroke transient ischaemic attack' returned NG128, QS2, NG196, NG127; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/stroke (cited); CDC https://www.cdc.gov/stroke/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sat-c4-tia-aspirin",
+      "text": "NICE NG128 recommends offering aspirin 300 mg daily, unless contraindicated, to people who have had a suspected TIA, to be started immediately.",
+      "source_ids": [
+        "src-nice-ng128"
+      ],
+      "population": "Adults with suspected TIA",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the committee's evidence statement on TIA and minor stroke is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'stroke transient ischaemic attack' returned NG128, QS2, NG196, NG127; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/stroke (cited); CDC https://www.cdc.gov/stroke/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sat-c5-rosier",
+      "text": "NICE NG128 says that people admitted to the emergency department with a suspected stroke or TIA should have the diagnosis established rapidly using a validated tool, such as ROSIER.",
+      "source_ids": [
+        "src-nice-ng128"
+      ],
+      "population": "Adults admitted with suspected stroke or TIA",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the tool's validation data are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'stroke transient ischaemic attack' returned NG128, QS2, NG196, NG127; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/stroke (cited); CDC https://www.cdc.gov/stroke/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-stroke",
+      "title": "Stroke",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/stroke",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 'In 2021, stroke was the third leading cause of death and disability globally, with an estimated 93.8 million cases.'; risk-factor paragraph.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Stroke, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-stroke",
+      "title": "Stroke",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/stroke/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: 'A stroke is when blood stops flowing to a part of your brain.' and 'Call 999 if you think it's a stroke as it can be serious if not treated quickly.'",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng128",
+      "title": "Stroke and transient ischaemic attack in over 16s: diagnosis and initial management (NICE NG128)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: section 1.2 (imaging for suspected TIA) and 1.4 (pharmacological treatment and thrombectomy); ROSIER recommendation; aspirin for suspected TIA.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

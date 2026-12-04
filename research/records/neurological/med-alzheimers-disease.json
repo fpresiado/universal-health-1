@@ -1,0 +1,71 @@
+{
+  "id": "med:alzheimers-disease",
+  "title": "[AI-assisted draft] Alzheimer's disease: definition, most common cause of dementia, causes and what NICE advises against (NHS, NICE NG97)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "alz-c1-most-common",
+      "text": "The NHS Alzheimer's disease page says Alzheimer's disease is the most common cause of dementia in the UK.",
+      "source_ids": [
+        "src-nhs-alzheimers"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alzheimer's disease dementia' returned NG97, NG16, QS184, NG48; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/dementia (cited); CDC https://www.cdc.gov/alzheimers-disease/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alz-c2-dementia-definition",
+      "text": "The NHS page describes dementia as the name for a group of symptoms associated with an ongoing decline of brain functioning, affecting memory, thinking skills and other mental abilities.",
+      "source_ids": [
+        "src-nhs-alzheimers"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alzheimer's disease dementia' returned NG97, NG16, QS184, NG48; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/dementia (cited); CDC https://www.cdc.gov/alzheimers-disease/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alz-c3-cause",
+      "text": "The NHS page says the exact cause of Alzheimer's disease is not yet fully understood, although a number of factors are thought to increase the risk of developing it.",
+      "source_ids": [
+        "src-nhs-alzheimers"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "The factors are not listed in this record. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alzheimer's disease dementia' returned NG97, NG16, QS184, NG48; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/dementia (cited); CDC https://www.cdc.gov/alzheimers-disease/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alz-c4-not-offer",
+      "text": "NICE NG97 recommends not offering cognitive training to treat mild to moderate Alzheimer's disease, and not offering acupuncture to treat dementia.",
+      "source_ids": [
+        "src-nice-ng97"
+      ],
+      "population": "People with dementia, including mild to moderate Alzheimer's disease",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read; the committee's evidence is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alzheimer's disease dementia' returned NG97, NG16, QS184, NG48; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/dementia (cited); CDC https://www.cdc.gov/alzheimers-disease/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-alzheimers",
+      "title": "Alzheimer's disease",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/alzheimers-disease/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and causes sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng97",
+      "title": "Dementia: assessment, management and support for people living with dementia and their carers (NICE NG97)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng97/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: 'Do not offer acupuncture to treat dementia.'; 'Do not offer cognitive training to treat mild to moderate Alzheimer's disease.'",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

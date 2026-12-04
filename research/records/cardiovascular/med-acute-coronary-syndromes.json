@@ -1,0 +1,91 @@
+{
+  "id": "med:acute-coronary-syndromes",
+  "title": "[AI-assisted draft] Heart attack and acute coronary syndromes: definition, symptoms, prevention and first-line treatment (NICE NG185, WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "acs-c1-burden",
+      "text": "The WHO heart attack fact sheet states that ischaemic heart disease was responsible for 9 million deaths in 2021, around 13% of all deaths globally.",
+      "source_ids": [
+        "src-who-heart-attack"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "WHO states the figure for 2021; the fact sheet says deaths from ischaemic heart disease rose by 2.7 million since 2000. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'acute coronary syndromes' returned CG126, NG185, CG95, QS68; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/heart-attack (cited); CDC https://www.cdc.gov/heart-disease/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acs-c2-prevention",
+      "text": "The WHO heart attack fact sheet says most heart attacks can be prevented by controlling a small number of behavioural and metabolic risk factors, including tobacco use, an unhealthy diet, physical inactivity and raised blood pressure.",
+      "source_ids": [
+        "src-who-heart-attack"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "The fact sheet lists eight risk factors; four are named here. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'acute coronary syndromes' returned CG126, NG185, CG95, QS68; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/heart-attack (cited); CDC https://www.cdc.gov/heart-disease/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acs-c3-symptoms",
+      "text": "The NHS heart attack page lists chest pain that may feel like crushing or squeezing on the chest and may spread to the arm, neck and jaw, and says to call 999 when immediate action is required.",
+      "source_ids": [
+        "src-nhs-heart-attack"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Symptom list read from the page; the list is not a diagnostic test. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'acute coronary syndromes' returned CG126, NG185, CG95, QS68; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/heart-attack (cited); CDC https://www.cdc.gov/heart-disease/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acs-c4-aspirin",
+      "text": "NICE NG185 recommends offering people with acute STEMI a single loading dose of 300 mg aspirin as soon as possible, unless there is clear evidence that they are allergic to it.",
+      "source_ids": [
+        "src-nice-ng185"
+      ],
+      "population": "Adults with acute STEMI",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the recommendation's allergy exception is quoted in part. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'acute coronary syndromes' returned CG126, NG185, CG95, QS68; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/heart-attack (cited); CDC https://www.cdc.gov/heart-disease/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acs-c5-ticagrelor",
+      "text": "NICE NG185 recommends prasugrel and ticagrelor as options for people with acute STEMI having primary PCI.",
+      "source_ids": [
+        "src-nice-ng185"
+      ],
+      "population": "Adults with acute STEMI having primary PCI",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the comparison evidence is summarised in the guideline and not restated here. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'acute coronary syndromes' returned CG126, NG185, CG95, QS68; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/heart-attack (cited); CDC https://www.cdc.gov/heart-disease/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-heart-attack",
+      "title": "Heart attack",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/heart-attack",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 'It was responsible for 9 million deaths in 2021, around 13% of all deaths globally.'; 'Most heart attacks can be prevented by controlling a small number of behavioural and metabolic risk factors'.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Heart attack, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-heart-attack",
+      "title": "Heart attack",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "accessed": "2026-12-04",
+      "locator": "Symptoms section and 'Immediate action required: Call 999' box read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng185",
+      "title": "Acute coronary syndromes (NICE NG185)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng185/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: section 1.8 'Cardiac rehabilitation after an MI'; STEMI aspirin and P2Y12 recommendations.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

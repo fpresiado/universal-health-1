@@ -1,0 +1,71 @@
+{
+  "id": "med:obesity-adults",
+  "title": "[AI-assisted draft] Obesity in adults: prevalence and burden (WHO), bariatric surgery thresholds and ethnicity (NICE NG246)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "obA-c1-burden",
+      "text": "The WHO obesity fact sheet states that in 2024, 45% of adults aged 18 years and over (2.6 billion) were overweight, and 940 million of them were living with obesity.",
+      "source_ids": [
+        "src-who-obesity"
+      ],
+      "population": "Adults aged 18 and over, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's 2024 estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'obesity adults' returned NG246, NG49, QS87, PH35; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight (cited); CDC https://www.cdc.gov/obesity/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "obA-c2-comorbidity",
+      "text": "The WHO obesity fact sheet says the rise of obesity contributes to the burden of type 2 diabetes, cardiovascular disease, liver and kidney disease and several cancers.",
+      "source_ids": [
+        "src-who-obesity"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'obesity adults' returned NG246, NG49, QS87, PH35; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight (cited); CDC https://www.cdc.gov/obesity/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "obA-c3-surgery-threshold",
+      "text": "NICE NG246 committee statements say that bariatric surgery improved important outcomes, including weight loss, cardiovascular disease and mortality, for people with a BMI of 40 kg/m2 or more, and for those with a BMI of 35 kg/m2 or more who have obesity-related comorbidities.",
+      "source_ids": [
+        "src-nice-ng246"
+      ],
+      "population": "Adults with obesity considered for bariatric surgery",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Committee discussion text read; it is an evidence summary, not a recommendation sentence. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'obesity adults' returned NG246, NG49, QS87, PH35; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight (cited); CDC https://www.cdc.gov/obesity/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "obA-c4-ethnicity",
+      "text": "NICE NG246 says the committee agreed that obesity-related comorbidities affect people from South Asian, Chinese, other Asian, Middle Eastern, Black African or African-Caribbean backgrounds at lower BMI levels, so lower thresholds for offering surgery could improve outcomes.",
+      "source_ids": [
+        "src-nice-ng246"
+      ],
+      "population": "Adults from the named ethnic groups",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Committee statement read; the evidence base is described by the committee as very limited. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'obesity adults' returned NG246, NG49, QS87, PH35; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight (cited); CDC https://www.cdc.gov/obesity/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-obesity",
+      "title": "Obesity and overweight",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 'In 2024, 45% of adults 18 years and over (2.6 billion) were overweight.'; 'Of these, 940 million were living with obesity'; cardiometabolic burden paragraph.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Obesity and overweight, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nice-ng246",
+      "title": "Overweight and obesity management (NICE NG246)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: bariatric surgery evidence and BMI threshold committee statements (BMI 40 kg/m2 or more; 35 kg/m2 or more with comorbidities); ethnicity-specific threshold statement.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}
