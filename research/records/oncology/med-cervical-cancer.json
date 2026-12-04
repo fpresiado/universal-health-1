@@ -7,23 +7,25 @@
       "id": "cc-c1-preventable",
       "text": "The WHO cervical cancer fact sheet says cervical cancer is largely preventable through HPV vaccination and regular screening, and can be cured if detected early and treated promptly.",
       "source_ids": [
-        "src-who-cervical-cancer"
+        "src-who-cervical-cancer",
+        "src-who-hpv-cervical"
       ],
       "population": "Women, globally",
       "jurisdiction": "Global",
       "evidence": "insufficient",
-      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical cancer' returned QS146, NG36, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cervical-cancer (cited); CDC https://www.cdc.gov/cervical-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Second authority: WHO fact sheet on HPV and cervical cancer (cache 469, read 2026-12-04) states the same sentence. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical cancer' returned QS146, NG36, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cervical-cancer (cited); CDC https://www.cdc.gov/cervical-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "cc-c2-burden",
       "text": "The WHO cervical cancer fact sheet says cervical cancer is the fifth most commonly diagnosed cancer in women globally, with around 604 000 new cases and around 280 000 deaths in 2024.",
       "source_ids": [
-        "src-who-cervical-cancer"
+        "src-who-cervical-cancer",
+        "src-who-hpv-cervical"
       ],
       "population": "Women, globally",
       "jurisdiction": "Global",
       "evidence": "insufficient",
-      "limitations": "Figures are the fact sheet's 2024 estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical cancer' returned QS146, NG36, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cervical-cancer (cited); CDC https://www.cdc.gov/cervical-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Figures are the fact sheet's 2024 estimates. Not clinically reviewed. Second authority: WHO fact sheet on HPV and cervical cancer (cache 469, read 2026-12-04) states the same sentence. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical cancer' returned QS146, NG36, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cervical-cancer (cited); CDC https://www.cdc.gov/cervical-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "cc-c3-hpv",
@@ -96,6 +98,15 @@
       "accessed": "2026-12-04",
       "locator": "Topic page read 2026-12-04 (cache 631): almost all cervical cancers are caused by a long-lasting infection with human papillomavirus (HPV).",
       "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-hpv-cervical",
+      "title": "Human papillomavirus (HPV) and cervical cancer (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/human-papillomavirus-(hpv)-and-cervical-cancer",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet text read 2026-12-04 (cache 469): the statement that cervical cancer is largely preventable through HPV vaccination and regular screening, and the 2024 figures on new cases and deaths.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Human papillomavirus (HPV) and cervical cancer (WHO fact sheet), accessed 2026-12-04.\""
     }
   ]
 }
