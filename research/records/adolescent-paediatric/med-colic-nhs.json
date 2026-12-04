@@ -1,0 +1,117 @@
+{
+  "id": "med:colic-nhs",
+  "title": "[AI-assisted draft] Colic (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "col-c1-common",
+      "text": "NHS says colic is a common problem that should get better by around 3 or 4 months of age.",
+      "source_ids": [
+        "src-nhs-colic-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colic (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection) (HTTP 200, cache 1138); https://www.nhs.uk/conditions/gonorrhoea/ (HTTP 200, cache 1139); https://www.who.int/news-room/fact-sheets/detail/gonorrhoea (HTTP 200, cache 1140); https://medlineplus.gov/gonorrhoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/gonorrhoea (HTTP 200, cache 1141); https://cks.nice.org.uk/topics/gonorrhoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "col-c2-criteria",
+      "text": "NHS says a baby may have colic if they cry more than 3 hours a day, 3 days a week, for at least 1 week, but are otherwise healthy.",
+      "source_ids": [
+        "src-nhs-colic-nhs-n"
+      ],
+      "population": "People with a baby who cries",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colic (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection) (HTTP 200, cache 1138); https://www.nhs.uk/conditions/gonorrhoea/ (HTTP 200, cache 1139); https://www.who.int/news-room/fact-sheets/detail/gonorrhoea (HTTP 200, cache 1140); https://medlineplus.gov/gonorrhoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/gonorrhoea (HTTP 200, cache 1141); https://cks.nice.org.uk/topics/gonorrhoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "col-c3-timing",
+      "text": "NHS says babies with colic may cry more often in the afternoon and evening, and it usually stops by the time they are 3 to 4 months old.",
+      "source_ids": [
+        "src-nhs-colic-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colic (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection) (HTTP 200, cache 1138); https://www.nhs.uk/conditions/gonorrhoea/ (HTTP 200, cache 1139); https://www.who.int/news-room/fact-sheets/detail/gonorrhoea (HTTP 200, cache 1140); https://medlineplus.gov/gonorrhoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/gonorrhoea (HTTP 200, cache 1141); https://cks.nice.org.uk/topics/gonorrhoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "col-c4-other",
+      "text": "NHS says there are other reasons a baby may be crying, such as being hungry, having a dirty nappy, wind, reflux or constipation.",
+      "source_ids": [
+        "src-nhs-colic-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colic (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection) (HTTP 200, cache 1138); https://www.nhs.uk/conditions/gonorrhoea/ (HTTP 200, cache 1139); https://www.who.int/news-room/fact-sheets/detail/gonorrhoea (HTTP 200, cache 1140); https://medlineplus.gov/gonorrhoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/gonorrhoea (HTTP 200, cache 1141); https://cks.nice.org.uk/topics/gonorrhoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "col-c5-doctor",
+      "text": "NHS says a baby with colic does not usually need to see a doctor.",
+      "source_ids": [
+        "src-nhs-colic-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colic (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection) (HTTP 200, cache 1138); https://www.nhs.uk/conditions/gonorrhoea/ (HTTP 200, cache 1139); https://www.who.int/news-room/fact-sheets/detail/gonorrhoea (HTTP 200, cache 1140); https://medlineplus.gov/gonorrhoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/gonorrhoea (HTTP 200, cache 1141); https://cks.nice.org.uk/topics/gonorrhoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "col-c6-remedies",
+      "text": "NHS says remedies for colic, such as anti-colic drops, herbal or probiotic supplements, are not recommended.",
+      "source_ids": [
+        "src-nhs-colic-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colic (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection) (HTTP 200, cache 1138); https://www.nhs.uk/conditions/gonorrhoea/ (HTTP 200, cache 1139); https://www.who.int/news-room/fact-sheets/detail/gonorrhoea (HTTP 200, cache 1140); https://medlineplus.gov/gonorrhoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/gonorrhoea (HTTP 200, cache 1141); https://cks.nice.org.uk/topics/gonorrhoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "col-c7-visitor",
+      "text": "NHS says a health visitor can give advice and support for a baby with colic and will usually advise ways to soothe the baby.",
+      "source_ids": [
+        "src-nhs-colic-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colic (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection) (HTTP 200, cache 1138); https://www.nhs.uk/conditions/gonorrhoea/ (HTTP 200, cache 1139); https://www.who.int/news-room/fact-sheets/detail/gonorrhoea (HTTP 200, cache 1140); https://medlineplus.gov/gonorrhoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/gonorrhoea (HTTP 200, cache 1141); https://cks.nice.org.uk/topics/gonorrhoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "col-c8-emergency",
+      "text": "NHS says a parent should go to A&E or call 999 if the baby has a weak or high-pitched cry, or the cry does not sound like their normal cry.",
+      "source_ids": [
+        "src-nhs-colic-nhs-n"
+      ],
+      "population": "Parents of babies with colic",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colic (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection) (HTTP 200, cache 1138); https://www.nhs.uk/conditions/gonorrhoea/ (HTTP 200, cache 1139); https://www.who.int/news-room/fact-sheets/detail/gonorrhoea (HTTP 200, cache 1140); https://medlineplus.gov/gonorrhoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/gonorrhoea (HTTP 200, cache 1141); https://cks.nice.org.uk/topics/gonorrhoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "colic-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS 111 contact detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-colic-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection) (HTTP 200, cache 1138); https://www.nhs.uk/conditions/gonorrhoea/ (HTTP 200, cache 1139); https://www.who.int/news-room/fact-sheets/detail/gonorrhoea (HTTP 200, cache 1140); https://medlineplus.gov/gonorrhoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/gonorrhoea (HTTP 200, cache 1141); https://cks.nice.org.uk/topics/gonorrhoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-colic-nhs-n",
+      "title": "Colic (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/colic/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1551).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

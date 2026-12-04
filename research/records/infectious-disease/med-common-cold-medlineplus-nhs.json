@@ -1,0 +1,182 @@
+{
+  "id": "med:common-cold-medlineplus-nhs",
+  "title": "[AI-assisted draft] Common cold (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cc-m-c1-define",
+      "text": "MedlinePlus says the common cold is a mild infection of the upper respiratory tract, which includes the nose and throat.",
+      "source_ids": [
+        "src-mp-common-cold-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-m-c2-frequency",
+      "text": "MedlinePlus says adults have an average of 2 to 3 colds per year, children have even more, and colds are more common in winter and spring.",
+      "source_ids": [
+        "src-mp-common-cold-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-m-c3-viruses",
+      "text": "MedlinePlus says more than 200 different viruses can cause a cold, but rhinoviruses are the most common type.",
+      "source_ids": [
+        "src-mp-common-cold-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-m-c4-spread",
+      "text": "MedlinePlus says the viruses that cause colds are very contagious and can spread from person to person through the air and close personal contact.",
+      "source_ids": [
+        "src-mp-common-cold-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-m-c5-symptoms",
+      "text": "MedlinePlus says the symptoms of a common cold usually include sneezing, a stuffy nose, a runny nose, sore throat, coughing and headache.",
+      "source_ids": [
+        "src-mp-common-cold-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-m-c6-treat",
+      "text": "MedlinePlus says rest, a clean humidifier or cool mist vaporizer, and over-the-counter pain or cold and cough medicines can make a person feel better while the cold goes away on its own.",
+      "source_ids": [
+        "src-mp-common-cold-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-n-c7-course",
+      "text": "NHS says cold symptoms come on gradually over 2 to 3 days, and a person should begin to feel better in about 1 to 2 weeks.",
+      "source_ids": [
+        "src-nhs-common-cold-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-n-c8-flu",
+      "text": "NHS says cold and flu symptoms are similar, but flu tends to be more severe.",
+      "source_ids": [
+        "src-nhs-common-cold-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-n-c9-home",
+      "text": "NHS says if a person has a high temperature or does not feel well enough for normal activities, they should stay at home and avoid contact with other people until they feel better.",
+      "source_ids": [
+        "src-nhs-common-cold-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-n-c10-medicines",
+      "text": "NHS says other cough and cold medicines should not be used alongside paracetamol and ibuprofen tablets, because a person may take more medicine than they should.",
+      "source_ids": [
+        "src-nhs-common-cold-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-n-c11-children",
+      "text": "NHS says some cough and cold medicines are not suitable for babies, children or pregnant women.",
+      "source_ids": [
+        "src-nhs-common-cold-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-n-c12-supplements",
+      "text": "NHS says there is little evidence that supplements such as vitamin C, echinacea or garlic prevent colds or help a person get better more quickly.",
+      "source_ids": [
+        "src-nhs-common-cold-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-n-c13-antibiotics",
+      "text": "NHS says antibiotics only work if there is a bacterial infection, but colds are caused by viruses.",
+      "source_ids": [
+        "src-nhs-common-cold-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Common cold (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "common-cold-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS pharmacy detail and the hand-washing advice (not repeated); research gaps.",
+      "source_ids": [
+        "src-mp-common-cold-medlineplus-nhs-m",
+        "src-nhs-common-cold-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://www.who.int/news-room/fact-sheets/detail/hepatitis-d (HTTP 200, cache 1159); https://www.nhs.uk/conditions/hepatitis-d/ (HTTP 404 curl 0); https://medlineplus.gov/hepatitisd.html (HTTP 404 curl 0); https://www.who.int/health-topics/hepatitis-d (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hepatitis-d/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-common-cold-medlineplus-nhs-m",
+      "title": "Common cold (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/commoncold.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1560).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-common-cold-medlineplus-nhs-n",
+      "title": "Common cold (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/common-cold/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1561).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

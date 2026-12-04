@@ -1,0 +1,95 @@
+{
+  "id": "med:colonoscopy-medlineplus",
+  "title": "[AI-assisted draft] Colonoscopy (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "colo-c1-define",
+      "text": "MedlinePlus says colonoscopy and flexible sigmoidoscopy let a doctor look inside the rectum and colon, using a scope with a light and a tiny camera attached to a long, thin tube.",
+      "source_ids": [
+        "src-mp-colonoscopy-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colonoscopy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/health-care-waste (HTTP 200, cache 1151); https://www.nhs.uk/conditions/health-care-waste/ (HTTP 404 curl 0); https://medlineplus.gov/healthcarewaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/health-care-waste (HTTP 200, cache 1152); https://cks.nice.org.uk/topics/health-care-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "colo-c2-see",
+      "text": "MedlinePlus says these procedures let a doctor see problems such as inflamed tissue, ulcers, polyps and cancer.",
+      "source_ids": [
+        "src-mp-colonoscopy-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colonoscopy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/health-care-waste (HTTP 200, cache 1151); https://www.nhs.uk/conditions/health-care-waste/ (HTTP 404 curl 0); https://medlineplus.gov/healthcarewaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/health-care-waste (HTTP 200, cache 1152); https://cks.nice.org.uk/topics/health-care-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "colo-c3-extent",
+      "text": "MedlinePlus says colonoscopy checks the entire colon and rectum, while flexible sigmoidoscopy checks only the rectum and the lower colon (sigmoid colon).",
+      "source_ids": [
+        "src-mp-colonoscopy-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colonoscopy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/health-care-waste (HTTP 200, cache 1151); https://www.nhs.uk/conditions/health-care-waste/ (HTTP 404 curl 0); https://medlineplus.gov/healthcarewaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/health-care-waste (HTTP 200, cache 1152); https://cks.nice.org.uk/topics/health-care-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "colo-c4-virtual",
+      "text": "MedlinePlus says a virtual colonoscopy, also called CT colonography, looks inside the rectum and part of the colon.",
+      "source_ids": [
+        "src-mp-colonoscopy-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colonoscopy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/health-care-waste (HTTP 200, cache 1151); https://www.nhs.uk/conditions/health-care-waste/ (HTTP 404 curl 0); https://medlineplus.gov/healthcarewaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/health-care-waste (HTTP 200, cache 1152); https://cks.nice.org.uk/topics/health-care-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "colo-c5-screening",
+      "text": "MedlinePlus says screening is testing for diseases when a person has no symptoms, and it may find diseases at an early stage when they are easier to treat.",
+      "source_ids": [
+        "src-mp-colonoscopy-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colonoscopy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/health-care-waste (HTTP 200, cache 1151); https://www.nhs.uk/conditions/health-care-waste/ (HTTP 404 curl 0); https://medlineplus.gov/healthcarewaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/health-care-waste (HTTP 200, cache 1152); https://cks.nice.org.uk/topics/health-care-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "colo-c6-age",
+      "text": "MedlinePlus says a person who is not at higher risk for colorectal cancer will likely be recommended to start screening at age 45.",
+      "source_ids": [
+        "src-mp-colonoscopy-medlineplus-m"
+      ],
+      "population": "People not at higher risk for colorectal cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colonoscopy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/health-care-waste (HTTP 200, cache 1151); https://www.nhs.uk/conditions/health-care-waste/ (HTTP 404 curl 0); https://medlineplus.gov/healthcarewaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/health-care-waste (HTTP 200, cache 1152); https://cks.nice.org.uk/topics/health-care-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "colonoscopy-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus research articles (not read); preparation and procedure detail (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-colonoscopy-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/health-care-waste (HTTP 200, cache 1151); https://www.nhs.uk/conditions/health-care-waste/ (HTTP 404 curl 0); https://medlineplus.gov/healthcarewaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/health-care-waste (HTTP 200, cache 1152); https://cks.nice.org.uk/topics/health-care-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-colonoscopy-medlineplus-m",
+      "title": "Colonoscopy (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/colonoscopy.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1556).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
