@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "4537226",
+ "generated_from_commit": "50c951c",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -6676,8 +6676,10 @@
    "slug": "pericarditis",
    "name": "Pericarditis",
    "url": "https://www.nhs.uk/conditions/pericarditis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pericarditis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6688,8 +6690,10 @@
    "slug": "periods",
    "name": "Periods",
    "url": "https://www.nhs.uk/conditions/periods/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:periods-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6700,8 +6704,10 @@
    "slug": "peripheral-arterial-disease-pad",
    "name": "Peripheral arterial disease (PAD)",
    "url": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:peripheral-arterial-disease-pad-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6712,8 +6718,10 @@
    "slug": "peripheral-neuropathy",
    "name": "Peripheral neuropathy",
    "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:peripheral-neuropathy-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6724,8 +6732,10 @@
    "slug": "peritonitis",
    "name": "Peritonitis",
    "url": "https://www.nhs.uk/conditions/peritonitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:peritonitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6736,8 +6746,10 @@
    "slug": "peyronies-disease",
    "name": "Peyronie's disease",
    "url": "https://www.nhs.uk/conditions/peyronies-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:peyronies-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6748,8 +6760,10 @@
    "slug": "phaeochromocytoma",
    "name": "Phaeochromocytoma",
    "url": "https://www.nhs.uk/conditions/phaeochromocytoma/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:phaeochromocytoma-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6774,8 +6788,10 @@
    "slug": "phlebitis",
    "name": "Phlebitis (superficial thrombophlebitis)",
    "url": "https://www.nhs.uk/conditions/phlebitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:phlebitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6800,8 +6816,10 @@
    "slug": "pilonidal-sinus",
    "name": "Pilonidal sinus",
    "url": "https://www.nhs.uk/conditions/pilonidal-sinus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pilonidal-sinus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6812,8 +6830,10 @@
    "slug": "pityriasis-rosea",
    "name": "Pityriasis rosea",
    "url": "https://www.nhs.uk/conditions/pityriasis-rosea/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pityriasis-rosea-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6824,8 +6844,10 @@
    "slug": "pityriasis-versicolor",
    "name": "Pityriasis versicolor",
    "url": "https://www.nhs.uk/conditions/pityriasis-versicolor/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pityriasis-versicolor-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6836,8 +6858,10 @@
    "slug": "plantar-fasciitis",
    "name": "Plantar fasciitis",
    "url": "https://www.nhs.uk/conditions/plantar-fasciitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:plantar-fasciitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6848,8 +6872,10 @@
    "slug": "pleurisy",
    "name": "Pleurisy",
    "url": "https://www.nhs.uk/conditions/pleurisy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pleurisy-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6860,8 +6886,10 @@
    "slug": "pmdd-premenstrual-dysphoric-disorder",
    "name": "PMDD (premenstrual dysphoric disorder)",
    "url": "https://www.nhs.uk/conditions/pmdd-premenstrual-dysphoric-disorder/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pmdd-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7026,8 +7054,10 @@
    "slug": "pre-menstrual-syndrome",
    "name": "PMS (premenstrual syndrome)",
    "url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pms-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8024,12 +8054,12 @@
    "slug": "stomach-ulcer",
    "name": "Peptic ulcer, see Stomach ulcer",
    "url": "https://www.nhs.uk/conditions/stomach-ulcer/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:peptic-ulcer-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:stomach-ulcer-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "digestive system"
   },
@@ -22345,8 +22375,10 @@
    "slug": "periodpain",
    "name": "Period Pain",
    "url": "https://medlineplus.gov/periodpain.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:period-pain-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22357,8 +22389,10 @@
    "slug": "peripheralarterialdisease",
    "name": "Peripheral Arterial Disease",
    "url": "https://medlineplus.gov/peripheralarterialdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:peripheral-arterial-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22369,12 +22403,12 @@
    "slug": "peripheralnervedisorders",
    "name": "Peripheral Nerve Disorders",
    "url": "https://medlineplus.gov/peripheralnervedisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:optic-nerve-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:peripheral-nerve-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "nervous system"
   },
@@ -22421,8 +22455,10 @@
    "slug": "pesticides",
    "name": "Pesticides",
    "url": "https://medlineplus.gov/pesticides.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pesticides-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22445,8 +22481,10 @@
    "slug": "phenylketonuria",
    "name": "Phenylketonuria",
    "url": "https://medlineplus.gov/phenylketonuria.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:phenylketonuria-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22483,8 +22521,10 @@
    "slug": "piercingandtattoos",
    "name": "Piercing and Tattoos",
    "url": "https://medlineplus.gov/piercingandtattoos.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:piercing-and-tattoos-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22495,8 +22535,10 @@
    "slug": "pinkeye",
    "name": "Pink Eye",
    "url": "https://medlineplus.gov/pinkeye.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pink-eye-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22507,8 +22549,10 @@
    "slug": "pinworms",
    "name": "Pinworms",
    "url": "https://medlineplus.gov/pinworms.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pinworms-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22571,8 +22615,10 @@
    "slug": "plateletdisorders",
    "name": "Platelet Disorders",
    "url": "https://medlineplus.gov/plateletdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:platelet-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22583,8 +22629,10 @@
    "slug": "pleuraldisorders",
    "name": "Pleural Disorders",
    "url": "https://medlineplus.gov/pleuraldisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pleural-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22607,8 +22655,10 @@
    "slug": "pneumococcalinfections",
    "name": "Pneumococcal Infections",
    "url": "https://medlineplus.gov/pneumococcalinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pneumococcal-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22619,8 +22669,10 @@
    "slug": "pneumocystisinfections",
    "name": "Pneumocystis Infections",
    "url": "https://medlineplus.gov/pneumocystisinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pneumocystis-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22631,8 +22683,10 @@
    "slug": "pneumonia",
    "name": "Pneumonia",
    "url": "https://medlineplus.gov/pneumonia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pneumonia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22900,7 +22954,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:pms-nhs"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },

@@ -540,10 +540,23 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:pelvic-pain-medlineplus`
 - MedlinePlus — `med:pemphigus-medlineplus`
 - MedlinePlus — `med:peptic-ulcer-medlineplus`
+- MedlinePlus — `med:period-pain-medlineplus`
+- MedlinePlus — `med:peripheral-arterial-disease-medlineplus`
+- MedlinePlus — `med:peripheral-nerve-disorders-medlineplus`
 - MedlinePlus — `med:personality-disorders-medlineplus`
+- MedlinePlus — `med:pesticides-medlineplus`
+- MedlinePlus — `med:phenylketonuria-medlineplus`
 - MedlinePlus — `med:phobias-medlineplus`
+- MedlinePlus — `med:piercing-and-tattoos-medlineplus`
+- MedlinePlus — `med:pink-eye-medlineplus`
+- MedlinePlus — `med:pinworms-medlineplus`
 - MedlinePlus — `med:pituitary-tumours-medlineplus`
 - MedlinePlus — `med:plague-medlineplus`
+- MedlinePlus — `med:platelet-disorders-medlineplus`
+- MedlinePlus — `med:pleural-disorders-medlineplus`
+- MedlinePlus — `med:pneumococcal-infections-medlineplus`
+- MedlinePlus — `med:pneumocystis-infections-medlineplus`
+- MedlinePlus — `med:pneumonia-medlineplus`
 - MedlinePlus — `med:post-traumatic-stress-disorder-medlineplus`
 - MedlinePlus — `med:postpartum-depression-medlineplus`
 - MedlinePlus — `med:prostate-cancer-screening-medlineplus`
@@ -942,7 +955,22 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:pelvic-inflammatory-disease-nhs`
 - NHS — `med:pelvic-organ-prolapse-nhs`
 - NHS — `med:pemphigus-vulgaris-nhs`
+- NHS — `med:pericarditis-nhs`
+- NHS — `med:periods-nhs`
+- NHS — `med:peripheral-arterial-disease-pad-nhs`
+- NHS — `med:peripheral-neuropathy-nhs`
+- NHS — `med:peritonitis-nhs`
+- NHS — `med:peyronies-disease-nhs`
+- NHS — `med:phaeochromocytoma-nhs`
+- NHS — `med:phlebitis-nhs`
 - NHS — `med:piles-haemorrhoids-nhs`
+- NHS — `med:pilonidal-sinus-nhs`
+- NHS — `med:pityriasis-rosea-nhs`
+- NHS — `med:pityriasis-versicolor-nhs`
+- NHS — `med:plantar-fasciitis-nhs`
+- NHS — `med:pleurisy-nhs`
+- NHS — `med:pmdd-nhs`
+- NHS — `med:pms-nhs`
 - NHS — `med:polyendocrine-metabolic-ovarian-syndrome-nhs`
 - NHS — `med:prostatitis`
 - NHS — `med:restricted-growth-nhs`
@@ -954,6 +982,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:short-sightedness-nhs`
 - NHS — `med:sleep-apnoea-nhs`
 - NHS — `med:sleep-paralysis-nhs`
+- NHS — `med:stomach-ulcer-nhs`
 - NHS — `med:tailbone-coccyx-pain-nhs`
 - NHS — `med:temporal-arteritis-nhs`
 - NHS — `med:temporomandibular-disorder-nhs`
@@ -1035,10 +1064,13 @@ Terms in parentheses in record titles (as the record writes them).
 - ocular — `med:retinal-ocular-migraine-nhs`
 - outdoor — `med:ambient-air-pollution-who`
 - overactive thyroid — `med:hyperthyroidism`
+- PAD — `med:peripheral-arterial-disease-pad-nhs`
 - PCOS, called PMOS by NHS — `med:polycystic-ovary-syndrome`
 - phimosis — `med:tight-foreskin-phimosis-nhs`
 - PMOS — `med:polyendocrine-metabolic-ovarian-syndrome-nhs`
 - polio — `med:poliomyelitis`
+- premenstrual dysphoric disorder — `med:pmdd-nhs`
+- premenstrual syndrome — `med:pms-nhs`
 - prickly heat — `med:heat-rash-prickly-heat-nhs`
 - RSV — `med:rsv-nhs`
 - RSV — `med:rsv-who`

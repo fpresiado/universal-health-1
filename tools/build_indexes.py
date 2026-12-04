@@ -215,6 +215,11 @@ DUPLICATE_PAIRS = [
     ("med:pagets-disease-bone-medlineplus", "med:pagets-disease-bone-nhs", "X-312"),
     ("med:myasthenia-gravis-medlineplus", "med:myasthenia-gravis-nhs", "X-313"),
     ("med:pelvic-inflammatory-disease-medlineplus", "med:pelvic-inflammatory-disease-nhs", "X-314"),
+    ("med:peripheral-arterial-disease-medlineplus", "med:peripheral-arterial-disease-pad-nhs", "X-323"),
+    ("med:stomach-ulcer-nhs", "med:peptic-ulcer-medlineplus", "X-324"),
+    ("med:pneumonia", "med:pneumonia-medlineplus", "X-325"),
+    ("med:pink-eye-medlineplus", "med:conjunctivitis-nhs", "X-326"),
+    ("med:periods-nhs", "med:menstruation-medlineplus", "X-327"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -395,6 +400,16 @@ RELATED_PAIRS = [
     ("med:pancreatitis-medlineplus", "med:acute-pancreatitis-nhs", "X-320"),
     ("med:pancreatitis-medlineplus", "med:chronic-pancreatitis-nhs", "X-321"),
     ("med:polyendocrine-metabolic-ovarian-syndrome-nhs", "med:polycystic-ovary-syndrome", "X-322"),
+    ("med:period-pain-medlineplus", "med:menstruation-medlineplus", "X-328"),
+    ("med:period-pain-medlineplus", "med:heavy-menstrual-bleeding", "X-329"),
+    ("med:periods-nhs", "med:heavy-menstrual-bleeding", "X-330"),
+    ("med:pmdd-nhs", "med:pms-nhs", "X-331"),
+    ("med:piercing-and-tattoos-medlineplus", "med:infected-piercings-nhs", "X-332"),
+    ("med:pesticides-medlineplus", "med:pesticide-residues-who", "X-333"),
+    ("med:peripheral-neuropathy-nhs", "med:peripheral-nerve-disorders-medlineplus", "X-334"),
+    ("med:pleurisy-nhs", "med:pleural-disorders-medlineplus", "X-335"),
+    ("med:pneumococcal-infections-medlineplus", "med:pneumonia-medlineplus", "X-336"),
+    ("med:pneumocystis-infections-medlineplus", "med:pneumonia-medlineplus", "X-337"),
 ]
 
 

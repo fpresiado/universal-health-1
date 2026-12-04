@@ -29,7 +29,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
-## aspirin (22 claims)
+## aspirin (23 claims)
 - `med:acute-coronary-syndromes` / `acs-c4-aspirin`
 - `med:atrial-fibrillation` / `af-g2-no-aspirin-monotherapy`
 - `med:stroke-and-tia` / `sat-c4-tia-aspirin`
@@ -52,6 +52,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pre-g-not-covered-phase3`
 - `med:fever-medlineplus` / `fev-c7-aspirin`
 - `med:mastitis-nhs` / `mas-n-avoid`
+- `med:period-pain-medlineplus` / `pain-nsaid-avoid`
 
 ## azithromycin (3 claims)
 - `med:multidrug-resistant-gonorrhoea` / `mdrg-c2-amr`
@@ -77,6 +78,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 
 ## dapoxetine (1 claims)
 - `med:ejaculation-problems-nhs` / `ejac-c8-dapox`
+
+## duloxetine (1 claims)
+- `med:peripheral-neuropathy-nhs` / `pn-pain-meds`
 
 ## enalapril (1 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
@@ -107,7 +111,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (21 claims)
+## ibuprofen (23 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:laryngitis-nhs` / `lar-n-pharm`
@@ -115,6 +119,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:eye-injuries-nhs` / `ei-n-home`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
 - `med:peptic-ulcer-medlineplus` / `pu-nsaid`
+- `med:pericarditis-nhs` / `peri-tx`
 - `med:chickenpox-nhs` / `cp-n-ibu`
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
@@ -125,6 +130,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tailbone-coccyx-pain-nhs` / `tb-treat`
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
+- `med:peripheral-neuropathy-nhs` / `pn-neuropathic`
 - `med:pain-relievers-medlineplus` / `pr-nsaid`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-pain`
 - `med:fever-medlineplus` / `fev-c6-medicine`
@@ -263,9 +269,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (26 claims)
+## paracetamol (28 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
+- `med:pilonidal-sinus-nhs` / `pil-pain`
 - `med:broken-nose-nhs` / `bn-c3-painkiller`
 - `med:laryngitis-nhs` / `lar-n-pharm`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
@@ -285,6 +292,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:migraine` / `mig-g3-tension-acute-analgesia`
+- `med:peripheral-neuropathy-nhs` / `pn-neuropathic`
 - `med:kidney-stones` / `ks-g3-iv-paracetamol-alternative`
 - `med:miscarriage` / `mc-c7-recovery-recurrence-and-prevention`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-pain`
@@ -322,7 +330,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (15 claims)
+## vitamin d (16 claims)
 - `med:cholesterol-medlineplus` / `chol-m-c2-need`
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
@@ -338,6 +346,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rickets-osteomalacia-nhs` / `rk-uk`
 - `med:rickets-osteomalacia-nhs` / `rickets-osteomalacia-nhs-coverage`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`
+- `med:pms-nhs` / `pms-comp`
 
 ## warfarin (6 claims)
 - `med:nosebleed-nhs` / `nb-n-causes`

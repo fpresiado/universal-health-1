@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1343 committed records at HEAD 2bb1a90)
+## 4. Record review priority (generated 2026-12-04 from the 1372 committed records at HEAD e3cf8a5)
 
-Priority counts: HIGH 1027, MEDIUM 0, LOW 316 (1343 records). GAP2 batches 11 to 16 (22 records): HIGH 16, LOW 6, MEDIUM 0.
+Priority counts: HIGH 1048, MEDIUM 0, LOW 324 (1372 records). GAP2 batches 17 to 22 (29 records added in this pass): HIGH 21, LOW 8, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1006,13 +1006,33 @@ Priority counts: HIGH 1027, MEDIUM 0, LOW 316 (1343 records). GAP2 batches 11 to
 | med:pemphigus-medlineplus | dermatology | HIGH | yes: keywords: drug, medicine, tumor | dermatologist | none | - | GAP2 batch 16 |
 | med:pemphigus-vulgaris-nhs | dermatology | HIGH | yes: keywords: drug, medicine | dermatologist | none | - | GAP2 batch 16 |
 | med:peptic-ulcer-medlineplus | gastrointestinal | HIGH | yes: keywords: medicine | gastroenterologist | none | - | GAP2 batch 16 |
+| med:pericarditis-nhs | heart-and-circulation | HIGH | yes: keywords: 999 | GP or relevant specialist | none | - | GAP2 batch 17 |
+| med:period-pain-medlineplus | womens-health | HIGH | yes: keywords: child | gynaecologist or GP | none | - | GAP2 batch 17 |
+| med:periods-nhs | womens-health | HIGH | yes: keywords: cancer, pregnan; dose text | gynaecologist or GP | none | - | GAP2 batch 17 |
+| med:peripheral-arterial-disease-medlineplus | heart-and-circulation | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 17 |
+| med:peripheral-nerve-disorders-medlineplus | neurological | HIGH | yes: keywords: cancer | neurologist | none | - | GAP2 batch 18 |
+| med:peripheral-neuropathy-nhs | neurological | HIGH | yes: keywords: medicine | neurologist | none | - | GAP2 batch 18 |
+| med:peritonitis-nhs | gastrointestinal | HIGH | yes: keywords: 111, antibiotic | gastroenterologist | none | - | GAP2 batch 18 |
+| med:pesticides-medlineplus | environmental-health | HIGH | yes: keywords: child | GP or relevant specialist | none | - | GAP2 batch 19 |
+| med:phaeochromocytoma-nhs | endocrinology | HIGH | yes: keywords: cancer, tumour | GP or relevant specialist | none | - | GAP2 batch 19 |
+| med:phenylketonuria-medlineplus | metabolic | HIGH | yes: keywords: babies, child | GP or relevant specialist | none | - | GAP2 batch 19 |
+| med:phlebitis-nhs | heart-and-circulation | HIGH | yes: keywords: 111 | GP or relevant specialist | none | - | GAP2 batch 20 |
 | med:phobias-medlineplus | mental-health | HIGH | yes: keywords: child | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:physical-activity-who | preventive-screening | HIGH | yes: dose text | public health clinician | none | 1 | B-GAP 38-57 |
 | med:piles-haemorrhoids-nhs | gastrointestinal | HIGH | yes: keywords: emergency | gastroenterologist | none | - | B-GAP 128 |
+| med:pilonidal-sinus-nhs | dermatology | HIGH | yes: keywords: drug | dermatologist | none | - | GAP2 batch 20 |
+| med:pink-eye-medlineplus | ophthalmology | HIGH | yes: keywords: antibiotic | GP or relevant specialist | none | - | GAP2 batch 20 |
+| med:pinworms-medlineplus | infectious-disease | HIGH | yes: keywords: medicine | infectious diseases physician or GP | none | - | GAP2 batch 20 |
 | med:pituitary-tumours-medlineplus | oncology | HIGH | yes: folder; keywords: drug, tumour | oncologist | none | - | B-GAP 21-37 |
+| med:pityriasis-rosea-nhs | dermatology | HIGH | yes: keywords: pregnan | dermatologist | none | - | GAP2 batch 21 |
 | med:plague-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | B-GAP 38-57 |
 | med:plague-who | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | 1 | B-GAP 64 |
+| med:platelet-disorders-medlineplus | haematology | HIGH | yes: keywords: medicine | haematologist | none | - | GAP2 batch 21 |
+| med:pleurisy-nhs | lungs-and-breathing | HIGH | yes: keywords: 999, antibiotic | GP or relevant specialist | none | - | GAP2 batch 22 |
+| med:pms-nhs | womens-health | HIGH | yes: keywords: medicine, supplement | gynaecologist or GP | none | - | GAP2 batch 22 |
+| med:pneumocystis-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic, child | infectious diseases physician or GP | none | - | GAP2 batch 22 |
 | med:pneumonia | respiratory | HIGH | yes: keywords: 999, antibiotic, babies, child, contraindicat, medicine, pregnan | respiratory physician or GP | none | 1 | - |
+| med:pneumonia-medlineplus | lungs-and-breathing | HIGH | yes: keywords: child, infant, newborn | GP or relevant specialist | none | - | GAP2 batch 22 |
 | med:poison-ivy-oak-sumac | emergency-injury | HIGH | yes: folder; keywords: medicine, poison | emergency medicine physician | none | - | B-GAP 21-37 |
 | med:poliomyelitis | immunisation | HIGH | yes: folder; keywords: vaccin | public health or immunisation clinician (paediatric) | none | 1 | - |
 | med:polycystic-ovary-syndrome | womens-health | HIGH | yes: dose text | gynaecologist or GP | none | 1 | - |
@@ -1100,6 +1120,7 @@ Priority counts: HIGH 1027, MEDIUM 0, LOW 316 (1343 records). GAP2 batches 11 to
 | med:statins | cardiovascular | HIGH | yes: keywords: dose, medicine; dose text | cardiologist or GP | none | - | B-GAP 1-20 |
 | med:steroids | immunology-allergy | HIGH | yes: keywords: dose; dose text | immunologist or allergist | none | - | B-GAP 1-20 |
 | med:stomach-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
+| med:stomach-ulcer-nhs | gastrointestinal | HIGH | yes: keywords: antibiotic, medicine | gastroenterologist | none | - | GAP2 batch 17 |
 | med:stroke-and-tia | cardiovascular | HIGH | yes: keywords: 999, contraindicat, emergency; dose text | cardiologist or GP | none | 1 | - |
 | med:stroke-medlineplus | cardiovascular | HIGH | yes: keywords: 911; dose text | cardiologist or GP | none | - | B-GAP 38-57 |
 | med:strong-opioids-palliative | palliative-care | HIGH | yes: folder; keywords: dose; dose text | palliative care physician | none | - | - |
@@ -1444,8 +1465,16 @@ Priority counts: HIGH 1027, MEDIUM 0, LOW 316 (1343 records). GAP2 batches 11 to
 | med:patient-rights-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | GAP2 batch 15 |
 | med:pelvic-floor-disorders-medlineplus | womens-health | LOW | no | gynaecologist or GP | none | - | GAP2 batch 15 |
 | med:pelvic-pain-medlineplus | womens-health | LOW | no | gynaecologist or GP | none | - | GAP2 batch 16 |
+| med:peripheral-arterial-disease-pad-nhs | heart-and-circulation | LOW | no | GP or relevant specialist | none | - | GAP2 batch 18 |
 | med:personality-disorders-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:pesticide-residues-who | environmental-occupational | LOW | no | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
+| med:peyronies-disease-nhs | mens-health | LOW | no | urologist or GP | none | - | GAP2 batch 19 |
+| med:piercing-and-tattoos-medlineplus | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 20 |
+| med:pityriasis-versicolor-nhs | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 21 |
+| med:plantar-fasciitis-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 21 |
+| med:pleural-disorders-medlineplus | lungs-and-breathing | LOW | no | GP or relevant specialist | none | - | GAP2 batch 21 |
+| med:pmdd-nhs | womens-health | LOW | no | gynaecologist or GP | none | - | GAP2 batch 22 |
+| med:pneumococcal-infections-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | GAP2 batch 22 |
 | med:podoconiosis-who | environmental-occupational | LOW | no | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
 | med:post-traumatic-stress-disorder-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:pulmonary-embolism | respiratory | LOW | no | respiratory physician or GP | none | - | - |
