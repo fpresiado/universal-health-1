@@ -2,7 +2,7 @@
 
 ## Status of this checklist
 
-- Measured coverage: measured by tools/coverage_measure.py (research/COVERAGE_MEASURED.md; index pages fetched 2026-12-04; committed records at HEAD 2fa616f, 211 record files): NHS conditions A-Z 99 of 640 items cited by a record (111 of 640 with accepted aliases); WHO fact sheets 67 of 243 (71 of 243); MedlinePlus health topics 58 of 1005 (82 of 1005). ICD-11 not measured: four chapter names sourced, full chapter list not retrieved. Counting directories or files is not coverage (governance/COVERAGE.md: "Never calculate completeness from directory counts").
+- Measured coverage: measured by tools/coverage_measure.py (research/COVERAGE_MEASURED.md; index pages fetched 2026-12-04; committed records at HEAD 1011b6b, 452 record files): NHS conditions A-Z 138 of 640 items cited by a record (150 of 640 with accepted aliases); WHO fact sheets 105 of 244 (107 of 244); MedlinePlus health topics 240 of 1005 (254 of 1005). ICD-11 not measured: four chapter names sourced, full chapter list not retrieved. Counting directories or files is not coverage (governance/COVERAGE.md: "Never calculate completeness from directory counts").
 - Classification fetch attempted: WHO ICD-11, https://icd.who.int/browse/2024-01/mms/en. Result: `getaddrinfo ENOTFOUND icd.who.int`. The session's network does not resolve this host. Nothing was filled from memory as a fetched source. Fix: allow icd.who.int in the session network settings, then re-fetch and record the URL, date accessed and release version.
 - Categories below come from two places only: (a) the owner brief, Phase 2 list (SOURCE = brief); (b) ICD-11 chapter names written from the assistant's own knowledge (PROPOSED-UNSOURCED, to be replaced by the fetched list).
 - "Branch coverage" = content present on remote branches as of the heads in PHASE1_INVENTORY.md. "PARTIAL" means some files exist; "ABSENT" means no file found.
@@ -111,7 +111,7 @@ Effect on the checklist categories in section A:
 - Agent B records (committed, batches 1 to 4): 13 records (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3); 98 claims. research/records/mental-health (1 record, med-depression) is uncommitted at this run and is not counted.
 - Agent B sources: 24 unique URLs (research/sources/CITATION_VALIDATION.md section 5): 24 HTTP 200; page dates confirmed for 13 of 24.
 - Agent B contradictions: 3 recorded in UR-24 to UR-26 (one is a confirmed factual difference between two pages: atrial fibrillation age).
-- Measured coverage: measured by tools/coverage_measure.py (research/COVERAGE_MEASURED.md; index pages fetched 2026-12-04; committed records at HEAD 2fa616f, 211 record files): NHS conditions A-Z 99 of 640 items cited by a record (111 of 640 with accepted aliases); WHO fact sheets 67 of 243 (71 of 243); MedlinePlus health topics 58 of 1005 (82 of 1005). ICD-11 not measured: four chapter names sourced, full chapter list not retrieved. The counts above are counts, not coverage.
+- Measured coverage: measured by tools/coverage_measure.py (research/COVERAGE_MEASURED.md; index pages fetched 2026-12-04; committed records at HEAD 1011b6b, 452 record files): NHS conditions A-Z 138 of 640 items cited by a record (150 of 640 with accepted aliases); WHO fact sheets 105 of 244 (107 of 244); MedlinePlus health topics 240 of 1005 (254 of 1005). ICD-11 not measured: four chapter names sourced, full chapter list not retrieved. The counts above are counts, not coverage.
 
 ## F. Second pass, 2026-12-04 (agent A; supersedes the ICD-11 status in sections B and E)
 
