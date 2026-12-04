@@ -581,3 +581,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B146: rows 679 to 684 written from full pages (one combined, one alias); validator exit 0; claim checks 0 hits; screen 2 supported flags
 - B_GAP_B147: rows 685 to 690 written from full pages; validator exit 0; claim checks 0 hits; screen flags read (4 supported, 1 wording restored)
 - B_GAP_B148: rows 691 to 696 written from full pages (one combined); validator exit 0; claim checks 0 hits; screen 3 flags read, all supported
+- B_GAP_B149: rows 697 to 702 written from full-page reads; 6 records (2 combined); validator 0; claim hits 0; URL check 0 missing; 3 screen flags read, all false positives
