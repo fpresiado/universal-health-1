@@ -1,0 +1,106 @@
+{
+  "id": "med:bowens-disease-nhs",
+  "title": "[AI-assisted draft] Bowen's disease (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bow-c1-sign",
+      "text": "NHS says the main sign of Bowen's disease is a red, scaly patch on the skin.",
+      "source_ids": [
+        "src-nhs-bowens-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowen's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bow-c2-cells",
+      "text": "NHS says Bowen's disease affects the squamous cells in the outer layer of the skin, and it is sometimes referred to as squamous cell carcinoma in situ.",
+      "source_ids": [
+        "src-nhs-bowens-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowen's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bow-c3-course",
+      "text": "NHS says Bowen's disease tends to grow very slowly over months or years, and it is usually not serious.",
+      "source_ids": [
+        "src-nhs-bowens-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowen's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bow-c4-treat",
+      "text": "NHS says there are several very effective treatments for Bowen's disease.",
+      "source_ids": [
+        "src-nhs-bowens-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowen's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bow-c5-progress",
+      "text": "NHS says Bowen's disease can eventually develop into squamous cell skin cancer if it is left undiagnosed or neglected, and that cancer can spread deeper into the body.",
+      "source_ids": [
+        "src-nhs-bowens-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowen's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bow-c6-symptoms",
+      "text": "NHS says Bowen's disease usually appears as a patch on the skin that has clear edges and does not heal.",
+      "source_ids": [
+        "src-nhs-bowens-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowen's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bow-c7-prevent",
+      "text": "NHS says the most effective way to reduce the risk of Bowen's disease and other more serious types of skin cancer is to limit exposure to the sun.",
+      "source_ids": [
+        "src-nhs-bowens-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowen's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bowens-disease-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS sunscreen advice and risk figures (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-bowens-disease-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-bowens-disease-nhs-n",
+      "title": "Bowen's disease (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bowens-disease/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1454).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
