@@ -14,6 +14,6 @@ Agent B. 2026-12-04. Queue rows: research/batches/B_GAP_QUEUE.md (generated at c
 ## Notes
 
 - Batch 166 takes open B-GAP lines 25 to 30 in file order (B-GAP-1017 to B-GAP-1022).
-- B-GAP-1018 Orthodontia has no record: its body has five substantive statements, below the six-statement threshold, and the same rule was applied to B-GAP-1008 in batch 164.
+- B-GAP-1018 Orthodontia has no record: its body has five substantive statements, below the six-statement threshold, and the same rule was applied to B-GAP-1008 [queue line 203] in batch 164.
 - Drafts only, from fetched pages. No clinical review or approval is claimed for any record in this batch.
 
