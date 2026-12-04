@@ -504,3 +504,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B71: queue rows 99-106 written (8 records; checks: validator 0, claim hits 0, url missing 0); HEAD queue 9a44f1d numbering
 - B_GAP_B72: queue rows 107 and 109-114 written (7 records; row 108 open, NHS page intro-level only); checks: validator 0, claim hits 0, url missing 0; HEAD queue 9a44f1d numbering
 - B_GAP_B73: queue rows 115-122 written (8 records; checks: validator 0, claim hits 0, url missing 0); HEAD queue 9a44f1d numbering
+- B_GAP_B74: queue rows 123-130 written (8 records; checks: validator 0, claim hits 0, url missing 0); HEAD queue 9a44f1d numbering

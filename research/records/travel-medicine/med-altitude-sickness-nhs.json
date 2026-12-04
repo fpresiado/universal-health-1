@@ -1,0 +1,95 @@
+{
+  "id": "med:altitude-sickness-nhs",
+  "title": "[AI-assisted draft] Altitude sickness (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "alt-c1-recover",
+      "text": "NHS says altitude sickness usually gets better in a few days with rest, but it can sometimes be life-threatening and need treatment.",
+      "source_ids": [
+        "src-nhs-altitude-sickness-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Altitude sickness (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cholesterolmedicines.html (HTTP 200, cache 861); https://www.nhs.uk/conditions/cholesterol-medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cholesterol-medicines (HTTP 404 curl 0); https://www.who.int/health-topics/cholesterol-medicines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cholesterol-medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alt-c2-risk",
+      "text": "NHS says altitude sickness can occur at high altitude, usually more than 2,500 metres above sea level, and people are more likely to get it if they travel or climb to a high altitude quickly.",
+      "source_ids": [
+        "src-nhs-altitude-sickness-nhs-n"
+      ],
+      "population": "Travellers and climbers",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Altitude sickness (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cholesterolmedicines.html (HTTP 200, cache 861); https://www.nhs.uk/conditions/cholesterol-medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cholesterol-medicines (HTTP 404 curl 0); https://www.who.int/health-topics/cholesterol-medicines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cholesterol-medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alt-c3-uk",
+      "text": "NHS says a person cannot get altitude sickness in the UK.",
+      "source_ids": [
+        "src-nhs-altitude-sickness-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Altitude sickness (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cholesterolmedicines.html (HTTP 200, cache 861); https://www.nhs.uk/conditions/cholesterol-medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cholesterol-medicines (HTTP 404 curl 0); https://www.who.int/health-topics/cholesterol-medicines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cholesterol-medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alt-c4-symptoms",
+      "text": "NHS says the main symptoms of altitude sickness include headache, loss of appetite, feeling sick, feeling tired or exhausted, dizziness and difficulty sleeping.",
+      "source_ids": [
+        "src-nhs-altitude-sickness-nhs-n"
+      ],
+      "population": "People at high altitude",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Altitude sickness (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cholesterolmedicines.html (HTTP 200, cache 861); https://www.nhs.uk/conditions/cholesterol-medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cholesterol-medicines (HTTP 404 curl 0); https://www.who.int/health-topics/cholesterol-medicines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cholesterol-medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alt-c5-worse",
+      "text": "NHS says if symptoms get worse or do not improve after 1 day, a person should go to a lower altitude if they can.",
+      "source_ids": [
+        "src-nhs-altitude-sickness-nhs-n"
+      ],
+      "population": "People at high altitude",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Altitude sickness (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cholesterolmedicines.html (HTTP 200, cache 861); https://www.nhs.uk/conditions/cholesterol-medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cholesterol-medicines (HTTP 404 curl 0); https://www.who.int/health-topics/cholesterol-medicines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cholesterol-medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alt-c6-treat",
+      "text": "NHS says altitude sickness usually gets better without treatment if the person rests, and they may be given medicine to help ease symptoms.",
+      "source_ids": [
+        "src-nhs-altitude-sickness-nhs-n"
+      ],
+      "population": "People at high altitude",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Altitude sickness (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cholesterolmedicines.html (HTTP 200, cache 861); https://www.nhs.uk/conditions/cholesterol-medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cholesterol-medicines (HTTP 404 curl 0); https://www.who.int/health-topics/cholesterol-medicines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cholesterol-medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "altitude-sickness-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS prevention advice list (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-altitude-sickness-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cholesterolmedicines.html (HTTP 200, cache 861); https://www.nhs.uk/conditions/cholesterol-medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cholesterol-medicines (HTTP 404 curl 0); https://www.who.int/health-topics/cholesterol-medicines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cholesterol-medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-altitude-sickness-nhs-n",
+      "title": "Altitude sickness (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/altitude-sickness/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1340).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

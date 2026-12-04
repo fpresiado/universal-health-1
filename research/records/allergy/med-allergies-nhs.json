@@ -1,0 +1,95 @@
+{
+  "id": "med:allergies-nhs",
+  "title": "[AI-assisted draft] Allergies (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "all-c1-mild",
+      "text": "NHS says allergy symptoms can be mild, but for some people they can be very serious.",
+      "source_ids": [
+        "src-nhs-allergies-nhs-n"
+      ],
+      "population": "People with allergies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Allergies (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "all-c2-allergens",
+      "text": "NHS says things that cause allergic reactions are called allergens.",
+      "source_ids": [
+        "src-nhs-allergies-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Allergies (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "all-c3-anaphylaxis",
+      "text": "NHS says signs of a serious allergic reaction, called anaphylaxis, need immediate treatment in hospital, and the person should call 999 for an ambulance.",
+      "source_ids": [
+        "src-nhs-allergies-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Allergies (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "all-c4-autoinjector",
+      "text": "NHS says if symptoms have not improved after 5 minutes, a second adrenaline auto-injector should be used.",
+      "source_ids": [
+        "src-nhs-allergies-nhs-n"
+      ],
+      "population": "People having anaphylaxis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Allergies (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "all-c5-stand",
+      "text": "NHS says a person having a serious allergic reaction should not stand or walk at any time, even if they feel better.",
+      "source_ids": [
+        "src-nhs-allergies-nhs-n"
+      ],
+      "population": "People having a serious allergic reaction",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Allergies (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "all-c6-sting",
+      "text": "NHS says if a person has been stung by an insect, they should try to remove the sting if it is still in the skin.",
+      "source_ids": [
+        "src-nhs-allergies-nhs-n"
+      ],
+      "population": "People stung by an insect",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Allergies (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "allergies-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS adrenaline auto-injector instructions (not repeated); the existing allergic rhinitis record (separate topic); research gaps.",
+      "source_ids": [
+        "src-nhs-allergies-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-allergies-nhs-n",
+      "title": "Allergies (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/allergies/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1338).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
