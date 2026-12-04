@@ -1,0 +1,106 @@
+{
+  "id": "med:post-covid-19-condition-who",
+  "title": "[AI-assisted draft] Post COVID-19 condition (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pcc-c1-def",
+      "text": "WHO says post COVID-19 condition, also called long COVID, is a range of long-term effects that can follow COVID-19.",
+      "source_ids": [
+        "src-who-post-covid-19-condition-who-w"
+      ],
+      "population": "People who had COVID-19",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Post COVID-19 condition (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid) (HTTP 200, cache 1233); https://www.nhs.uk/conditions/post-covid-19-condition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition (HTTP 404 curl 0); https://medlineplus.gov/postcovid19condition.html (HTTP 404 curl 0); https://www.who.int/health-topics/post-covid-19-condition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/post-covid-19-condition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pcc-c2-rate",
+      "text": "WHO says approximately 6 in every 100 people who have COVID-19 develop post COVID-19 condition.",
+      "source_ids": [
+        "src-who-post-covid-19-condition-who-w"
+      ],
+      "population": "People who had COVID-19",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a global estimate. Not clinically reviewed. Single source (Post COVID-19 condition (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid) (HTTP 200, cache 1233); https://www.nhs.uk/conditions/post-covid-19-condition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition (HTTP 404 curl 0); https://medlineplus.gov/postcovid19condition.html (HTTP 404 curl 0); https://www.who.int/health-topics/post-covid-19-condition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/post-covid-19-condition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pcc-c3-symptoms",
+      "text": "WHO says fatigue, breathlessness, muscle or joint pain, and impaired sleep are common symptoms of post COVID-19 condition.",
+      "source_ids": [
+        "src-who-post-covid-19-condition-who-w"
+      ],
+      "population": "People with post COVID-19 condition",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Post COVID-19 condition (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid) (HTTP 200, cache 1233); https://www.nhs.uk/conditions/post-covid-19-condition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition (HTTP 404 curl 0); https://medlineplus.gov/postcovid19condition.html (HTTP 404 curl 0); https://www.who.int/health-topics/post-covid-19-condition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/post-covid-19-condition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pcc-c4-onset",
+      "text": "WHO says the symptoms of post COVID-19 condition usually start within 3 months of the initial COVID-19 infection.",
+      "source_ids": [
+        "src-who-post-covid-19-condition-who-w"
+      ],
+      "population": "People with post COVID-19 condition",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Post COVID-19 condition (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid) (HTTP 200, cache 1233); https://www.nhs.uk/conditions/post-covid-19-condition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition (HTTP 404 curl 0); https://medlineplus.gov/postcovid19condition.html (HTTP 404 curl 0); https://www.who.int/health-topics/post-covid-19-condition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/post-covid-19-condition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pcc-c5-function",
+      "text": "WHO says post COVID-19 condition can affect a person's ability to perform daily activities such as work or household chores.",
+      "source_ids": [
+        "src-who-post-covid-19-condition-who-w"
+      ],
+      "population": "People with post COVID-19 condition",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Post COVID-19 condition (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid) (HTTP 200, cache 1233); https://www.nhs.uk/conditions/post-covid-19-condition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition (HTTP 404 curl 0); https://medlineplus.gov/postcovid19condition.html (HTTP 404 curl 0); https://www.who.int/health-topics/post-covid-19-condition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/post-covid-19-condition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pcc-c6-care",
+      "text": "WHO says health-care providers can guide patients on self-management of symptoms and offer medication for symptom relief or referral.",
+      "source_ids": [
+        "src-who-post-covid-19-condition-who-w"
+      ],
+      "population": "People with post COVID-19 condition",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Post COVID-19 condition (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid) (HTTP 200, cache 1233); https://www.nhs.uk/conditions/post-covid-19-condition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition (HTTP 404 curl 0); https://medlineplus.gov/postcovid19condition.html (HTTP 404 curl 0); https://www.who.int/health-topics/post-covid-19-condition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/post-covid-19-condition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pcc-c7-evidence",
+      "text": "WHO says the data are limited, and estimates largely come from people who had COVID-19 early in the pandemic.",
+      "source_ids": [
+        "src-who-post-covid-19-condition-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Post COVID-19 condition (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid) (HTTP 200, cache 1233); https://www.nhs.uk/conditions/post-covid-19-condition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition (HTTP 404 curl 0); https://medlineplus.gov/postcovid19condition.html (HTTP 404 curl 0); https://www.who.int/health-topics/post-covid-19-condition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/post-covid-19-condition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "post-covid-19-condition-who-coverage",
+      "text": "Not written as claims in this record: the WHO clinical guideline work in detail; treatment options; the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-post-covid-19-condition-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid) (HTTP 200, cache 1233); https://www.nhs.uk/conditions/post-covid-19-condition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition (HTTP 404 curl 0); https://medlineplus.gov/postcovid19condition.html (HTTP 404 curl 0); https://www.who.int/health-topics/post-covid-19-condition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/post-covid-19-condition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-post-covid-19-condition-who-w",
+      "title": "Post COVID-19 condition (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid)",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1233).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Post COVID-19 condition (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

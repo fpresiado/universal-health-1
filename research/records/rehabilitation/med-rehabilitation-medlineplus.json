@@ -1,0 +1,95 @@
+{
+  "id": "med:rehabilitation-medlineplus",
+  "title": "[AI-assisted draft] Rehabilitation (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "rh-c1-def",
+      "text": "MedlinePlus says rehabilitation is care that can help a person get back, keep, or improve abilities needed for daily life.",
+      "source_ids": [
+        "src-mp-rehabilitation-medlineplus-m"
+      ],
+      "population": "People who need rehabilitation",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Rehabilitation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/rehabilitation.html (HTTP 200, cache 1244); https://www.nhs.uk/conditions/rehabilitation/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/rehabilitation (HTTP 200, cache 1245); https://www.who.int/health-topics/rehabilitation (HTTP 200, cache 1246); https://cks.nice.org.uk/topics/rehabilitation/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rh-c2-abilities",
+      "text": "MedlinePlus says these abilities may be physical, mental, or cognitive.",
+      "source_ids": [
+        "src-mp-rehabilitation-medlineplus-m"
+      ],
+      "population": "People who need rehabilitation",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Rehabilitation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/rehabilitation.html (HTTP 200, cache 1244); https://www.nhs.uk/conditions/rehabilitation/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/rehabilitation (HTTP 200, cache 1245); https://www.who.int/health-topics/rehabilitation (HTTP 200, cache 1246); https://cks.nice.org.uk/topics/rehabilitation/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rh-c3-cause",
+      "text": "MedlinePlus says a person may have lost abilities because of a disease or injury, or as a side effect of a medical treatment.",
+      "source_ids": [
+        "src-mp-rehabilitation-medlineplus-m"
+      ],
+      "population": "People who need rehabilitation",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Rehabilitation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/rehabilitation.html (HTTP 200, cache 1244); https://www.nhs.uk/conditions/rehabilitation/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/rehabilitation (HTTP 200, cache 1245); https://www.who.int/health-topics/rehabilitation (HTTP 200, cache 1246); https://cks.nice.org.uk/topics/rehabilitation/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rh-c4-goal",
+      "text": "MedlinePlus says the overall goal of rehabilitation is to help a person get their abilities back and regain independence.",
+      "source_ids": [
+        "src-mp-rehabilitation-medlineplus-m"
+      ],
+      "population": "People who need rehabilitation",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Rehabilitation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/rehabilitation.html (HTTP 200, cache 1244); https://www.nhs.uk/conditions/rehabilitation/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/rehabilitation (HTTP 200, cache 1245); https://www.who.int/health-topics/rehabilitation (HTTP 200, cache 1246); https://cks.nice.org.uk/topics/rehabilitation/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rh-c5-team",
+      "text": "MedlinePlus says rehabilitation often involves a team of different health care providers, who work out the person's needs, goals and treatment plan.",
+      "source_ids": [
+        "src-mp-rehabilitation-medlineplus-m"
+      ],
+      "population": "People who need rehabilitation",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Rehabilitation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/rehabilitation.html (HTTP 200, cache 1244); https://www.nhs.uk/conditions/rehabilitation/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/rehabilitation (HTTP 200, cache 1245); https://www.who.int/health-topics/rehabilitation (HTTP 200, cache 1246); https://cks.nice.org.uk/topics/rehabilitation/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rh-c6-goals",
+      "text": "MedlinePlus says the specific goals of rehabilitation depend on what caused the problem, whether it is ongoing or temporary, which abilities were lost, and how severe the problem is.",
+      "source_ids": [
+        "src-mp-rehabilitation-medlineplus-m"
+      ],
+      "population": "People who need rehabilitation",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Rehabilitation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/rehabilitation.html (HTTP 200, cache 1244); https://www.nhs.uk/conditions/rehabilitation/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/rehabilitation (HTTP 200, cache 1245); https://www.who.int/health-topics/rehabilitation (HTTP 200, cache 1246); https://cks.nice.org.uk/topics/rehabilitation/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rehabilitation-medlineplus-coverage",
+      "text": "Not written as claims in this record: the WHO fact sheet and health-topic page (read, not used, because the MedlinePlus page is the listed index); therapy types in detail; research gaps.",
+      "source_ids": [
+        "src-mp-rehabilitation-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/rehabilitation.html (HTTP 200, cache 1244); https://www.nhs.uk/conditions/rehabilitation/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/rehabilitation (HTTP 200, cache 1245); https://www.who.int/health-topics/rehabilitation (HTTP 200, cache 1246); https://cks.nice.org.uk/topics/rehabilitation/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-rehabilitation-medlineplus-m",
+      "title": "Rehabilitation (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/rehabilitation.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1244).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

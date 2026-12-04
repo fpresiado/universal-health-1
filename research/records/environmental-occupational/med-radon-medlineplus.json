@@ -1,0 +1,95 @@
+{
+  "id": "med:radon-medlineplus",
+  "title": "[AI-assisted draft] Radon (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "rn-c1-def",
+      "text": "MedlinePlus says radon is a naturally occurring radioactive gas that comes from the normal decay of uranium and thorium.",
+      "source_ids": [
+        "src-mp-radon-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Radon (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/radon.html (HTTP 200, cache 1239); https://www.nhs.uk/conditions/radon/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radon (HTTP 200, cache 1240); https://www.who.int/health-topics/radon (HTTP 200, cache 1241); https://cks.nice.org.uk/topics/radon/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rn-c2-lung",
+      "text": "MedlinePlus says breathing in high levels of radon's radioactive particles over time can cause lung cancer.",
+      "source_ids": [
+        "src-mp-radon-medlineplus-m"
+      ],
+      "population": "People exposed to radon",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Radon (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/radon.html (HTTP 200, cache 1239); https://www.nhs.uk/conditions/radon/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radon (HTTP 200, cache 1240); https://www.who.int/health-topics/radon (HTTP 200, cache 1241); https://cks.nice.org.uk/topics/radon/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rn-c3-outdoors",
+      "text": "MedlinePlus says there are low levels of radon in the air outdoors.",
+      "source_ids": [
+        "src-mp-radon-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Radon (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/radon.html (HTTP 200, cache 1239); https://www.nhs.uk/conditions/radon/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radon (HTTP 200, cache 1240); https://www.who.int/health-topics/radon (HTTP 200, cache 1241); https://cks.nice.org.uk/topics/radon/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rn-c4-entry",
+      "text": "MedlinePlus says radon can enter homes and buildings through cracks in the floors, walls or foundations, and sometimes through well water.",
+      "source_ids": [
+        "src-mp-radon-medlineplus-m"
+      ],
+      "population": "People in homes and buildings",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Radon (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/radon.html (HTTP 200, cache 1239); https://www.nhs.uk/conditions/radon/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radon (HTTP 200, cache 1240); https://www.who.int/health-topics/radon (HTTP 200, cache 1241); https://cks.nice.org.uk/topics/radon/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rn-c5-levels",
+      "text": "MedlinePlus says basements and first floors usually have the highest radon levels because they are closer to the ground.",
+      "source_ids": [
+        "src-mp-radon-medlineplus-m"
+      ],
+      "population": "People in homes and buildings",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Radon (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/radon.html (HTTP 200, cache 1239); https://www.nhs.uk/conditions/radon/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radon (HTTP 200, cache 1240); https://www.who.int/health-topics/radon (HTTP 200, cache 1241); https://cks.nice.org.uk/topics/radon/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rn-c6-buildings",
+      "text": "MedlinePlus says radon levels can be higher in homes and buildings that are well insulated or tightly sealed, and certain building materials can give off radon.",
+      "source_ids": [
+        "src-mp-radon-medlineplus-m"
+      ],
+      "population": "People in homes and buildings",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Radon (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/radon.html (HTTP 200, cache 1239); https://www.nhs.uk/conditions/radon/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radon (HTTP 200, cache 1240); https://www.who.int/health-topics/radon (HTTP 200, cache 1241); https://cks.nice.org.uk/topics/radon/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "radon-medlineplus-coverage",
+      "text": "Not written as claims in this record: testing and mitigation methods; the WHO health-topic and fact-sheet pages (read, not used); research gaps.",
+      "source_ids": [
+        "src-mp-radon-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/radon.html (HTTP 200, cache 1239); https://www.nhs.uk/conditions/radon/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radon (HTTP 200, cache 1240); https://www.who.int/health-topics/radon (HTTP 200, cache 1241); https://cks.nice.org.uk/topics/radon/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-radon-medlineplus-m",
+      "title": "Radon (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/radon.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1239).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
