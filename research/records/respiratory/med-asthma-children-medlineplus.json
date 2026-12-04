@@ -1,0 +1,106 @@
+{
+  "id": "med:asthma-children-medlineplus",
+  "title": "[AI-assisted draft] Asthma in children (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ac-c1-onset",
+      "text": "MedlinePlus says asthma often starts during childhood, usually before age 5.",
+      "source_ids": [
+        "src-mp-asthma-children-medlineplus-m"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Asthma in Children (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/asthmainchildren.html (HTTP 200, cache 770); https://www.nhs.uk/conditions/asthma-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/asthma-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/asthma-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/asthma-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ac-c2-common",
+      "text": "MedlinePlus says asthma is the most common chronic disease of childhood.",
+      "source_ids": [
+        "src-mp-asthma-children-medlineplus-m"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Asthma in Children (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/asthmainchildren.html (HTTP 200, cache 770); https://www.nhs.uk/conditions/asthma-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/asthma-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/asthma-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/asthma-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ac-c3-school",
+      "text": "MedlinePlus says asthma can cause children to miss school and end up in the hospital.",
+      "source_ids": [
+        "src-mp-asthma-children-medlineplus-m"
+      ],
+      "population": "Children with asthma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Asthma in Children (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/asthmainchildren.html (HTTP 200, cache 770); https://www.nhs.uk/conditions/asthma-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/asthma-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/asthma-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/asthma-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ac-c4-airways",
+      "text": "MedlinePlus says when a person has asthma, the airways can become inflamed and narrowed, which can cause wheezing, coughing and tightness in the chest.",
+      "source_ids": [
+        "src-mp-asthma-children-medlineplus-m"
+      ],
+      "population": "Children with asthma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Asthma in Children (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/asthmainchildren.html (HTTP 200, cache 770); https://www.nhs.uk/conditions/asthma-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/asthma-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/asthma-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/asthma-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ac-c5-family",
+      "text": "MedlinePlus says children are more likely to have asthma if one of their parents has it, especially if it is the mother.",
+      "source_ids": [
+        "src-mp-asthma-children-medlineplus-m"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Asthma in Children (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/asthmainchildren.html (HTTP 200, cache 770); https://www.nhs.uk/conditions/asthma-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/asthma-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/asthma-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/asthma-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ac-c6-severe",
+      "text": "MedlinePlus says warning signs of a severe asthma attack include severe coughing, serious breathing problems, and turning very pale or blue in the face, and that if a child has these symptoms, medical help should be sought right away.",
+      "source_ids": [
+        "src-mp-asthma-children-medlineplus-m"
+      ],
+      "population": "Children with asthma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Asthma in Children (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/asthmainchildren.html (HTTP 200, cache 770); https://www.nhs.uk/conditions/asthma-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/asthma-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/asthma-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/asthma-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ac-c7-diagnosis",
+      "text": "MedlinePlus says it can be hard to diagnose asthma in children, especially if they are young, because asthma has similar symptoms to other childhood conditions.",
+      "source_ids": [
+        "src-mp-asthma-children-medlineplus-m"
+      ],
+      "population": "Young children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Asthma in Children (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/asthmainchildren.html (HTTP 200, cache 770); https://www.nhs.uk/conditions/asthma-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/asthma-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/asthma-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/asthma-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asthma-children-medlineplus-coverage",
+      "text": "Not written as claims in this record: treatment and medicines in detail; trigger lists; research gaps.",
+      "source_ids": [
+        "src-mp-asthma-children-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/asthmainchildren.html (HTTP 200, cache 770); https://www.nhs.uk/conditions/asthma-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/asthma-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/asthma-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/asthma-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-asthma-children-medlineplus-m",
+      "title": "Asthma in Children (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/asthmainchildren.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 770).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
