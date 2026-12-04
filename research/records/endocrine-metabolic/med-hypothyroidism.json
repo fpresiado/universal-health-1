@@ -1,0 +1,60 @@
+{
+  "id": "med:hypothyroidism",
+  "title": "[AI-assisted draft] Underactive thyroid (hypothyroidism): definition, symptoms and NICE NG145 scope (NHS, NICE NG145)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hyp-c1-definition",
+      "text": "The NHS hypothyroidism page describes an underactive thyroid as a common condition in which the thyroid gland in the neck does not make enough hormones.",
+      "source_ids": [
+        "src-nhs-hypothyroidism"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hypothyroidism' returned NG145, CG99, NG257; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hyp-c2-symptoms",
+      "text": "The NHS hypothyroidism page says it can cause symptoms such as tiredness and weight gain, and that it can be managed with treatment.",
+      "source_ids": [
+        "src-nhs-hypothyroidism"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; treatment is not described in detail. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hypothyroidism' returned NG145, CG99, NG257; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hyp-c3-scope",
+      "text": "NICE NG145 covers the assessment and management of thyroid disease.",
+      "source_ids": [
+        "src-nice-ng145"
+      ],
+      "population": "People with thyroid disease",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Scope read from the title only; the recommendations were not read and are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hypothyroidism' returned NG145, CG99, NG257; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-hypothyroidism",
+      "title": "Underactive thyroid (hypothyroidism)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: a common condition where the thyroid gland does not make enough hormones; symptoms such as tiredness and weight gain; can be managed with treatment.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng145",
+      "title": "Thyroid disease: assessment and management (NICE NG145)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Chapter title read on 2026-12-04; recommendations not read.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

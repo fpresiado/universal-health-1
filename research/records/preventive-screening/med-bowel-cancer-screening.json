@@ -1,0 +1,40 @@
+{
+  "id": "med:bowel-cancer-screening",
+  "title": "[AI-assisted draft] Bowel cancer screening: home test and age range (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bcs-c1-test",
+      "text": "The NHS bowel cancer screening page says it is a test done at home that checks for signs of bowel cancer.",
+      "source_ids": [
+        "src-nhs-bowel-cancer-screening"
+      ],
+      "population": "People invited for screening, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bowel cancer screening' returned NG12, QS156, QS54, QS177; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bcs-c2-age",
+      "text": "The NHS bowel cancer screening page says it is offered to people aged 50 to 74.",
+      "source_ids": [
+        "src-nhs-bowel-cancer-screening"
+      ],
+      "population": "People aged 50 to 74, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Stated on the page; the page does not restate eligibility beyond this age range. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bowel cancer screening' returned NG12, QS156, QS54, QS177; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-bowel-cancer-screening",
+      "title": "Bowel cancer screening",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bowel-cancer-screening/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: a test done at home that checks for signs of bowel cancer; offered to people aged 50 to 74.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

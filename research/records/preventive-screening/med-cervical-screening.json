@@ -1,0 +1,51 @@
+{
+  "id": "med:cervical-screening",
+  "title": "[AI-assisted draft] Cervical screening: purpose, invitation interval and who should be offered it (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cs-c1-purpose",
+      "text": "The NHS cervical screening page says cervical screening, previously called a smear test, checks the health of the cervix and helps prevent cervical cancer.",
+      "source_ids": [
+        "src-nhs-cervical-screening"
+      ],
+      "population": "People with a cervix, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical screening' returned NG137, QS156, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c2-invitation",
+      "text": "The NHS page says women aged 25 to 64 are invited for cervical screening every 5 years.",
+      "source_ids": [
+        "src-nhs-cervical-screening"
+      ],
+      "population": "Women aged 25 to 64, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Stated on the page for England; other arrangements are not described. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical screening' returned NG137, QS156, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c3-offer",
+      "text": "The NHS page says everyone with a cervix should be offered screening.",
+      "source_ids": [
+        "src-nhs-cervical-screening"
+      ],
+      "population": "People with a cervix, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical screening' returned NG137, QS156, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cervical-screening",
+      "title": "Cervical screening",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cervical-screening/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: cervical screening, previously called a smear test, checks the cervix and helps prevent cervical cancer; women aged 25 to 64 invited every 5 years; everyone with a cervix should be offered screening.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
