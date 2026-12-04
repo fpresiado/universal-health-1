@@ -160,3 +160,17 @@ c["source_ids"] = ["src-who-fgm", "src-nhs-fgm"]
 open(p, "w", encoding="utf-8").write(json.dumps(d, indent=2, ensure_ascii=False) + "\n")
 print("FGM record updated: fgm-c2-age now has", c["source_ids"])
 ```
+
+## Fifth topic: closed (lead instruction, 2026-12-04)
+
+The lead closed the fifth harmful-practices topic. Sources tried for the topics forced marriage, honour-based violence and human trafficking, with each result:
+
+- NHS conditions index https://www.nhs.uk/conditions/ (HTTP 200): no entry for any of the three topics.
+- NHS pages https://www.nhs.uk/conditions/domestic-abuse/ (HTTP 404) and https://www.nhs.uk/live-well/healthy-body/domestic-violence/ (HTTP 404): not found at these addresses.
+- NICE guidance index https://www.nice.org.uk/guidance (HTTP 200): not searched further for these topics. https://www.nice.org.uk/guidance/published?ngt=Public%20health (HTTP 403).
+- WHO fact-sheet index https://www.who.int/news-room/fact-sheets/ (HTTP 200, after HTTP 404 without the trailing slash): no entry for the three topics in the retrieved index.
+- WHO topic pages https://www.who.int/health-topics/violence-against-women and https://www.who.int/health-topics/child-maltreatment (both HTTP 200): not used for these topics.
+- MedlinePlus health-topic index https://medlineplus.gov/healthtopics.html (HTTP 200): no link for the three topics in the retrieved text. https://medlineplus.gov/abuse.html (HTTP 404).
+- MedlinePlus search: blocked (curl exit 56, CONNECT tunnel failed, response 403).
+
+Outcome: harmful-practices stays at 4 records (child abuse, female genital mutilation, intimate partner violence, elder abuse). The fifth topic is closed; no record is written for these three topics.
