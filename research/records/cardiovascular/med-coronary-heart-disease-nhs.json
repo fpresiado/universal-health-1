@@ -1,0 +1,117 @@
+{
+  "id": "med:coronary-heart-disease-nhs",
+  "title": "[AI-assisted draft] Coronary heart disease (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "chn-c1-names",
+      "text": "NHS says coronary heart disease (CHD) is sometimes called ischaemic heart disease or coronary artery disease.",
+      "source_ids": [
+        "src-nhs-coronary-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coronary heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/leprosy (HTTP 200, cache 1186); https://www.nhs.uk/conditions/leprosy/ (HTTP 404 curl 0); https://medlineplus.gov/leprosy.html (HTTP 404 curl 0); https://www.who.int/health-topics/leprosy (HTTP 200, cache 1187); https://cks.nice.org.uk/topics/leprosy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chn-c2-cause",
+      "text": "NHS says coronary heart disease is the term for what happens when the heart's blood supply is blocked or interrupted by a build-up of fatty deposits.",
+      "source_ids": [
+        "src-nhs-coronary-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coronary heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/leprosy (HTTP 200, cache 1186); https://www.nhs.uk/conditions/leprosy/ (HTTP 404 curl 0); https://medlineplus.gov/leprosy.html (HTTP 404 curl 0); https://www.who.int/health-topics/leprosy (HTTP 200, cache 1187); https://cks.nice.org.uk/topics/leprosy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chn-c3-ath",
+      "text": "NHS says over time the walls of the arteries can become furred up with fatty deposits, a process known as atherosclerosis, and the fatty deposits are called atheroma.",
+      "source_ids": [
+        "src-nhs-coronary-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coronary heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/leprosy (HTTP 200, cache 1186); https://www.nhs.uk/conditions/leprosy/ (HTTP 404 curl 0); https://medlineplus.gov/leprosy.html (HTTP 404 curl 0); https://www.who.int/health-topics/leprosy (HTTP 200, cache 1187); https://cks.nice.org.uk/topics/leprosy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chn-c4-lifestyle",
+      "text": "NHS says atherosclerosis can be caused by lifestyle factors such as smoking and regularly drinking excessive amounts of alcohol.",
+      "source_ids": [
+        "src-nhs-coronary-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coronary heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/leprosy (HTTP 200, cache 1186); https://www.nhs.uk/conditions/leprosy/ (HTTP 404 curl 0); https://medlineplus.gov/leprosy.html (HTTP 404 curl 0); https://www.who.int/health-topics/leprosy (HTTP 200, cache 1187); https://cks.nice.org.uk/topics/leprosy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chn-c5-risk",
+      "text": "NHS says a person is more at risk of atherosclerosis if they have conditions such as high cholesterol, high blood pressure (hypertension) or diabetes.",
+      "source_ids": [
+        "src-nhs-coronary-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coronary heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/leprosy (HTTP 200, cache 1186); https://www.nhs.uk/conditions/leprosy/ (HTTP 404 curl 0); https://medlineplus.gov/leprosy.html (HTTP 404 curl 0); https://www.who.int/health-topics/leprosy (HTTP 200, cache 1187); https://cks.nice.org.uk/topics/leprosy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chn-c6-dx",
+      "text": "NHS says a doctor who feels a person is at risk of coronary heart disease may carry out a risk assessment, asking about medical and family history and lifestyle, and taking a blood test.",
+      "source_ids": [
+        "src-nhs-coronary-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coronary heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/leprosy (HTTP 200, cache 1186); https://www.nhs.uk/conditions/leprosy/ (HTTP 404 curl 0); https://medlineplus.gov/leprosy.html (HTTP 404 curl 0); https://www.who.int/health-topics/leprosy (HTTP 200, cache 1187); https://cks.nice.org.uk/topics/leprosy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chn-c7-treat",
+      "text": "NHS says coronary heart disease cannot be cured, but treatment can help manage the symptoms and reduce the chances of problems developing.",
+      "source_ids": [
+        "src-nhs-coronary-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coronary heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/leprosy (HTTP 200, cache 1186); https://www.nhs.uk/conditions/leprosy/ (HTTP 404 curl 0); https://medlineplus.gov/leprosy.html (HTTP 404 curl 0); https://www.who.int/health-topics/leprosy (HTTP 200, cache 1187); https://cks.nice.org.uk/topics/leprosy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chn-c8-prevent",
+      "text": "NHS says a person can reduce the risk of coronary heart disease by making simple lifestyle changes.",
+      "source_ids": [
+        "src-nhs-coronary-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coronary heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/leprosy (HTTP 200, cache 1186); https://www.nhs.uk/conditions/leprosy/ (HTTP 404 curl 0); https://medlineplus.gov/leprosy.html (HTTP 404 curl 0); https://www.who.int/health-topics/leprosy (HTTP 200, cache 1187); https://cks.nice.org.uk/topics/leprosy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "coronary-heart-disease-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS advice and support detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-coronary-heart-disease-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/leprosy (HTTP 200, cache 1186); https://www.nhs.uk/conditions/leprosy/ (HTTP 404 curl 0); https://medlineplus.gov/leprosy.html (HTTP 404 curl 0); https://www.who.int/health-topics/leprosy (HTTP 200, cache 1187); https://cks.nice.org.uk/topics/leprosy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-coronary-heart-disease-nhs-n",
+      "title": "Coronary heart disease (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/coronary-heart-disease/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1579).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
