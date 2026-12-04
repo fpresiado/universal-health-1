@@ -19,5 +19,5 @@ Agent B. 2026-12-04. Queue rows: research/batches/B_GAP_QUEUE.md (generated at c
 - Row 673 is written as one combined record (same topic, two URLs); each claim is attributed to its own source.
 - Checked before writing: no existing record cites these queue URLs (URL guard, no hits).
 - Validator exit 0 (1,135 records inspected); claim checker: 8,038 claims checked, 0 with hits; url check missing 0.
-- Batch 142 was written from snippets of the fetched pages; it is subject to the claim re-check requested by the coordinator (pending).
+- Batch 142 was written from rowfetch.py output, which prints only the first 12 sentences of each page, so it did not meet the full-page standard. Each of the eight cache texts was re-read in full (NHS JSON-LD body text checked for the four NHS pages). Four claims were corrected in three records and no record was removed; see research/batches/B_RECHECK_B90_142.md.
 
