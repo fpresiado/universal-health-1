@@ -1,0 +1,84 @@
+{
+  "id": "med:hodgkin-lymphoma-medlineplus",
+  "title": "[AI-assisted draft] Hodgkin lymphoma (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hl-c1-def",
+      "text": "MedlinePlus says Hodgkin lymphoma, also called Hodgkin disease, is a type of cancer that develops in the lymph system.",
+      "source_ids": [
+        "src-mp-hodgkin-lymphoma-medlineplus-m"
+      ],
+      "population": "People with Hodgkin lymphoma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hodgkin Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hl-c2-age",
+      "text": "MedlinePlus says Hodgkin lymphoma is most common in early adulthood (ages 20 to 39) and in late adulthood (age 65 and older).",
+      "source_ids": [
+        "src-mp-hodgkin-lymphoma-medlineplus-m"
+      ],
+      "population": "People with Hodgkin lymphoma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; the page gives no proportion. Not clinically reviewed. Single source (Hodgkin Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hl-c3-sex",
+      "text": "MedlinePlus says the risk of adult Hodgkin lymphoma is slightly higher in males than in females.",
+      "source_ids": [
+        "src-mp-hodgkin-lymphoma-medlineplus-m"
+      ],
+      "population": "Adults at risk of Hodgkin lymphoma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hodgkin Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hl-c4-ebv",
+      "text": "MedlinePlus says an infection with Epstein-Barr virus (EBV) as a young child or teenager increases the risk of Hodgkin lymphoma.",
+      "source_ids": [
+        "src-mp-hodgkin-lymphoma-medlineplus-m"
+      ],
+      "population": "Children and teenagers with EBV infection",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hodgkin Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hl-c5-family",
+      "text": "MedlinePlus says having a parent or sibling with Hodgkin lymphoma increases the risk of developing it.",
+      "source_ids": [
+        "src-mp-hodgkin-lymphoma-medlineplus-m"
+      ],
+      "population": "People with a family history of Hodgkin lymphoma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hodgkin Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hodgkin-lymphoma-medlineplus-coverage",
+      "text": "Not written as claims in this record: treatment; survival figures; the difference from non-Hodgkin lymphoma; research gaps. The NHS index page for Hodgkin lymphoma returned navigation text only and is not used here.",
+      "source_ids": [
+        "src-mp-hodgkin-lymphoma-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-hodgkin-lymphoma-medlineplus-m",
+      "title": "Hodgkin Lymphoma (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/hodgkinlymphoma.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 949).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

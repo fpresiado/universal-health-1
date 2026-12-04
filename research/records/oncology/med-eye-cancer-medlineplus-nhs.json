@@ -1,0 +1,105 @@
+{
+  "id": "med:eye-cancer-medlineplus-nhs",
+  "title": "[AI-assisted draft] Eye cancer (MedlinePlus and NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "eye-c1-parts",
+      "text": "MedlinePlus says eye cancer can affect the outer parts of the eye, such as the eyelid, and that cancer that starts inside the eyeball is called intraocular cancer.",
+      "source_ids": [
+        "src-mp-eye-cancer-medlineplus-nhs-m"
+      ],
+      "population": "People with eye cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Eye Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/eyecancer.html (HTTP 200, cache 944); https://www.nhs.uk/conditions/eye-cancer/ (HTTP 200, cache 945); https://www.who.int/news-room/fact-sheets/detail/eye-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eye-c2-adults",
+      "text": "MedlinePlus says the most common intraocular cancers in adults are melanoma and lymphoma.",
+      "source_ids": [
+        "src-mp-eye-cancer-medlineplus-nhs-m"
+      ],
+      "population": "Adults with intraocular cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Eye Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/eyecancer.html (HTTP 200, cache 944); https://www.nhs.uk/conditions/eye-cancer/ (HTTP 200, cache 945); https://www.who.int/news-room/fact-sheets/detail/eye-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eye-c3-children",
+      "text": "MedlinePlus says the most common eye cancer in children is retinoblastoma, which starts in the cells of the retina.",
+      "source_ids": [
+        "src-mp-eye-cancer-medlineplus-nhs-m"
+      ],
+      "population": "Children with eye cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Eye Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/eyecancer.html (HTTP 200, cache 944); https://www.nhs.uk/conditions/eye-cancer/ (HTTP 200, cache 945); https://www.who.int/news-room/fact-sheets/detail/eye-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eye-c4-spread",
+      "text": "MedlinePlus says cancer can also spread to the eye from other parts of the body.",
+      "source_ids": [
+        "src-mp-eye-cancer-medlineplus-nhs-m"
+      ],
+      "population": "People with cancer elsewhere in the body",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Eye Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/eyecancer.html (HTTP 200, cache 944); https://www.nhs.uk/conditions/eye-cancer/ (HTTP 200, cache 945); https://www.who.int/news-room/fact-sheets/detail/eye-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eye-c5-melanoma",
+      "text": "NHS says eye melanoma occurs when the pigment-producing cells in the eye divide and multiply too rapidly, producing a lump known as a tumour.",
+      "source_ids": [
+        "src-nhs-eye-cancer-medlineplus-nhs-n"
+      ],
+      "population": "People with eye melanoma",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Eye cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/eyecancer.html (HTTP 200, cache 944); https://www.nhs.uk/conditions/eye-cancer/ (HTTP 200, cache 945); https://www.who.int/news-room/fact-sheets/detail/eye-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eye-c6-centres",
+      "text": "NHS says that if a GP or optician suspects melanoma of the eye, the person is referred to a specialist centre for eye cancer, and that there are four such centres in the UK.",
+      "source_ids": [
+        "src-nhs-eye-cancer-medlineplus-nhs-n"
+      ],
+      "population": "People with suspected eye melanoma",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Eye cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/eyecancer.html (HTTP 200, cache 944); https://www.nhs.uk/conditions/eye-cancer/ (HTTP 200, cache 945); https://www.who.int/news-room/fact-sheets/detail/eye-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eye-cancer-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: treatment; staging; survival figures; research gaps. Claims are split by source; the MedlinePlus statements and NHS statements are not combined.",
+      "source_ids": [
+        "src-mp-eye-cancer-medlineplus-nhs-m",
+        "src-nhs-eye-cancer-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/eyecancer.html (HTTP 200, cache 944); https://www.nhs.uk/conditions/eye-cancer/ (HTTP 200, cache 945); https://www.who.int/news-room/fact-sheets/detail/eye-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-eye-cancer-medlineplus-nhs-m",
+      "title": "Eye Cancer (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/eyecancer.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 944).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-eye-cancer-medlineplus-nhs-n",
+      "title": "Eye cancer (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/eye-cancer/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 945).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
