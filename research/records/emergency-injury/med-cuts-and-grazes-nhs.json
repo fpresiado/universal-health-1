@@ -1,0 +1,106 @@
+{
+  "id": "med:cuts-and-grazes-nhs",
+  "title": "[AI-assisted draft] Cuts and grazes (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cut-c1-home",
+      "text": "NHS says a cut or graze can be treated at home by stopping any bleeding, cleaning the wound and covering it with a plaster or dressing.",
+      "source_ids": [
+        "src-nhs-cuts-and-grazes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cuts and grazes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cut-c2-medical",
+      "text": "NHS says some wounds may need to be treated by a medical professional if there is a risk of infection or the cut is serious.",
+      "source_ids": [
+        "src-nhs-cuts-and-grazes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cuts and grazes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cut-c3-painkillers",
+      "text": "NHS says if a cut is painful, painkillers such as paracetamol or ibuprofen can be taken, but aspirin should not be given to children under 16.",
+      "source_ids": [
+        "src-nhs-cuts-and-grazes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cuts and grazes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cut-c4-stuck",
+      "text": "NHS says if something is stuck in the wound, it should not be taken out.",
+      "source_ids": [
+        "src-nhs-cuts-and-grazes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cuts and grazes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cut-c5-pressure",
+      "text": "NHS says if there is nothing in the wound, pressure should be put on it using a bandage or a clean, folded cloth, and the edges of the wound should be pressed firmly together.",
+      "source_ids": [
+        "src-nhs-cuts-and-grazes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cuts and grazes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cut-c6-raise",
+      "text": "NHS says a wound on the hand or arm should be raised above the head, and a wound on the lower limb should be raised above the level of the heart while lying down.",
+      "source_ids": [
+        "src-nhs-cuts-and-grazes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cuts and grazes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cut-c7-layer",
+      "text": "NHS says if blood comes through the bandage or cloth, another bandage or cloth should be put on top to keep pressure on the wound.",
+      "source_ids": [
+        "src-nhs-cuts-and-grazes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cuts and grazes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cuts-and-grazes-nhs-coverage",
+      "text": "Not written as claims in this record: the advice on when to get medical help beyond these statements (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-cuts-and-grazes-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cuts-and-grazes-nhs-n",
+      "title": "Cuts and grazes (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1598).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

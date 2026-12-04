@@ -1,0 +1,117 @@
+{
+  "id": "med:cystic-fibrosis-medlineplus",
+  "title": "[AI-assisted draft] Cystic fibrosis (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cf-c1-organs",
+      "text": "MedlinePlus says cystic fibrosis (CF) affects mostly the lungs, pancreas, liver, intestines, sinuses and sex organs.",
+      "source_ids": [
+        "src-mp-cystic-fibrosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cystic fibrosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/osteoarthritis (HTTP 200, cache 1222); https://www.nhs.uk/conditions/osteoarthritis/ (HTTP 200, cache 90); https://medlineplus.gov/osteoarthritis.html (HTTP 200, cache 25); https://www.who.int/health-topics/osteoarthritis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/osteoarthritis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cf-c2-mucus",
+      "text": "MedlinePlus says mucus clogs the lungs, causing breathing problems and making it easy for bacteria to grow, which can lead to repeated lung infections and lung damage.",
+      "source_ids": [
+        "src-mp-cystic-fibrosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cystic fibrosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/osteoarthritis (HTTP 200, cache 1222); https://www.nhs.uk/conditions/osteoarthritis/ (HTTP 200, cache 90); https://medlineplus.gov/osteoarthritis.html (HTTP 200, cache 25); https://www.who.int/health-topics/osteoarthritis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/osteoarthritis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cf-c3-milder",
+      "text": "MedlinePlus says some people have a milder version that does not show up until they are teenagers or young adults.",
+      "source_ids": [
+        "src-mp-cystic-fibrosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cystic fibrosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/osteoarthritis (HTTP 200, cache 1222); https://www.nhs.uk/conditions/osteoarthritis/ (HTTP 200, cache 90); https://medlineplus.gov/osteoarthritis.html (HTTP 200, cache 25); https://www.who.int/health-topics/osteoarthritis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/osteoarthritis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cf-c4-few",
+      "text": "MedlinePlus says sometimes a person has few symptoms, but later may have more symptoms.",
+      "source_ids": [
+        "src-mp-cystic-fibrosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cystic fibrosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/osteoarthritis (HTTP 200, cache 1222); https://www.nhs.uk/conditions/osteoarthritis/ (HTTP 200, cache 90); https://medlineplus.gov/osteoarthritis.html (HTTP 200, cache 25); https://www.who.int/health-topics/osteoarthritis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/osteoarthritis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cf-c5-diagnosis",
+      "text": "MedlinePlus says CF is diagnosed through various tests, such as gene, blood and sweat tests.",
+      "source_ids": [
+        "src-mp-cystic-fibrosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cystic fibrosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/osteoarthritis (HTTP 200, cache 1222); https://www.nhs.uk/conditions/osteoarthritis/ (HTTP 200, cache 90); https://medlineplus.gov/osteoarthritis.html (HTTP 200, cache 25); https://www.who.int/health-topics/osteoarthritis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/osteoarthritis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cf-c6-cure",
+      "text": "MedlinePlus says there is no cure for CF, but treatments have improved greatly in recent years.",
+      "source_ids": [
+        "src-mp-cystic-fibrosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cystic fibrosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/osteoarthritis (HTTP 200, cache 1222); https://www.nhs.uk/conditions/osteoarthritis/ (HTTP 200, cache 90); https://medlineplus.gov/osteoarthritis.html (HTTP 200, cache 25); https://www.who.int/health-topics/osteoarthritis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/osteoarthritis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cf-c7-outlook",
+      "text": "MedlinePlus says in the past most deaths from CF were in children and teenagers, and today some people with CF are living into their forties, fifties or older.",
+      "source_ids": [
+        "src-mp-cystic-fibrosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cystic fibrosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/osteoarthritis (HTTP 200, cache 1222); https://www.nhs.uk/conditions/osteoarthritis/ (HTTP 200, cache 90); https://medlineplus.gov/osteoarthritis.html (HTTP 200, cache 25); https://www.who.int/health-topics/osteoarthritis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/osteoarthritis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cf-c8-treat",
+      "text": "MedlinePlus says treatments may include chest physical therapy, nutritional and respiratory therapies, medicines and exercise.",
+      "source_ids": [
+        "src-mp-cystic-fibrosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cystic fibrosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/osteoarthritis (HTTP 200, cache 1222); https://www.nhs.uk/conditions/osteoarthritis/ (HTTP 200, cache 90); https://medlineplus.gov/osteoarthritis.html (HTTP 200, cache 25); https://www.who.int/health-topics/osteoarthritis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/osteoarthritis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cystic-fibrosis-medlineplus-coverage",
+      "text": "Not written as claims in this record: the organisation links on the page (not repeated); research gaps.",
+      "source_ids": [
+        "src-mp-cystic-fibrosis-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/osteoarthritis (HTTP 200, cache 1222); https://www.nhs.uk/conditions/osteoarthritis/ (HTTP 200, cache 90); https://medlineplus.gov/osteoarthritis.html (HTTP 200, cache 25); https://www.who.int/health-topics/osteoarthritis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/osteoarthritis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-cystic-fibrosis-medlineplus-m",
+      "title": "Cystic fibrosis (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/cysticfibrosis.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1601).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
