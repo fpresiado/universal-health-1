@@ -99,9 +99,9 @@
       "not_fetched_host_not_on_list": 26
     },
     "validated_citation_urls_b": {
-      "total": 19,
-      "http200": 19,
-      "page_date_matches_b_value": 11
+      "total": 24,
+      "http200": 24,
+      "page_date_matches_b_value": 13
     },
     "validated_claim_level_citations": 0
   },
@@ -118,10 +118,13 @@
     "file": "research/governance/CORRECTION_NOTES.md"
   },
   "agent_b": {
-    "records_committed": 7,
-    "claims_committed": 50,
-    "records_uncommitted_batch3": 3,
-    "sources_unique": 19,
+    "records_committed": 13,
+    "claims_committed": 98,
+    "records_uncommitted": 1,
+    "uncommitted_note": "research/records/mental-health/med-depression.json (batch 5 in progress)",
+    "sources_unique": 24,
+    "sources_http200": 24,
+    "page_date_matches": 13,
     "traditional_tier_mapping": "written",
     "contradictions_registered": "UR-24 to UR-26"
   }

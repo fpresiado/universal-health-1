@@ -8,13 +8,13 @@ Branch: ccr-8ffb3a5e-1spkyk. Checkpoint date 2026-12-04 (session date). Model: c
 - Structure-scan files read line by line: 18 of 18 (research/audit/PHASE1_STRUCTURE_SCAN_READ.md).
 - Contradictions recorded: 35 within-file, 17 cross-file (research/governance/CORRECTION_NOTES.md). Corrections made: 0.
 - Citation URLs (agent A, from the three branches): 47. Fetched with HTTP 200: 20. Attempt failed: 1 (fda.gov, not on list). Not fetched, host not on the owner's list: 26.
-- Citation URLs (agent B records): 19 unique, all HTTP 200; page date matched B value for 11.
+- Citation URLs (agent B committed records, batches 1 to 4): 24 unique, all HTTP 200; page date matched B value for 13.
 - Source register: 25 entries; 5 with a page read and used; claim-level citations validated: 0 (no claim-level identifiers in the source files).
 - Safety register: S-1 to S-17 source-checked against retrieved pages (research/safety/SAFETY_AUDIT.md section 3): CONSISTENT 1, CONFLICT 6, NOT SUPPORTED 2, PARTIAL 3, NOT RESOLVED 4, BLOCKED 1. Source-checked is not clinical verification. Proposed candidates: 15 (S-18 to S-33, S-30 unused).
 - Clinical review queue: 47 entries (CRQ-001 to CRQ-047), all open. Reviewers assigned: 0.
-- Unresolved register: UR-01 to UR-26.
+- Unresolved register: UR-01 to UR-28 (UR-27 and UR-28 from agent B batch 3).
 - ICD-11 chapter and block listing: NOT RETRIEVED. Browser page fetched as an HTML shell only; the data API host is not on the owner's list. Section B of the coverage checklist stays PROPOSED-UNSOURCED.
-- Agent B (committed): 7 draft records (cardiovascular 4, respiratory 3), 50 claims. Batch 3 (endocrine-metabolic, 3 records) uncommitted at this checkpoint and not counted. Records validated by agent B; not re-validated by A in this checkpoint.
+- Agent B (committed, batches 1 to 4): 13 draft records (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3), 98 claims. Validator on scratch copy: "Records inspected: 13" for the committed set; the uncommitted mental-health record (med-depression) makes 14 in the scratch run, exit 0.
 - Owner questions: 16 (items 1-9 open, 10-16 open).
 - Link check and state.json: state.json parses (re-checked in this checkpoint).
 
@@ -30,12 +30,12 @@ Branch: ccr-8ffb3a5e-1spkyk. Checkpoint date 2026-12-04 (session date). Model: c
 ## Git
 
 - Branch: ccr-8ffb3a5e-1spkyk. Agent A commits this checkpoint by name. The commit hash and push receipt are in the commit message and the phase report, not written here before the commit exists.
-- Agent B commits on the same branch (eb5d9f3, 78fdfb3, 8fc40d2) are kept. Agent B's uncommitted work (batch 3 records and work queue lines) is not staged by agent A.
+- Agent B commits on the same branch (eb5d9f3, 78fdfb3, 7b4a324, 9cb4134) are kept. Agent B's uncommitted work (mental-health record and work queue lines) is not staged by agent A.
 - No force push. No push to main. No PR. No change to future/medical-governance, womens-health or pediatric-health.
 
 ## Next
 
 1. Owner decisions: D-021 (ICD-11 host and credential), D-022 (holds), D-023 (host gaps); OWNER_QUESTIONS 10-16.
 2. Locate sources for S-12, S-14, S-15, S-16 on allowed hosts (DailyMed per-drug labels, NICE full guideline texts, a HealthyChildren sun-safety page), or record them as owner-classified.
-3. Count agent B batch 3 when committed; check its 3 dates (B16, B17, B19 are not confirmed).
+3. Count agent B batch 5 (mental-health, 1 record so far) when committed; confirm the 11 unconfirmed page dates (CITATION_VALIDATION section 5).
 4. Qualified reviewer: none assigned. No CRQ entry can close.

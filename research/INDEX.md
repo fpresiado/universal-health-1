@@ -47,8 +47,8 @@ Written at Phase 1 close. Counts are real counts. Nothing here is a clinical app
 | Path | Owner | State |
 |---|---|---|
 | records/traditional/TIER_MAPPING.md | B | Written. No records |
-| records/cardiovascular/ (4), records/respiratory/ (3) | B | Committed batches 1 and 2: 7 draft records, 50 claims |
-| records/endocrine-metabolic/ (3) | B | Batch 3, uncommitted at the 2026-12-04 checkpoint; not staged by A |
+| records/cardiovascular/ (4), respiratory/ (3), endocrine-metabolic/ (3), infectious-disease/ (3) | B | Committed batches 1 to 4: 13 draft records, 98 claims |
+| records/mental-health/ (1) | B | Batch 5 in progress, uncommitted; not staged by A |
 | batches/B_CHECKPOINT.md, batches/B_SOURCE_ACCESS.md | B | Batch log and host access log |
 
 ## Control files

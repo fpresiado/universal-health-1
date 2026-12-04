@@ -96,7 +96,7 @@ Row 29 note: the Lullaby Trust host was tested once in session A (HTTP 000) befo
 
 ## 5. Citation URLs cited by agent B records (validated 2026-12-04, access date 2026-12-04)
 
-Source: the "sources" field of the records in research/records/cardiovascular, research/records/respiratory (committed, batches 1 and 2) and research/records/endocrine-metabolic (uncommitted at the time of this run, agent B batch 3). All hosts are on the owner's list. Each URL was requested once with `curl -L`. "Page date" is the date printed in the page text or metadata, if one was found. "B value" is the "published" field agent B recorded. Agent B's values are not changed by this file.
+Source: the "sources" field of the committed records in research/records/cardiovascular, respiratory, endocrine-metabolic and infectious-disease (batches 1 to 4). The mental-health record (med-depression.json, uncommitted at this run) is not included in the URL counts. All hosts are on the owner's list. Each URL was requested once with `curl -L`. "Page date" is the date printed in the page text or metadata, if one was found. "B value" is the "published" field agent B recorded. Agent B's values are not changed by this file.
 
 | No. | URL | HTTP | Page title (as served) | Page date found | B value | Result |
 |---|---|---|---|---|---|---|
@@ -120,6 +120,12 @@ Source: the "sources" field of the records in research/records/cardiovascular, r
 | B18 | https://www.who.int/news-room/fact-sheets/detail/diabetes | 200 | Diabetes | not extracted | 2026-11-11 | FETCHED (batch 3, uncommitted); date not confirmed |
 | B19 | https://www.nhs.uk/conditions/type-2-diabetes/ | 200 | Type 2 diabetes - NHS | not extracted | 2026-10-23 | FETCHED (batch 3, uncommitted) |
 
-Counts for agent B sources: 19 unique URLs; 19 HTTP 200. Page date found and equal to the B value: 11 (B1, B2, B3, B4, B5, B6, B8, B9, B11, B12, B14). No page date found or not yet extracted: 8 (B7, B10, B13, B15, B16, B17, B18, B19). Agent B is asked to confirm the dates for those 8. Claim-level checking of agent B's claims is not done in this file; see the batch logs.
+| B20 | https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal) | 200 | Influenza (seasonal) | not found | 2025-02-28 | FETCHED (batch 4); date not confirmed |
+| B21 | https://www.nhs.uk/conditions/flu/ | 200 | Flu - NHS | 03 February 2026 (also 15 March 2026 shown) | 2026-02-03 | FETCHED (batch 4); matches |
+| B22 | https://www.who.int/news-room/fact-sheets/detail/measles | 200 | Measles | not found | 2026-11-27 | FETCHED (batch 4); date not confirmed |
+| B23 | https://www.who.int/news-room/fact-sheets/detail/tuberculosis | 200 | Tuberculosis | not found | 2026-11-12 | FETCHED (batch 4); date not confirmed |
+| B24 | https://www.nhs.uk/conditions/tuberculosis-tb/ | 200 | Tuberculosis (TB) - NHS | 10 September 2026 | 2026-09-10 | FETCHED (batch 4); matches |
+
+Counts for agent B sources (committed records through batch 4; 24 unique URLs): 24 HTTP 200. Page date found and equal to the B value: 13 (B1, B2, B3, B4, B5, B6, B8, B9, B11, B12, B14, B21, B24). No page date found or not extracted: 11 (B7, B10, B13, B15, B16, B17, B18, B19, B20, B22, B23). Agent B is asked to confirm those 11. Batch 3 URLs are B16 to B19 (committed in 7b4a324); batch 4 URLs are B20 to B24 (committed in 9cb4134). Claim-level checking of agent B's claims is not done in this file; see the batch logs.
 
 Contradictions between two retrieved pages (recorded in research/governance/UNRESOLVED_REGISTER.md, UR-24 to UR-26): atrial fibrillation age (MedlinePlus "over age 65" vs NHS "aged 55 or older" among risk factors); hypertension (MedlinePlus stage table vs NHS "140/90 or higher"; a difference in framing, not confirmed as contradiction); heart failure cause lists (differ in content, not confirmed as contradiction).

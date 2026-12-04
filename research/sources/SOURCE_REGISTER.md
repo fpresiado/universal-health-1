@@ -97,7 +97,9 @@ Agent B's source entries are integrated here by reference; the per-URL results a
 | Group | Sources | Status | Page date matches B value |
 |---|---|---|---|
 | B-SR-1 | MedlinePlus (atrial fibrillation, heart failure, high blood pressure, asthma, COPD, diabetes): 6 URLs | RETRIEVED, HTTP 200 | 5 of 6 (diabetes date not extracted) |
-| B-SR-2 | NHS (atrial fibrillation, heart failure, high blood pressure, asthma, COPD, pneumonia, type 1 and type 2 diabetes): 8 URLs | RETRIEVED, HTTP 200 | 6 of 8 (type 1 and type 2 dates not extracted) |
-| B-SR-3 | WHO fact sheets (cardiovascular diseases, asthma, COPD, pneumonia, diabetes): 5 URLs | RETRIEVED, HTTP 200 | 0 of 5 (no page date extracted) |
+| B-SR-2 | NHS (atrial fibrillation, heart failure, high blood pressure, asthma, COPD, pneumonia, type 1 and type 2 diabetes, flu, tuberculosis): 10 URLs | RETRIEVED, HTTP 200 | 8 of 10 (type 1 and type 2 dates not extracted) |
+| B-SR-3 | WHO fact sheets (cardiovascular diseases, asthma, COPD, pneumonia, diabetes, influenza, measles, tuberculosis): 8 URLs | RETRIEVED, HTTP 200 | 0 of 8 (no page date extracted) |
 
-Totals for section 6: 19 unique URLs, all HTTP 200; 11 page dates match B values; 8 not confirmed. Claim-level validation of agent B claims is not done here.
+Batch 4 (infectious disease: influenza, measles, tuberculosis) adds 5 URLs (WHO and NHS), all HTTP 200; 2 page dates match (NHS flu, NHS tuberculosis).
+
+Totals for section 6 (batches 1 to 4): 24 unique URLs, all HTTP 200; 13 page dates match B values; 11 not confirmed. Claim-level validation of agent B claims is not done here.

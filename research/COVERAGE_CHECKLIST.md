@@ -108,7 +108,7 @@ Effect on the checklist categories in section A:
 ## E. Integration of agent B output and ICD-11 attempt (2026-12-04)
 
 - ICD-11 (section B above stays PROPOSED-UNSOURCED): no row replaced. The browser page https://icd.who.int/browse/2024-01/mms/en was fetched (HTTP 200, 20,887 bytes) but holds no chapter text; the chapter data loads from the API at id.who.int, which is not on the owner's list (the egress proxy refused it), and the API needs a bearer token. No token was requested or used. Result: ICD-11 chapters remain UNSOURCED. Owner item: .futureai/DECISIONS_AND_BLOCKED.md (D-021) and research/OWNER_QUESTIONS.md.
-- Agent B records (committed): 7 records in research/records/cardiovascular (4) and research/records/respiratory (3); 50 claims. Batch 3 (research/records/endocrine-metabolic, 3 records) is uncommitted at this run and is not counted here.
-- Agent B sources: 19 unique URLs (research/sources/CITATION_VALIDATION.md section 5): 19 HTTP 200; dates confirmed for 11 of 19 (see section 5).
+- Agent B records (committed, batches 1 to 4): 13 records (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3); 98 claims. research/records/mental-health (1 record, med-depression) is uncommitted at this run and is not counted.
+- Agent B sources: 24 unique URLs (research/sources/CITATION_VALIDATION.md section 5): 24 HTTP 200; page dates confirmed for 13 of 24.
 - Agent B contradictions: 3 recorded in UR-24 to UR-26 (one is a confirmed factual difference between two pages: atrial fibrillation age).
 - Measured completeness: still UNAVAILABLE. No classification denominator exists (ICD-11 not fetched). The counts above are counts, not coverage.

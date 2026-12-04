@@ -32,7 +32,7 @@ No change has been made to main, future/medical-governance, womens-health or ped
 | research/sources/SOURCE_REGISTER.md | A | updated | Section 5 (2026-12-04 retrieval status), section 6 (agent B sources) | current |
 | research/safety/SAFETY_AUDIT.md | A | updated | Section 3: source check S-1 to S-17 (CONFLICT 6, PARTIAL 3, NOT RESOLVED 4, NOT SUPPORTED 2, CONSISTENT 1, BLOCKED 1) | current |
 | research/COVERAGE_CHECKLIST.md | A | updated | Section E: ICD-11 attempt (no rows replaced), agent B counts | current |
-| research/governance/UNRESOLVED_REGISTER.md | A | updated | UR-24 to UR-26 (agent B contradictions) | current |
+| research/governance/UNRESOLVED_REGISTER.md | A | updated | UR-24 to UR-28 (agent B contradictions) | current |
 | research/governance/CLINICAL_REVIEW_QUEUE.md | A | updated | Evidence pointers per CRQ (2026-12-04); entries still open, reviewers 0 | current |
 | .futureai/DECISIONS_AND_BLOCKED.md | A | updated | D-017 to D-020; [!] D-021 to D-023 | current |
 
