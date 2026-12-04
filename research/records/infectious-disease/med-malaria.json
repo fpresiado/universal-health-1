@@ -1,0 +1,71 @@
+{
+  "id": "med:malaria",
+  "title": "[AI-assisted draft] Malaria: global burden, transmission and UK travel advice (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mal-c1-burden",
+      "text": "The WHO malaria fact sheet states that globally in 2024 there were an estimated 282 million malaria cases and 610 000 malaria deaths in 80 countries.",
+      "source_ids": [
+        "src-who-malaria"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's 2024 estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'malaria' returned NG182, NG63 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/malaria (cited); CDC https://www.cdc.gov/malaria/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mal-c2-children",
+      "text": "The WHO malaria fact sheet says children under 5 accounted for about 75% of all malaria deaths in the WHO African Region.",
+      "source_ids": [
+        "src-who-malaria"
+      ],
+      "population": "Children under 5 in the WHO African Region",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure read from the key facts for the Region. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'malaria' returned NG182, NG63 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/malaria (cited); CDC https://www.cdc.gov/malaria/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mal-c3-preventable",
+      "text": "The WHO malaria fact sheet states that malaria is a life-threatening disease spread to humans by some types of mosquitoes, and that it is preventable and curable.",
+      "source_ids": [
+        "src-who-malaria"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'malaria' returned NG182, NG63 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/malaria (cited); CDC https://www.cdc.gov/malaria/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mal-c4-uk",
+      "text": "The NHS malaria page says malaria is caused by being bitten by an infected mosquito, that it can cause death if not diagnosed and treated quickly, and that malaria is not found in the UK.",
+      "source_ids": [
+        "src-nhs-malaria"
+      ],
+      "population": "Adults and children, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'malaria' returned NG182, NG63 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/malaria (cited); CDC https://www.cdc.gov/malaria/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-malaria",
+      "title": "Malaria",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 282 million cases and 610 000 deaths in 2024 in 80 countries; children under 5 share of deaths in the African Region; preventable and curable.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Malaria, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-malaria",
+      "title": "Malaria",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/malaria/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: 'Malaria is a serious infection spread by mosquitoes'; 'You can die from it if it's not diagnosed and treated quickly.'; 'Malaria is not found in the UK.'",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

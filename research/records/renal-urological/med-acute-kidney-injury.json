@@ -1,0 +1,82 @@
+{
+  "id": "med:acute-kidney-injury",
+  "title": "[AI-assisted draft] Acute kidney injury: definition, causes, urine output and medicine advice (NICE NG148, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "aki-c1-definition",
+      "text": "The NHS acute kidney injury page says acute kidney injury is when something suddenly causes the kidneys to stop working as well as they should.",
+      "source_ids": [
+        "src-nhs-aki"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'acute kidney injury' returned NG148, QS76, NG45, NG254 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/kidney-disease (not cited; not read); CDC https://www.cdc.gov/acute-kidney-injury/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aki-c2-causes",
+      "text": "The NHS page says possible causes include conditions that cause swelling or a blockage, such as kidney stones, an inflamed prostate (prostatitis), tumours or inflamed blood vessels (vasculitis).",
+      "source_ids": [
+        "src-nhs-aki"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Examples are quoted from the causes list; the list is not complete here. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'acute kidney injury' returned NG148, QS76, NG45, NG254 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/kidney-disease (not cited; not read); CDC https://www.cdc.gov/acute-kidney-injury/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aki-c3-oliguria",
+      "text": "NICE NG148 says that when adults are at risk of acute kidney injury, systems should be in place to recognise and respond to oliguria (urine output less than 0.5 ml/kg/hour) where the track and trigger system does not monitor urine output.",
+      "source_ids": [
+        "src-nice-ng148"
+      ],
+      "population": "Adults at risk of acute kidney injury",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'acute kidney injury' returned NG148, QS76, NG45, NG254 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/kidney-disease (not cited; not read); CDC https://www.cdc.gov/acute-kidney-injury/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aki-c4-acei-arb-illness",
+      "text": "NICE NG148 says to consider temporarily stopping ACE inhibitors and ARBs in adults, children and young people with diarrhoea, vomiting or sepsis until their clinical condition has improved and stabilised.",
+      "source_ids": [
+        "src-nice-ng148"
+      ],
+      "population": "Adults, children and young people with diarrhoea, vomiting or sepsis",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'acute kidney injury' returned NG148, QS76, NG45, NG254 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/kidney-disease (not cited; not read); CDC https://www.cdc.gov/acute-kidney-injury/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aki-c5-acei-arb-contrast",
+      "text": "NICE NG148 says to consider temporarily stopping ACE inhibitors and ARBs in adults with chronic kidney disease (eGFR less than 30 ml/min/1.73 m2) who are having iodine-based contrast media.",
+      "source_ids": [
+        "src-nice-ng148"
+      ],
+      "population": "Adults with chronic kidney disease having iodine-based contrast media",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the eGFR threshold is quoted as written on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'acute kidney injury' returned NG148, QS76, NG45, NG254 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/kidney-disease (not cited; not read); CDC https://www.cdc.gov/acute-kidney-injury/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-aki",
+      "title": "Acute kidney injury (AKI)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/acute-kidney-injury/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and causes sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng148",
+      "title": "Acute kidney injury: prevention, detection and management (NICE NG148)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng148/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: section 1.1 (assessing risk); oliguria and urine output recommendation; ACE inhibitor and ARB recommendations.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

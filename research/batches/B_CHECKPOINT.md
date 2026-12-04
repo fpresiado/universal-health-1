@@ -403,3 +403,5 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - Batch Q1 done: research/batches/B_QUEUE_1.md. 7 records (acute coronary syndromes, stroke and TIA, CVD prevention, pulmonary embolism, bronchiolitis, Alzheimer's disease, obesity in adults). Validator 92 records exit 0; claim checker 690 claims 0 hits; content-word fidelity: the seven Q1 claims at or above 0.6.
 - Per-record second-source search: script scratchpad/q/search_new.py (NICE search, WHO index, CDC probes, MedlinePlus search). MedlinePlus search fails in every record: curl exit 56, "CONNECT tunnel failed, response 403".
 - Items 3 (the 175 single-source claims) and the remaining batches: pending, see B_QUEUE.md.
+- Batch Q2 done: research/batches/B_QUEUE_Q2.md. 7 records (bronchiectasis, vascular dementia, acute kidney injury, lung cancer, HIV, malaria, hepatitis B). Validator 99 records exit 0; claim checker 719 claims 0 hits.
+- Search statement rule: WHO index matches are worded "(cited)" only when the record cites that page; otherwise "(not cited; not read)". The suffix pass is applied to new records only.

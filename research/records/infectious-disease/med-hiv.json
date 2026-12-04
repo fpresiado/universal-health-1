@@ -1,0 +1,82 @@
+{
+  "id": "med:hiv",
+  "title": "[AI-assisted draft] HIV and AIDS: global burden, manageable chronic condition and UK treatment (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hiv-c1-burden",
+      "text": "The WHO HIV and AIDS fact sheet states that there were an estimated 41.0 million people living with HIV at the end of 2025, 64% of whom were in the WHO African Region.",
+      "source_ids": [
+        "src-who-hiv-aids"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's end-2025 estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'HIV AIDS' returned QS23, NG57, QS157, CG89 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hiv-aids (cited); CDC https://www.cdc.gov/hiv/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-c2-deaths",
+      "text": "The WHO HIV and AIDS fact sheet states that in 2025 an estimated 570 000 people died from HIV-related causes and an estimated 1.2 million people acquired HIV.",
+      "source_ids": [
+        "src-who-hiv-aids"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's 2025 estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'HIV AIDS' returned QS23, NG57, QS157, CG89 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hiv-aids (cited); CDC https://www.cdc.gov/hiv/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-c3-manageable",
+      "text": "The WHO fact sheet says that with access to effective HIV prevention, diagnosis, treatment and care, HIV infection has become a manageable chronic health condition.",
+      "source_ids": [
+        "src-who-hiv-aids"
+      ],
+      "population": "People with access to prevention, diagnosis, treatment and care",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts; access varies by country and is not quantified here. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'HIV AIDS' returned QS23, NG57, QS157, CG89 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hiv-aids (cited); CDC https://www.cdc.gov/hiv/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-c4-nhs-definition",
+      "text": "The NHS HIV and AIDS page says HIV is a virus that weakens the immune system and increases the risk of serious illness, and that there is currently no cure, but with treatment most people with HIV can live a long and healthy life.",
+      "source_ids": [
+        "src-nhs-hiv-aids"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'HIV AIDS' returned QS23, NG57, QS157, CG89 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hiv-aids (cited); CDC https://www.cdc.gov/hiv/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-c5-aids",
+      "text": "The NHS page says that in the UK most people being treated for HIV do not develop AIDS.",
+      "source_ids": [
+        "src-nhs-hiv-aids"
+      ],
+      "population": "People being treated for HIV in the UK",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'HIV AIDS' returned QS23, NG57, QS157, CG89 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hiv-aids (cited); CDC https://www.cdc.gov/hiv/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-hiv-aids",
+      "title": "HIV and AIDS",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 41.0 million people living with HIV at the end of 2025; 570 000 HIV-related deaths and 1.2 million new infections in 2025; manageable chronic condition statement.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, HIV and AIDS, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-hiv-aids",
+      "title": "HIV and AIDS",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/hiv-and-aids/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and urgent advice sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

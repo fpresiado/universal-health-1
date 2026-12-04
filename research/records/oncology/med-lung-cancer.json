@@ -1,0 +1,91 @@
+{
+  "id": "med:lung-cancer",
+  "title": "[AI-assisted draft] Lung cancer: global burden, smoking, screening and treatment overview (WHO, NHS, NICE NG122)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "lc-c1-burden",
+      "text": "The WHO lung cancer fact sheet states that in 2022 lung cancer was the leading cause of cancer death, with an estimated 2.5 million cases and 1.8 million deaths.",
+      "source_ids": [
+        "src-who-lung-cancer"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's 2022 estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'lung cancer' returned NG122, QS17, NG122/RESOURCES/TREATMENT-PATHWAYS-11189888173; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/lung-cancer (cited); CDC https://www.cdc.gov/lung-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lc-c2-smoking",
+      "text": "The WHO lung cancer fact sheet says that smoking tobacco is the primary risk factor for lung cancer.",
+      "source_ids": [
+        "src-who-lung-cancer"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the risk-factor section. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'lung cancer' returned NG122, QS17, NG122/RESOURCES/TREATMENT-PATHWAYS-11189888173; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/lung-cancer (cited); CDC https://www.cdc.gov/lung-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lc-c3-screening",
+      "text": "The WHO lung cancer fact sheet says screening high-risk individuals has the potential to allow early detection and to improve survival rates.",
+      "source_ids": [
+        "src-who-lung-cancer"
+      ],
+      "population": "High-risk individuals",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "The fact sheet states potential; the claim gives no survival figure. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'lung cancer' returned NG122, QS17, NG122/RESOURCES/TREATMENT-PATHWAYS-11189888173; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/lung-cancer (cited); CDC https://www.cdc.gov/lung-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lc-c4-treatment",
+      "text": "The NHS lung cancer page says surgery is the main treatment for lung cancer, and that people may also have chemotherapy, radiotherapy, targeted medicines or immunotherapy.",
+      "source_ids": [
+        "src-nhs-lung-cancer"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the treatment section; the choice depends on factors listed on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'lung cancer' returned NG122, QS17, NG122/RESOURCES/TREATMENT-PATHWAYS-11189888173; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/lung-cancer (cited); CDC https://www.cdc.gov/lung-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lc-c5-research-pci",
+      "text": "NICE NG122 makes a research recommendation comparing prophylactic cranial irradiation with routine MRI follow-up in extensive-stage small-cell lung cancer, to provide evidence more relevant to the UK.",
+      "source_ids": [
+        "src-nice-ng122"
+      ],
+      "population": "Adults with extensive-stage small-cell lung cancer without brain metastases",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Research recommendation read; it is not a treatment recommendation. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'lung cancer' returned NG122, QS17, NG122/RESOURCES/TREATMENT-PATHWAYS-11189888173; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/lung-cancer (cited); CDC https://www.cdc.gov/lung-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-lung-cancer",
+      "title": "Lung cancer",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/lung-cancer",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 'In 2022, lung cancer was the leading cause of cancer death, with an estimated 2.5 million cases and 1.8 million deaths.'; smoking and screening statements.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Lung cancer, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-lung-cancer",
+      "title": "Lung cancer",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/lung-cancer/",
+      "accessed": "2026-12-04",
+      "locator": "Overview, symptoms, causes and treatment sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng122",
+      "title": "Lung cancer: diagnosis and management (NICE NG122)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng122/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: research recommendation on prophylactic cranial irradiation compared with routine MRI follow-up in extensive-stage small-cell lung cancer.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

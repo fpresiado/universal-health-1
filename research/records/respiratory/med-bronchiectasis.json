@@ -1,0 +1,51 @@
+{
+  "id": "med:bronchiectasis",
+  "title": "[AI-assisted draft] Bronchiectasis: definition, main symptoms and management (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bce-c1-definition",
+      "text": "The NHS bronchiectasis page says bronchiectasis is a condition in which the airways in the lungs are damaged and produce a lot of phlegm (mucus).",
+      "source_ids": [
+        "src-nhs-bronchiectasis"
+      ],
+      "population": "Adults and children, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bronchiectasis' returned NG117, CG163, NG115, NG120 (codes not cited on this claim were not read); WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/bronchiectasis/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bce-c2-cure",
+      "text": "The NHS page says bronchiectasis usually cannot be cured, but treatment can help manage it.",
+      "source_ids": [
+        "src-nhs-bronchiectasis"
+      ],
+      "population": "Adults and children, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bronchiectasis' returned NG117, CG163, NG115, NG120 (codes not cited on this claim were not read); WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/bronchiectasis/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bce-c3-cough",
+      "text": "The NHS page lists a cough that does not go away as one of the main symptoms of bronchiectasis.",
+      "source_ids": [
+        "src-nhs-bronchiectasis"
+      ],
+      "population": "Adults and children, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Symptom list read; other symptoms are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bronchiectasis' returned NG117, CG163, NG115, NG120 (codes not cited on this claim were not read); WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/bronchiectasis/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-bronchiectasis",
+      "title": "Bronchiectasis",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bronchiectasis/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptom list read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

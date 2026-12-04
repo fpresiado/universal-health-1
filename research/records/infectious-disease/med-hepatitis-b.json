@@ -1,0 +1,82 @@
+{
+  "id": "med:hepatitis-b",
+  "title": "[AI-assisted draft] Hepatitis B: global burden, transmission, vaccine prevention and UK infant vaccination (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hbv-c1-burden",
+      "text": "The WHO hepatitis B fact sheet states that an estimated 240 million people were living with chronic hepatitis B infection in 2024, with 0.9 million new infections each year.",
+      "source_ids": [
+        "src-who-hepatitis-b"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's 2024 estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hepatitis B' returned CG165, PH43, QS65, QS23 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hepatitis-b (cited); CDC https://www.cdc.gov/hepatitis-b/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hbv-c2-deaths",
+      "text": "The WHO hepatitis B fact sheet states that in 2024 hepatitis B resulted in an estimated 1.1 million deaths, mostly from cirrhosis and hepatocellular carcinoma.",
+      "source_ids": [
+        "src-who-hepatitis-b"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's 2024 estimate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hepatitis B' returned CG165, PH43, QS65, QS23 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hepatitis-b (cited); CDC https://www.cdc.gov/hepatitis-b/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hbv-c3-transmission",
+      "text": "The WHO hepatitis B fact sheet says the virus is most commonly transmitted from mother to child during birth and delivery, in early childhood, and through contact with blood or other body fluids during sex.",
+      "source_ids": [
+        "src-who-hepatitis-b"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the transmission paragraph. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hepatitis B' returned CG165, PH43, QS65, QS23 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hepatitis-b (cited); CDC https://www.cdc.gov/hepatitis-b/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hbv-c4-vaccine",
+      "text": "The WHO hepatitis B fact sheet says hepatitis B can be prevented by vaccines that are safe, available and effective.",
+      "source_ids": [
+        "src-who-hepatitis-b"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hepatitis B' returned CG165, PH43, QS65, QS23 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hepatitis-b (cited); CDC https://www.cdc.gov/hepatitis-b/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hbv-c5-uk-vaccine",
+      "text": "The NHS hepatitis B page says the hepatitis B vaccine is given to babies as part of the 6-in-1 vaccine.",
+      "source_ids": [
+        "src-nhs-hepatitis-b"
+      ],
+      "population": "Babies in the UK",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the vaccination section. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hepatitis B' returned CG165, PH43, QS65, QS23 (codes not cited on this claim were not read); WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hepatitis-b (cited); CDC https://www.cdc.gov/hepatitis-b/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-hepatitis-b",
+      "title": "Hepatitis B",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 240 million people living with chronic hepatitis B infection in 2024; 0.9 million new infections each year; 1.1 million deaths in 2024; vaccine statement; transmission paragraph.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Hepatitis B, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-hepatitis-b",
+      "title": "Hepatitis B",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/hepatitis-b/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and vaccination sections read on 2026-12-04: 'the hepatitis B vaccine is given to babies as part of the 6-in-1 vaccine'.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
