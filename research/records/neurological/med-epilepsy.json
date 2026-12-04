@@ -1,0 +1,120 @@
+{
+  "id": "med:epilepsy",
+  "title": "[AI-assisted draft] Epilepsy: definition, burden, symptoms, diagnosis, causes, treatment overview, emergency guidance",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ep-c1-definition",
+      "text": "WHO describes epilepsy as a chronic noncommunicable disease of the brain characterised by recurrent seizures, and defines epilepsy as having two or more unprovoked seizures. MedlinePlus describes it as a brain disorder that causes recurring seizures. The NHS page says epilepsy is a condition that affects the brain and causes seizures, and that it cannot currently be cured but treatment can often help manage it.",
+      "source_ids": ["src-who-epilepsy", "src-medlineplus-epilepsy", "src-nhs-epilepsy"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definitions from three pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "ep-c2-burden",
+      "text": "The WHO fact sheet states that around 50 million people worldwide have epilepsy, that close to 80% of people with epilepsy live in low- and middle-income countries, and that the risk of premature death in people with epilepsy is up to three times higher than for the general population. It states that up to 70% of people living with epilepsy could live seizure-free if properly diagnosed and treated, and that three quarters of people with epilepsy in low-income countries do not get the treatment they need.",
+      "source_ids": ["src-who-epilepsy"],
+      "population": "All ages, global",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the WHO fact sheet dated 7 February 2024. Not checked against the underlying data tables, which were not read. Not clinically reviewed."
+    },
+    {
+      "id": "ep-c3-symptoms",
+      "text": "The NHS page says the usual symptom of epilepsy is having seizures, which can include the body becoming stiff or floppy, falling, jerking or twitching, unintentional urination, losing awareness of surroundings, and unusual sensations, behaviour or feelings of fear. A seizure usually lasts a few seconds or minutes and stops by itself; the person may or may not remember it. The NHS page says symptoms often start in young children and in people over 50. WHO says seizure characteristics depend on where in the brain the disturbance starts and how far it spreads. MedlinePlus says seizures may cause strange sensations and emotions, strange behaviour, violent muscle spasms or loss of consciousness.",
+      "source_ids": ["src-nhs-epilepsy", "src-who-epilepsy", "src-medlineplus-epilepsy"],
+      "population": "All ages; the NHS page notes onset in young children and people over 50",
+      "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Symptom descriptions from three pages with no evidence grade. The NHS page lists seizure types (tonic-clonic, tonic, atonic, absence, focal, myoclonic) which are not recorded here in full. Not clinically reviewed."
+    },
+    {
+      "id": "ep-c4-diagnosis",
+      "text": "The NHS page says a specialist doctor checks what caused a seizure and whether the person may have epilepsy, using information about before, during and after the seizure. Tests may include an electroencephalogram (EEG), an electrocardiogram (ECG), MRI or CT scans, blood tests and genetic testing. The NHS page says a person is usually diagnosed with epilepsy after more than one seizure, or if tests show they are at risk of having more seizures, and that a single seizure can have other causes. MedlinePlus says doctors use brain scans and other tests to diagnose epilepsy.",
+      "source_ids": ["src-nhs-epilepsy", "src-medlineplus-epilepsy"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Diagnostic description from two patient-information pages with no evidence grade. The NHS page says diagnosis is usually made after more than one seizure; WHO defines epilepsy as two or more unprovoked seizures. Both are recorded as each page states them. Test accuracy is not stated on the pages read and is not recorded. Not clinically reviewed."
+    },
+    {
+      "id": "ep-c5-causes",
+      "text": "WHO states that the cause of epilepsy is unknown in about 50% of cases globally, and lists structural, genetic, infectious, metabolic, immune and unknown categories, with examples including brain damage from prenatal or perinatal causes, severe head injury, stroke, brain infection such as meningitis or encephalitis, and brain tumour. The NHS page says epilepsy is often related to inherited genes or gene changes, and is sometimes caused by brain damage after a head injury, stroke or infection; for many people the cause is not clear. MedlinePlus says epilepsy has many possible causes, including illness, brain injury and abnormal brain development, and that in many cases the cause is unknown.",
+      "source_ids": ["src-who-epilepsy", "src-nhs-epilepsy", "src-medlineplus-epilepsy"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Causes as listed on three pages with no evidence grade and no proportions beyond the WHO figure. Not clinically reviewed."
+    },
+    {
+      "id": "ep-c6-treatment-overview",
+      "text": "WHO states that up to 70% of people living with epilepsy could become seizure-free with appropriate use of antiseizure medicines, that discontinuing antiseizure medicine can be considered after 2 years without seizures, and that surgery might benefit people who respond poorly to drug treatment. The NHS page says the main treatment is medicine to prevent seizures, that the medicine recommended depends on the seizure type, age, sex and other conditions, that a person may need to try different medicines, and that a specialist may suggest gradually reducing treatment after 2 years without a seizure. MedlinePlus says medicines can control seizures for most people, that surgery or implanted devices such as vagus nerve stimulators may help when medicines are not working well, and that special diets can help some children.",
+      "source_ids": ["src-who-epilepsy", "src-nhs-epilepsy", "src-medlineplus-epilepsy"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No antiseizure medicine names, doses or durations are recorded; medicine choice and dosing are clinical review items. The '2 years without seizures' threshold is recorded as each page states it and is flagged for clinical review. Not clinically reviewed."
+    },
+    {
+      "id": "ep-c7-medicine-pregnancy",
+      "text": "The NHS page warns that some types of epilepsy medicine can harm a baby if taken in pregnancy, or if the person or their partner is taking them when they become pregnant.",
+      "source_ids": ["src-nhs-epilepsy"],
+      "population": "People who may become pregnant; partners",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Warning recorded as stated. The NHS page's further pregnancy guidance was not read in full, and no named medicines are recorded. This is a clinical review item. Not clinically reviewed."
+    },
+    {
+      "id": "ep-c8-emergency",
+      "text": "The NHS page says to call 999 if someone has a seizure that is the first time it has happened, lasts longer than usual (or longer than 5 minutes if their usual seizure length is not known), does not recover as usual afterwards, has another seizure without recovering between seizures, or has had 3 or more seizures in 24 hours. It advises an urgent GP appointment or NHS 111 for a first seizure when the person did not go to hospital, or a seizure after a long period without seizures. It says people with epilepsy do not always need hospital after a seizure and that a care plan may say what to do.",
+      "source_ids": ["src-nhs-epilepsy"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "UK emergency wording recorded as the NHS page states it. The 5-minute and 3-in-24-hours thresholds are flagged for clinical review and are not a clinical instruction. The US (CDC first-aid page) and WHO emergency guidance were not read and are not recorded. Not clinically reviewed."
+    },
+    {
+      "id": "ep-c9-stigma-rights",
+      "text": "WHO states that people with epilepsy and their families often experience stigma and discrimination, and that pervasive myths (that epilepsy is incurable, contagious, or a result of bad behaviour) can keep people isolated and discourage them from seeking treatment. It lists reduced access to education, to a driving licence, to some occupations, and to health and life insurance as examples of rights barriers.",
+      "source_ids": ["src-who-epilepsy"],
+      "population": "All ages, global",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement from a WHO fact sheet with no evidence grade. Country-specific laws are not recorded. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-epilepsy",
+      "title": "Epilepsy, fact sheet",
+      "issuer": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/epilepsy",
+      "accessed": "2026-12-04",
+      "published": "2024-02-07",
+      "locator": "Fact sheet sections read: 'Key facts', 'Overview', 'Signs and symptoms', 'Rates of disease', 'Causes', 'Treatment', 'Prevention', 'Social and economic impacts', 'Human rights'. Page dated 7 February 2024.",
+      "license": "UNVERIFIED: WHO reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-epilepsy",
+      "title": "Epilepsy",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/epilepsy/",
+      "accessed": "2026-12-04",
+      "published": "2026-07-03",
+      "locator": "Rendered main section read (symptoms, when to call 999 or 111, diagnosis, seizure types, treatment, medicines and pregnancy, help and support). Page dateModified 2026-07-03; page states 'Page last reviewed: 06 March 2025'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-epilepsy",
+      "title": "Epilepsy",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/epilepsy.html",
+      "accessed": "2026-12-04",
+      "published": "2026-01-09",
+      "locator": "Summary section read (definition, causes, diagnosis, treatment summary). The long lists of linked resources and genetics pages were not read. Page states 'Last updated January 9, 2026'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
