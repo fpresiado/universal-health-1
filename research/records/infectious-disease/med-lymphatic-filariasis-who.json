@@ -1,0 +1,95 @@
+{
+  "id": "med:lymphatic-filariasis-who",
+  "title": "[AI-assisted draft] Lymphatic filariasis (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "lf-c1-def",
+      "text": "WHO says lymphatic filariasis (LF), commonly known as elephantiasis, is a neglected tropical disease.",
+      "source_ids": [
+        "src-who-lymphatic-filariasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Lymphatic filariasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis (HTTP 200, cache 1191); https://www.nhs.uk/conditions/lymphatic-filariasis/ (HTTP 404 curl 0); https://medlineplus.gov/lymphaticfilariasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/lymphatic-filariasis (HTTP 200, cache 1192); https://cks.nice.org.uk/topics/lymphatic-filariasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lf-c2-transmission",
+      "text": "WHO says infection occurs when filarial parasites are transmitted to humans through mosquitoes, and is usually acquired in childhood.",
+      "source_ids": [
+        "src-who-lymphatic-filariasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Lymphatic filariasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis (HTTP 200, cache 1191); https://www.nhs.uk/conditions/lymphatic-filariasis/ (HTTP 404 curl 0); https://medlineplus.gov/lymphaticfilariasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/lymphatic-filariasis (HTTP 200, cache 1192); https://cks.nice.org.uk/topics/lymphatic-filariasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lf-c3-damage",
+      "text": "WHO says infection causes hidden damage to the lymphatic system, and its visible manifestations include lymphoedema, elephantiasis and scrotal swelling.",
+      "source_ids": [
+        "src-who-lymphatic-filariasis-who-w"
+      ],
+      "population": "People with lymphatic filariasis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Lymphatic filariasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis (HTTP 200, cache 1191); https://www.nhs.uk/conditions/lymphatic-filariasis/ (HTTP 404 curl 0); https://medlineplus.gov/lymphaticfilariasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/lymphatic-filariasis (HTTP 200, cache 1192); https://cks.nice.org.uk/topics/lymphatic-filariasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lf-c4-countries",
+      "text": "WHO says in 2023, 657 million people in 39 countries were living in areas that require preventive chemotherapy to stop the spread of infection.",
+      "source_ids": [
+        "src-who-lymphatic-filariasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2023 figure. Not clinically reviewed. Single source (Lymphatic filariasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis (HTTP 200, cache 1191); https://www.nhs.uk/conditions/lymphatic-filariasis/ (HTTP 404 curl 0); https://medlineplus.gov/lymphaticfilariasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/lymphatic-filariasis (HTTP 200, cache 1192); https://cks.nice.org.uk/topics/lymphatic-filariasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lf-c5-elimination",
+      "text": "WHO says lymphatic filariasis can be eliminated by stopping the spread of infection through preventive chemotherapy with safe medicines.",
+      "source_ids": [
+        "src-who-lymphatic-filariasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Lymphatic filariasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis (HTTP 200, cache 1191); https://www.nhs.uk/conditions/lymphatic-filariasis/ (HTTP 404 curl 0); https://medlineplus.gov/lymphaticfilariasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/lymphatic-filariasis (HTTP 200, cache 1192); https://cks.nice.org.uk/topics/lymphatic-filariasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lf-c6-chronic",
+      "text": "WHO says at least 36 million people remain with chronic disease manifestations of lymphatic filariasis.",
+      "source_ids": [
+        "src-who-lymphatic-filariasis-who-w"
+      ],
+      "population": "People with lymphatic filariasis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a minimum figure. Not clinically reviewed. Single source (Lymphatic filariasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis (HTTP 200, cache 1191); https://www.nhs.uk/conditions/lymphatic-filariasis/ (HTTP 404 curl 0); https://medlineplus.gov/lymphaticfilariasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/lymphatic-filariasis (HTTP 200, cache 1192); https://cks.nice.org.uk/topics/lymphatic-filariasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lymphatic-filariasis-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (read, not used); the number of treatments delivered (not used); research gaps.",
+      "source_ids": [
+        "src-who-lymphatic-filariasis-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis (HTTP 200, cache 1191); https://www.nhs.uk/conditions/lymphatic-filariasis/ (HTTP 404 curl 0); https://medlineplus.gov/lymphaticfilariasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/lymphatic-filariasis (HTTP 200, cache 1192); https://cks.nice.org.uk/topics/lymphatic-filariasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-lymphatic-filariasis-who-w",
+      "title": "Lymphatic filariasis (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1191).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Lymphatic filariasis (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

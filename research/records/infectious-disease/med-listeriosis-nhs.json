@@ -1,0 +1,95 @@
+{
+  "id": "med:listeriosis-nhs",
+  "title": "[AI-assisted draft] Listeriosis (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "lis-c1-cause",
+      "text": "NHS says listeriosis is usually caused by eating food contaminated with listeria bacteria.",
+      "source_ids": [
+        "src-nhs-listeriosis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Listeriosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/listeriosis/ (HTTP 200, cache 1188); https://www.who.int/news-room/fact-sheets/detail/listeriosis (HTTP 200, cache 1189); https://medlineplus.gov/listeriosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/listeriosis (HTTP 200, cache 1190); https://cks.nice.org.uk/topics/listeriosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lis-c2-mild",
+      "text": "NHS says listeriosis is not usually serious for most people, and for most people it is mild and gets better in a few days.",
+      "source_ids": [
+        "src-nhs-listeriosis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Listeriosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/listeriosis/ (HTTP 200, cache 1188); https://www.who.int/news-room/fact-sheets/detail/listeriosis (HTTP 200, cache 1189); https://medlineplus.gov/listeriosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/listeriosis (HTTP 200, cache 1190); https://cks.nice.org.uk/topics/listeriosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lis-c3-home",
+      "text": "NHS says people with mild listeriosis can usually look after themselves at home by resting and drinking plenty of fluids.",
+      "source_ids": [
+        "src-nhs-listeriosis-nhs-n"
+      ],
+      "population": "People with listeriosis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Listeriosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/listeriosis/ (HTTP 200, cache 1188); https://www.who.int/news-room/fact-sheets/detail/listeriosis (HTTP 200, cache 1189); https://medlineplus.gov/listeriosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/listeriosis (HTTP 200, cache 1190); https://cks.nice.org.uk/topics/listeriosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lis-c4-pregnancy",
+      "text": "NHS says if a person gets listeriosis while pregnant, there is a risk it could cause miscarriage or stillbirth.",
+      "source_ids": [
+        "src-nhs-listeriosis-nhs-n"
+      ],
+      "population": "Pregnant people",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Listeriosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/listeriosis/ (HTTP 200, cache 1188); https://www.who.int/news-room/fact-sheets/detail/listeriosis (HTTP 200, cache 1189); https://medlineplus.gov/listeriosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/listeriosis (HTTP 200, cache 1190); https://cks.nice.org.uk/topics/listeriosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lis-c5-serious",
+      "text": "NHS says in babies and people with a weakened immune system, listeriosis can sometimes lead to serious and life-threatening problems.",
+      "source_ids": [
+        "src-nhs-listeriosis-nhs-n"
+      ],
+      "population": "Babies and people with weakened immune systems",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Listeriosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/listeriosis/ (HTTP 200, cache 1188); https://www.who.int/news-room/fact-sheets/detail/listeriosis (HTTP 200, cache 1189); https://medlineplus.gov/listeriosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/listeriosis (HTTP 200, cache 1190); https://cks.nice.org.uk/topics/listeriosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lis-c6-higher-risk",
+      "text": "NHS says people at higher risk of getting seriously ill include those who are pregnant or have a weakened immune system.",
+      "source_ids": [
+        "src-nhs-listeriosis-nhs-n"
+      ],
+      "population": "People at higher risk",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Listeriosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/listeriosis/ (HTTP 200, cache 1188); https://www.who.int/news-room/fact-sheets/detail/listeriosis (HTTP 200, cache 1189); https://medlineplus.gov/listeriosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/listeriosis (HTTP 200, cache 1190); https://cks.nice.org.uk/topics/listeriosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "listeriosis-nhs-coverage",
+      "text": "Not written as claims in this record: food-avoidance lists in detail; the WHO fact sheet and health-topic page (read, not used, because the NHS page is the listed index); research gaps.",
+      "source_ids": [
+        "src-nhs-listeriosis-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/listeriosis/ (HTTP 200, cache 1188); https://www.who.int/news-room/fact-sheets/detail/listeriosis (HTTP 200, cache 1189); https://medlineplus.gov/listeriosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/listeriosis (HTTP 200, cache 1190); https://cks.nice.org.uk/topics/listeriosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-listeriosis-nhs-n",
+      "title": "Listeriosis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/listeriosis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1188).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

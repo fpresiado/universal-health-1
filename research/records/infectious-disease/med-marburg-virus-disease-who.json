@@ -1,0 +1,95 @@
+{
+  "id": "med:marburg-virus-disease-who",
+  "title": "[AI-assisted draft] Marburg virus disease (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mvd-c1-fatality",
+      "text": "WHO says the average Marburg virus disease (MVD) case fatality rate is around 50%, and case fatality rates have varied from 24% to 88% in past outbreaks.",
+      "source_ids": [
+        "src-who-marburg-virus-disease-who-w"
+      ],
+      "population": "People with MVD",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Marburg virus disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mvd-c2-host",
+      "text": "WHO says the fruit bat Rousettus aegyptiacus is considered the natural host of Marburg virus.",
+      "source_ids": [
+        "src-who-marburg-virus-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Marburg virus disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mvd-c3-spread",
+      "text": "WHO says the Marburg virus is transmitted to people from fruit bats and spreads among humans through human-to-human transmission.",
+      "source_ids": [
+        "src-who-marburg-virus-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Marburg virus disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mvd-c4-care",
+      "text": "WHO says early supportive care with rehydration and symptomatic treatment improves survival.",
+      "source_ids": [
+        "src-who-marburg-virus-disease-who-w"
+      ],
+      "population": "People with MVD",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Marburg virus disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mvd-c5-vaccines",
+      "text": "WHO says there are currently no approved vaccines or antiviral treatments for MVD, but a range of vaccines and drug therapies are under development.",
+      "source_ids": [
+        "src-who-marburg-virus-disease-who-w"
+      ],
+      "population": "People with MVD",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Marburg virus disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mvd-c6-ebola",
+      "text": "WHO says Ebola and Marburg diseases are clinically similar, though caused by different viruses.",
+      "source_ids": [
+        "src-who-marburg-virus-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Marburg virus disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "marburg-virus-disease-who-coverage",
+      "text": "Not written as claims in this record: the 1967 outbreaks in detail; outbreak control measures beyond community engagement; the WHO health-topic page (read, not used); research gaps.",
+      "source_ids": [
+        "src-who-marburg-virus-disease-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-marburg-virus-disease-who-w",
+      "title": "Marburg virus disease (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1193).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Marburg virus disease (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
