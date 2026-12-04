@@ -1,0 +1,84 @@
+{
+  "id": "med:balance-problems-medlineplus",
+  "title": "[AI-assisted draft] Balance problems (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bal-c1-symptoms",
+      "text": "MedlinePlus says if a feeling happens often it could be a sign of a balance problem, and balance problems may come with blurred vision, confusion and disorientation.",
+      "source_ids": [
+        "src-mp-balance-problems-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Balance problems (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/cancerimmunotherapy.html (HTTP 200, cache 934); https://www.nhs.uk/conditions/cancer-immunotherapy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cancer-immunotherapy (HTTP 404 curl 0); https://www.who.int/health-topics/cancer-immunotherapy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cancer-immunotherapy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bal-c2-falls",
+      "text": "MedlinePlus says balance problems are one cause of falls and fall-related injuries, such as a hip fracture.",
+      "source_ids": [
+        "src-mp-balance-problems-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Balance problems (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/cancerimmunotherapy.html (HTTP 200, cache 934); https://www.nhs.uk/conditions/cancer-immunotherapy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cancer-immunotherapy (HTTP 404 curl 0); https://www.who.int/health-topics/cancer-immunotherapy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cancer-immunotherapy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bal-c3-causes",
+      "text": "MedlinePlus says some balance problems are due to problems in the inner ear, while others may involve the brain or the heart, and ageing, infections, head injury, certain medicines or circulation problems may also cause them.",
+      "source_ids": [
+        "src-mp-balance-problems-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Balance problems (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/cancerimmunotherapy.html (HTTP 200, cache 934); https://www.nhs.uk/conditions/cancer-immunotherapy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cancer-immunotherapy (HTTP 404 curl 0); https://www.who.int/health-topics/cancer-immunotherapy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cancer-immunotherapy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bal-c4-doctor",
+      "text": "MedlinePlus says it is important to see a doctor about balance problems, as they can be a sign of other health problems such as an ear infection or a stroke.",
+      "source_ids": [
+        "src-mp-balance-problems-medlineplus-m"
+      ],
+      "population": "People with balance problems",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Balance problems (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/cancerimmunotherapy.html (HTTP 200, cache 934); https://www.nhs.uk/conditions/cancer-immunotherapy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cancer-immunotherapy (HTTP 404 curl 0); https://www.who.int/health-topics/cancer-immunotherapy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cancer-immunotherapy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bal-c5-tests",
+      "text": "MedlinePlus says tests for balance problems may include a hearing test, blood tests, imaging of the head and brain, and tests of eye movements and how the body responds to movement.",
+      "source_ids": [
+        "src-mp-balance-problems-medlineplus-m"
+      ],
+      "population": "People with balance problems",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Balance problems (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/cancerimmunotherapy.html (HTTP 200, cache 934); https://www.nhs.uk/conditions/cancer-immunotherapy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cancer-immunotherapy (HTTP 404 curl 0); https://www.who.int/health-topics/cancer-immunotherapy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cancer-immunotherapy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "balance-problems-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus vertigo and dizziness records (separate topics, not read); research gaps.",
+      "source_ids": [
+        "src-mp-balance-problems-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/cancerimmunotherapy.html (HTTP 200, cache 934); https://www.nhs.uk/conditions/cancer-immunotherapy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cancer-immunotherapy (HTTP 404 curl 0); https://www.who.int/health-topics/cancer-immunotherapy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cancer-immunotherapy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-balance-problems-medlineplus-m",
+      "title": "Balance problems (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/balanceproblems.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1405).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

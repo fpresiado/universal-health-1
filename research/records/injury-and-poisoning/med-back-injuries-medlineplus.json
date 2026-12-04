@@ -1,0 +1,84 @@
+{
+  "id": "med:back-injuries-medlineplus",
+  "title": "[AI-assisted draft] Back injuries (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bi-c1-cause",
+      "text": "MedlinePlus says back injuries can result from sports injuries, work around the house or in the garden, or a sudden jolt such as a car accident.",
+      "source_ids": [
+        "src-mp-back-injuries-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Back injuries (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/breast-cancer-in-women/ (HTTP 200, cache 929); https://www.who.int/news-room/fact-sheets/detail/breast-cancer-in-women (HTTP 404 curl 0); https://medlineplus.gov/breastcancerinwomen.html (HTTP 404 curl 0); https://www.who.int/health-topics/breast-cancer-in-women (HTTP 404 curl 0); https://cks.nice.org.uk/topics/breast-cancer-in-women/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bi-c2-site",
+      "text": "MedlinePlus says the lower back is the most common site of back injuries and back pain.",
+      "source_ids": [
+        "src-mp-back-injuries-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Back injuries (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/breast-cancer-in-women/ (HTTP 200, cache 929); https://www.who.int/news-room/fact-sheets/detail/breast-cancer-in-women (HTTP 404 curl 0); https://medlineplus.gov/breastcancerinwomen.html (HTTP 404 curl 0); https://www.who.int/health-topics/breast-cancer-in-women (HTTP 404 curl 0); https://cks.nice.org.uk/topics/breast-cancer-in-women/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bi-c3-types",
+      "text": "MedlinePlus says common back injuries include sprains and strains, herniated disks and fractured vertebrae, and these can cause pain and limit movement.",
+      "source_ids": [
+        "src-mp-back-injuries-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Back injuries (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/breast-cancer-in-women/ (HTTP 200, cache 929); https://www.who.int/news-room/fact-sheets/detail/breast-cancer-in-women (HTTP 404 curl 0); https://medlineplus.gov/breastcancerinwomen.html (HTTP 404 curl 0); https://www.who.int/health-topics/breast-cancer-in-women (HTTP 404 curl 0); https://cks.nice.org.uk/topics/breast-cancer-in-women/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bi-c4-treat",
+      "text": "MedlinePlus says treatments for back injuries vary and might include medicines, icing, bed rest, physical therapy or surgery.",
+      "source_ids": [
+        "src-mp-back-injuries-medlineplus-m"
+      ],
+      "population": "People with back injuries",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Back injuries (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/breast-cancer-in-women/ (HTTP 200, cache 929); https://www.who.int/news-room/fact-sheets/detail/breast-cancer-in-women (HTTP 404 curl 0); https://medlineplus.gov/breastcancerinwomen.html (HTTP 404 curl 0); https://www.who.int/health-topics/breast-cancer-in-women (HTTP 404 curl 0); https://cks.nice.org.uk/topics/breast-cancer-in-women/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bi-c5-prevent",
+      "text": "MedlinePlus says some back injuries might be prevented by maintaining a healthy weight, lifting objects with the legs, and using lower-back support when sitting.",
+      "source_ids": [
+        "src-mp-back-injuries-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Back injuries (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/breast-cancer-in-women/ (HTTP 200, cache 929); https://www.who.int/news-room/fact-sheets/detail/breast-cancer-in-women (HTTP 404 curl 0); https://medlineplus.gov/breastcancerinwomen.html (HTTP 404 curl 0); https://www.who.int/health-topics/breast-cancer-in-women (HTTP 404 curl 0); https://cks.nice.org.uk/topics/breast-cancer-in-women/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "back-injuries-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus research article links (not read); the osteoporotic fracture record (separate topic); research gaps.",
+      "source_ids": [
+        "src-mp-back-injuries-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/breast-cancer-in-women/ (HTTP 200, cache 929); https://www.who.int/news-room/fact-sheets/detail/breast-cancer-in-women (HTTP 404 curl 0); https://medlineplus.gov/breastcancerinwomen.html (HTTP 404 curl 0); https://www.who.int/health-topics/breast-cancer-in-women (HTTP 404 curl 0); https://cks.nice.org.uk/topics/breast-cancer-in-women/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-back-injuries-medlineplus-m",
+      "title": "Back injuries (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/backinjuries.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1401).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

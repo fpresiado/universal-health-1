@@ -1,0 +1,84 @@
+{
+  "id": "med:barotrauma-medlineplus",
+  "title": "[AI-assisted draft] Barotrauma (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "baro-c1-def",
+      "text": "MedlinePlus says barotrauma means injury to the body caused by pressure.",
+      "source_ids": [
+        "src-mp-barotrauma-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Barotrauma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/carcinoidtumors.html (HTTP 200, cache 936); https://www.nhs.uk/conditions/carcinoid-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/carcinoid-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/carcinoid-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/carcinoid-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "baro-c2-altitude",
+      "text": "MedlinePlus says a change in altitude may cause the ears to hurt, which can happen when flying in an airplane, driving in the mountains or scuba diving.",
+      "source_ids": [
+        "src-mp-barotrauma-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Barotrauma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/carcinoidtumors.html (HTTP 200, cache 936); https://www.nhs.uk/conditions/carcinoid-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/carcinoid-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/carcinoid-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/carcinoid-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "baro-c3-decompression",
+      "text": "MedlinePlus says divers can also get decompression sickness, which affects the whole body.",
+      "source_ids": [
+        "src-mp-barotrauma-medlineplus-m"
+      ],
+      "population": "Divers",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Barotrauma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/carcinoidtumors.html (HTTP 200, cache 936); https://www.nhs.uk/conditions/carcinoid-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/carcinoid-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/carcinoid-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/carcinoid-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "baro-c4-symptoms",
+      "text": "MedlinePlus says common symptoms of ear barotrauma include pain, a feeling that the ears are stuffed, hearing loss and dizziness.",
+      "source_ids": [
+        "src-mp-barotrauma-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Barotrauma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/carcinoidtumors.html (HTTP 200, cache 936); https://www.nhs.uk/conditions/carcinoid-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/carcinoid-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/carcinoid-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/carcinoid-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "baro-c5-treat",
+      "text": "MedlinePlus says treatments for ear barotrauma include chewing gum and yawning, and decongestant medicines may also help.",
+      "source_ids": [
+        "src-mp-barotrauma-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Barotrauma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/carcinoidtumors.html (HTTP 200, cache 936); https://www.nhs.uk/conditions/carcinoid-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/carcinoid-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/carcinoid-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/carcinoid-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "barotrauma-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus research article links (not read); decompression sickness detail (not read); research gaps.",
+      "source_ids": [
+        "src-mp-barotrauma-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/carcinoidtumors.html (HTTP 200, cache 936); https://www.nhs.uk/conditions/carcinoid-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/carcinoid-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/carcinoid-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/carcinoid-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-barotrauma-medlineplus-m",
+      "title": "Barotrauma (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/barotrauma.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1407).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

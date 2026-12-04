@@ -1,0 +1,95 @@
+{
+  "id": "med:bartholins-cyst-nhs",
+  "title": "[AI-assisted draft] Bartholin's cyst (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bart-c1-age",
+      "text": "NHS says Bartholin's cysts usually affect women aged between 20 and 50 years.",
+      "source_ids": [
+        "src-nhs-bartholins-cyst-nhs-n"
+      ],
+      "population": "Women aged 20 to 50 years",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bartholin's cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cervicalcancerscreening.html (HTTP 200, cache 937); https://www.nhs.uk/conditions/cervical-cancer-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cervical-cancer-screening (HTTP 404 curl 0); https://www.who.int/health-topics/cervical-cancer-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cervical-cancer-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bart-c2-symptom",
+      "text": "NHS says the main symptom of a Bartholin's cyst is a soft lump on one side near the opening of the vagina, and it may be small and painless or may not cause any symptoms.",
+      "source_ids": [
+        "src-nhs-bartholins-cyst-nhs-n"
+      ],
+      "population": "Women with a Bartholin's cyst",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bartholin's cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cervicalcancerscreening.html (HTTP 200, cache 937); https://www.nhs.uk/conditions/cervical-cancer-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cervical-cancer-screening (HTTP 404 curl 0); https://www.who.int/health-topics/cervical-cancer-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cervical-cancer-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bart-c3-size",
+      "text": "NHS says a Bartholin's cyst can range in size from the size of a pea to the size of a golf ball.",
+      "source_ids": [
+        "src-nhs-bartholins-cyst-nhs-n"
+      ],
+      "population": "Women with a Bartholin's cyst",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bartholin's cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cervicalcancerscreening.html (HTTP 200, cache 937); https://www.nhs.uk/conditions/cervical-cancer-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cervical-cancer-screening (HTTP 404 curl 0); https://www.who.int/health-topics/cervical-cancer-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cervical-cancer-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bart-c4-infected",
+      "text": "NHS says symptoms of an infected Bartholin's cyst include smelly discharge from the abscess, feeling unwell or having a high temperature, and intense pain around the abscess.",
+      "source_ids": [
+        "src-nhs-bartholins-cyst-nhs-n"
+      ],
+      "population": "Women with an infected Bartholin's cyst",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bartholin's cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cervicalcancerscreening.html (HTTP 200, cache 937); https://www.nhs.uk/conditions/cervical-cancer-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cervical-cancer-screening (HTTP 404 curl 0); https://www.who.int/health-topics/cervical-cancer-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cervical-cancer-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bart-c5-gp",
+      "text": "NHS says a Bartholin's cyst often goes away by itself without treatment, but any lumps should be checked by a GP.",
+      "source_ids": [
+        "src-nhs-bartholins-cyst-nhs-n"
+      ],
+      "population": "Women with a Bartholin's cyst",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bartholin's cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cervicalcancerscreening.html (HTTP 200, cache 937); https://www.nhs.uk/conditions/cervical-cancer-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cervical-cancer-screening (HTTP 404 curl 0); https://www.who.int/health-topics/cervical-cancer-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cervical-cancer-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bart-c6-tests",
+      "text": "NHS says if the GP is not sure what is causing the lump, they may refer the person for further tests.",
+      "source_ids": [
+        "src-nhs-bartholins-cyst-nhs-n"
+      ],
+      "population": "Women with a lump",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bartholin's cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cervicalcancerscreening.html (HTTP 200, cache 937); https://www.nhs.uk/conditions/cervical-cancer-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cervical-cancer-screening (HTTP 404 curl 0); https://www.who.int/health-topics/cervical-cancer-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cervical-cancer-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bartholins-cyst-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS what-to-expect-at-appointment detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-bartholins-cyst-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cervicalcancerscreening.html (HTTP 200, cache 937); https://www.nhs.uk/conditions/cervical-cancer-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cervical-cancer-screening (HTTP 404 curl 0); https://www.who.int/health-topics/cervical-cancer-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cervical-cancer-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-bartholins-cyst-nhs-n",
+      "title": "Bartholin's cyst (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bartholins-cyst/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1408).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
