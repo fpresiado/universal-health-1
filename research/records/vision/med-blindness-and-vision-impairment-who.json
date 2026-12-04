@@ -1,0 +1,106 @@
+{
+  "id": "med:blindness-and-vision-impairment-who",
+  "title": "[AI-assisted draft] Blindness and vision impairment (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bl-c1-prev",
+      "text": "WHO says globally, at least 2.2 billion people have a near or distance vision impairment.",
+      "source_ids": [
+        "src-who-blindness-and-vision-impairment-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a global estimate. Not clinically reviewed. Single source (Blindness and visual impairment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment (HTTP 200, cache 276); https://www.nhs.uk/conditions/blindness-and-vision-impairment/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/blindness-and-vision-impairment (HTTP 404 curl 0); https://medlineplus.gov/blindnessandvisionimpairment.html (HTTP 404 curl 0); https://www.who.int/health-topics/blindness-and-vision-impairment (HTTP 404 curl 0); https://cks.nice.org.uk/topics/blindness-and-vision-impairment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c2-prevented",
+      "text": "WHO says in at least 1 billion of these cases, or almost half, vision impairment could have been prevented or has yet to be addressed.",
+      "source_ids": [
+        "src-who-blindness-and-vision-impairment-who-w"
+      ],
+      "population": "People with vision impairment",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Blindness and visual impairment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment (HTTP 200, cache 276); https://www.nhs.uk/conditions/blindness-and-vision-impairment/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/blindness-and-vision-impairment (HTTP 404 curl 0); https://medlineplus.gov/blindnessandvisionimpairment.html (HTTP 404 curl 0); https://www.who.int/health-topics/blindness-and-vision-impairment (HTTP 404 curl 0); https://cks.nice.org.uk/topics/blindness-and-vision-impairment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c3-causes",
+      "text": "WHO says the leading causes of vision impairment and blindness are refractive errors and cataracts.",
+      "source_ids": [
+        "src-who-blindness-and-vision-impairment-who-w"
+      ],
+      "population": "People with vision impairment",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; global picture. Not clinically reviewed. Single source (Blindness and visual impairment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment (HTTP 200, cache 276); https://www.nhs.uk/conditions/blindness-and-vision-impairment/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/blindness-and-vision-impairment (HTTP 404 curl 0); https://medlineplus.gov/blindnessandvisionimpairment.html (HTTP 404 curl 0); https://www.who.int/health-topics/blindness-and-vision-impairment (HTTP 404 curl 0); https://cks.nice.org.uk/topics/blindness-and-vision-impairment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c4-age",
+      "text": "WHO says most people with vision impairment and blindness are over the age of 50 years.",
+      "source_ids": [
+        "src-who-blindness-and-vision-impairment-who-w"
+      ],
+      "population": "People with vision impairment",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Blindness and visual impairment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment (HTTP 200, cache 276); https://www.nhs.uk/conditions/blindness-and-vision-impairment/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/blindness-and-vision-impairment (HTTP 404 curl 0); https://medlineplus.gov/blindnessandvisionimpairment.html (HTTP 404 curl 0); https://www.who.int/health-topics/blindness-and-vision-impairment (HTTP 404 curl 0); https://cks.nice.org.uk/topics/blindness-and-vision-impairment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c5-spectacles",
+      "text": "WHO says 2 out of 3 people in low-income countries who need eyeglasses do not have access to them.",
+      "source_ids": [
+        "src-who-blindness-and-vision-impairment-who-w"
+      ],
+      "population": "People in low-income countries who need eyeglasses",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Blindness and visual impairment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment (HTTP 200, cache 276); https://www.nhs.uk/conditions/blindness-and-vision-impairment/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/blindness-and-vision-impairment (HTTP 404 curl 0); https://medlineplus.gov/blindnessandvisionimpairment.html (HTTP 404 curl 0); https://www.who.int/health-topics/blindness-and-vision-impairment (HTTP 404 curl 0); https://cks.nice.org.uk/topics/blindness-and-vision-impairment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c6-cataract",
+      "text": "WHO says 1 in 2 people globally who need cataract surgery cannot access that surgery.",
+      "source_ids": [
+        "src-who-blindness-and-vision-impairment-who-w"
+      ],
+      "population": "People who need cataract surgery",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Blindness and visual impairment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment (HTTP 200, cache 276); https://www.nhs.uk/conditions/blindness-and-vision-impairment/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/blindness-and-vision-impairment (HTTP 404 curl 0); https://medlineplus.gov/blindnessandvisionimpairment.html (HTTP 404 curl 0); https://www.who.int/health-topics/blindness-and-vision-impairment (HTTP 404 curl 0); https://cks.nice.org.uk/topics/blindness-and-vision-impairment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c7-cost",
+      "text": "WHO says the annual global productivity loss from vision impairment is estimated at about US$ 411 billion, in purchasing power parity terms.",
+      "source_ids": [
+        "src-who-blindness-and-vision-impairment-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Blindness and visual impairment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment (HTTP 200, cache 276); https://www.nhs.uk/conditions/blindness-and-vision-impairment/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/blindness-and-vision-impairment (HTTP 404 curl 0); https://medlineplus.gov/blindnessandvisionimpairment.html (HTTP 404 curl 0); https://www.who.int/health-topics/blindness-and-vision-impairment (HTTP 404 curl 0); https://cks.nice.org.uk/topics/blindness-and-vision-impairment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "blindness-and-vision-impairment-who-coverage",
+      "text": "Not written as claims in this record: eye care services in detail; the cost gap for addressing unmet need; diabetic retinopathy and other causes by name; research gaps. The NHS, MedlinePlus and WHO health-topic URLs for this item return a not-found error; the WHO fact sheet is the only usable page.",
+      "source_ids": [
+        "src-who-blindness-and-vision-impairment-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment (HTTP 200, cache 276); https://www.nhs.uk/conditions/blindness-and-vision-impairment/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/blindness-and-vision-impairment (HTTP 404 curl 0); https://medlineplus.gov/blindnessandvisionimpairment.html (HTTP 404 curl 0); https://www.who.int/health-topics/blindness-and-vision-impairment (HTTP 404 curl 0); https://cks.nice.org.uk/topics/blindness-and-vision-impairment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-blindness-and-vision-impairment-who-w",
+      "title": "Blindness and visual impairment (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 276).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Blindness and visual impairment (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
