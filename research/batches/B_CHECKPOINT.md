@@ -592,3 +592,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B157: rows 745 to 750: 5 records from full-page reads; row 745 no usable source (URL tried logged); validator 0; claim hits 0; URL check 0 missing; 2 screen flags read, false positives; men's health wording fix
 - B_GAP_B158: rows 751 to 756: 5 records from full-page reads (metabolic syndrome combined); row 752 no usable source (NHS cache stub; MedlinePlus alternative already cited, not rewritten); validator 0; claim hits 0; URL check 0 missing; 5 screen flags read, all false positives
 - B_GAP_B159: rows 757 to 762 written from full-page reads; 6 records (single-source); validator 0; claim hits 0; URL check 0 missing; 6 screen flags read, all false positives
+- B_GAP_B160: rows 763 to 768 written from full-page reads; 6 records (moles and motion sickness combined); validator 0; claim hits 0; URL check 0 missing; 4 screen flags read, all false positives or accurate paraphrases
