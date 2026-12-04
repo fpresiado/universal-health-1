@@ -1,0 +1,111 @@
+{
+  "id": "med:copd",
+  "title": "[AI-assisted draft] Chronic obstructive pulmonary disease (COPD): definition, burden, causes, symptoms, diagnosis, treatment overview, emergency signs",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "copd-c1-definition",
+      "text": "COPD is a common lung disease that restricts airflow and makes breathing difficult; it is sometimes called emphysema or chronic bronchitis. Emphysema refers to damage to the air sacs; chronic bronchitis refers to chronic cough with phlegm from airway inflammation (WHO). The NHS page describes it as a condition that causes coughing and shortness of breath, with no cure.",
+      "source_ids": ["src-who-copd", "src-nhs-copd", "src-medlineplus-copd"],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Definition from three pages with no evidence grade. MedlinePlus names chronic bronchitis and emphysema as the two main forms. Not clinically reviewed."
+    },
+    {
+      "id": "copd-c2-burden",
+      "text": "The WHO fact sheet states that COPD is the third leading cause of death worldwide, causing 3.4 million deaths in 2023 (about 6% of all global deaths); nearly 90% of COPD deaths in people under 70 occur in low- and middle-income countries; and COPD is the seventh leading cause of poor health measured by disability-adjusted life years.",
+      "source_ids": ["src-who-copd"],
+      "population": "Adults, global",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the WHO fact sheet dated 10 June 2026. Not checked against the underlying data tables, which were not read. Not clinically reviewed."
+    },
+    {
+      "id": "copd-c3-causes-risk",
+      "text": "Smoking is the main risk factor: MedlinePlus states that up to 75% of people who have COPD smoke or used to smoke. The WHO fact sheet states that tobacco accounts for over 70% of COPD cases in high-income countries and 30-40% in low- and middle-income countries, where household air pollution from solid fuel cooking and heating is a major factor. Other factors: occupational dusts, fumes and chemicals (WHO, NHS); childhood asthma or a lung condition in childhood (WHO, NHS); poor growth before birth, prematurity and severe childhood chest infections (WHO); and alpha-1 antitrypsin deficiency, a rare genetic cause (WHO). MedlinePlus states that most people with COPD are at least 40 when symptoms begin.",
+      "source_ids": ["src-medlineplus-copd", "src-who-copd", "src-nhs-copd"],
+      "population": "Adults",
+      "jurisdiction": "US (MedlinePlus), global (WHO) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Risk statements from three pages. The MedlinePlus 'up to 75%' figure and the WHO proportions are recorded as stated and were not checked against the underlying studies. The WHO page gives the household-air-pollution point without a figure. Not clinically reviewed."
+    },
+    {
+      "id": "copd-c4-symptoms-flareups",
+      "text": "Symptoms include difficulty breathing, a chronic cough sometimes with phlegm, wheezing and tiredness; they usually start gradually and get worse over time (WHO, NHS). Flare-ups are periods when symptoms get worse, often lasting a few days, and may be triggered by chest infections, smoke, strong smells, and very hot, cold or windy weather (WHO, NHS). MedlinePlus states that symptoms may be absent or mild at first.",
+      "source_ids": ["src-who-copd", "src-nhs-copd", "src-medlineplus-copd"],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Symptom and trigger lists from three pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "copd-c5-related-conditions",
+      "text": "People with COPD have a higher risk of lung infections such as flu or pneumonia, lung cancer, heart problems, weak muscles and brittle bones, and depression and anxiety (WHO). COPD and asthma share symptoms and a person can have both (WHO).",
+      "source_ids": ["src-who-copd"],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement from a WHO fact sheet with no evidence grade and no risk figures. Not clinically reviewed."
+    },
+    {
+      "id": "copd-c6-diagnosis",
+      "text": "Diagnosis is suspected from typical symptoms and confirmed by spirometry, a breathing test measuring how the lungs work (WHO). The NHS page says the GP asks about smoking and job history and may order spirometry, a chest X-ray and blood tests. In low- and middle-income countries spirometry is often not available, so diagnosis may be missed (WHO).",
+      "source_ids": ["src-who-copd", "src-nhs-copd", "src-medlineplus-copd"],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Diagnostic description with no evidence grade. Spirometry accuracy and cut-offs are not stated on these pages, so none are recorded. MedlinePlus diagnosis sections were not read in full. Not clinically reviewed."
+    },
+    {
+      "id": "copd-c7-treatment-overview",
+      "text": "COPD cannot be cured, but symptoms can improve with stopping smoking, avoiding air pollution and getting vaccines. Stopping smoking is described by MedlinePlus as the most important step. Vaccines for flu and pneumococcal pneumonia are recommended because people with COPD are at higher risk of serious disease from them (MedlinePlus). Treatments named across the pages: inhalers that widen the airways, inhaled steroids for flare-ups, mucus-thinning tablets, an airway clearance device (NHS); pulmonary rehabilitation (WHO); home oxygen for severe COPD with low blood oxygen (MedlinePlus, NHS); surgery as a last resort, for example to remove damaged lung tissue (MedlinePlus, NHS).",
+      "source_ids": ["src-who-copd", "src-nhs-copd", "src-medlineplus-copd"],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No drug names with doses, durations or thresholds are recorded (medication dosing is a clinical review item). Oxygen prescription thresholds are not stated on the pages read. Not clinically reviewed."
+    },
+    {
+      "id": "copd-c8-emergency",
+      "text": "The NHS page says to call 999 or go to A&E for severe difficulty breathing, a chest that feels tight or heavy, pain spreading to the arms, back, neck or jaw, lips or skin turning very pale, blue or grey, or sudden confusion. Urgent GP or NHS 111 contact is advised for more breathlessness than usual, coughing up blood, leg pain or swelling, or palpitations. MedlinePlus says to seek emergency care for severe symptoms such as trouble catching breath or talking, and to call the provider for worsening symptoms or signs of infection such as fever.",
+      "source_ids": ["src-nhs-copd", "src-medlineplus-copd"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "UK emergency wording (999, 111). The US emergency number was not read in this session and is not recorded. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-medlineplus-copd",
+      "title": "Chronic Obstructive Pulmonary Disease (COPD)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/copd.html",
+      "accessed": "2026-12-04",
+      "published": "2026-09-18",
+      "locator": "Page sections read: 'What is COPD?', 'What causes COPD?', 'What are the symptoms of COPD?', 'How is COPD diagnosed?', 'What are the treatments for COPD?', emergency section, prevention section. Page states 'updated September 18, 2026'. Diagnosis tests subsections not read in full.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-copd",
+      "title": "Chronic obstructive pulmonary disease (COPD)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
+      "accessed": "2026-12-04",
+      "published": "2026-11-02",
+      "locator": "Page sections: 'Symptoms of COPD', 'COPD flare-ups', 'Causes of COPD', 'When and where to get medical help', 'Tests for COPD', 'Treatments for COPD'. Page states 'Page last reviewed: 2 November 2026'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-who-copd",
+      "title": "Chronic obstructive pulmonary disease (COPD), fact sheet",
+      "issuer": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)",
+      "accessed": "2026-12-04",
+      "published": "2026-06-10",
+      "locator": "Fact sheet sections: 'Key facts', 'Overview', 'Symptoms', 'Causes', 'Treatment'. Page dated 10 June 2026.",
+      "license": "UNVERIFIED: WHO reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
