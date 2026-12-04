@@ -1,0 +1,96 @@
+{
+  "id": "med:lower-urinary-tract-symptoms-men",
+  "title": "[AI-assisted draft] Lower urinary tract symptoms in men: assessment and management (NICE CG97)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "luts-c1-tests",
+      "text": "The guideline says not to routinely offer cystoscopy, imaging of the upper urinary tract, flow-rate measurement or post-void residual volume measurement to men with uncomplicated LUTS at initial assessment.",
+      "source_ids": [
+        "src-nice-cg97"
+      ],
+      "population": "Men with uncomplicated LUTS at initial assessment",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "luts-c2-baseline",
+      "text": "The guideline says to offer men considering any treatment for LUTS an assessment of baseline symptoms with a validated symptom score (for example, the IPSS).",
+      "source_ids": [
+        "src-nice-cg97"
+      ],
+      "population": "Men considering any treatment for LUTS",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "luts-c3-referral",
+      "text": "The guideline says to offer men with bothersome LUTS referral for specialist assessment if they have not responded to conservative management or drug treatment, and to refer men with LUTS complicated by recurrent urinary tract infection, retention, renal impairment or suspected urological cancer.",
+      "source_ids": [
+        "src-nice-cg97"
+      ],
+      "population": "Men with bothersome LUTS",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "luts-c4-drug",
+      "text": "The guideline says to offer drug treatment to men with bothersome LUTS only when conservative management options have been unsuccessful or are not appropriate.",
+      "source_ids": [
+        "src-nice-cg97"
+      ],
+      "population": "Men with bothersome LUTS",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "luts-c5-containment",
+      "text": "For storage LUTS, particularly urinary incontinence, the guideline says to offer temporary containment products until a diagnosis and management plan have been discussed, and to offer supervised bladder training, fluid and lifestyle advice to men with storage LUTS suggestive of overactive bladder.",
+      "source_ids": [
+        "src-nice-cg97"
+      ],
+      "population": "Men with storage LUTS",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "luts-c6-clamps",
+      "text": "The guideline says not to offer penile clamps to men with storage LUTS, particularly urinary incontinence.",
+      "source_ids": [
+        "src-nice-cg97"
+      ],
+      "population": "Men with storage LUTS",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "luts-c7-coverage",
+      "text": "Drug choice and dosing for LUTS, and the surgical options, are not covered by the recommendation sentences read for this record.",
+      "source_ids": [
+        "src-nice-cg97"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-cg97",
+      "title": "Lower urinary tract symptoms in men: management (NICE clinical guideline CG97)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2010-05-23",
+      "locator": "NICE CG97 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

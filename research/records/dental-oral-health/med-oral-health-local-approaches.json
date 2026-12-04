@@ -1,0 +1,85 @@
+{
+  "id": "med:oral-health-local-approaches",
+  "title": "[AI-assisted draft] Oral health: local approaches for high-risk groups (NICE PH55)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "oh-c1-profiles",
+      "text": "The guideline recommends using local demographic and deprivation profiles to identify groups that may be at high risk of poor oral health.",
+      "source_ids": [
+        "src-nice-ph55"
+      ],
+      "population": "Local authorities and partners",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh-c2-tailored",
+      "text": "The guideline recommends tailored interventions for people at high risk of poor oral health who live independently in the community, which could include outreach for people who are homeless or who often change location.",
+      "source_ids": [
+        "src-nice-ph55"
+      ],
+      "population": "Adults at high risk of poor oral health living independently in the community",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation text read; the guideline's own examples are quoted in part only. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh-c3-toothbrushing",
+      "text": "The guideline says to consider commissioning a supervised tooth brushing scheme for primary schools in areas where children are at high risk of poor oral health, and, if resources are limited, to prioritise reception and year 1 (up to age 7).",
+      "source_ids": [
+        "src-nice-ph55"
+      ],
+      "population": "Children in primary schools in high-risk areas",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read. No effect size or evidence grade is stated in the text read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh-c4-packs",
+      "text": "The guideline says to consider giving midwives and health visitors free tooth brushing packs to offer to families in groups at high risk of poor oral health.",
+      "source_ids": [
+        "src-nice-ph55"
+      ],
+      "population": "Families in groups at high risk of poor oral health",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the guideline refers to Childsmile as an example (not read). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh-c5-time-off",
+      "text": "The guideline says to consider allowing people time off work to go to the dentist without losing pay.",
+      "source_ids": [
+        "src-nice-ph55"
+      ],
+      "population": "Adults in employment",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh-c6-coverage",
+      "text": "Effects of these local interventions on oral health outcomes and the evidence grade for each recommendation are not stated in the recommendation sentences read.",
+      "source_ids": [
+        "src-nice-ph55"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the sources read do not state these results. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ph55",
+      "title": "Oral health: local authorities and partners (NICE public health guideline PH55)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ph55/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2014-10-22",
+      "locator": "NICE PH55 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

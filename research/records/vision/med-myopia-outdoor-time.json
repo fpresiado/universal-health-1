@@ -1,0 +1,73 @@
+{
+  "id": "med:myopia-outdoor-time",
+  "title": "[AI-assisted draft] Myopia in children: increasing time outdoors (Cochrane review)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "out-c1-conclusion",
+      "text": "The review suggests that long-term interventions to increase time spent outdoors may potentially reduce the development of myopia in children; the abstract says the low certainty of evidence makes it difficult to draw conclusions.",
+      "source_ids": [
+        "src-pubmed-38864362"
+      ],
+      "population": "Children",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "low",
+      "limitations": "Abstract only. Evidence grade taken from the abstract's stated 'low certainty of evidence' wording. Not clinically reviewed. GRADING: source type: Cochrane systematic review abstract (secondary to the included trials). Evidence grade stated by the cited source: 'low certainty of evidence' (abstract wording for the conclusion). Enum value 'low' is taken from that wording. Not independently graded."
+    },
+    {
+      "id": "out-c2-two-years",
+      "text": "At two years the abstract reports a small mean difference in axial length (MD -0.04 mm, 95 per cent CI -0.07 to -0.01; 3 studies, 2,479 participants), with moderate-certainty evidence.",
+      "source_ids": [
+        "src-pubmed-38864362"
+      ],
+      "population": "Children",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "moderate",
+      "limitations": "Abstract only. Effect and certainty as stated in the abstract read. Not clinically reviewed. GRADING: source type: Cochrane systematic review abstract (secondary to the included trials). Evidence grade stated by the cited source: 'moderate-certainty evidence' (abstract wording for this outcome at two years). Enum value 'moderate' is taken from that wording. Not independently graded."
+    },
+    {
+      "id": "out-c3-one-year",
+      "text": "At one year the abstract reports a small mean difference in axial length (MD -0.04 mm, 95 per cent CI -0.09 to 0; 3 studies, 1,666 participants) with low-certainty evidence, and 95 per cent confidence intervals that include no benefit.",
+      "source_ids": [
+        "src-pubmed-38864362"
+      ],
+      "population": "Children",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "low",
+      "limitations": "Abstract only. Effect and certainty as stated in the abstract read. Not clinically reviewed. GRADING: source type: Cochrane systematic review abstract (secondary to the included trials). Evidence grade stated by the cited source: 'low-certainty evidence' (abstract wording for this outcome at one year). Enum value 'low' is taken from that wording. Not independently graded."
+    },
+    {
+      "id": "out-c4-adverse",
+      "text": "No adverse events were reported by the included studies, according to the abstract read.",
+      "source_ids": [
+        "src-pubmed-38864362"
+      ],
+      "population": "Children",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The statement is as worded in the abstract; no grade is given. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "out-c5-coverage",
+      "text": "Changes in unaided distance visual acuity and quality of life were not reported by any included study, according to the abstract read.",
+      "source_ids": [
+        "src-pubmed-38864362"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract text read states this. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-38864362",
+      "title": "Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children.",
+      "issuer": "The Cochrane database of systematic reviews (PubMed PMID 38864362)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38864362/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 38864362). The PubMed page was not fetched. Full text not read. Year 2024. Abstract text read. Full review not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

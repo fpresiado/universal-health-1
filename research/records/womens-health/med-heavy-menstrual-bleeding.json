@@ -1,0 +1,107 @@
+{
+  "id": "med:heavy-menstrual-bleeding",
+  "title": "[AI-assisted draft] Heavy menstrual bleeding: assessment and management (NICE NG88)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hmb-c1-hormones",
+      "text": "The guideline says not to carry out female hormone testing for women with heavy menstrual bleeding (HMB), and not to carry out thyroid hormone testing unless other signs or symptoms of thyroid disease are present.",
+      "source_ids": [
+        "src-nice-ng88"
+      ],
+      "population": "Women with HMB",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hmb-c2-treat-first",
+      "text": "The guideline says to consider starting pharmacological treatment for HMB without investigating the cause if the woman's history or examination suggests a low risk of fibroids, uterine cavity abnormality, histological abnormality or adenomyosis.",
+      "source_ids": [
+        "src-nice-ng88"
+      ],
+      "population": "Women with HMB and a low suspected risk of structural causes",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hmb-c3-imaging",
+      "text": "The guideline says not to use saline infusion sonography or MRI as a first-line diagnostic tool for HMB, and not to use dilatation and curettage alone as a diagnostic tool for HMB.",
+      "source_ids": [
+        "src-nice-ng88"
+      ],
+      "population": "Women with HMB",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hmb-c4-lng-ius",
+      "text": "The guideline says to consider a levonorgestrel-releasing intrauterine system (LNG-IUS) as the first treatment for HMB in women who meet the criteria listed in the guideline. The list is not transcribed in this record.",
+      "source_ids": [
+        "src-nice-ng88"
+      ],
+      "population": "Women with HMB",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the criteria list was not read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hmb-c5-nsaid",
+      "text": "The guideline advises women to continue using NSAIDs and/or tranexamic acid for as long as they are found to be beneficial.",
+      "source_ids": [
+        "src-nice-ng88"
+      ],
+      "population": "Women with HMB",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hmb-c6-fibroids",
+      "text": "The guideline says the effectiveness of pharmacological treatments for HMB may be limited in women with fibroids substantially greater than 3 cm in diameter, and to consider specialist referral for fibroids of 3 cm or more.",
+      "source_ids": [
+        "src-nice-ng88"
+      ],
+      "population": "Women with HMB and fibroids",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hmb-c7-ulipristal",
+      "text": "The guideline advises that ulipristal acetate can be associated with serious liver injury leading to liver failure, and asks clinicians to tell women the signs and symptoms to look out for.",
+      "source_ids": [
+        "src-nice-ng88"
+      ],
+      "population": "Women offered ulipristal acetate for HMB",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hmb-c8-coverage",
+      "text": "Surgical options (endometrial ablation, hysterectomy, uterine artery embolisation and myomectomy) are only partly covered by the sentences read; the full treatment algorithm is not summarised in this record.",
+      "source_ids": [
+        "src-nice-ng88"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng88",
+      "title": "Heavy menstrual bleeding: assessment and management (NICE guideline NG88)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng88/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2018-03-14",
+      "locator": "NICE NG88 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

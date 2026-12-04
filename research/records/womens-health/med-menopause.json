@@ -1,0 +1,129 @@
+{
+  "id": "med:menopause",
+  "title": "[AI-assisted draft] Menopause: diagnosis and management (NICE NG23)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "men-c1-symptoms",
+      "text": "The guideline says menopause symptoms may vary from minor to severe and may be experienced over short or long time periods.",
+      "source_ids": [
+        "src-nice-ng23"
+      ],
+      "population": "People experiencing menopause",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "men-c2-fsh",
+      "text": "The guideline says not to use a follicle-stimulating hormone (FSH) blood test to identify menopause in people using combined oestrogen and progestogen contraception or high-dose progestogen.",
+      "source_ids": [
+        "src-nice-ng23"
+      ],
+      "population": "People using combined oestrogen and progestogen contraception or high-dose progestogen",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "men-c3-tests",
+      "text": "The guideline lists laboratory and imaging tests not to be used to identify perimenopause or menopause in people aged 45 or over. The list is not transcribed in this record.",
+      "source_ids": [
+        "src-nice-ng23"
+      ],
+      "population": "People aged 45 or over",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the list was not read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "men-c4-hrt",
+      "text": "The guideline says to offer HRT to people with vasomotor symptoms associated with menopause, after discussing benefits and risks.",
+      "source_ids": [
+        "src-nice-ng23"
+      ],
+      "population": "People with vasomotor symptoms associated with menopause",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "men-c5-ssri",
+      "text": "The guideline says not to routinely offer SSRIs, SNRIs or clonidine as first-line treatment for vasomotor symptoms alone.",
+      "source_ids": [
+        "src-nice-ng23"
+      ],
+      "population": "People with vasomotor symptoms alone",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "men-c6-vaginal",
+      "text": "The guideline says to offer vaginal oestrogen to people with genitourinary symptoms associated with menopause, including those using systemic HRT, and to review regularly.",
+      "source_ids": [
+        "src-nice-ng23"
+      ],
+      "population": "People with genitourinary symptoms associated with menopause",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "men-c7-laser",
+      "text": "The guideline says not to offer vaginal laser treatment for genitourinary symptoms associated with menopause unless as part of a randomised controlled trial.",
+      "source_ids": [
+        "src-nice-ng23"
+      ],
+      "population": "People with genitourinary symptoms associated with menopause",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "men-c8-unregulated",
+      "text": "The guideline says to explain to people with menopause-associated symptoms that the efficacy and safety of unregulated hormone preparations are unknown.",
+      "source_ids": [
+        "src-nice-ng23"
+      ],
+      "population": "People with menopause-associated symptoms",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "men-c9-early",
+      "text": "The guideline says to offer psychological support to people with early menopause (between 40 and 44) who are distressed by their diagnosis or its consequences.",
+      "source_ids": [
+        "src-nice-ng23"
+      ],
+      "population": "People with early menopause aged 40 to 44 who are distressed",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "men-c10-coverage",
+      "text": "Individual HRT regimens, contraindications and the management of people with a personal history of breast cancer beyond the sentences above are not covered by the sentences read.",
+      "source_ids": [
+        "src-nice-ng23"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng23",
+      "title": "Menopause: diagnosis and management (NICE guideline NG23)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng23/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2015-11-12",
+      "locator": "NICE NG23 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

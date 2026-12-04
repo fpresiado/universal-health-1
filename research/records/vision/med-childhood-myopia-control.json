@@ -1,0 +1,62 @@
+{
+  "id": "med:childhood-myopia-control",
+  "title": "[AI-assisted draft] Childhood myopia: interventions to slow progression (Cochrane network meta-analysis)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "myo-c1-progression",
+      "text": "The living network meta-analysis finds that optical, pharmacological, light and behavioural interventions may slow myopia progression in children, although results were often heterogeneous.",
+      "source_ids": [
+        "src-pubmed-39945354"
+      ],
+      "population": "Children up to 18 years old with myopia",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The review's 'may' and 'heterogeneous' wording is reproduced; no grade is given in the text read. Not clinically reviewed. GRADING: source type: network meta-analysis abstract (secondary to the included trials; no certainty rating stated in the abstract text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "myo-c2-duration",
+      "text": "Less evidence is available for two years and beyond, so the sustained effect of these interventions is uncertain.",
+      "source_ids": [
+        "src-pubmed-39945354"
+      ],
+      "population": "Children up to 18 years old with myopia",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The duration statement is the review's own. Not clinically reviewed. GRADING: source type: network meta-analysis abstract (secondary to the included trials; no certainty rating stated in the abstract text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "myo-c3-safety",
+      "text": "Adverse events and treatment adherence were not consistently reported across the included trials; two studies reported quality of life, with little to no difference between intervention and control groups.",
+      "source_ids": [
+        "src-pubmed-39945354"
+      ],
+      "population": "Children up to 18 years old with myopia",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. Reporting statements as worded in the abstract read. Not clinically reviewed. GRADING: source type: network meta-analysis abstract (secondary to the included trials; no certainty rating stated in the abstract text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "myo-c4-coverage",
+      "text": "Firm conclusions on the relative costs or efficiency of myopia control strategies are not drawn by the review, so this record makes no cost claim.",
+      "source_ids": [
+        "src-pubmed-39945354"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract read states that firm conclusions could not be drawn. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-39945354",
+      "title": "Interventions for myopia control in children: a living systematic review and network meta-analysis.",
+      "issuer": "The Cochrane database of systematic reviews (PubMed PMID 39945354)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39945354/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 39945354). The PubMed page was not fetched. Full text not read. Year 2025. Abstract text read (latest search 19 February 2024). Full review not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

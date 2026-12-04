@@ -110,3 +110,21 @@ Not retrieved in this round: none. PubMed abstract fetch for PMID 37965923 retri
 Skipped for this round: the PubMed abstract for PMID 39951396 was read up to the subgroup and pooled-result sentences only; the optimal dose result is recorded as not stated in the text read.
 
 Next: round 2 (dental and oral health, vision, women's and men's health), then rounds 3 and 4 for the remaining categories. A-B.7 single-source pass not yet started.
+
+### Taxonomy round 2 (update 2026-12-04)
+
+New records (8), validated in a scratch copy (Records inspected 67, exit 0). GRADING line on every claim; "Not clinically reviewed." in every limitation; one coverage claim per record; no percentage signs in any claim field (the myopia outdoor-time record's confidence-interval wording was changed to "95 per cent CI" before commit).
+
+- dental-oral-health/med-oral-health-local-approaches.json: NICE PH55 (published 2014-10-22), recommendation sentences read from the recommendations chapter.
+- dental-oral-health/med-dental-caries-silver-diamine-fluoride.json: PubMed PMID 39508296 (Cochrane review 2024; abstract only).
+- vision/med-childhood-myopia-control.json: PubMed PMID 39945354 (Cochrane living network meta-analysis 2025; abstract only).
+- vision/med-myopia-outdoor-time.json: PubMed PMID 38864362 (Cochrane review 2024; abstract only). Evidence values low, moderate and low come from the abstract's stated GRADE wording.
+- womens-health/med-endometriosis.json: NICE NG73 (published 2017-09-06).
+- womens-health/med-heavy-menstrual-bleeding.json: NICE NG88 (published 2018-03-14).
+- womens-health/med-menopause.json: NICE NG23 (published 2015-11-12).
+- mens-health/med-lower-urinary-tract-symptoms-men.json: NICE CG97 (published 2010-05-23; last updated 2015-06-03 as shown on the page).
+
+NOT RETRIEVED (this round):
+- WHO fact sheet on blindness and visual impairment (https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment): curl exit 28, "Operation timed out after 60001 milliseconds with 0 bytes received" (HTTP code 000). Not retried and not routed around. The vision records use Cochrane abstracts instead.
+
+Still open from the taxonomy list after round 2: a third dental record, a second men's health record, and rounds 3 and 4 (adolescent and paediatric, rehabilitation, nutrition, emergency and poisoning, palliative care, environmental and occupational, plus the remaining categories). A-B.7 single-source pass not yet started.

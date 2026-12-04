@@ -1,0 +1,118 @@
+{
+  "id": "med:endometriosis",
+  "title": "[AI-assisted draft] Endometriosis: diagnosis, pain management and surgery (NICE NG73)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "endo-c1-long-term",
+      "text": "The guideline says endometriosis can be a long-term condition with a significant physical, sexual, psychological and social impact.",
+      "source_ids": [
+        "src-nice-ng73"
+      ],
+      "population": "Women or people with suspected or confirmed endometriosis",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "endo-c2-ultrasound",
+      "text": "The guideline says to offer a transvaginal ultrasound scan to women or people with suspected endometriosis, even if the pelvic or abdominal examination is normal. The purposes listed are not transcribed in this record.",
+      "source_ids": [
+        "src-nice-ng73"
+      ],
+      "population": "Women or people with suspected endometriosis",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the purpose list was not read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "endo-c3-ca125",
+      "text": "The guideline says not to use serum CA125 to diagnose endometriosis.",
+      "source_ids": [
+        "src-nice-ng73"
+      ],
+      "population": "Women or people with suspected endometriosis",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "endo-c4-first-line",
+      "text": "The guideline suggests a short trial (for example, 3 months) of paracetamol or an NSAID, alone or in combination, as first-line management of endometriosis-related pain.",
+      "source_ids": [
+        "src-nice-ng73"
+      ],
+      "population": "Women or people with endometriosis-related pain",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "endo-c5-hormonal",
+      "text": "The guideline says to offer hormonal treatment (for example, the combined oral contraceptive pill or a progestogen) to women or people with suspected, confirmed or recurrent endometriosis.",
+      "source_ids": [
+        "src-nice-ng73"
+      ],
+      "population": "Women or people with suspected, confirmed or recurrent endometriosis",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "endo-c6-fertility",
+      "text": "The guideline says not to offer hormonal treatment, alone or with surgery, to women or people with endometriosis who are trying to conceive, because it does not improve spontaneous pregnancy rates.",
+      "source_ids": [
+        "src-nice-ng73"
+      ],
+      "population": "Women or people with endometriosis who are trying to conceive",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "endo-c7-surgery",
+      "text": "The guideline says to offer excision or ablation of endometriosis plus adhesiolysis for endometriosis not involving the bowel, bladder or ureter, because this improves the chance of spontaneous pregnancy.",
+      "source_ids": [
+        "src-nice-ng73"
+      ],
+      "population": "Women or people with endometriosis not involving the bowel, bladder or ureter",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "endo-c8-herbal",
+      "text": "The guideline advises that the available evidence does not support the use of traditional Chinese medicine or other Chinese herbal medicines or supplements for treating endometriosis.",
+      "source_ids": [
+        "src-nice-ng73"
+      ],
+      "population": "Women or people with endometriosis",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "endo-c9-coverage",
+      "text": "Referral thresholds and the full list of surgical options are not transcribed in this record, and the guideline's referral criteria are not covered by the sentences read.",
+      "source_ids": [
+        "src-nice-ng73"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng73",
+      "title": "Endometriosis: diagnosis and management (NICE guideline NG73)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng73/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2017-09-06",
+      "locator": "NICE NG73 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

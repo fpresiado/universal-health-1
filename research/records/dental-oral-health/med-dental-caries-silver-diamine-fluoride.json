@@ -1,0 +1,84 @@
+{
+  "id": "med:dental-caries-silver-diamine-fluoride",
+  "title": "[AI-assisted draft] Dental caries: silver diamine fluoride (Cochrane review)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sdf-c1-root",
+      "text": "The Cochrane review states that silver diamine fluoride (SDF) probably helps prevent new root caries compared with placebo or no treatment.",
+      "source_ids": [
+        "src-pubmed-39508296"
+      ],
+      "population": "Children and adults with or without carious lesions",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The abstract uses 'probably' without a GRADE label, so no grade is recorded. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdf-c2-arrest",
+      "text": "Compared with placebo or no treatment, SDF may offer benefit in caries arrest, according to the abstract read.",
+      "source_ids": [
+        "src-pubmed-39508296"
+      ],
+      "population": "Children and adults with carious lesions",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The abstract's wording ('may offer benefit') is reproduced; no GRADE label is given in the text read for this statement. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdf-c3-varnish",
+      "text": "Compared with fluoride varnish, SDF may offer little or no benefit in preventing new caries in the primary dentition.",
+      "source_ids": [
+        "src-pubmed-39508296"
+      ],
+      "population": "Children with primary teeth",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. No GRADE label is given for this statement in the text read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdf-c4-comparison",
+      "text": "The review could not establish whether one SDF treatment approach was better than another, or how SDF compared with other treatments, because of very low-certainty evidence.",
+      "source_ids": [
+        "src-pubmed-39508296"
+      ],
+      "population": "Children and adults with carious lesions",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "very_low",
+      "limitations": "Abstract only. The 'very low-certainty evidence' wording is the review's own. Not clinically reviewed. GRADING: source type: Cochrane systematic review abstract (secondary to the included trials). Evidence grade stated by the cited source: 'very low-certainty evidence' (abstract wording for this comparison). Enum value 'very_low' is taken from that wording. Not independently graded."
+    },
+    {
+      "id": "sdf-c5-staining",
+      "text": "The abstract says the impact of SDF staining of teeth was poorly reported, and the evidence for adverse effects is very uncertain.",
+      "source_ids": [
+        "src-pubmed-39508296"
+      ],
+      "population": "Children and adults receiving SDF",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The review's 'very uncertain' wording is not a GRADE label, so no grade is recorded. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdf-c6-coverage",
+      "text": "Results by age group, by tooth type and by concentration or frequency of SDF are not covered by the abstract text read.",
+      "source_ids": [
+        "src-pubmed-39508296"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "International (Cochrane review)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract text read does not give these results. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-39508296",
+      "title": "Topical silver diamine fluoride (SDF) for preventing and managing dental caries in children and adults.",
+      "issuer": "The Cochrane database of systematic reviews (PubMed PMID 39508296)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39508296/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 39508296). The PubMed page was not fetched. Full text not read. Year 2024. Abstract text read (search June 2023; GRADE used). Full review not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}
