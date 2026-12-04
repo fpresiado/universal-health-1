@@ -2,12 +2,12 @@ import hashlib
 import json
 import unittest
 from datetime import date
-from test_verify_release import ReleaseTests
+import test_verify_release
 from tools.export_claims import export
 
 class ExportTests(unittest.TestCase):
     def setUp(self):
-        self.fixture=ReleaseTests()
+        self.fixture=test_verify_release.ReleaseTests()
         self.fixture.setUp()
         self.addCleanup(self.fixture.doCleanups)
         self.manifest=self.fixture.manifest
