@@ -1,0 +1,73 @@
+{
+  "id": "med:molar-pregnancy",
+  "title": "[AI-assisted draft] Molar pregnancy",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mol-c1-def",
+      "text": "NHS says a molar pregnancy will not be able to survive.",
+      "source_ids": [
+        "src-nhs-molar-pregnancy"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Molar pregnancy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/molar-pregnancy/ (HTTP 200, cache 834); https://www.who.int/news-room/fact-sheets/detail/molar-pregnancy (HTTP 404 curl 0); https://medlineplus.gov/molarpregnancy.html (HTTP 404 curl 0); https://www.who.int/health-topics/molar-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/molar-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mol-c2-found",
+      "text": "NHS says a molar pregnancy may not have symptoms, may be found at the first pregnancy ultrasound scan at around 8 to 14 weeks, or may be found only after a miscarriage.",
+      "source_ids": [
+        "src-nhs-molar-pregnancy"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Timing as stated on the page. Not clinically reviewed. Single source (Molar pregnancy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/molar-pregnancy/ (HTTP 200, cache 834); https://www.who.int/news-room/fact-sheets/detail/molar-pregnancy (HTTP 404 curl 0); https://medlineplus.gov/molarpregnancy.html (HTTP 404 curl 0); https://www.who.int/health-topics/molar-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/molar-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mol-c3-treat",
+      "text": "NHS says a molar pregnancy is usually treated with a procedure to remove the pregnancy under general anaesthetic, and that sometimes medicine can be used to end it.",
+      "source_ids": [
+        "src-nhs-molar-pregnancy"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; no doses are recorded. Not clinically reviewed. Single source (Molar pregnancy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/molar-pregnancy/ (HTTP 200, cache 834); https://www.who.int/news-room/fact-sheets/detail/molar-pregnancy (HTTP 404 curl 0); https://medlineplus.gov/molarpregnancy.html (HTTP 404 curl 0); https://www.who.int/health-topics/molar-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/molar-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mol-c4-follow",
+      "text": "NHS says after treatment, regular blood and urine tests check that the hCG hormone level is returning to normal, and that very rarely molar pregnancy cells can remain in the womb and become cancerous.",
+      "source_ids": [
+        "src-nhs-molar-pregnancy"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Molar pregnancy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/molar-pregnancy/ (HTTP 200, cache 834); https://www.who.int/news-room/fact-sheets/detail/molar-pregnancy (HTTP 404 curl 0); https://medlineplus.gov/molarpregnancy.html (HTTP 404 curl 0); https://www.who.int/health-topics/molar-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/molar-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "molar-pregnancy-coverage",
+      "text": "Not written as claims in this record: surgical technique; treatment for cancer after molar pregnancy; emotional support services; research gaps.",
+      "source_ids": [
+        "src-nhs-molar-pregnancy"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/molar-pregnancy/ (HTTP 200, cache 834); https://www.who.int/news-room/fact-sheets/detail/molar-pregnancy (HTTP 404 curl 0); https://medlineplus.gov/molarpregnancy.html (HTTP 404 curl 0); https://www.who.int/health-topics/molar-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/molar-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-molar-pregnancy",
+      "title": "Molar pregnancy (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/molar-pregnancy/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 834).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

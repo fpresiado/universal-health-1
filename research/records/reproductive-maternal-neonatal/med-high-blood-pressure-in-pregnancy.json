@@ -1,0 +1,73 @@
+{
+  "id": "med:high-blood-pressure-in-pregnancy",
+  "title": "[AI-assisted draft] High blood pressure in pregnancy",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hbp-c1-def",
+      "text": "MedlinePlus says high blood pressure (hypertension) is blood pressure higher than normal, and that in pregnancy it can cause problems for the woman and baby, so treatment is important before, during and after pregnancy.",
+      "source_ids": [
+        "src-mp-high-blood-pressure-in-pregnancy"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (High blood pressure in pregnancy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/highbloodpressureinpregnancy.html (HTTP 200, cache 831); https://www.nhs.uk/conditions/high-blood-pressure-in-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-blood-pressure-in-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/high-blood-pressure-in-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-blood-pressure-in-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hbp-c2-gh",
+      "text": "MedlinePlus says gestational hypertension is high blood pressure that develops during pregnancy; in many cases it does not harm the woman or baby and goes away within 12 weeks after childbirth, but it raises the risk of high blood pressure in the future and, if severe, can lead to preterm birth or low birth weight.",
+      "source_ids": [
+        "src-mp-high-blood-pressure-in-pregnancy"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (High blood pressure in pregnancy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/highbloodpressureinpregnancy.html (HTTP 200, cache 831); https://www.nhs.uk/conditions/high-blood-pressure-in-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-blood-pressure-in-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/high-blood-pressure-in-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-blood-pressure-in-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hbp-c3-chronic",
+      "text": "MedlinePlus says chronic hypertension is high blood pressure that starts before the 20th week of pregnancy or before the woman became pregnant.",
+      "source_ids": [
+        "src-mp-high-blood-pressure-in-pregnancy"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Definition as stated on the page. Not clinically reviewed. Single source (High blood pressure in pregnancy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/highbloodpressureinpregnancy.html (HTTP 200, cache 831); https://www.nhs.uk/conditions/high-blood-pressure-in-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-blood-pressure-in-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/high-blood-pressure-in-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-blood-pressure-in-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hbp-c4-preeclampsia",
+      "text": "MedlinePlus says preeclampsia is a sudden increase in blood pressure after the 20th week of pregnancy, often with signs of organ damage such as protein in the urine and very high blood pressure, and can be serious or life-threatening; eclampsia is preeclampsia that causes seizures or coma.",
+      "source_ids": [
+        "src-mp-high-blood-pressure-in-pregnancy"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Definitions as stated on the page. Not clinically reviewed. Single source (High blood pressure in pregnancy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/highbloodpressureinpregnancy.html (HTTP 200, cache 831); https://www.nhs.uk/conditions/high-blood-pressure-in-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-blood-pressure-in-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/high-blood-pressure-in-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-blood-pressure-in-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "high-blood-pressure-in-pregnancy-coverage",
+      "text": "Not written as claims in this record: blood pressure treatment and medicines; blood pressure thresholds for each type; HELLP syndrome in full; research gaps.",
+      "source_ids": [
+        "src-mp-high-blood-pressure-in-pregnancy"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/highbloodpressureinpregnancy.html (HTTP 200, cache 831); https://www.nhs.uk/conditions/high-blood-pressure-in-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-blood-pressure-in-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/high-blood-pressure-in-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-blood-pressure-in-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-high-blood-pressure-in-pregnancy",
+      "title": "High blood pressure in pregnancy (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/highbloodpressureinpregnancy.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary and main text read. Page read 2026-12-04 (cache 831).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

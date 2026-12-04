@@ -444,3 +444,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B11: items 75-82 done; eight new records
 - B_GAP_B12: items 83-90 done; eight new records
 - B_GAP_B13: items 91-98 done; eight new records
+- B_GAP_B14: items 99-106 done; eight new records
