@@ -1,6 +1,6 @@
 # B_CHECKPOINT - continuation checkpoint (agent B)
 
-Date (UTC): 2026-12-04 (last update after batch 10).
+Date (UTC): 2026-12-04 (last update after batch 11).
 Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>/) and traditional-medicine records (research/records/traditional/).
 
 ## Status
@@ -17,28 +17,29 @@ Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>
 - Batch 8 (gastrointestinal): DONE. 3 records, 19 claims, 7 pages read. Log: research/batches/B_8.md.
 - Batch 9 (renal and urological): DONE. 3 records, 18 claims, 6 pages read; 2 WHO pages NOT RETRIEVED (HTTP 404 at the URLs tried). Log: research/batches/B_9.md.
 - Batch 10 (dermatology): DONE. 3 records, 18 claims, 6 pages read; 2 WHO pages NOT RETRIEVED (WHO skin diseases HTTP 404; WHO psoriasis HTTP 500 on two attempts). Log: research/batches/B_10.md.
-- Cumulative: 31 records, 222 claims (validator: Records inspected: 31, exit 0).
-- Next: ophthalmology/ENT (batch 11), then oncology, reproductive-maternal-neonatal, geriatric; then the traditional-medicine records (turmeric/curcumin, ginger, St John's wort, acupuncture for chronic pain, ginkgo, kava as a known-harm example).
+- Batch 11 (ophthalmology and ENT: cataract, glaucoma, hearing loss): DONE. 3 records, 21 claims, 6 pages read; 2 sources NOT RETRIEVED (MedlinePlus hearing loss HTTP 404 at two URLs; WHO blindness HTTP 404, not cited). Log: research/batches/B_11.md.
+- Cumulative: 34 records, 243 claims (validator: Records inspected: 34, exit 0).
+- Next: oncology (batch 12), then reproductive-maternal-neonatal (batch 13), geriatric (batch 14); then the traditional-medicine records (turmeric/curcumin, ginger, St John's wort, acupuncture for chronic pain, ginkgo, kava as a known-harm example).
 
 ## Counts (from the work, not estimated)
 
-- Records written: 31 (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3, mental-health 3, neurological 3, musculoskeletal 3, gastrointestinal 3, renal-urological 3, dermatology 3; all status draft; 0 traditional records yet).
-- Claims: 222 (27 + 23 + 24 + 24 + 20 + 27 + 22 + 19 + 18 + 18). Pages read: 66 (7 + 8 + 4 + 5 + 5 + 9 + 9 + 7 + 6 + 6); NOT RETRIEVED: 4 (WHO chronic kidney disease and WHO urinary tract infections, HTTP 404 at the URLs tried; WHO skin diseases, HTTP 404; WHO psoriasis, HTTP 500 on two attempts).
-- Claims with evidence `conflicting`: 3 (hypertension thresholds x2; type 1 diabetes cause and prevention wording x1). Batches 5 to 10 add none.
-- Licence terms read: 0 of 66 pages (all `UNVERIFIED`).
-- Validator (scratch copy outside the repo, `python3 -I tools/validate_records.py`): cumulative `Records inspected: 31`, exit 0. Structural only.
-- Title and status check (python loop, batch 10 files): 3 of 3 titles carry the draft prefix; 3 of 3 have status `draft`; none has a review object. Cumulative check on all 31 records: 31 of 31 draft-prefixed, 31 of 31 status `draft`, 0 review objects, 222 claims.
+- Records written: 34 (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3, mental-health 3, neurological 3, musculoskeletal 3, gastrointestinal 3, renal-urological 3, dermatology 3, ophthalmology-ent 3; all status draft; 0 traditional records yet).
+- Claims: 243 (27 + 23 + 24 + 24 + 20 + 27 + 22 + 19 + 18 + 18 + 21). Pages read: 72 (7 + 8 + 4 + 5 + 5 + 9 + 9 + 7 + 6 + 6 + 6); NOT RETRIEVED: 6 (WHO chronic kidney disease and WHO urinary tract infections, HTTP 404; WHO skin diseases, HTTP 404; WHO psoriasis, HTTP 500 on two attempts; MedlinePlus hearing loss, HTTP 404 at two URLs; WHO blindness, HTTP 404, not cited).
+- Claims with evidence `conflicting`: 3 (hypertension thresholds x2; type 1 diabetes cause and prevention wording x1). Batches 5 to 11 add none.
+- Licence terms read: 0 of 72 pages (all `UNVERIFIED`).
+- Validator (scratch copy outside the repo, `python3 -I tools/validate_records.py`): cumulative `Records inspected: 34`, exit 0. Structural only.
+- Title and status check (python loop, all 34 records): 34 of 34 draft-prefixed, 34 of 34 status `draft`, 0 review objects.
 - Open date checks: the WHO musculoskeletal page date (first date string found in text: 14 July 2022) must be confirmed; it is used in two records.
-- Values withheld by rule: WHO zinc effect percentages (batch 8) are not recorded (no bare percentages).
+- Values withheld by rule: WHO zinc effect percentages (batch 8) and WHO percentage and cost figures (batch 11) are not recorded (no bare percentages).
 
 ## Schema gap raised
 
-The `evidence` enum has no value for "descriptive, not graded". Patient-information pages and fact sheets give no evidence grade. Batches 1 to 10 use `insufficient` with a limitation that says the source gave no grade. This needs a Future decision (B-10 line in .futureai/work_queue.md; MIGRATION_COORDINATION.md).
+The `evidence` enum has no value for "descriptive, not graded". Patient-information pages and fact sheets give no evidence grade. Batches 1 to 11 use `insufficient` with a limitation that says the source gave no grade. This needs a Future decision (B-10 line in .futureai/work_queue.md; MIGRATION_COORDINATION.md).
 
 ## Next action (exact)
 
-1. Batch 11 ophthalmology/ENT: read NHS and MedlinePlus pages for the chosen conditions (WHO where it loads). Write draft records from what is read.
-2. Run the scratch validator and paste the verbatim output into research/batches/B_11.md.
+1. Batch 12 oncology: read NHS and MedlinePlus pages for the chosen conditions (WHO where it loads). Write draft records from what is read.
+2. Run the scratch validator and paste the verbatim output into research/batches/B_12.md.
 3. Diary event, commit (only own files, by name), push to ccr-8ffb3a5e-1spkyk (merge, never rebase, on a rejected push), verify with ls-remote.
 4. Add a B- line with counts to .futureai/work_queue.md.
 

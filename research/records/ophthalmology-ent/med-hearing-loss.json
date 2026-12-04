@@ -1,0 +1,92 @@
+{
+  "id": "med:hearing-loss",
+  "title": "[AI-assisted draft] Hearing loss: definition and degrees, symptoms, causes, when to seek help, treatment and rehabilitation, prevention, global figures",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hl-c1-definition",
+      "text": "The WHO fact sheet says a person who cannot hear as well as someone with normal hearing (hearing thresholds of 20 dB or better in both ears) is said to have hearing loss, which can be mild, moderate, moderately severe, severe or profound, and can affect one ear or both. It defines disabling hearing loss as hearing loss greater than 35 dB in the better hearing ear. It describes people who are hard of hearing as having hearing loss from mild to severe, and deaf people as mostly having profound hearing loss. The NHS page says hearing loss is common, particularly as people get older.",
+      "source_ids": ["src-who-deafness", "src-nhs-hearing-loss"],
+      "population": "All ages; the WHO fact sheet says the prevalence increases with age",
+      "jurisdiction": "WHO global definitions and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Decibel thresholds are WHO's own definitions and are recorded as the WHO page states them; the NHS page gives no decibel threshold. Not clinically reviewed."
+    },
+    {
+      "id": "hl-c2-symptoms",
+      "text": "The NHS page says it is not always easy to tell that hearing is being lost. Common signs include difficulty hearing other people clearly (especially in noisy places), needing people to repeat themselves, turning up the volume of music or television, difficulty on the phone, difficulty keeping up with a conversation, and tiredness or stress from concentrating while listening. It says someone else may notice before the person does, and that hearing loss can affect a child's speech development and progress at school. It says hearing loss can be harder to spot in babies and points to a checklist on GOV.UK.",
+      "source_ids": ["src-nhs-hearing-loss"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Symptom list from a patient-information page with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "hl-c3-causes",
+      "text": "The NHS page says there are many possible causes of hearing loss, which may be treatable or permanent, and that people should see a GP rather than self-diagnose. It gives a table of common causes: gradual hearing loss in both ears from ageing or long-term damage from loud noise; difficulty hearing in one ear with earache, fever, itching, pressure or discharge, from an ear infection; difficulty hearing, usually in one ear, from earwax build-up; sudden hearing loss after an ear infection, a very loud noise or a change in air pressure, from a perforated eardrum; and sudden hearing loss with dizziness, vertigo or tinnitus, from labyrinthitis or Meniere's disease. The WHO fact sheet lists causes across the life course, including genetic factors, infections in pregnancy such as rubella and cytomegalovirus, birth asphyxia, low birth weight, chronic ear infections, meningitis, chronic diseases, smoking, age-related hearing loss, sudden sensorineural hearing loss, earwax, head or ear trauma, loud noise, ototoxic medicines and nutritional deficiencies.",
+      "source_ids": ["src-nhs-hearing-loss", "src-who-deafness"],
+      "population": "All ages (the NHS table is for adult presentations; the WHO list covers the life course)",
+      "jurisdiction": "UK (NHS England) and WHO global",
+      "evidence": "insufficient",
+      "limitations": "The two sources have different scope (an adult symptom table and a life-course list) and are recorded side by side, not reconciled. Not clinically reviewed."
+    },
+    {
+      "id": "hl-c4-when-to-seek-help",
+      "text": "The NHS page says to see a GP if a person thinks their hearing is getting gradually worse, or if hearing has not returned after treatment for an ear infection or earwax build-up. It says to ask for an urgent GP appointment or get help from NHS 111 if there is sudden hearing loss in one or both ears, if hearing has got worse over the last few days or weeks, or if there is hearing loss with other symptoms such as earache or discharge from the ear. It says a free hearing test may be available at some pharmacies and opticians.",
+      "source_ids": ["src-nhs-hearing-loss"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "UK urgent-advice wording recorded as the NHS page states it and flagged for clinical review. This is not a clinical instruction. Not clinically reviewed."
+    },
+    {
+      "id": "hl-c5-treatment-and-rehabilitation",
+      "text": "The NHS page says treatment depends on the cause. A GP may treat an ear infection with antibiotics or treat earwax with ear drops or removal, and may refer to a hearing specialist if the cause cannot be treated in primary care. For permanent hearing loss, a specialist will often recommend hearing aids, which make sounds louder and clearer but will not make hearing perfect; some people need a hearing implant. The WHO fact sheet describes rehabilitation as including hearing technologies (such as hearing aids, cochlear implants, bone conduction implants and middle ear implants), speech and language therapy, training in sign language and other communication methods, assistive listening and alerting technology, captioning, sign language interpretation, and counselling.",
+      "source_ids": ["src-nhs-hearing-loss", "src-who-deafness"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England) and WHO global",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No device choice, outcome figures or referral thresholds are recorded. Not clinically reviewed."
+    },
+    {
+      "id": "hl-c6-prevention",
+      "text": "The WHO fact sheet says many causes of hearing loss can be avoided through public health strategies and clinical interventions across the life course, and lists effective strategies including immunization, good maternal and child care, genetic counselling, identification and management of common ear conditions, occupational hearing conservation for noise and chemical exposure, safe listening to reduce exposure to loud sounds, and rational use of medicines to prevent hearing loss caused by ototoxic medicines. The NHS page advises wearing ear protection when exposed to loud noise, keeping music at a comfortable volume, and not putting fingers or objects such as cotton buds into the ears.",
+      "source_ids": ["src-who-deafness", "src-nhs-hearing-loss"],
+      "population": "All ages",
+      "jurisdiction": "WHO global and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Prevention statements from a WHO fact sheet and an NHS patient page, with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "hl-c7-global-projections",
+      "text": "The WHO fact sheet, dated 3 March 2026, says that by 2050 nearly 2.5 billion people are projected to have some degree of hearing loss, and that more than 700 million will require hearing rehabilitation. It says unaddressed hearing loss poses a large annual global cost and that around 95.1 million children aged 5 to 19 years live with hearing loss.",
+      "source_ids": ["src-who-deafness"],
+      "population": "Global; children and adults",
+      "jurisdiction": "WHO global",
+      "evidence": "insufficient",
+      "limitations": "Projection and count figures recorded as the WHO fact sheet states them; the page's percentage figures and cost figures are not recorded. Projections are WHO estimates, not observed counts. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-hearing-loss",
+      "title": "Hearing loss",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/hearing-loss/",
+      "accessed": "2026-12-04",
+      "published": "2026-10-23",
+      "locator": "Rendered main section read in full (overview, symptoms, causes table, urgent and non-urgent advice, treatments, hearing aids and implants, things you can do). Page dateModified 2026-10-23; page states 'Page last reviewed: 30 May 2025'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-who-deafness",
+      "title": "Deafness and hearing loss",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss",
+      "accessed": "2026-12-04",
+      "published": "2026-03-03",
+      "locator": "Fact sheet read: key facts, overview, hearing loss and deafness definitions, causes across the life course, impact, prevention, identification and management, rehabilitation. The page is dated 3 March 2026. Percentage and cost figures were read and not recorded.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
