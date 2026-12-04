@@ -588,3 +588,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B153: rows 721 to 726 written from full-page reads; 6 records (lupus combined); validator 0; claim hits 0; URL check 0 missing; 5 screen flags read, all false positives
 - B_GAP_B154: rows 727 to 732 written from full-page reads; 6 single-source records; validator 0; claim hits 0; URL check 0 missing; 2 screen flags read, both false positives; cataract qualifier added to macular hole complications
 - B_GAP_B155: rows 733 to 738 written from full-page reads; 6 records (malnutrition and Marfan combined); validator 0; claim hits 0; URL check 0 missing; 3 screen flags read, all false positives
+- B_GAP_B156: rows 739 to 744 written from full-page reads; 6 records (measles combined); two short MedlinePlus pages qualify on list items; validator 0; claim hits 0; URL check 0 missing; 2 screen flags read, both false positives; antibiotic wording fix
