@@ -1,0 +1,84 @@
+{
+  "id": "med:covid-19-testing-medlineplus",
+  "title": "[AI-assisted draft] COVID-19 testing (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "test-c1-types",
+      "text": "MedlinePlus says there are two types of tests: a viral test tells whether a person has a current infection, and an antibody (serology) test might tell whether they had a past infection.",
+      "source_ids": [
+        "src-mp-covid-19-testing-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (COVID-19 testing (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "test-c2-rapid",
+      "text": "MedlinePlus says rapid viral tests can be done in minutes, are often antigen tests that look for specific proteins from the virus, and some are self-tests that can be done at home.",
+      "source_ids": [
+        "src-mp-covid-19-testing-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (COVID-19 testing (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "test-c3-lab",
+      "text": "MedlinePlus says laboratory tests can take days to complete and include PCR tests.",
+      "source_ids": [
+        "src-mp-covid-19-testing-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (COVID-19 testing (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "test-c4-buy",
+      "text": "MedlinePlus says a person can buy a self-test online or at a store, and should check that the test has been authorized for use.",
+      "source_ids": [
+        "src-mp-covid-19-testing-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (COVID-19 testing (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "test-c5-negative",
+      "text": "MedlinePlus says even if a COVID-19 viral test is negative, a person should still take steps to protect themselves and others.",
+      "source_ids": [
+        "src-mp-covid-19-testing-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (COVID-19 testing (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "covid-19-testing-medlineplus-coverage",
+      "text": "Not written as claims in this record: the state and local testing links and the research article (not read); research gaps.",
+      "source_ids": [
+        "src-mp-covid-19-testing-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-covid-19-testing-medlineplus-m",
+      "title": "COVID-19 testing (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/covid19testing.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1586).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

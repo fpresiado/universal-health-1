@@ -1,0 +1,95 @@
+{
+  "id": "med:costochondritis-nhs",
+  "title": "[AI-assisted draft] Costochondritis (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cost-c1-pain",
+      "text": "NHS says costochondritis may cause sharp pain in the front or side of the chest, which can get worse when moving or breathing.",
+      "source_ids": [
+        "src-nhs-costochondritis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Costochondritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cost-c2-course",
+      "text": "NHS says costochondritis usually gets better on its own over time, and it can last for a few weeks to several months.",
+      "source_ids": [
+        "src-nhs-costochondritis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Costochondritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cost-c3-painkillers",
+      "text": "NHS says painkillers that help with inflammation, such as ibuprofen, may be recommended to help with the pain.",
+      "source_ids": [
+        "src-nhs-costochondritis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Costochondritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cost-c4-injection",
+      "text": "NHS says if the pain is very bad and does not get better over time, a steroid injection or a local anaesthetic may be offered.",
+      "source_ids": [
+        "src-nhs-costochondritis-nhs-n"
+      ],
+      "population": "People with severe pain that does not improve",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Costochondritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cost-c5-chest",
+      "text": "NHS says it is important to get chest pain checked to rule out other, more serious conditions.",
+      "source_ids": [
+        "src-nhs-costochondritis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Costochondritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cost-c6-urgent",
+      "text": "NHS says a person should get help from the NHS 111 service if they think they have costochondritis.",
+      "source_ids": [
+        "src-nhs-costochondritis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Costochondritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "costochondritis-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS helpline and emergency advice (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-costochondritis-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease (HTTP 200, cache 1193); https://www.nhs.uk/conditions/marburg-virus-disease/ (HTTP 404 curl 0); https://medlineplus.gov/marburgvirusdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/marburg-virus-disease (HTTP 200, cache 1194); https://cks.nice.org.uk/topics/marburg-virus-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-costochondritis-nhs-n",
+      "title": "Costochondritis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/costochondritis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1582).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

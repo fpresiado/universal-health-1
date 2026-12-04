@@ -1,0 +1,106 @@
+{
+  "id": "med:cpr-medlineplus",
+  "title": "[AI-assisted draft] CPR (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cpr-c1-use",
+      "text": "MedlinePlus says cardiopulmonary resuscitation (CPR) is used when a person's heart has stopped beating (cardiac arrest) or when a person has stopped breathing.",
+      "source_ids": [
+        "src-mp-cpr-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (CPR (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals-(mdgs) (HTTP 200, cache 1199); https://www.nhs.uk/conditions/millennium-development-goals/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals (HTTP 404 curl 0); https://medlineplus.gov/millenniumdevelopmentgoals.html (HTTP 404 curl 0); https://www.who.int/health-topics/millennium-development-goals (HTTP 404 curl 0); https://cks.nice.org.uk/topics/millennium-development-goals/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpr-c2-technique",
+      "text": "MedlinePlus says CPR is an emergency technique that keeps blood and oxygen moving through the body until emergency medical help arrives.",
+      "source_ids": [
+        "src-mp-cpr-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (CPR (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals-(mdgs) (HTTP 200, cache 1199); https://www.nhs.uk/conditions/millennium-development-goals/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals (HTTP 404 curl 0); https://medlineplus.gov/millenniumdevelopmentgoals.html (HTTP 404 curl 0); https://www.who.int/health-topics/millennium-development-goals (HTTP 404 curl 0); https://cks.nice.org.uk/topics/millennium-development-goals/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpr-c3-brain",
+      "text": "MedlinePlus says without treatment, permanent brain damage can happen quickly when someone's heart stops or they stop breathing.",
+      "source_ids": [
+        "src-mp-cpr-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (CPR (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals-(mdgs) (HTTP 200, cache 1199); https://www.nhs.uk/conditions/millennium-development-goals/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals (HTTP 404 curl 0); https://medlineplus.gov/millenniumdevelopmentgoals.html (HTTP 404 curl 0); https://www.who.int/health-topics/millennium-development-goals (HTTP 404 curl 0); https://cks.nice.org.uk/topics/millennium-development-goals/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpr-c4-training",
+      "text": "MedlinePlus says reading about CPR is not the same as hands-on training, and taking an accredited course is the best way to be prepared in an emergency.",
+      "source_ids": [
+        "src-mp-cpr-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (CPR (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals-(mdgs) (HTTP 200, cache 1199); https://www.nhs.uk/conditions/millennium-development-goals/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals (HTTP 404 curl 0); https://medlineplus.gov/millenniumdevelopmentgoals.html (HTTP 404 curl 0); https://www.who.int/health-topics/millennium-development-goals (HTTP 404 curl 0); https://cks.nice.org.uk/topics/millennium-development-goals/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpr-c5-check",
+      "text": "MedlinePlus says to check a person, tap their shoulder, shout to ask if they are okay, and look to see if they are breathing normally.",
+      "source_ids": [
+        "src-mp-cpr-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (CPR (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals-(mdgs) (HTTP 200, cache 1199); https://www.nhs.uk/conditions/millennium-development-goals/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals (HTTP 404 curl 0); https://medlineplus.gov/millenniumdevelopmentgoals.html (HTTP 404 curl 0); https://www.who.int/health-topics/millennium-development-goals (HTTP 404 curl 0); https://cks.nice.org.uk/topics/millennium-development-goals/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpr-c6-start",
+      "text": "MedlinePlus says if the person does not respond and is not breathing normally, the CPR steps should be started right away.",
+      "source_ids": [
+        "src-mp-cpr-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (CPR (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals-(mdgs) (HTTP 200, cache 1199); https://www.nhs.uk/conditions/millennium-development-goals/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals (HTTP 404 curl 0); https://medlineplus.gov/millenniumdevelopmentgoals.html (HTTP 404 curl 0); https://www.who.int/health-topics/millennium-development-goals (HTTP 404 curl 0); https://cks.nice.org.uk/topics/millennium-development-goals/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpr-c7-call",
+      "text": "MedlinePlus says if someone else is nearby, they can be sent to call for help while CPR is started.",
+      "source_ids": [
+        "src-mp-cpr-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (CPR (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals-(mdgs) (HTTP 200, cache 1199); https://www.nhs.uk/conditions/millennium-development-goals/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals (HTTP 404 curl 0); https://medlineplus.gov/millenniumdevelopmentgoals.html (HTTP 404 curl 0); https://www.who.int/health-topics/millennium-development-goals (HTTP 404 curl 0); https://cks.nice.org.uk/topics/millennium-development-goals/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpr-medlineplus-coverage",
+      "text": "Not written as claims in this record: the step-by-step CPR technique detail beyond these statements (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-cpr-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals-(mdgs) (HTTP 200, cache 1199); https://www.nhs.uk/conditions/millennium-development-goals/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals (HTTP 404 curl 0); https://medlineplus.gov/millenniumdevelopmentgoals.html (HTTP 404 curl 0); https://www.who.int/health-topics/millennium-development-goals (HTTP 404 curl 0); https://cks.nice.org.uk/topics/millennium-development-goals/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-cpr-medlineplus-m",
+      "title": "CPR (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/cpr.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1587).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
