@@ -550,3 +550,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B117: rows 471-478 processed: 8 written
 - B_GAP_B118: rows 479-486 written (8 records); queue head 486 of 1174
 - B_GAP_B119: rows 487-494: 5 written, 3 open (489, 491, 493 thin pages); queue head 494 of 1174
+- B_GAP_B120: rows 495-502: 7 written, 1 open (499 thin page); queue head 502 of 1174
