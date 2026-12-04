@@ -1,0 +1,84 @@
+{
+  "id": "med:older-children-young-adolescent-mortality",
+  "title": "[AI-assisted draft] Older children and young adolescent mortality (5 to 14 years)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ocm-c1-risk",
+      "text": "WHO says the global risk of death is lower for older children aged 5 to 14 years than for children under 5 years.",
+      "source_ids": [
+        "src-who-older-children-mortality"
+      ],
+      "population": "Children aged 5 to 14 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality- (HTTP 404 curl 0); https://www.nhs.uk/conditions/older-children-and-young-adolescent-mortality/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://medlineplus.gov/olderchildrenandyoungadolescentmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/older-children-and-young-adolescent-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality-(5-to-14-years) (HTTP 200, cache 772). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ocm-c2-decline",
+      "text": "WHO says older children aged 5 to 9 years had one of the largest declines in mortality since 1990 (60%), with an annual rate of reduction of 3.1%.",
+      "source_ids": [
+        "src-who-older-children-mortality"
+      ],
+      "population": "Children aged 5 to 9 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page; the 60% is the decline since 1990. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality- (HTTP 404 curl 0); https://www.nhs.uk/conditions/older-children-and-young-adolescent-mortality/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://medlineplus.gov/olderchildrenandyoungadolescentmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/older-children-and-young-adolescent-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality-(5-to-14-years) (HTTP 200, cache 772). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ocm-c3-adolescents",
+      "text": "WHO says the mortality rate for young adolescents aged 10 to 14 years has declined, with an annual rate of reduction of 1.9%.",
+      "source_ids": [
+        "src-who-older-children-mortality"
+      ],
+      "population": "Young adolescents aged 10 to 14 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Rate of reduction as stated on the page; the page's absolute rates are not restated here. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality- (HTTP 404 curl 0); https://www.nhs.uk/conditions/older-children-and-young-adolescent-mortality/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://medlineplus.gov/olderchildrenandyoungadolescentmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/older-children-and-young-adolescent-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality-(5-to-14-years) (HTTP 200, cache 772). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ocm-c4-injuries",
+      "text": "WHO says injuries, including road traffic injuries and drowning, are the leading causes of death among older children and young adolescents.",
+      "source_ids": [
+        "src-who-older-children-mortality"
+      ],
+      "population": "Children aged 5 to 14 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality- (HTTP 404 curl 0); https://www.nhs.uk/conditions/older-children-and-young-adolescent-mortality/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://medlineplus.gov/olderchildrenandyoungadolescentmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/older-children-and-young-adolescent-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality-(5-to-14-years) (HTTP 200, cache 772). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ocm-c5-regions",
+      "text": "WHO says sub-Saharan Africa and South-East Asia have the highest regional mortality rates for children aged 5 to 9 years and 10 to 14 years.",
+      "source_ids": [
+        "src-who-older-children-mortality"
+      ],
+      "population": "Children aged 5 to 14 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Regional statement as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality- (HTTP 404 curl 0); https://www.nhs.uk/conditions/older-children-and-young-adolescent-mortality/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://medlineplus.gov/olderchildrenandyoungadolescentmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/older-children-and-young-adolescent-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality-(5-to-14-years) (HTTP 200, cache 772). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ocm-c6-coverage",
+      "text": "Not written as claims in this record: road safety measures; drowning prevention; research gaps.",
+      "source_ids": [
+        "src-who-older-children-mortality"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the WHO fact sheet sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality- (HTTP 404 curl 0); https://www.nhs.uk/conditions/older-children-and-young-adolescent-mortality/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://medlineplus.gov/olderchildrenandyoungadolescentmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/older-children-and-young-adolescent-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/older-children-and-young-adolescent-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality-(5-to-14-years) (HTTP 200, cache 772). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-older-children-mortality",
+      "title": "Older children and young adolescent mortality (5 to 14 years) (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality-(5-to-14-years)",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read. The queue URL was truncated; the full address listed on the WHO fact-sheet index was used. Page read 2026-12-04 (cache 772).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Older children and young adolescent mortality (5 to 14 years) (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "med:violence-against-children",
+  "title": "[AI-assisted draft] Violence against children",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "vac-c1-scale",
+      "text": "WHO estimates that up to 1 billion children aged 2 to 17 years have experienced physical, sexual or emotional violence or neglect in the past year.",
+      "source_ids": [
+        "src-who-violence-against-children"
+      ],
+      "population": "Children aged 2 to 17 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Estimate as stated on the page (denominator: children aged 2 to 17 years globally). Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/violence-against-children (HTTP 200, cache 766); https://www.nhs.uk/conditions/violence-against-children/ (HTTP 404 curl 0); https://medlineplus.gov/violenceagainstchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/violence-against-children (HTTP 200, cache 767); https://cks.nice.org.uk/topics/violence-against-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vac-c2-lifelong",
+      "text": "WHO says experiencing violence in childhood affects lifelong health and well-being.",
+      "source_ids": [
+        "src-who-violence-against-children"
+      ],
+      "population": "Children",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/violence-against-children (HTTP 200, cache 766); https://www.nhs.uk/conditions/violence-against-children/ (HTTP 404 curl 0); https://medlineplus.gov/violenceagainstchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/violence-against-children (HTTP 200, cache 767); https://cks.nice.org.uk/topics/violence-against-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vac-c3-prevent",
+      "text": "WHO says evidence from around the world shows that violence against children can be prevented.",
+      "source_ids": [
+        "src-who-violence-against-children"
+      ],
+      "population": "Children",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; prevention programmes are not described here. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/violence-against-children (HTTP 200, cache 766); https://www.nhs.uk/conditions/violence-against-children/ (HTTP 404 curl 0); https://medlineplus.gov/violenceagainstchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/violence-against-children (HTTP 200, cache 767); https://cks.nice.org.uk/topics/violence-against-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vac-c4-types",
+      "text": "WHO says for infants and younger children violence mainly involves child maltreatment at the hands of parents and other authority figures, and that peer violence and intimate partner violence become highly prevalent in adolescence.",
+      "source_ids": [
+        "src-who-violence-against-children-topic"
+      ],
+      "population": "Infants, younger children and adolescents",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the WHO health topic. Not clinically reviewed. Single source (WHO health topic; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/violence-against-children (HTTP 200, cache 766); https://www.nhs.uk/conditions/violence-against-children/ (HTTP 404 curl 0); https://medlineplus.gov/violenceagainstchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/violence-against-children (HTTP 200, cache 767); https://cks.nice.org.uk/topics/violence-against-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vac-c5-sex",
+      "text": "WHO says boys and girls are at equal risk of physical and emotional abuse and neglect, and that girls are at greater risk of sexual abuse.",
+      "source_ids": [
+        "src-who-violence-against-children-topic"
+      ],
+      "population": "Children",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the WHO health topic. Not clinically reviewed. Single source (WHO health topic; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/violence-against-children (HTTP 200, cache 766); https://www.nhs.uk/conditions/violence-against-children/ (HTTP 404 curl 0); https://medlineplus.gov/violenceagainstchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/violence-against-children (HTTP 200, cache 767); https://cks.nice.org.uk/topics/violence-against-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vac-c6-coverage",
+      "text": "Not written as claims in this record: legal protection by country; specific prevention programmes; research gaps.",
+      "source_ids": [
+        "src-who-violence-against-children",
+        "src-who-violence-against-children-topic"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the two WHO pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/violence-against-children (HTTP 200, cache 766); https://www.nhs.uk/conditions/violence-against-children/ (HTTP 404 curl 0); https://medlineplus.gov/violenceagainstchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/violence-against-children (HTTP 200, cache 767); https://cks.nice.org.uk/topics/violence-against-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-violence-against-children",
+      "title": "Violence against children (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-children",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read. Page read 2026-12-04 (cache 766).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Violence against children (WHO fact sheet), accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-violence-against-children-topic",
+      "title": "Violence against children (WHO health topic)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/health-topics/violence-against-children",
+      "accessed": "2026-12-04",
+      "locator": "Types of violence section read. Page read 2026-12-04 (cache 767).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Violence against children (WHO health topic), accessed 2026-12-04.\""
+    }
+  ]
+}

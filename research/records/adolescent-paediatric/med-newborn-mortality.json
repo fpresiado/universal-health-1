@@ -1,0 +1,84 @@
+{
+  "id": "med:newborn-mortality",
+  "title": "[AI-assisted draft] Newborn mortality",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "nm-c1-decline",
+      "text": "WHO says neonatal deaths (deaths in the first 28 days of life) have decreased by 44% since 2000.",
+      "source_ids": [
+        "src-who-newborn-mortality"
+      ],
+      "population": "Newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Percentage as stated on the page; the base is neonatal deaths in 2000. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborn-mortality (HTTP 200, cache 764); https://www.nhs.uk/conditions/newborn-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/newbornmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c2-regions",
+      "text": "WHO says that in 2022 sub-Saharan Africa accounted for 57% (2.8 million; range 2.5 to 3.3 million) of total under-5 deaths, but only 30% of global live births (denominators: all under-5 deaths and all live births).",
+      "source_ids": [
+        "src-who-newborn-mortality"
+      ],
+      "population": "Children under 5 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Denominators as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborn-mortality (HTTP 200, cache 764); https://www.nhs.uk/conditions/newborn-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/newbornmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c3-rate",
+      "text": "WHO says sub-Saharan Africa had the highest neonatal mortality rate in the world, at 27 deaths per 1000 live births.",
+      "source_ids": [
+        "src-who-newborn-mortality"
+      ],
+      "population": "Newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Rate as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborn-mortality (HTTP 200, cache 764); https://www.nhs.uk/conditions/newborn-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/newbornmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c4-causes",
+      "text": "WHO says premature birth, birth complications (birth asphyxia or trauma), neonatal infections and congenital anomalies remain the leading causes of neonatal deaths.",
+      "source_ids": [
+        "src-who-newborn-mortality"
+      ],
+      "population": "Newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Causes as listed on the page; no proportions are recorded. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborn-mortality (HTTP 200, cache 764); https://www.nhs.uk/conditions/newborn-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/newbornmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c5-care",
+      "text": "WHO says children who die within the first 28 days of birth often suffer conditions associated with lack of quality care at birth or skilled care immediately after birth.",
+      "source_ids": [
+        "src-who-newborn-mortality"
+      ],
+      "population": "Newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborn-mortality (HTTP 200, cache 764); https://www.nhs.uk/conditions/newborn-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/newbornmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c6-coverage",
+      "text": "Not written as claims in this record: neonatal treatment protocols; country-level figures; research gaps.",
+      "source_ids": [
+        "src-who-newborn-mortality"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the WHO fact sheet sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborn-mortality (HTTP 200, cache 764); https://www.nhs.uk/conditions/newborn-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/newbornmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-newborn-mortality",
+      "title": "Newborn mortality (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/newborn-mortality",
+      "accessed": "2026-12-04",
+      "locator": "Key facts and main text read. Page read 2026-12-04 (cache 764).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Newborn mortality (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
