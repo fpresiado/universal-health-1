@@ -1,0 +1,46 @@
+{
+  "id": "med:mental-disorders-overview",
+  "title": "[AI-assisted draft] Mental disorders, global overview: definition, burden, access to care, classification basis",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "md-c1-definition",
+      "text": "The WHO fact sheet defines a mental disorder as a clinically significant disturbance in an individual's cognition, emotional regulation or behaviour, usually associated with distress or impairment in important areas of functioning. The fact sheet uses the International Classification of Diseases, 11th Revision (ICD-11), and notes that 'mental health conditions' is a broader term that also covers psychosocial disabilities and other states with significant distress or risk of self-harm.",
+      "source_ids": ["src-who-mental-disorders"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO), using ICD-11",
+      "evidence": "insufficient",
+      "limitations": "Definition from a WHO fact sheet with no evidence grade. The ICD-11 chapter list itself was not fetched in this batch (icd.who.int was reachable but not read for this record). Not clinically reviewed."
+    },
+    {
+      "id": "md-c2-burden",
+      "text": "The WHO fact sheet states that in 2023 nearly 1 in every 7 people (1.2 billion) around the world were living with a mental disorder, with anxiety and depressive disorders the most common.",
+      "source_ids": ["src-who-mental-disorders"],
+      "population": "All ages, global",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the WHO fact sheet dated 11 September 2026. Not checked against the underlying data tables, which were not read. Not clinically reviewed."
+    },
+    {
+      "id": "md-c3-access",
+      "text": "The WHO fact sheet states that while effective prevention and treatment options exist, most people with mental disorders do not have access to effective care, and that many people experience stigma, discrimination and violations of human rights.",
+      "source_ids": ["src-who-mental-disorders"],
+      "population": "All ages, global",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement from a WHO fact sheet with no evidence grade and no coverage figures. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-mental-disorders",
+      "title": "Mental disorders, fact sheet",
+      "issuer": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+      "accessed": "2026-12-04",
+      "published": "2026-09-11",
+      "locator": "Fact sheet sections read: 'Key facts', the opening definition paragraph, and the first paragraph of the burden text. Page dated 11 September 2026.",
+      "license": "UNVERIFIED: WHO reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
