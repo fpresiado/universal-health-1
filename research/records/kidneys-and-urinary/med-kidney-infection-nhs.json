@@ -1,0 +1,172 @@
+{
+  "id": "med:kidney-infection-nhs",
+  "title": "[AI-assisted draft] Kidney infection (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ki-n-serious",
+      "text": "NHS says a kidney infection can be serious if it is not treated.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-sym",
+      "text": "NHS says symptoms of a kidney infection can include a high temperature, feeling or being sick, pain in the lower back or side, diarrhoea and aching muscles.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-uti",
+      "text": "NHS says the symptoms may be similar to those of other urinary tract infections (UTIs), such as cystitis.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-gp",
+      "text": "NHS says a person should see a GP if they have pain, burning or stinging when they pee, need to pee more often and urgently than usual, have pee that is dark or cloudy, or still have kidney infection symptoms after treatment with antibiotics.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-111",
+      "text": "NHS says a person should call 111 or get help from 111 online if they cannot speak to or see a GP, or if their symptoms are getting worse.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-999",
+      "text": "NHS says a person should call 999 or go to A&E now if they are confused, drowsy or have difficulty speaking.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-treat",
+      "text": "NHS says the main treatment for a kidney infection is antibiotic tablets, which are usually taken for 7 to 14 days, and people usually feel better after about 2 weeks.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-older",
+      "text": "NHS says people who are older or have underlying conditions may take longer to recover.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-hosp",
+      "text": "NHS says a person with a long-term health condition, or who is pregnant, may need to go to hospital to have antibiotics through a drip, and most people are well enough to go home after 3 to 7 days.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-rest",
+      "text": "NHS says a person with a kidney infection should rest, as it can take up to 2 weeks before they feel able to return to work, and should drink lots of fluids, such as water or squash.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-cause",
+      "text": "NHS says UTIs are caused by bacteria in the tube that carries pee out of the body (the urethra), and a kidney infection is often caused by cystitis, another type of UTI.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-risk",
+      "text": "NHS says a person may be more likely to get a kidney infection if they have a problem with their kidney, such as kidney stones, or certain conditions or a weakened immune system.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ki-n-women",
+      "text": "NHS says UTIs and kidney infections are more common in women, but anyone can get one.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Kidney infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "kidney-infection-nhs-coverage",
+      "text": "Coverage: the NHS kidney infection page, read in full; the children-specific advice and the later self-care detail are summarised or not repeated; research gaps.",
+      "source_ids": [
+        "src-nhs-kidney-infection-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-kidney-infection-nhs-n",
+      "title": "Kidney infection (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/kidney-infection/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1936).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

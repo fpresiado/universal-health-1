@@ -578,3 +578,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B143: rows 224, 273, 285, 332, 420: missing half of each partial row written from the full page; validator exit 0; claim checks 0 hits; screen 2 supported flags
 - B_GAP_B144: rows 470, 566, 595, 666: missing halves written from full pages; rows 278 and 545 held (URL guard, coordinator decision); validator exit 0; claim checks 0 hits
 - B_GAP_B145: thin rows: 615, 649, 660, 668 written from full pages; 650 partial (WHO topic page); 619, 644, 661 no usable source with URLs tried; validator exit 0; claim checks 0 hits
+- B_GAP_B146: rows 679 to 684 written from full pages (one combined, one alias); validator exit 0; claim checks 0 hits; screen 2 supported flags
