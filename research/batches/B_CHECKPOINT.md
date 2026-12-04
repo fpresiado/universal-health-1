@@ -452,3 +452,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B19: items 139-144 done; six new records
 - B_GAP_B20: items 145-150 done; six new records. Queue 1-150 complete: 6 aliases logged earlier, item 41 skipped
 - B_GAP_CARRY: carried-over items 6-51 logged as aliases or duplicate skip; six general-medicines records moved to pharmacology-toxicology
+- B_GAP_B21: B_GAP_B21: 5 records (153 to 157), aliases 151 and 152 logged

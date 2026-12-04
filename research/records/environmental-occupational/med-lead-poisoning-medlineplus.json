@@ -1,0 +1,105 @@
+{
+  "id": "med:lead-poisoning-medlineplus",
+  "title": "[AI-assisted draft] Lead poisoning: MedlinePlus and WHO health topic",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "lp-c1-sources",
+      "text": "MedlinePlus says lead can be found in all parts of the environment, much of it from human activities such as mining and manufacturing, and that people can be exposed by eating food or drinking water that contains lead or from lead paint in older houses.",
+      "source_ids": [
+        "src-mp-lead-poisoning-medlineplus-m"
+      ],
+      "population": "People exposed to lead",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Lead poisoning (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lp-c2-body",
+      "text": "MedlinePlus says lead can affect almost every organ and system in the body, and that in adults it can increase blood pressure and cause infertility, nerve disorders, and muscle and joint pain.",
+      "source_ids": [
+        "src-mp-lead-poisoning-medlineplus-m"
+      ],
+      "population": "Adults exposed to lead",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Lead poisoning (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lp-c3-children",
+      "text": "MedlinePlus says a child who swallows large amounts of lead may develop anaemia, severe stomach ache, muscle weakness and brain damage.",
+      "source_ids": [
+        "src-mp-lead-poisoning-medlineplus-m"
+      ],
+      "population": "Children who swallow lead",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lead poisoning (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lp-c4-consumption",
+      "text": "WHO says more than three quarters of global lead consumption is for the manufacture of lead-acid batteries for motor vehicles.",
+      "source_ids": [
+        "src-who-lead-poisoning-medlineplus-w"
+      ],
+      "population": "Global lead consumption",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page; the denominator is global lead consumption. Not clinically reviewed. Single source (Lead poisoning (WHO health topic); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lp-c5-children",
+      "text": "WHO says young children are particularly vulnerable to the toxic effects of lead and can suffer profound and permanent adverse health effects, particularly on development.",
+      "source_ids": [
+        "src-who-lead-poisoning-medlineplus-w"
+      ],
+      "population": "Young children",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lead poisoning (WHO health topic); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lp-c6-pregnancy",
+      "text": "WHO says exposure of pregnant women to high levels of lead can cause miscarriage, stillbirth, premature birth and low birth weight, and that lead also causes long-term harm in adults, including increased risk of high blood pressure and kidney damage.",
+      "source_ids": [
+        "src-who-lead-poisoning-medlineplus-w"
+      ],
+      "population": "Pregnant women and adults exposed to lead",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Lead poisoning (WHO health topic); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lead-poisoning-medlineplus-coverage",
+      "text": "Not written as claims in this record: blood lead levels and thresholds; treatment and chelation; regional data; research gaps. This record overlaps the existing lead poisoning record (environmental-occupational/med-lead-poisoning, WHO fact sheet); both are kept.",
+      "source_ids": [
+        "src-mp-lead-poisoning-medlineplus-m",
+        "src-who-lead-poisoning-medlineplus-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, WHO): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-lead-poisoning-medlineplus-m",
+      "title": "Lead poisoning (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/leadpoisoning.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary and main text read. Page read 2026-12-04 (cache 901).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-lead-poisoning-medlineplus-w",
+      "title": "Lead poisoning (WHO health topic)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/health-topics/lead-poisoning",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 902).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Lead poisoning (WHO health topic), accessed 2026-12-04.\""
+    }
+  ]
+}
