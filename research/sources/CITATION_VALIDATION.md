@@ -776,3 +776,93 @@ Not checked by this retrieval: the other chapters of NG126 (ectopic pregnancy), 
 | https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children | 200 | 39363 | not visible | S-3 (teething; not re-checked for the ibuprofen age) |
 
 Not re-read in this pass: the US OTC label (DailyMed), which section 3 of SAFETY_AUDIT records for S-3. The MHLW index page does not state RSV in English; the maternal RSV range (28 to 36 weeks) is on the page as 妊娠28週から36週.
+
+## 12. Citation run for records added after e01d7c4 (HEAD 2fa616f, 211 committed records)
+
+Scope: every unique source URL in committed records at HEAD 2fa616f that was not in the earlier run (sections 9 to 11). Totals: 443 unique URLs at HEAD 2fa616f. The text search of this file matches 363 of them, so 80 were fetched in this run: 71 new since e01d7c4, and 9 older URLs (with parentheses in the slug) that the search could not match. Method: curl with -L, max 5 redirects, 60 s timeout, up to 4 attempts on 5xx or 000 with backoff. PubMed pages returned HTTP 203 to the HTML route (38 URLs), so those PMIDs were checked by one batched NCBI eutils efetch call (db=pubmed, retmode=xml): HTTP 200 and all 38 PMIDs present. Page dates were not extracted in this increment; the date fields in sections 9 to 11 remain the only dated record.
+
+| URL | Check | HTTP | Bytes | sha256 (12) | Records citing |
+|---|---|---|---|---|---|
+| https://medlineplus.gov/advancedirectives.html | curl | 200 | 71069 | 453f9dd768b6 | med:advance-directives |
+| https://medlineplus.gov/cervicalcancer.html | curl | 200 | 140388 | 152134c4f565 | med:cervical-cancer |
+| https://medlineplus.gov/childabuse.html | curl | 200 | 73589 | f737e3a923f3 | med:child-abuse |
+| https://medlineplus.gov/dehydration.html | curl | 200 | 68811 | cc443caebae6 | med:dehydration |
+| https://medlineplus.gov/elderabuse.html | curl | 200 | 49527 | 270bac21dec4 | med:elder-abuse |
+| https://medlineplus.gov/hospicecare.html | curl | 200 | 61386 | d2ca33b6f70c | med:hospice-care |
+| https://medlineplus.gov/intimatepartnerviolence.html | curl | 200 | 91761 | 6d3e9920a40d | med:intimate-partner-violence |
+| https://medlineplus.gov/maculardegeneration.html | curl | 200 | 99392 | e9c6b3dd2163 | med:age-related-macular-degeneration |
+| https://medlineplus.gov/spinalcordinjuries.html | curl | 200 | 113098 | 49f1127b65a9 | med:spinal-cord-injury |
+| https://pubmed.ncbi.nlm.nih.gov/16237129/ | curl | 200 | 190666 | 72da06785508 | med:dementia-with-lewy-bodies |
+| https://pubmed.ncbi.nlm.nih.gov/24807890/ | curl | 200 | 122649 | 288d4fb546f1 | med:detached-retina |
+| https://pubmed.ncbi.nlm.nih.gov/27207355/ | efetch (PubMed XML) | 200 | - | - | med:rosacea |
+| https://pubmed.ncbi.nlm.nih.gov/29268916/ | efetch (PubMed XML) | 200 | - | - | med:abdominal-aortic-aneurysm |
+| https://pubmed.ncbi.nlm.nih.gov/29746858/ | efetch (PubMed XML) | 200 | - | - | med:erectile-dysfunction |
+| https://pubmed.ncbi.nlm.nih.gov/30044339/ | efetch (PubMed XML) | 200 | - | - | med:epididymitis |
+| https://pubmed.ncbi.nlm.nih.gov/32243307/ | efetch (PubMed XML) | 200 | - | - | med:cervical-screening |
+| https://pubmed.ncbi.nlm.nih.gov/32744769/ | curl | 200 | 138759 | 9e2937366b70 | med:haemophilia |
+| https://pubmed.ncbi.nlm.nih.gov/33079159/ | curl | 200 | 164828 | ac605c3cca0f | med:down-syndrome |
+| https://pubmed.ncbi.nlm.nih.gov/33091559/ | curl | 200 | 139851 | ff8240ed6b5d | med:chronic-lymphocytic-leukaemia |
+| https://pubmed.ncbi.nlm.nih.gov/33326025/ | efetch (PubMed XML) | 200 | - | - | med:frozen-shoulder |
+| https://pubmed.ncbi.nlm.nih.gov/33522384/ | efetch (PubMed XML) | 200 | - | - | med:broken-hip |
+| https://pubmed.ncbi.nlm.nih.gov/33636649/ | efetch (PubMed XML) | 200 | - | - | med:dehydration |
+| https://pubmed.ncbi.nlm.nih.gov/33710678/ | efetch (PubMed XML) | 200 | - | - | med:food-allergy |
+| https://pubmed.ncbi.nlm.nih.gov/34497146/ | efetch (PubMed XML) | 200 | - | - | med:iron-deficiency-anaemia-adults |
+| https://pubmed.ncbi.nlm.nih.gov/34536239/ | efetch (PubMed XML) | 200 | - | - | med:hives |
+| https://pubmed.ncbi.nlm.nih.gov/34556256/ | efetch (PubMed XML) | 200 | - | - | med:glomerulonephritis |
+| https://pubmed.ncbi.nlm.nih.gov/34822165/ | efetch (PubMed XML) | 200 | - | - | med:medication-safety-overview |
+| https://pubmed.ncbi.nlm.nih.gov/34839568/ | efetch (PubMed XML) | 200 | - | - | med:pregnancy-care-overview |
+| https://pubmed.ncbi.nlm.nih.gov/34867135/ | efetch (PubMed XML) | 200 | - | - | med:carbon-monoxide-poisoning |
+| https://pubmed.ncbi.nlm.nih.gov/35006617/ | efetch (PubMed XML) | 200 | - | - | med:angioedema |
+| https://pubmed.ncbi.nlm.nih.gov/35274547/ | efetch (PubMed XML) | 200 | - | - | med:mouth-ulcers |
+| https://pubmed.ncbi.nlm.nih.gov/35378630/ | efetch (PubMed XML) | 200 | - | - | med:osteoporosis |
+| https://pubmed.ncbi.nlm.nih.gov/35688447/ | efetch (PubMed XML) | 200 | - | - | med:gum-disease |
+| https://pubmed.ncbi.nlm.nih.gov/35820685/ | efetch (PubMed XML) | 200 | - | - | med:fever-adults |
+| https://pubmed.ncbi.nlm.nih.gov/36269406/ | efetch (PubMed XML) | 200 | - | - | med:nephrotic-syndrome |
+| https://pubmed.ncbi.nlm.nih.gov/36825800/ | efetch (PubMed XML) | 200 | - | - | med:intimate-partner-violence |
+| https://pubmed.ncbi.nlm.nih.gov/37096582/ | efetch (PubMed XML) | 200 | - | - | med:prostate-cancer-screening |
+| https://pubmed.ncbi.nlm.nih.gov/37597580/ | efetch (PubMed XML) | 200 | - | - | med:ovarian-cancer |
+| https://pubmed.ncbi.nlm.nih.gov/37599566/ | efetch (PubMed XML) | 200 | - | - | med:infertility |
+| https://pubmed.ncbi.nlm.nih.gov/37678671/ | efetch (PubMed XML) | 200 | - | - | med:pancreatic-cancer |
+| https://pubmed.ncbi.nlm.nih.gov/38009299/ | efetch (PubMed XML) | 200 | - | - | med:food-allergy |
+| https://pubmed.ncbi.nlm.nih.gov/38684567/ | efetch (PubMed XML) | 200 | - | - | med:infant-safe-sleep |
+| https://pubmed.ncbi.nlm.nih.gov/38748941/ | efetch (PubMed XML) | 200 | - | - | med:hospice-care |
+| https://pubmed.ncbi.nlm.nih.gov/39002710/ | efetch (PubMed XML) | 200 | - | - | med:hospice-care |
+| https://pubmed.ncbi.nlm.nih.gov/39532476/ | efetch (PubMed XML) | 200 | - | - | med:drug-use-and-addiction |
+| https://pubmed.ncbi.nlm.nih.gov/39841949/ | efetch (PubMed XML) | 200 | - | - | med:ovarian-cancer |
+| https://pubmed.ncbi.nlm.nih.gov/39961167/ | curl | 200 | 126035 | 831fc4f582d3 | med:child-abuse |
+| https://pubmed.ncbi.nlm.nih.gov/40240318/ | curl | 200 | 154219 | e4e2bb139ede | med:breastfeeding |
+| https://pubmed.ncbi.nlm.nih.gov/40243102/ | efetch (PubMed XML) | 200 | - | - | med:prostatitis |
+| https://pubmed.ncbi.nlm.nih.gov/40254362/ | efetch (PubMed XML) | 200 | - | - | med:nephrotic-syndrome |
+| https://pubmed.ncbi.nlm.nih.gov/40287191/ | efetch (PubMed XML) | 200 | - | - | med:pancreatic-cancer |
+| https://pubmed.ncbi.nlm.nih.gov/40537886/ | curl | 200 | 158716 | 5b770f88c915 | med:advance-directives |
+| https://pubmed.ncbi.nlm.nih.gov/40920400/ | efetch (PubMed XML) | 200 | - | - | med:frontotemporal-dementia |
+| https://pubmed.ncbi.nlm.nih.gov/40921943/ | efetch (PubMed XML) | 200 | - | - | med:osteoporosis |
+| https://pubmed.ncbi.nlm.nih.gov/41122888/ | efetch (PubMed XML) | 200 | - | - | med:choking |
+| https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/ | curl | 200 | 40740 | 525618cb085c | med:abdominal-aortic-aneurysm |
+| https://www.nhs.uk/conditions/age-related-macular-degeneration-amd/ | curl | 200 | 30631 | cfad884c7686 | med:age-related-macular-degeneration |
+| https://www.nhs.uk/conditions/broken-hip/ | curl | 200 | 33552 | 6423fe5dcbc6 | med:broken-hip |
+| https://www.nhs.uk/conditions/dementia-with-lewy-bodies/ | curl | 200 | 30512 | 70ab93b59fa0 | med:dementia-with-lewy-bodies |
+| https://www.nhs.uk/conditions/detached-retina-retinal-detachment/ | curl | 200 | 32722 | bc2f85e94658 | med:detached-retina |
+| https://www.nhs.uk/conditions/fainting/ | curl | 200 | 29673 | 66c29f28f2e6 | med:fainting |
+| https://www.nhs.uk/conditions/female-genital-mutilation-fgm/ | curl | 200 | 39892 | 9abd1df0bcc1 | med:female-genital-mutilation |
+| https://www.nhs.uk/conditions/frontotemporal-dementia/ | curl | 200 | 33174 | dc9a15e3e523 | med:frontotemporal-dementia |
+| https://www.nhs.uk/conditions/glomerulonephritis/ | curl | 200 | 27507 | f8d949b27347 | med:glomerulonephritis |
+| https://www.nhs.uk/conditions/nephrotic-syndrome/ | curl | 200 | 32143 | c35e249f538b | med:nephrotic-syndrome |
+| https://www.nhs.uk/conditions/tension-headaches/ | curl | 200 | 42058 | 4c5f64c2f520 | med:tension-headaches |
+| https://www.nice.org.uk/guidance/cg109/chapter/recommendations | curl | 200 | 69259 | 70c70fea073b | med:fainting |
+| https://www.nice.org.uk/guidance/cg188/chapter/recommendations | curl | 200 | 29666 | 31c01c1ead5d | med:gallstones |
+| https://www.nice.org.uk/guidance/ng117/chapter/recommendations | curl | 200 | 60899 | b2d5a03dfef9 | med:bronchiectasis |
+| https://www.nice.org.uk/guidance/ng20/chapter/recommendations | curl | 200 | 46454 | 17adbef5e883 | med:coeliac-disease |
+| https://www.nice.org.uk/guidance/ng219/chapter/recommendations | curl | 200 | 55611 | a46a2598093c | med:gout |
+| https://www.nice.org.uk/guidance/ng78/chapter/recommendations | curl | 200 | 134422 | 36b73e33c121 | med:cystic-fibrosis |
+| https://www.nice.org.uk/guidance/ng82/chapter/recommendations | curl | 200 | 67931 | d8e0b2806557 | med:age-related-macular-degeneration |
+| https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people | curl | 200 | 209629 | 6603be463258 | med:elder-abuse |
+| https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds) | curl | 200 | 214440 | f2899595d1d3 | med:cardiovascular-diseases-overview |
+| https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd) | curl | 200 | 220966 | 8647c91ee23c | med:copd |
+| https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19) | curl | 200 | 219606 | f0d455b962e3 | med:covid-19 |
+| https://www.who.int/news-room/fact-sheets/detail/human-papillomavirus-(hpv)-and-cervical-cancer | curl | 200 | 218600 | 283c41dc9e84 | med:cervical-cancer |
+| https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal) | curl | 200 | 220763 | 30a53f9df1ff | med:influenza-seasonal |
+| https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis) | curl | 200 | 228110 | ff0cafb6b70f | med:sexually-transmitted-infections |
+
+Result: 80 of 80 URLs OK (42 HTTP 200 by curl; 38 PubMed PMIDs present in efetch). None failed.
+
