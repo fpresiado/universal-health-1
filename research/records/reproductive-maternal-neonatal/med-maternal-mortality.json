@@ -1,0 +1,73 @@
+{
+  "id": "med:maternal-mortality",
+  "title": "[AI-assisted draft] Maternal mortality (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mm-c1-deaths",
+      "text": "WHO says about 260 000 women died during and following pregnancy and childbirth in 2023, and that a maternal death occurred almost every 2 minutes.",
+      "source_ids": [
+        "src-who-maternal-mortality"
+      ],
+      "population": "Women and newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page; the denominator is women who died during or following pregnancy and childbirth in 2023. Not clinically reviewed. Single source (Maternal mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/maternal-mortality (HTTP 200, cache 822); https://www.nhs.uk/conditions/maternal-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/maternalmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/maternal-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/maternal-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mm-c2-prevent",
+      "text": "WHO says approximately 92% of all maternal deaths in 2023 occurred in low- and lower-middle-income countries, and that most could have been prevented.",
+      "source_ids": [
+        "src-who-maternal-mortality"
+      ],
+      "population": "Women and newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Percentage as stated on the page; the denominator is all maternal deaths in 2023. Not clinically reviewed. Single source (Maternal mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/maternal-mortality (HTTP 200, cache 822); https://www.nhs.uk/conditions/maternal-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/maternalmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/maternal-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/maternal-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mm-c3-mmr",
+      "text": "WHO says the maternal mortality ratio (maternal deaths per 100 000 live births) dropped by about 40% worldwide between 2000 and 2023, and was 346 per 100 000 live births in low-income countries in 2023 compared with 10 per 100 000 in high-income countries.",
+      "source_ids": [
+        "src-who-maternal-mortality"
+      ],
+      "population": "Women and newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Ratios as stated on the page; the denominator is live births. Not clinically reviewed. Single source (Maternal mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/maternal-mortality (HTTP 200, cache 822); https://www.nhs.uk/conditions/maternal-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/maternalmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/maternal-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/maternal-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mm-c4-care",
+      "text": "WHO says care by skilled health professionals before, during and after childbirth can save the lives of women and newborns.",
+      "source_ids": [
+        "src-who-maternal-mortality"
+      ],
+      "population": "Women and newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Maternal mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/maternal-mortality (HTTP 200, cache 822); https://www.nhs.uk/conditions/maternal-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/maternalmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/maternal-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/maternal-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "maternal-mortality-coverage",
+      "text": "Not written as claims in this record: causes of maternal death by type; regional rates in full; policy recommendations; research gaps.",
+      "source_ids": [
+        "src-who-maternal-mortality"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/maternal-mortality (HTTP 200, cache 822); https://www.nhs.uk/conditions/maternal-mortality/ (HTTP 404 curl 0); https://medlineplus.gov/maternalmortality.html (HTTP 404 curl 0); https://www.who.int/health-topics/maternal-mortality (HTTP 404 curl 0); https://cks.nice.org.uk/topics/maternal-mortality/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-maternal-mortality",
+      "title": "Maternal mortality (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality",
+      "accessed": "2026-12-04",
+      "locator": "Key facts and main text read. Page read 2026-12-04 (cache 822).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Maternal mortality (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

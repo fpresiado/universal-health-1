@@ -1,0 +1,73 @@
+{
+  "id": "med:adolescent-pregnancy",
+  "title": "[AI-assisted draft] Adolescent pregnancy (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ap-c1-scope",
+      "text": "WHO says every year an estimated 21 million girls aged 15 to 19 years in developing regions become pregnant, and approximately 12 million of them give birth.",
+      "source_ids": [
+        "src-who-adolescent-pregnancy"
+      ],
+      "population": "Adolescent girls",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page; the denominator is girls aged 15 to 19 years in developing regions. Not clinically reviewed. Single source (Adolescent pregnancy (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy (HTTP 200, cache 821); https://www.nhs.uk/conditions/adolescent-pregnancy/ (HTTP 404 curl 0); https://medlineplus.gov/adolescentpregnancy.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ap-c2-rate",
+      "text": "WHO says the global adolescent birth rate fell from 64.5 births per 1000 women aged 15 to 19 years in 2000 to 41.3 births per 1000 women in 2023.",
+      "source_ids": [
+        "src-who-adolescent-pregnancy"
+      ],
+      "population": "Adolescent girls",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Rates as stated on the page; the denominator is women aged 15 to 19 years. Not clinically reviewed. Single source (Adolescent pregnancy (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy (HTTP 200, cache 821); https://www.nhs.uk/conditions/adolescent-pregnancy/ (HTTP 404 curl 0); https://medlineplus.gov/adolescentpregnancy.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ap-c3-abortion",
+      "text": "WHO says that, based on 2019 data, 55% of unintended pregnancies among adolescent girls aged 15 to 19 years end in abortion, which is often unsafe in low- and middle-income countries.",
+      "source_ids": [
+        "src-who-adolescent-pregnancy"
+      ],
+      "population": "Adolescent girls",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Percentage as stated on the page; the denominator is unintended pregnancies among adolescent girls aged 15 to 19 years (2019 data). Not clinically reviewed. Single source (Adolescent pregnancy (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy (HTTP 200, cache 821); https://www.nhs.uk/conditions/adolescent-pregnancy/ (HTTP 404 curl 0); https://medlineplus.gov/adolescentpregnancy.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ap-c4-risk",
+      "text": "WHO says child marriage and child sexual abuse place girls at increased risk of pregnancy, often unintended, and that pregnancy in adolescence tends to be higher among those with less education or low economic status.",
+      "source_ids": [
+        "src-who-adolescent-pregnancy"
+      ],
+      "population": "Adolescent girls",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Adolescent pregnancy (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy (HTTP 200, cache 821); https://www.nhs.uk/conditions/adolescent-pregnancy/ (HTTP 404 curl 0); https://medlineplus.gov/adolescentpregnancy.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adolescent-pregnancy-coverage",
+      "text": "Not written as claims in this record: contraceptive methods; abortion law; regional rates in full; research gaps.",
+      "source_ids": [
+        "src-who-adolescent-pregnancy"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy (HTTP 200, cache 821); https://www.nhs.uk/conditions/adolescent-pregnancy/ (HTTP 404 curl 0); https://medlineplus.gov/adolescentpregnancy.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-adolescent-pregnancy",
+      "title": "Adolescent pregnancy (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy",
+      "accessed": "2026-12-04",
+      "locator": "Key facts and main text read. Page read 2026-12-04 (cache 821).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Adolescent pregnancy (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
