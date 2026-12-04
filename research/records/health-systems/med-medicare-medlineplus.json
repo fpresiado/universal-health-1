@@ -27,7 +27,7 @@
     },
     {
       "id": "medi-m-cost",
-      "text": "MedlinePlus says Medicare helps with the cost of health care, but it does not cover all medical expenses or the cost of most long-term care.",
+      "text": "MedlinePlus says Medicare does not cover all medical expenses or the cost of most long-term care.",
       "source_ids": [
         "src-mp-medicare-medlineplus-m"
       ],
@@ -38,7 +38,7 @@
     },
     {
       "id": "medi-m-parts",
-      "text": "MedlinePlus says Medicare has four parts: Part A is hospital insurance, Part B helps pay for medical services that Part A does not cover, Part C is called Medicare Advantage, and Part D is prescription drug coverage.",
+      "text": "MedlinePlus says Medicare has four parts: Part A is hospital insurance, Part B helps pay for medical services that Part A does not cover, and Part C is called Medicare Advantage.",
       "source_ids": [
         "src-mp-medicare-medlineplus-m"
       ],
@@ -50,17 +50,6 @@
     {
       "id": "medi-m-advantage",
       "text": "MedlinePlus says a person who has Parts A and B can choose Medicare Advantage to receive all of their health care through a provider organization, like an HMO.",
-      "source_ids": [
-        "src-mp-medicare-medlineplus-m"
-      ],
-      "population": "General",
-      "jurisdiction": "United States (MedlinePlus)",
-      "evidence": "insufficient",
-      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Medicare (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
-    },
-    {
-      "id": "medi-m-partd",
-      "text": "MedlinePlus says Part D helps pay for some medicines.",
       "source_ids": [
         "src-mp-medicare-medlineplus-m"
       ],
