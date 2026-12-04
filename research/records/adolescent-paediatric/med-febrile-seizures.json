@@ -1,0 +1,73 @@
+{
+  "id": "med:febrile-seizures",
+  "title": "[AI-assisted draft] Febrile seizures",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "fs-c1-definition",
+      "text": "NHS says a febrile seizure can happen when a child has a high temperature (fever), and that they usually affect children between 6 months and 5 years old.",
+      "source_ids": [
+        "src-nhs-febrile-seizures"
+      ],
+      "population": "Children aged 6 months to 5 years",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition and age range as stated on the NHS page. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/febrile-seizures/ (HTTP 200, cache 730); https://www.who.int/news-room/fact-sheets/detail/febrile-seizures (HTTP 404 curl 0); https://medlineplus.gov/febrileseizures.html (HTTP 404 curl 0); https://www.who.int/health-topics/febrile-seizures (HTTP 404 curl 0); https://cks.nice.org.uk/topics/febrile-seizures/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fs-c2-outlook",
+      "text": "NHS says febrile seizures are not usually serious and are unlikely to harm the child or cause long-term effects, although they can be frightening, and that they are rarely longer than 10 minutes.",
+      "source_ids": [
+        "src-nhs-febrile-seizures"
+      ],
+      "population": "Children aged 6 months to 5 years",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the NHS page; no proportion is recorded. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/febrile-seizures/ (HTTP 200, cache 730); https://www.who.int/news-room/fact-sheets/detail/febrile-seizures (HTTP 404 curl 0); https://medlineplus.gov/febrileseizures.html (HTTP 404 curl 0); https://www.who.int/health-topics/febrile-seizures (HTTP 404 curl 0); https://cks.nice.org.uk/topics/febrile-seizures/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fs-c3-hospital",
+      "text": "NHS says a child having a febrile seizure for the first time needs to be checked in hospital and may need to stay for a short time, and that febrile seizures sometimes need emergency medical help.",
+      "source_ids": [
+        "src-nhs-febrile-seizures"
+      ],
+      "population": "Children aged 6 months to 5 years",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Care route as stated on the NHS page. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/febrile-seizures/ (HTTP 200, cache 730); https://www.who.int/news-room/fact-sheets/detail/febrile-seizures (HTTP 404 curl 0); https://medlineplus.gov/febrileseizures.html (HTTP 404 curl 0); https://www.who.int/health-topics/febrile-seizures (HTTP 404 curl 0); https://cks.nice.org.uk/topics/febrile-seizures/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fs-c4-treatment",
+      "text": "NHS says paracetamol or ibuprofen can help reduce a high temperature when a child is distressed but will not prevent febrile seizures, and that a doctor may prescribe a medicine for children who keep having seizures.",
+      "source_ids": [
+        "src-nhs-febrile-seizures"
+      ],
+      "population": "Children aged 6 months to 5 years",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the NHS page; doses are not recorded here. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/febrile-seizures/ (HTTP 200, cache 730); https://www.who.int/news-room/fact-sheets/detail/febrile-seizures (HTTP 404 curl 0); https://medlineplus.gov/febrileseizures.html (HTTP 404 curl 0); https://www.who.int/health-topics/febrile-seizures (HTTP 404 curl 0); https://cks.nice.org.uk/topics/febrile-seizures/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fs-c5-coverage",
+      "text": "Not written as claims in this record: doses of antipyretic or rescue medicines; epilepsy risk figures; research gaps.",
+      "source_ids": [
+        "src-nhs-febrile-seizures"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the NHS page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/febrile-seizures/ (HTTP 200, cache 730); https://www.who.int/news-room/fact-sheets/detail/febrile-seizures (HTTP 404 curl 0); https://medlineplus.gov/febrileseizures.html (HTTP 404 curl 0); https://www.who.int/health-topics/febrile-seizures (HTTP 404 curl 0); https://cks.nice.org.uk/topics/febrile-seizures/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-febrile-seizures",
+      "title": "Febrile seizures (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/febrile-seizures/",
+      "accessed": "2026-12-04",
+      "locator": "Symptoms, treatment and when to get help sections read. Page read 2026-12-04 (cache 730).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
