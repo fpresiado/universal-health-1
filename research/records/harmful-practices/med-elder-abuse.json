@@ -1,0 +1,161 @@
+{
+  "id": "med:elder-abuse",
+  "title": "[AI-assisted draft] Elder abuse",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ea-c1-definition",
+      "text": "WHO defines abuse of older people, also called elder abuse, as a single or repeated act, or lack of appropriate action, in a relationship of trust that causes harm or distress to an older person.",
+      "source_ids": [
+        "src-who-elder-abuse"
+      ],
+      "population": "Older people",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Definition statement from the WHO fact sheet. Not clinically reviewed. Single source (WHO fact sheet; the search below found no second page stating this claim, and no candidate page was read for it). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c2-mistreatment",
+      "text": "MedlinePlus says elder abuse is mistreatment of an older person, usually by a caregiver, and can happen within the family or in assisted living facilities or nursing homes.",
+      "source_ids": [
+        "src-mp-elder-abuse"
+      ],
+      "population": "Older people",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Topic summary statement. Not clinically reviewed. Single source (MedlinePlus topic summary; the search below found no second page stating this claim, and no candidate page was read for it). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c3-types",
+      "text": "WHO and MedlinePlus both list physical, sexual or emotional abuse, and financial abuse, among the types of elder abuse.",
+      "source_ids": [
+        "src-who-elder-abuse",
+        "src-mp-elder-abuse"
+      ],
+      "population": "Older people",
+      "jurisdiction": "Global (WHO) and United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Two topic pages state the same types. Not clinically reviewed. Two sources: WHO fact sheet and MedlinePlus topic summary. Second source type: MedlinePlus topic summary (patient-information level; no evidence grade on the page read). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c4-prevalence",
+      "text": "WHO cites a 2017 review of 52 studies in 28 countries which estimated that 1 in 6 people aged 60 years and older had experienced some form of abuse in the past year.",
+      "source_ids": [
+        "src-who-elder-abuse"
+      ],
+      "population": "Older people aged 60 years and older",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Prevalence statement with its denominator, as stated on the WHO page. Not clinically reviewed. Single source (WHO fact sheet; the search below found no second page stating this claim, and no candidate page was read for it). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c5-institutions",
+      "text": "WHO says that in institutional settings such as nursing homes, 2 in 3 staff reported committing some form of abuse in the past year.",
+      "source_ids": [
+        "src-who-elder-abuse"
+      ],
+      "population": "Older people in institutions",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Staff-reported figure as stated on the WHO key facts. Not clinically reviewed. Single source (WHO fact sheet; the search below found no second page stating this claim, and no candidate page was read for it). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c6-harm",
+      "text": "WHO says abuse of older people can lead to serious physical injuries and long-term psychological consequences, and that the consequences can be especially serious for older people.",
+      "source_ids": [
+        "src-who-elder-abuse"
+      ],
+      "population": "Older people",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Consequences statement from the WHO page. Not clinically reviewed. Single source (WHO fact sheet; the search below found no second page stating this claim, and no candidate page was read for it). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c7-signs",
+      "text": "MedlinePlus lists possible signs of elder abuse as unexplained bruises, burns and injuries, bed sores, poor hygiene, withdrawal, agitation or depression, and a sudden change in financial situation.",
+      "source_ids": [
+        "src-mp-elder-abuse"
+      ],
+      "population": "Older people",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Signs as listed on the topic summary; not a diagnostic test. Not clinically reviewed. Single source (MedlinePlus topic summary; the search below found no second page stating this claim, and no candidate page was read for it). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c8-risk",
+      "text": "WHO lists functional dependence or disability, poor physical health, cognitive impairment, poor mental health and low income as individual-level risk factors for becoming a victim of abuse.",
+      "source_ids": [
+        "src-who-elder-abuse"
+      ],
+      "population": "Older people",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Risk factor list as stated on the WHO page. Not clinically reviewed. Single source (WHO fact sheet; the search below found no second page stating this claim, and no candidate page was read for it). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c9-projection",
+      "text": "WHO projects that the number of victims of abuse of older people will grow to some 320 million by 2050, as the population aged 60 years and older reaches 2 billion.",
+      "source_ids": [
+        "src-who-elder-abuse"
+      ],
+      "population": "Older people",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Projection as stated on the WHO page. Not clinically reviewed. Single source (WHO fact sheet; the search below found no second page stating this claim, and no candidate page was read for it). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c10-response",
+      "text": "WHO says evidence for the effectiveness of most interventions against abuse of older people is limited at present, and lists caregiver interventions, money management programmes, helplines and emergency shelters, and multi-disciplinary teams as the most promising strategies.",
+      "source_ids": [
+        "src-who-elder-abuse"
+      ],
+      "population": "Older people",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Strategy statement from the WHO page; WHO does not rank the strategies by evidence grade. Not clinically reviewed. Single source (WHO fact sheet; the search below found no second page stating this claim, and no candidate page was read for it). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c11-urgent",
+      "text": "MedlinePlus advises that if an older person is in urgent danger, the person should call 911 in the United States, and otherwise contact adult protective services.",
+      "source_ids": [
+        "src-mp-elder-abuse"
+      ],
+      "population": "Older people",
+      "jurisdiction": "United States only (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "United States emergency and reporting route; not applicable to other countries; flagged for safeguarding review. Not clinically reviewed. Single source (MedlinePlus topic summary; the search below found no second page stating this claim, and no candidate page was read for it). Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ea-c12-coverage",
+      "text": "Not written as claims in this record: UK safeguarding routes; support for people who have been harmed; prevalence by country; research gaps.",
+      "source_ids": [
+        "src-who-elder-abuse",
+        "src-mp-elder-abuse"
+      ],
+      "population": "Older people",
+      "jurisdiction": "Global (WHO) and United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the WHO fact sheet and the MedlinePlus topic summary set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic: NHS conditions index (https://www.nhs.uk/conditions/, HTTP 200, cache 487) has no elder-abuse or older-people entry; WHO fact-sheet index (https://www.who.int/news-room/fact-sheets/, HTTP 200, cache 704) lists the 'Abuse of older people' fact sheet, which is the WHO source for this record; MedlinePlus health-topic index (https://medlineplus.gov/healthtopics.html, HTTP 200, cache 703) has no abuse link in the text retrieved, and the MedlinePlus page was reached by its own address; NICE guidance index (https://www.nice.org.uk/guidance, HTTP 200, cache 705) was not searched further for this topic; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-elder-abuse",
+      "title": "Abuse of older people (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people",
+      "accessed": "2026-12-04",
+      "locator": "Key facts and main text read 2026-12-04 (cache 706). Listed on the WHO fact-sheet index (cache 704); the same index without a trailing slash returned HTTP 404 on 2026-12-04.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Abuse of older people (WHO fact sheet), accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-mp-elder-abuse",
+      "title": "Elder abuse (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/elderabuse.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic summary read 2026-12-04 (cache 707). Reached by its own address (HTTP 200); the MedlinePlus health-topic index retrieved on the same date had no abuse link.",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
