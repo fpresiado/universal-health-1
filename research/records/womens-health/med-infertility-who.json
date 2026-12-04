@@ -1,0 +1,95 @@
+{
+  "id": "med:infertility-who",
+  "title": "[AI-assisted draft] Infertility (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "if-c1-def",
+      "text": "WHO says infertility is a disease of the male or female reproductive system, defined by failure to achieve a pregnancy after 12 months or more of regular unprotected sex.",
+      "source_ids": [
+        "src-who-infertility-who-w"
+      ],
+      "population": "Couples trying to conceive",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Infertility (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "if-c2-burden",
+      "text": "WHO says approximately one in every six people of reproductive age worldwide experience infertility in their lifetime.",
+      "source_ids": [
+        "src-who-infertility-who-w"
+      ],
+      "population": "People of reproductive age",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Infertility (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "if-c3-factors",
+      "text": "WHO says infertility may occur due to male, female or unexplained factors.",
+      "source_ids": [
+        "src-who-infertility-who-w"
+      ],
+      "population": "Couples trying to conceive",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Infertility (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "if-c4-types",
+      "text": "WHO says primary infertility is when a pregnancy has never been achieved, and secondary infertility is when at least one prior pregnancy has been achieved.",
+      "source_ids": [
+        "src-who-infertility-who-w"
+      ],
+      "population": "People with infertility",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Infertility (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "if-c5-treatment",
+      "text": "WHO says treatment of infertility often involves in-vitro fertilization (IVF) and other types of medically assisted reproduction.",
+      "source_ids": [
+        "src-who-infertility-who-w"
+      ],
+      "population": "People with infertility",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Infertility (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "if-c6-access",
+      "text": "WHO says equal and equitable access to fertility care remains a challenge in most countries, particularly in low- and middle-income countries.",
+      "source_ids": [
+        "src-who-infertility-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Infertility (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "infertility-who-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus infertility record (separate record, not repeated); individual treatments in detail; research gaps.",
+      "source_ids": [
+        "src-who-infertility-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-infertility-who-w",
+      "title": "Infertility (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/infertility",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 421).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Infertility (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

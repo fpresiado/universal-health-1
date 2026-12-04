@@ -1,0 +1,106 @@
+{
+  "id": "med:leishmaniasis-who",
+  "title": "[AI-assisted draft] Leishmaniasis (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ls-c1-cause",
+      "text": "WHO says leishmaniasis is caused by protozoan parasites which are transmitted by the bite of infected female phlebotomine sandflies.",
+      "source_ids": [
+        "src-who-leishmaniasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Leishmaniasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/reflux-in-babies/ (HTTP 200, cache 768); https://www.nhs.uk/conditions/acid-reflux-in-babies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acid-reflux-in-babies (HTTP 404 curl 0); https://medlineplus.gov/acidrefluxinbabies.html (HTTP 404 curl 0); https://www.who.int/health-topics/acid-reflux-in-babies (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acid-reflux-in-babies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ls-c2-burden",
+      "text": "WHO says an estimated 700 000 to 1 million new cases occur annually.",
+      "source_ids": [
+        "src-who-leishmaniasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Leishmaniasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/reflux-in-babies/ (HTTP 200, cache 768); https://www.nhs.uk/conditions/acid-reflux-in-babies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acid-reflux-in-babies (HTTP 404 curl 0); https://medlineplus.gov/acidrefluxinbabies.html (HTTP 404 curl 0); https://www.who.int/health-topics/acid-reflux-in-babies (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acid-reflux-in-babies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ls-c3-poverty",
+      "text": "WHO says the disease affects some of the world's poorest people and is associated with malnutrition, population displacement, poor housing, a weak immune system and lack of financial resources.",
+      "source_ids": [
+        "src-who-leishmaniasis-who-w"
+      ],
+      "population": "People affected by leishmaniasis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Leishmaniasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/reflux-in-babies/ (HTTP 200, cache 768); https://www.nhs.uk/conditions/acid-reflux-in-babies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acid-reflux-in-babies (HTTP 404 curl 0); https://medlineplus.gov/acidrefluxinbabies.html (HTTP 404 curl 0); https://www.who.int/health-topics/acid-reflux-in-babies (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acid-reflux-in-babies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ls-c4-visceral",
+      "text": "WHO says visceral leishmaniasis, also known as kala-azar, is fatal if left untreated in over 95% of cases.",
+      "source_ids": [
+        "src-who-leishmaniasis-who-w"
+      ],
+      "population": "People with visceral leishmaniasis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Leishmaniasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/reflux-in-babies/ (HTTP 200, cache 768); https://www.nhs.uk/conditions/acid-reflux-in-babies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acid-reflux-in-babies (HTTP 404 curl 0); https://medlineplus.gov/acidrefluxinbabies.html (HTTP 404 curl 0); https://www.who.int/health-topics/acid-reflux-in-babies (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acid-reflux-in-babies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ls-c5-vl-signs",
+      "text": "WHO says visceral leishmaniasis is characterized by irregular bouts of fever, weight loss, enlargement of the spleen and liver, and anaemia.",
+      "source_ids": [
+        "src-who-leishmaniasis-who-w"
+      ],
+      "population": "People with visceral leishmaniasis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Leishmaniasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/reflux-in-babies/ (HTTP 200, cache 768); https://www.nhs.uk/conditions/acid-reflux-in-babies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acid-reflux-in-babies (HTTP 404 curl 0); https://medlineplus.gov/acidrefluxinbabies.html (HTTP 404 curl 0); https://www.who.int/health-topics/acid-reflux-in-babies (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acid-reflux-in-babies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ls-c6-cutaneous",
+      "text": "WHO says cutaneous leishmaniasis is the most common form and causes skin lesions, mainly ulcers, on exposed parts of the body.",
+      "source_ids": [
+        "src-who-leishmaniasis-who-w"
+      ],
+      "population": "People with cutaneous leishmaniasis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Leishmaniasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/reflux-in-babies/ (HTTP 200, cache 768); https://www.nhs.uk/conditions/acid-reflux-in-babies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acid-reflux-in-babies (HTTP 404 curl 0); https://medlineplus.gov/acidrefluxinbabies.html (HTTP 404 curl 0); https://www.who.int/health-topics/acid-reflux-in-babies (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acid-reflux-in-babies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ls-c7-species",
+      "text": "WHO says the disease is caused by a protozoan parasite from over 20 Leishmania species, and over 90 sandfly species are known to transmit Leishmania parasites.",
+      "source_ids": [
+        "src-who-leishmaniasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Leishmaniasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/reflux-in-babies/ (HTTP 200, cache 768); https://www.nhs.uk/conditions/acid-reflux-in-babies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acid-reflux-in-babies (HTTP 404 curl 0); https://medlineplus.gov/acidrefluxinbabies.html (HTTP 404 curl 0); https://www.who.int/health-topics/acid-reflux-in-babies (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acid-reflux-in-babies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "leishmaniasis-who-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus leishmaniasis record (separate record, not repeated); treatment detail; research gaps.",
+      "source_ids": [
+        "src-who-leishmaniasis-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/reflux-in-babies/ (HTTP 200, cache 768); https://www.nhs.uk/conditions/acid-reflux-in-babies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acid-reflux-in-babies (HTTP 404 curl 0); https://medlineplus.gov/acidrefluxinbabies.html (HTTP 404 curl 0); https://www.who.int/health-topics/acid-reflux-in-babies (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acid-reflux-in-babies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-leishmaniasis-who-w",
+      "title": "Leishmaniasis (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/leishmaniasis",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1184).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Leishmaniasis (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -493,3 +493,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B59: items 194,196,199,200,202,205,207,209: aliases to existing MedlinePlus records; NHS pages intro-only; validator 0, claim hits 0
 - B_GAP_B60: items 210,212,213,216,217,224,225,226: aliases to existing MedlinePlus records; NHS pages intro-only; validator 0, claim hits 0
 - B_GAP_B62: queue rows 1,2,33,35,36,37,38,40: 8 records; row 3 NOT WRITTEN (wrong source); validator 0, claim hits 0
+- B_GAP_B63: queue rows 41-47: 6 records, row 41 open (malformed queue URL); validator 0, claim hits 0

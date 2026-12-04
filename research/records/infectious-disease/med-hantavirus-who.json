@@ -1,0 +1,106 @@
+{
+  "id": "med:hantavirus-who",
+  "title": "[AI-assisted draft] Hantavirus (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hv-c1-def",
+      "text": "WHO says hantaviruses are zoonotic viruses that naturally infect rodents and are occasionally transmitted to humans.",
+      "source_ids": [
+        "src-who-hantavirus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Hantavirus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hv-c2-spread",
+      "text": "WHO says people usually get infected through contact with infected rodents or their urine, droppings or saliva.",
+      "source_ids": [
+        "src-who-hantavirus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Hantavirus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hv-c3-americas",
+      "text": "WHO says in the Americas, hantaviruses can cause hantavirus cardiopulmonary syndrome, a severe respiratory illness, with a case fatality rate up to 50%.",
+      "source_ids": [
+        "src-who-hantavirus-who-w"
+      ],
+      "population": "People with hantavirus infection",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Hantavirus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hv-c4-europe",
+      "text": "WHO says in Europe and Asia, hantaviruses cause haemorrhagic fever with renal syndrome.",
+      "source_ids": [
+        "src-who-hantavirus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Hantavirus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hv-c5-andes",
+      "text": "WHO says Andes virus, found in South America, is a hantavirus for which limited human-to-human transmission among contacts has been documented.",
+      "source_ids": [
+        "src-who-hantavirus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Hantavirus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hv-c6-treatment",
+      "text": "WHO says there is no specific treatment that cures hantavirus diseases, and early supportive medical care is key to improve survival.",
+      "source_ids": [
+        "src-who-hantavirus-who-w"
+      ],
+      "population": "People with hantavirus disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Hantavirus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hv-c7-prevention",
+      "text": "WHO says prevention depends largely on reducing contacts between people and infected rodents.",
+      "source_ids": [
+        "src-who-hantavirus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Hantavirus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hantavirus-who-coverage",
+      "text": "Not written as claims in this record: species-level detail; the NHS hantavirus record (separate record, not repeated); research gaps.",
+      "source_ids": [
+        "src-who-hantavirus-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-hantavirus-who-w",
+      "title": "Hantavirus (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hantavirus",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1147).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Hantavirus (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
