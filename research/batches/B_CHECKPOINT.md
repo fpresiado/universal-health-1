@@ -473,3 +473,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B39: block 2 batch 39, items 028 to 044 except 041 (open); 6 records, validator exit 0, claim hits 0, URLs in cache
 - B_GAP_B40: block 2 batch 40, items 048 to 166 (3 records, 2 aliases, 2 open); validator exit 0, claim hits 0
 - B_GAP_B41: block 2 batch 41, items 169 to 180 (1 record, 6 open); validator exit 0, claim hits 0
+- B_GAP_B42: block 2 batch 42, items 187 to 202: 0 records, 7 open (NHS index pages navigation only)
