@@ -128,7 +128,7 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1243 committed records at HEAD 8b58c0f)
+## 4. Record review priority (generated 2026-12-04 from the 1243 committed records at HEAD d5cddb0)
 
 Priority counts: HIGH 957, MEDIUM 0, LOW 286 (1243 records). Records committed before batch 161 (1237 at fb3f925): HIGH 952, LOW 285. B-GAP batch 161 (6 records): HIGH 5, LOW 1.
 

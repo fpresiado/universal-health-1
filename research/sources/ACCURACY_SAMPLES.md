@@ -77,3 +77,14 @@ Sampling: five records per batch (six new records each for batches 152 to 156; a
 | 161 | movement-disorders-medlineplus | move-m-treat | MedlinePlus says treatment varies by disorder, medicines can cure some disorders, others get better when an underlying disease is treated, and often there is no cure, so treatment aims to improve symptoms and relieve pain. | "Treatment varies by disorder. Medicines can cure some disorders. Others get better when an underlying disease is treated. Often, however, there is no cure. In that case, the goal of treatment is to improve symptoms and relieve pain." | faithful |
 
 Result: 50 claims read manually, 50 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.
+
+## 23. B re-check corrections, batch 143: two claims read against the full page text by agent A (B's commit d5cddb0)
+
+B_RECHECK_B90_143 flagged two batch 143 claims and corrected their wording in the record JSON. Both corrected claims were read against the full MedlinePlus page text.
+
+| Record | Claim id | Corrected claim | Page sentence (full cached page text) | Verdict |
+|---|---|---|---|---|
+| med-cellulitis-medlineplus | cell-c6-treat | MedlinePlus says treatment is with antibiotics, which may be oral in mild cases, or intravenous (by IV) for more severe cases. | "Treatment is with antibiotics. They may be oral in mild cases, or intravenous (by IV) for more severe cases." (medlineplus.gov/cellulitis.html) | faithful after correction (previous wording "taken by mouth" was not on the page) |
+| med-dystonia-medlineplus | dys-c6-other | MedlinePlus says others have dystonia because of another disease. | "Some people inherit dystonia. Others have it because of another disease." (medlineplus.gov/dystonia.html) | faithful after correction (previous wording "some people have dystonia because of another disease" was not on the page) |
+
+Result: 2 claims re-read, 2 faithful after B's correction, 0 mismatches. Mismatches reported to B: none.

@@ -41,3 +41,13 @@
 | research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 436 of 640, 468 with aliases; WHO 242 of 244; MedlinePlus 668 of 1005, 675 with aliases) | current |
 | .futureai/work_queue.md | A | B-GAP block regenerated (150 open lines); integration entry | current |
 | .futureai/DECISIONS_AND_BLOCKED.md | A | D-059 | current |
+
+## B re-check of batches 90 to 143 and corrections (agent A, 2026-12-04; pin d5cddb0, 1243 records)
+
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| research/sources/ACCURACY_SAMPLES.md | A | section 23: the two batch 143 corrections (cellulitis cell-c6-treat, dystonia dys-c6-other) read against the page text, both faithful after correction | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 rows unchanged (1243 records, HIGH 957, LOW 286); header pin updated to d5cddb0 | current |
+| research/COVERAGE_CHECKLIST.md | A | measured sentence pin updated to d5cddb0 (counts unchanged) | current |
+| research/index/*, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md | A (generated) | regenerated at d5cddb0; only the pin hash and the gap-line counter changed; index check OK; validator 1243 inspected, exit 0 | current |
+| .futureai/DECISIONS_AND_BLOCKED.md | A | D-060 | current |
