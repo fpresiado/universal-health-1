@@ -1,0 +1,62 @@
+{
+  "id": "med:vaccines-overview",
+  "title": "[AI-assisted draft] Vaccines: types and how they work",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "vo-c1-def",
+      "text": "MedlinePlus says vaccines are injections, liquids, pills or nasal sprays that teach the immune system to recognise and defend against harmful germs.",
+      "source_ids": [
+        "src-mp-vaccines-overview-m"
+      ],
+      "population": "People who may be vaccinated",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Definition as stated on the page. Not clinically reviewed. Single source (Vaccines (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaccines.html (HTTP 200, cache 890); https://www.nhs.uk/conditions/vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccines (HTTP 200, cache 891); https://www.who.int/health-topics/vaccines (HTTP 200, cache 892); https://cks.nice.org.uk/topics/vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vo-c2-types",
+      "text": "MedlinePlus says live-attenuated vaccines use a weakened form of the germ, inactivated vaccines use a killed version, and subunit, recombinant, polysaccharide and conjugate vaccines use only specific pieces of the germ, such as its protein, sugar or casing.",
+      "source_ids": [
+        "src-mp-vaccines-overview-m"
+      ],
+      "population": "People who may be vaccinated",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Vaccines (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaccines.html (HTTP 200, cache 890); https://www.nhs.uk/conditions/vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccines (HTTP 200, cache 891); https://www.who.int/health-topics/vaccines (HTTP 200, cache 892); https://cks.nice.org.uk/topics/vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vo-c3-diseases",
+      "text": "MedlinePlus says there are vaccines against diseases caused by viruses, such as those that cause the flu and COVID-19, and by bacteria, including tetanus and diphtheria.",
+      "source_ids": [
+        "src-mp-vaccines-overview-m"
+      ],
+      "population": "People who may be vaccinated",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Examples as stated on the page. Not clinically reviewed. Single source (Vaccines (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaccines.html (HTTP 200, cache 890); https://www.nhs.uk/conditions/vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccines (HTTP 200, cache 891); https://www.who.int/health-topics/vaccines (HTTP 200, cache 892); https://cks.nice.org.uk/topics/vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vaccines-overview-coverage",
+      "text": "Not written as claims in this record: vaccine schedules; safety; specific vaccines beyond those listed; research gaps. The WHO fact sheet and health topic at the queue addresses returned HTTP 200 with no readable text and are not used.",
+      "source_ids": [
+        "src-mp-vaccines-overview-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaccines.html (HTTP 200, cache 890); https://www.nhs.uk/conditions/vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccines (HTTP 200, cache 891); https://www.who.int/health-topics/vaccines (HTTP 200, cache 892); https://cks.nice.org.uk/topics/vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-vaccines-overview-m",
+      "title": "Vaccines (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/vaccines.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary and main text read. Page read 2026-12-04 (cache 890).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

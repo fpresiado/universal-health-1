@@ -1,0 +1,73 @@
+{
+  "id": "med:animal-and-human-bites",
+  "title": "[AI-assisted draft] Animal and human bites (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ah-c1-scope",
+      "text": "NHS says the page is about human bites and bites from animals, such as cats and dogs, that have broken the skin.",
+      "source_ids": [
+        "src-nhs-animal-and-human-bites-n"
+      ],
+      "population": "People with bites that have broken the skin",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Animal and human bites (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ah-c2-advice",
+      "text": "NHS says that if someone needs to go to A&E after a bite, they should not drive there, and should ask someone to drive them or call 999 for an ambulance.",
+      "source_ids": [
+        "src-nhs-animal-and-human-bites-n"
+      ],
+      "population": "People with bites that need hospital care",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Animal and human bites (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ah-c3-treat",
+      "text": "NHS says a doctor or nurse will check the wound and may clean the bite thoroughly, close the wound with stitches, sticky strips or glue or leave it open to heal, give antibiotics to stop infection, and check the risk of tetanus and rabies, giving treatment for these if needed.",
+      "source_ids": [
+        "src-nhs-animal-and-human-bites-n"
+      ],
+      "population": "People with bites",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page; no doses are recorded. Not clinically reviewed. Single source (Animal and human bites (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ah-c4-blood",
+      "text": "NHS says that after a bite by a person, a blood test may be offered to check for hepatitis B, hepatitis C and HIV.",
+      "source_ids": [
+        "src-nhs-animal-and-human-bites-n"
+      ],
+      "population": "People bitten by a person",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Animal and human bites (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "animal-and-human-bites-coverage",
+      "text": "Not written as claims in this record: first-aid steps in full; wound care techniques; infection risks by animal; research gaps.",
+      "source_ids": [
+        "src-nhs-animal-and-human-bites-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-animal-and-human-bites-n",
+      "title": "Animal and human bites (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/animal-and-human-bites/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 896).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

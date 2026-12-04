@@ -1,0 +1,94 @@
+{
+  "id": "med:animal-bites",
+  "title": "[AI-assisted draft] Animal bites",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ab2-c1-mp",
+      "text": "MedlinePlus says animals might attack if they feel threatened, are sick, or are protecting their young or territory, and that animal bites rarely are life-threatening but can cause serious medical problems if they become infected.",
+      "source_ids": [
+        "src-mp-animal-bites-m"
+      ],
+      "population": "People bitten by animals",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Animal bites (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/animalbites.html (HTTP 200, cache 893); https://www.who.int/news-room/fact-sheets/detail/animal-bites (HTTP 200, cache 894); https://www.nhs.uk/conditions/animal-bites/ (HTTP 404 curl 0); https://www.who.int/health-topics/animal-bites (HTTP 200, cache 895); https://cks.nice.org.uk/topics/animal-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ab2-c2-snake",
+      "text": "WHO says nearly 5 million people are bitten by snakes worldwide every year, with 94 000 to 125 000 deaths due to envenomation-related complications.",
+      "source_ids": [
+        "src-who-animal-bites-w"
+      ],
+      "population": "People bitten by snakes worldwide",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page; the denominator is people bitten by snakes worldwide each year. Not clinically reviewed. Single source (Animal bites (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/animalbites.html (HTTP 200, cache 893); https://www.who.int/news-room/fact-sheets/detail/animal-bites (HTTP 200, cache 894); https://www.nhs.uk/conditions/animal-bites/ (HTTP 404 curl 0); https://www.who.int/health-topics/animal-bites (HTTP 200, cache 895); https://cks.nice.org.uk/topics/animal-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ab2-c3-envenom",
+      "text": "WHO says nearly 50% of people bitten by snakes end up with envenomation, mostly in Africa and South-East Asia.",
+      "source_ids": [
+        "src-who-animal-bites-w"
+      ],
+      "population": "People bitten by snakes",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page; the denominator is people bitten by snakes. Not clinically reviewed. Single source (Animal bites (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/animalbites.html (HTTP 200, cache 893); https://www.who.int/news-room/fact-sheets/detail/animal-bites (HTTP 200, cache 894); https://www.nhs.uk/conditions/animal-bites/ (HTTP 404 curl 0); https://www.who.int/health-topics/animal-bites (HTTP 200, cache 895); https://cks.nice.org.uk/topics/animal-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ab2-c4-dog",
+      "text": "WHO says dog bites account for tens of millions of injuries annually, the highest risk is among children, and approximately 4.5 million people in the United States are bitten by dogs every year.",
+      "source_ids": [
+        "src-who-animal-bites-w"
+      ],
+      "population": "People bitten by dogs",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page; the United States figure is an approximate count of people bitten each year. Not clinically reviewed. Single source (Animal bites (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/animalbites.html (HTTP 200, cache 893); https://www.who.int/news-room/fact-sheets/detail/animal-bites (HTTP 200, cache 894); https://www.nhs.uk/conditions/animal-bites/ (HTTP 404 curl 0); https://www.who.int/health-topics/animal-bites (HTTP 200, cache 895); https://cks.nice.org.uk/topics/animal-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ab2-c5-rabies",
+      "text": "WHO says an estimated 59 000 people die annually from rabies, and that bites from rabid dogs account for the majority of these deaths; rabies is vaccine preventable, and once signs of rabies appear there is no treatment.",
+      "source_ids": [
+        "src-who-animal-bites-w"
+      ],
+      "population": "People with rabies",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures and statements as stated on the page; the denominator is deaths from rabies each year. Not clinically reviewed. Single source (Animal bites (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/animalbites.html (HTTP 200, cache 893); https://www.who.int/news-room/fact-sheets/detail/animal-bites (HTTP 200, cache 894); https://www.nhs.uk/conditions/animal-bites/ (HTTP 404 curl 0); https://www.who.int/health-topics/animal-bites (HTTP 200, cache 895); https://cks.nice.org.uk/topics/animal-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "animal-bites-coverage",
+      "text": "Not written as claims in this record: wound care in full; rabies vaccine schedules; treatment of snake envenomation; research gaps.",
+      "source_ids": [
+        "src-mp-animal-bites-m",
+        "src-who-animal-bites-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, WHO): https://medlineplus.gov/animalbites.html (HTTP 200, cache 893); https://www.who.int/news-room/fact-sheets/detail/animal-bites (HTTP 200, cache 894); https://www.nhs.uk/conditions/animal-bites/ (HTTP 404 curl 0); https://www.who.int/health-topics/animal-bites (HTTP 200, cache 895); https://cks.nice.org.uk/topics/animal-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-animal-bites-m",
+      "title": "Animal bites (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/animalbites.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 893).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-animal-bites-w",
+      "title": "Animal bites (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/animal-bites",
+      "accessed": "2026-12-04",
+      "locator": "Key facts and main text read. Page read 2026-12-04 (cache 894).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Animal bites (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
