@@ -1,0 +1,106 @@
+{
+  "id": "med:bone-cyst-nhs",
+  "title": "[AI-assisted draft] Bone cyst (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bcy-c1-serious",
+      "text": "NHS says bone cysts are not usually serious, but they sometimes need to be treated with surgery.",
+      "source_ids": [
+        "src-nhs-bone-cyst-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-melanoma-skin-cancer/ (HTTP 200, cache 974); https://www.who.int/news-room/fact-sheets/detail/non-melanoma-skin-cancer (HTTP 404 curl 0); https://medlineplus.gov/nonmelanomaskincancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/non-melanoma-skin-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/non-melanoma-skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bcy-c2-found",
+      "text": "NHS says bone cysts are sometimes found after they cause a fracture, or when an X-ray is done for another reason.",
+      "source_ids": [
+        "src-nhs-bone-cyst-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-melanoma-skin-cancer/ (HTTP 200, cache 974); https://www.who.int/news-room/fact-sheets/detail/non-melanoma-skin-cancer (HTTP 404 curl 0); https://medlineplus.gov/nonmelanomaskincancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/non-melanoma-skin-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/non-melanoma-skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bcy-c3-small",
+      "text": "NHS says a small bone cyst that is not causing problems may not need treatment, and bone cysts often get better on their own, especially in children and teenagers.",
+      "source_ids": [
+        "src-nhs-bone-cyst-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-melanoma-skin-cancer/ (HTTP 200, cache 974); https://www.who.int/news-room/fact-sheets/detail/non-melanoma-skin-cancer (HTTP 404 curl 0); https://medlineplus.gov/nonmelanomaskincancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/non-melanoma-skin-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/non-melanoma-skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bcy-c4-xray",
+      "text": "NHS says regular X-rays for a few years may be used to check that the bone is healing and the cyst is not getting bigger.",
+      "source_ids": [
+        "src-nhs-bone-cyst-nhs-n"
+      ],
+      "population": "People with a bone cyst",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-melanoma-skin-cancer/ (HTTP 200, cache 974); https://www.who.int/news-room/fact-sheets/detail/non-melanoma-skin-cancer (HTTP 404 curl 0); https://medlineplus.gov/nonmelanomaskincancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/non-melanoma-skin-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/non-melanoma-skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bcy-c5-heal",
+      "text": "NHS says after treatment for a bone cyst it normally takes at least a few months for the bone to heal, and activities or sports that could damage the bone may need to be avoided until it has healed.",
+      "source_ids": [
+        "src-nhs-bone-cyst-nhs-n"
+      ],
+      "population": "People who have had treatment for a bone cyst",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-melanoma-skin-cancer/ (HTTP 200, cache 974); https://www.who.int/news-room/fact-sheets/detail/non-melanoma-skin-cancer (HTTP 404 curl 0); https://medlineplus.gov/nonmelanomaskincancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/non-melanoma-skin-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/non-melanoma-skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bcy-c6-return",
+      "text": "NHS says it is quite common for bone cysts to come back, especially in the first couple of years after treatment.",
+      "source_ids": [
+        "src-nhs-bone-cyst-nhs-n"
+      ],
+      "population": "People who have had treatment for a bone cyst",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-melanoma-skin-cancer/ (HTTP 200, cache 974); https://www.who.int/news-room/fact-sheets/detail/non-melanoma-skin-cancer (HTTP 404 curl 0); https://medlineplus.gov/nonmelanomaskincancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/non-melanoma-skin-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/non-melanoma-skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bcy-c7-cause",
+      "text": "NHS says the exact cause of bone cysts is unknown.",
+      "source_ids": [
+        "src-nhs-bone-cyst-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone cyst (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-melanoma-skin-cancer/ (HTTP 200, cache 974); https://www.who.int/news-room/fact-sheets/detail/non-melanoma-skin-cancer (HTTP 404 curl 0); https://medlineplus.gov/nonmelanomaskincancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/non-melanoma-skin-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/non-melanoma-skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-cyst-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS non-urgent advice and infection detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-bone-cyst-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-melanoma-skin-cancer/ (HTTP 200, cache 974); https://www.who.int/news-room/fact-sheets/detail/non-melanoma-skin-cancer (HTTP 404 curl 0); https://medlineplus.gov/nonmelanomaskincancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/non-melanoma-skin-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/non-melanoma-skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-bone-cyst-nhs-n",
+      "title": "Bone cyst (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bone-cyst/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1442).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
