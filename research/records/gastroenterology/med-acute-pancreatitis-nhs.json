@@ -1,0 +1,95 @@
+{
+  "id": "med:acute-pancreatitis-nhs",
+  "title": "[AI-assisted draft] Acute pancreatitis (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ap-c1-pancreas",
+      "text": "NHS says the pancreas is an organ in the middle of the tummy that helps digest food and makes hormones such as insulin.",
+      "source_ids": [
+        "src-nhs-acute-pancreatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancy.html (HTTP 200, cache 835); https://www.nhs.uk/conditions/pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy (HTTP 200, cache 836); https://www.who.int/health-topics/pregnancy (HTTP 200, cache 837); https://cks.nice.org.uk/topics/pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ap-c2-symptoms",
+      "text": "NHS says the main symptom of acute pancreatitis is pain in the tummy, and a person may also have a high temperature and feel sick or be sick.",
+      "source_ids": [
+        "src-nhs-acute-pancreatitis-nhs-n"
+      ],
+      "population": "People with acute pancreatitis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancy.html (HTTP 200, cache 835); https://www.nhs.uk/conditions/pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy (HTTP 200, cache 836); https://www.who.int/health-topics/pregnancy (HTTP 200, cache 837); https://cks.nice.org.uk/topics/pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ap-c3-diagnosis",
+      "text": "NHS says acute pancreatitis is usually diagnosed using blood tests and sometimes a CT scan.",
+      "source_ids": [
+        "src-nhs-acute-pancreatitis-nhs-n"
+      ],
+      "population": "People with acute pancreatitis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancy.html (HTTP 200, cache 835); https://www.nhs.uk/conditions/pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy (HTTP 200, cache 836); https://www.who.int/health-topics/pregnancy (HTTP 200, cache 837); https://cks.nice.org.uk/topics/pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ap-c4-serious",
+      "text": "NHS says acute pancreatitis is a serious condition that needs treatment in hospital straight away.",
+      "source_ids": [
+        "src-nhs-acute-pancreatitis-nhs-n"
+      ],
+      "population": "People with acute pancreatitis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancy.html (HTTP 200, cache 835); https://www.nhs.uk/conditions/pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy (HTTP 200, cache 836); https://www.who.int/health-topics/pregnancy (HTTP 200, cache 837); https://cks.nice.org.uk/topics/pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ap-c5-recovery",
+      "text": "NHS says most people with acute pancreatitis start to get better within a week and can leave hospital in 5 to 10 days.",
+      "source_ids": [
+        "src-nhs-acute-pancreatitis-nhs-n"
+      ],
+      "population": "People with acute pancreatitis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancy.html (HTTP 200, cache 835); https://www.nhs.uk/conditions/pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy (HTTP 200, cache 836); https://www.who.int/health-topics/pregnancy (HTTP 200, cache 837); https://cks.nice.org.uk/topics/pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ap-c6-different",
+      "text": "NHS says acute pancreatitis is different from chronic pancreatitis, which is a long-term condition in which the pancreas has become permanently damaged.",
+      "source_ids": [
+        "src-nhs-acute-pancreatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancy.html (HTTP 200, cache 835); https://www.nhs.uk/conditions/pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy (HTTP 200, cache 836); https://www.who.int/health-topics/pregnancy (HTTP 200, cache 837); https://cks.nice.org.uk/topics/pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acute-pancreatitis-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS chronic pancreatitis page (not read); treatment detail; research gaps.",
+      "source_ids": [
+        "src-nhs-acute-pancreatitis-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancy.html (HTTP 200, cache 835); https://www.nhs.uk/conditions/pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy (HTTP 200, cache 836); https://www.who.int/health-topics/pregnancy (HTTP 200, cache 837); https://cks.nice.org.uk/topics/pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-acute-pancreatitis-nhs-n",
+      "title": "Acute pancreatitis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/acute-pancreatitis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1322).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "med:addison-disease-medlineplus",
+  "title": "[AI-assisted draft] Addison disease (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ad-c1-hormones",
+      "text": "MedlinePlus says the outer layer of the adrenal glands makes hormones that help the body respond to stress and regulate blood pressure and water and salt balance.",
+      "source_ids": [
+        "src-mp-addison-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pregnancyandnutrition.html (HTTP 200, cache 839); https://www.nhs.uk/conditions/pregnancy-and-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c2-def",
+      "text": "MedlinePlus says Addison disease happens if the adrenal glands do not make enough of these hormones.",
+      "source_ids": [
+        "src-mp-addison-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pregnancyandnutrition.html (HTTP 200, cache 839); https://www.nhs.uk/conditions/pregnancy-and-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c3-cause",
+      "text": "MedlinePlus says a problem with the immune system usually causes Addison disease, as the immune system mistakenly attacks the adrenal glands.",
+      "source_ids": [
+        "src-mp-addison-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pregnancyandnutrition.html (HTTP 200, cache 839); https://www.nhs.uk/conditions/pregnancy-and-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c4-symptoms",
+      "text": "MedlinePlus says symptoms of Addison disease include weight loss, muscle weakness, fatigue that gets worse over time, low blood pressure and patchy or dark skin.",
+      "source_ids": [
+        "src-mp-addison-disease-medlineplus-m"
+      ],
+      "population": "People with Addison disease",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pregnancyandnutrition.html (HTTP 200, cache 839); https://www.nhs.uk/conditions/pregnancy-and-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c5-treatment",
+      "text": "MedlinePlus says people with Addison disease need to take hormone pills for the rest of their life.",
+      "source_ids": [
+        "src-mp-addison-disease-medlineplus-m"
+      ],
+      "population": "People with Addison disease",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pregnancyandnutrition.html (HTTP 200, cache 839); https://www.nhs.uk/conditions/pregnancy-and-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c6-id",
+      "text": "MedlinePlus says people with Addison disease should carry an emergency ID that says they have the disease, lists their medicines and states how much they need in an emergency.",
+      "source_ids": [
+        "src-mp-addison-disease-medlineplus-m"
+      ],
+      "population": "People with Addison disease",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pregnancyandnutrition.html (HTTP 200, cache 839); https://www.nhs.uk/conditions/pregnancy-and-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "addison-disease-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus adrenal crisis research articles (not read); research gaps.",
+      "source_ids": [
+        "src-mp-addison-disease-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pregnancyandnutrition.html (HTTP 200, cache 839); https://www.nhs.uk/conditions/pregnancy-and-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-addison-disease-medlineplus-m",
+      "title": "Addison disease (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/addisondisease.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1324).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

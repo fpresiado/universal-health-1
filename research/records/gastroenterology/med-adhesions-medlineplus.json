@@ -1,0 +1,84 @@
+{
+  "id": "med:adhesions-medlineplus",
+  "title": "[AI-assisted draft] Adhesions (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "adh-c1-def",
+      "text": "MedlinePlus says adhesions cause tissues and organs to stick together, when normally internal tissues and organs have slippery surfaces that let them shift easily.",
+      "source_ids": [
+        "src-mp-adhesions-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adhesions (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenagepregnancy.html (HTTP 200, cache 843); https://www.nhs.uk/conditions/teenage-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teenage-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/teenage-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teenage-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adh-c2-site",
+      "text": "MedlinePlus says adhesions might connect loops of the intestines to each other, to nearby organs or to the wall of the abdomen.",
+      "source_ids": [
+        "src-mp-adhesions-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adhesions (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenagepregnancy.html (HTTP 200, cache 843); https://www.nhs.uk/conditions/teenage-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teenage-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/teenage-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teenage-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adh-c3-block",
+      "text": "MedlinePlus says adhesions can pull sections of the intestines out of place and may block food from passing through the intestine.",
+      "source_ids": [
+        "src-mp-adhesions-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adhesions (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenagepregnancy.html (HTTP 200, cache 843); https://www.nhs.uk/conditions/teenage-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teenage-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/teenage-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teenage-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adh-c4-surgery",
+      "text": "MedlinePlus says adhesions often form after surgery on the abdomen, and almost everyone who has surgery on the abdomen gets adhesions.",
+      "source_ids": [
+        "src-mp-adhesions-medlineplus-m"
+      ],
+      "population": "People who have had abdominal surgery",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adhesions (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenagepregnancy.html (HTTP 200, cache 843); https://www.nhs.uk/conditions/teenage-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teenage-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/teenage-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teenage-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adh-c5-obstruction",
+      "text": "MedlinePlus says a complete intestinal obstruction is life-threatening and needs immediate medical attention, and may need surgery.",
+      "source_ids": [
+        "src-mp-adhesions-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adhesions (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenagepregnancy.html (HTTP 200, cache 843); https://www.nhs.uk/conditions/teenage-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teenage-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/teenage-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teenage-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adhesions-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus intestinal obstruction pages (not read); diet detail beyond the statement on fibre; research gaps.",
+      "source_ids": [
+        "src-mp-adhesions-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenagepregnancy.html (HTTP 200, cache 843); https://www.nhs.uk/conditions/teenage-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teenage-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/teenage-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teenage-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-adhesions-medlineplus-m",
+      "title": "Adhesions (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/adhesions.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1328).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

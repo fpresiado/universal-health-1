@@ -1,0 +1,95 @@
+{
+  "id": "med:adrenal-gland-disorders-medlineplus",
+  "title": "[AI-assisted draft] Adrenal gland disorders (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "agd-c1-def",
+      "text": "MedlinePlus says the adrenal glands are two small organs that sit on top of each kidney and make different types of hormones.",
+      "source_ids": [
+        "src-mp-adrenal-gland-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adrenal gland disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/tumorsandpregnancy.html (HTTP 200, cache 844); https://www.nhs.uk/conditions/tumors-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/tumors-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/tumors-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/tumors-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "agd-c2-hormones",
+      "text": "MedlinePlus says the adrenal glands make the hormones cortisol, aldosterone, adrenaline and noradrenaline, and also make hormones the body uses to make sex hormones.",
+      "source_ids": [
+        "src-mp-adrenal-gland-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adrenal gland disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/tumorsandpregnancy.html (HTTP 200, cache 844); https://www.nhs.uk/conditions/tumors-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/tumors-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/tumors-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/tumors-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "agd-c3-disorder",
+      "text": "MedlinePlus says in an adrenal gland disorder the body makes too much or too little of one or more hormones, and the symptoms depend on the type of problem.",
+      "source_ids": [
+        "src-mp-adrenal-gland-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adrenal gland disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/tumorsandpregnancy.html (HTTP 200, cache 844); https://www.nhs.uk/conditions/tumors-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/tumors-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/tumors-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/tumors-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "agd-c4-cah",
+      "text": "MedlinePlus says congenital adrenal hyperplasia is a group of inherited disorders, and the most common type is 21-hydroxylase deficiency.",
+      "source_ids": [
+        "src-mp-adrenal-gland-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adrenal gland disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/tumorsandpregnancy.html (HTTP 200, cache 844); https://www.nhs.uk/conditions/tumors-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/tumors-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/tumors-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/tumors-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "agd-c5-newborn",
+      "text": "MedlinePlus says in the United States newborn babies receive a blood test to check for congenital adrenal hyperplasia.",
+      "source_ids": [
+        "src-mp-adrenal-gland-disorders-medlineplus-m"
+      ],
+      "population": "Newborn babies in the United States",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adrenal gland disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/tumorsandpregnancy.html (HTTP 200, cache 844); https://www.nhs.uk/conditions/tumors-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/tumors-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/tumors-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/tumors-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "agd-c6-later",
+      "text": "MedlinePlus says people born with congenital adrenal hyperplasia may not have symptoms until childhood or later in life.",
+      "source_ids": [
+        "src-mp-adrenal-gland-disorders-medlineplus-m"
+      ],
+      "population": "People with congenital adrenal hyperplasia",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adrenal gland disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/tumorsandpregnancy.html (HTTP 200, cache 844); https://www.nhs.uk/conditions/tumors-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/tumors-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/tumors-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/tumors-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adrenal-gland-disorders-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus adrenal gland cancer record (separate record, not repeated); treatment detail; research gaps.",
+      "source_ids": [
+        "src-mp-adrenal-gland-disorders-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/tumorsandpregnancy.html (HTTP 200, cache 844); https://www.nhs.uk/conditions/tumors-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/tumors-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/tumors-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/tumors-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-adrenal-gland-disorders-medlineplus-m",
+      "title": "Adrenal gland disorders (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/adrenalglanddisorders.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1329).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

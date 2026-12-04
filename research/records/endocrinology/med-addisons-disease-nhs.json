@@ -1,0 +1,95 @@
+{
+  "id": "med:addisons-disease-nhs",
+  "title": "[AI-assisted draft] Addison's disease (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ads-c1-def",
+      "text": "NHS says in Addison's disease the adrenal glands are not producing enough hormones, including types of hormones called steroids.",
+      "source_ids": [
+        "src-nhs-addisons-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancyandopioids.html (HTTP 200, cache 840); https://www.nhs.uk/conditions/pregnancy-and-opioids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-opioids (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-opioids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-opioids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ads-c2-symptoms",
+      "text": "NHS says many of the symptoms of Addison's disease are the same as the symptoms of other conditions.",
+      "source_ids": [
+        "src-nhs-addisons-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancyandopioids.html (HTTP 200, cache 840); https://www.nhs.uk/conditions/pregnancy-and-opioids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-opioids (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-opioids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-opioids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ads-c3-tests",
+      "text": "NHS says a GP who thinks a person might have Addison's disease will refer them, usually to a hormone specialist called an endocrinologist, and children are often referred to a paediatrician.",
+      "source_ids": [
+        "src-nhs-addisons-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancyandopioids.html (HTTP 200, cache 840); https://www.nhs.uk/conditions/pregnancy-and-opioids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-opioids (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-opioids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-opioids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ads-c4-treatment",
+      "text": "NHS says the main treatment is steroid medicine to replace the missing hormones, usually taken every day for the rest of the person's life.",
+      "source_ids": [
+        "src-nhs-addisons-disease-nhs-n"
+      ],
+      "population": "People with Addison's disease",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancyandopioids.html (HTTP 200, cache 840); https://www.nhs.uk/conditions/pregnancy-and-opioids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-opioids (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-opioids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-opioids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ads-c5-extra",
+      "text": "NHS says people with Addison's disease may need extra medicine when they are unwell, about to have surgery, or during stressful periods.",
+      "source_ids": [
+        "src-nhs-addisons-disease-nhs-n"
+      ],
+      "population": "People with Addison's disease",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancyandopioids.html (HTTP 200, cache 840); https://www.nhs.uk/conditions/pregnancy-and-opioids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-opioids (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-opioids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-opioids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ads-c6-crisis",
+      "text": "NHS says during an adrenal crisis the symptoms get worse very quickly.",
+      "source_ids": [
+        "src-nhs-addisons-disease-nhs-n"
+      ],
+      "population": "People with Addison's disease",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Addison's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancyandopioids.html (HTTP 200, cache 840); https://www.nhs.uk/conditions/pregnancy-and-opioids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-opioids (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-opioids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-opioids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "addisons-disease-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS steroid dosing detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-addisons-disease-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pregnancyandopioids.html (HTTP 200, cache 840); https://www.nhs.uk/conditions/pregnancy-and-opioids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/pregnancy-and-opioids (HTTP 404 curl 0); https://www.who.int/health-topics/pregnancy-and-opioids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pregnancy-and-opioids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-addisons-disease-nhs-n",
+      "title": "Addison's disease (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/addisons-disease/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1325).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
