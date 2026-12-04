@@ -6156,9 +6156,29 @@
    "title": "Preterm labour"
   },
   {
+   "file": "research/records/gastrointestinal/med-primary-biliary-cholangitis-nhs.json",
+   "record": "med:primary-biliary-cholangitis-nhs",
+   "title": "Primary biliary cholangitis (NHS)"
+  },
+  {
    "file": "research/records/preventive-screening/med-primary-health-care-who.json",
    "record": "med:primary-health-care-who",
    "title": "Primary health care (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/womens-health/med-primary-ovarian-insufficiency-medlineplus.json",
+   "record": "med:primary-ovarian-insufficiency-medlineplus",
+   "title": "Primary ovarian insufficiency (MedlinePlus)"
+  },
+  {
+   "file": "research/records/neurological/med-progressive-supranuclear-palsy-medlineplus.json",
+   "record": "med:progressive-supranuclear-palsy-medlineplus",
+   "title": "Progressive supranuclear palsy (MedlinePlus)"
+  },
+  {
+   "file": "research/records/neurological/med-progressive-supranuclear-palsy-nhs.json",
+   "record": "med:progressive-supranuclear-palsy-nhs",
+   "title": "Progressive supranuclear palsy (NHS)"
   },
   {
    "file": "research/records/neurological/med-face-blindness-nhs.json",
@@ -6181,6 +6201,11 @@
    "title": "Prostate cancer: definition, symptoms, risk factors, PSA test and when to seek help, diagnosis, treatment overview"
   },
   {
+   "file": "research/records/mens-health/med-prostate-diseases-medlineplus.json",
+   "record": "med:prostate-diseases-medlineplus",
+   "title": "Prostate diseases (MedlinePlus)"
+  },
+  {
    "file": "research/records/mens-health/med-prostatitis.json",
    "record": "med:prostatitis",
    "title": "Prostatitis: inflammation of the prostate, urgency and antibiotic response (NHS)"
@@ -6191,9 +6216,34 @@
    "title": "Psoriasis: definition, symptoms and sites, causes and triggers, diagnosis, treatment overview, self-care and pregnancy, when to seek help"
   },
   {
+   "file": "research/records/rheumatology/med-psoriatic-arthritis-medlineplus.json",
+   "record": "med:psoriatic-arthritis-medlineplus",
+   "title": "Psoriatic arthritis (MedlinePlus)"
+  },
+  {
+   "file": "research/records/rheumatology/med-psoriatic-arthritis-nhs.json",
+   "record": "med:psoriatic-arthritis-nhs",
+   "title": "Psoriatic arthritis (NHS)"
+  },
+  {
    "file": "research/records/mental-health/med-psychotic-disorders-medlineplus.json",
    "record": "med:psychotic-disorders-medlineplus",
    "title": "Psychotic disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/adolescent-paediatric/med-puberty-medlineplus.json",
+   "record": "med:puberty-medlineplus",
+   "title": "Puberty (MedlinePlus)"
+  },
+  {
+   "file": "research/records/sexual-health/med-pubic-lice-medlineplus.json",
+   "record": "med:pubic-lice-medlineplus",
+   "title": "Pubic lice (MedlinePlus)"
+  },
+  {
+   "file": "research/records/sexual-health/med-pubic-lice-nhs.json",
+   "record": "med:pubic-lice-nhs",
+   "title": "Pubic lice (NHS)"
   },
   {
    "file": "research/records/cardiovascular/med-pulmonary-embolism-medlineplus-nhs.json",
@@ -6204,6 +6254,21 @@
    "file": "research/records/respiratory/med-pulmonary-embolism.json",
    "record": "med:pulmonary-embolism",
    "title": "Pulmonary embolism: diagnosis and initial management (NICE NG158)"
+  },
+  {
+   "file": "research/records/heart-and-circulation/med-pulmonary-hypertension-medlineplus.json",
+   "record": "med:pulmonary-hypertension-medlineplus",
+   "title": "Pulmonary hypertension (MedlinePlus)"
+  },
+  {
+   "file": "research/records/heart-and-circulation/med-pulmonary-hypertension-nhs.json",
+   "record": "med:pulmonary-hypertension-nhs",
+   "title": "Pulmonary hypertension (NHS)"
+  },
+  {
+   "file": "research/records/lungs-and-breathing/med-pulmonary-rehabilitation-medlineplus.json",
+   "record": "med:pulmonary-rehabilitation-medlineplus",
+   "title": "Pulmonary rehabilitation (MedlinePlus)"
   },
   {
    "file": "research/records/preventive-screening/med-quality-health-services-who.json",
@@ -9153,15 +9218,69 @@
    "shared_sources": []
   },
   {
+   "a": "med:primary-ovarian-insufficiency-medlineplus",
+   "b": "med:early-or-premature-menopause-nhs",
+   "reason": "related topic; cross-reference only (X-352)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:primary-ovarian-insufficiency-medlineplus",
+   "b": "med:menopause-medlineplus",
+   "reason": "related topic; cross-reference only (X-353)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:progressive-supranuclear-palsy-medlineplus",
+   "b": "med:progressive-supranuclear-palsy-nhs",
+   "reason": "duplicate topic; both kept (X-347)",
+   "shared_sources": []
+  },
+  {
    "a": "med:prostate-cancer-screening-medlineplus",
    "b": "med:prostate-cancer-screening",
    "reason": "duplicate topic; both kept (X-18)",
    "shared_sources": []
   },
   {
+   "a": "med:prostate-diseases-medlineplus",
+   "b": "med:enlarged-prostate-bph-medlineplus",
+   "reason": "related topic; cross-reference only (X-351)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:psoriatic-arthritis-medlineplus",
+   "b": "med:psoriatic-arthritis-nhs",
+   "reason": "duplicate topic; both kept (X-348)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:puberty-medlineplus",
+   "b": "med:early-or-delayed-puberty-nhs",
+   "reason": "related topic; cross-reference only (X-354)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pubic-lice-medlineplus",
+   "b": "med:head-lice-medlineplus",
+   "reason": "related topic; cross-reference only (X-355)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pubic-lice-medlineplus",
+   "b": "med:pubic-lice-nhs",
+   "reason": "duplicate topic; both kept (X-349)",
+   "shared_sources": []
+  },
+  {
    "a": "med:pulmonary-embolism",
    "b": "med:pulmonary-embolism-medlineplus-nhs",
    "reason": "duplicate topic; both kept (X-29)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pulmonary-hypertension-medlineplus",
+   "b": "med:pulmonary-hypertension-nhs",
+   "reason": "duplicate topic; both kept (X-350)",
    "shared_sources": []
   },
   {
@@ -9704,6 +9823,10 @@
     "record": "med:pericarditis-nhs"
    },
    {
+    "claim": "phn-gp",
+    "record": "med:pulmonary-hypertension-nhs"
+   },
+   {
     "claim": "ana-c6-999",
     "record": "med:anaphylaxis-medlineplus-nhs"
    },
@@ -9888,6 +10011,10 @@
    {
     "claim": "dia-c7-when-to-seek-help",
     "record": "med:diarrhoea"
+   },
+   {
+    "claim": "phn-gp",
+    "record": "med:pulmonary-hypertension-nhs"
    },
    {
     "claim": "flu-c7-when-to-get-help",
@@ -10390,6 +10517,10 @@
     "record": "med:atherosclerosis-medlineplus-nhs"
    },
    {
+    "claim": "pulmonary-hypertension-nhs-coverage",
+    "record": "med:pulmonary-hypertension-nhs"
+   },
+   {
     "claim": "cel-c2-urgent",
     "record": "med:cellulitis-nhs"
    },
@@ -10611,6 +10742,7 @@
    "med:newborn-mortality",
    "med:newborn-screening",
    "med:older-children-young-adolescent-mortality",
+   "med:puberty-medlineplus",
    "med:reflux-in-babies",
    "med:speech-and-language-problems-children",
    "med:sudden-infant-death-syndrome",
@@ -11035,6 +11167,7 @@
    "med:peptic-ulcer-medlineplus",
    "med:peritonitis-nhs",
    "med:piles-haemorrhoids-nhs",
+   "med:primary-biliary-cholangitis-nhs",
    "med:reflux-in-children",
    "med:reflux-in-infants",
    "med:salmonella-who",
@@ -11148,7 +11281,9 @@
    "med:peripheral-arterial-disease-medlineplus",
    "med:peripheral-arterial-disease-pad-nhs",
    "med:phlebitis-nhs",
-   "med:postural-tachycardia-syndrome-nhs"
+   "med:postural-tachycardia-syndrome-nhs",
+   "med:pulmonary-hypertension-medlineplus",
+   "med:pulmonary-hypertension-nhs"
   ],
   "immunisation": [
    "med:childhood-immunisation-schedules",
@@ -11419,7 +11554,8 @@
    "med:oxygen-therapy-medlineplus",
    "med:pleural-disorders-medlineplus",
    "med:pleurisy-nhs",
-   "med:pneumonia-medlineplus"
+   "med:pneumonia-medlineplus",
+   "med:pulmonary-rehabilitation-medlineplus"
   ],
   "mens-health": [
    "med:benign-prostatic-hyperplasia-alpha-blockers",
@@ -11435,6 +11571,7 @@
    "med:male-menopause-nhs",
    "med:mens-health-medlineplus",
    "med:peyronies-disease-nhs",
+   "med:prostate-diseases-medlineplus",
    "med:prostatitis",
    "med:tight-foreskin-phimosis-nhs"
   ],
@@ -11646,6 +11783,8 @@
    "med:peripheral-nerve-disorders-medlineplus",
    "med:peripheral-neuropathy-nhs",
    "med:post-herpetic-neuralgia-nhs",
+   "med:progressive-supranuclear-palsy-medlineplus",
+   "med:progressive-supranuclear-palsy-nhs",
    "med:seizures",
    "med:subarachnoid-haemorrhage"
   ],
@@ -11958,6 +12097,8 @@
    "med:granulomatosis-with-polyangiitis-medlineplus",
    "med:granulomatosis-with-polyangiitis-nhs",
    "med:lupus-medlineplus-nhs",
+   "med:psoriatic-arthritis-medlineplus",
+   "med:psoriatic-arthritis-nhs",
    "med:temporal-arteritis-nhs"
   ],
   "sexual-health": [
@@ -11974,7 +12115,9 @@
    "med:hpv-medlineplus",
    "med:human-papillomavirus-hpv-nhs",
    "med:pelvic-inflammatory-disease-medlineplus",
-   "med:pelvic-inflammatory-disease-nhs"
+   "med:pelvic-inflammatory-disease-nhs",
+   "med:pubic-lice-medlineplus",
+   "med:pubic-lice-nhs"
   ],
   "social-care": [
    "med:assisted-living-medlineplus",
@@ -12089,6 +12232,7 @@
    "med:polyendocrine-metabolic-ovarian-syndrome-nhs",
    "med:postpartum-care-medlineplus",
    "med:premenstrual-syndrome-medlineplus",
+   "med:primary-ovarian-insufficiency-medlineplus",
    "med:vaginal-bleeding"
   ]
  },
@@ -13207,6 +13351,10 @@
    {
     "claim": "pms-comp",
     "record": "med:pms-nhs"
+   },
+   {
+    "claim": "poi-calcium",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
    }
   ],
   "warfarin": [
@@ -15097,6 +15245,10 @@
     "record": "med:pneumonia-medlineplus"
    },
    {
+    "claim": "pd-risk-cancer",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
     "claim": "adhd-adults-nhs-coverage",
     "record": "med:adhd-adults-nhs"
    },
@@ -15339,6 +15491,10 @@
    {
     "claim": "par-g-not-covered-phase3",
     "record": "med:parkinsons-disease"
+   },
+   {
+    "claim": "psn-gene",
+    "record": "med:progressive-supranuclear-palsy-nhs"
    },
    {
     "claim": "afm-c6-age",
@@ -15847,6 +16003,14 @@
    {
     "claim": "art-c9-jia",
     "record": "med:arthritis-medlineplus-nhs"
+   },
+   {
+    "claim": "pl-child",
+    "record": "med:pubic-lice-medlineplus"
+   },
+   {
+    "claim": "pubic-lice-medlineplus-coverage",
+    "record": "med:pubic-lice-medlineplus"
    },
    {
     "claim": "cgh-c1-define",
@@ -17441,6 +17605,10 @@
     "record": "med:global-health-medlineplus"
    },
    {
+    "claim": "ph-women",
+    "record": "med:pulmonary-hypertension-medlineplus"
+   },
+   {
     "claim": "hpv-c3-burden",
     "record": "med:human-papillomavirus"
    },
@@ -17623,6 +17791,10 @@
    {
     "claim": "pey-dup",
     "record": "med:peyronies-disease-nhs"
+   },
+   {
+    "claim": "pd-gland",
+    "record": "med:prostate-diseases-medlineplus"
    },
    {
     "claim": "pros-c1-definition",
@@ -18355,6 +18527,22 @@
     "record": "med:male-menopause-nhs"
    },
    {
+    "claim": "pd-bph",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
+    "claim": "pd-cancer",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
+    "claim": "pd-risk-bph",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
+    "claim": "pd-risk-cancer",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
     "claim": "tf-n-retract",
     "record": "med:tight-foreskin-phimosis-nhs"
    },
@@ -18691,6 +18879,10 @@
     "record": "med:arthritis-medlineplus-nhs"
    },
    {
+    "claim": "psan-later",
+    "record": "med:psoriatic-arthritis-nhs"
+   },
+   {
     "claim": "cgh-c1-define",
     "record": "med:caregiver-health-medlineplus"
    },
@@ -18749,6 +18941,10 @@
    {
     "claim": "pop-age",
     "record": "med:pelvic-organ-prolapse-nhs"
+   },
+   {
+    "claim": "primary-ovarian-insufficiency-medlineplus-coverage",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
    }
   ],
   "pregnancy": [
@@ -20037,6 +20233,10 @@
     "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
    },
    {
+    "claim": "poi-ivf",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
+   },
+   {
     "claim": "vb-c5-coverage",
     "record": "med:vaginal-bleeding"
    }
@@ -20217,6 +20417,10 @@
    {
     "claim": "lip-n-who",
     "record": "med:lipoedema-nhs"
+   },
+   {
+    "claim": "ph-women",
+    "record": "med:pulmonary-hypertension-medlineplus"
    },
    {
     "claim": "hpv-c3-burden",
@@ -21125,6 +21329,22 @@
    {
     "claim": "pmsm-herb",
     "record": "med:premenstrual-syndrome-medlineplus"
+   },
+   {
+    "claim": "poi-occasional",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
+   },
+   {
+    "claim": "poi-eye",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
+   },
+   {
+    "claim": "poi-osteo",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
+   },
+   {
+    "claim": "poi-calcium",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
    }
   ]
  },
@@ -21398,6 +21618,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Older children and young adolescent mortality (5 to 14 years)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/adolescent-paediatric/med-puberty-medlineplus.json",
+   "folder": "adolescent-paediatric",
+   "id": "med:puberty-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Puberty (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -24928,6 +25157,15 @@
    "title": "Piles (haemorrhoids) (NHS)"
   },
   {
+   "claims": 10,
+   "file": "research/records/gastrointestinal/med-primary-biliary-cholangitis-nhs.json",
+   "folder": "gastrointestinal",
+   "id": "med:primary-biliary-cholangitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Primary biliary cholangitis (NHS)"
+  },
+  {
    "claims": 4,
    "file": "research/records/gastrointestinal/med-reflux-in-children.json",
    "folder": "gastrointestinal",
@@ -25844,6 +26082,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Postural tachycardia syndrome (PoTS) (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/heart-and-circulation/med-pulmonary-hypertension-medlineplus.json",
+   "folder": "heart-and-circulation",
+   "id": "med:pulmonary-hypertension-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pulmonary hypertension (MedlinePlus)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/heart-and-circulation/med-pulmonary-hypertension-nhs.json",
+   "folder": "heart-and-circulation",
+   "id": "med:pulmonary-hypertension-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pulmonary hypertension (NHS)"
   },
   {
    "claims": 3,
@@ -28141,6 +28397,15 @@
    "title": "Pneumonia (MedlinePlus)"
   },
   {
+   "claims": 10,
+   "file": "research/records/lungs-and-breathing/med-pulmonary-rehabilitation-medlineplus.json",
+   "folder": "lungs-and-breathing",
+   "id": "med:pulmonary-rehabilitation-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pulmonary rehabilitation (MedlinePlus)"
+  },
+  {
    "claims": 4,
    "file": "research/records/mens-health/med-benign-prostatic-hyperplasia-alpha-blockers.json",
    "folder": "mens-health",
@@ -28256,6 +28521,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Peyronie's disease (NHS)"
+  },
+  {
+   "claims": 18,
+   "file": "research/records/mens-health/med-prostate-diseases-medlineplus.json",
+   "folder": "mens-health",
+   "id": "med:prostate-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Prostate diseases (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -30083,6 +30357,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Post-herpetic neuralgia (NHS)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/neurological/med-progressive-supranuclear-palsy-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:progressive-supranuclear-palsy-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Progressive supranuclear palsy (MedlinePlus)"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/neurological/med-progressive-supranuclear-palsy-nhs.json",
+   "folder": "neurological",
+   "id": "med:progressive-supranuclear-palsy-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Progressive supranuclear palsy (NHS)"
   },
   {
    "claims": 5,
@@ -32623,6 +32915,24 @@
    "title": "Lupus (MedlinePlus, NHS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/rheumatology/med-psoriatic-arthritis-medlineplus.json",
+   "folder": "rheumatology",
+   "id": "med:psoriatic-arthritis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Psoriatic arthritis (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/rheumatology/med-psoriatic-arthritis-nhs.json",
+   "folder": "rheumatology",
+   "id": "med:psoriatic-arthritis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Psoriatic arthritis (NHS)"
+  },
+  {
    "claims": 8,
    "file": "research/records/rheumatology/med-temporal-arteritis-nhs.json",
    "folder": "rheumatology",
@@ -32756,6 +33066,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Pelvic inflammatory disease (NHS)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/sexual-health/med-pubic-lice-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:pubic-lice-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pubic lice (MedlinePlus)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/sexual-health/med-pubic-lice-nhs.json",
+   "folder": "sexual-health",
+   "id": "med:pubic-lice-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pubic lice (NHS)"
   },
   {
    "claims": 7,
@@ -33640,6 +33968,15 @@
    "title": "Premenstrual syndrome (MedlinePlus)"
   },
   {
+   "claims": 20,
+   "file": "research/records/womens-health/med-primary-ovarian-insufficiency-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:primary-ovarian-insufficiency-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Primary ovarian insufficiency (MedlinePlus)"
+  },
+  {
    "claims": 5,
    "file": "research/records/womens-health/med-vaginal-bleeding.json",
    "folder": "womens-health",
@@ -33706,6 +34043,10 @@
    {
     "claim": "lqt-n-avoid",
     "record": "med:long-qt-syndrome-nhs"
+   },
+   {
+    "claim": "pr-counsel",
+    "record": "med:pulmonary-rehabilitation-medlineplus"
    },
    {
     "claim": "mm-n-life",
@@ -33906,6 +34247,10 @@
    {
     "claim": "pmsm-med",
     "record": "med:premenstrual-syndrome-medlineplus"
+   },
+   {
+    "claim": "poi-mood",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
    }
   ],
   "bleeding": [
@@ -34528,6 +34873,10 @@
    {
     "claim": "pe-c2-symptoms",
     "record": "med:pre-eclampsia"
+   },
+   {
+    "claim": "poi-eye",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
    }
   ],
   "breathlessness": [
@@ -34628,6 +34977,10 @@
    {
     "claim": "peri-sym",
     "record": "med:pericarditis-nhs"
+   },
+   {
+    "claim": "phn-gp",
+    "record": "med:pulmonary-hypertension-nhs"
    },
    {
     "claim": "hist-c8-sym",
@@ -36782,6 +37135,10 @@
     "record": "med:genital-warts"
    },
    {
+    "claim": "pl-symptom",
+    "record": "med:pubic-lice-medlineplus"
+   },
+   {
     "claim": "her-c7-effects",
     "record": "med:heroin-medlineplus"
    },
@@ -37878,6 +38235,10 @@
     "record": "med:peripheral-arterial-disease-pad-nhs"
    },
    {
+    "claim": "phn-gp",
+    "record": "med:pulmonary-hypertension-nhs"
+   },
+   {
     "claim": "pol-mild",
     "record": "med:polio-and-post-polio-syndrome-medlineplus"
    },
@@ -38116,6 +38477,18 @@
    {
     "claim": "pey-tx-need",
     "record": "med:peyronies-disease-nhs"
+   },
+   {
+    "claim": "pd-types",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
+    "claim": "pd-chronic",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
+    "claim": "pd-pain",
+    "record": "med:prostate-diseases-medlineplus"
    },
    {
     "claim": "pro-pm-aua-part2",
@@ -38922,6 +39295,14 @@
     "record": "med:lupus-medlineplus-nhs"
    },
    {
+    "claim": "psa-link",
+    "record": "med:psoriatic-arthritis-medlineplus"
+   },
+   {
+    "claim": "psa-tx",
+    "record": "med:psoriatic-arthritis-medlineplus"
+   },
+   {
     "claim": "tar-n-pmr",
     "record": "med:temporal-arteritis-nhs"
    },
@@ -39238,6 +39619,10 @@
    {
     "claim": "lqt-n-symp",
     "record": "med:long-qt-syndrome-nhs"
+   },
+   {
+    "claim": "phn-gp",
+    "record": "med:pulmonary-hypertension-nhs"
    },
    {
     "claim": "gad-c3-symptoms",
@@ -39702,6 +40087,10 @@
     "record": "med:g6pd-deficiency-medlineplus"
    },
    {
+    "claim": "phn-gp",
+    "record": "med:pulmonary-hypertension-nhs"
+   },
+   {
     "claim": "hv-c8-see",
     "record": "med:hantavirus-infections-medlineplus"
    },
@@ -40026,6 +40415,10 @@
     "record": "med:chronic-bronchitis-medlineplus"
    },
    {
+    "claim": "pd-types",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
     "claim": "por-skin",
     "record": "med:porphyria-medlineplus"
    },
@@ -40180,6 +40573,10 @@
    {
     "claim": "gca-c3-aorta",
     "record": "med:giant-cell-arteritis-medlineplus"
+   },
+   {
+    "claim": "psa-link",
+    "record": "med:psoriatic-arthritis-medlineplus"
    },
    {
     "claim": "bdis-c4-fibrocystic",
@@ -40767,6 +41164,10 @@
   {
    "record": "med:older-children-young-adolescent-mortality",
    "term": "5 to 14 years"
+  },
+  {
+   "record": "med:puberty-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:sudden-infant-death-syndrome",
@@ -42269,6 +42670,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:primary-biliary-cholangitis-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:salmonella-who",
    "term": "non-typhoidal"
   },
@@ -42650,6 +43055,14 @@
   },
   {
    "record": "med:postural-tachycardia-syndrome-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:pulmonary-hypertension-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:pulmonary-hypertension-nhs",
    "term": "NHS"
   },
   {
@@ -43681,6 +44094,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:pulmonary-rehabilitation-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:benign-prostatic-hyperplasia-alpha-blockers",
    "term": "network meta-analysis"
   },
@@ -43743,6 +44160,10 @@
   {
    "record": "med:peyronies-disease-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:prostate-diseases-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:prostatitis",
@@ -44530,6 +44951,14 @@
   },
   {
    "record": "med:post-herpetic-neuralgia-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:progressive-supranuclear-palsy-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:progressive-supranuclear-palsy-nhs",
    "term": "NHS"
   },
   {
@@ -45485,6 +45914,14 @@
    "term": "MedlinePlus, NHS"
   },
   {
+   "record": "med:psoriatic-arthritis-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:psoriatic-arthritis-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:temporal-arteritis-nhs",
    "term": "NHS"
   },
@@ -45546,6 +45983,14 @@
   },
   {
    "record": "med:pelvic-inflammatory-disease-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:pubic-lice-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:pubic-lice-nhs",
    "term": "NHS"
   },
   {
@@ -45923,6 +46368,10 @@
   {
    "record": "med:premenstrual-syndrome-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:primary-ovarian-insufficiency-medlineplus",
+   "term": "MedlinePlus"
   }
  ],
  "tests": {
@@ -45982,6 +46431,14 @@
     "record": "med:hirschsprungs-disease-nhs"
    },
    {
+    "claim": "pbc-biopsy",
+    "record": "med:primary-biliary-cholangitis-nhs"
+   },
+   {
+    "claim": "primary-biliary-cholangitis-nhs-coverage",
+    "record": "med:primary-biliary-cholangitis-nhs"
+   },
+   {
     "claim": "mast-n-diag",
     "record": "med:mastocytosis-nhs"
    },
@@ -45996,6 +46453,10 @@
    {
     "claim": "kt-c9-biopsy",
     "record": "med:kidney-tests-medlineplus"
+   },
+   {
+    "claim": "pd-dx",
+    "record": "med:prostate-diseases-medlineplus"
    },
    {
     "claim": "my-diag",
@@ -46224,6 +46685,10 @@
     "record": "med:male-menopause-nhs"
    },
    {
+    "claim": "pd-dx",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
     "claim": "mets-n-symp",
     "record": "med:metabolic-syndrome-medlineplus-nhs"
    },
@@ -46306,6 +46771,10 @@
    {
     "claim": "men-c2-fsh",
     "record": "med:menopause"
+   },
+   {
+    "claim": "poi-dx",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
    }
   ],
   "blood tests": [
@@ -46384,6 +46853,14 @@
    {
     "claim": "ibs-c3-diagnosis",
     "record": "med:irritable-bowel-syndrome"
+   },
+   {
+    "claim": "pbc-dx",
+    "record": "med:primary-biliary-cholangitis-nhs"
+   },
+   {
+    "claim": "primary-biliary-cholangitis-nhs-coverage",
+    "record": "med:primary-biliary-cholangitis-nhs"
    },
    {
     "claim": "dm-c5-diagnosis",
@@ -46738,6 +47215,10 @@
    {
     "claim": "luts-c1-tests",
     "record": "med:lower-urinary-tract-symptoms-men"
+   },
+   {
+    "claim": "pd-dx",
+    "record": "med:prostate-diseases-medlineplus"
    }
   ],
   "ecg": [
@@ -46806,6 +47287,10 @@
    {
     "claim": "peri-confirm",
     "record": "med:pericarditis-nhs"
+   },
+   {
+    "claim": "phn-dx",
+    "record": "med:pulmonary-hypertension-nhs"
    }
   ],
   "electrocardiogram": [
@@ -47100,6 +47585,10 @@
     "record": "med:enlarged-prostate"
    },
    {
+    "claim": "pd-dx",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
     "claim": "pc-c4-psa-test-and-when-to-seek-help",
     "record": "med:prostate-cancer"
    },
@@ -47200,6 +47689,10 @@
     "record": "med:gallstones"
    },
    {
+    "claim": "pbc-dx",
+    "record": "med:primary-biliary-cholangitis-nhs"
+   },
+   {
     "claim": "dvt-c3-ultrasound",
     "record": "med:deep-vein-thrombosis"
    },
@@ -47210,6 +47703,10 @@
    {
     "claim": "pl-tests",
     "record": "med:pleurisy-nhs"
+   },
+   {
+    "claim": "pd-dx",
+    "record": "med:prostate-diseases-medlineplus"
    },
    {
     "claim": "bc-c5-tests",
@@ -47314,6 +47811,10 @@
    {
     "claim": "pmos-tests",
     "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
+   },
+   {
+    "claim": "poi-dx",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
    }
   ],
   "urine test": [
@@ -48060,6 +48561,10 @@
     "record": "med:epididymitis"
    },
    {
+    "claim": "pd-acute",
+    "record": "med:prostate-diseases-medlineplus"
+   },
+   {
     "claim": "pros-c3-antibiotics",
     "record": "med:prostatitis"
    },
@@ -48566,6 +49071,14 @@
    {
     "claim": "od-cancer",
     "record": "med:ovarian-disorders-medlineplus"
+   },
+   {
+    "claim": "poi-premature",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
+   },
+   {
+    "claim": "poi-risk",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
    }
   ],
   "cognitive behavioural therapy": [
@@ -48650,6 +49163,10 @@
    {
     "claim": "dm-c6-treatment-and-care",
     "record": "med:dementia"
+   },
+   {
+    "claim": "pr-counsel",
+    "record": "med:pulmonary-rehabilitation-medlineplus"
    },
    {
     "claim": "ber-c5-support",
@@ -49198,6 +49715,10 @@
     "record": "med:peripheral-arterial-disease-medlineplus"
    },
    {
+    "claim": "polio-and-post-polio-syndrome-medlineplus-coverage",
+    "record": "med:polio-and-post-polio-syndrome-medlineplus"
+   },
+   {
     "claim": "anaphylaxis-medlineplus-nhs-coverage",
     "record": "med:anaphylaxis-medlineplus-nhs"
    },
@@ -49264,6 +49785,18 @@
    {
     "claim": "how-much-exercise-do-i-need-medlineplus-coverage",
     "record": "med:how-much-exercise-do-i-need-medlineplus"
+   },
+   {
+    "claim": "pr-setting",
+    "record": "med:pulmonary-rehabilitation-medlineplus"
+   },
+   {
+    "claim": "pr-exercise",
+    "record": "med:pulmonary-rehabilitation-medlineplus"
+   },
+   {
+    "claim": "pulmonary-rehabilitation-medlineplus-coverage",
+    "record": "med:pulmonary-rehabilitation-medlineplus"
    },
    {
     "claim": "mm-n-symp",
@@ -50058,6 +50591,10 @@
     "record": "med:arteriovenous-malformations-medlineplus"
    },
    {
+    "claim": "phn-tx",
+    "record": "med:pulmonary-hypertension-nhs"
+   },
+   {
     "claim": "ana-c4-coverage",
     "record": "med:anaphylaxis"
    },
@@ -50266,6 +50803,10 @@
    {
     "claim": "str-c1-needs",
     "record": "med:stroke-rehabilitation"
+   },
+   {
+    "claim": "psoriatic-arthritis-nhs-coverage",
+    "record": "med:psoriatic-arthritis-nhs"
    }
   ],
   "radiotherapy": [
@@ -50539,6 +51080,10 @@
    },
    {
     "claim": "pil-excision",
+    "record": "med:pilonidal-sinus-nhs"
+   },
+   {
+    "claim": "pilonidal-sinus-nhs-coverage",
     "record": "med:pilonidal-sinus-nhs"
    },
    {
@@ -50914,12 +51459,24 @@
     "record": "med:collapsed-lung-medlineplus"
    },
    {
+    "claim": "pr-surgery",
+    "record": "med:pulmonary-rehabilitation-medlineplus"
+   },
+   {
+    "claim": "pulmonary-rehabilitation-medlineplus-coverage",
+    "record": "med:pulmonary-rehabilitation-medlineplus"
+   },
+   {
     "claim": "ed-c6-clinic",
     "record": "med:erectile-dysfunction-nhs"
    },
    {
     "claim": "mi-m-treat",
     "record": "med:male-infertility-medlineplus"
+   },
+   {
+    "claim": "pd-risk-prostatitis",
+    "record": "med:prostate-diseases-medlineplus"
    },
    {
     "claim": "tf-n-circ",
@@ -51112,6 +51669,10 @@
    {
     "claim": "pd-c7-treatment-overview",
     "record": "med:parkinsons-disease"
+   },
+   {
+    "claim": "psp-gastro",
+    "record": "med:progressive-supranuclear-palsy-medlineplus"
    },
    {
     "claim": "sah-c4-treatment",
@@ -51494,12 +52055,20 @@
     "record": "med:copd"
    },
    {
+    "claim": "psa-tx",
+    "record": "med:psoriatic-arthritis-medlineplus"
+   },
+   {
     "claim": "pidm-surgery",
     "record": "med:pelvic-inflammatory-disease-medlineplus"
    },
    {
     "claim": "pelvic-inflammatory-disease-medlineplus-coverage",
     "record": "med:pelvic-inflammatory-disease-medlineplus"
+   },
+   {
+    "claim": "plnhs-pharm",
+    "record": "med:pubic-lice-nhs"
    },
    {
     "claim": "hcs-m-ill",
@@ -51594,6 +52163,10 @@
     "record": "med:pmdd-nhs"
    },
    {
+    "claim": "poi-premature",
+    "record": "med:primary-ovarian-insufficiency-medlineplus"
+   },
+   {
     "claim": "vb-c4-treatment",
     "record": "med:vaginal-bleeding"
    }
@@ -51682,6 +52255,14 @@
    {
     "claim": "pancreas-transplantation-medlineplus-coverage",
     "record": "med:pancreas-transplantation-medlineplus"
+   },
+   {
+    "claim": "pbc-transplant",
+    "record": "med:primary-biliary-cholangitis-nhs"
+   },
+   {
+    "claim": "primary-biliary-cholangitis-nhs-coverage",
+    "record": "med:primary-biliary-cholangitis-nhs"
    },
    {
     "claim": "bmt-c2-define",
@@ -51970,6 +52551,10 @@
    {
     "claim": "dip-c3-vaccine",
     "record": "med:diphtheria"
+   },
+   {
+    "claim": "polio-and-post-polio-syndrome-medlineplus-coverage",
+    "record": "med:polio-and-post-polio-syndrome-medlineplus"
    },
    {
     "claim": "tdp-c4-caution",

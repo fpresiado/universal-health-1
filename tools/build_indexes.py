@@ -224,6 +224,10 @@ DUPLICATE_PAIRS = [
     ("med:polymyalgia-rheumatica-medlineplus", "med:polymyalgia-rheumatica-nhs", "X-339"),
     ("med:pressure-sores-medlineplus", "med:pressure-ulcers-nhs", "X-340"),
     ("med:premenstrual-syndrome-medlineplus", "med:pms-nhs", "X-341"),
+    ("med:progressive-supranuclear-palsy-medlineplus", "med:progressive-supranuclear-palsy-nhs", "X-347"),
+    ("med:psoriatic-arthritis-medlineplus", "med:psoriatic-arthritis-nhs", "X-348"),
+    ("med:pubic-lice-medlineplus", "med:pubic-lice-nhs", "X-349"),
+    ("med:pulmonary-hypertension-medlineplus", "med:pulmonary-hypertension-nhs", "X-350"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -419,6 +423,11 @@ RELATED_PAIRS = [
     ("med:post-herpetic-neuralgia-nhs", "med:shingles-who", "X-344"),
     ("med:postpartum-care-medlineplus", "med:postpartum-depression-medlineplus", "X-345"),
     ("med:prenatal-care-medlineplus", "med:prenatal-testing-medlineplus", "X-346"),
+    ("med:prostate-diseases-medlineplus", "med:enlarged-prostate-bph-medlineplus", "X-351"),
+    ("med:primary-ovarian-insufficiency-medlineplus", "med:early-or-premature-menopause-nhs", "X-352"),
+    ("med:primary-ovarian-insufficiency-medlineplus", "med:menopause-medlineplus", "X-353"),
+    ("med:puberty-medlineplus", "med:early-or-delayed-puberty-nhs", "X-354"),
+    ("med:pubic-lice-medlineplus", "med:head-lice-medlineplus", "X-355"),
 ]
 
 

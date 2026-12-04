@@ -15,15 +15,18 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:a1c-medlineplus` / `a1c-c5-frequency`
 - `med:a1c-medlineplus` / `a1c-c6-goal`
 
-## biopsy (33 claims)
+## biopsy (36 claims)
 - `med:epidermolysis-bullosa-nhs` / `eb-c5-biopsy`
 - `med:erythema-nodosum-nhs` / `en-c7-biopsy`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c4-dx`
 - `med:hirschsprungs-disease-nhs` / `hir-n-biopsy`
+- `med:primary-biliary-cholangitis-nhs` / `pbc-biopsy`
+- `med:primary-biliary-cholangitis-nhs` / `primary-biliary-cholangitis-nhs-coverage`
 - `med:mastocytosis-nhs` / `mast-n-diag`
 - `med:pneumocystis-infections-medlineplus` / `pcp-dx`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:kidney-tests-medlineplus` / `kt-c9-biopsy`
+- `med:prostate-diseases-medlineplus` / `pd-dx`
 - `med:myositis-medlineplus` / `my-diag`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `cmt-m-c4-diag`
 - `med:bile-duct-cancer-medlineplus` / `bd-c4-tests`
@@ -50,7 +53,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (52 claims)
+## blood test (54 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -82,6 +85,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:schistosomiasis-nhs` / `sch-nhs-c6-diag`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:male-menopause-nhs` / `mm-n-gp`
+- `med:prostate-diseases-medlineplus` / `pd-dx`
 - `med:metabolic-syndrome-medlineplus-nhs` / `mets-n-symp`
 - `med:joint-hypermobility-syndrome-nhs` / `jhs-n-tests`
 - `med:myositis-nhs` / `myn-gp`
@@ -103,8 +107,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:balanitis-nhs` / `bal-n-c4-tests`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-tests`
 - `med:menopause` / `men-c2-fsh`
+- `med:primary-ovarian-insufficiency-medlineplus` / `poi-dx`
 
-## blood tests (59 claims)
+## blood tests (61 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -124,6 +129,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:crohns-disease-medlineplus-nhs` / `crohn-n-c12-dx`
 - `med:gilberts-syndrome-nhs` / `gil-n-dx`
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
+- `med:primary-biliary-cholangitis-nhs` / `pbc-dx`
+- `med:primary-biliary-cholangitis-nhs` / `primary-biliary-cholangitis-nhs-coverage`
 - `med:dementia` / `dm-c5-diagnosis`
 - `med:bleeding-disorders` / `bd-c3-tests`
 - `med:blood-thinners-medlineplus` / `bt-c5-tests`
@@ -221,8 +228,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sporotrichosis-who` / `spo-c6-diagnosis`
 - `med:personality-disorders-medlineplus` / `pers-c1-def`
 
-## cystoscopy (1 claims)
+## cystoscopy (2 claims)
 - `med:lower-urinary-tract-symptoms-men` / `luts-c1-tests`
+- `med:prostate-diseases-medlineplus` / `pd-dx`
 
 ## ecg (12 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
@@ -238,11 +246,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:postural-tachycardia-syndrome-nhs` / `pots-tests`
 - `med:epilepsy` / `ep-c4-diagnosis`
 
-## echocardiogram (4 claims)
+## echocardiogram (5 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:pericarditis-nhs` / `peri-confirm`
+- `med:pulmonary-hypertension-nhs` / `phn-dx`
 
 ## electrocardiogram (10 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
@@ -329,8 +338,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:adenomyosis-nhs` / `adeno-c5-tests`
 - `med:heavy-menstrual-bleeding` / `hmb-c3-imaging`
 
-## psa (7 claims)
+## psa (8 claims)
 - `med:enlarged-prostate` / `ep-nice-5ari-threshold`
+- `med:prostate-diseases-medlineplus` / `pd-dx`
 - `med:prostate-cancer` / `pc-c4-psa-test-and-when-to-seek-help`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
 - `med:prostate-cancer-screening-medlineplus` / `pcs-c2-tests`
@@ -351,7 +361,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lactose-intolerance-medlineplus-nhs` / `li-m-test`
 - `med:stomach-ulcer-nhs` / `su-tests`
 
-## ultrasound (39 claims)
+## ultrasound (42 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
@@ -362,9 +372,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hyperparathyroidism-nhs` / `hpt-n-scans`
 - `med:gallstones` / `gs-nice-investigation`
 - `med:gallstones` / `gs-nice-mrcp-eus`
+- `med:primary-biliary-cholangitis-nhs` / `pbc-dx`
 - `med:deep-vein-thrombosis` / `dvt-c3-ultrasound`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:pleurisy-nhs` / `pl-tests`
+- `med:prostate-diseases-medlineplus` / `pd-dx`
 - `med:bakers-cyst-nhs` / `bc-c5-tests`
 - `med:developmental-dysplasia-of-the-hip-nhs` / `ddh-c5-scan`
 - `med:developmental-dysplasia-of-the-hip-nhs` / `ddh-c6-xray`
@@ -391,6 +403,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ovarian-cyst-nhs` / `oc-monitor`
 - `med:period-pain-medlineplus` / `pain-diag`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-tests`
+- `med:primary-ovarian-insufficiency-medlineplus` / `poi-dx`
 
 ## urine test (4 claims)
 - `med:diabetes-type-1` / `t1d-c5-diagnosis`

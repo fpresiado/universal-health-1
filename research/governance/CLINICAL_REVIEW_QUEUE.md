@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1391 committed records at HEAD c8683f1)
+## 4. Record review priority (generated 2026-12-04 from the 1404 committed records at HEAD d70641f)
 
-Priority counts: HIGH 1064, MEDIUM 0, LOW 327 (1391 records). GAP2 batches 23 to 25 (19 records added in this pass): HIGH 16, LOW 3, MEDIUM 0.
+Priority counts: HIGH 1076, MEDIUM 0, LOW 328 (1404 records). GAP2 batches 26 and 27 (13 records added in this pass): HIGH 12, LOW 1, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1069,15 +1069,27 @@ Priority counts: HIGH 1064, MEDIUM 0, LOW 327 (1391 records). GAP2 batches 23 to
 | med:prescription-drug-misuse | mental-health | HIGH | yes: keywords: drug, medicine; dose text | psychiatrist or mental-health clinician | none | - | B-GAP 1-20 |
 | med:preterm-birth | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, drug, infant, paediatric, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | 1 | - |
 | med:preterm-labour | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
+| med:primary-biliary-cholangitis-nhs | gastrointestinal | HIGH | yes: keywords: medicine | gastroenterologist | none | - | GAP2 batch 26 |
 | med:primary-health-care-who | preventive-screening | HIGH | yes: dose text | public health clinician | none | 1 | B-GAP 38-57 |
+| med:primary-ovarian-insufficiency-medlineplus | womens-health | HIGH | yes: keywords: cancer, pregnan; dose text | gynaecologist or GP | none | - | GAP2 batch 26 |
+| med:progressive-supranuclear-palsy-medlineplus | neurological | HIGH | yes: keywords: drug | neurologist | none | - | GAP2 batch 26 |
+| med:progressive-supranuclear-palsy-nhs | neurological | HIGH | yes: keywords: child | neurologist | none | - | GAP2 batch 26 |
 | med:prostate-cancer | oncology | HIGH | yes: folder; keywords: cancer, contraindicat, pregnan | oncologist | none | - | - |
 | med:prostate-cancer-screening | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - | - |
 | med:prostate-cancer-screening-medlineplus | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - | B-GAP 21-37 |
+| med:prostate-diseases-medlineplus | mens-health | HIGH | yes: keywords: antibiotic, cancer | urologist or GP | none | - | GAP2 batch 26 |
 | med:prostatitis | mens-health | HIGH | yes: keywords: antibiotic | urologist or GP | none | - | - |
 | med:psoriasis | dermatology | HIGH | yes: keywords: 999, contraindicat, medicine, pregnan | dermatologist | none | - | - |
+| med:psoriatic-arthritis-medlineplus | rheumatology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 26 |
+| med:psoriatic-arthritis-nhs | rheumatology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 26 |
 | med:psychotic-disorders-medlineplus | mental-health | HIGH | yes: keywords: drug | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:ptsd | mental-health | HIGH | yes: dose text | psychiatrist or mental-health clinician | none | 1 | - |
+| med:puberty-medlineplus | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | GAP2 batch 27 |
+| med:pubic-lice-medlineplus | sexual-health | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | GAP2 batch 27 |
 | med:pulmonary-embolism-medlineplus-nhs | cardiovascular | HIGH | yes: keywords: 999, child | cardiologist or GP | none | - | B-GAP 38-57 |
+| med:pulmonary-hypertension-medlineplus | heart-and-circulation | HIGH | yes: keywords: drug | GP or relevant specialist | none | - | GAP2 batch 27 |
+| med:pulmonary-hypertension-nhs | heart-and-circulation | HIGH | yes: keywords: 999, medicine | GP or relevant specialist | none | - | GAP2 batch 27 |
+| med:pulmonary-rehabilitation-medlineplus | lungs-and-breathing | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 27 |
 | med:rabies | infectious-disease | HIGH | yes: keywords: child, vaccin; dose text | infectious diseases physician or GP | none | 1 | - |
 | med:radiation-emergencies | environmental-occupational | HIGH | yes: keywords: dose, emergency; dose text | occupational physician or public health clinician | none | 1 | B-GAP 1-20 |
 | med:radon-medlineplus | environmental-occupational | HIGH | yes: keywords: cancer | occupational physician or public health clinician | none | - | B-GAP 38-57 |
@@ -1496,6 +1508,7 @@ Priority counts: HIGH 1064, MEDIUM 0, LOW 327 (1391 records). GAP2 batches 23 to
 | med:post-traumatic-stress-disorder-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:pressure-sores-medlineplus | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 25 |
 | med:pressure-ulcers-nhs | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 25 |
+| med:pubic-lice-nhs | sexual-health | LOW | no | GP or relevant specialist | none | - | GAP2 batch 27 |
 | med:pulmonary-embolism | respiratory | LOW | no | respiratory physician or GP | none | - | - |
 | med:quality-health-services-who | preventive-screening | LOW | no | public health clinician | none | 1 | B-GAP 38-57 |
 | med:rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |

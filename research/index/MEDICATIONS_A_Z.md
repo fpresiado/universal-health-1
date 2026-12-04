@@ -334,7 +334,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (16 claims)
+## vitamin d (17 claims)
 - `med:cholesterol-medlineplus` / `chol-m-c2-need`
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
@@ -351,6 +351,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rickets-osteomalacia-nhs` / `rickets-osteomalacia-nhs-coverage`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`
 - `med:pms-nhs` / `pms-comp`
+- `med:primary-ovarian-insufficiency-medlineplus` / `poi-calcium`
 
 ## warfarin (6 claims)
 - `med:nosebleed-nhs` / `nb-n-causes`

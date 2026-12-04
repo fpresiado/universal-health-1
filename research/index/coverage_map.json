@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "08fe5ae",
+ "generated_from_commit": "d70641f",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -7096,8 +7096,10 @@
    "slug": "primary-biliary-cholangitis-pbc",
    "name": "Primary biliary cholangitis (primary biliary cirrhosis)",
    "url": "https://www.nhs.uk/conditions/primary-biliary-cholangitis-pbc/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:primary-biliary-cholangitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7120,8 +7122,10 @@
    "slug": "progressive-supranuclear-palsy-psp",
    "name": "Progressive supranuclear palsy",
    "url": "https://www.nhs.uk/conditions/progressive-supranuclear-palsy-psp/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:progressive-supranuclear-palsy-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7174,8 +7178,10 @@
    "slug": "psoriatic-arthritis",
    "name": "Psoriatic arthritis",
    "url": "https://www.nhs.uk/conditions/psoriatic-arthritis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:psoriatic-arthritis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7186,8 +7192,10 @@
    "slug": "pubic-lice",
    "name": "Pubic lice",
    "url": "https://www.nhs.uk/conditions/pubic-lice/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pubic-lice-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7226,8 +7234,10 @@
    "slug": "pulmonary-hypertension",
    "name": "Pulmonary hypertension",
    "url": "https://www.nhs.uk/conditions/pulmonary-hypertension/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pulmonary-hypertension-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23065,8 +23075,10 @@
    "slug": "primaryovarianinsufficiency",
    "name": "Primary Ovarian Insufficiency",
    "url": "https://medlineplus.gov/primaryovarianinsufficiency.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:primary-ovarian-insufficiency-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23077,8 +23089,10 @@
    "slug": "progressivesupranuclearpalsy",
    "name": "Progressive Supranuclear Palsy",
    "url": "https://medlineplus.gov/progressivesupranuclearpalsy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:progressive-supranuclear-palsy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23118,8 +23132,10 @@
    "slug": "prostatediseases",
    "name": "Prostate Diseases",
    "url": "https://medlineplus.gov/prostatediseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:prostate-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23144,8 +23160,10 @@
    "slug": "psoriaticarthritis",
    "name": "Psoriatic Arthritis",
    "url": "https://medlineplus.gov/psoriaticarthritis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:psoriatic-arthritis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23170,8 +23188,10 @@
    "slug": "puberty",
    "name": "Puberty",
    "url": "https://medlineplus.gov/puberty.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:puberty-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23182,8 +23202,10 @@
    "slug": "pubiclice",
    "name": "Pubic Lice",
    "url": "https://medlineplus.gov/pubiclice.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pubic-lice-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23224,8 +23246,10 @@
    "slug": "pulmonaryhypertension",
    "name": "Pulmonary Hypertension",
    "url": "https://medlineplus.gov/pulmonaryhypertension.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pulmonary-hypertension-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23236,8 +23260,10 @@
    "slug": "pulmonaryrehabilitation",
    "name": "Pulmonary Rehabilitation",
    "url": "https://medlineplus.gov/pulmonaryrehabilitation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pulmonary-rehabilitation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

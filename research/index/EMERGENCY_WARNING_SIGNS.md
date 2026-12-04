@@ -85,7 +85,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
 
-## 999 (65 claims)
+## 999 (66 claims)
 - `med:colic-nhs` / `col-c8-emergency`
 - `med:allergies-nhs` / `all-c3-anaphylaxis`
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
@@ -118,6 +118,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:long-qt-syndrome-nhs` / `long-qt-syndrome-nhs-coverage`
 - `med:pericarditis-nhs` / `peri-999`
 - `med:pericarditis-nhs` / `pericarditis-nhs-coverage`
+- `med:pulmonary-hypertension-nhs` / `phn-gp`
 - `med:anaphylaxis-medlineplus-nhs` / `ana-c6-999`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:mers-nhs` / `mers-n-999`
@@ -152,7 +153,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## a&e (35 claims)
+## a&e (36 claims)
 - `med:colic-nhs` / `col-c8-emergency`
 - `med:pulmonary-embolism-medlineplus-nhs` / `pe-c7-urgent`
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
@@ -166,6 +167,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-999`
 - `med:diarrhoea` / `dia-c7-when-to-seek-help`
+- `med:pulmonary-hypertension-nhs` / `phn-gp`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:necrotising-fasciitis-nhs` / `nf-ae`
 - `med:necrotising-fasciitis-nhs` / `necrotising-fasciitis-nhs-coverage`
@@ -266,7 +268,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (74 claims)
+## urgent (75 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -294,6 +296,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:peritonitis-nhs` / `peritonitis-nhs-coverage`
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:atherosclerosis-medlineplus-nhs` / `ath-c7-nhs-urgent`
+- `med:pulmonary-hypertension-nhs` / `pulmonary-hypertension-nhs-coverage`
 - `med:cellulitis-nhs` / `cel-c2-urgent`
 - `med:dysentery-nhs` / `dysentery-nhs-coverage`
 - `med:hepatitis` / `hep-n-urgent`

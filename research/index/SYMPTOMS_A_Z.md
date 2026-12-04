@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## anxiety (64 claims)
+## anxiety (66 claims)
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
 - `med:acne` / `ac-c2-symptoms-and-types`
 - `med:labyrinthitis-nhs` / `lab-n-rehab`
@@ -19,6 +19,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c3-effects`
 - `med:urban-health-who` / `urb-c6-mental`
 - `med:long-qt-syndrome-nhs` / `lqt-n-avoid`
+- `med:pulmonary-rehabilitation-medlineplus` / `pr-counsel`
 - `med:male-menopause-nhs` / `mm-n-life`
 - `med:adhd-adults-nhs` / `adhd-c5-other`
 - `med:adhd-children-nhs` / `adhd-c4-other`
@@ -69,6 +70,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:headache-medlineplus` / `hea-c3-cause`
 - `med:endometriosis-nhs-who` / `endo-c6-impact`
 - `med:premenstrual-syndrome-medlineplus` / `pmsm-med`
+- `med:primary-ovarian-insufficiency-medlineplus` / `poi-mood`
 
 ## bleeding (92 claims)
 - `med:atrial-fibrillation` / `af-g1-doac-anticoagulation`
@@ -214,7 +216,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:genital-herpes` / `gh-m-blister`
 - `med:genital-herpes` / `gh-n-return`
 
-## blurred vision (14 claims)
+## blurred vision (15 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:diabetes-type-1` / `t1d-c4-symptoms`
 - `med:diabetes-type-2` / `t2d-c4-symptoms`
@@ -229,6 +231,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetic-retinopathy-nhs` / `dr-n-later`
 - `med:diabetic-retinopathy-nhs` / `dr-n-urgent`
 - `med:pre-eclampsia` / `pe-c2-symptoms`
+- `med:primary-ovarian-insufficiency-medlineplus` / `poi-eye`
 
 ## breathlessness (9 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
@@ -241,7 +244,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:polyhydramnios-nhs` / `pyh-sym`
 - `med:copd` / `copd-c8-emergency`
 
-## chest pain (28 claims)
+## chest pain (29 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -257,6 +260,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:angina-medlineplus-nhs` / `angi-c4-chest`
 - `med:angioplasty-medlineplus` / `angp-c4-uses`
 - `med:pericarditis-nhs` / `peri-sym`
+- `med:pulmonary-hypertension-nhs` / `phn-gp`
 - `med:histoplasmosis-medlineplus` / `hist-c8-sym`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:legionnaires-disease-medlineplus-nhs` / `leg-m-symp`
@@ -789,7 +793,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:night-terrors-nightmares-nhs` / `nt-cbt`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 
-## itching (36 claims)
+## itching (37 claims)
 - `med:hay-fever-medlineplus` / `hf-m-sym`
 - `med:cold-sores-medlineplus-nhs` / `cs-n-c7-start`
 - `med:heat-rash-prickly-heat-nhs` / `hr-n-itch`
@@ -816,6 +820,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:eye-infections-medlineplus` / `eyei-c4-symptoms`
 - `med:pink-eye-medlineplus` / `pe-sym`
 - `med:genital-warts` / `gw-m-symp`
+- `med:pubic-lice-medlineplus` / `pl-symptom`
 - `med:heroin-medlineplus` / `her-c7-effects`
 - `med:methamphetamine-medlineplus` / `meth-m-medical`
 - `med:itching-medlineplus` / `itch-c1-def`
@@ -995,7 +1000,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (438 claims)
+## pain (444 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1099,6 +1104,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:peripheral-arterial-disease-medlineplus` / `pad-sym`
 - `med:peripheral-arterial-disease-pad-nhs` / `padn-sym`
 - `med:peripheral-arterial-disease-pad-nhs` / `peripheral-arterial-disease-pad-nhs-coverage`
+- `med:pulmonary-hypertension-nhs` / `phn-gp`
 - `med:polio-and-post-polio-syndrome-medlineplus` / `pol-mild`
 - `med:polio-and-post-polio-syndrome-medlineplus` / `pol-tx`
 - `med:mastocytosis-nhs` / `mast-n-episode`
@@ -1159,6 +1165,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-infection-nhs` / `ki-n-gp`
 - `med:pleurisy-nhs` / `pl-symptom`
 - `med:peyronies-disease-nhs` / `pey-tx-need`
+- `med:prostate-diseases-medlineplus` / `pd-types`
+- `med:prostate-diseases-medlineplus` / `pd-chronic`
+- `med:prostate-diseases-medlineplus` / `pd-pain`
 - `med:prostatitis` / `pro-pm-aua-part2`
 - `med:porphyria-medlineplus` / `por-acute`
 - `med:bakers-cyst-nhs` / `bc-c4-emergency`
@@ -1360,6 +1369,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lupus-medlineplus-nhs` / `lup-m-symp`
 - `med:lupus-medlineplus-nhs` / `lup-n-def`
 - `med:lupus-medlineplus-nhs` / `lup-n-symp`
+- `med:psoriatic-arthritis-medlineplus` / `psa-link`
+- `med:psoriatic-arthritis-medlineplus` / `psa-tx`
 - `med:temporal-arteritis-nhs` / `tar-n-pmr`
 - `med:gonorrhea-medlineplus` / `gon-m-men`
 - `med:gonorrhea-medlineplus` / `gon-m-women`
@@ -1435,12 +1446,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:period-pain-medlineplus` / `pain-tx`
 - `med:period-pain-medlineplus` / `period-pain-medlineplus-coverage`
 
-## palpitations (7 claims)
+## palpitations (8 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:brugada-syndrome-nhs` / `brg-c3-possible`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
 - `med:phaeochromocytoma-nhs` / `phe-hormones`
 - `med:long-qt-syndrome-nhs` / `lqt-n-symp`
+- `med:pulmonary-hypertension-nhs` / `phn-gp`
 - `med:generalised-anxiety-disorder` / `gad-c3-symptoms`
 - `med:copd` / `copd-c8-emergency`
 
@@ -1553,7 +1565,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:seizures` / `sz-c5-coverage`
 - `med:non-cancerous-brain-tumours-nhs` / `nbt-c4-999`
 
-## shortness of breath (17 claims)
+## shortness of breath (18 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:brugada-syndrome-nhs` / `brg-c3-possible`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
@@ -1561,6 +1573,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:aplastic-anaemia-medlineplus` / `apl-c4-symptoms`
 - `med:g6pd-deficiency-medlineplus` / `g6-c6-sym`
+- `med:pulmonary-hypertension-nhs` / `phn-gp`
 - `med:hantavirus-infections-medlineplus` / `hv-c8-see`
 - `med:legionnaires-disease-medlineplus-nhs` / `leg-m-symp`
 - `med:long-covid-medlineplus-nhs` / `lc-n-symp`
@@ -1591,7 +1604,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sore-throat-acute` / `st-c3-strep-tests`
 - `med:cold-and-cough-medicines` / `ccm-c1-relief`
 
-## swelling (95 claims)
+## swelling (97 claims)
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:deep-vein-thrombosis-medlineplus` / `dvt-c6-symptoms`
 - `med:heart-failure` / `hf-c4-symptoms`
@@ -1645,6 +1658,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mumps-nhs` / `mn-side`
 - `med:mumps-nhs` / `mn-other`
 - `med:chronic-bronchitis-medlineplus` / `cbr-c4-mucus`
+- `med:prostate-diseases-medlineplus` / `pd-types`
 - `med:porphyria-medlineplus` / `por-skin`
 - `med:bakers-cyst-nhs` / `bc-c4-emergency`
 - `med:broken-arm-or-wrist-nhs` / `bar-c5-cast`
@@ -1684,6 +1698,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:giant-cell-arteritis-medlineplus` / `gca-c1-define`
 - `med:giant-cell-arteritis-medlineplus` / `gca-c3-aorta`
+- `med:psoriatic-arthritis-medlineplus` / `psa-link`
 - `med:breast-diseases-medlineplus` / `bdis-c4-fibrocystic`
 - `med:ovarian-cysts-medlineplus` / `oc2-symp`
 - `med:postpartum-care-medlineplus` / `ppc-physical`

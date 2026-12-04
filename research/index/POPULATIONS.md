@@ -117,7 +117,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (559 claims)
+## children (563 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -467,6 +467,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chest-infection-nhs` / `chi-c4-honey`
 - `med:chest-infection-nhs` / `chi-c5-cough-medicine`
 - `med:pneumonia-medlineplus` / `pn-risk`
+- `med:prostate-diseases-medlineplus` / `pd-risk-cancer`
 - `med:adhd-adults-nhs` / `adhd-adults-nhs-coverage`
 - `med:adhd-children-nhs` / `adhd-c1-symptoms`
 - `med:adhd-children-nhs` / `adhd-c7-lifestyle`
@@ -528,6 +529,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:night-terrors-nightmares-nhs` / `nt-help`
 - `med:night-terrors-nightmares-nhs` / `nt-cbt`
 - `med:parkinsons-disease` / `par-g-not-covered-phase3`
+- `med:progressive-supranuclear-palsy-nhs` / `psn-gene`
 - `med:acute-flaccid-myelitis-medlineplus` / `afm-c6-age`
 - `med:calcium-medlineplus` / `cal-c3-deficiency`
 - `med:calcium-medlineplus` / `cal-c4-conditions`
@@ -655,6 +657,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia` / `pn-c7-children-causes`
 - `med:pneumonia` / `pn-g2-no-routine-microbiology`
 - `med:arthritis-medlineplus-nhs` / `art-c9-jia`
+- `med:pubic-lice-medlineplus` / `pl-child`
+- `med:pubic-lice-medlineplus` / `pubic-lice-medlineplus-coverage`
 - `med:caregiver-health-medlineplus` / `cgh-c1-define`
 - `med:caregiver-health-medlineplus` / `cgh-c7-working`
 - `med:caregivers-medlineplus` / `cgs-c1-who`
@@ -1017,7 +1021,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:postpartum-care-medlineplus` / `ppc-tasks`
 - `med:postpartum-care-medlineplus` / `ppc-mood`
 
-## men (155 claims)
+## men (157 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:endocarditis-medlineplus-nhs` / `end-n-who`
@@ -1056,6 +1060,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:iron-deficiency-anaemia-adults` / `ida-pm-bsg-gi`
 - `med:child-maltreatment-who` / `cm-c3-sexual`
 - `med:global-health-medlineplus` / `gl-c5-refugee`
+- `med:pulmonary-hypertension-medlineplus` / `ph-women`
 - `med:human-papillomavirus` / `hpv-c3-burden`
 - `med:chlamydia-who` / `chl-c1-def`
 - `med:condoms-who` / `cond-c3-types`
@@ -1102,6 +1107,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mens-health-medlineplus` / `mens-health-medlineplus-coverage`
 - `med:peyronies-disease-nhs` / `pey-who`
 - `med:peyronies-disease-nhs` / `pey-dup`
+- `med:prostate-diseases-medlineplus` / `pd-gland`
 - `med:prostatitis` / `pros-c1-definition`
 - `med:adhd-adults-nhs` / `adhd-c3-women`
 - `med:anabolic-steroid-misuse` / `asm-c1-def`
@@ -1174,7 +1180,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-pain-medlineplus` / `pp-other`
 - `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 
-## older adults (210 claims)
+## older adults (216 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1286,6 +1292,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia-medlineplus` / `pn-older`
 - `med:pneumonia-medlineplus` / `pneumonia-medlineplus-coverage`
 - `med:male-menopause-nhs` / `mm-n-uncommon`
+- `med:prostate-diseases-medlineplus` / `pd-bph`
+- `med:prostate-diseases-medlineplus` / `pd-cancer`
+- `med:prostate-diseases-medlineplus` / `pd-risk-bph`
+- `med:prostate-diseases-medlineplus` / `pd-risk-cancer`
 - `med:tight-foreskin-phimosis-nhs` / `tf-n-retract`
 - `med:alcohol-use-disorders` / `alc-c3-prevalence`
 - `med:depression` / `dep-c4-symptoms`
@@ -1370,6 +1380,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia` / `pn-c3-at-risk-and-prevention`
 - `med:pneumonia` / `pn-c5-course-and-treatment-overview`
 - `med:arthritis-medlineplus-nhs` / `art-c7-gout`
+- `med:psoriatic-arthritis-nhs` / `psan-later`
 - `med:caregiver-health-medlineplus` / `cgh-c1-define`
 - `med:caregivers-medlineplus` / `cgs-c1-who`
 - `med:home-care-services-medlineplus` / `hcs-m-older`
@@ -1385,8 +1396,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause-who` / `mw-c2-age`
 - `med:pelvic-floor-disorders-medlineplus` / `pf-causes`
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
+- `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
 
-## pregnancy (322 claims)
+## pregnancy (323 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1708,9 +1720,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:periods-nhs` / `periods-nhs-coverage`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-pregnancy`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `polyendocrine-metabolic-ovarian-syndrome-nhs-coverage`
+- `med:primary-ovarian-insufficiency-medlineplus` / `poi-ivf`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (271 claims)
+## women (276 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
@@ -1755,6 +1768,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:female-genital-mutilation` / `fgm-c3-rights`
 - `med:intimate-partner-violence` / `ipv-c4-review`
 - `med:lipoedema-nhs` / `lip-n-who`
+- `med:pulmonary-hypertension-medlineplus` / `ph-women`
 - `med:human-papillomavirus` / `hpv-c3-burden`
 - `med:candidiasis-who` / `cand-c3-vvc`
 - `med:chickenpox-medlineplus` / `chk-c7-serious`
@@ -1982,4 +1996,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:premenstrual-syndrome-medlineplus` / `pmsm-most`
 - `med:premenstrual-syndrome-medlineplus` / `pmsm-cause`
 - `med:premenstrual-syndrome-medlineplus` / `pmsm-herb`
+- `med:primary-ovarian-insufficiency-medlineplus` / `poi-occasional`
+- `med:primary-ovarian-insufficiency-medlineplus` / `poi-eye`
+- `med:primary-ovarian-insufficiency-medlineplus` / `poi-osteo`
+- `med:primary-ovarian-insufficiency-medlineplus` / `poi-calcium`
 
