@@ -51,3 +51,17 @@ No change has been made to main, future/medical-governance, womens-health or ped
 - research/governance/EVIDENCE_GRADING_PROPOSALS.json: new. Per-claim proposed value and grading_line for the 323 claims (for agent B to apply).
 - research/governance/UNRESOLVED_REGISTER.md (UR-32), research/governance/CLINICAL_REVIEW_QUEUE.md (CRQ-051, CRQ-052), research/governance/MIGRATION_COORDINATION.md (M-12), research/COVERAGE_CHECKLIST.md (section B name status; section G), research/sources/CITATION_VALIDATION.md (section 8), research/sources/SOURCE_REGISTER.md (SR-18), research/CHECKPOINT_LATEST.md, state.json, .futureai/work_queue.md, .futureai/DECISIONS_AND_BLOCKED.md (D-028 to D-030).
 - Not changed by agent A: research/records/** (agent B owns; A-B.3 assigns the application) and research/batches/**.
+
+## Preservation check (agent A, 2026-12-04; commands and output)
+
+Command: git ls-remote / git rev-parse origin/<branch> and comparison with recorded tips.
+- main: f5fe7eb (recorded f5fe7eb): SAME
+- pediatric-health: 5ca8ade (recorded 5ca8ade): SAME
+- womens-health: 46d24c2 (recorded 46d24c2): SAME
+- future/medical-governance: 6d4f49d: changed by its owner, not by workers (lead audit 76a4605)
+
+Command: git log origin/main..HEAD -- <path> for pediatric-health, womens-health, governance, schemas, README.md: 0 commits each (no research-branch commit touches these paths).
+
+Command: git diff --name-status origin/main HEAD | awk '$1!="A"': no output (all changes against main are additions).
+Command: git diff --stat origin/main HEAD: 99 files changed, 12679 insertions(+); 0 deletions.
+Files outside research/, .futureai/, state.json and tools/ on this branch: BIBLE.md, BLUEPRINT.md, DEVELOPER_NOTES.md, recovery/HANDOFF.md (all additions).

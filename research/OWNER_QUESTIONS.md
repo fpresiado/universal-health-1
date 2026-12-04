@@ -104,3 +104,8 @@ Each question names the decision, the evidence, and what is blocked until it is 
 - 7 (safety items for a qualified reviewer): open. Now extended by items 14 to 16 and by CRQ-022 to CRQ-047.
 - 8 (research branch name): open. Assumption A1 in state.json.
 - 9 (network access): open. Blocked host list in research/sources/SOURCE_REGISTER.md and research/batches/B_SOURCE_ACCESS.md.
+- 17 (WHO terms, legal): WHO fact-sheet pages carry the WHO website copyright notice (non-commercial; prior written authorisation for substantial reproduction). The CC BY-NC-SA 3.0 IGO licence is stated only for materials issued under it, and the status of each fact sheet is UNVERIFIED. Question: may the repository use and redistribute WHO-sourced summaries on these terms, and does a non-commercial restriction apply? Record: research/governance/LICENCE_REGISTER.md; CRQ-053; LEGAL_RISK_REGISTER LR-03. Open; lawyer advised.
+- 18 (journal abstracts, legal): PubMed records cite journal abstracts. 6 of 14 efetch records state publisher copyright. Question: may the repository keep short paraphrases and short quotations of abstracts on that basis? Record: CRQ-054; LEGAL_RISK_REGISTER LR-03. Open; lawyer advised.
+- 19 (repository licence, legal): No LICENSE or COPYING file on any branch or in kit-5.3. Question: which licence applies to the repository's own content, and is the repository public or private? (gh repo view returned HTTP 403 from this session.) Record: LEGAL_RISK_REGISTER LR-04, LR-10. Open.
+- 20 (owner display name, privacy): The owner's display name and GitHub handle appear in project metadata (BLUEPRINT.md, state.json, BIBLE.md). Question: keep, or replace with a role name before any public visibility? Record: LEGAL_RISK_REGISTER LR-09. Open.
+

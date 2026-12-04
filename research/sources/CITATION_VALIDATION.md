@@ -349,3 +349,18 @@ Checklist effect (research/COVERAGE_CHECKLIST.md section G): names sourced for c
 
 Classification: EXTERNALLY BLOCKED. The full listing needs a data source that is not reachable without a credential or an allowed host: the cdn.who.int release file, or the id.who.int API with the owner's credential (D-021). No WHO page reached states the chapter list.
 
+
+### 8a. ICD-11 retry after cdn.who.int was allowlisted (2026-12-04)
+
+| URL | HTTP | Result |
+|---|---|---|
+| https://cdn.who.int/.../icd11/icd11_fact_sheet_2026.pdf | 200, 108,842 bytes, 2 pages | Read. Says ICD-11 has "more than 17 000 diagnostic categories" and lists new chapters on Diseases of the Immune System, Sleep-Wake Disorders, Conditions Related to Sexual Health and an optional Traditional Medicine Conditions chapter. No chapter list. |
+| https://cdn.who.int/.../icd11/icd11-license.pdf | 200, 183,834 bytes | Licence text. Chapter mentions only general use. No list. |
+| https://cdn.who.int/.../icd11/a72_29-en_icd-11-adoption.pdf (WHA72.15, 28 May 2019) | 200, 109,681 bytes | Adoption resolution. Refers to "the detailed list of four-character categories" in the ICD-11 browser; no list. |
+| https://icd.who.int/browse/2026-01/mms/en | 200, 26,140 bytes | Browser shell. Links to release zips on icdcdn.who.int. No chapter text. |
+| https://icd.who.int/icdapi | 200 | API documentation page. Needs registration (not done). |
+| https://icdcdn.who.int/static/releasefiles/2026-01/SimpleTabulation-ICD-11-MMS-en.zip | 000 (refused by egress proxy, 403 CONNECT on retry) | Not retrieved. This is the file that would carry the full list. |
+| https://icdcdn.who.int/static/releasefiles/2026-01/MortalityTabulationList_en.zip | 000 | Not retrieved. |
+| https://id.who.int/icd/release/11/2026-01/mms/1 and /icd/entity | 401 | Bearer token required. Not requested (D-021). |
+
+Result: the full chapter list is NOT retrieved from any allowed source. The 2026 fact sheet PDF contains no list. Status: EXTERNALLY BLOCKED (D-029). Unblock options for the owner: allow icdcdn.who.int (release zip), or supply the id.who.int credential (D-021).
