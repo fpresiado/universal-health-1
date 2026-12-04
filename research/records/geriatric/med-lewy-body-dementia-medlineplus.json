@@ -1,0 +1,95 @@
+{
+  "id": "med:lewy-body-dementia-medlineplus",
+  "title": "[AI-assisted draft] Lewy body dementia (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "lbd-c1-def",
+      "text": "MedlinePlus says Lewy body dementia (LBD) is one of the most common types of dementia in older adults.",
+      "source_ids": [
+        "src-mp-lewy-body-dementia-medlineplus-m"
+      ],
+      "population": "Older adults with dementia",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lewy Body Dementia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lewybodydementia.html (HTTP 200, cache 1022); https://www.nhs.uk/conditions/lewy-body-dementia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lewy-body-dementia (HTTP 404 curl 0); https://www.who.int/health-topics/lewy-body-dementia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lewy-body-dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lbd-c2-dementia",
+      "text": "MedlinePlus says dementia is a loss of mental functions that is severe enough to affect a person's daily life and activities.",
+      "source_ids": [
+        "src-mp-lewy-body-dementia-medlineplus-m"
+      ],
+      "population": "People with dementia",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lewy Body Dementia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lewybodydementia.html (HTTP 200, cache 1022); https://www.nhs.uk/conditions/lewy-body-dementia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lewy-body-dementia (HTTP 404 curl 0); https://www.who.int/health-topics/lewy-body-dementia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lewy-body-dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lbd-c3-types",
+      "text": "MedlinePlus says there are two types of LBD, dementia with Lewy bodies and Parkinson's disease dementia, which cause the same changes in the brain and can cause similar symptoms over time.",
+      "source_ids": [
+        "src-mp-lewy-body-dementia-medlineplus-m"
+      ],
+      "population": "People with LBD",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lewy Body Dementia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lewybodydementia.html (HTTP 200, cache 1022); https://www.nhs.uk/conditions/lewy-body-dementia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lewy-body-dementia (HTTP 404 curl 0); https://www.who.int/health-topics/lewy-body-dementia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lewy-body-dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lbd-c4-difference",
+      "text": "MedlinePlus says the main difference between the two types of LBD is when the thinking and movement symptoms start.",
+      "source_ids": [
+        "src-mp-lewy-body-dementia-medlineplus-m"
+      ],
+      "population": "People with LBD",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lewy Body Dementia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lewybodydementia.html (HTTP 200, cache 1022); https://www.nhs.uk/conditions/lewy-body-dementia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lewy-body-dementia (HTTP 404 curl 0); https://www.who.int/health-topics/lewy-body-dementia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lewy-body-dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lbd-c5-symptoms",
+      "text": "MedlinePlus says dementia with Lewy bodies causes problems with thinking ability that seem similar to Alzheimer's disease, and later causes movement symptoms, visual hallucinations and certain sleep disorders.",
+      "source_ids": [
+        "src-mp-lewy-body-dementia-medlineplus-m"
+      ],
+      "population": "People with dementia with Lewy bodies",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lewy Body Dementia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lewybodydementia.html (HTTP 200, cache 1022); https://www.nhs.uk/conditions/lewy-body-dementia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lewy-body-dementia (HTTP 404 curl 0); https://www.who.int/health-topics/lewy-body-dementia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lewy-body-dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lbd-c6-memory",
+      "text": "MedlinePlus says dementia with Lewy bodies causes more trouble with mental activities than with memory.",
+      "source_ids": [
+        "src-mp-lewy-body-dementia-medlineplus-m"
+      ],
+      "population": "People with dementia with Lewy bodies",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lewy Body Dementia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lewybodydementia.html (HTTP 200, cache 1022); https://www.nhs.uk/conditions/lewy-body-dementia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lewy-body-dementia (HTTP 404 curl 0); https://www.who.int/health-topics/lewy-body-dementia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lewy-body-dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lewy-body-dementia-medlineplus-coverage",
+      "text": "Not written as claims in this record: treatment; Parkinson's disease in detail; research gaps. Overlaps the dementia with Lewy bodies record (geriatric/med-dementia-with-lewy-bodies, NHS page); both are kept.",
+      "source_ids": [
+        "src-mp-lewy-body-dementia-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lewybodydementia.html (HTTP 200, cache 1022); https://www.nhs.uk/conditions/lewy-body-dementia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lewy-body-dementia (HTTP 404 curl 0); https://www.who.int/health-topics/lewy-body-dementia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lewy-body-dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-lewy-body-dementia-medlineplus-m",
+      "title": "Lewy Body Dementia (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/lewybodydementia.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1022).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
