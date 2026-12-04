@@ -1,0 +1,62 @@
+{
+  "id": "med:child-safety",
+  "title": "[AI-assisted draft] Child safety",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cs-c1-seat",
+      "text": "MedlinePlus advises installing the right child safety seat in the car and teaching children to cross the street safely.",
+      "source_ids": [
+        "src-mp-child-safety"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as listed in the Summary section. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c2-gear",
+      "text": "MedlinePlus advises that children wear the right gear and equipment for sports, and installing and testing smoke alarms.",
+      "source_ids": [
+        "src-mp-child-safety"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as listed in the Summary section. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c3-home",
+      "text": "MedlinePlus advises storing medicines, cleaners and other dangerous substances in locked cabinets, babyproofing the home, and not leaving small children unattended.",
+      "source_ids": [
+        "src-mp-child-safety"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as listed in the Summary section. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "child-safety-coverage",
+      "text": "Not written as claims in this record: drowning prevention (see the drowning record); poisoning first aid; research gaps.",
+      "source_ids": [
+        "src-mp-child-safety"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the MedlinePlus summary sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-child-safety",
+      "title": "Child safety (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/childsafety.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. The summary list is in the page's Summary section (text not split into sentences in the cache; read from the cached text). Page read 2026-12-04 (cache 781).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

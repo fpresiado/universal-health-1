@@ -1,0 +1,62 @@
+{
+  "id": "med:child-dental-health",
+  "title": "[AI-assisted draft] Child dental health",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cdh-c1-start",
+      "text": "MedlinePlus says healthy teeth can be promoted from the time a child is born, and that babies' teeth can be cleaned with a soft, clean cloth or baby's toothbrush.",
+      "source_ids": [
+        "src-mp-child-dental-health"
+      ],
+      "population": "Babies and children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cdh-c2-bottle",
+      "text": "MedlinePlus advises not putting a baby to bed with a bottle, and checking the teeth regularly for spots or stains.",
+      "source_ids": [
+        "src-mp-child-dental-health"
+      ],
+      "population": "Babies and children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cdh-c3-fluoride",
+      "text": "MedlinePlus advises starting a pea-sized amount of fluoride toothpaste when a child is two years old, and possibly sooner if a dentist or doctor suggests it.",
+      "source_ids": [
+        "src-mp-child-dental-health"
+      ],
+      "population": "Babies and children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the summary; the amount is as stated on the page. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "child-dental-health-coverage",
+      "text": "Not written as claims in this record: fluoride supplements; dental treatment; orthodontic care; research gaps.",
+      "source_ids": [
+        "src-mp-child-dental-health"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the MedlinePlus summary sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-child-dental-health",
+      "title": "Child dental health (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/childdentalhealth.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 775).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
