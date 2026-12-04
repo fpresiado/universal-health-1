@@ -1,0 +1,111 @@
+{
+  "id": "med:diabetes-type-1",
+  "title": "[AI-assisted draft] Type 1 diabetes: definition, causes, symptoms, diagnosis, treatment overview, diabetic ketoacidosis warning signs",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "t1d-c1-definition",
+      "text": "Type 1 diabetes is when the body makes little or no insulin (MedlinePlus), with deficient insulin production that requires daily insulin (WHO). MedlinePlus says the immune system attacks and destroys the insulin-producing cells.",
+      "source_ids": ["src-medlineplus-diabetes", "src-who-diabetes", "src-nhs-t1d"],
+      "population": "All ages; most often starts in childhood (MedlinePlus) or in children and young adults (NHS)",
+      "jurisdiction": "US (MedlinePlus), global (WHO), UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition from three pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "t1d-c2-causes",
+      "text": "MedlinePlus states that researchers think type 1 diabetes is caused by genes together with environmental factors that may trigger it, and that type 1 diabetes cannot be prevented. The WHO fact sheet states that neither its cause nor the means to prevent it are known. The NHS page says people with other autoimmune conditions, or a family history of type 1 or autoimmune conditions, are more likely to develop it.",
+      "source_ids": ["src-medlineplus-diabetes", "src-who-diabetes", "src-nhs-t1d"],
+      "population": "All ages",
+      "jurisdiction": "US (MedlinePlus), global (WHO), UK (NHS England)",
+      "evidence": "conflicting",
+      "limitations": "CONFLICT in emphasis: MedlinePlus says it cannot be prevented and gives a suspected cause; WHO says neither the cause nor prevention is known. Both recorded; neither is chosen. No evidence grade is given. Not clinically reviewed."
+    },
+    {
+      "id": "t1d-c3-epidemiology",
+      "text": "The WHO fact sheet states that in 2025 there were around 9.5 million people with type 1 diabetes, with more than 500 000 new cases diagnosed, and that most of them live in high-income countries.",
+      "source_ids": ["src-who-diabetes"],
+      "population": "All ages, global",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the WHO fact sheet dated 11 November 2026. Not checked against the underlying data tables, which were not read. Not clinically reviewed."
+    },
+    {
+      "id": "t1d-c4-symptoms",
+      "text": "Symptoms are peeing more than usual (especially at night), feeling very thirsty and drinking more, feeling very tired, and losing weight without trying (NHS, MedlinePlus, WHO). The NHS page lists blurred vision, sweet or fruity breath, slow-healing cuts and frequent infections such as thrush, and says the symptoms develop quickly, over a few days or weeks. MedlinePlus says type 1 symptoms usually come on quickly and can be severe.",
+      "source_ids": ["src-nhs-t1d", "src-medlineplus-diabetes", "src-who-diabetes"],
+      "population": "All ages; the NHS page notes that children may have heavier nappies or start wetting the bed",
+      "jurisdiction": "UK (NHS England), US (MedlinePlus), global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Symptom descriptions from three pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "t1d-c5-diagnosis",
+      "text": "Diagnosis is based on symptoms and blood tests for high blood glucose (NHS, WHO). The NHS page describes a finger-prick glucose test and a urine test at the GP, then referral to a hospital diabetes specialist, who confirms the type from age, weight and symptoms; extra blood tests may be needed if the type is unclear.",
+      "source_ids": ["src-nhs-t1d", "src-medlineplus-diabetes"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England), US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Diagnostic pathway from the NHS page. MedlinePlus names the A1C test as one of the glucose tests; its thresholds were not read and are not recorded. Not clinically reviewed."
+    },
+    {
+      "id": "t1d-c6-treatment-overview",
+      "text": "The main treatment is insulin, given by injection or through a pump (MedlinePlus, NHS). Care includes checking blood glucose regularly, carbohydrate counting to match insulin to food, regular HbA1c reviews, learning to recognise and treat low (hypoglycaemia) and high blood glucose, sick-day rules, and a continuous glucose monitor if the care team agrees (NHS). MedlinePlus says some people also take another diabetes medicine that works with insulin.",
+      "source_ids": ["src-nhs-t1d", "src-medlineplus-diabetes"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England), US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No insulin types, doses, dose-adjustment rules or glucose targets are recorded, because the pages do not state them in a form this record can cite and they are medication items for clinical review. Not clinically reviewed."
+    },
+    {
+      "id": "t1d-c7-ketoacidosis-emergency",
+      "text": "If type 1 diabetes is not treated it can lead to diabetic ketoacidosis. The NHS page lists signs to get urgent help for when someone with diabetes who is peeing more and very thirsty and tired also has worsening symptoms, stomach pain, diarrhoea, vomiting, sleepiness or confusion, or faster and deeper breathing; it says to call 999 or go to A&E and not to drive there.",
+      "source_ids": ["src-nhs-t1d"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "UK emergency wording (999). The US emergency number was not read and is not recorded. The page also says to call 111 when someone thinks they or their child may have type 1 diabetes. Not clinically reviewed."
+    },
+    {
+      "id": "t1d-c8-complications",
+      "text": "Type 1 diabetes can increase the risk of long-term problems such as heart disease and problems with the feet, eyes or nerves (NHS). MedlinePlus and WHO describe damage to blood vessels and nerves from high blood glucose over time, and WHO lists blindness, kidney failure, heart attack, stroke and lower limb amputation as consequences of diabetes generally.",
+      "source_ids": ["src-nhs-t1d", "src-who-diabetes"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England), global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Complications are described for diabetes in general (WHO) and for type 1 specifically (NHS). No risk figures are recorded. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-t1d",
+      "title": "Type 1 diabetes",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/type-1-diabetes/",
+      "accessed": "2026-12-04",
+      "published": "2024-11-12",
+      "locator": "Page content read from the page's structured data (application/ld+json WebPageElement text), because the rendered body is not in the static HTML. Sections: 'Symptoms', 'Diagnosis', 'Medical treatments', 'Complications', 'Self-care'. Page dateModified 2024-11-12.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-diabetes",
+      "title": "Diabetes",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/diabetes.html",
+      "accessed": "2026-12-04",
+      "published": "2025-02-03",
+      "locator": "Page sections read: 'What is diabetes?' (types and causes), 'What are the symptoms of diabetes?', 'How is diabetes diagnosed?' (A1C test named), 'What are the treatments for diabetes?', prevention. Page states 'updated February 3, 2025'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-who-diabetes",
+      "title": "Diabetes, fact sheet",
+      "issuer": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+      "accessed": "2026-12-04",
+      "published": "2026-11-11",
+      "locator": "Fact sheet sections: 'Key facts', 'Overview', 'Symptoms', 'Type 1 diabetes', 'Type 2 diabetes'. Page dated 11 November 2026.",
+      "license": "UNVERIFIED: WHO reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}

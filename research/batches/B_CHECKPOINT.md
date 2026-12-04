@@ -1,6 +1,6 @@
 # B_CHECKPOINT - continuation checkpoint (agent B)
 
-Date (UTC): 2026-12-04 (last update after batch 2).
+Date (UTC): 2026-12-04 (last update after batch 3).
 Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>/) and traditional-medicine records (research/records/traditional/).
 
 ## Status
@@ -9,16 +9,17 @@ Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>
 - Batch 0 (blocked): superseded by the batch 1 run; see the history in the diary.
 - Batch 1 (cardiovascular): DONE. 4 records, 27 claims, 7 sources, all read in session. Log: research/batches/B_1.md.
 - Batch 2 (respiratory): DONE. 3 records, 23 claims, 8 sources, all read in session. Log: research/batches/B_2.md.
-- Cumulative: 7 records (validator: Records inspected: 7, exit 0).
-- Next: batch 3 (endocrine-metabolic), then the remaining taxonomy batches in the work order, then traditional-medicine records.
+- Batch 3 (endocrine-metabolic, diabetes): DONE. 3 records, 24 claims, 4 pages read. Log: research/batches/B_3.md.
+- Cumulative: 10 records (validator: Records inspected: 10, exit 0).
+- Next: batch 4 (infectious disease), then mental health, neurological, musculoskeletal, GI, renal-urological, dermatology, ophthalmology/ENT, oncology, reproductive-maternal-neonatal, geriatric; then traditional-medicine records.
 
 ## Counts (from the work, not estimated)
 
-- Records written: 7 (cardiovascular 4, respiratory 3; all status draft; 0 traditional records yet).
-- Claims: 50 (27 + 23). Sources read: 15 pages (7 in batch 1, 8 in batch 2); NOT RETRIEVED: 0.
-- Claims with evidence `conflicting`: 2 (hypertension thresholds).
-- Licence terms read: 0 of 15 sources (all `UNVERIFIED`).
-- Validator (scratch copy outside the repo, `python3 -I tools/validate_records.py`): cumulative `Records inspected: 7`, exit 0.
+- Records written: 10 (cardiovascular 4, respiratory 3, endocrine-metabolic 3; all status draft; 0 traditional records yet).
+- Claims: 74 (27 + 23 + 24). Pages read: 19 (7 + 8 + 4); NOT RETRIEVED: 0.
+- Claims with evidence `conflicting`: 3 (hypertension thresholds x2; type 1 diabetes cause and prevention wording x1).
+- Licence terms read: 0 of 19 pages (all `UNVERIFIED`).
+- Validator (scratch copy outside the repo, `python3 -I tools/validate_records.py`): cumulative `Records inspected: 10`, exit 0.
 
 ## Schema gap raised
 
@@ -26,8 +27,8 @@ The `evidence` enum has no value for "descriptive, not graded". Patient-informat
 
 ## Next action (exact)
 
-1. Batch 3 endocrine-metabolic: read MedlinePlus, NHS and WHO pages for diabetes (and thyroid if time allows). Write 3 to 6 draft records from what is read.
-2. Run the scratch validator and paste the verbatim output into research/batches/B_3.md.
+1. Batch 4 infectious disease: read MedlinePlus, NHS and WHO pages for 3 to 5 topics. Write draft records from what is read.
+2. Run the scratch validator and paste the verbatim output into research/batches/B_4.md.
 3. Diary event, commit (only own files, by name), push to ccr-8ffb3a5e-1spkyk (merge, never rebase, on a rejected push), verify with ls-remote.
 4. Send A a B- line with counts.
 
