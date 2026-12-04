@@ -20,7 +20,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:complementary-and-integrative-medicine` / `cim-c1-def`
 - `med:who-global-traditional-medicine-centre` / `gtmc-c2-practices`
 
-## antibiotic (33 claims)
+## antibiotic (35 claims)
 - `med:endocarditis-medlineplus-nhs` / `end-n-treat`
 - `med:ear-infections-medlineplus-nhs` / `ei-n-drugs`
 - `med:suspected-sepsis` / `sep-c7-coverage`
@@ -33,6 +33,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:c-difficile-nhs` / `cdn-c2-antibiotics`
 - `med:hiv-and-infections-medlineplus` / `hiv2-treat`
 - `med:impetigo-medlineplus-nhs` / `imp-n-prescribe`
+- `med:legionnaires-disease-medlineplus-nhs` / `leg-n-hosp`
+- `med:leptospirosis-nhs` / `lep-n-gp`
 - `med:plague-who` / `pg-c6-treatment`
 - `med:sepsis` / `sep-c8-coverage`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c8-who-pregnancy`
@@ -55,7 +57,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:group-b-streptococcus-who` / `group-b-streptococcus-who-coverage`
 - `med:bronchiectasis` / `bro-nice-scope`
 
-## antibiotics (81 claims)
+## antibiotics (84 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mouth-ulcers` / `mou-pm-first-aid`
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
@@ -107,7 +109,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:haemophilus-influenzae-type-b-hib-nhs` / `hib-n-abx`
 - `med:haemophilus-influenzae-type-b-hib-nhs` / `hib-n-contact`
 - `med:influenza-seasonal` / `flu-c8-antibiotics-and-children`
+- `med:legionnaires-disease-medlineplus-nhs` / `leg-m-treat`
+- `med:legionnaires-disease-medlineplus-nhs` / `leg-n-hosp`
 - `med:leishmaniasis-medlineplus` / `leish-c6-treatment`
+- `med:leptospirosis-nhs` / `lep-n-finish`
 - `med:plague-medlineplus` / `pl-c3-uncommon`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c3-early`
 - `med:tuberculosis` / `tb-c1-definition-transmission`
@@ -265,7 +270,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:kidney-disease-who` / `kd-c6-failure`
 
-## diet (61 claims)
+## diet (64 claims)
 - `med:acute-coronary-syndromes` / `acs-c2-prevention`
 - `med:dyslipidaemia-who` / `dyl-c4-lifestyle`
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
@@ -281,6 +286,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bowel-incontinence-medlineplus` / `bi-c7-treat`
 - `med:constipation-nhs` / `con-c1-common`
 - `med:constipation-nhs` / `con-c6-treat`
+- `med:lactose-intolerance-medlineplus-nhs` / `li-m-calcium`
+- `med:lactose-intolerance-medlineplus-nhs` / `li-n-tests`
+- `med:lactose-intolerance-medlineplus-nhs` / `li-n-treat`
 - `med:irritable-bowel-syndrome` / `ibs-c5-diet-and-lifestyle`
 - `med:irritable-bowel-syndrome` / `ibs-c6-medicine-overview`
 - `med:klinefelter-syndrome-medlineplus-nhs` / `kls-n-lifestyle`
@@ -328,7 +336,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (60 claims)
+## exercise (61 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -370,6 +378,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hip-replacement-medlineplus` / `hr2-other`
 - `med:kyphosis-nhs` / `kyp-n-exercise`
 - `med:kyphosis-nhs` / `kyphosis-nhs-coverage`
+- `med:leg-cramps-nhs` / `lc-n-cause`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:low-back-pain` / `lbp-g4-group-exercise`
 - `med:meniscus-tear-nhs` / `mt-n-self`
@@ -471,7 +480,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## lifestyle changes (30 claims)
+## lifestyle changes (31 claims)
 - `med:blood-pressure-medicines` / `bpm-c3-medicine`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
 - `med:cholesterol-medicines` / `cm-c3-lifestyle`
@@ -482,6 +491,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:high-cholesterol-children-teens` / `hc-c4-medicine`
 - `med:how-to-prevent-high-blood-pressure-medlineplus` / `hbp-c4-early`
 - `med:hypertension-adult` / `htn-c7-treatment-overview`
+- `med:ldl-bad-cholesterol-medlineplus` / `ldl-c11-lower`
 - `med:diabetes-type-2` / `t2d-c6-lifestyle`
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
 - `med:diabetes-nhs` / `dia-n-t2risk`
@@ -503,7 +513,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:early-or-premature-menopause-nhs` / `men-c8-refer`
 - `med:polycystic-ovary-syndrome` / `pcos-c4-pmos-nhs`
 
-## oxygen (36 claims)
+## oxygen (37 claims)
 - `med:bronchiolitis-children` / `bro-c3-oxygen-saturation`
 - `med:bronchiolitis-children` / `bro-c4-respiratory-failure`
 - `med:bronchiolitis-children` / `bro-c5-oximeter`
@@ -526,6 +536,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:arteriovenous-malformations-medlineplus` / `avm-c4-damage`
 - `med:anaphylaxis` / `ana-c4-coverage`
 - `med:haemophilus-influenzae-type-b-hib-nhs` / `hib-n-support`
+- `med:legionnaires-disease-medlineplus-nhs` / `leg-n-hosp`
 - `med:benefits-of-exercise-medlineplus` / `ex-c5-heart`
 - `med:chronic-bronchitis-medlineplus` / `cbr-c4-mucus`
 - `med:emphysema-medlineplus` / `emph-c6-gas`
@@ -579,11 +590,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## stent (1 claims)
 - `med:angioplasty-medlineplus` / `angioplasty-medlineplus-coverage`
 
-## supplement (2 claims)
+## supplement (4 claims)
+- `med:lactose-intolerance-medlineplus-nhs` / `li-m-calcium`
+- `med:lactose-intolerance-medlineplus-nhs` / `li-n-lactase`
 - `med:hemorrhoids-medlineplus` / `hmr-c6-home`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (220 claims)
+## surgery (225 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -768,6 +781,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:astigmatism-nhs` / `ast-c4-treat`
 - `med:ectropion-nhs` / `ectr-c5-surgery`
 - `med:ectropion-nhs` / `ectropion-nhs-coverage`
+- `med:laser-eye-surgery-medlineplus` / `lse-c1-def`
+- `med:laser-eye-surgery-medlineplus` / `lse-c2-types`
+- `med:laser-eye-surgery-medlineplus` / `lse-c4-risk`
+- `med:laser-eye-surgery-medlineplus` / `lse-c5-candidate`
+- `med:laser-eye-surgery-medlineplus` / `laser-eye-surgery-medlineplus-coverage`
 - `med:lazy-eye-nhs` / `lazy-c6-surgery`
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:after-surgery-medlineplus` / `as-c2-complications`
@@ -829,8 +847,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:st-johns-wort` / `sj-c3-documented-drug-interactions`
 
-## vaccination (32 claims)
+## vaccination (33 claims)
 - `med:congenital-anomalies` / `ca-c2-prevention`
+- `med:laryngitis-nhs` / `lar-n-cause`
 - `med:diarrhoea` / `dia-c6-prevention`
 - `med:childhood-immunisation-schedules` / `imm-c3-nhs-ontime`
 - `med:childhood-immunisation-schedules` / `imm-c4-nhs-dob`

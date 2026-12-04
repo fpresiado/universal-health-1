@@ -99,9 +99,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (13 claims)
+## ibuprofen (15 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
+- `med:laryngitis-nhs` / `lar-n-pharm`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
 - `med:eye-injuries-nhs` / `ei-n-home`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
@@ -109,6 +110,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:costochondritis-nhs` / `cost-c3-painkillers`
+- `med:leg-cramps-nhs` / `lc-n-para`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
@@ -239,10 +241,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (21 claims)
+## paracetamol (23 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:broken-nose-nhs` / `bn-c3-painkiller`
+- `med:laryngitis-nhs` / `lar-n-pharm`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
 - `med:eye-injuries-nhs` / `ei-n-home`
 - `med:paracetamol-overdose` / `para-c1-background`
@@ -254,6 +257,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:growing-pains-nhs` / `gp-n-para`
 - `med:kyphosis-nhs` / `kyp-n-meds`
+- `med:leg-cramps-nhs` / `lc-n-para`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`

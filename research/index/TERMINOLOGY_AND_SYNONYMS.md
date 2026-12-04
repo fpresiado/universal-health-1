@@ -15,6 +15,7 @@ Terms in parentheses in record titles (as the record writes them).
 - AUD — `med:alcohol-use-disorder-medlineplus`
 - AUD — `med:alcohol-use-disorder-treatment-medlineplus`
 - avian and other zoonotic — `med:influenza-zoonotic-who`
+- bad — `med:ldl-bad-cholesterol-medlineplus`
 - benign — `med:non-cancerous-brain-tumours-nhs`
 - benign prostate enlargement — `med:enlarged-prostate`
 - birth defects — `med:congenital-anomalies`
@@ -412,8 +413,13 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:knee-injuries-and-disorders-medlineplus`
 - MedlinePlus — `med:knee-replacement-medlineplus`
 - MedlinePlus — `med:laboratory-tests-medlineplus`
+- MedlinePlus — `med:laser-eye-surgery-medlineplus`
+- MedlinePlus — `med:latex-allergy-medlineplus`
+- MedlinePlus — `med:ldl-bad-cholesterol-medlineplus`
+- MedlinePlus — `med:leg-injuries-and-disorders-medlineplus`
 - MedlinePlus — `med:leishmaniasis-medlineplus`
 - MedlinePlus — `med:leukaemia-medlineplus`
+- MedlinePlus — `med:leukodystrophies-medlineplus`
 - MedlinePlus — `med:lewy-body-dementia-medlineplus`
 - MedlinePlus — `med:liver-cancer-medlineplus`
 - MedlinePlus — `med:living-with-cancer-medlineplus`
@@ -514,6 +520,9 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus, NHS — `med:heart-attack-medlineplus-nhs`
 - MedlinePlus, NHS — `med:hepatitis`
 - MedlinePlus, NHS — `med:klinefelter-syndrome-medlineplus-nhs`
+- MedlinePlus, NHS — `med:lactose-intolerance-medlineplus-nhs`
+- MedlinePlus, NHS — `med:learning-disabilities-medlineplus-nhs`
+- MedlinePlus, NHS — `med:legionnaires-disease-medlineplus-nhs`
 - MedlinePlus, NHS — `med:medication-safety-overview`
 - MedlinePlus, NHS — `med:pulmonary-embolism-medlineplus-nhs`
 - MedlinePlus, NHS, WHO — `med:botulism-medlineplus-nhs-who`
@@ -746,7 +755,11 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:kyphosis-nhs`
 - NHS — `med:labial-fusion-nhs`
 - NHS — `med:labyrinthitis-nhs`
+- NHS — `med:lambert-eaton-myasthenic-syndrome-nhs`
+- NHS — `med:laryngitis-nhs`
 - NHS — `med:lazy-eye-nhs`
+- NHS — `med:leg-cramps-nhs`
+- NHS — `med:leptospirosis-nhs`
 - NHS — `med:listeriosis-nhs`
 - NHS — `med:low-blood-pressure-nhs`
 - NHS — `med:low-blood-sugar-hypoglycaemia-nhs`

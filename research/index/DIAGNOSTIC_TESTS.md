@@ -42,14 +42,16 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (38 claims)
+## blood test (40 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
 - `med:high-cholesterol-nhs` / `hc-c6-symptoms`
+- `med:ldl-bad-cholesterol-medlineplus` / `ldl-c6-test`
 - `med:digeorge-syndrome-nhs` / `dg-c4-diagnosis`
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
 - `med:fungal-nail-infection-nhs` / `fn-n-tablets`
+- `med:laryngitis-nhs` / `lar-n-gp`
 - `med:animal-and-human-bites` / `ah-c4-blood`
 - `med:diabetes-children-teens` / `dct-c4-a1c`
 - `med:diabetes-type-2` / `t2d-c5-diagnosis`
@@ -82,7 +84,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:balanitis-nhs` / `bal-n-c4-tests`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (39 claims)
+## blood tests (41 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -101,6 +103,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dementia` / `dm-c5-diagnosis`
 - `med:bleeding-disorders` / `bd-c3-tests`
 - `med:blood-thinners-medlineplus` / `bt-c5-tests`
+- `med:latex-allergy-medlineplus` / `lat-c5-diag`
 - `med:meningitis-medlineplus` / `men-c6-tests`
 - `med:kidney-tests-medlineplus` / `kt-c5-gfr`
 - `med:medically-unexplained-symptoms-nhs` / `mus-n-gp`
@@ -109,6 +112,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:brain-abscess-nhs` / `ba-c5-diag`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:erythromelalgia-nhs` / `erm-c5-tests`
+- `med:lambert-eaton-myasthenic-syndrome-nhs` / `lems-n-tests`
 - `med:migraine` / `mig-c6-diagnosis`
 - `med:balance-problems-medlineplus` / `bal-c5-tests`
 - `med:bile-duct-cancer-medlineplus` / `bd-c4-tests`
@@ -261,6 +265,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:copd` / `copd-c6-diagnosis`
 - `med:copd` / `cp-g3-spirometry-chronic-bronchitis`
+
+## stool test (1 claims)
+- `med:lactose-intolerance-medlineplus-nhs` / `li-m-test`
 
 ## ultrasound (27 claims)
 - `med:dvt-nhs` / `dvt-n-scan`

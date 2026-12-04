@@ -184,8 +184,12 @@ Two records are listed as related when they cite at least one source in common.
 - `med:kidney-cysts-medlineplus` ↔ `med:autosomal-dominant-polycystic-kidney-disease-nhs` — related topic; cross-reference only (X-182)
 - `med:knee-replacement-medlineplus` ↔ `med:knee-injuries-and-disorders-medlineplus` — related topic; cross-reference only (X-183)
 - `med:laboratory-tests-medlineplus` ↔ `med:kidney-tests-medlineplus` — related topic; cross-reference only (X-185)
+- `med:lactose-intolerance-medlineplus-nhs` ↔ `med:food-intolerance-nhs` — related topic; cross-reference only (X-188)
 - `med:lazy-eye-nhs` ↔ `med:amblyopia-medlineplus` — duplicate topic; both kept (X-67)
+- `med:ldl-bad-cholesterol-medlineplus` ↔ `med:cholesterol-medlineplus` — related topic; cross-reference only (X-186)
+- `med:ldl-bad-cholesterol-medlineplus` ↔ `med:hdl-good-cholesterol-medlineplus` — related topic; cross-reference only (X-187)
 - `med:lead-poisoning-medlineplus` ↔ `med:lead-poisoning` — duplicate topic; both kept (X-23)
+- `med:learning-disabilities-medlineplus-nhs` ↔ `med:developmental-disabilities-medlineplus` — related topic; cross-reference only (X-189)
 - `med:leishmaniasis-who` ↔ `med:leishmaniasis-medlineplus` — duplicate topic; both kept (X-48)
 - `med:listeriosis-who` ↔ `med:listeriosis-nhs` — duplicate topic; both kept (X-49)
 - `med:low-back-pain` ↔ `med:osteoarthritis` — shared source ids: src-who-musculoskeletal

@@ -258,6 +258,10 @@ RELATED_PAIRS = [
     ("med:knee-replacement-medlineplus", "med:knee-injuries-and-disorders-medlineplus", "X-183"),
     ("med:joint-hypermobility-syndrome-nhs", "med:joint-disorders-medlineplus", "X-184"),
     ("med:laboratory-tests-medlineplus", "med:kidney-tests-medlineplus", "X-185"),
+    ("med:ldl-bad-cholesterol-medlineplus", "med:cholesterol-medlineplus", "X-186"),
+    ("med:ldl-bad-cholesterol-medlineplus", "med:hdl-good-cholesterol-medlineplus", "X-187"),
+    ("med:lactose-intolerance-medlineplus-nhs", "med:food-intolerance-nhs", "X-188"),
+    ("med:learning-disabilities-medlineplus-nhs", "med:developmental-disabilities-medlineplus", "X-189"),
 ]
 
 

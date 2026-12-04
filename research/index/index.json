@@ -4276,14 +4276,44 @@
    "title": "Labyrinthitis and vestibular neuritis (NHS)"
   },
   {
+   "file": "research/records/gastroenterology/med-lactose-intolerance-medlineplus-nhs.json",
+   "record": "med:lactose-intolerance-medlineplus-nhs",
+   "title": "Lactose intolerance (MedlinePlus, NHS)"
+  },
+  {
+   "file": "research/records/neurological/med-lambert-eaton-myasthenic-syndrome-nhs.json",
+   "record": "med:lambert-eaton-myasthenic-syndrome-nhs",
+   "title": "Lambert-Eaton myasthenic syndrome (NHS)"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-laryngitis-nhs.json",
+   "record": "med:laryngitis-nhs",
+   "title": "Laryngitis (NHS)"
+  },
+  {
+   "file": "research/records/ophthalmology/med-laser-eye-surgery-medlineplus.json",
+   "record": "med:laser-eye-surgery-medlineplus",
+   "title": "Laser eye surgery (MedlinePlus)"
+  },
+  {
    "file": "research/records/infectious-disease/med-lassa-fever-who.json",
    "record": "med:lassa-fever-who",
    "title": "Lassa fever (WHO fact sheet)"
   },
   {
+   "file": "research/records/immunology-allergy/med-latex-allergy-medlineplus.json",
+   "record": "med:latex-allergy-medlineplus",
+   "title": "Latex allergy (MedlinePlus)"
+  },
+  {
    "file": "research/records/ophthalmology/med-lazy-eye-nhs.json",
    "record": "med:lazy-eye-nhs",
    "title": "Lazy eye (NHS)"
+  },
+  {
+   "file": "research/records/cardiovascular/med-ldl-bad-cholesterol-medlineplus.json",
+   "record": "med:ldl-bad-cholesterol-medlineplus",
+   "title": "LDL (bad) cholesterol (MedlinePlus)"
   },
   {
    "file": "research/records/environmental-occupational/med-lead-poisoning.json",
@@ -4296,9 +4326,29 @@
    "title": "Lead poisoning: MedlinePlus and WHO health topic"
   },
   {
+   "file": "research/records/neurological/med-learning-disabilities-medlineplus-nhs.json",
+   "record": "med:learning-disabilities-medlineplus-nhs",
+   "title": "Learning disabilities (MedlinePlus, NHS)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-leg-cramps-nhs.json",
+   "record": "med:leg-cramps-nhs",
+   "title": "Leg cramps (NHS)"
+  },
+  {
+   "file": "research/records/emergency-injury/med-leg-injuries-and-disorders-medlineplus.json",
+   "record": "med:leg-injuries-and-disorders-medlineplus",
+   "title": "Leg Injuries and Disorders (MedlinePlus)"
+  },
+  {
    "file": "research/records/infectious-disease/med-legionellosis-who.json",
    "record": "med:legionellosis-who",
    "title": "Legionellosis (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-legionnaires-disease-medlineplus-nhs.json",
+   "record": "med:legionnaires-disease-medlineplus-nhs",
+   "title": "Legionnaires' disease (MedlinePlus, NHS)"
   },
   {
    "file": "research/records/infectious-disease/med-leishmaniasis-medlineplus.json",
@@ -4316,9 +4366,19 @@
    "title": "Leprosy (WHO fact sheet)"
   },
   {
+   "file": "research/records/infectious-disease/med-leptospirosis-nhs.json",
+   "record": "med:leptospirosis-nhs",
+   "title": "Leptospirosis (NHS)"
+  },
+  {
    "file": "research/records/oncology/med-leukaemia-medlineplus.json",
    "record": "med:leukaemia-medlineplus",
    "title": "Leukaemia (MedlinePlus)"
+  },
+  {
+   "file": "research/records/neurological/med-leukodystrophies-medlineplus.json",
+   "record": "med:leukodystrophies-medlineplus",
+   "title": "Leukodystrophies (MedlinePlus)"
   },
   {
    "file": "research/records/geriatric/med-lewy-body-dementia-medlineplus.json",
@@ -6926,15 +6986,39 @@
    "shared_sources": []
   },
   {
+   "a": "med:lactose-intolerance-medlineplus-nhs",
+   "b": "med:food-intolerance-nhs",
+   "reason": "related topic; cross-reference only (X-188)",
+   "shared_sources": []
+  },
+  {
    "a": "med:lazy-eye-nhs",
    "b": "med:amblyopia-medlineplus",
    "reason": "duplicate topic; both kept (X-67)",
    "shared_sources": []
   },
   {
+   "a": "med:ldl-bad-cholesterol-medlineplus",
+   "b": "med:cholesterol-medlineplus",
+   "reason": "related topic; cross-reference only (X-186)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:ldl-bad-cholesterol-medlineplus",
+   "b": "med:hdl-good-cholesterol-medlineplus",
+   "reason": "related topic; cross-reference only (X-187)",
+   "shared_sources": []
+  },
+  {
    "a": "med:lead-poisoning-medlineplus",
    "b": "med:lead-poisoning",
    "reason": "duplicate topic; both kept (X-23)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:learning-disabilities-medlineplus-nhs",
+   "b": "med:developmental-disabilities-medlineplus",
+   "reason": "related topic; cross-reference only (X-189)",
    "shared_sources": []
   },
   {
@@ -7176,6 +7260,10 @@
     "record": "med:labyrinthitis-nhs"
    },
    {
+    "claim": "lar-n-111",
+    "record": "med:laryngitis-nhs"
+   },
+   {
     "claim": "concussion-nhs-coverage",
     "record": "med:concussion-nhs"
    },
@@ -7242,6 +7330,10 @@
    {
     "claim": "flu-c7-when-to-get-help",
     "record": "med:influenza-seasonal"
+   },
+   {
+    "claim": "leg-n-urgent",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
    },
    {
     "claim": "tb-c9-emergency",
@@ -7426,6 +7518,10 @@
    {
     "claim": "broken-nose-nhs-coverage",
     "record": "med:broken-nose-nhs"
+   },
+   {
+    "claim": "lar-n-999",
+    "record": "med:laryngitis-nhs"
    },
    {
     "claim": "acb-c2-999",
@@ -7616,6 +7712,10 @@
    {
     "claim": "ps-c7-when-to-seek-help",
     "record": "med:psoriasis"
+   },
+   {
+    "claim": "lar-n-999",
+    "record": "med:laryngitis-nhs"
    },
    {
     "claim": "ah-c2-advice",
@@ -8114,6 +8214,14 @@
     "record": "med:influenza-seasonal"
    },
    {
+    "claim": "leg-n-urgent",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "legionnaires-disease-medlineplus-nhs-coverage",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
     "claim": "tss-c2-onset",
     "record": "med:toxic-shock-syndrome"
    },
@@ -8313,6 +8421,7 @@
    "med:hypertension-adult",
    "med:hypertension-who",
    "med:ischemic-stroke-medlineplus",
+   "med:ldl-bad-cholesterol-medlineplus",
    "med:low-blood-pressure-nhs",
    "med:pulmonary-embolism-medlineplus-nhs",
    "med:rheumatic-heart-disease-who",
@@ -8415,7 +8524,8 @@
    "med:hearing-aids-medlineplus",
    "med:hearing-disorders-and-deafness-medlineplus",
    "med:hyperacusis-nhs",
-   "med:labyrinthitis-nhs"
+   "med:labyrinthitis-nhs",
+   "med:laryngitis-nhs"
   ],
   "emergency-injury": [
    "med:acid-and-chemical-burns",
@@ -8452,6 +8562,7 @@
    "med:inhalation-injuries-medlineplus",
    "med:injuries-violence-who",
    "med:insect-bites-and-stings",
+   "med:leg-injuries-and-disorders-medlineplus",
    "med:mosquito-bites",
    "med:poison-ivy-oak-sumac",
    "med:road-traffic-injuries",
@@ -8584,7 +8695,8 @@
    "med:esophagus-disorders-medlineplus",
    "med:femoral-hernia-nhs",
    "med:jaundice-medlineplus",
-   "med:jaundice-nhs"
+   "med:jaundice-nhs",
+   "med:lactose-intolerance-medlineplus-nhs"
   ],
   "gastrointestinal": [
    "med:appendicitis",
@@ -8735,6 +8847,7 @@
    "med:angioedema",
    "med:drug-allergy",
    "med:food-allergy",
+   "med:latex-allergy-medlineplus",
    "med:steroids"
   ],
   "infectious-disease": [
@@ -8846,9 +8959,11 @@
    "med:japanese-encephalitis-who",
    "med:lassa-fever-who",
    "med:legionellosis-who",
+   "med:legionnaires-disease-medlineplus-nhs",
    "med:leishmaniasis-medlineplus",
    "med:leishmaniasis-who",
    "med:leprosy-who",
+   "med:leptospirosis-nhs",
    "med:listeriosis-nhs",
    "med:listeriosis-who",
    "med:lyme-disease",
@@ -9067,6 +9182,7 @@
    "med:knee-injuries-and-disorders-medlineplus",
    "med:knee-replacement-medlineplus",
    "med:kyphosis-nhs",
+   "med:leg-cramps-nhs",
    "med:low-back-pain",
    "med:meniscus-tear-nhs",
    "med:osteoarthritis-who",
@@ -9108,6 +9224,9 @@
    "med:huntingtons-disease-medlineplus-nhs",
    "med:hydrocephalus-medlineplus-nhs",
    "med:intracranial-hypertension-nhs",
+   "med:lambert-eaton-myasthenic-syndrome-nhs",
+   "med:learning-disabilities-medlineplus-nhs",
+   "med:leukodystrophies-medlineplus",
    "med:migraine",
    "med:multiple-sclerosis",
    "med:parkinsons-disease",
@@ -9241,6 +9360,7 @@
    "med:eye-infections-medlineplus",
    "med:eyelid-disorders-medlineplus",
    "med:herpes-simplex-eye-infections-nhs",
+   "med:laser-eye-surgery-medlineplus",
    "med:lazy-eye-nhs"
   ],
   "ophthalmology-ent": [
@@ -9781,6 +9901,10 @@
     "record": "med:temporomandibular-disorder-nhs"
    },
    {
+    "claim": "lar-n-pharm",
+    "record": "med:laryngitis-nhs"
+   },
+   {
     "claim": "cut-c3-painkillers",
     "record": "med:cuts-and-grazes-nhs"
    },
@@ -9807,6 +9931,10 @@
    {
     "claim": "cost-c3-painkillers",
     "record": "med:costochondritis-nhs"
+   },
+   {
+    "claim": "lc-n-para",
+    "record": "med:leg-cramps-nhs"
    },
    {
     "claim": "lbp-c6-treatment-overview",
@@ -10261,6 +10389,10 @@
     "record": "med:broken-nose-nhs"
    },
    {
+    "claim": "lar-n-pharm",
+    "record": "med:laryngitis-nhs"
+   },
+   {
     "claim": "cut-c3-painkillers",
     "record": "med:cuts-and-grazes-nhs"
    },
@@ -10303,6 +10435,10 @@
    {
     "claim": "kyp-n-meds",
     "record": "med:kyphosis-nhs"
+   },
+   {
+    "claim": "lc-n-para",
+    "record": "med:leg-cramps-nhs"
    },
    {
     "claim": "lbp-c6-treatment-overview",
@@ -11295,6 +11431,18 @@
     "record": "med:hyperacusis-nhs"
    },
    {
+    "claim": "lar-n-children",
+    "record": "med:laryngitis-nhs"
+   },
+   {
+    "claim": "lar-n-salt",
+    "record": "med:laryngitis-nhs"
+   },
+   {
+    "claim": "lar-n-999",
+    "record": "med:laryngitis-nhs"
+   },
+   {
     "claim": "ab2-c4-dog",
     "record": "med:animal-bites"
    },
@@ -12209,6 +12357,22 @@
    {
     "claim": "hyd-n-acq",
     "record": "med:hydrocephalus-medlineplus-nhs"
+   },
+   {
+    "claim": "ld-m-cause",
+    "record": "med:learning-disabilities-medlineplus-nhs"
+   },
+   {
+    "claim": "ld-m-school",
+    "record": "med:learning-disabilities-medlineplus-nhs"
+   },
+   {
+    "claim": "leu-m-types",
+    "record": "med:leukodystrophies-medlineplus"
+   },
+   {
+    "claim": "leu-m-inherit",
+    "record": "med:leukodystrophies-medlineplus"
    },
    {
     "claim": "mig-g-not-covered-phase3",
@@ -13919,6 +14083,10 @@
     "record": "med:how-to-prevent-heart-disease-medlineplus"
    },
    {
+    "claim": "ldl-c8-age",
+    "record": "med:ldl-bad-cholesterol-medlineplus"
+   },
+   {
     "claim": "cvd-c5-warning-symptoms",
     "record": "med:cardiovascular-diseases-overview"
    },
@@ -14425,6 +14593,10 @@
     "record": "med:hypertension-adult"
    },
    {
+    "claim": "ldl-c8-age",
+    "record": "med:ldl-bad-cholesterol-medlineplus"
+   },
+   {
     "claim": "lbp-c4-causes",
     "record": "med:low-blood-pressure-nhs"
    },
@@ -14475,6 +14647,10 @@
    {
     "claim": "hi2-risk",
     "record": "med:heat-illness-medlineplus"
+   },
+   {
+    "claim": "lid-m-disease",
+    "record": "med:leg-injuries-and-disorders-medlineplus"
    },
    {
     "claim": "p3-not-covered-a6",
@@ -14821,6 +14997,10 @@
     "record": "med:knee-replacement-medlineplus"
    },
    {
+    "claim": "lc-n-cause",
+    "record": "med:leg-cramps-nhs"
+   },
+   {
     "claim": "lbp-p3-geriatric",
     "record": "med:low-back-pain"
    },
@@ -14863,6 +15043,10 @@
    {
     "claim": "p3-not-covered-a6",
     "record": "med:epilepsy"
+   },
+   {
+    "claim": "lems-n-cancer",
+    "record": "med:lambert-eaton-myasthenic-syndrome-nhs"
    },
    {
     "claim": "pd-c3-onset-and-sex",
@@ -15485,6 +15669,10 @@
    {
     "claim": "tob-c3-pregnancy",
     "record": "med:tobacco-use"
+   },
+   {
+    "claim": "lc-n-cause",
+    "record": "med:leg-cramps-nhs"
    },
    {
     "claim": "low-g-not-covered-phase3",
@@ -16167,6 +16355,10 @@
    {
     "claim": "hph-c6-sex",
     "record": "med:how-to-prevent-heart-disease-medlineplus"
+   },
+   {
+    "claim": "ldl-c8-age",
+    "record": "med:ldl-bad-cholesterol-medlineplus"
    },
    {
     "claim": "rhd-c7-pregnancy",
@@ -17716,6 +17908,15 @@
    "title": "Ischemic stroke (MedlinePlus)"
   },
   {
+   "claims": 13,
+   "file": "research/records/cardiovascular/med-ldl-bad-cholesterol-medlineplus.json",
+   "folder": "cardiovascular",
+   "id": "med:ldl-bad-cholesterol-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "LDL (bad) cholesterol (MedlinePlus)"
+  },
+  {
    "claims": 6,
    "file": "research/records/cardiovascular/med-low-blood-pressure-nhs.json",
    "folder": "cardiovascular",
@@ -18553,6 +18754,15 @@
    "title": "Labyrinthitis and vestibular neuritis (NHS)"
   },
   {
+   "claims": 11,
+   "file": "research/records/ear-nose-throat/med-laryngitis-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:laryngitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Laryngitis (NHS)"
+  },
+  {
    "claims": 6,
    "file": "research/records/emergency-injury/med-acid-and-chemical-burns.json",
    "folder": "emergency-injury",
@@ -18857,6 +19067,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Insect bites and stings"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/emergency-injury/med-leg-injuries-and-disorders-medlineplus.json",
+   "folder": "emergency-injury",
+   "id": "med:leg-injuries-and-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Leg Injuries and Disorders (MedlinePlus)"
   },
   {
    "claims": 6,
@@ -19928,6 +20147,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Jaundice (NHS)"
+  },
+  {
+   "claims": 16,
+   "file": "research/records/gastroenterology/med-lactose-intolerance-medlineplus-nhs.json",
+   "folder": "gastroenterology",
+   "id": "med:lactose-intolerance-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Lactose intolerance (MedlinePlus, NHS)"
   },
   {
    "claims": 7,
@@ -21055,6 +21283,15 @@
    "title": "Food allergy: definition, symptoms, severity and difference from food intolerance (NHS, MedlinePlus)"
   },
   {
+   "claims": 8,
+   "file": "research/records/immunology-allergy/med-latex-allergy-medlineplus.json",
+   "folder": "immunology-allergy",
+   "id": "med:latex-allergy-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Latex allergy (MedlinePlus)"
+  },
+  {
    "claims": 6,
    "file": "research/records/immunology-allergy/med-steroids.json",
    "folder": "immunology-allergy",
@@ -22081,6 +22318,15 @@
    "title": "Legionellosis (WHO fact sheet)"
   },
   {
+   "claims": 14,
+   "file": "research/records/infectious-disease/med-legionnaires-disease-medlineplus-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:legionnaires-disease-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Legionnaires' disease (MedlinePlus, NHS)"
+  },
+  {
    "claims": 7,
    "file": "research/records/infectious-disease/med-leishmaniasis-medlineplus.json",
    "folder": "infectious-disease",
@@ -22106,6 +22352,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Leprosy (WHO fact sheet)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/infectious-disease/med-leptospirosis-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:leptospirosis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Leptospirosis (NHS)"
   },
   {
    "claims": 7,
@@ -23926,6 +24181,15 @@
    "title": "Kyphosis (NHS)"
   },
   {
+   "claims": 9,
+   "file": "research/records/musculoskeletal/med-leg-cramps-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:leg-cramps-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Leg cramps (NHS)"
+  },
+  {
    "claims": 16,
    "file": "research/records/musculoskeletal/med-low-back-pain.json",
    "folder": "musculoskeletal",
@@ -24275,6 +24539,33 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Intracranial hypertension (NHS)"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/neurological/med-lambert-eaton-myasthenic-syndrome-nhs.json",
+   "folder": "neurological",
+   "id": "med:lambert-eaton-myasthenic-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Lambert-Eaton myasthenic syndrome (NHS)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/neurological/med-learning-disabilities-medlineplus-nhs.json",
+   "folder": "neurological",
+   "id": "med:learning-disabilities-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Learning disabilities (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/neurological/med-leukodystrophies-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:leukodystrophies-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Leukodystrophies (MedlinePlus)"
   },
   {
    "claims": 15,
@@ -25472,6 +25763,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Herpes simplex eye infections (NHS)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/ophthalmology/med-laser-eye-surgery-medlineplus.json",
+   "folder": "ophthalmology",
+   "id": "med:laser-eye-surgery-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Laser eye surgery (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -28190,6 +28490,10 @@
     "record": "med:chest-pain"
    },
    {
+    "claim": "ldl-c5-chd",
+    "record": "med:ldl-bad-cholesterol-medlineplus"
+   },
+   {
     "claim": "hbn-c6-chest",
     "record": "med:heartburn-medlineplus"
    },
@@ -28212,6 +28516,10 @@
    {
     "claim": "flu-c7-when-to-get-help",
     "record": "med:influenza-seasonal"
+   },
+   {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
    },
    {
     "claim": "tb-c4-symptoms",
@@ -28270,6 +28578,10 @@
    {
     "claim": "b12-c3-effects",
     "record": "med:vitamin-b12-folate-deficiency-anaemia"
+   },
+   {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
    },
    {
     "claim": "nip-c2-symptoms",
@@ -28370,6 +28682,14 @@
     "record": "med:constipation-nhs"
    },
    {
+    "claim": "li-n-start",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
+   {
+    "claim": "li-n-gp",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
+   {
     "claim": "gs-c8-digest",
     "record": "med:gluten-sensitivity-medlineplus"
    },
@@ -28410,6 +28730,14 @@
    {
     "claim": "cf-c4-lung-symptom",
     "record": "med:cystic-fibrosis"
+   },
+   {
+    "claim": "lar-n-sym",
+    "record": "med:laryngitis-nhs"
+   },
+   {
+    "claim": "lar-n-pharm",
+    "record": "med:laryngitis-nhs"
    },
    {
     "claim": "gerd-c2-symptoms",
@@ -28462,6 +28790,14 @@
    {
     "claim": "flu-c9-transmission-and-prevention",
     "record": "med:influenza-seasonal"
+   },
+   {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "leg-n-urgent",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
    },
    {
     "claim": "ms-c3-symptoms-timing",
@@ -28614,6 +28950,14 @@
     "record": "med:bowel-movement-medlineplus"
    },
    {
+    "claim": "li-m-sym",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
+   {
+    "claim": "li-n-start",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
+   {
     "claim": "coel-c2-nhs-symptoms",
     "record": "med:coeliac-disease"
    },
@@ -28756,6 +29100,14 @@
    {
     "claim": "hep-n-sym",
     "record": "med:hepatitis"
+   },
+   {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "lep-n-symptoms",
+    "record": "med:leptospirosis-nhs"
    },
    {
     "claim": "ms-c4-complications",
@@ -29070,6 +29422,10 @@
     "record": "med:histoplasmosis-medlineplus"
    },
    {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
     "claim": "pcc-c3-symptoms",
     "record": "med:post-covid-19-condition-who"
    },
@@ -29080,6 +29436,10 @@
    {
     "claim": "ra-c3-symptoms",
     "record": "med:rheumatoid-arthritis"
+   },
+   {
+    "claim": "lems-n-common",
+    "record": "med:lambert-eaton-myasthenic-syndrome-nhs"
    },
    {
     "claim": "bo-c2-symptoms",
@@ -29368,6 +29728,10 @@
     "record": "med:lassa-fever-who"
    },
    {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
     "claim": "leish-c2-visceral",
     "record": "med:leishmaniasis-medlineplus"
    },
@@ -29604,6 +29968,14 @@
    {
     "claim": "flu-c3-symptoms",
     "record": "med:influenza-seasonal"
+   },
+   {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "lep-n-symptoms",
+    "record": "med:leptospirosis-nhs"
    },
    {
     "claim": "men-c5-symptoms",
@@ -30098,6 +30470,14 @@
     "record": "med:g6pd-deficiency-medlineplus"
    },
    {
+    "claim": "lep-n-symptoms",
+    "record": "med:leptospirosis-nhs"
+   },
+   {
+    "claim": "lep-n-symptoms",
+    "record": "med:leptospirosis-nhs"
+   },
+   {
     "claim": "bd-c3-symptoms",
     "record": "med:bile-duct-cancer-medlineplus"
    },
@@ -30332,6 +30712,10 @@
     "record": "med:giardia-infections-medlineplus"
    },
    {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
     "claim": "men-c5-symptoms",
     "record": "med:meningitis-medlineplus"
    },
@@ -30426,6 +30810,10 @@
     "record": "med:foot-health-medlineplus"
    },
    {
+    "claim": "lc-n-gp",
+    "record": "med:leg-cramps-nhs"
+   },
+   {
     "claim": "lbp-c4-symptoms-leg-pain",
     "record": "med:low-back-pain"
    },
@@ -30498,6 +30886,10 @@
    {
     "claim": "dvt-n-tummy",
     "record": "med:dvt-nhs"
+   },
+   {
+    "claim": "ldl-c5-chd",
+    "record": "med:ldl-bad-cholesterol-medlineplus"
    },
    {
     "claim": "cvd-c5-warning-symptoms",
@@ -30596,6 +30988,10 @@
     "record": "med:insect-bites-and-stings"
    },
    {
+    "claim": "lid-m-disease",
+    "record": "med:leg-injuries-and-disorders-medlineplus"
+   },
+   {
     "claim": "scs-c2-symptoms",
     "record": "med:sea-creature-stings"
    },
@@ -30674,6 +31070,10 @@
    {
     "claim": "eso-c3-pain",
     "record": "med:esophagus-disorders-medlineplus"
+   },
+   {
+    "claim": "li-n-start",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
    },
    {
     "claim": "app-c2-pain",
@@ -30846,6 +31246,14 @@
    {
     "claim": "flu-c7-when-to-get-help",
     "record": "med:influenza-seasonal"
+   },
+   {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "lep-n-symptoms",
+    "record": "med:leptospirosis-nhs"
    },
    {
     "claim": "oro-c1-def",
@@ -31138,6 +31546,14 @@
    {
     "claim": "kyp-n-meds",
     "record": "med:kyphosis-nhs"
+   },
+   {
+    "claim": "lc-n-what",
+    "record": "med:leg-cramps-nhs"
+   },
+   {
+    "claim": "lc-n-self",
+    "record": "med:leg-cramps-nhs"
    },
    {
     "claim": "lbp-c1-burden",
@@ -31796,6 +32212,10 @@
     "record": "med:angioedema"
    },
    {
+    "claim": "lat-c3-reaction",
+    "record": "med:latex-allergy-medlineplus"
+   },
+   {
     "claim": "hsp-n-rash",
     "record": "med:henoch-schonlein-purpura-nhs"
    },
@@ -31996,6 +32416,10 @@
     "record": "med:hantavirus-infections-medlineplus"
    },
    {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
     "claim": "ab-c2-symptoms",
     "record": "med:acute-bronchitis-medlineplus"
    },
@@ -32032,6 +32456,14 @@
    {
     "claim": "cvd-c6-rheumatic",
     "record": "med:cardiovascular-diseases-overview"
+   },
+   {
+    "claim": "lar-n-sym",
+    "record": "med:laryngitis-nhs"
+   },
+   {
+    "claim": "lar-n-pharm",
+    "record": "med:laryngitis-nhs"
    },
    {
     "claim": "cc-m-c5-symptoms",
@@ -32134,6 +32566,10 @@
    {
     "claim": "cir-m-c2-complications",
     "record": "med:cirrhosis-medlineplus-nhs"
+   },
+   {
+    "claim": "li-m-sym",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
    },
    {
     "claim": "fi-n-allergy",
@@ -32258,6 +32694,10 @@
    {
     "claim": "kid-m-oa",
     "record": "med:knee-injuries-and-disorders-medlineplus"
+   },
+   {
+    "claim": "lc-n-gp",
+    "record": "med:leg-cramps-nhs"
    },
    {
     "claim": "lbp-c8-when-to-seek-help",
@@ -32544,6 +32984,10 @@
    {
     "claim": "gastr-c9-symptoms",
     "record": "med:gastroenteritis-medlineplus"
+   },
+   {
+    "claim": "leg-m-symp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
    },
    {
     "claim": "men-c5-symptoms",
@@ -32955,6 +33399,14 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:ldl-bad-cholesterol-medlineplus",
+   "term": "bad"
+  },
+  {
+   "record": "med:ldl-bad-cholesterol-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:low-blood-pressure-nhs",
    "term": "NHS"
   },
@@ -33331,6 +33783,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:laryngitis-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:animal-and-human-bites",
    "term": "NHS"
   },
@@ -33433,6 +33889,10 @@
   {
    "record": "med:injuries-violence-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:leg-injuries-and-disorders-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:road-traffic-injuries",
@@ -33881,6 +34341,10 @@
   {
    "record": "med:jaundice-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:lactose-intolerance-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
   },
   {
    "record": "med:coeliac-disease",
@@ -34333,6 +34797,10 @@
   {
    "record": "med:food-allergy",
    "term": "NHS, MedlinePlus"
+  },
+  {
+   "record": "med:latex-allergy-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:steroids",
@@ -34803,6 +35271,10 @@
    "term": "WHO fact sheet"
   },
   {
+   "record": "med:legionnaires-disease-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
    "record": "med:leishmaniasis-medlineplus",
    "term": "MedlinePlus"
   },
@@ -34813,6 +35285,10 @@
   {
    "record": "med:leprosy-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:leptospirosis-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:listeriosis-nhs",
@@ -35603,6 +36079,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:leg-cramps-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:meniscus-tear-nhs",
    "term": "knee cartilage damage"
   },
@@ -35761,6 +36241,18 @@
   {
    "record": "med:intracranial-hypertension-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:lambert-eaton-myasthenic-syndrome-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:learning-disabilities-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:leukodystrophies-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:multiple-sclerosis",
@@ -36217,6 +36709,10 @@
   {
    "record": "med:herpes-simplex-eye-infections-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:laser-eye-surgery-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:lazy-eye-nhs",
@@ -37106,6 +37602,10 @@
     "record": "med:high-cholesterol-nhs"
    },
    {
+    "claim": "ldl-c6-test",
+    "record": "med:ldl-bad-cholesterol-medlineplus"
+   },
+   {
     "claim": "dg-c4-diagnosis",
     "record": "med:digeorge-syndrome-nhs"
    },
@@ -37116,6 +37616,10 @@
    {
     "claim": "fn-n-tablets",
     "record": "med:fungal-nail-infection-nhs"
+   },
+   {
+    "claim": "lar-n-gp",
+    "record": "med:laryngitis-nhs"
    },
    {
     "claim": "ah-c4-blood",
@@ -37316,6 +37820,10 @@
     "record": "med:blood-thinners-medlineplus"
    },
    {
+    "claim": "lat-c5-diag",
+    "record": "med:latex-allergy-medlineplus"
+   },
+   {
     "claim": "men-c6-tests",
     "record": "med:meningitis-medlineplus"
    },
@@ -37346,6 +37854,10 @@
    {
     "claim": "erm-c5-tests",
     "record": "med:erythromelalgia-nhs"
+   },
+   {
+    "claim": "lems-n-tests",
+    "record": "med:lambert-eaton-myasthenic-syndrome-nhs"
    },
    {
     "claim": "mig-c6-diagnosis",
@@ -37830,6 +38342,12 @@
     "record": "med:copd"
    }
   ],
+  "stool test": [
+   {
+    "claim": "li-m-test",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
+   }
+  ],
   "ultrasound": [
    {
     "claim": "dvt-n-scan",
@@ -38146,6 +38664,14 @@
     "record": "med:impetigo-medlineplus-nhs"
    },
    {
+    "claim": "leg-n-hosp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "lep-n-gp",
+    "record": "med:leptospirosis-nhs"
+   },
+   {
     "claim": "pg-c6-treatment",
     "record": "med:plague-who"
    },
@@ -38436,8 +38962,20 @@
     "record": "med:influenza-seasonal"
    },
    {
+    "claim": "leg-m-treat",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "leg-n-hosp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
     "claim": "leish-c6-treatment",
     "record": "med:leishmaniasis-medlineplus"
+   },
+   {
+    "claim": "lep-n-finish",
+    "record": "med:leptospirosis-nhs"
    },
    {
     "claim": "pl-c3-uncommon",
@@ -39084,6 +39622,18 @@
     "record": "med:constipation-nhs"
    },
    {
+    "claim": "li-m-calcium",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
+   {
+    "claim": "li-n-tests",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
+   {
+    "claim": "li-n-treat",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
+   {
     "claim": "ibs-c5-diet-and-lifestyle",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -39432,6 +39982,10 @@
    {
     "claim": "kyphosis-nhs-coverage",
     "record": "med:kyphosis-nhs"
+   },
+   {
+    "claim": "lc-n-cause",
+    "record": "med:leg-cramps-nhs"
    },
    {
     "claim": "lbp-c6-treatment-overview",
@@ -39852,6 +40406,10 @@
     "record": "med:hypertension-adult"
    },
    {
+    "claim": "ldl-c11-lower",
+    "record": "med:ldl-bad-cholesterol-medlineplus"
+   },
+   {
     "claim": "t2d-c6-lifestyle",
     "record": "med:diabetes-type-2"
    },
@@ -40020,6 +40578,10 @@
    {
     "claim": "hib-n-support",
     "record": "med:haemophilus-influenzae-type-b-hib-nhs"
+   },
+   {
+    "claim": "leg-n-hosp",
+    "record": "med:legionnaires-disease-medlineplus-nhs"
    },
    {
     "claim": "ex-c5-heart",
@@ -40207,6 +40769,14 @@
    }
   ],
   "supplement": [
+   {
+    "claim": "li-m-calcium",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
+   {
+    "claim": "li-n-lactase",
+    "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
    {
     "claim": "hmr-c6-home",
     "record": "med:hemorrhoids-medlineplus"
@@ -40954,6 +41524,26 @@
     "record": "med:ectropion-nhs"
    },
    {
+    "claim": "lse-c1-def",
+    "record": "med:laser-eye-surgery-medlineplus"
+   },
+   {
+    "claim": "lse-c2-types",
+    "record": "med:laser-eye-surgery-medlineplus"
+   },
+   {
+    "claim": "lse-c4-risk",
+    "record": "med:laser-eye-surgery-medlineplus"
+   },
+   {
+    "claim": "lse-c5-candidate",
+    "record": "med:laser-eye-surgery-medlineplus"
+   },
+   {
+    "claim": "laser-eye-surgery-medlineplus-coverage",
+    "record": "med:laser-eye-surgery-medlineplus"
+   },
+   {
     "claim": "lazy-c6-surgery",
     "record": "med:lazy-eye-nhs"
    },
@@ -41192,6 +41782,10 @@
    {
     "claim": "ca-c2-prevention",
     "record": "med:congenital-anomalies"
+   },
+   {
+    "claim": "lar-n-cause",
+    "record": "med:laryngitis-nhs"
    },
    {
     "claim": "dia-c6-prevention",

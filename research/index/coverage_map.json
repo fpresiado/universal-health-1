@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "02faeec",
+ "generated_from_commit": "efc846f",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -5084,8 +5084,10 @@
    "slug": "lactose-intolerance",
    "name": "Lactose intolerance",
    "url": "https://www.nhs.uk/conditions/lactose-intolerance/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lactose-intolerance-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5096,8 +5098,10 @@
    "slug": "lambert-eaton-myasthenic-syndrome",
    "name": "Lambert-Eaton myasthenic syndrome",
    "url": "https://www.nhs.uk/conditions/lambert-eaton-myasthenic-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lambert-eaton-myasthenic-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5122,8 +5126,10 @@
    "slug": "laryngitis",
    "name": "Laryngitis",
    "url": "https://www.nhs.uk/conditions/laryngitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:laryngitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5148,8 +5154,10 @@
    "slug": "learning-disabilities",
    "name": "Learning disabilities",
    "url": "https://www.nhs.uk/conditions/learning-disabilities/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:learning-disabilities-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5160,8 +5168,10 @@
    "slug": "leg-cramps",
    "name": "Leg cramps",
    "url": "https://www.nhs.uk/conditions/leg-cramps/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:leg-cramps-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5172,8 +5182,10 @@
    "slug": "legionnaires-disease",
    "name": "Legionnaires' disease",
    "url": "https://www.nhs.uk/conditions/legionnaires-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:legionnaires-disease-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5184,8 +5196,10 @@
    "slug": "leptospirosis",
    "name": "Leptospirosis (Weil's disease)",
    "url": "https://www.nhs.uk/conditions/leptospirosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:leptospirosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13031,7 +13045,8 @@
     "med:finger-injuries-and-disorders-medlineplus",
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+    "med:knee-injuries-and-disorders-medlineplus",
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -17629,7 +17644,8 @@
     "med:finger-injuries-and-disorders-medlineplus",
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+    "med:knee-injuries-and-disorders-medlineplus",
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18202,7 +18218,8 @@
     "med:finger-injuries-and-disorders-medlineplus",
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+    "med:knee-injuries-and-disorders-medlineplus",
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18503,7 +18520,8 @@
     "med:finger-injuries-and-disorders-medlineplus",
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+    "med:knee-injuries-and-disorders-medlineplus",
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -19907,8 +19925,10 @@
    "slug": "lactoseintolerance",
    "name": "Lactose Intolerance",
    "url": "https://medlineplus.gov/lactoseintolerance.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lactose-intolerance-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19919,8 +19939,10 @@
    "slug": "lasereyesurgery",
    "name": "Laser Eye Surgery",
    "url": "https://medlineplus.gov/lasereyesurgery.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:laser-eye-surgery-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19931,8 +19953,10 @@
    "slug": "latexallergy",
    "name": "Latex Allergy",
    "url": "https://medlineplus.gov/latexallergy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:latex-allergy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19943,8 +19967,10 @@
    "slug": "ldlthebadcholesterol",
    "name": "LDL: The \"Bad\" Cholesterol",
    "url": "https://medlineplus.gov/ldlthebadcholesterol.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ldl-bad-cholesterol-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19971,8 +19997,10 @@
    "slug": "learningdisabilities",
    "name": "Learning Disabilities",
    "url": "https://medlineplus.gov/learningdisabilities.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:learning-disabilities-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19983,19 +20011,12 @@
    "slug": "leginjuriesanddisorders",
    "name": "Leg Injuries and Disorders",
    "url": "https://medlineplus.gov/leginjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus",
-    "med:chest-injuries-and-disorders-medlineplus",
-    "med:elbow-injuries-and-disorders-medlineplus",
-    "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus",
-    "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -20004,8 +20025,10 @@
    "slug": "legionnairesdisease",
    "name": "Legionnaires' Disease",
    "url": "https://medlineplus.gov/legionnairesdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:legionnaires-disease-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20044,8 +20067,10 @@
    "slug": "leukodystrophies",
    "name": "Leukodystrophies",
    "url": "https://medlineplus.gov/leukodystrophies.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:leukodystrophies-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21139,7 +21164,8 @@
     "med:finger-injuries-and-disorders-medlineplus",
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+    "med:knee-injuries-and-disorders-medlineplus",
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -21272,7 +21298,8 @@
     "med:finger-injuries-and-disorders-medlineplus",
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+    "med:knee-injuries-and-disorders-medlineplus",
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -23541,7 +23568,8 @@
     "med:finger-injuries-and-disorders-medlineplus",
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+    "med:knee-injuries-and-disorders-medlineplus",
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -23909,7 +23937,8 @@
     "med:finger-injuries-and-disorders-medlineplus",
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+    "med:knee-injuries-and-disorders-medlineplus",
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -24712,7 +24741,8 @@
     "med:finger-injuries-and-disorders-medlineplus",
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+    "med:knee-injuries-and-disorders-medlineplus",
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -25763,7 +25793,8 @@
     "med:finger-injuries-and-disorders-medlineplus",
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus"
+    "med:knee-injuries-and-disorders-medlineplus",
+    "med:leg-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"

@@ -108,7 +108,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-abscess-nhs` / `bra-c1-who`
 - `med:breast-diseases-medlineplus` / `bdis-c1-changes`
 
-## children (471 claims)
+## children (478 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -214,6 +214,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:glue-ear-nhs` / `ge-n-refer`
 - `med:glue-ear-nhs` / `ge-n-monitor`
 - `med:hyperacusis-nhs` / `hyp-n-children`
+- `med:laryngitis-nhs` / `lar-n-children`
+- `med:laryngitis-nhs` / `lar-n-salt`
+- `med:laryngitis-nhs` / `lar-n-999`
 - `med:animal-bites` / `ab2-c4-dog`
 - `med:burns` / `bur-c2-children`
 - `med:child-safety` / `cs-c1-seat`
@@ -443,6 +446,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:epilepsy` / `epi-g-not-covered-phase3`
 - `med:huntingtons-disease-medlineplus-nhs` / `hd-n-chance`
 - `med:hydrocephalus-medlineplus-nhs` / `hyd-n-acq`
+- `med:learning-disabilities-medlineplus-nhs` / `ld-m-cause`
+- `med:learning-disabilities-medlineplus-nhs` / `ld-m-school`
+- `med:leukodystrophies-medlineplus` / `leu-m-types`
+- `med:leukodystrophies-medlineplus` / `leu-m-inherit`
 - `med:migraine` / `mig-g-not-covered-phase3`
 - `med:parkinsons-disease` / `par-g-not-covered-phase3`
 - `med:acute-flaccid-myelitis-medlineplus` / `afm-c6-age`
@@ -865,7 +872,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-abscess-nhs` / `bra-c6-breastfeed`
 - `med:labial-fusion-nhs` / `lf-n-gp`
 
-## men (122 claims)
+## men (123 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:endocarditis-medlineplus-nhs` / `end-n-who`
@@ -873,6 +880,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c5-diabetes`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c6-sex`
+- `med:ldl-bad-cholesterol-medlineplus` / `ldl-c8-age`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:dandruff-cradle-cap-scalp-medlineplus` / `scalp-c3-onset`
 - `med:hair-loss-medlineplus` / `hl-c2-men`
@@ -989,7 +997,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-who` / `if-c1-def`
 - `med:infertility-who` / `if-c3-factors`
 
-## older adults (169 claims)
+## older adults (173 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1001,6 +1009,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:heart-failure` / `hf-c3-risk-factors`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:hypertension-adult` / `p3-not-covered-a6`
+- `med:ldl-bad-cholesterol-medlineplus` / `ldl-c8-age`
 - `med:low-blood-pressure-nhs` / `lbp-c4-causes`
 - `med:pulmonary-embolism-medlineplus-nhs` / `pe-c5-age`
 - `med:cardiovascular-diseases-overview` / `p3-not-covered-a6`
@@ -1014,6 +1023,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hearing-aids-medlineplus` / `ha-c2-damage`
 - `med:hearing-disorders-and-deafness-medlineplus` / `hdd-c2-causes`
 - `med:heat-illness-medlineplus` / `hi2-risk`
+- `med:leg-injuries-and-disorders-medlineplus` / `lid-m-disease`
 - `med:diabetes-type-1` / `p3-not-covered-a6`
 - `med:air-pollution-medlineplus` / `ap-c4-risk`
 - `med:heat-and-health-who` / `hh-c2-mortality`
@@ -1100,6 +1110,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fragility-fractures-who` / `ff-c3-due`
 - `med:joint-hypermobility-syndrome-nhs` / `jhs-n-children`
 - `med:knee-replacement-medlineplus` / `kr-c3-goal`
+- `med:leg-cramps-nhs` / `lc-n-cause`
 - `med:low-back-pain` / `lbp-p3-geriatric`
 - `med:osteoarthritis-who` / `oa-c3-who`
 - `med:osteoarthritis-who` / `oa-c4-ageing`
@@ -1111,6 +1122,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rheumatoid-arthritis` / `ra-c2-burden`
 - `med:dizziness-and-vertigo-medlineplus` / `dzv-c6-age`
 - `med:epilepsy` / `p3-not-covered-a6`
+- `med:lambert-eaton-myasthenic-syndrome-nhs` / `lems-n-cancer`
 - `med:parkinsons-disease` / `pd-c3-onset-and-sex`
 - `med:balance-problems-medlineplus` / `bal-c3-causes`
 - `med:body-weight-medlineplus` / `bw-c5-bmi-limit`
@@ -1160,7 +1172,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-medlineplus` / `inf-c2-age35`
 - `med:menopause-who` / `mw-c2-age`
 
-## pregnancy (272 claims)
+## pregnancy (273 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1268,6 +1280,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mental-disorders-overview` / `men-g-not-covered-phase3`
 - `med:obsessive-compulsive-disorder-medlineplus` / `obsessive-compulsive-disorder-medlineplus-coverage`
 - `med:tobacco-use` / `tob-c3-pregnancy`
+- `med:leg-cramps-nhs` / `lc-n-cause`
 - `med:low-back-pain` / `low-g-not-covered-phase3`
 - `med:osteoarthritis` / `ost-g-not-covered-phase3`
 - `med:rheumatoid-arthritis` / `ra-c4-causes-risk`
@@ -1434,12 +1447,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause-who` / `mw-c7-pregnancy`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (211 claims)
+## women (212 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c5-diabetes`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c6-sex`
+- `med:ldl-bad-cholesterol-medlineplus` / `ldl-c8-age`
 - `med:rheumatic-heart-disease-who` / `rhd-c7-pregnancy`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
