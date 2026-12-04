@@ -51,7 +51,8 @@
       "id": "str-c5-coverage",
       "text": "Specific rehabilitation interventions for motor, communication and cognitive problems are not covered by the recommendation sentences read. The predecessor guideline CG162 page states it has been replaced by NG236.",
       "source_ids": [
-        "src-nice-ng236"
+        "src-nice-ng236",
+        "src-nice-cg162"
       ],
       "population": "Not applicable (coverage statement)",
       "jurisdiction": "UK (issuing body: NICE)",
@@ -68,6 +69,15 @@
       "accessed": "2026-12-04",
       "published": "2023-10-18",
       "locator": "NICE NG236 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nice-cg162",
+      "title": "NICE guidance overview page for CG162 (predecessor of NG236)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg162",
+      "accessed": "2026-12-04",
+      "locator": "Guidance overview page. Replacement sentence read on the page (curl, HTTP 200, 2026-12-04): 'has been updated and replaced by NICE guideline NG236'. Recommendations of the predecessor not read.",
       "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]

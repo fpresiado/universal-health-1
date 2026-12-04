@@ -62,7 +62,8 @@
       "id": "ob-c6-coverage",
       "text": "Adult weight management, medicines and surgery are not covered by the recommendation sentences read for this record. The predecessor guideline CG189 page states it has been replaced by NG246.",
       "source_ids": [
-        "src-nice-ng246-gen"
+        "src-nice-ng246-gen",
+        "src-nice-cg189"
       ],
       "population": "Not applicable (coverage statement)",
       "jurisdiction": "UK (issuing body: NICE)",
@@ -89,6 +90,15 @@
       "accessed": "2026-12-04",
       "published": "2025-01-14",
       "locator": "NICE NG246 chapter 'General principles of care': only the recommendation sentences quoted in this record were read.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nice-cg189",
+      "title": "NICE guidance overview page for CG189 (predecessor of NG246)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg189",
+      "accessed": "2026-12-04",
+      "locator": "Guidance overview page. Replacement sentence read on the page (curl, HTTP 200, 2026-12-04): 'has been updated and replaced by NICE guideline NG246'. Recommendations of the predecessor not read.",
       "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]

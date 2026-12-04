@@ -73,7 +73,8 @@
       "id": "sep-c7-coverage",
       "text": "Antibiotic choice and doses, and the pathways for under 16s and for pregnant people, are not covered by the sentences read for this record. The predecessor guideline NG51 page states it has been replaced by NG253, NG254 and NG255.",
       "source_ids": [
-        "src-nice-ng253-ant"
+        "src-nice-ng253-ant",
+        "src-nice-ng51"
       ],
       "population": "Not applicable (coverage statement)",
       "jurisdiction": "UK (issuing body: NICE)",
@@ -100,6 +101,15 @@
       "accessed": "2026-12-04",
       "published": "2025-11-19",
       "locator": "NICE NG253 chapter 'Antibiotic therapy, intravenous fluid and oxygen': only the recommendation sentences quoted in this record were read.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nice-ng51",
+      "title": "NICE guidance overview page for NG51 (predecessor of NG253, NG254 and NG255)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng51",
+      "accessed": "2026-12-04",
+      "locator": "Guidance overview page. Replacement sentence read on the page (curl, HTTP 200, 2026-12-04): 'has been updated and replaced by NICE guideline NG253, NG254 and NG255'. Recommendations of the predecessor not read.",
       "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
