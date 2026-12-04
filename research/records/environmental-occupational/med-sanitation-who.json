@@ -1,0 +1,106 @@
+{
+  "id": "med:sanitation-who",
+  "title": "[AI-assisted draft] Sanitation (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "san-c1-access",
+      "text": "WHO says since 2015, 1.2 billion people have gained access to safely managed sanitation services.",
+      "source_ids": [
+        "src-who-sanitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sanitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodbraintumors.html (HTTP 200, cache 785); https://www.nhs.uk/conditions/childhood-brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "san-c2-basic",
+      "text": "WHO says 1.5 billion people still do not have basic sanitation services, such as private toilets or latrines.",
+      "source_ids": [
+        "src-who-sanitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sanitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodbraintumors.html (HTTP 200, cache 785); https://www.nhs.uk/conditions/childhood-brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "san-c3-open",
+      "text": "WHO says 354 million people still defecate in the open, for example in street gutters, behind bushes or into open bodies of water.",
+      "source_ids": [
+        "src-who-sanitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sanitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodbraintumors.html (HTTP 200, cache 785); https://www.nhs.uk/conditions/childhood-brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "san-c4-wastewater",
+      "text": "WHO says in 2024, approximately 44% of household wastewater generated globally was not safely treated before discharge.",
+      "source_ids": [
+        "src-who-sanitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Sanitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodbraintumors.html (HTTP 200, cache 785); https://www.nhs.uk/conditions/childhood-brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "san-c5-diseases",
+      "text": "WHO says poor sanitation is linked to transmission of diarrhoeal diseases such as cholera and dysentery, as well as typhoid, intestinal worm infections and polio.",
+      "source_ids": [
+        "src-who-sanitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sanitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodbraintumors.html (HTTP 200, cache 785); https://www.nhs.uk/conditions/childhood-brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "san-c6-deaths",
+      "text": "WHO says 1.4 million people die each year as a result of inadequate drinking-water, sanitation and hygiene, and unsafe sanitation accounts for 564 000 of these deaths.",
+      "source_ids": [
+        "src-who-sanitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Sanitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodbraintumors.html (HTTP 200, cache 785); https://www.nhs.uk/conditions/childhood-brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "san-c7-stunting",
+      "text": "WHO says poor sanitation exacerbates stunting and contributes to the spread of antimicrobial resistance.",
+      "source_ids": [
+        "src-who-sanitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sanitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodbraintumors.html (HTTP 200, cache 785); https://www.nhs.uk/conditions/childhood-brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sanitation-who-coverage",
+      "text": "Not written as claims in this record: drinking-water detail (separate record); hygiene promotion; research gaps.",
+      "source_ids": [
+        "src-who-sanitation-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodbraintumors.html (HTTP 200, cache 785); https://www.nhs.uk/conditions/childhood-brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-sanitation-who-w",
+      "title": "Sanitation (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sanitation",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1265).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Sanitation (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

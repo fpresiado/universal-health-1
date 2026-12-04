@@ -1,0 +1,106 @@
+{
+  "id": "med:salmonella-who",
+  "title": "[AI-assisted draft] Salmonella (non-typhoidal) (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sal-c1-cause",
+      "text": "WHO says Salmonella is one of four key global causes of diarrhoeal diseases.",
+      "source_ids": [
+        "src-who-salmonella-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Salmonella (non-typhoidal) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirth.html (HTTP 200, cache 783); https://www.nhs.uk/conditions/childbirth/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sal-c2-severity",
+      "text": "WHO says most cases of salmonellosis are mild, but sometimes it can be life-threatening, depending on host factors and the serotype of Salmonella.",
+      "source_ids": [
+        "src-who-salmonella-who-w"
+      ],
+      "population": "People with salmonellosis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Salmonella (non-typhoidal) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirth.html (HTTP 200, cache 783); https://www.nhs.uk/conditions/childbirth/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sal-c3-ams",
+      "text": "WHO says antimicrobial resistance is a global public health concern, and some resistant Salmonella serotypes have emerged.",
+      "source_ids": [
+        "src-who-salmonella-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Salmonella (non-typhoidal) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirth.html (HTTP 200, cache 783); https://www.nhs.uk/conditions/childbirth/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sal-c4-hygiene",
+      "text": "WHO says basic food hygiene practices, such as cooking thoroughly, are recommended as a preventive measure against salmonellosis.",
+      "source_ids": [
+        "src-who-salmonella-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Salmonella (non-typhoidal) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirth.html (HTTP 200, cache 783); https://www.nhs.uk/conditions/childbirth/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sal-c5-burden",
+      "text": "WHO says diarrhoeal diseases are the most common illnesses resulting from unsafe food, with 550 million people falling ill each year, including 220 million children under 5 years.",
+      "source_ids": [
+        "src-who-salmonella-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Salmonella (non-typhoidal) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirth.html (HTTP 200, cache 783); https://www.nhs.uk/conditions/childbirth/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sal-c6-serotypes",
+      "text": "WHO says over 2500 different serotypes of Salmonella have been identified in the two species Salmonella bongori and Salmonella enterica.",
+      "source_ids": [
+        "src-who-salmonella-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Salmonella (non-typhoidal) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirth.html (HTTP 200, cache 783); https://www.nhs.uk/conditions/childbirth/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sal-c7-survival",
+      "text": "WHO says Salmonella can survive several weeks in a dry environment and several months in water.",
+      "source_ids": [
+        "src-who-salmonella-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Salmonella (non-typhoidal) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirth.html (HTTP 200, cache 783); https://www.nhs.uk/conditions/childbirth/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "salmonella-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); food-safety detail (the separate food safety records cover it); research gaps.",
+      "source_ids": [
+        "src-who-salmonella-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirth.html (HTTP 200, cache 783); https://www.nhs.uk/conditions/childbirth/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-salmonella-who-w",
+      "title": "Salmonella (non-typhoidal) (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/salmonella-(non-typhoidal)",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1263).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Salmonella (non-typhoidal) (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

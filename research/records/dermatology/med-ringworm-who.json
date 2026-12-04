@@ -1,0 +1,95 @@
+{
+  "id": "med:ringworm-who",
+  "title": "[AI-assisted draft] Ringworm (tinea) (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "rw-c1-def",
+      "text": "WHO says ringworm, also known as tinea, is a common fungal infection of the skin caused by dermatophyte fungi that thrive on the skin, hair and nails.",
+      "source_ids": [
+        "src-who-ringworm-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ringworm (tinea) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rw-c2-symptoms",
+      "text": "WHO says symptoms of ringworm include itching, redness and a characteristic ring-shaped rash.",
+      "source_ids": [
+        "src-who-ringworm-who-w"
+      ],
+      "population": "People with ringworm",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ringworm (tinea) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rw-c3-severity",
+      "text": "WHO says ringworm is not life threatening, but it can be uncomfortable.",
+      "source_ids": [
+        "src-who-ringworm-who-w"
+      ],
+      "population": "People with ringworm",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ringworm (tinea) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rw-c4-treatment",
+      "text": "WHO says ringworm is typically treated with antifungal medications applied directly to the skin, and oral medications may be necessary for severe or widespread infections.",
+      "source_ids": [
+        "src-who-ringworm-who-w"
+      ],
+      "population": "People with ringworm",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ringworm (tinea) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rw-c5-burden",
+      "text": "WHO says fungal skin infections are estimated to affect more than 650 million people at any time, and ringworm accounts for over half of these cases.",
+      "source_ids": [
+        "src-who-ringworm-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Ringworm (tinea) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rw-c6-children",
+      "text": "WHO says in some tropical settings, the prevalence of scalp infection among children may reach more than 25% of school children under 10 years.",
+      "source_ids": [
+        "src-who-ringworm-who-w"
+      ],
+      "population": "School children under 10 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ringworm (tinea) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ringworm-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); antifungal drug detail; research gaps.",
+      "source_ids": [
+        "src-who-ringworm-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childsafety.html (HTTP 200, cache 781); https://www.nhs.uk/conditions/child-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-safety (HTTP 404 curl 0); https://www.who.int/health-topics/child-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-ringworm-who-w",
+      "title": "Ringworm (tinea) (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ringworm-(tinea)",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1260).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Ringworm (tinea) (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

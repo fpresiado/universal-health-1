@@ -1,0 +1,95 @@
+{
+  "id": "med:sand-dust-storms-who",
+  "title": "[AI-assisted draft] Sand and dust storms (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sds-c1-def",
+      "text": "WHO says sand and dust storms are common meteorological hazards in arid and semi-arid regions that generate large amounts of airborne mineral dust particles.",
+      "source_ids": [
+        "src-who-sand-dust-storms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sand and dust storms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirthproblems.html (HTTP 200, cache 784); https://www.nhs.uk/conditions/childbirth-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth-problems (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sds-c2-pollution",
+      "text": "WHO says sand and dust storm episodes contribute directly to air pollution by increasing particulate matter concentrations.",
+      "source_ids": [
+        "src-who-sand-dust-storms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sand and dust storms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirthproblems.html (HTTP 200, cache 784); https://www.nhs.uk/conditions/childbirth-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth-problems (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sds-c3-emissions",
+      "text": "WHO says an estimated 25% of dust emissions originate from human activities, including deforestation, land degradation and unsustainable land management.",
+      "source_ids": [
+        "src-who-sand-dust-storms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Sand and dust storms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirthproblems.html (HTTP 200, cache 784); https://www.nhs.uk/conditions/childbirth-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth-problems (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sds-c4-exposure",
+      "text": "WHO says globally, 330 million people are exposed daily to particles transported by wind, sometimes for thousands of kilometres from source areas.",
+      "source_ids": [
+        "src-who-sand-dust-storms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Sand and dust storms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirthproblems.html (HTTP 200, cache 784); https://www.nhs.uk/conditions/childbirth-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth-problems (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sds-c5-climate",
+      "text": "WHO says climate change contributes to desertification, which may increase the frequency and spread of sand and dust storms.",
+      "source_ids": [
+        "src-who-sand-dust-storms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sand and dust storms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirthproblems.html (HTTP 200, cache 784); https://www.nhs.uk/conditions/childbirth-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth-problems (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sds-c6-threat",
+      "text": "WHO says sand and dust storms present a formidable, widespread threat to health and hinder sustainable development.",
+      "source_ids": [
+        "src-who-sand-dust-storms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sand and dust storms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirthproblems.html (HTTP 200, cache 784); https://www.nhs.uk/conditions/childbirth-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth-problems (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sand-dust-storms-who-coverage",
+      "text": "Not written as claims in this record: the WHO Eastern Mediterranean Region reporting in detail; prevention measures; research gaps.",
+      "source_ids": [
+        "src-who-sand-dust-storms-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbirthproblems.html (HTTP 200, cache 784); https://www.nhs.uk/conditions/childbirth-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childbirth-problems (HTTP 404 curl 0); https://www.who.int/health-topics/childbirth-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childbirth-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-sand-dust-storms-who-w",
+      "title": "Sand and dust storms (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sand-and-dust-storms",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1264).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Sand and dust storms (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

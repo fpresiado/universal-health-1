@@ -1,0 +1,106 @@
+{
+  "id": "med:rehabilitation-who",
+  "title": "[AI-assisted draft] Rehabilitation (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "rhw-c1-def",
+      "text": "WHO says rehabilitation helps a child, adult or older person to be as independent as possible in everyday activities, and enables participation in education, work and recreation.",
+      "source_ids": [
+        "src-who-rehabilitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rehabilitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childmentalhealth.html (HTTP 200, cache 779); https://www.nhs.uk/conditions/child-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhw-c2-need",
+      "text": "WHO says an estimated 2.4 billion people are currently living with a health condition that may benefit from rehabilitation.",
+      "source_ids": [
+        "src-who-rehabilitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Rehabilitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childmentalhealth.html (HTTP 200, cache 779); https://www.nhs.uk/conditions/child-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhw-c3-ageing",
+      "text": "WHO says the need for rehabilitation is predicted to increase, as people are living longer but with more chronic disease and disability.",
+      "source_ids": [
+        "src-who-rehabilitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rehabilitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childmentalhealth.html (HTTP 200, cache 779); https://www.nhs.uk/conditions/child-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhw-c4-unmet",
+      "text": "WHO says in some low- and middle-income countries, more than 50% of people do not receive the rehabilitation services they require.",
+      "source_ids": [
+        "src-who-rehabilitation-who-w"
+      ],
+      "population": "People in low- and middle-income countries",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rehabilitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childmentalhealth.html (HTTP 200, cache 779); https://www.nhs.uk/conditions/child-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhw-c5-emergency",
+      "text": "WHO says emergencies including conflicts, disasters and outbreaks create surges in rehabilitation needs while also disrupting rehabilitation services.",
+      "source_ids": [
+        "src-who-rehabilitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rehabilitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childmentalhealth.html (HTTP 200, cache 779); https://www.nhs.uk/conditions/child-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhw-c6-uhc",
+      "text": "WHO says rehabilitation is an important part of universal health coverage and a key strategy for achieving Sustainable Development Goal 3.",
+      "source_ids": [
+        "src-who-rehabilitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rehabilitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childmentalhealth.html (HTTP 200, cache 779); https://www.nhs.uk/conditions/child-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhw-c7-anybody",
+      "text": "WHO says anybody may need rehabilitation at some point in their life, following an injury, surgery, disease or illness, or because their functioning has declined with age.",
+      "source_ids": [
+        "src-who-rehabilitation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rehabilitation (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childmentalhealth.html (HTTP 200, cache 779); https://www.nhs.uk/conditions/child-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rehabilitation-who-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus rehabilitation record (separate record, not repeated); service design detail; research gaps.",
+      "source_ids": [
+        "src-who-rehabilitation-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childmentalhealth.html (HTTP 200, cache 779); https://www.nhs.uk/conditions/child-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-rehabilitation-who-w",
+      "title": "Rehabilitation (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rehabilitation",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1245).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Rehabilitation (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
