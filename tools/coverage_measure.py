@@ -31,8 +31,10 @@ import re
 import subprocess
 import sys
 import time
+import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REV = "HEAD"  # set from --rev in main()
 MAP_PATH = os.path.join(ROOT, "research", "index", "coverage_map.json")
 MEASURED = os.path.join(ROOT, "research", "COVERAGE_MEASURED.md")
 QUEUE = os.path.join(ROOT, "research", "batches", "B_GAP_QUEUE.md")
@@ -176,7 +178,8 @@ def extract(index_key, text):
     spec = INDEXES[index_key]
     items = {}
     for m in spec["item_re"].finditer(text):
-        slug = m.group(1)
+        # decode HTML entities and percent-escapes, then re-encode, so that the slug is the URL the page links to
+        slug = urllib.parse.quote(urllib.parse.unquote(html.unescape(m.group(1))), safe="-()_.~")
         name = clean(m.group(2))
         if not name:
             name = ""
@@ -190,12 +193,12 @@ def extract(index_key, text):
 
 def committed_records():
     """Return list of (path, record dict) read from HEAD (not the working tree)."""
-    out = sh(["git", "ls-tree", "-r", "--name-only", "HEAD", "research/records"]).stdout.split()
+    out = sh(["git", "ls-tree", "-r", "--name-only", REV, "research/records"]).stdout.split()
     recs = []
     for p in out:
         if not p.endswith(".json"):
             continue
-        raw = sh(["git", "show", f"HEAD:{p}"]).stdout
+        raw = sh(["git", "show", f"{REV}:{p}"]).stdout
         try:
             recs.append((p, json.loads(raw)))
         except json.JSONDecodeError as e:
@@ -226,10 +229,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache", help="directory with saved index pages (same file names); skips network if present")
     ap.add_argument("--no-queue", action="store_true", help="do not rewrite B_GAP_QUEUE.md or work_queue.md")
+    ap.add_argument("--rev", default="HEAD", help="commit whose committed records are measured (default HEAD)")
     args = ap.parse_args()
+    global REV
+    REV = args.rev
 
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
-    head = sh(["git", "rev-parse", "--short", "HEAD"]).stdout.strip()
+    head = sh(["git", "rev-parse", "--short", REV]).stdout.strip()
     scratch = os.environ.get("COVERAGE_SCRATCH") or os.path.join(os.path.expanduser("~"), ".cache", "coverage_measure")
     os.makedirs(scratch, exist_ok=True)
 
@@ -495,6 +501,28 @@ def write_measured(today, head, nrec, fetch_log, summary, who_note, rows, queue_
     L.append(f"{len(queue_items)} uncovered item rows (merged by name) are in `research/batches/B_GAP_QUEUE.md`. "
              "The first 150 are given to agent B as B-GAP lines in `.futureai/work_queue.md`.")
     L.append("")
+    nhs_check = os.path.join(ROOT, "research", "index", "nhs_only_check.json")
+    if os.path.exists(nhs_check):
+        rows = json.load(open(nhs_check, encoding="utf-8"))
+        L.append("## 8. NHS-only items: body check and equivalents (checked 2026-12-04)")
+        L.append("")
+        L.append("Agent B reported 31 NHS-only items whose NHS page returns no body (batches 58 to 60, and batch 61, which has no committed log). "
+                 "Each NHS page was fetched by curl (HTTP 200 for all 31) and its JSON-LD body was read. "
+                 "The body is inside a script block, so a reading with scripts stripped shows only the introduction and navigation. "
+                 f"With scripts kept, {sum(1 for r in rows if r['sections_in_json_ld'] > 0)} of {len(rows)} pages carry section text. "
+                 "Only the dementia hub page (item 248) has no section body. The phrase 'NHS page returns no body, MedlinePlus/WHO equivalent used' "
+                 "therefore applies to item 248 only. For the other 30, the MedlinePlus equivalent is accepted because it covers the condition; "
+                 "the NHS page is not empty, so an NHS record is possible if B writes one.")
+        L.append("")
+        L.append("| Item | NHS URL | HTTP | Section texts (JSON-LD) | Status | Equivalent (manual alias) | Source of the equivalent |")
+        L.append("|---|---|---|---|---|---|---|")
+        for r in rows:
+            L.append(f"| {r['item']} | {r['nhs_url']} | {r['http']} | {r['sections_in_json_ld']} | {r['status']} | "
+                     f"{r['equivalent'] or 'none'} | {r['equivalent_source_batch']} |")
+        L.append("")
+        L.append("Item 219 (penile cancer) has no equivalent in the committed records; it stays open for B. "
+                 "Batch 61 has no committed log at this HEAD, so its equivalents are A-proposed from existing records and are marked as pending B.")
+        L.append("")
     os.makedirs(os.path.dirname(MEASURED), exist_ok=True)
     open(MEASURED, "w", encoding="utf-8").write("\n".join(L) + "\n")
 

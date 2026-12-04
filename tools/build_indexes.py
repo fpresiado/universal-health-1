@@ -90,6 +90,55 @@ DUPLICATE_PAIRS = [
     ("med:dementia-with-lewy-bodies", "med:lewy-body-dementia-medlineplus", "X-25"),
     ("med:lung-cancer-medlineplus", "med:lung-cancer", "X-26"),
     ("med:breast-cancer-who-factsheet", "med:breast-cancer", "X-27"),
+    ("med:stroke-rehabilitation", "med:stroke-rehabilitation-medlineplus", "X-28"),
+    ("med:pulmonary-embolism", "med:pulmonary-embolism-medlineplus-nhs", "X-29"),
+    ("med:child-mortality-under-5", "med:children-under-five-mortality-who", "X-30"),
+    ("med:anaphylaxis", "med:anaphylaxis-medlineplus-nhs", "X-31"),
+    ("med:hypertension-adult", "med:hypertension-who", "X-32"),
+    ("med:autism-spectrum-disorders-who", "med:autism-spectrum-disorder-medlineplus", "X-37"),
+    ("med:chikungunya-who", "med:chikungunya-medlineplus", "X-38"),
+    ("med:chlamydia-who", "med:chlamydia-nhs", "X-39"),
+    ("med:climate-change-who", "med:climate-change-medlineplus", "X-40"),
+    ("med:drinking-water-who", "med:drinking-water-medlineplus", "X-41"),
+    ("med:endometriosis", "med:endometriosis-medlineplus", "X-42"),
+    ("med:endometriosis", "med:endometriosis-nhs-who", "X-42"),
+    ("med:endometriosis-medlineplus", "med:endometriosis-nhs-who", "X-42"),
+    ("med:food-safety-who", "med:food-safety-medlineplus", "X-43"),
+    ("med:hantavirus-who", "med:hantavirus-nhs", "X-44"),
+    ("med:hepatitis-a-nhs-who", "med:hepatitis-a-medlineplus", "X-45"),
+    ("med:infertility", "med:infertility-medlineplus", "X-46"),
+    ("med:infertility", "med:infertility-who", "X-46"),
+    ("med:infertility-medlineplus", "med:infertility-who", "X-46"),
+    ("med:japanese-encephalitis-who", "med:japanese-encephalitis-nhs", "X-47"),
+    ("med:leishmaniasis-who", "med:leishmaniasis-medlineplus", "X-48"),
+    ("med:listeriosis-who", "med:listeriosis-nhs", "X-49"),
+    ("med:meningitis-medlineplus", "med:meningitis", "X-50"),
+    ("med:menopause", "med:menopause-medlineplus", "X-51"),
+    ("med:menopause", "med:menopause-who", "X-51"),
+    ("med:menopause-medlineplus", "med:menopause-who", "X-51"),
+    ("med:mercury-who", "med:mercury-medlineplus", "X-52"),
+    ("med:mpox-nhs-who", "med:mpox-medlineplus", "X-53"),
+    ("med:patient-safety-who", "med:patient-safety-medlineplus", "X-54"),
+    ("med:plague-who", "med:plague-medlineplus", "X-55"),
+    ("med:radon-who", "med:radon-medlineplus", "X-56"),
+    ("med:rehabilitation-who", "med:rehabilitation-medlineplus", "X-57"),
+    ("med:rsv-who", "med:rsv-nhs", "X-58"),
+    ("med:spinal-cord-injury-who", "med:spinal-cord-injury", "X-61"),
+    ("med:abdominal-pain-medlineplus", "med:abdominal-pain-adults", "X-62"),
+    ("med:addison-disease-medlineplus", "med:addisons-disease-nhs", "X-63"),
+    ("med:acoustic-neuroma-medlineplus", "med:acoustic-neuroma-nhs", "X-65"),
+    ("med:sickle-cell-disease-medlineplus-nhs-who", "med:sickle-cell-disease", "X-59"),
+]
+
+# Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
+RELATED_PAIRS = [
+    ("med:ambient-air-pollution-who", "med:household-air-pollution", "X-33"),
+    ("med:chronic-kidney-disease", "med:kidney-disease-who", "X-34"),
+    ("med:covid-19", "med:post-covid-19-condition-who", "X-35"),
+    ("med:refugee-migrant-health-who", "med:refugee-migrant-mental-health-who", "X-36"),
+    ("med:ischemic-stroke-medlineplus", "med:stroke-medlineplus", "X-60"),
+    ("med:adrenal-gland-disorders-medlineplus", "med:addison-disease-medlineplus", "X-64"),
+    ("med:acupuncture-medlineplus", "med:acupuncture-chronic-pain", "X-66"),
 ]
 
 
@@ -176,6 +225,9 @@ def build():
     for a, b, ref in DUPLICATE_PAIRS:
         assert a in known and b in known, f"duplicate pair not found: {a} {b}"
         idx["cross_references"].append({"a": a, "b": b, "shared_sources": [], "reason": f"duplicate topic; both kept ({ref})"})
+    for a, b, ref in RELATED_PAIRS:
+        assert a in known and b in known, f"related pair not found: {a} {b}"
+        idx["cross_references"].append({"a": a, "b": b, "shared_sources": [], "reason": f"related topic; cross-reference only ({ref})"})
     idx["cross_references"].sort(key=lambda x: (x["a"], x["b"]))
     return idx
 

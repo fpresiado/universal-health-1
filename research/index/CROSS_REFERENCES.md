@@ -4,17 +4,31 @@
 
 Two records are listed as related when they cite at least one source in common.
 
+- `med:abdominal-pain-medlineplus` ↔ `med:abdominal-pain-adults` — duplicate topic; both kept (X-62)
+- `med:acoustic-neuroma-medlineplus` ↔ `med:acoustic-neuroma-nhs` — duplicate topic; both kept (X-65)
+- `med:acupuncture-medlineplus` ↔ `med:acupuncture-chronic-pain` — related topic; cross-reference only (X-66)
+- `med:addison-disease-medlineplus` ↔ `med:addisons-disease-nhs` — duplicate topic; both kept (X-63)
+- `med:adrenal-gland-disorders-medlineplus` ↔ `med:addison-disease-medlineplus` — related topic; cross-reference only (X-64)
 - `med:alzheimers-disease` ↔ `med:dementia` — shared source ids: src-nice-ng97
 - `med:alzheimers-disease` ↔ `med:vascular-dementia` — shared source ids: src-nice-ng97
+- `med:ambient-air-pollution-who` ↔ `med:household-air-pollution` — related topic; cross-reference only (X-33)
+- `med:anaphylaxis` ↔ `med:anaphylaxis-medlineplus-nhs` — duplicate topic; both kept (X-31)
+- `med:autism-spectrum-disorders-who` ↔ `med:autism-spectrum-disorder-medlineplus` — duplicate topic; both kept (X-37)
 - `med:bowel-cancer` ↔ `med:bowel-cancer-screening` — shared source ids: src-medlineplus-colorectal-cancer, src-nhs-bowel-cancer-screening
 - `med:bowel-cancer` ↔ `med:cancer-overview` — shared source ids: src-nice-ng12
 - `med:bowel-cancer` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
 - `med:breast-cancer-who-factsheet` ↔ `med:breast-cancer` — duplicate topic; both kept (X-27)
 - `med:cancer-overview` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
 - `med:cervical-cancer-screening-medlineplus` ↔ `med:cervical-screening` — duplicate topic; both kept (X-21)
+- `med:chikungunya-who` ↔ `med:chikungunya-medlineplus` — duplicate topic; both kept (X-38)
+- `med:child-mortality-under-5` ↔ `med:children-under-five-mortality-who` — duplicate topic; both kept (X-30)
 - `med:childhood-immunisation-schedules` ↔ `med:vaccine-preventable-diseases-overview` — shared source ids: src-nhs-vaccinations
+- `med:chlamydia-who` ↔ `med:chlamydia-nhs` — duplicate topic; both kept (X-39)
+- `med:chronic-kidney-disease` ↔ `med:kidney-disease-who` — related topic; cross-reference only (X-34)
 - `med:chronic-lymphocytic-leukaemia-medlineplus` ↔ `med:chronic-lymphocytic-leukaemia` — duplicate topic; both kept (X-20)
+- `med:climate-change-who` ↔ `med:climate-change-medlineplus` — duplicate topic; both kept (X-40)
 - `med:complementary-and-alternative-medicine` ↔ `med:complementary-and-integrative-medicine` — duplicate topic; both kept (X-16)
+- `med:covid-19` ↔ `med:post-covid-19-condition-who` — related topic; cross-reference only (X-35)
 - `med:curcumin-turmeric` ↔ `med:ginger` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:ginkgo-biloba` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:herbal-medicines-safety` — shared source ids: src-nhs-herbal-medicines
@@ -26,9 +40,14 @@ Two records are listed as related when they cite at least one source in common.
 - `med:diabetes-overview` ↔ `med:diabetes-type-1` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
 - `med:diabetes-overview` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-nice-ng28, src-who-diabetes
 - `med:diabetes-type-1` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
+- `med:drinking-water-who` ↔ `med:drinking-water-medlineplus` — duplicate topic; both kept (X-41)
 - `med:drug-use-and-addiction` ↔ `med:drug-use-and-addiction-overview` — duplicate topic; both kept (X-12)
 - `med:eating-disorders-medlineplus` ↔ `med:eating-disorders` — duplicate topic; both kept (X-24)
+- `med:endometriosis` ↔ `med:endometriosis-medlineplus` — duplicate topic; both kept (X-42)
+- `med:endometriosis` ↔ `med:endometriosis-nhs-who` — duplicate topic; both kept (X-42)
+- `med:endometriosis-medlineplus` ↔ `med:endometriosis-nhs-who` — duplicate topic; both kept (X-42)
 - `med:enlarged-prostate` ↔ `med:lower-urinary-tract-symptoms-men` — shared source ids: src-nice-cg97
+- `med:food-safety-who` ↔ `med:food-safety-medlineplus` — duplicate topic; both kept (X-43)
 - `med:generalised-anxiety-disorder` ↔ `med:mental-disorders-overview` — shared source ids: src-who-mental-disorders
 - `med:ginger` ↔ `med:ginkgo-biloba` — shared source ids: src-nhs-herbal-medicines
 - `med:ginger` ↔ `med:herbal-medicines-safety` — shared source ids: src-nhs-herbal-medicines
@@ -37,22 +56,48 @@ Two records are listed as related when they cite at least one source in common.
 - `med:ginkgo-biloba` ↔ `med:herbal-medicines-safety` — shared source ids: src-nhs-herbal-medicines
 - `med:ginkgo-biloba` ↔ `med:kava` — shared source ids: src-nhs-herbal-medicines
 - `med:ginkgo-biloba` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:hantavirus-who` ↔ `med:hantavirus-nhs` — duplicate topic; both kept (X-44)
 - `med:headache-disorders` ↔ `med:migraine` — shared source ids: src-nice-cg150, src-who-headache
 - `med:headache-disorders` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
+- `med:hepatitis-a-nhs-who` ↔ `med:hepatitis-a-medlineplus` — duplicate topic; both kept (X-45)
 - `med:herbal-medicine` ↔ `med:herbal-medicines-safety` — duplicate topic; both kept (X-13)
 - `med:herbal-medicines-safety` ↔ `med:kava` — shared source ids: src-nhs-herbal-medicines
 - `med:herbal-medicines-safety` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:hypertension-adult` ↔ `med:hypertension-who` — duplicate topic; both kept (X-32)
 - `med:hyperthyroidism` ↔ `med:hypothyroidism` — shared source ids: src-nice-ng145
+- `med:infertility` ↔ `med:infertility-medlineplus` — duplicate topic; both kept (X-46)
+- `med:infertility` ↔ `med:infertility-who` — duplicate topic; both kept (X-46)
+- `med:infertility-medlineplus` ↔ `med:infertility-who` — duplicate topic; both kept (X-46)
+- `med:ischemic-stroke-medlineplus` ↔ `med:stroke-medlineplus` — related topic; cross-reference only (X-60)
+- `med:japanese-encephalitis-who` ↔ `med:japanese-encephalitis-nhs` — duplicate topic; both kept (X-47)
 - `med:kava` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
 - `med:lead-poisoning-medlineplus` ↔ `med:lead-poisoning` — duplicate topic; both kept (X-23)
+- `med:leishmaniasis-who` ↔ `med:leishmaniasis-medlineplus` — duplicate topic; both kept (X-48)
+- `med:listeriosis-who` ↔ `med:listeriosis-nhs` — duplicate topic; both kept (X-49)
 - `med:low-back-pain` ↔ `med:osteoarthritis` — shared source ids: src-who-musculoskeletal
 - `med:lung-cancer-medlineplus` ↔ `med:lung-cancer` — duplicate topic; both kept (X-26)
 - `med:medication-safety-overview` ↔ `med:drug-safety` — duplicate topic; both kept (X-15)
 - `med:medication-safety-overview` ↔ `med:medicines-safety-and-use` — duplicate topic; both kept (X-15)
+- `med:meningitis-medlineplus` ↔ `med:meningitis` — duplicate topic; both kept (X-50)
+- `med:menopause` ↔ `med:menopause-medlineplus` — duplicate topic; both kept (X-51)
+- `med:menopause` ↔ `med:menopause-who` — duplicate topic; both kept (X-51)
+- `med:menopause-medlineplus` ↔ `med:menopause-who` — duplicate topic; both kept (X-51)
 - `med:mental-disorders-medlineplus` ↔ `med:mental-disorders-overview` — duplicate topic; both kept (X-22)
+- `med:mercury-who` ↔ `med:mercury-medlineplus` — duplicate topic; both kept (X-52)
 - `med:migraine` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
+- `med:mpox-nhs-who` ↔ `med:mpox-medlineplus` — duplicate topic; both kept (X-53)
 - `med:neglected-tropical-diseases` ↔ `med:rabies` — shared source ids: src-who-rabies
 - `med:obsessive-compulsive-disorder-medlineplus` ↔ `med:obsessive-compulsive-disorder` — duplicate topic; both kept (X-19)
+- `med:patient-safety-who` ↔ `med:patient-safety-medlineplus` — duplicate topic; both kept (X-54)
+- `med:plague-who` ↔ `med:plague-medlineplus` — duplicate topic; both kept (X-55)
 - `med:post-traumatic-stress-disorder-medlineplus` ↔ `med:ptsd` — duplicate topic; both kept (X-17)
 - `med:prostate-cancer-screening-medlineplus` ↔ `med:prostate-cancer-screening` — duplicate topic; both kept (X-18)
+- `med:pulmonary-embolism` ↔ `med:pulmonary-embolism-medlineplus-nhs` — duplicate topic; both kept (X-29)
+- `med:radon-who` ↔ `med:radon-medlineplus` — duplicate topic; both kept (X-56)
+- `med:refugee-migrant-health-who` ↔ `med:refugee-migrant-mental-health-who` — related topic; cross-reference only (X-36)
+- `med:rehabilitation-who` ↔ `med:rehabilitation-medlineplus` — duplicate topic; both kept (X-57)
+- `med:rsv-who` ↔ `med:rsv-nhs` — duplicate topic; both kept (X-58)
+- `med:sickle-cell-disease-medlineplus-nhs-who` ↔ `med:sickle-cell-disease` — duplicate topic; both kept (X-59)
+- `med:spinal-cord-injury-who` ↔ `med:spinal-cord-injury` — duplicate topic; both kept (X-61)
 - `med:statins` ↔ `med:cholesterol-medicines` — duplicate topic; both kept (X-14)
+- `med:stroke-rehabilitation` ↔ `med:stroke-rehabilitation-medlineplus` — duplicate topic; both kept (X-28)

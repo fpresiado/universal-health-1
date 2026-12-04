@@ -4,7 +4,12 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## adrenaline (2 claims)
+## acetaminophen (1 claims)
+- `med:acute-bronchitis-medlineplus` / `ab-c7-treat`
+
+## adrenaline (4 claims)
+- `med:adrenal-gland-disorders-medlineplus` / `agd-c2-hormones`
+- `med:anaphylaxis-medlineplus-nhs` / `ana-c7-discharge`
 - `med:anaphylaxis` / `ana-c2-adrenaline`
 - `med:anaphylaxis` / `ana-c3-autoinjector`
 
@@ -14,12 +19,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
-## aspirin (13 claims)
+## aspirin (14 claims)
 - `med:acute-coronary-syndromes` / `acs-c4-aspirin`
 - `med:atrial-fibrillation` / `af-g2-no-aspirin-monotherapy`
 - `med:stroke-and-tia` / `sat-c4-tia-aspirin`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
 - `med:influenza-seasonal` / `flu-c8-antibiotics-and-children`
+- `med:acute-bronchitis-medlineplus` / `ab-c7-treat`
 - `med:migraine` / `mig-g3-tension-acute-analgesia`
 - `med:kidney-stones` / `ks-c4-causes-and-recurrence`
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
@@ -29,9 +35,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-g3-aspirin-moderate-risk-factors`
 - `med:pre-eclampsia` / `pre-g-not-covered-phase3`
 
-## azithromycin (2 claims)
+## azithromycin (3 claims)
 - `med:multidrug-resistant-gonorrhoea` / `mdrg-c2-amr`
 - `med:multidrug-resistant-gonorrhoea` / `mdrg-c3-current`
+- `med:yaws-who` / `yaws-c6-treat`
 
 ## candesartan (1 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
@@ -79,7 +86,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 
-## insulin (16 claims)
+## insulin (17 claims)
 - `med:diabetes-and-pregnancy` / `dp-c1-def`
 - `med:diabetes-and-pregnancy` / `dp-c2-gdm`
 - `med:diabetes-and-pregnancy` / `diabetes-and-pregnancy-coverage`
@@ -94,10 +101,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-1` / `t1d-c6-treatment-overview`
 - `med:diabetes-type-2` / `t2d-c1-definition`
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
+- `med:acute-pancreatitis-nhs` / `ap-c1-pancreas`
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## iron (12 claims)
+## iron (14 claims)
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:iron-deficiency-anaemia-adults` / `ida-c1-cause`
 - `med:iron-deficiency-anaemia-adults` / `ida-c2-symptoms`
@@ -107,9 +115,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:iron-deficiency-anaemia-children` / `ida-c1-pooled`
 - `med:iron-deficiency-anaemia-children` / `ida-c4-coverage`
 - `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
+- `med:soil-transmitted-helminth-who` / `sth-c4-children`
 - `med:child-nutrition` / `cn-c3-needs`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:pregnancy-overview` / `po-c3-nutrients`
+- `med:menstrual-health-who` / `mh-c4-bleeding`
 
 ## kava (2 claims)
 - `med:kava` / `kv-c1-hepatotoxicity`
@@ -146,11 +156,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (10 claims)
+## paracetamol (11 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:paracetamol-overdose` / `para-c1-background`
 - `med:paracetamol-overdose` / `para-c2-acetylcysteine`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
+- `med:chikungunya-who` / `chik-c4-treatment`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:migraine` / `mig-g3-tension-acute-analgesia`
@@ -176,7 +187,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (4 claims)
+## vitamin d (5 claims)
+- `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
 - `med:falls` / `fa-c5-prevention`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`

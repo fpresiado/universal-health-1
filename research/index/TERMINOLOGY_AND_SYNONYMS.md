@@ -8,7 +8,9 @@ Terms in parentheses in record titles (as the record writes them).
 - acetaminophen — `med:paracetamol-overdose`
 - addendum July 2025 — `med:childhood-immunisation-schedules`
 - AFib — `med:atrial-fibrillation`
+- American trypanosomiasis — `med:chagas-disease-who`
 - atopic dermatitis — `med:atopic-eczema`
+- avian and other zoonotic — `med:influenza-zoonotic-who`
 - benign — `med:non-cancerous-brain-tumours-nhs`
 - benign prostate enlargement — `med:enlarged-prostate`
 - birth defects — `med:congenital-anomalies`
@@ -28,25 +30,43 @@ Terms in parentheses in record titles (as the record writes them).
 - depressive disorder — `med:depression`
 - DVT — `med:deep-vein-thrombosis`
 - dyspraxia — `med:developmental-coordination-disorder`
+- e-waste — `med:e-waste-who`
+- ENSO — `med:enso-who`
 - eye cancer in children — `med:retinoblastoma`
 - flu — `med:influenza-seasonal`
 - GAD — `med:generalised-anxiety-disorder`
+- GBS — `med:group-b-streptococcus-who`
 - general overview — `med:cancer-overview`
 - GERD, heartburn and acid reflux — `med:gastro-oesophageal-reflux-disease`
 - global burden — `med:pneumonia`
+- Guinea-worm disease — `med:dracunculiasis-who`
+- herpes zoster — `med:shingles-who`
 - high blood pressure — `med:hypertension-adult`
 - high blood pressure in pregnancy — `med:pre-eclampsia`
 - HPV — `med:human-papillomavirus`
+- HTLV-1 — `med:htlv-1-who`
 - hypothyroidism — `med:hypothyroidism`
 - IBS — `med:irritable-bowel-syndrome`
 - jellyfish and others — `med:sea-creature-stings`
+- MedlinePlus — `med:a1c-medlineplus`
+- MedlinePlus — `med:abdominal-pain-medlineplus`
+- MedlinePlus — `med:abscess-medlineplus`
+- MedlinePlus — `med:acoustic-neuroma-medlineplus`
+- MedlinePlus — `med:acupuncture-medlineplus`
+- MedlinePlus — `med:acute-bronchitis-medlineplus`
+- MedlinePlus — `med:acute-flaccid-myelitis-medlineplus`
 - MedlinePlus — `med:acute-lymphocytic-leukaemia-medlineplus`
 - MedlinePlus — `med:acute-myeloid-leukaemia-medlineplus`
+- MedlinePlus — `med:addison-disease-medlineplus`
+- MedlinePlus — `med:adenoids-medlineplus`
+- MedlinePlus — `med:adhesions-medlineplus`
 - MedlinePlus — `med:adrenal-gland-cancer-medlineplus`
+- MedlinePlus — `med:adrenal-gland-disorders-medlineplus`
 - MedlinePlus — `med:advance-directives`
 - MedlinePlus — `med:anabolic-steroids`
 - MedlinePlus — `med:anal-cancer-medlineplus`
 - MedlinePlus — `med:anxiety-medlineplus`
+- MedlinePlus — `med:asthma-children-medlineplus`
 - MedlinePlus — `med:autism-spectrum-disorder-medlineplus`
 - MedlinePlus — `med:benign-tumours-medlineplus`
 - MedlinePlus — `med:bile-duct-cancer-medlineplus`
@@ -54,25 +74,39 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:bladder-cancer-medlineplus`
 - MedlinePlus — `med:bone-cancer-medlineplus`
 - MedlinePlus — `med:brain-tumors-medlineplus`
+- MedlinePlus — `med:burns-medlineplus`
 - MedlinePlus — `med:cancer-alternative-therapies-medlineplus`
 - MedlinePlus — `med:cancer-chemotherapy-medlineplus`
+- MedlinePlus — `med:cancer-children-medlineplus`
 - MedlinePlus — `med:cancer-immunotherapy-medlineplus`
 - MedlinePlus — `med:carcinoid-tumours-medlineplus`
 - MedlinePlus — `med:cervical-cancer-screening-medlineplus`
+- MedlinePlus — `med:chikungunya-medlineplus`
 - MedlinePlus — `med:chronic-lymphocytic-leukaemia-medlineplus`
 - MedlinePlus — `med:chronic-myeloid-leukaemia-medlineplus`
+- MedlinePlus — `med:climate-change-medlineplus`
 - MedlinePlus — `med:compulsive-gambling-medlineplus`
+- MedlinePlus — `med:drinking-water-medlineplus`
+- MedlinePlus — `med:drowning-medlineplus`
 - MedlinePlus — `med:drug-use-and-addiction`
 - MedlinePlus — `med:eating-disorders-medlineplus`
+- MedlinePlus — `med:endometriosis-medlineplus`
 - MedlinePlus — `med:esophageal-cancer-medlineplus`
+- MedlinePlus — `med:food-safety-medlineplus`
 - MedlinePlus — `med:gallbladder-cancer-medlineplus`
 - MedlinePlus — `med:head-and-neck-cancer-medlineplus`
+- MedlinePlus — `med:head-injuries-medlineplus`
+- MedlinePlus — `med:hemorrhagic-stroke-medlineplus`
+- MedlinePlus — `med:hepatitis-a-medlineplus`
 - MedlinePlus — `med:hodgkin-lymphoma-medlineplus`
 - MedlinePlus — `med:hospice-care`
 - MedlinePlus — `med:improve-mental-health-medlineplus`
+- MedlinePlus — `med:infertility-medlineplus`
 - MedlinePlus — `med:intestinal-cancer-medlineplus`
+- MedlinePlus — `med:ischemic-stroke-medlineplus`
 - MedlinePlus — `med:kaposi-sarcoma-medlineplus`
 - MedlinePlus — `med:kidney-cancer-medlineplus`
+- MedlinePlus — `med:leishmaniasis-medlineplus`
 - MedlinePlus — `med:leukaemia-medlineplus`
 - MedlinePlus — `med:lewy-body-dementia-medlineplus`
 - MedlinePlus — `med:liver-cancer-medlineplus`
@@ -81,21 +115,29 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:lymphoma-medlineplus`
 - MedlinePlus — `med:male-breast-cancer-medlineplus`
 - MedlinePlus — `med:melanoma-medlineplus`
+- MedlinePlus — `med:meningitis-medlineplus`
+- MedlinePlus — `med:menopause-medlineplus`
 - MedlinePlus — `med:mental-disorders-medlineplus`
+- MedlinePlus — `med:mercury-medlineplus`
 - MedlinePlus — `med:mesothelioma-medlineplus`
+- MedlinePlus — `med:mpox-medlineplus`
 - MedlinePlus — `med:multiple-myeloma-medlineplus`
 - MedlinePlus — `med:nasal-cancer-medlineplus`
 - MedlinePlus — `med:obsessive-compulsive-disorder-medlineplus`
 - MedlinePlus — `med:older-adult-mental-health-medlineplus`
 - MedlinePlus — `med:oral-cancer-medlineplus`
 - MedlinePlus — `med:panic-disorder-medlineplus`
+- MedlinePlus — `med:patient-safety-medlineplus`
 - MedlinePlus — `med:personality-disorders-medlineplus`
 - MedlinePlus — `med:phobias-medlineplus`
 - MedlinePlus — `med:pituitary-tumours-medlineplus`
+- MedlinePlus — `med:plague-medlineplus`
 - MedlinePlus — `med:post-traumatic-stress-disorder-medlineplus`
 - MedlinePlus — `med:postpartum-depression-medlineplus`
 - MedlinePlus — `med:prostate-cancer-screening-medlineplus`
 - MedlinePlus — `med:psychotic-disorders-medlineplus`
+- MedlinePlus — `med:radon-medlineplus`
+- MedlinePlus — `med:rehabilitation-medlineplus`
 - MedlinePlus — `med:salivary-gland-cancer-medlineplus`
 - MedlinePlus — `med:schizophrenia-medlineplus`
 - MedlinePlus — `med:self-harm-medlineplus`
@@ -104,6 +146,8 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:sleep-disorders-medlineplus`
 - MedlinePlus — `med:soft-tissue-sarcoma-medlineplus`
 - MedlinePlus — `med:stomach-cancer-medlineplus`
+- MedlinePlus — `med:stroke-medlineplus`
+- MedlinePlus — `med:stroke-rehabilitation-medlineplus`
 - MedlinePlus — `med:suicide-medlineplus`
 - MedlinePlus — `med:teen-depression-medlineplus`
 - MedlinePlus — `med:teen-mental-health-medlineplus`
@@ -118,16 +162,39 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus and NHS — `med:vaginal-cancer-medlineplus-nhs`
 - MedlinePlus and WHO fact sheet — `med:mental-health-medlineplus-who`
 - MedlinePlus and WHO health topic — `med:cancer-medlineplus-who-topic`
+- MedlinePlus, NHS — `med:anaphylaxis-medlineplus-nhs`
 - MedlinePlus, NHS — `med:breastfeeding`
+- MedlinePlus, NHS — `med:heart-attack-medlineplus-nhs`
 - MedlinePlus, NHS — `med:medication-safety-overview`
+- MedlinePlus, NHS — `med:pulmonary-embolism-medlineplus-nhs`
 - MedlinePlus, NHS, WHO — `med:botulism-medlineplus-nhs-who`
+- MedlinePlus, NHS, WHO fact sheet — `med:scabies-medlineplus-nhs-who`
+- MedlinePlus, NHS, WHO fact sheet — `med:sickle-cell-disease-medlineplus-nhs-who`
+- MedlinePlus, NHS, WHO fact sheet — `med:syphilis-medlineplus-nhs-who`
+- MedlinePlus, NHS, WHO fact sheet — `med:trichomoniasis-medlineplus-nhs-who`
+- MedlinePlus, NHS, WHO fact sheet — `med:zika-virus-medlineplus-nhs-who`
 - MedlinePlus, WHO — `med:abortion`
 - MedlinePlus, WHO — `med:arsenic-medlineplus-who`
+- MedlinePlus, WHO fact sheet — `med:rubella-medlineplus-who`
+- MedlinePlus, WHO fact sheet — `med:west-nile-virus-medlineplus-who`
+- MedlinePlus, WHO fact sheet — `med:wildfires-medlineplus-who`
 - MedlinePlus; NHS pages not found — `med:choking`
+- MERS — `med:mers-who`
 - network meta-analysis — `med:allergic-rhinitis`
 - network meta-analysis — `med:benign-prostatic-hyperplasia-alpha-blockers`
 - NHS — `med:abdominal-pain-adults`
+- NHS — `med:acanthosis-nigricans-nhs`
+- NHS — `med:achalasia-nhs`
+- NHS — `med:acoustic-neuroma-nhs`
+- NHS — `med:acromegaly-nhs`
+- NHS — `med:actinic-keratoses-nhs`
+- NHS — `med:actinomycosis-nhs`
+- NHS — `med:acute-cholecystitis-nhs`
+- NHS — `med:acute-pancreatitis-nhs`
+- NHS — `med:addisons-disease-nhs`
+- NHS — `med:adenomyosis-nhs`
 - NHS — `med:adhd-adults-nhs`
+- NHS — `med:adhd-children-nhs`
 - NHS — `med:alcohol-poisoning`
 - NHS — `med:anabolic-steroid-misuse`
 - NHS — `med:angioedema`
@@ -135,9 +202,12 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:bowel-cancer-screening`
 - NHS — `med:brain-tumours-nhs`
 - NHS — `med:bronchiectasis`
+- NHS — `med:cancer-nhs`
 - NHS — `med:cervical-screening`
+- NHS — `med:chlamydia-nhs`
 - NHS — `med:chronic-lymphocytic-leukaemia`
 - NHS — `med:complementary-and-alternative-medicine`
+- NHS — `med:concussion-nhs`
 - NHS — `med:cystic-fibrosis`
 - NHS — `med:detached-retina`
 - NHS — `med:down-syndrome`
@@ -148,16 +218,21 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:food-poisoning`
 - NHS — `med:frozen-shoulder`
 - NHS — `med:glomerulonephritis`
+- NHS — `med:guillain-barre-nhs`
 - NHS — `med:haemophilia`
+- NHS — `med:hantavirus-nhs`
 - NHS — `med:herbal-medicines-safety`
 - NHS — `med:infertility`
 - NHS — `med:iron-deficiency-anaemia-adults`
+- NHS — `med:japanese-encephalitis-nhs`
+- NHS — `med:listeriosis-nhs`
 - NHS — `med:mouth-ulcers`
 - NHS — `med:nasopharyngeal-cancer-nhs`
 - NHS — `med:nephrotic-syndrome`
 - NHS — `med:nhs-health-check`
 - NHS — `med:non-cancerous-brain-tumours-nhs`
 - NHS — `med:prostatitis`
+- NHS — `med:rsv-nhs`
 - NHS — `med:sleep-apnoea-nhs`
 - NHS — `med:sleep-paralysis-nhs`
 - NHS — `med:tension-headaches`
@@ -189,6 +264,10 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS, NICE NG97 — `med:alzheimers-disease`
 - NHS, WHO — `med:bacterial-vaginosis-nhs-who`
 - NHS, WHO — `med:brucellosis-nhs-who`
+- NHS, WHO fact sheet — `med:endometriosis-nhs-who`
+- NHS, WHO fact sheet — `med:hepatitis-a-nhs-who`
+- NHS, WHO fact sheet — `med:mpox-nhs-who`
+- NHS, WHO fact sheet — `med:yellow-fever-nhs-who`
 - NHS, WHO, MedlinePlus — `med:vitamin-b12-folate-deficiency-anaemia`
 - NHS, WHO, NICE CG115 — `med:alcohol-use-disorders`
 - NHS, WHO, NICE NG116 — `med:ptsd`
@@ -225,11 +304,17 @@ Terms in parentheses in record titles (as the record writes them).
 - NICE NG9, NHS — `med:bronchiolitis-children`
 - NICE NG95, NHS — `med:lyme-disease`
 - NICE PH55 — `med:oral-health-local-approaches`
+- non-typhoidal — `med:salmonella-who`
+- outdoor — `med:ambient-air-pollution-who`
 - overactive thyroid — `med:hyperthyroidism`
 - PCOS, called PMOS by NHS — `med:polycystic-ovary-syndrome`
 - polio — `med:poliomyelitis`
+- RSV — `med:rsv-nhs`
+- RSV — `med:rsv-who`
 - SIDS — `med:sudden-infant-death-syndrome`
 - skin cancer — `med:melanoma-skin-cancer`
+- sleeping sickness — `med:trypanosomiasis-human-african-who`
+- solar keratoses — `med:actinic-keratoses-nhs`
 - stomach ache — `med:abdominal-pain-adults`
 - systematic review — `med:anaphylaxis`
 - systematic review — `med:occupational-noise-hearing`
@@ -237,6 +322,8 @@ Terms in parentheses in record titles (as the record writes them).
 - systematic review — `med:sickle-cell-disease`
 - systematic review and meta-analysis — `med:amblyopia-optical-treatment`
 - TB — `med:tuberculosis`
+- tinea — `med:ringworm-who`
+- UHC — `med:universal-health-coverage-who`
 - UK — `med:snake-bites`
 - urticaria — `med:hives`
 - UTI — `med:urinary-tract-infection`
@@ -266,18 +353,143 @@ Terms in parentheses in record titles (as the record writes them).
 - WHO — `med:who-global-traditional-medicine-centre`
 - WHO fact sheet — `med:adolescent-mental-health-who`
 - WHO fact sheet — `med:adolescent-young-adult-health-who`
+- WHO fact sheet — `med:ambient-air-pollution-who`
 - WHO fact sheet — `med:antimicrobial-resistance-who`
 - WHO fact sheet — `med:anxiety-disorders-who`
+- WHO fact sheet — `med:autism-spectrum-disorders-who`
 - WHO fact sheet — `med:biodiversity-who`
 - WHO fact sheet — `med:blindness-and-vision-impairment-who`
 - WHO fact sheet — `med:blood-safety-and-availability-who`
 - WHO fact sheet — `med:breast-cancer-who-factsheet`
+- WHO fact sheet — `med:buruli-ulcer-who`
 - WHO fact sheet — `med:campylobacter-who`
+- WHO fact sheet — `med:candidiasis-who`
+- WHO fact sheet — `med:chagas-disease-who`
+- WHO fact sheet — `med:chikungunya-who`
+- WHO fact sheet — `med:child-maltreatment-who`
+- WHO fact sheet — `med:children-under-five-mortality-who`
+- WHO fact sheet — `med:chlamydia-who`
+- WHO fact sheet — `med:chromoblastomycosis-who`
+- WHO fact sheet — `med:civil-registration-who`
+- WHO fact sheet — `med:climate-change-who`
 - WHO fact sheet — `med:colorectal-cancer-who-factsheet`
+- WHO fact sheet — `med:commercial-determinants-who`
+- WHO fact sheet — `med:community-based-health-insurance-who`
+- WHO fact sheet — `med:comprehensive-sexuality-education-who`
+- WHO fact sheet — `med:condoms-who`
+- WHO fact sheet — `med:deliberate-events-who`
+- WHO fact sheet — `med:dioxins-who`
+- WHO fact sheet — `med:disability-who`
+- WHO fact sheet — `med:dracunculiasis-who`
+- WHO fact sheet — `med:drinking-water-who`
+- WHO fact sheet — `med:dyslipidaemia-who`
+- WHO fact sheet — `med:e-coli-who`
+- WHO fact sheet — `med:e-waste-who`
+- WHO fact sheet — `med:ebola-disease-who`
+- WHO fact sheet — `med:echinococcosis-who`
+- WHO fact sheet — `med:electricity-health-facilities-who`
+- WHO fact sheet — `med:enso-who`
+- WHO fact sheet — `med:falls-who`
+- WHO fact sheet — `med:family-planning-who`
+- WHO fact sheet — `med:food-additives-who`
+- WHO fact sheet — `med:food-safety-who`
+- WHO fact sheet — `med:foodborne-trematode-infections-who`
+- WHO fact sheet — `med:fragility-fractures-who`
+- WHO fact sheet — `med:free-health-care-policies-who`
 - WHO fact sheet — `med:gambling-who`
+- WHO fact sheet — `med:gonorrhoea-who`
+- WHO fact sheet — `med:group-b-streptococcus-who`
+- WHO fact sheet — `med:hantavirus-who`
+- WHO fact sheet — `med:health-care-waste-who`
+- WHO fact sheet — `med:health-literacy-who`
+- WHO fact sheet — `med:healthy-diet-who`
+- WHO fact sheet — `med:heat-and-health-who`
+- WHO fact sheet — `med:hepatitis-d-who`
+- WHO fact sheet — `med:hepatitis-e-who`
+- WHO fact sheet — `med:herpes-simplex-virus-who`
+- WHO fact sheet — `med:htlv-1-who`
+- WHO fact sheet — `med:human-rights-who`
+- WHO fact sheet — `med:hypertension-who`
+- WHO fact sheet — `med:icd-11-who`
+- WHO fact sheet — `med:infertility-who`
+- WHO fact sheet — `med:influenza-zoonotic-who`
+- WHO fact sheet — `med:injuries-violence-who`
+- WHO fact sheet — `med:intrauterine-devices-who`
+- WHO fact sheet — `med:ionizing-radiation-who`
+- WHO fact sheet — `med:japanese-encephalitis-who`
+- WHO fact sheet — `med:kidney-disease-who`
+- WHO fact sheet — `med:lassa-fever-who`
+- WHO fact sheet — `med:legionellosis-who`
+- WHO fact sheet — `med:leishmaniasis-who`
+- WHO fact sheet — `med:leprosy-who`
+- WHO fact sheet — `med:listeriosis-who`
+- WHO fact sheet — `med:lymphatic-filariasis-who`
+- WHO fact sheet — `med:marburg-virus-disease-who`
+- WHO fact sheet — `med:menopause-who`
+- WHO fact sheet — `med:menstrual-health-who`
 - WHO fact sheet — `med:mental-health-at-work-who`
+- WHO fact sheet — `med:mental-health-strengthening-who`
+- WHO fact sheet — `med:mercury-who`
+- WHO fact sheet — `med:mers-who`
+- WHO fact sheet — `med:mycetoma-who`
+- WHO fact sheet — `med:mycotoxins-who`
+- WHO fact sheet — `med:natural-toxins-who`
+- WHO fact sheet — `med:newborns-mortality-who`
+- WHO fact sheet — `med:nipah-virus-who`
+- WHO fact sheet — `med:noma-who`
+- WHO fact sheet — `med:noncommunicable-diseases-who`
+- WHO fact sheet — `med:nursing-midwifery-who`
 - WHO fact sheet — `med:older-adults-mental-health-who`
+- WHO fact sheet — `med:onchocerciasis-who`
+- WHO fact sheet — `med:one-health-who`
+- WHO fact sheet — `med:oral-contraceptives-who`
+- WHO fact sheet — `med:oral-health-who`
+- WHO fact sheet — `med:oropouche-virus-disease-who`
+- WHO fact sheet — `med:osteoarthritis-who`
+- WHO fact sheet — `med:patient-safety-who`
+- WHO fact sheet — `med:pesticide-residues-who`
+- WHO fact sheet — `med:physical-activity-who`
+- WHO fact sheet — `med:plague-who`
+- WHO fact sheet — `med:podoconiosis-who`
+- WHO fact sheet — `med:post-covid-19-condition-who`
+- WHO fact sheet — `med:prequalification-health-products-who`
+- WHO fact sheet — `med:primary-health-care-who`
+- WHO fact sheet — `med:quality-health-services-who`
+- WHO fact sheet — `med:radon-who`
+- WHO fact sheet — `med:refugee-migrant-health-who`
 - WHO fact sheet — `med:refugee-migrant-mental-health-who`
+- WHO fact sheet — `med:rehabilitation-who`
+- WHO fact sheet — `med:rheumatic-heart-disease-who`
+- WHO fact sheet — `med:rift-valley-fever-who`
+- WHO fact sheet — `med:ringworm-who`
+- WHO fact sheet — `med:rsv-who`
+- WHO fact sheet — `med:salmonella-who`
+- WHO fact sheet — `med:sand-dust-storms-who`
+- WHO fact sheet — `med:sanitation-who`
+- WHO fact sheet — `med:schistosomiasis-who`
+- WHO fact sheet — `med:self-care-who`
+- WHO fact sheet — `med:shingles-who`
+- WHO fact sheet — `med:social-determinants-health-who`
+- WHO fact sheet — `med:sodium-reduction-who`
+- WHO fact sheet — `med:soil-transmitted-helminth-who`
+- WHO fact sheet — `med:spinal-cord-injury-who`
+- WHO fact sheet — `med:sporotrichosis-who`
+- WHO fact sheet — `med:substandard-falsified-medical-products-who`
+- WHO fact sheet — `med:sugars-dental-caries-who`
+- WHO fact sheet — `med:taeniasis-cysticercosis-who`
+- WHO fact sheet — `med:top-10-causes-of-death-who`
+- WHO fact sheet — `med:trans-fat-who`
+- WHO fact sheet — `med:trypanosomiasis-human-african-who`
+- WHO fact sheet — `med:tungiasis-who`
+- WHO fact sheet — `med:universal-health-coverage-who`
+- WHO fact sheet — `med:urban-health-who`
+- WHO fact sheet — `med:vector-borne-diseases-who`
+- WHO fact sheet — `med:violence-against-women-who`
+- WHO fact sheet — `med:white-phosphorus-who`
+- WHO fact sheet — `med:yaws-who`
+- WHO fact sheet — `med:youth-violence-who`
+- WHO fact sheet — `med:zoonoses-who`
+- WHO fact sheet, no longer updated — `med:millennium-development-goals-who`
 - WHO global overview — `med:ageing-and-health`
 - WHO global overview — `med:preterm-birth`
 - WHO health topic page — `med:traditional-medicine-who-overview`
@@ -305,3 +517,4 @@ Terms in parentheses in record titles (as the record writes them).
 - WHO, NICE NG209 — `med:tobacco-use`
 - WHO, NICE NG220, NHS — `med:multiple-sclerosis`
 - WHO, NICE NG240, NHS — `med:meningitis`
+- yeast infection — `med:candidiasis-who`

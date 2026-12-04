@@ -1156,3 +1156,277 @@ Scope: 122 source URLs in the 452 committed records that were not in sections 9 
 | https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health | 200 | 213612 | 53ee1f951179 | 2025-09-01 | med:refugee-migrant-mental-health-who |
 
 Result: 122 of 122 URLs HTTP 200; visible dates on 122. None failed.
+
+## 15. Citation run for records added in B-GAP batches 38 to 57 (HEAD 9a44f1d, 566 records)
+
+Scope: 116 source URLs in the 566 committed records that were not in sections 9 to 14. Same method as section 13. Visible date: first date matching last updated, reviewed, published or dateModified (pattern match on the page text); 'not visible' where none is shown.
+
+| URL | HTTP | Bytes | sha256 (12) | Visible date | Records citing |
+|---|---|---|---|---|---|
+| https://medlineplus.gov/anaphylaxis.html | 200 | 44721 | c5f32e2560c2 | December 4, 2025 | med:anaphylaxis-medlineplus-nhs |
+| https://medlineplus.gov/asthmainchildren.html | 200 | 177919 | e4b7994dbc36 | January 26, 2024 | med:asthma-children-medlineplus |
+| https://medlineplus.gov/burns.html | 200 | 96827 | b2fb18f475b5 | October 10, 2024 | med:burns-medlineplus |
+| https://medlineplus.gov/cancerinchildren.html | 200 | 145729 | 01e6766f78f2 | September 13, 2022 | med:cancer-children-medlineplus |
+| https://medlineplus.gov/chikungunya.html | 200 | 52978 | c29da273f42c | March 18, 2021 | med:chikungunya-medlineplus |
+| https://medlineplus.gov/climatechange.html | 200 | 44830 | 63cd7649e495 | September 14, 2026 | med:climate-change-medlineplus |
+| https://medlineplus.gov/drinkingwater.html | 200 | 76583 | 38bff99a279e | October 5, 2026 | med:drinking-water-medlineplus |
+| https://medlineplus.gov/drowning.html | 200 | 42759 | c53c22031e3d | January 14, 2026 | med:drowning-medlineplus |
+| https://medlineplus.gov/endometriosis.html | 200 | 102762 | e28fe1f923b8 | March 27, 2025 | med:endometriosis-medlineplus |
+| https://medlineplus.gov/foodsafety.html | 200 | 115386 | 2b2d5f5a39ed | June 4, 2019 | med:food-safety-medlineplus |
+| https://medlineplus.gov/headinjuries.html | 200 | 74287 | fdba3bfbd422 | August 8, 2024 | med:head-injuries-medlineplus |
+| https://medlineplus.gov/heartattack.html | 200 | 159848 | bf1f674f7a02 | September 10, 2026 | med:heart-attack-medlineplus-nhs |
+| https://medlineplus.gov/hemorrhagicstroke.html | 200 | 56092 | ebbc5cea26ef | July 29, 2025 | med:hemorrhagic-stroke-medlineplus |
+| https://medlineplus.gov/hepatitisa.html | 200 | 90678 | e45e9b70aa0f | October 20, 2023 | med:hepatitis-a-medlineplus |
+| https://medlineplus.gov/infertility.html | 200 | 110618 | ccbd38552218 | September 14, 2026 | med:infertility-medlineplus |
+| https://medlineplus.gov/leishmaniasis.html | 200 | 61108 | fa3848ca641b | December 3, 2025 | med:leishmaniasis-medlineplus |
+| https://medlineplus.gov/menopause.html | 200 | 143726 | f50bcb40566f | August 3, 2026 | med:menopause-medlineplus |
+| https://medlineplus.gov/mercury.html | 200 | 68956 | 369d990da9d0 | September 27, 2024 | med:mercury-medlineplus |
+| https://medlineplus.gov/mpox.html | 200 | 83108 | 185869e00396 | November 22, 2024 | med:mpox-medlineplus |
+| https://medlineplus.gov/patientsafety.html | 200 | 65841 | 67fa5c615d4a | October 23, 2018 | med:patient-safety-medlineplus |
+| https://medlineplus.gov/plague.html | 200 | 61803 | 94438e33379d | November 30, 2025 | med:plague-medlineplus |
+| https://medlineplus.gov/pulmonaryembolism.html | 200 | 90107 | 952237559d04 | August 3, 2026 | med:pulmonary-embolism-medlineplus-nhs |
+| https://medlineplus.gov/radon.html | 200 | 49217 | f8424449a4b0 | July 31, 2024 | med:radon-medlineplus |
+| https://medlineplus.gov/rehabilitation.html | 200 | 71732 | b8f2ba9e70c7 | September 21, 2025 | med:rehabilitation-medlineplus |
+| https://medlineplus.gov/stroke.html | 200 | 173741 | 6de7b1d8b7a1 | July 28, 2025 | med:stroke-medlineplus |
+| https://medlineplus.gov/strokerehabilitation.html | 200 | 71616 | eaf8f8dba203 | July 30, 2025 | med:stroke-rehabilitation-medlineplus |
+| https://www.nhs.uk/conditions/adhd-children-teenagers/ | 200 | 47905 | eb5786420684 | 2026-10-09 | med:adhd-children-nhs |
+| https://www.nhs.uk/conditions/anaphylaxis/ | 200 | 41180 | d6f499eeb913 | 2026-11-24 | med:anaphylaxis-medlineplus-nhs |
+| https://www.nhs.uk/conditions/cancer/ | 200 | 55812 | fd8f81644469 | 2026-09-15 | med:cancer-nhs |
+| https://www.nhs.uk/conditions/chlamydia/ | 200 | 39921 | 79db170a25d3 | 2026-06-12 | med:chlamydia-nhs |
+| https://www.nhs.uk/conditions/guillain-barre-syndrome/ | 200 | 43792 | 0e81377a2816 | 2026-11-30 | med:guillain-barre-nhs |
+| https://www.nhs.uk/conditions/hantavirus/ | 200 | 28398 | ccd30b1ebc36 | 2026-05-13 | med:hantavirus-nhs |
+| https://www.nhs.uk/conditions/head-injury-and-concussion/ | 200 | 35820 | 9a51a4479132 | 2026-06-01 | med:concussion-nhs |
+| https://www.nhs.uk/conditions/japanese-encephalitis/ | 200 | 35521 | 4475e20a2e24 | 2025-06-25 | med:japanese-encephalitis-nhs |
+| https://www.nhs.uk/conditions/listeriosis/ | 200 | 42191 | 65b06c69770e | 2026-06-12 | med:listeriosis-nhs |
+| https://www.nhs.uk/conditions/pulmonary-embolism/ | 200 | 35445 | 5e0c85d5109e | 2026-10-20 | med:pulmonary-embolism-medlineplus-nhs |
+| https://www.nhs.uk/conditions/respiratory-syncytial-virus-rsv/ | 200 | 45828 | 91cdc46b75da | 2026-09-09 | med:rsv-nhs |
+| https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health | 200 | 219548 | 495bd1bd1b88 | 2024-10-24 | med:ambient-air-pollution-who |
+| https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection) | 200 | 213763 | e4e7ccc5d9a2 | 2023-01-12 | med:buruli-ulcer-who |
+| https://www.who.int/news-room/fact-sheets/detail/candidiasis-(yeast-infection) | 200 | 216128 | a5ea1a15f634 | 2025-04-09 | med:candidiasis-who |
+| https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) | 200 | 219687 | 7404524e96b6 | 2026-04-08 | med:chagas-disease-who |
+| https://www.who.int/news-room/fact-sheets/detail/child-maltreatment | 200 | 214207 | 71b2e1852a59 | 2026-05-08 | med:child-maltreatment-who |
+| https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality | 200 | 197269 | fd73fcdfbc40 | 2026-05-01 | med:children-under-five-mortality-who |
+| https://www.who.int/news-room/fact-sheets/detail/chromoblastomycosis | 200 | 203772 | c0dde368a4fa | 2023-11-15 | med:chromoblastomycosis-who |
+| https://www.who.int/news-room/fact-sheets/detail/civil-registration-and-vital-statistics | 200 | 217355 | 9a5bf2e18a98 | 2024-02-27 | med:civil-registration-who |
+| https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health | 200 | 222838 | be1a795e12b4 | 2026-07-31 | med:heat-and-health-who |
+| https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health | 200 | 216319 | 1f6f1a89bf56 | 2023-03-21 | med:commercial-determinants-who |
+| https://www.who.int/news-room/fact-sheets/detail/community-based-health-insurance-CBHI | 200 | 199245 | 54ce2659c978 | 2025-03-31 | med:community-based-health-insurance-who |
+| https://www.who.int/news-room/fact-sheets/detail/comprehensive-sexuality-education | 200 | 212929 | be558d04740f | 2026-03-11 | med:comprehensive-sexuality-education-who |
+| https://www.who.int/news-room/fact-sheets/detail/condoms | 200 | 213641 | e1f9c464cede | 2025-02-14 | med:condoms-who |
+| https://www.who.int/news-room/fact-sheets/detail/deliberate-events | 200 | 204165 | 5ee233f8f5e1 | 2024-04-02 | med:deliberate-events-who |
+| https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health | 200 | 211074 | 7d85326a16e5 | 2026-08-11 | med:dioxins-who |
+| https://www.who.int/news-room/fact-sheets/detail/disability-and-health | 200 | 214020 | 4d4bc2b92a0c | 2026-12-01 | med:disability-who |
+| https://www.who.int/news-room/fact-sheets/detail/dracunculiasis-(guinea-worm-disease) | 200 | 213770 | cc0a340ac980 | 2025-01-30 | med:dracunculiasis-who |
+| https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia | 200 | 212655 | fceb5e626da3 | 2026-09-15 | med:dyslipidaemia-who |
+| https://www.who.int/news-room/fact-sheets/detail/e-coli | 200 | 209152 | 9d7968fa3f39 | 2018-02-07 | med:e-coli-who |
+| https://www.who.int/news-room/fact-sheets/detail/ebola-disease | 200 | 228004 | 2dee86f4aa3f | 2025-04-24 | med:ebola-disease-who |
+| https://www.who.int/news-room/fact-sheets/detail/echinococcosis | 200 | 207431 | 02c243bd7b8e | 2026-11-24 | med:echinococcosis-who |
+| https://www.who.int/news-room/fact-sheets/detail/el-nino-southern-oscillation-(enso) | 200 | 212302 | c98904c88d3e | 2023-11-09 | med:enso-who |
+| https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities | 200 | 210673 | d1be6f0640e6 | 2026-10-15 | med:electricity-health-facilities-who |
+| https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) | 200 | 223527 | 235da6d04f27 | 2024-10-01 | med:e-waste-who |
+| https://www.who.int/news-room/fact-sheets/detail/falls | 200 | 207278 | a3d99919046d | 2026-10-21 | med:falls-who |
+| https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception | 200 | 211484 | e4304fe77243 | 2025-07-03 | med:family-planning-who |
+| https://www.who.int/news-room/fact-sheets/detail/food-additives | 200 | 205576 | 42b8245886fb | 2023-11-16 | med:food-additives-who |
+| https://www.who.int/news-room/fact-sheets/detail/foodborne-trematode-infections | 200 | 218458 | adf7ed31a198 | 2026-11-25 | med:foodborne-trematode-infections-who |
+| https://www.who.int/news-room/fact-sheets/detail/fragility-fractures | 200 | 219357 | adc78f7767ff | 2024-09-25 | med:fragility-fractures-who |
+| https://www.who.int/news-room/fact-sheets/detail/free-health-care-policies | 200 | 203209 | 141c9cf04ebe | 2020-05-03 | med:free-health-care-policies-who |
+| https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection) | 200 | 215069 | 0905cd70068c | 2026-11-19 | med:gonorrhoea-who |
+| https://www.who.int/news-room/fact-sheets/detail/group-b-streptococcus-(gbs) | 200 | 212330 | 93716f27556f | 2026-04-24 | med:group-b-streptococcus-who |
+| https://www.who.int/news-room/fact-sheets/detail/health-care-waste | 200 | 219872 | 82ad9b52f795 | 2024-10-24 | med:health-care-waste-who |
+| https://www.who.int/news-room/fact-sheets/detail/health-literacy | 200 | 206666 | aaa3254ab9e9 | 2025-12-22 | med:health-literacy-who |
+| https://www.who.int/news-room/fact-sheets/detail/healthy-diet | 200 | 236905 | a487a0eadf06 | 2026-01-26 | med:healthy-diet-who |
+| https://www.who.int/news-room/fact-sheets/detail/hepatitis-d | 200 | 210502 | 235bfca0fbee | 2026-07-28 | med:hepatitis-d-who |
+| https://www.who.int/news-room/fact-sheets/detail/hepatitis-e | 200 | 215081 | 5734fb03654c | 2026-07-28 | med:hepatitis-e-who |
+| https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus | 200 | 218603 | ae841052810a | 2025-05-30 | med:herpes-simplex-virus-who |
+| https://www.who.int/news-room/fact-sheets/detail/human-rights-and-health | 200 | 218079 | e342bfc576df | 2023-12-01 | med:human-rights-who |
+| https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-type-1 | 200 | 207769 | 0459a37648e8 | 2025-12-24 | med:htlv-1-who |
+| https://www.who.int/news-room/fact-sheets/detail/hypertension | 200 | 219237 | 33ad7e32637d | 2025-09-25 | med:hypertension-who |
+| https://www.who.int/news-room/fact-sheets/detail/icd-11 | 200 | 201639 | 692c86eaa1b9 | 2022-02-10 | med:icd-11-who |
+| https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence | 200 | 219589 | 92194356fe6e | 2024-06-19 | med:injuries-violence-who |
+| https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices | 200 | 205293 | 3c9c1c514c99 | 2026-01-22 | med:intrauterine-devices-who |
+| https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects | 200 | 209636 | 53460a1fea6a | 2023-07-27 | med:ionizing-radiation-who |
+| https://www.who.int/news-room/fact-sheets/detail/kidney-disease | 200 | 200746 | 62e5df3573f6 | 2026-04-20 | med:kidney-disease-who |
+| https://www.who.int/news-room/fact-sheets/detail/lassa-fever | 200 | 210494 | ff6ea619cc8f | 2024-12-05 | med:lassa-fever-who |
+| https://www.who.int/news-room/fact-sheets/detail/legionellosis | 200 | 207053 | d399c394ed39 | 2022-09-06 | med:legionellosis-who |
+| https://www.who.int/news-room/fact-sheets/detail/leprosy | 200 | 211084 | c710dfcda6ac | 2026-01-23 | med:leprosy-who |
+| https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis | 200 | 222562 | 65dfebc22f1a | 2024-11-21 | med:lymphatic-filariasis-who |
+| https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease | 200 | 215589 | 1852eb16c801 | 2025-01-20 | med:marburg-virus-disease-who |
+| https://www.who.int/news-room/fact-sheets/detail/menstrual-health | 200 | 218824 | 0c655a472a31 | 2026-06-18 | med:menstrual-health-who |
+| https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response | 200 | 213491 | 066788631a65 | 2026-09-11 | med:mental-health-strengthening-who |
+| https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) | 200 | 211209 | e35f5f204057 | 2025-12-11 | med:mers-who |
+| https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals-(mdgs) | 200 | 211207 | ce56c8fb015d | 2018-02-19 | med:millennium-development-goals-who |
+| https://www.who.int/news-room/fact-sheets/detail/mycetoma | 200 | 215741 | 38a69a98a2ba | 2022-01-14 | med:mycetoma-who |
+| https://www.who.int/news-room/fact-sheets/detail/mycotoxins | 200 | 207196 | 955fe6d28b0a | 2023-10-02 | med:mycotoxins-who |
+| https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food | 200 | 211034 | 3ea363bd9eb3 | 2023-03-10 | med:natural-toxins-who |
+| https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality | 200 | 215605 | 78fcab6f7bba | 2024-03-14 | med:newborns-mortality-who |
+| https://www.who.int/news-room/fact-sheets/detail/nipah-virus | 200 | 214227 | fd3aadabc822 | 2026-01-29 | med:nipah-virus-who |
+| https://www.who.int/news-room/fact-sheets/detail/noma | 200 | 216828 | 705ab366e837 | 2023-12-15 | med:noma-who |
+| https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases | 200 | 209377 | 6ec070c00e9d | 2025-09-25 | med:noncommunicable-diseases-who |
+| https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery | 200 | 213710 | e37f9a00d725 | 2026-08-11 | med:nursing-midwifery-who |
+| https://www.who.int/news-room/fact-sheets/detail/onchocerciasis | 200 | 217554 | 29e91cf98e5d | 2025-12-04 | med:onchocerciasis-who |
+| https://www.who.int/news-room/fact-sheets/detail/one-health | 200 | 207092 | 4e75d1e1ab3a | 2026-05-08 | med:one-health-who |
+| https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives | 200 | 204945 | 3c90bfefb953 | 2025-12-23 | med:oral-contraceptives-who |
+| https://www.who.int/news-room/fact-sheets/detail/oral-health | 200 | 217015 | 9fc896935b0e | 2025-03-17 | med:oral-health-who |
+| https://www.who.int/news-room/fact-sheets/detail/oropouche-virus-disease | 200 | 216601 | 9720407f52fd | 2024-10-22 | med:oropouche-virus-disease-who |
+| https://www.who.int/news-room/fact-sheets/detail/osteoarthritis | 200 | 210704 | a3b3f78c6d81 | 2023-07-14 | med:osteoarthritis-who |
+| https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food | 200 | 506785 | 2ec37953a825 | 2022-09-15 | med:pesticide-residues-who |
+| https://www.who.int/news-room/fact-sheets/detail/physical-activity | 200 | 218440 | ff5499574385 | 2026-11-04 | med:physical-activity-who |
+| https://www.who.int/news-room/fact-sheets/detail/podoconiosis-(non-filarial-lymphoedema) | 200 | 211619 | 800277160f0e | 2023-05-01 | med:podoconiosis-who |
+| https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid) | 200 | 215496 | e08b4f0ae2ae | 2025-02-26 | med:post-covid-19-condition-who |
+| https://www.who.int/news-room/fact-sheets/detail/prequalification-of-medicines-by-who | 200 | 224175 | d0a521ab7c76 | 2026-06-11 | med:prequalification-health-products-who |
+| https://www.who.int/news-room/fact-sheets/detail/primary-health-care | 200 | 204707 | e999eba34762 | 2025-12-05 | med:primary-health-care-who |
+| https://www.who.int/news-room/fact-sheets/detail/quality-health-services | 200 | 211293 | d9ed9d2dd4fa | 2025-05-19 | med:quality-health-services-who |
+| https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-health | 200 | 219953 | e38fe45109fc | 2026-03-25 | med:refugee-migrant-health-who |
+| https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease | 200 | 203982 | 5849ce1e27b8 | 2025-01-24 | med:rheumatic-heart-disease-who |
+| https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever | 200 | 215068 | 0d2d9846c382 | 2024-12-20 | med:rift-valley-fever-who |
+
+Result: 116 of 116 URLs HTTP 200; visible dates on 116. None failed.
+
+## 16. Citation run for records added in B-GAP batches 62 to 65 (HEAD 16a70c7, 594 committed records)
+
+Scope: 31 source URLs in the 28 records added since 9a44f1d (batches 62 to 65; batches 58 to 60 added aliases only, no records). Same method as section 15: curl -L, up to 5 redirects, 60 s limit, retry on 5xx or no response; sha256 of the body (12 characters); visible date from the first last-updated, reviewed, published or dateModified match, otherwise 'not visible'.
+
+Result: 31 of 31 return HTTP 200.
+
+| URL | HTTP | Bytes | sha256 (12) | Visible date | Records citing |
+|---|---|---|---|---|---|
+| https://medlineplus.gov/ischemicstroke.html | 200 | 91490 | 2c9a4ed858f1 | July 31, 2025 | med:ischemic-stroke-medlineplus |
+| https://medlineplus.gov/meningitis.html | 200 | 116731 | 80a288656568 | November 23, 2025 | med:meningitis-medlineplus |
+| https://medlineplus.gov/rubella.html | 200 | 76377 | 56e86adfefa7 | December 20, 2025 | med:rubella-medlineplus-who |
+| https://www.nhs.uk/conditions/hepatitis-a/ | 200 | 42252 | b9e2ea1e62d5 | 2026-04-30 | med:hepatitis-a-nhs-who |
+| https://www.nhs.uk/conditions/mpox/ | 200 | 50649 | c1a69c6ae0f1 | 2026-05-08 | med:mpox-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders | 200 | 210188 | 8b487855b2e5 | 2025-09-17 | med:autism-spectrum-disorders-who |
+| https://www.who.int/news-room/fact-sheets/detail/chikungunya | 200 | 212517 | e11cd8f245ff | 2025-04-14 | med:chikungunya-who |
+| https://www.who.int/news-room/fact-sheets/detail/chlamydia | 200 | 287745 | 82f728b3f567 | 2025-11-21 | med:chlamydia-who |
+| https://www.who.int/news-room/fact-sheets/detail/climate-change-and-health | 200 | 217149 | a55264d15d90 | 2023-10-12 | med:climate-change-who |
+| https://www.who.int/news-room/fact-sheets/detail/drinking-water | 200 | 214737 | 464d8a995e05 | 2026-11-19 | med:drinking-water-who |
+| https://www.who.int/news-room/fact-sheets/detail/food-safety | 200 | 216675 | ff209e035ed2 | 2026-06-04 | med:food-safety-who |
+| https://www.who.int/news-room/fact-sheets/detail/hantavirus | 200 | 207382 | 048670b3cb88 | 2026-05-06 | med:hantavirus-who |
+| https://www.who.int/news-room/fact-sheets/detail/hepatitis-a | 200 | 213953 | 092aefb8f2a9 | 2026-07-28 | med:hepatitis-a-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/infertility | 200 | 209947 | 219f39726583 | 2025-11-28 | med:infertility-who |
+| https://www.who.int/news-room/fact-sheets/detail/influenza-(avian-and-other-zoonotic) | 200 | 213296 | 9a92cd6f819f | 2026-01-21 | med:influenza-zoonotic-who |
+| https://www.who.int/news-room/fact-sheets/detail/japanese-encephalitis | 200 | 202751 | 81b2d01242c4 | 2024-08-06 | med:japanese-encephalitis-who |
+| https://www.who.int/news-room/fact-sheets/detail/leishmaniasis | 200 | 216721 | 37143440d5ee | 2023-01-12 | med:leishmaniasis-who |
+| https://www.who.int/news-room/fact-sheets/detail/listeriosis | 200 | 200620 | 218676ef3dfa | 2018-02-20 | med:listeriosis-who |
+| https://www.who.int/news-room/fact-sheets/detail/menopause | 200 | 207320 | 6716181835d1 | 2024-10-16 | med:menopause-who |
+| https://www.who.int/news-room/fact-sheets/detail/mercury-and-health | 200 | 213327 | dea1dd690ead | 2024-10-24 | med:mercury-who |
+| https://www.who.int/news-room/fact-sheets/detail/mpox | 200 | 219150 | 4ffb3e244e8b | 2024-08-26 | med:mpox-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/patient-safety | 200 | 225277 | 49249aa95ce9 | 2023-09-11 | med:patient-safety-who |
+| https://www.who.int/news-room/fact-sheets/detail/plague | 200 | 281982 | 4e1b83850978 | 2026-09-29 | med:plague-who |
+| https://www.who.int/news-room/fact-sheets/detail/radon-and-health | 200 | 203009 | fad37f4b9377 | 2023-01-25 | med:radon-who |
+| https://www.who.int/news-room/fact-sheets/detail/rehabilitation | 200 | 232883 | 05d5c9274203 | 2024-04-22 | med:rehabilitation-who |
+| https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus-(rsv) | 200 | 207762 | 3d876eb79327 | 2025-12-19 | med:rsv-who |
+| https://www.who.int/news-room/fact-sheets/detail/ringworm-(tinea) | 200 | 204032 | f14453019cbb | 2025-06-19 | med:ringworm-who |
+| https://www.who.int/news-room/fact-sheets/detail/rubella | 200 | 199685 | aa8cc6469d95 | 2026-07-15 | med:rubella-medlineplus-who |
+| https://www.who.int/news-room/fact-sheets/detail/salmonella-(non-typhoidal) | 200 | 209512 | 201532cdfb32 | 2018-02-20 | med:salmonella-who |
+| https://www.who.int/news-room/fact-sheets/detail/sand-and-dust-storms | 200 | 205869 | 85dee90ef39a | 2025-04-23 | med:sand-dust-storms-who |
+| https://www.who.int/news-room/fact-sheets/detail/sanitation | 200 | 215648 | 67a6d3a99bb8 | 2026-11-05 | med:sanitation-who |
+
+Notes:
+- NHS pages (hepatitis A, mpox) and the NHS-only items in batches 58 to 60 carry section text in a JSON-LD block (see the note below). A page read with its scripts stripped shows the introduction and navigation only. The text was read with scripts kept.
+- Queue URL for WHO Guillain-Barre (queue row 41, B-GAP-317): 'guillain-barr&' returns HTTP 400 and is not cited by any record. The live page is https://www.who.int/news-room/fact-sheets/detail/guillain-barr%C3%A9-syndrome (HTTP 200, checked in this run). The coverage tool now percent-encodes WHO slugs so that the queue carries the live URL.
+- The WHO URL https://www.who.int/news-room/fact-sheets/detail/guillain-barr-syndrome (HTTP 404 in batch 48) is not cited by any committed record; the NHS record med-guillain-barre-nhs cites only the NHS page.
+- Visible date: the pattern matched on all 31 pages, as in sections 14 and 15. Dates such as 2026-11-30 and 2026 dates on pages read on 2026-12-04 are consistent with the fetch. Spot-check advised; the pattern is loose.
+
+## 17. Citation run for records added in B-GAP batch 66 (HEAD 50d9a86, 601 committed records)
+
+Scope: 12 source URLs in the 7 records added in batch 66 (endometriosis, scabies, schistosomiasis, self-care, shingles, sickle cell disease, social determinants). Same method as section 16.
+
+Result: 12 of 12 return HTTP 200.
+
+| URL | HTTP | Bytes | sha256 (12) | Visible date | Records citing |
+|---|---|---|---|---|---|
+| https://medlineplus.gov/scabies.html | 200 | 69057 | e53c11c37d8d | January 7, 2025 | med:scabies-medlineplus-nhs-who |
+| https://medlineplus.gov/sicklecelldisease.html | 200 | 140121 | 024d642f6651 | September 6, 2024 | med:sickle-cell-disease-medlineplus-nhs-who |
+| https://www.nhs.uk/conditions/endometriosis/ | 200 | 42823 | 636ad294446c | 2026-04-29 | med:endometriosis-nhs-who |
+| https://www.nhs.uk/conditions/scabies/ | 200 | 42293 | 1bc714e67863 | 2025-06-02 | med:scabies-medlineplus-nhs-who |
+| https://www.nhs.uk/conditions/sickle-cell-disease/ | 200 | 50151 | fedf31b9af9d | 2026-11-10 | med:sickle-cell-disease-medlineplus-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/endometriosis | 200 | 208195 | ce6da92e651d | 2025-10-15 | med:endometriosis-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/scabies | 200 | 226051 | d2880c97d1ca | 2023-05-31 | med:scabies-medlineplus-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/schistosomiasis | 200 | 218737 | df7c4311dbb7 | 2026-02-23 | med:schistosomiasis-who |
+| https://www.who.int/news-room/fact-sheets/detail/self-care-health-interventions | 200 | 203762 | da1f2c9ec3af | 2026-06-03 | med:self-care-who |
+| https://www.who.int/news-room/fact-sheets/detail/shingles-(herpes-zoster) | 200 | 203307 | 2e22a0f798e3 | 2025-03-24 | med:shingles-who |
+| https://www.who.int/news-room/fact-sheets/detail/sickle-cell-disease | 200 | 202194 | 6f62f2873592 | 2025-08-06 | med:sickle-cell-disease-medlineplus-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health | 200 | 211198 | ed0b9a7fa397 | 2025-05-06 | med:social-determinants-health-who |
+
+## 18. Citation run for records added in B-GAP batches 67 and 68 (HEAD 1bbf2d4, 616 committed records)
+
+Scope: 19 source URLs in the 15 records added in batches 67 (7 records) and 68 (8 records). Same method as section 16.
+
+Result: 19 of 19 return HTTP 200.
+
+| URL | HTTP | Bytes | sha256 (12) | Visible date | Records citing |
+|---|---|---|---|---|---|
+| https://medlineplus.gov/syphilis.html | 200 | 84623 | 95135b3c442a | June 5, 2024 | med:syphilis-medlineplus-nhs-who |
+| https://medlineplus.gov/trichomoniasis.html | 200 | 63134 | daa5b06e257e | June 5, 2024 | med:trichomoniasis-medlineplus-nhs-who |
+| https://www.nhs.uk/conditions/syphilis/ | 200 | 42888 | 99a190866198 | 2026-07-02 | med:syphilis-medlineplus-nhs-who |
+| https://www.nhs.uk/conditions/trichomoniasis/ | 200 | 38311 | 6a00d0ef311d | 2025-07-18 | med:trichomoniasis-medlineplus-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/sodium-reduction | 200 | 212382 | 456c7f8af05c | 2026-05-11 | med:sodium-reduction-who |
+| https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections | 200 | 208001 | ad7e60429628 | 2023-01-18 | med:soil-transmitted-helminth-who |
+| https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury | 200 | 214111 | 83eca3fe23b5 | 2024-04-16 | med:spinal-cord-injury-who |
+| https://www.who.int/news-room/fact-sheets/detail/sporotrichosis | 200 | 201889 | 6f3b582585a6 | 2023-11-15 | med:sporotrichosis-who |
+| https://www.who.int/news-room/fact-sheets/detail/substandard-and-falsified-medical-products | 200 | 212677 | fec388729fba | 2024-12-03 | med:substandard-falsified-medical-products-who |
+| https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries | 200 | 207078 | a092a94b5318 | 2025-08-14 | med:sugars-dental-caries-who |
+| https://www.who.int/news-room/fact-sheets/detail/syphilis | 200 | 213626 | 11c609353680 | 2025-05-29 | med:syphilis-medlineplus-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/taeniasis-cysticercosis | 200 | 209913 | b20a0a8c29a2 | 2026-11-24 | med:taeniasis-cysticercosis-who |
+| https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death | 200 | 215231 | a1dae9a2701d | 2026-10-02 | med:top-10-causes-of-death-who |
+| https://www.who.int/news-room/fact-sheets/detail/trans-fat | 200 | 205778 | 0634f8b7fe70 | 2024-01-24 | med:trans-fat-who |
+| https://www.who.int/news-room/fact-sheets/detail/trichomoniasis | 200 | 204760 | c70b31a5fd62 | 2025-11-21 | med:trichomoniasis-medlineplus-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/trypanosomiasis-human-african-(sleeping-sickness) | 200 | 207270 | ef08e0ba8938 | 2023-05-02 | med:trypanosomiasis-human-african-who |
+| https://www.who.int/news-room/fact-sheets/detail/tungiasis | 200 | 213046 | 2aea266e51a8 | 2023-04-28 | med:tungiasis-who |
+| https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc) | 200 | 199599 | b253113327e8 | 2025-12-05 | med:universal-health-coverage-who |
+| https://www.who.int/news-room/fact-sheets/detail/urban-health | 200 | 205481 | 431854d318a8 | 2025-03-19 | med:urban-health-who |
+
+## 19. Citation run for records added in B-GAP batch 69 (HEAD fcd535a, 624 committed records)
+
+Scope: 11 source URLs in the 8 records added in batch 69. Same method as section 16. The WHO yellow fever source was read from the cache of an earlier fetch in the batch (cache 270), and was refetched in this run.
+
+Result: 11 of 11 return HTTP 200.
+
+| URL | HTTP | Bytes | sha256 (12) | Visible date | Records citing |
+|---|---|---|---|---|---|
+| https://medlineplus.gov/westnilevirus.html | 200 | 76100 | e80cf0386da9 | February 3, 2025 | med:west-nile-virus-medlineplus-who |
+| https://medlineplus.gov/wildfires.html | 200 | 49958 | 371d8ba57eea | January 14, 2025 | med:wildfires-medlineplus-who |
+| https://www.nhs.uk/conditions/yellow-fever/ | 200 | 36816 | 7fe7a9651b05 | 2026-07-14 | med:yellow-fever-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases | 200 | 320989 | 4b53bd513e4b | 2024-09-26 | med:vector-borne-diseases-who |
+| https://www.who.int/news-room/fact-sheets/detail/violence-against-women | 200 | 217188 | 70a49da67cc6 | 2026-06-18 | med:violence-against-women-who |
+| https://www.who.int/news-room/fact-sheets/detail/west-nile-virus | 200 | 197596 | c68745c84078 | 2026-11-25 | med:west-nile-virus-medlineplus-who |
+| https://www.who.int/news-room/fact-sheets/detail/white-phosphorus | 200 | 199649 | cbd4cb3d6587 | 2026-10-13 | med:white-phosphorus-who |
+| https://www.who.int/news-room/fact-sheets/detail/wildfires-and-health | 200 | 215596 | 5b75e7144b15 | 2026-07-31 | med:wildfires-medlineplus-who |
+| https://www.who.int/news-room/fact-sheets/detail/yaws | 200 | 215226 | d109c44173ef | 2023-01-12 | med:yaws-who |
+| https://www.who.int/news-room/fact-sheets/detail/yellow-fever | 200 | 197821 | 50bf22d44ee3 | 2025-10-20 | med:yellow-fever-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/youth-violence | 200 | 202963 | 4a7fd91dfab6 | 2026-05-08 | med:youth-violence-who |
+
+## 20. Citation run for records added in B-GAP batches 70 to 72 (HEAD 10c8ba1, 647 committed records)
+
+Scope: 25 source URLs in the 23 records added in batches 70 (8), 71 (8) and 72 (7). Same method as section 16.
+
+Result: 25 of 25 return HTTP 200.
+
+| URL | HTTP | Bytes | sha256 (12) | Visible date | Records citing |
+|---|---|---|---|---|---|
+| https://medlineplus.gov/a1c.html | 200 | 45515 | 0f23c4130a91 | April 6, 2023 | med:a1c-medlineplus |
+| https://medlineplus.gov/abdominalpain.html | 200 | 82042 | e3333bfa2971 | September 23, 2025 | med:abdominal-pain-medlineplus |
+| https://medlineplus.gov/abscess.html | 200 | 100176 | e002e73b76d4 | October 12, 2024 | med:abscess-medlineplus |
+| https://medlineplus.gov/acousticneuroma.html | 200 | 81550 | 1fd25a8aedc1 | December 4, 2025 | med:acoustic-neuroma-medlineplus |
+| https://medlineplus.gov/acupuncture.html | 200 | 48378 | 5fab80a59db2 | November 16, 2025 | med:acupuncture-medlineplus |
+| https://medlineplus.gov/acutebronchitis.html | 200 | 86466 | 802b7a865318 | September 23, 2025 | med:acute-bronchitis-medlineplus |
+| https://medlineplus.gov/acuteflaccidmyelitis.html | 200 | 39654 | b3516c5db2d3 | January 19, 2024 | med:acute-flaccid-myelitis-medlineplus |
+| https://medlineplus.gov/addisondisease.html | 200 | 79128 | 27ca02f00f10 | June 29, 2025 | med:addison-disease-medlineplus |
+| https://medlineplus.gov/adenoids.html | 200 | 75267 | bee355965da6 | January 19, 2024 | med:adenoids-medlineplus |
+| https://medlineplus.gov/adhesions.html | 200 | 71503 | b9b4ce49d770 | December 2, 2025 | med:adhesions-medlineplus |
+| https://medlineplus.gov/adrenalglanddisorders.html | 200 | 148158 | e59f1d9f6ee3 | January 19, 2024 | med:adrenal-gland-disorders-medlineplus |
+| https://medlineplus.gov/zikavirus.html | 200 | 75767 | 810208a97131 | October 18, 2026 | med:zika-virus-medlineplus-nhs-who |
+| https://www.nhs.uk/conditions/acanthosis-nigricans/ | 200 | 38443 | 1a35231624fe | 2026-09-07 | med:acanthosis-nigricans-nhs |
+| https://www.nhs.uk/conditions/achalasia/ | 200 | 26443 | 04a761cacf7f | 2026-10-05 | med:achalasia-nhs |
+| https://www.nhs.uk/conditions/acoustic-neuroma/ | 200 | 24898 | d9b5ba08aaef | 2025-07-21 | med:acoustic-neuroma-nhs |
+| https://www.nhs.uk/conditions/acromegaly/ | 200 | 31303 | 26fff5e43a22 | 2025-07-21 | med:acromegaly-nhs |
+| https://www.nhs.uk/conditions/actinic-keratoses/ | 200 | 35471 | 24b48c5c8ca6 | 2025-05-14 | med:actinic-keratoses-nhs |
+| https://www.nhs.uk/conditions/actinomycosis/ | 200 | 29153 | 3d0f23b585c9 | 2023-08-02 | med:actinomycosis-nhs |
+| https://www.nhs.uk/conditions/acute-cholecystitis/ | 200 | 31963 | c6920b7c0688 | 2026-06-25 | med:acute-cholecystitis-nhs |
+| https://www.nhs.uk/conditions/acute-pancreatitis/ | 200 | 39020 | 6096524449dd | 2026-03-18 | med:acute-pancreatitis-nhs |
+| https://www.nhs.uk/conditions/addisons-disease/ | 200 | 45160 | 1e29bddd1462 | 2026-11-02 | med:addisons-disease-nhs |
+| https://www.nhs.uk/conditions/adenomyosis/ | 200 | 40191 | 15c27ea2a670 | 2026-11-03 | med:adenomyosis-nhs |
+| https://www.nhs.uk/conditions/zika/ | 200 | 39415 | 2e56eda9428b | 2026-07-14 | med:zika-virus-medlineplus-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/zika-virus | 200 | 210500 | 9883605fc1f7 | 2025-11-06 | med:zika-virus-medlineplus-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/zoonoses | 200 | 204890 | d5e8f06f4075 | 2026-12-01 | med:zoonoses-who |

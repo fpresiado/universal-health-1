@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "cef4a4e",
+ "generated_from_commit": "10c8ba1",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -122,6 +122,90 @@
   ],
   "NHS:adhd-children-teenagers": [
    "med:adhd-diagnosis-management"
+  ],
+  "NHS:anal-cancer": [
+   "med:anal-cancer-medlineplus"
+  ],
+  "NHS:bile-duct-cancer": [
+   "med:bile-duct-cancer-medlineplus"
+  ],
+  "NHS:bladder-cancer": [
+   "med:bladder-cancer-medlineplus"
+  ],
+  "NHS:bone-cancer": [
+   "med:bone-cancer-medlineplus"
+  ],
+  "NHS:breast-cancer-in-men": [
+   "med:male-breast-cancer-medlineplus"
+  ],
+  "NHS:vulval-cancer": [
+   "med:vulvar-cancer-medlineplus"
+  ],
+  "NHS:autism": [
+   "med:autism-spectrum-disorder-medlineplus"
+  ],
+  "NHS:gallbladder-cancer": [
+   "med:gallbladder-cancer-medlineplus"
+  ],
+  "NHS:hodgkin-lymphoma": [
+   "med:hodgkin-lymphoma-medlineplus"
+  ],
+  "NHS:kidney-cancer": [
+   "med:kidney-cancer-medlineplus"
+  ],
+  "NHS:laryngeal-cancer": [
+   "med:throat-cancer-medlineplus"
+  ],
+  "NHS:liver-cancer": [
+   "med:liver-cancer-medlineplus"
+  ],
+  "NHS:non-hodgkin-lymphoma": [
+   "med:lymphoma-medlineplus"
+  ],
+  "NHS:malignant-brain-tumour": [
+   "med:brain-tumors-medlineplus"
+  ],
+  "NHS:mesothelioma": [
+   "med:mesothelioma-medlineplus"
+  ],
+  "NHS:mouth-cancer": [
+   "med:oral-cancer-medlineplus"
+  ],
+  "NHS:myeloma": [
+   "med:multiple-myeloma-medlineplus"
+  ],
+  "NHS:nasal-and-sinus-cancer": [
+   "med:nasal-cancer-medlineplus"
+  ],
+  "NHS:non-melanoma-skin-cancer": [
+   "med:skin-cancer-medlineplus"
+  ],
+  "NHS:oesophageal-cancer": [
+   "med:esophageal-cancer-medlineplus"
+  ],
+  "NHS:soft-tissue-sarcoma": [
+   "med:soft-tissue-sarcoma-medlineplus"
+  ],
+  "NHS:stomach-cancer": [
+   "med:stomach-cancer-medlineplus"
+  ],
+  "NHS:testicular-cancer": [
+   "med:testicular-cancer-medlineplus"
+  ],
+  "NHS:acute-lymphoblastic-leukaemia": [
+   "med:acute-lymphocytic-leukaemia-medlineplus"
+  ],
+  "NHS:acute-myeloid-leukaemia": [
+   "med:acute-myeloid-leukaemia-medlineplus"
+  ],
+  "NHS:chronic-myeloid-leukaemia": [
+   "med:chronic-myeloid-leukaemia-medlineplus"
+  ],
+  "NHS:thyroid-cancer": [
+   "med:thyroid-cancer-medlineplus"
+  ],
+  "NHS:dementia": [
+   "med:dementia"
   ]
  },
  "items": [
@@ -144,8 +228,10 @@
    "slug": "acanthosis-nigricans",
    "name": "Acanthosis nigricans",
    "url": "https://www.nhs.uk/conditions/acanthosis-nigricans/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:acanthosis-nigricans-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -156,8 +242,10 @@
    "slug": "achalasia",
    "name": "Achalasia",
    "url": "https://www.nhs.uk/conditions/achalasia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:achalasia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -196,8 +284,10 @@
    "slug": "acoustic-neuroma",
    "name": "Acoustic neuroma (vestibular schwannoma)",
    "url": "https://www.nhs.uk/conditions/acoustic-neuroma/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:acoustic-neuroma-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -208,8 +298,10 @@
    "slug": "acromegaly",
    "name": "Acromegaly",
    "url": "https://www.nhs.uk/conditions/acromegaly/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:acromegaly-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -220,8 +312,10 @@
    "slug": "actinic-keratoses",
    "name": "Actinic keratoses (solar keratoses)",
    "url": "https://www.nhs.uk/conditions/actinic-keratoses/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:actinic-keratoses-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -232,8 +326,10 @@
    "slug": "actinomycosis",
    "name": "Actinomycosis",
    "url": "https://www.nhs.uk/conditions/actinomycosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:actinomycosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -244,8 +340,10 @@
    "slug": "acute-cholecystitis",
    "name": "Acute cholecystitis",
    "url": "https://www.nhs.uk/conditions/acute-cholecystitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:acute-cholecystitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -272,7 +370,9 @@
    "url": "https://www.nhs.uk/conditions/acute-lymphoblastic-leukaemia/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:acute-lymphocytic-leukaemia-medlineplus"
+   ],
    "title_candidates": [
     "med:acute-lymphocytic-leukaemia-medlineplus",
     "med:acute-myeloid-leukaemia-medlineplus"
@@ -287,7 +387,9 @@
    "url": "https://www.nhs.uk/conditions/acute-myeloid-leukaemia/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:acute-myeloid-leukaemia-medlineplus"
+   ],
    "title_candidates": [
     "med:acute-lymphocytic-leukaemia-medlineplus",
     "med:acute-myeloid-leukaemia-medlineplus",
@@ -301,8 +403,10 @@
    "slug": "acute-pancreatitis",
    "name": "Acute pancreatitis",
    "url": "https://www.nhs.uk/conditions/acute-pancreatitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:acute-pancreatitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -325,8 +429,10 @@
    "slug": "addisons-disease",
    "name": "Addison's disease",
    "url": "https://www.nhs.uk/conditions/addisons-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:addisons-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -337,8 +443,10 @@
    "slug": "adenomyosis",
    "name": "Adenomyosis",
    "url": "https://www.nhs.uk/conditions/adenomyosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:adenomyosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -527,7 +635,9 @@
    "url": "https://www.nhs.uk/conditions/anal-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:anal-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:anal-cancer-medlineplus"
    ],
@@ -843,7 +953,9 @@
    "url": "https://www.nhs.uk/conditions/autism/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:autism-spectrum-disorder-medlineplus"
+   ],
    "title_candidates": [],
    "safety": "mental health",
    "body_system": "mental and behavioural"
@@ -979,7 +1091,9 @@
    "url": "https://www.nhs.uk/conditions/bile-duct-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:bile-duct-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:bile-duct-cancer-medlineplus"
    ],
@@ -1029,7 +1143,9 @@
    "url": "https://www.nhs.uk/conditions/bladder-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:bladder-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:bladder-cancer-medlineplus"
    ],
@@ -1103,7 +1219,9 @@
    "url": "https://www.nhs.uk/conditions/bone-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:bone-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:bone-cancer-medlineplus"
    ],
@@ -1243,7 +1361,9 @@
    "url": "https://www.nhs.uk/conditions/breast-cancer-in-men/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:male-breast-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:breast-cancer",
     "med:breast-cancer-who-factsheet",
@@ -1838,7 +1958,9 @@
    "url": "https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:chronic-myeloid-leukaemia-medlineplus"
+   ],
    "title_candidates": [
     "med:acute-myeloid-leukaemia-medlineplus",
     "med:chronic-lymphocytic-leukaemia",
@@ -2318,7 +2440,9 @@
    "url": "https://www.nhs.uk/conditions/dementia/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:dementia"
+   ],
    "title_candidates": [],
    "safety": "mental health",
    "body_system": "mental and behavioural"
@@ -2796,8 +2920,10 @@
    "slug": "endometriosis",
    "name": "Endometriosis",
    "url": "https://www.nhs.uk/conditions/endometriosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:endometriosis-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3236,7 +3362,9 @@
    "url": "https://www.nhs.uk/conditions/gallbladder-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:gallbladder-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:gallbladder-cancer-medlineplus"
    ],
@@ -3811,8 +3939,10 @@
    "slug": "hepatitis-a",
    "name": "Hepatitis A",
    "url": "https://www.nhs.uk/conditions/hepatitis-a/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hepatitis-a-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4031,7 +4161,9 @@
    "url": "https://www.nhs.uk/conditions/hodgkin-lymphoma/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:hodgkin-lymphoma-medlineplus"
+   ],
    "title_candidates": [
     "med:hodgkin-lymphoma-medlineplus"
    ],
@@ -4437,7 +4569,9 @@
    "url": "https://www.nhs.uk/conditions/kidney-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:kidney-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:kidney-cancer-medlineplus"
    ],
@@ -4575,7 +4709,9 @@
    "url": "https://www.nhs.uk/conditions/laryngeal-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:throat-cancer-medlineplus"
+   ],
    "title_candidates": [],
    "safety": "cancer",
    "body_system": "cancer"
@@ -4733,7 +4869,9 @@
    "url": "https://www.nhs.uk/conditions/liver-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:liver-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:liver-cancer-medlineplus"
    ],
@@ -4938,7 +5076,9 @@
    "url": "https://www.nhs.uk/conditions/malignant-brain-tumour/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:brain-tumors-medlineplus"
+   ],
    "title_candidates": [],
    "safety": "cancer",
    "body_system": "cancer"
@@ -5110,7 +5250,9 @@
    "url": "https://www.nhs.uk/conditions/mesothelioma/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:mesothelioma-medlineplus"
+   ],
    "title_candidates": [],
    "safety": "cancer",
    "body_system": "cancer"
@@ -5250,7 +5392,9 @@
    "url": "https://www.nhs.uk/conditions/mouth-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:oral-cancer-medlineplus"
+   ],
    "title_candidates": [],
    "safety": "cancer",
    "body_system": "cancer"
@@ -5274,8 +5418,10 @@
    "slug": "mpox",
    "name": "Mpox",
    "url": "https://www.nhs.uk/conditions/mpox/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mpox-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5386,7 +5532,9 @@
    "url": "https://www.nhs.uk/conditions/myeloma/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:multiple-myeloma-medlineplus"
+   ],
    "title_candidates": [],
    "safety": "cancer",
    "body_system": "cancer"
@@ -5422,7 +5570,9 @@
    "url": "https://www.nhs.uk/conditions/nasal-and-sinus-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:nasal-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:nasal-cancer-medlineplus"
    ],
@@ -5604,7 +5754,9 @@
    "url": "https://www.nhs.uk/conditions/non-hodgkin-lymphoma/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:lymphoma-medlineplus"
+   ],
    "title_candidates": [
     "med:hodgkin-lymphoma-medlineplus"
    ],
@@ -5618,7 +5770,9 @@
    "url": "https://www.nhs.uk/conditions/non-melanoma-skin-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:skin-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:melanoma-skin-cancer",
     "med:skin-cancer-medlineplus"
@@ -5693,7 +5847,9 @@
    "url": "https://www.nhs.uk/conditions/oesophageal-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:esophageal-cancer-medlineplus"
+   ],
    "title_candidates": [],
    "safety": "cancer",
    "body_system": "cancer"
@@ -6798,8 +6954,10 @@
    "slug": "scabies",
    "name": "Scabies",
    "url": "https://www.nhs.uk/conditions/scabies/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scabies-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6994,14 +7152,14 @@
    "slug": "sickle-cell-disease",
    "name": "Sickle cell disease",
    "url": "https://www.nhs.uk/conditions/sickle-cell-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sickle-cell-disease-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [
     "med:sickle-cell-disease"
    ],
-   "title_candidates": [
-    "med:sickle-cell-disease"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "blood and immune system"
   },
@@ -7162,7 +7320,9 @@
    "url": "https://www.nhs.uk/conditions/soft-tissue-sarcoma/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:soft-tissue-sarcoma-medlineplus"
+   ],
    "title_candidates": [
     "med:soft-tissue-sarcoma-medlineplus"
    ],
@@ -7284,7 +7444,9 @@
    "url": "https://www.nhs.uk/conditions/stomach-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:stomach-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:stomach-cancer-medlineplus"
    ],
@@ -7420,8 +7582,10 @@
    "slug": "syphilis",
    "name": "Syphilis",
    "url": "https://www.nhs.uk/conditions/syphilis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:syphilis-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7508,7 +7672,9 @@
    "url": "https://www.nhs.uk/conditions/testicular-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:testicular-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:testicular-cancer-medlineplus"
    ],
@@ -7598,7 +7764,9 @@
    "url": "https://www.nhs.uk/conditions/thyroid-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:thyroid-cancer-medlineplus"
+   ],
    "title_candidates": [
     "med:thyroid-cancer-medlineplus"
    ],
@@ -7748,8 +7916,10 @@
    "slug": "trichomoniasis",
    "name": "Trichomoniasis",
    "url": "https://www.nhs.uk/conditions/trichomoniasis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:trichomoniasis-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8126,7 +8296,9 @@
    "url": "https://www.nhs.uk/conditions/vulval-cancer/",
    "covered": false,
    "cited_by": [],
-   "manual_alias_records": [],
+   "manual_alias_records": [
+    "med:vulvar-cancer-medlineplus"
+   ],
    "title_candidates": [],
    "safety": "cancer",
    "body_system": "cancer"
@@ -8212,8 +8384,10 @@
    "slug": "yellow-fever",
    "name": "Yellow fever",
    "url": "https://www.nhs.uk/conditions/yellow-fever/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:yellow-fever-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8224,8 +8398,10 @@
    "slug": "zika",
    "name": "Zika virus",
    "url": "https://www.nhs.uk/conditions/zika/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:zika-virus-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8460,8 +8636,10 @@
    "slug": "autism-spectrum-disorders",
    "name": "Autism",
    "url": "https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:autism-spectrum-disorders-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "mental health",
@@ -8726,8 +8904,10 @@
    "slug": "chikungunya",
    "name": "Chikungunya",
    "url": "https://www.who.int/news-room/fact-sheets/detail/chikungunya",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chikungunya-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8794,8 +8974,10 @@
    "slug": "chlamydia",
    "name": "Chlamydia",
    "url": "https://www.who.int/news-room/fact-sheets/detail/chlamydia",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chlamydia-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8862,12 +9044,12 @@
    "slug": "climate-change-and-health",
    "name": "Climate change",
    "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-and-health",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:climate-change-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:climate-change-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -9160,12 +9342,12 @@
    "slug": "drinking-water",
    "name": "Drinking-water",
    "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:drinking-water-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:drinking-water-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -9300,8 +9482,10 @@
    "slug": "endometriosis",
    "name": "Endometriosis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:endometriosis-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9396,12 +9580,12 @@
    "slug": "food-safety",
    "name": "Food safety",
    "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:food-safety-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:food-safety-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -9491,9 +9675,9 @@
   },
   {
    "index": "WHO",
-   "slug": "guillain-barr&",
+   "slug": "guillain-barr%26",
    "name": "Guillain–Barré syndrome",
-   "url": "https://www.who.int/news-room/fact-sheets/detail/guillain-barr&",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/guillain-barr%26",
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
@@ -9508,8 +9692,10 @@
    "slug": "hantavirus",
    "name": "Hantavirus",
    "url": "https://www.who.int/news-room/fact-sheets/detail/hantavirus",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hantavirus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9591,8 +9777,10 @@
    "slug": "hepatitis-a",
    "name": "Hepatitis A",
    "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hepatitis-a-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9813,8 +10001,10 @@
    "slug": "infertility",
    "name": "Infertility",
    "url": "https://www.who.int/news-room/fact-sheets/detail/infertility",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:infertility-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9825,8 +10015,10 @@
    "slug": "influenza-(avian-and-other-zoonotic)",
    "name": "Influenza (avian and other zoonotic)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(avian-and-other-zoonotic)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:influenza-zoonotic-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9893,12 +10085,12 @@
    "slug": "japanese-encephalitis",
    "name": "Japanese encephalitis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/japanese-encephalitis",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:japanese-encephalitis-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:japanese-encephalitis-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -9963,8 +10155,10 @@
    "slug": "leishmaniasis",
    "name": "Leishmaniasis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/leishmaniasis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:leishmaniasis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9989,8 +10183,10 @@
    "slug": "listeriosis",
    "name": "Listeriosis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/listeriosis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:listeriosis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10127,8 +10323,10 @@
    "slug": "menopause",
    "name": "Menopause",
    "url": "https://www.who.int/news-room/fact-sheets/detail/menopause",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:menopause-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10224,8 +10422,10 @@
    "slug": "mercury-and-health",
    "name": "Mercury",
    "url": "https://www.who.int/news-room/fact-sheets/detail/mercury-and-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mercury-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10264,8 +10464,10 @@
    "slug": "mpox",
    "name": "Mpox",
    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mpox-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10599,13 +10801,12 @@
    "slug": "patient-safety",
    "name": "Patient safety",
    "url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:acupuncture-chronic-pain",
-    "med:patient-safety-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:patient-safety-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -10642,8 +10843,10 @@
    "slug": "plague",
    "name": "Plague",
    "url": "https://www.who.int/news-room/fact-sheets/detail/plague",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:plague-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10823,8 +11026,10 @@
    "slug": "radon-and-health",
    "name": "Radon",
    "url": "https://www.who.int/news-room/fact-sheets/detail/radon-and-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:radon-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10863,8 +11068,10 @@
    "slug": "rehabilitation",
    "name": "Rehabilitation",
    "url": "https://www.who.int/news-room/fact-sheets/detail/rehabilitation",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rehabilitation-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10875,12 +11082,12 @@
    "slug": "respiratory-syncytial-virus-(rsv)",
    "name": "Respiratory syncytial virus (RSV)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus-(rsv)",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:rsv-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:rsv-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "infection"
   },
@@ -10931,8 +11138,10 @@
    "slug": "ringworm-(tinea)",
    "name": "Ringworm (tinea)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/ringworm-(tinea)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ringworm-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10957,8 +11166,10 @@
    "slug": "rubella",
    "name": "Rubella",
    "url": "https://www.who.int/news-room/fact-sheets/detail/rubella",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rubella-medlineplus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10969,8 +11180,10 @@
    "slug": "salmonella-(non-typhoidal)",
    "name": "Salmonella (non-typhoidal)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/salmonella-(non-typhoidal)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:salmonella-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10981,8 +11194,10 @@
    "slug": "sand-and-dust-storms",
    "name": "Sand and dust storms",
    "url": "https://www.who.int/news-room/fact-sheets/detail/sand-and-dust-storms",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sand-dust-storms-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10993,8 +11208,10 @@
    "slug": "sanitation",
    "name": "Sanitation",
    "url": "https://www.who.int/news-room/fact-sheets/detail/sanitation",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sanitation-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11005,8 +11222,10 @@
    "slug": "scabies",
    "name": "Scabies",
    "url": "https://www.who.int/news-room/fact-sheets/detail/scabies",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scabies-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11017,8 +11236,10 @@
    "slug": "schistosomiasis",
    "name": "Schistosomiasis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/schistosomiasis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:schistosomiasis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11043,8 +11264,10 @@
    "slug": "self-care-health-interventions",
    "name": "Self-care for health and well-being",
    "url": "https://www.who.int/news-room/fact-sheets/detail/self-care-health-interventions",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:self-care-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11083,8 +11306,10 @@
    "slug": "shingles-(herpes-zoster)",
    "name": "Shingles (herpes zoster)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/shingles-(herpes-zoster)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:shingles-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11095,14 +11320,14 @@
    "slug": "sickle-cell-disease",
    "name": "Sickle-cell disease",
    "url": "https://www.who.int/news-room/fact-sheets/detail/sickle-cell-disease",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sickle-cell-disease-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [
     "med:sickle-cell-disease"
    ],
-   "title_candidates": [
-    "med:sickle-cell-disease"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "blood and immune system"
   },
@@ -11125,12 +11350,12 @@
    "slug": "social-determinants-of-health",
    "name": "Social determinants of health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:commercial-determinants-who"
+   "covered": true,
+   "cited_by": [
+    "med:social-determinants-health-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -11139,8 +11364,10 @@
    "slug": "sodium-reduction",
    "name": "Sodium reduction",
    "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sodium-reduction-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11151,8 +11378,10 @@
    "slug": "soil-transmitted-helminth-infections",
    "name": "Soil-transmitted helminth infections",
    "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:soil-transmitted-helminth-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11163,14 +11392,14 @@
    "slug": "spinal-cord-injury",
    "name": "Spinal cord injury",
    "url": "https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:spinal-cord-injury-who"
+   ],
    "manual_alias_records": [
     "med:spinal-cord-injury"
    ],
-   "title_candidates": [
-    "med:spinal-cord-injury"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -11179,8 +11408,10 @@
    "slug": "sporotrichosis",
    "name": "Sporotrichosis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/sporotrichosis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sporotrichosis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11205,8 +11436,10 @@
    "slug": "substandard-and-falsified-medical-products",
    "name": "Substandard and falsified medical products",
    "url": "https://www.who.int/news-room/fact-sheets/detail/substandard-and-falsified-medical-products",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:substandard-falsified-medical-products-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11217,12 +11450,12 @@
    "slug": "sugars-and-dental-caries",
    "name": "Sugars and dental caries",
    "url": "https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:dental-caries-silver-diamine-fluoride"
+   "covered": true,
+   "cited_by": [
+    "med:sugars-dental-caries-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "mouth and teeth"
   },
@@ -11245,8 +11478,10 @@
    "slug": "syphilis",
    "name": "Syphilis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/syphilis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:syphilis-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11257,8 +11492,10 @@
    "slug": "taeniasis-cysticercosis",
    "name": "Taeniasis and cysticercosis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/taeniasis-cysticercosis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:taeniasis-cysticercosis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11283,8 +11520,10 @@
    "slug": "the-top-10-causes-of-death",
    "name": "The top 10 causes of death",
    "url": "https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:top-10-causes-of-death-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11323,8 +11562,10 @@
    "slug": "trans-fat",
    "name": "Trans fat",
    "url": "https://www.who.int/news-room/fact-sheets/detail/trans-fat",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:trans-fat-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11335,8 +11576,10 @@
    "slug": "trichomoniasis",
    "name": "Trichomoniasis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/trichomoniasis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:trichomoniasis-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11347,8 +11590,10 @@
    "slug": "trypanosomiasis-human-african-(sleeping-sickness)",
    "name": "Trypanosomiasis, human African (sleeping sickness)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/trypanosomiasis-human-african-(sleeping-sickness)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:trypanosomiasis-human-african-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11373,8 +11618,10 @@
    "slug": "tungiasis",
    "name": "Tungiasis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/tungiasis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tungiasis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11413,8 +11660,10 @@
    "slug": "universal-health-coverage-(uhc)",
    "name": "Universal health coverage (UHC)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:universal-health-coverage-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11425,8 +11674,10 @@
    "slug": "urban-health",
    "name": "Urban health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/urban-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:urban-health-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11437,8 +11688,10 @@
    "slug": "vector-borne-diseases",
    "name": "Vector-borne diseases",
    "url": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vector-borne-diseases-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11463,12 +11716,12 @@
    "slug": "violence-against-women",
    "name": "Violence against women",
    "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-women",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:violence-against-children"
+   "covered": true,
+   "cited_by": [
+    "med:violence-against-women-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -11477,8 +11730,10 @@
    "slug": "west-nile-virus",
    "name": "West Nile virus",
    "url": "https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:west-nile-virus-medlineplus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11489,8 +11744,10 @@
    "slug": "white-phosphorus",
    "name": "White phosphorus",
    "url": "https://www.who.int/news-room/fact-sheets/detail/white-phosphorus",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:white-phosphorus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11501,8 +11758,10 @@
    "slug": "wildfires-and-health",
    "name": "Wildfires",
    "url": "https://www.who.int/news-room/fact-sheets/detail/wildfires-and-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:wildfires-medlineplus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11513,8 +11772,10 @@
    "slug": "yaws",
    "name": "Yaws",
    "url": "https://www.who.int/news-room/fact-sheets/detail/yaws",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:yaws-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11525,8 +11786,10 @@
    "slug": "yellow-fever",
    "name": "Yellow fever",
    "url": "https://www.who.int/news-room/fact-sheets/detail/yellow-fever",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:yellow-fever-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11537,8 +11800,10 @@
    "slug": "youth-violence",
    "name": "Youth violence",
    "url": "https://www.who.int/news-room/fact-sheets/detail/youth-violence",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:youth-violence-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11549,8 +11814,10 @@
    "slug": "zika-virus",
    "name": "Zika virus",
    "url": "https://www.who.int/news-room/fact-sheets/detail/zika-virus",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:zika-virus-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11561,8 +11828,10 @@
    "slug": "zoonoses",
    "name": "Zoonoses",
    "url": "https://www.who.int/news-room/fact-sheets/detail/zoonoses",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:zoonoses-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11573,8 +11842,10 @@
    "slug": "a1c",
    "name": "A1C",
    "url": "https://medlineplus.gov/a1c.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:a1c-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11585,12 +11856,12 @@
    "slug": "abdominalpain",
    "name": "Abdominal Pain",
    "url": "https://medlineplus.gov/abdominalpain.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:abdominal-pain-adults"
+   "covered": true,
+   "cited_by": [
+    "med:abdominal-pain-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -11613,8 +11884,10 @@
    "slug": "abscess",
    "name": "Abscess",
    "url": "https://medlineplus.gov/abscess.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:abscess-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11639,8 +11912,10 @@
    "slug": "acousticneuroma",
    "name": "Acoustic Neuroma",
    "url": "https://medlineplus.gov/acousticneuroma.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:acoustic-neuroma-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11651,8 +11926,10 @@
    "slug": "acupuncture",
    "name": "Acupuncture",
    "url": "https://medlineplus.gov/acupuncture.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:acupuncture-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11663,8 +11940,10 @@
    "slug": "acutebronchitis",
    "name": "Acute Bronchitis",
    "url": "https://medlineplus.gov/acutebronchitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:acute-bronchitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11675,8 +11954,10 @@
    "slug": "acuteflaccidmyelitis",
    "name": "Acute Flaccid Myelitis",
    "url": "https://medlineplus.gov/acuteflaccidmyelitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:acute-flaccid-myelitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11715,8 +11996,10 @@
    "slug": "addisondisease",
    "name": "Addison Disease",
    "url": "https://medlineplus.gov/addisondisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:addison-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11727,8 +12010,10 @@
    "slug": "adenoids",
    "name": "Adenoids",
    "url": "https://medlineplus.gov/adenoids.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:adenoids-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11739,8 +12024,10 @@
    "slug": "adhesions",
    "name": "Adhesions",
    "url": "https://medlineplus.gov/adhesions.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:adhesions-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -11765,12 +12052,12 @@
    "slug": "adrenalglanddisorders",
    "name": "Adrenal Gland Disorders",
    "url": "https://medlineplus.gov/adrenalglanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:adrenal-gland-cancer-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:adrenal-gland-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "hormones and metabolism"
   },
@@ -18306,8 +18593,10 @@
    "slug": "ischemicstroke",
    "name": "Ischemic Stroke",
    "url": "https://medlineplus.gov/ischemicstroke.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ischemic-stroke-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -19197,8 +19486,10 @@
    "slug": "meningitis",
    "name": "Meningitis",
    "url": "https://medlineplus.gov/meningitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:meningitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -21637,7 +21928,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:rsv-nhs"
+    "med:rsv-nhs",
+    "med:rsv-who"
    ],
    "safety": "other",
    "body_system": "infection"
@@ -21783,8 +22075,10 @@
    "slug": "rubella",
    "name": "Rubella",
    "url": "https://medlineplus.gov/rubella.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rubella-medlineplus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21851,6 +22145,7 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:adrenal-gland-disorders-medlineplus",
     "med:salivary-gland-cancer-medlineplus"
    ],
    "safety": "other",
@@ -21885,8 +22180,10 @@
    "slug": "scabies",
    "name": "Scabies",
    "url": "https://medlineplus.gov/scabies.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scabies-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22067,7 +22364,8 @@
     "med:sexually-transmitted-infections"
    ],
    "title_candidates": [
-    "med:sexually-transmitted-infections"
+    "med:sexually-transmitted-infections",
+    "med:soil-transmitted-helminth-who"
    ],
    "safety": "other",
    "body_system": "infection"
@@ -22139,14 +22437,14 @@
    "slug": "sicklecelldisease",
    "name": "Sickle Cell Disease",
    "url": "https://medlineplus.gov/sicklecelldisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sickle-cell-disease-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [
     "med:sickle-cell-disease"
    ],
-   "title_candidates": [
-    "med:sickle-cell-disease"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "blood and immune system"
   },
@@ -22437,7 +22735,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:spinal-cord-injury"
+    "med:spinal-cord-injury",
+    "med:spinal-cord-injury-who"
    ],
    "safety": "other",
    "body_system": "nervous system"
@@ -22815,8 +23114,10 @@
    "slug": "syphilis",
    "name": "Syphilis",
    "url": "https://medlineplus.gov/syphilis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:syphilis-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23435,8 +23736,10 @@
    "slug": "trichomoniasis",
    "name": "Trichomoniasis",
    "url": "https://medlineplus.gov/trichomoniasis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:trichomoniasis-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24191,8 +24494,10 @@
    "slug": "westnilevirus",
    "name": "West Nile Virus",
    "url": "https://medlineplus.gov/westnilevirus.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:west-nile-virus-medlineplus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24219,8 +24524,10 @@
    "slug": "wildfires",
    "name": "Wildfires",
    "url": "https://medlineplus.gov/wildfires.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:wildfires-medlineplus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24345,8 +24652,10 @@
    "slug": "zikavirus",
    "name": "Zika Virus",
    "url": "https://medlineplus.gov/zikavirus.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:zika-virus-medlineplus-nhs-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

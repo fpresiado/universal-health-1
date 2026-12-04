@@ -501,3 +501,207 @@ Method as in section 5: five claims per batch (round-robin across the batch's ne
 | B-GAP 37 | med:blindness-and-vision-impairment-who | bl-c1-prev | insufficient | faithful | passage read |
 
 Result: 85 claims sampled across batches 21 to 37 (17 batches); 0 errors. Full-text searches were needed for 13 claims. The samples test wording and figures only; they are not clinical review.
+
+## 7. B-GAP batches 38 to 57: five claims per batch read by agent A (HEAD 9a44f1d, 114 new records)
+
+Selection: for each batch, five claims taken round-robin across that batch's new records (batch 42 has no new records and is not listed). Each claim was read against the cached source page (acc/ folder, fetched during the citation pass for sections 14 and 15). The matcher column records the automatic passage-matching result, which marked every row "insufficient" because it only checks a short window; the verdict column is the reading by agent A.
+
+| Batch | Record | Claim | Matcher | Verdict | Method |
+|---|---|---|---|---|---|
+| B38 | med:heart-attack-medlineplus-nhs | ha-c1-def | insufficient (matcher) | faithful | passage read |
+| B38 | med:hemorrhagic-stroke-medlineplus | hs-c1-types | insufficient (matcher) | faithful | passage read |
+| B38 | med:burns-medlineplus | bu-c1-causes | insufficient (matcher) | faithful | passage read |
+| B38 | med:concussion-nhs | co-c1-def | insufficient (matcher) | faithful | passage read |
+| B38 | med:drowning-medlineplus | dr-c1-def | insufficient (matcher) | faithful | passage read |
+| B39 | med:children-under-five-mortality-who | cr-c1-u5mr | insufficient (matcher) | faithful | passage read |
+| B39 | med:pulmonary-embolism-medlineplus-nhs | pe-c1-def | insufficient (matcher) | faithful | passage read |
+| B39 | med:stroke-medlineplus | st-c1-def | insufficient (matcher) | faithful | passage read |
+| B39 | med:child-maltreatment-who | cm-c1-def | insufficient (matcher) | faithful | passage read |
+| B39 | med:stroke-rehabilitation-medlineplus | sr-c1-def | insufficient (matcher) | faithful | stroke rehabilitation text read |
+| B40 | med:pulmonary-embolism-medlineplus-nhs | pe-c1-def | insufficient (matcher) | faithful | passage read |
+| B40 | med:anaphylaxis-medlineplus-nhs | ana-c1-onset | insufficient (matcher) | faithful | passage read |
+| B40 | med:adhd-children-nhs | adhd-c1-symptoms | insufficient (matcher) | faithful | passage read |
+| B40 | med:cancer-children-medlineplus | cc-c1-def | insufficient (matcher) | faithful | passage read |
+| B40 | med:asthma-children-medlineplus | ac-c1-onset | insufficient (matcher) | faithful | passage read |
+| B41 | med:cancer-nhs | ca-c1-def | insufficient (matcher) | faithful | grep: "uncontrolled" in description |
+| B41 | med:cancer-nhs | ca-c2-symptoms | insufficient (matcher) | faithful | passage read |
+| B41 | med:cancer-nhs | ca-c3-early | insufficient (matcher) | faithful | passage read |
+| B41 | med:cancer-nhs | ca-c4-causes | insufficient (matcher) | faithful | grep: "anyone can get cancer" |
+| B41 | med:cancer-nhs | ca-c5-types | insufficient (matcher) | faithful | passage read |
+| B43 | med:ambient-air-pollution-who | am-c1-deaths | insufficient (matcher) | faithful | passage read |
+| B43 | med:buruli-ulcer-who | bu-c1-cause | insufficient (matcher) | faithful | grep: "toxin" |
+| B43 | med:mental-health-strengthening-who | mh-c1-def | insufficient (matcher) | faithful | passage read |
+| B43 | med:ambient-air-pollution-who | am-c2-lmic | insufficient (matcher) | faithful | passage read |
+| B43 | med:buruli-ulcer-who | bu-c2-countries | insufficient (matcher) | faithful | passage read |
+| B44 | med:climate-change-medlineplus | cc-c1-def | insufficient (matcher) | faithful | passage read |
+| B44 | med:candidiasis-who | cand-c1-def | insufficient (matcher) | faithful | passage read |
+| B44 | med:chagas-disease-who | ch-c1-def | insufficient (matcher) | faithful | passage read |
+| B44 | med:chikungunya-medlineplus | chik-c1-spread | insufficient (matcher) | faithful | grep: "contact with infected blood" |
+| B44 | med:chlamydia-nhs | chl-c1-symptoms | insufficient (matcher) | faithful | passage read |
+| B45 | med:comprehensive-sexuality-education-who | cse-c1-def | insufficient (matcher) | faithful | passage read |
+| B45 | med:deliberate-events-who | de-c1-def | insufficient (matcher) | faithful | passage read |
+| B45 | med:commercial-determinants-who | cd-c1-def | insufficient (matcher) | faithful | passage read |
+| B45 | med:dioxins-who | dio-c1-env | insufficient (matcher) | faithful | passage read |
+| B45 | med:condoms-who | cond-c1-effective | insufficient (matcher) | faithful | passage read |
+| B46 | med:dyslipidaemia-who | dyl-c1-prev | insufficient (matcher) | faithful | passage read |
+| B46 | med:drinking-water-medlineplus | dw-c1-sources | insufficient (matcher) | faithful | grep: "groundwater" |
+| B46 | med:enso-who | enso-c1-def | insufficient (matcher) | faithful | passage read |
+| B46 | med:e-coli-who | ec-c1-def | insufficient (matcher) | faithful | passage read |
+| B46 | med:dracunculiasis-who | dra-c1-def | insufficient (matcher) | faithful | passage read |
+| B47 | med:e-waste-who | ew-c1-produced | insufficient (matcher) | faithful | passage read |
+| B47 | med:electricity-health-facilities-who | el-c1-need | insufficient (matcher) | faithful | passage read |
+| B47 | med:food-safety-medlineplus | fs-c1-steps | insufficient (matcher) | faithful | passage read |
+| B47 | med:falls-who | fa-c1-def | insufficient (matcher) | faithful | passage read |
+| B47 | med:food-additives-who | fad-c1-def | insufficient (matcher) | faithful | passage read |
+| B48 | med:foodborne-trematode-infections-who | ft-c1-focus | insufficient (matcher) | faithful | passage read |
+| B48 | med:gonorrhoea-who | gon-c1-def | insufficient (matcher) | faithful | passage read |
+| B48 | med:hantavirus-nhs | hv-c1-mild | insufficient (matcher) | faithful | passage read |
+| B48 | med:fragility-fractures-who | ff-c1-ylds | insufficient (matcher) | faithful | passage read |
+| B48 | med:guillain-barre-nhs | gbs2-c1-serious | insufficient (matcher) | faithful | passage read |
+| B49 | med:health-care-waste-who | hcw-c1-share | insufficient (matcher) | faithful | passage read |
+| B49 | med:heat-and-health-who | hh-c1-heatstroke | insufficient (matcher) | faithful | passage read |
+| B49 | med:hepatitis-a-medlineplus | hav-c1-def | insufficient (matcher) | faithful | passage read |
+| B49 | med:hepatitis-d-who | hdv-c1-def | insufficient (matcher) | faithful | passage read |
+| B49 | med:hepatitis-e-who | hev-c1-infect | insufficient (matcher) | faithful | passage read |
+| B50 | med:hypertension-who | hyp-c1-def | insufficient (matcher) | faithful | passage read |
+| B50 | med:injuries-violence-who | inj-c1-unintentional | insufficient (matcher) | faithful | passage read |
+| B50 | med:herpes-simplex-virus-who | hsv-c1-def | insufficient (matcher) | faithful | passage read |
+| B50 | med:htlv-1-who | htlv-c1-def | insufficient (matcher) | faithful | passage read |
+| B50 | med:human-rights-who | hr-c1-binding | insufficient (matcher) | faithful | passage read |
+| B51 | med:ionizing-radiation-who | ir-c1-sources | insufficient (matcher) | faithful | passage read |
+| B51 | med:japanese-encephalitis-nhs | je-c1-uk | insufficient (matcher) | faithful | grep: "not found in the UK" |
+| B51 | med:lassa-fever-who | lassa-c1-def | insufficient (matcher) | faithful | passage read |
+| B51 | med:legionellosis-who | leg-c1-def | insufficient (matcher) | faithful | passage read |
+| B51 | med:leishmaniasis-medlineplus | leish-c1-forms | insufficient (matcher) | faithful | passage read |
+| B52 | med:mercury-medlineplus | hg-c1-def | insufficient (matcher) | faithful | grep: "powders or crystals" |
+| B52 | med:leprosy-who | lep-c1-def | insufficient (matcher) | faithful | passage read |
+| B52 | med:listeriosis-nhs | lis-c1-cause | insufficient (matcher) | faithful | passage read |
+| B52 | med:lymphatic-filariasis-who | lf-c1-def | insufficient (matcher) | faithful | passage read |
+| B52 | med:marburg-virus-disease-who | mvd-c1-fatality | insufficient (matcher) | faithful | grep: "around 50%", "24% to 88%" |
+| B53 | med:mycotoxins-who | mt-c1-def | insufficient (matcher) | faithful | passage read |
+| B53 | med:natural-toxins-who | nt-c1-def | insufficient (matcher) | faithful | passage read |
+| B53 | med:mpox-medlineplus | mpox-c1-def | insufficient (matcher) | faithful | passage read |
+| B53 | med:mycetoma-who | myc-c1-def | insufficient (matcher) | faithful | grep: "progressively destructive" |
+| B53 | med:nipah-virus-who | nip-c1-def | insufficient (matcher) | faithful | passage read |
+| B54 | med:noma-who | noma-c1-def | insufficient (matcher) | faithful | passage read |
+| B54 | med:oral-health-who | oh2-c1-burden | insufficient (matcher) | faithful | passage read |
+| B54 | med:onchocerciasis-who | onc-c1-def | insufficient (matcher) | faithful | passage read |
+| B54 | med:one-health-who | oh-c1-def | insufficient (matcher) | faithful | passage read |
+| B54 | med:noncommunicable-diseases-who | ncd-c1-def | insufficient (matcher) | faithful | passage read |
+| B55 | med:pesticide-residues-who | pest-c1-use | insufficient (matcher) | faithful | passage read |
+| B55 | med:podoconiosis-who | pod-c1-def | insufficient (matcher) | faithful | passage read |
+| B55 | med:oropouche-virus-disease-who | oro-c1-def | insufficient (matcher) | faithful | passage read |
+| B55 | med:plague-medlineplus | pl-c1-reservoir | insufficient (matcher) | faithful | passage read |
+| B55 | med:osteoarthritis-who | oa-c1-def | insufficient (matcher) | faithful | passage read |
+| B56 | med:radon-medlineplus | rn-c1-def | insufficient (matcher) | faithful | passage read |
+| B56 | med:post-covid-19-condition-who | pcc-c1-def | insufficient (matcher) | faithful | grep: "range of", "long-term effects" (paraphrase) |
+| B56 | med:prequalification-health-products-who | pq-c1-def | insufficient (matcher) | faithful | passage read |
+| B56 | med:primary-health-care-who | phc-c1-savings | insufficient (matcher) | faithful | passage read |
+| B56 | med:quality-health-services-who | qh-c1-deaths | insufficient (matcher) | faithful | passage read |
+| B57 | med:rheumatic-heart-disease-who | rhd-c1-burden | insufficient (matcher) | faithful | passage read |
+| B57 | med:rift-valley-fever-who | rvf-c1-def | insufficient (matcher) | faithful | passage read |
+| B57 | med:rsv-nhs | rsv-c1-usual | insufficient (matcher) | faithful | passage read |
+| B57 | med:rheumatic-heart-disease-who | rhd-c2-cause | insufficient (matcher) | faithful | passage read |
+| B57 | med:rift-valley-fever-who | rvf-c2-transmission | insufficient (matcher) | faithful | grep: "mosquito" |
+
+Result: 95 claims sampled across batches 38 to 57 (19 batches with new records); 0 errors. Direct passage reads: 83; grep needed for 12 claims (the claim wording was confirmed in the page text). The samples test wording and figures only; they are not clinical review.
+
+## 8. B-GAP batches 62 to 65: five claims per batch read by agent A (HEAD 16a70c7, 28 new records)
+
+Selection: five claims per batch, round-robin across that batch's new records. Each source was read in the cached page (cache9/, fetched in the citation pass for section 16). Sources were read as page text with scripts kept, because the body of an NHS page sits in its JSON-LD block (see the note below). Verdicts are agent A's reading.
+
+| Batch | Record | Claim | Verdict | Method |
+|---|---|---|---|---|
+| B62 | med:autism-spectrum-disorders-who | asdw-c1-def | faithful | grep: "social interaction" |
+| B62 | med:chikungunya-who | chik-c1-def | faithful | passage read |
+| B62 | med:chlamydia-who | chl-c1-def | faithful | grep: "Chlamydia trachomatis" |
+| B62 | med:climate-change-who | cc-c1-threat | faithful | grep: "threat multiplier" |
+| B62 | med:drinking-water-who | dw-c1-faeces | faithful | passage read |
+| B63 | med:hantavirus-who | hv-c1-def | faithful | passage read |
+| B63 | med:hepatitis-a-nhs-who | hav-c1-usual | faithful | grep: "3 to 6 months" |
+| B63 | med:infertility-who | if-c1-def | faithful | passage read |
+| B63 | med:influenza-zoonotic-who | zi-c1-infect | faithful | grep: "avian, swine" |
+| B63 | med:japanese-encephalitis-who | je-w-c1-cause | faithful | grep: "Culex tritaeniorhynchus" |
+| B64 | med:listeriosis-who | lw-c1-def | faithful | passage read |
+| B64 | med:menopause-who | mw-c1-def | faithful | passage read |
+| B64 | med:mercury-who | mw2-c1-def | faithful | grep: "air, water and soil" |
+| B64 | med:mpox-nhs-who | mp2-c1-clades | faithful | grep: "Clade 1 mpox" |
+| B64 | med:patient-safety-who | ps2-c1-principle | faithful | passage read |
+| B65 | med:rehabilitation-who | rhw-c1-def | faithful | passage read |
+| B65 | med:rsv-who | rsvw-c1-burden | faithful | passage read |
+| B65 | med:ringworm-who | rw-c1-def | faithful | grep: "dermatophyte", "nails" |
+| B65 | med:rubella-medlineplus-who | rub-c1-symptoms | faithful | passage read |
+| B65 | med:salmonella-who | sal-c1-cause | faithful | passage read |
+
+Result: 20 claims sampled across batches 62 to 65 (5 per batch); 0 errors. Direct passage reads: 11; grep needed for 9 claims (wording confirmed in the page text). Claim wording for ringworm ("skin, hair and nails") was confirmed in the page body ("dermatophytes that thrive on the skin, hair, and nails"). The samples test wording and figures only; they are not clinical review.
+
+### Batch 66 (HEAD 50d9a86, 7 records added after section 8 was written)
+
+Five claims round-robin across the seven batch-66 records, read in the cached page (cache9/).
+
+| Batch | Record | Claim | Verdict | Method |
+|---|---|---|---|---|
+| B66 | med:scabies-medlineplus-nhs-who | sc-c1-spread | faithful | grep: "common all over the world", "can affect anyone" |
+| B66 | med:sickle-cell-disease-medlineplus-nhs-who | scd-c1-def | faithful | passage read |
+| B66 | med:schistosomiasis-who | sch-c1-def | faithful | passage read |
+| B66 | med:shingles-who | sh-c1-def | faithful | passage read |
+| B66 | med:self-care-who | sf-c1-def | faithful | passage read |
+
+Result: 5 claims sampled for batch 66; 0 errors. The samples test wording and figures only; they are not clinical review.
+
+### Batches 67 and 68 (HEAD 1bbf2d4, 15 records added after section 8)
+
+Five claims per batch, round-robin across that batch's new records, read in the cached page (cache10/).
+
+| Batch | Record | Claim | Verdict | Method |
+|---|---|---|---|---|
+| B67 | med:sugars-dental-caries-who | sdc-c1-limit | faithful | passage read |
+| B67 | med:soil-transmitted-helminth-who | sth-c1-def | faithful | grep: "different species of parasitic worms" |
+| B67 | med:sporotrichosis-who | spo-c1-def | faithful | grep: "different species of the fungus Sporothrix" |
+| B67 | med:syphilis-medlineplus-nhs-who | syp-c1-spread | faithful | passage read |
+| B67 | med:sodium-reduction-who | sod-c1-intake | faithful | passage read |
+| B68 | med:tungiasis-who | tun-c1-cause | faithful | grep: "adult female sand fleas, which burrow into the skin" |
+| B68 | med:top-10-causes-of-death-who | top-c1-groups | faithful | passage read |
+| B68 | med:universal-health-coverage-who | uhc-c1-def | faithful | passage read |
+| B68 | med:urban-health-who | urb-c1-sanitation | faithful | passage read |
+| B68 | med:taeniasis-cysticercosis-who | tae-c1-species | faithful | passage read |
+
+Result: 10 claims sampled (5 per batch, batches 67 and 68); 0 errors. The tungiasis claim was confirmed on the page ("adult female sand fleas, which burrow into the skin mostly of the feet"). The samples test wording and figures only; they are not clinical review.
+
+### Batch 69 (HEAD fcd535a, 8 records added after section 8)
+
+Five claims round-robin across the eight batch-69 records, read in the cached page (cache11/).
+
+| Batch | Record | Claim | Verdict | Method |
+|---|---|---|---|---|
+| B69 | med:wildfires-medlineplus-who | wf-c1-spread | faithful | passage read |
+| B69 | med:vector-borne-diseases-who | vec-c1-share | faithful | grep: "more than 17% of all infectious diseases" |
+| B69 | med:west-nile-virus-medlineplus-who | wnv-c1-spread | faithful | passage read |
+| B69 | med:yaws-who | yaws-c1-group | faithful | grep: "spiral bacteria of the genus Treponema" |
+| B69 | med:yellow-fever-nhs-who | yf-c1-where | faithful | grep: "South and Central America" |
+
+Result: 5 claims sampled for batch 69; 0 errors. The samples test wording and figures only; they are not clinical review.
+
+### Batches 70 to 72 (HEAD 10c8ba1, 23 records added after section 8)
+
+Five claims per batch, round-robin across that batch's new records, read in the cached page (cache12/).
+
+| Batch | Record | Claim | Verdict | Method |
+|---|---|---|---|---|
+| B70 | med:acanthosis-nigricans-nhs | acn-c1-symptom | faithful | passage read |
+| B70 | med:a1c-medlineplus | a1c-c1-def | faithful | passage read |
+| B70 | med:abdominal-pain-medlineplus | abd-c1-source | faithful | grep: "many other important organs", "any one of them" |
+| B70 | med:achalasia-nhs | ach-c1-normal | faithful | grep: "ring of muscle" |
+| B70 | med:abscess-medlineplus | abs-c1-where | faithful | passage read |
+| B71 | med:acupuncture-medlineplus | acu-c1-def | faithful | passage read |
+| B71 | med:actinic-keratoses-nhs | ak-c1-risk | faithful | passage read |
+| B71 | med:acromegaly-nhs | acro-c1-slow | faithful | grep: "can develop slowly" |
+| B71 | med:acute-cholecystitis-nhs | chol-c1-cause | faithful | passage read |
+| B71 | med:actinomycosis-nhs | act-c1-serious | faithful | passage read |
+| B72 | med:adenoids-medlineplus | aden-c1-def | faithful | passage read |
+| B72 | med:addison-disease-medlineplus | ad-c1-hormones | faithful | passage read |
+| B72 | med:addisons-disease-nhs | ads-c1-def | faithful | passage read |
+| B72 | med:adrenal-gland-disorders-medlineplus | agd-c1-def | faithful | grep: "two small organs" |
+| B72 | med:acute-pancreatitis-nhs | ap-c1-pancreas | faithful | grep: "middle of your tummy" |
+
+Result: 15 claims sampled (5 per batch, batches 70 to 72); 0 errors. The samples test wording and figures only; they are not clinical review.

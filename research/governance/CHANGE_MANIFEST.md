@@ -125,6 +125,22 @@ Records were not edited by agent A. Limits: the duplicate scan compared titles; 
 | research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | X-17 to X-27 same-condition duplicates (both kept); no claim conflicts found | current |
 | .futureai/DECISIONS_AND_BLOCKED.md | A | D-042 | current |
 | state.json | A | regenerated (452 records, 2644 claims, 716 unique URLs, 2368 single-source) | current |
+| research/sources/CITATION_VALIDATION.md | A | sections 15 to 20: citation runs for batches 38 to 57 (116 URLs), 62 to 65 (31), 66 (12), 67 and 68 (19), 69 (11) and 70 to 72 (25); all HTTP 200 | current |
+| research/sources/ACCURACY_SAMPLES.md | A | section 7 (batches 38 to 57, 95 claims), section 8 (batches 62 to 65, 20 claims) with batch 66 (5), batches 67 and 68 (10), batch 69 (5) and batches 70 to 72 (15); 0 errors | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 647 records at 10c8ba1; dose-text rule (c) added: every dose-bearing claim is HIGH; HIGH 544, LOW 103 | current |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | X-28 to X-66 added (duplicate topics kept and cross-referenced; related topics cross-reference only); no new claim conflict | current |
+| research/index/coverage_map.json | A | 28 NHS aliases added (batches 58 to 60 from the logs; batch 61 A-proposed, pending B); 68 manual aliases | current |
+| research/index/nhs_only_check.json | A | new: check of the 31 NHS-only items (30 with section text in JSON-LD; item 248 hub page) | current |
+| research/COVERAGE_MEASURED.md | A (generated) | pinned run at 10c8ba1: NHS 168 of 640 (204 with aliases), WHO 242 of 244, MedlinePlus 287 of 1005 (298 with aliases); section 8 added | current |
+| research/COVERAGE_CHECKLIST.md | A | measured-coverage lines updated to the 10c8ba1 figures | current |
+| research/index/*.md, research/index/index.json | A (generated) | rebuilt at 647 records (92 to 97 cross-references) | current |
+| state.json | A (generated) | rebuilt at 647 records, pinned to 10c8ba1 | current |
+| tools/build_indexes.py | A | DUPLICATE_PAIRS X-28 to X-66; RELATED_PAIRS X-33 to X-36, X-60, X-64, X-66 | current |
+| tools/coverage_measure.py | A | WHO slug encoding; --rev option; section 8 (NHS-only check) | current |
+| tools/check_indexes.py | A | allows nhs_only_check.json (input to the coverage report) | current |
+| .futureai/DECISIONS_AND_BLOCKED.md | A | D-043, D-044, D-045 | current |
+| .futureai/work_queue.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | B-GAP block and ledger regenerated at 10c8ba1 (1094 uncovered rows) | current |
 
 Limits: duplicate scan compared titles; accuracy samples test wording and figures only; all new claims are graded as recorded (see M-12 for the schema gap).
+
 

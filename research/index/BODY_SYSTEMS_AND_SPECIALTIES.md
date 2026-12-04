@@ -4,7 +4,7 @@
 
 Folders are the classification used by the records. Each folder is listed with its records.
 
-## adolescent-paediatric (29)
+## adolescent-paediatric (31)
 - `med:adhd-diagnosis-management`
 - `med:adolescent-young-adult-health-who`
 - `med:autism-children`
@@ -12,8 +12,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:bronchiolitis-children`
 - `med:child-development`
 - `med:child-mortality-under-5`
+- `med:children-under-five-mortality-who`
 - `med:childrens-health`
 - `med:common-infant-and-newborn-problems`
+- `med:comprehensive-sexuality-education-who`
 - `med:developmental-coordination-disorder`
 - `med:drugs-and-young-people`
 - `med:dyslexia-children`
@@ -35,7 +37,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:toddler-health`
 - `med:uncommon-infant-and-newborn-problems`
 
-## cardiovascular (13)
+## cardiovascular (21)
 - `med:acute-coronary-syndromes`
 - `med:atrial-fibrillation`
 - `med:blood-pressure-medicines`
@@ -43,12 +45,23 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:chest-pain`
 - `med:cholesterol-medicines`
 - `med:cvd-prevention-risk-assessment`
+- `med:dyslipidaemia-who`
+- `med:heart-attack-medlineplus-nhs`
 - `med:heart-failure`
+- `med:hemorrhagic-stroke-medlineplus`
 - `med:high-cholesterol-children-teens`
 - `med:hypertension-adult`
+- `med:hypertension-who`
+- `med:ischemic-stroke-medlineplus`
+- `med:pulmonary-embolism-medlineplus-nhs`
+- `med:rheumatic-heart-disease-who`
 - `med:statins`
 - `med:stroke-and-tia`
+- `med:stroke-medlineplus`
 - `med:sudden-cardiac-arrest`
+
+## complementary-medicine (1)
+- `med:acupuncture-medlineplus`
 
 ## congenital-genetic (7)
 - `med:birth-defects`
@@ -59,33 +72,50 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:hereditary-haemorrhagic-telangiectasia`
 - `med:thalassaemia`
 
-## dental-oral-health (6)
+## dental-oral-health (9)
 - `med:child-dental-health`
 - `med:dental-caries-silver-diamine-fluoride`
 - `med:gum-disease`
 - `med:mouth-ulcers`
+- `med:noma-who`
 - `med:oral-health-local-approaches`
+- `med:oral-health-who`
 - `med:sealant-versus-fluoride-varnish`
+- `med:sugars-dental-caries-who`
 
-## dermatology (5)
+## dermatology (10)
+- `med:acanthosis-nigricans-nhs`
 - `med:acne`
+- `med:actinic-keratoses-nhs`
 - `med:atopic-eczema`
 - `med:hives`
 - `med:psoriasis`
+- `med:ringworm-who`
 - `med:rosacea`
+- `med:scabies-medlineplus-nhs-who`
+- `med:tungiasis-who`
 
-## emergency-injury (22)
+## ear-nose-throat (1)
+- `med:adenoids-medlineplus`
+
+## emergency-injury (28)
 - `med:acid-and-chemical-burns`
 - `med:animal-and-human-bites`
 - `med:animal-bites`
 - `med:burns`
+- `med:burns-medlineplus`
 - `med:child-safety`
 - `med:choking`
 - `med:concussion`
+- `med:concussion-nhs`
+- `med:deliberate-events-who`
 - `med:drowning`
+- `med:drowning-medlineplus`
 - `med:emergency-medical-services`
+- `med:head-injuries-medlineplus`
 - `med:heat-exhaustion-and-heatstroke`
 - `med:hypothermia`
+- `med:injuries-violence-who`
 - `med:insect-bites-and-stings`
 - `med:mosquito-bites`
 - `med:poison-ivy-oak-sumac`
@@ -118,40 +148,88 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:hypothyroidism`
 - `med:obesity-adults`
 
-## environmental-occupational (10)
+## endocrinology (5)
+- `med:a1c-medlineplus`
+- `med:acromegaly-nhs`
+- `med:addison-disease-medlineplus`
+- `med:addisons-disease-nhs`
+- `med:adrenal-gland-disorders-medlineplus`
+
+## environmental-health (1)
+- `med:wildfires-medlineplus-who`
+
+## environmental-occupational (31)
+- `med:ambient-air-pollution-who`
 - `med:arsenic-medlineplus-who`
 - `med:asbestos-related-disease`
 - `med:biodiversity-who`
 - `med:chemical-emergencies`
+- `med:climate-change-medlineplus`
+- `med:climate-change-who`
+- `med:commercial-determinants-who`
+- `med:dioxins-who`
+- `med:drinking-water-medlineplus`
+- `med:drinking-water-who`
+- `med:e-waste-who`
+- `med:electricity-health-facilities-who`
+- `med:enso-who`
+- `med:health-care-waste-who`
+- `med:heat-and-health-who`
 - `med:household-air-pollution`
+- `med:ionizing-radiation-who`
 - `med:lead-poisoning`
 - `med:lead-poisoning-medlineplus`
+- `med:mercury-medlineplus`
+- `med:mercury-who`
 - `med:occupational-noise-hearing`
 - `med:outdoor-air-quality`
+- `med:pesticide-residues-who`
+- `med:podoconiosis-who`
 - `med:radiation-emergencies`
+- `med:radon-medlineplus`
+- `med:radon-who`
+- `med:sand-dust-storms-who`
+- `med:sanitation-who`
 
-## gastrointestinal (10)
+## epidemiology (1)
+- `med:top-10-causes-of-death-who`
+
+## gastroenterology (5)
+- `med:abdominal-pain-medlineplus`
+- `med:achalasia-nhs`
+- `med:acute-cholecystitis-nhs`
+- `med:acute-pancreatitis-nhs`
+- `med:adhesions-medlineplus`
+
+## gastrointestinal (16)
 - `med:appendicitis`
 - `med:coeliac-disease`
 - `med:diarrhoea`
+- `med:e-coli-who`
 - `med:food-poisoning`
+- `med:food-safety-medlineplus`
+- `med:food-safety-who`
 - `med:gallstones`
 - `med:gastro-oesophageal-reflux-disease`
 - `med:gastrointestinal-bleeding`
 - `med:irritable-bowel-syndrome`
+- `med:mycotoxins-who`
+- `med:natural-toxins-who`
 - `med:reflux-in-children`
 - `med:reflux-in-infants`
+- `med:salmonella-who`
 
-## geriatric (7)
+## geriatric (8)
 - `med:ageing-and-health`
 - `med:dementia`
 - `med:dementia-with-lewy-bodies`
 - `med:falls`
+- `med:falls-who`
 - `med:frontotemporal-dementia`
 - `med:lewy-body-dementia-medlineplus`
 - `med:vascular-dementia`
 
-## haematology (11)
+## haematology (12)
 - `med:bleeding-disorders`
 - `med:blood-safety-and-availability-who`
 - `med:chronic-lymphocytic-leukaemia`
@@ -162,16 +240,22 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:iron-deficiency-anaemia-children`
 - `med:multiple-myeloma-medlineplus`
 - `med:sickle-cell-disease`
+- `med:sickle-cell-disease-medlineplus-nhs-who`
 - `med:vitamin-b12-folate-deficiency-anaemia`
 
-## harmful-practices (7)
+## harmful-practices (8)
 - `med:child-abuse`
+- `med:child-maltreatment-who`
 - `med:child-sexual-abuse`
 - `med:corporal-punishment-of-children`
 - `med:elder-abuse`
 - `med:female-genital-mutilation`
 - `med:intimate-partner-violence`
 - `med:violence-against-children`
+
+## health-systems (2)
+- `med:universal-health-coverage-who`
+- `med:urban-health-who`
 
 ## immunisation (11)
 - `med:childhood-immunisation-schedules`
@@ -186,48 +270,117 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:vaccine-safety`
 - `med:vaccines-overview`
 
-## immunology-allergy (6)
+## immunology-allergy (7)
 - `med:allergic-rhinitis`
 - `med:anaphylaxis`
+- `med:anaphylaxis-medlineplus-nhs`
 - `med:angioedema`
 - `med:drug-allergy`
 - `med:food-allergy`
 - `med:steroids`
 
-## infectious-disease (33)
+## infectious-disease (98)
+- `med:abscess-medlineplus`
+- `med:actinomycosis-nhs`
 - `med:antibiotic-resistance`
 - `med:antibiotics`
 - `med:antimicrobial-resistance-who`
 - `med:botulism-medlineplus-nhs-who`
 - `med:brucellosis-nhs-who`
+- `med:buruli-ulcer-who`
 - `med:campylobacter-who`
+- `med:candidiasis-who`
+- `med:chagas-disease-who`
+- `med:chikungunya-medlineplus`
+- `med:chikungunya-who`
+- `med:chlamydia-nhs`
+- `med:chlamydia-who`
 - `med:cholera`
+- `med:chromoblastomycosis-who`
+- `med:condoms-who`
 - `med:covid-19`
 - `med:crimean-congo-haemorrhagic-fever`
 - `med:dengue`
+- `med:dracunculiasis-who`
+- `med:ebola-disease-who`
+- `med:echinococcosis-who`
+- `med:foodborne-trematode-infections-who`
+- `med:gonorrhoea-who`
 - `med:haemorrhagic-fevers`
+- `med:hantavirus-nhs`
+- `med:hantavirus-who`
+- `med:hepatitis-a-medlineplus`
+- `med:hepatitis-a-nhs-who`
 - `med:hepatitis-b`
 - `med:hepatitis-c`
+- `med:hepatitis-d-who`
+- `med:hepatitis-e-who`
+- `med:herpes-simplex-virus-who`
 - `med:hiv`
 - `med:hiv-and-pregnancy`
 - `med:hiv-drug-resistance`
 - `med:hiv-medicines`
+- `med:htlv-1-who`
 - `med:infections-and-pregnancy`
 - `med:influenza-seasonal`
+- `med:influenza-zoonotic-who`
+- `med:japanese-encephalitis-nhs`
+- `med:japanese-encephalitis-who`
+- `med:lassa-fever-who`
+- `med:legionellosis-who`
+- `med:leishmaniasis-medlineplus`
+- `med:leishmaniasis-who`
+- `med:leprosy-who`
+- `med:listeriosis-nhs`
+- `med:listeriosis-who`
 - `med:lyme-disease`
+- `med:lymphatic-filariasis-who`
 - `med:malaria`
+- `med:marburg-virus-disease-who`
 - `med:measles`
 - `med:meningitis`
+- `med:meningitis-medlineplus`
+- `med:mpox-medlineplus`
+- `med:mpox-nhs-who`
 - `med:multidrug-resistant-gonorrhoea`
+- `med:mycetoma-who`
 - `med:neglected-tropical-diseases`
 - `med:neonatal-herpes`
+- `med:nipah-virus-who`
+- `med:onchocerciasis-who`
+- `med:one-health-who`
+- `med:oropouche-virus-disease-who`
+- `med:plague-medlineplus`
+- `med:plague-who`
+- `med:post-covid-19-condition-who`
 - `med:rabies`
+- `med:rift-valley-fever-who`
+- `med:rsv-nhs`
+- `med:rsv-who`
+- `med:rubella-medlineplus-who`
+- `med:schistosomiasis-who`
 - `med:sepsis`
 - `med:sexually-transmitted-infections`
+- `med:shingles-who`
+- `med:soil-transmitted-helminth-who`
+- `med:sporotrichosis-who`
+- `med:syphilis-medlineplus-nhs-who`
+- `med:taeniasis-cysticercosis-who`
 - `med:toxic-shock-syndrome`
+- `med:trichomoniasis-medlineplus-nhs-who`
+- `med:trypanosomiasis-human-african-who`
 - `med:tuberculosis`
 - `med:typhoid`
+- `med:vector-borne-diseases-who`
+- `med:west-nile-virus-medlineplus-who`
 - `med:whooping-cough`
+- `med:yaws-who`
+- `med:yellow-fever-nhs-who`
+- `med:zika-virus-medlineplus-nhs-who`
+- `med:zoonoses-who`
+
+## lungs-and-breathing (1)
+- `med:acute-bronchitis-medlineplus`
 
 ## mens-health (6)
 - `med:benign-prostatic-hyperplasia-alpha-blockers`
@@ -237,8 +390,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:lower-urinary-tract-symptoms-men`
 - `med:prostatitis`
 
-## mental-health (54)
+## mental-health (57)
 - `med:adhd-adults-nhs`
+- `med:adhd-children-nhs`
 - `med:adolescent-mental-health-who`
 - `med:alcohol-use-disorders`
 - `med:anabolic-steroid-misuse`
@@ -247,6 +401,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:anxiety-disorders-who`
 - `med:anxiety-medlineplus`
 - `med:autism-spectrum-disorder-medlineplus`
+- `med:autism-spectrum-disorders-who`
 - `med:bipolar-disorder`
 - `med:bipolar-disorder-medlineplus`
 - `med:child-behaviour-disorders`
@@ -266,6 +421,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mental-health-at-work-who`
 - `med:mental-health-in-emergencies`
 - `med:mental-health-medlineplus-who`
+- `med:mental-health-strengthening-who`
 - `med:obsessive-compulsive-disorder`
 - `med:obsessive-compulsive-disorder-medlineplus`
 - `med:older-adult-mental-health-medlineplus`
@@ -293,17 +449,20 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:teen-mental-health-medlineplus`
 - `med:tobacco-use`
 
-## musculoskeletal (6)
+## musculoskeletal (8)
+- `med:fragility-fractures-who`
 - `med:frozen-shoulder`
 - `med:gout`
 - `med:low-back-pain`
 - `med:osteoarthritis`
+- `med:osteoarthritis-who`
 - `med:osteoporosis`
 - `med:rheumatoid-arthritis`
 
-## neurological (8)
+## neurological (9)
 - `med:alzheimers-disease`
 - `med:epilepsy`
+- `med:guillain-barre-nhs`
 - `med:headache-disorders`
 - `med:migraine`
 - `med:multiple-sclerosis`
@@ -311,9 +470,16 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:seizures`
 - `med:subarachnoid-haemorrhage`
 
-## nutrition (10)
+## neurology (3)
+- `med:acoustic-neuroma-medlineplus`
+- `med:acoustic-neuroma-nhs`
+- `med:acute-flaccid-myelitis-medlineplus`
+
+## nutrition (14)
 - `med:child-nutrition`
 - `med:dehydration`
+- `med:food-additives-who`
+- `med:healthy-diet-who`
 - `med:infant-and-newborn-nutrition`
 - `med:infant-young-child-feeding`
 - `med:malnutrition`
@@ -321,9 +487,11 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:obesity-children-young-people`
 - `med:obesity-in-children`
 - `med:pregnancy-and-nutrition`
+- `med:sodium-reduction-who`
 - `med:toddler-nutrition`
+- `med:trans-fat-who`
 
-## oncology (65)
+## oncology (67)
 - `med:acute-lymphocytic-leukaemia-medlineplus`
 - `med:acute-myeloid-leukaemia-medlineplus`
 - `med:adrenal-gland-cancer-medlineplus`
@@ -339,8 +507,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:breast-cancer-who-factsheet`
 - `med:cancer-alternative-therapies-medlineplus`
 - `med:cancer-chemotherapy-medlineplus`
+- `med:cancer-children-medlineplus`
 - `med:cancer-immunotherapy-medlineplus`
 - `med:cancer-medlineplus-who-topic`
+- `med:cancer-nhs`
 - `med:cancer-overview`
 - `med:carcinoid-tumours-medlineplus`
 - `med:cervical-cancer`
@@ -408,40 +578,66 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:safe-opioid-use`
 - `med:strong-opioids-palliative`
 
-## pharmacology-toxicology (6)
+## pharmacology-toxicology (8)
 - `med:drug-reactions`
 - `med:drug-safety`
 - `med:essential-medicines`
 - `med:medication-errors`
 - `med:medicines-safety-and-use`
 - `med:over-the-counter-medicines`
+- `med:substandard-falsified-medical-products-who`
+- `med:white-phosphorus-who`
 
-## preventive-screening (7)
+## preventive-screening (25)
 - `med:abdominal-aortic-aneurysm`
 - `med:bowel-cancer-screening`
 - `med:cervical-cancer-screening-medlineplus`
 - `med:cervical-screening`
+- `med:civil-registration-who`
+- `med:community-based-health-insurance-who`
+- `med:free-health-care-policies-who`
+- `med:health-literacy-who`
+- `med:human-rights-who`
+- `med:icd-11-who`
+- `med:millennium-development-goals-who`
 - `med:nhs-health-check`
+- `med:noncommunicable-diseases-who`
+- `med:nursing-midwifery-who`
+- `med:patient-safety-medlineplus`
+- `med:patient-safety-who`
+- `med:physical-activity-who`
+- `med:prequalification-health-products-who`
+- `med:primary-health-care-who`
 - `med:prostate-cancer-screening`
 - `med:prostate-cancer-screening-medlineplus`
+- `med:quality-health-services-who`
+- `med:refugee-migrant-health-who`
+- `med:self-care-who`
+- `med:social-determinants-health-who`
 
-## rehabilitation (6)
+## rehabilitation (11)
 - `med:assistive-technology-who`
 - `med:broken-hip`
 - `med:cardiac-rehabilitation-heart-failure`
 - `med:chronic-pain`
+- `med:disability-who`
+- `med:rehabilitation-medlineplus`
+- `med:rehabilitation-who`
 - `med:spinal-cord-injury`
+- `med:spinal-cord-injury-who`
 - `med:stroke-rehabilitation`
+- `med:stroke-rehabilitation-medlineplus`
 
-## renal-urological (6)
+## renal-urological (7)
 - `med:acute-kidney-injury`
 - `med:chronic-kidney-disease`
 - `med:glomerulonephritis`
+- `med:kidney-disease-who`
 - `med:kidney-stones`
 - `med:nephrotic-syndrome`
 - `med:urinary-tract-infection`
 
-## reproductive-maternal-neonatal (31)
+## reproductive-maternal-neonatal (36)
 - `med:abortion`
 - `med:adolescent-pregnancy`
 - `med:antenatal-care`
@@ -452,14 +648,19 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:childbirth-problems`
 - `med:contraception-overview`
 - `med:ectopic-pregnancy`
+- `med:family-planning-who`
 - `med:gestational-diabetes`
+- `med:group-b-streptococcus-who`
 - `med:haemolytic-disease-fetus-newborn`
 - `med:high-blood-pressure-in-pregnancy`
+- `med:intrauterine-devices-who`
 - `med:jaundice-babies`
 - `med:maternal-mortality`
 - `med:miscarriage`
 - `med:molar-pregnancy`
 - `med:newborn-respiratory-distress-syndrome`
+- `med:newborns-mortality-who`
+- `med:oral-contraceptives-who`
 - `med:postnatal-care`
 - `med:postpartum-depression-medlineplus`
 - `med:pre-eclampsia`
@@ -474,12 +675,14 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:preterm-labour`
 - `med:teenage-pregnancy`
 
-## respiratory (7)
+## respiratory (9)
 - `med:asthma`
+- `med:asthma-children-medlineplus`
 - `med:bronchiectasis`
 - `med:cold-and-cough-medicines`
 - `med:copd`
 - `med:croup`
+- `med:mers-who`
 - `med:pneumonia`
 - `med:pulmonary-embolism`
 
@@ -506,6 +709,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:traditional-medicine-who-overview`
 - `med:who-global-traditional-medicine-centre`
 
+## violence-and-injury (2)
+- `med:violence-against-women-who`
+- `med:youth-violence-who`
+
 ## vision (6)
 - `med:age-related-macular-degeneration`
 - `med:amblyopia-optical-treatment`
@@ -514,13 +721,21 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:detached-retina`
 - `med:myopia-outdoor-time`
 
-## womens-health (8)
+## womens-health (16)
+- `med:adenomyosis-nhs`
 - `med:bacterial-vaginosis-nhs-who`
 - `med:emergency-contraception`
 - `med:endometriosis`
+- `med:endometriosis-medlineplus`
+- `med:endometriosis-nhs-who`
 - `med:heavy-menstrual-bleeding`
 - `med:infertility`
+- `med:infertility-medlineplus`
+- `med:infertility-who`
 - `med:menopause`
+- `med:menopause-medlineplus`
+- `med:menopause-who`
+- `med:menstrual-health-who`
 - `med:polycystic-ovary-syndrome`
 - `med:vaginal-bleeding`
 
