@@ -1,0 +1,62 @@
+{
+  "id": "med:mouth-ulcers",
+  "title": "[AI-assisted draft] Mouth ulcers: usual course, when to see a dentist or GP and irritant avoidance (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mouth-c1-course",
+      "text": "The NHS page says mouth ulcers are common and should clear up on their own within a week or 2.",
+      "source_ids": [
+        "src-nhs-mouth-ulcers"
+      ],
+      "population": "People with mouth ulcers, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. MedlinePlus page for this topic returned HTTP 404 at the address tried. The MedlinePlus search is blocked too. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'mouth ulcer' returned NG20, QS134, NG104, NG211; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mouth-c2-review",
+      "text": "The NHS page says to see a GP or dentist if a mouth ulcer lasts longer than 3 weeks.",
+      "source_ids": [
+        "src-nhs-mouth-ulcers"
+      ],
+      "population": "People with mouth ulcers, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'mouth ulcer' returned NG20, QS134, NG104, NG211; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mouth-c3-serious",
+      "text": "The NHS page says mouth ulcers are rarely a sign of anything serious, but may be uncomfortable to live with.",
+      "source_ids": [
+        "src-nhs-mouth-ulcers"
+      ],
+      "population": "People with mouth ulcers, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'mouth ulcer' returned NG20, QS134, NG104, NG211; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mouth-c4-irritants",
+      "text": "The NHS page says avoiding things that irritate a mouth ulcer should help it.",
+      "source_ids": [
+        "src-nhs-mouth-ulcers"
+      ],
+      "population": "People with mouth ulcers, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the irritants are not named in the text read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'mouth ulcer' returned NG20, QS134, NG104, NG211; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-mouth-ulcers",
+      "title": "Mouth ulcers",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/mouth-ulcers/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: mouth ulcers are common and usually clear up on their own within a week or 2; see a GP or dentist if one lasts longer than 3 weeks or is different from usual; mouth ulcers are rarely a sign of anything serious; avoiding things that irritate the ulcer should help.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

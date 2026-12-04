@@ -1,0 +1,51 @@
+{
+  "id": "med:prostatitis",
+  "title": "[AI-assisted draft] Prostatitis: inflammation of the prostate, urgency and antibiotic response (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pros-c1-definition",
+      "text": "The NHS page says prostatitis is inflammation of the prostate, a small gland below the bladder in men.",
+      "source_ids": [
+        "src-nhs-prostatitis"
+      ],
+      "population": "Men with a prostate gland, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition sentence read from the overview. MedlinePlus page for this topic returned HTTP 404 at the address tried. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'prostatitis' returned NG110, CG97, QS45, NG109; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pros-c2-urgent",
+      "text": "The NHS page says prostatitis can be serious and needs urgent medical help.",
+      "source_ids": [
+        "src-nhs-prostatitis"
+      ],
+      "population": "Men with prostatitis, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'prostatitis' returned NG110, CG97, QS45, NG109; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pros-c3-antibiotics",
+      "text": "The NHS page lists, as a reason to get urgent advice, symptoms that have not improved or have got worse after 48 hours of antibiotics for prostatitis.",
+      "source_ids": [
+        "src-nhs-prostatitis"
+      ],
+      "population": "Men taking antibiotics for prostatitis, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the antibiotic names and doses are not stated in the text read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'prostatitis' returned NG110, CG97, QS45, NG109; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-prostatitis",
+      "title": "Prostatitis",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/prostatitis/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: prostatitis is inflammation of the prostate, a small gland below the bladder in men; it can be serious and needs urgent medical help; symptoms can affect anyone with a prostate gland; the page lists reasons to get urgent advice, including symptoms that have not improved or have got worse after 48 hours of antibiotics.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

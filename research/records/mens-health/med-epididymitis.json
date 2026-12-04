@@ -1,0 +1,62 @@
+{
+  "id": "med:epididymitis",
+  "title": "[AI-assisted draft] Epididymitis: swollen epididymis, infection cause and partner testing advice (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "epid-c1-definition",
+      "text": "The NHS page says epididymitis is where the epididymis, a tube behind the testicles, becomes swollen and painful.",
+      "source_ids": [
+        "src-nhs-epididymitis"
+      ],
+      "population": "Men with epididymitis, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition sentence read from the overview. MedlinePlus page for this topic returned HTTP 404 at the address tried. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'epididymitis' returned NG110; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "epid-c2-treatment",
+      "text": "The NHS page says epididymitis is often caused by an infection and is usually treated with antibiotics.",
+      "source_ids": [
+        "src-nhs-epididymitis"
+      ],
+      "population": "Men with epididymitis, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'epididymitis' returned NG110; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "epid-c3-sti",
+      "text": "The NHS page says epididymitis is usually caused by a sexually transmitted infection such as chlamydia or gonorrhoea, which is more likely in men under 35.",
+      "source_ids": [
+        "src-nhs-epididymitis"
+      ],
+      "population": "Men with epididymitis, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. The page's wording for men over 35 is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'epididymitis' returned NG110; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "epid-c4-partners",
+      "text": "The NHS page says that if testing shows an STI, current or recent sexual partners may be recommended for testing.",
+      "source_ids": [
+        "src-nhs-epididymitis"
+      ],
+      "population": "Men with epididymitis caused by an STI, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'epididymitis' returned NG110; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-epididymitis",
+      "title": "Epididymitis",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/epididymitis/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: epididymitis is where a tube (the epididymis) behind the testicles becomes swollen and painful; it is often caused by an infection and is usually treated with antibiotics; it is usually caused by a sexually transmitted infection such as chlamydia or gonorrhoea, which is more likely in men under 35; if testing shows an STI, current or recent partners may be recommended for testing.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "med:frozen-shoulder",
+  "title": "[AI-assisted draft] Frozen shoulder: pain and stiffness over months, exercise and painkiller treatment (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "fro-c1-definition",
+      "text": "The NHS page says frozen shoulder means the shoulder is painful and stiff for months, sometimes years.",
+      "source_ids": [
+        "src-nhs-frozen-shoulder"
+      ],
+      "population": "People with frozen shoulder, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. MedlinePlus page for this topic returned HTTP 404 at the address tried. No second authority is cited. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'frozen shoulder' returned NG24, NG101; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fro-c2-treatment",
+      "text": "The NHS page says frozen shoulder can be treated with shoulder exercises and painkillers.",
+      "source_ids": [
+        "src-nhs-frozen-shoulder"
+      ],
+      "population": "People with frozen shoulder, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'frozen shoulder' returned NG24, NG101; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fro-c3-self-help",
+      "text": "The NHS page says there are things a person can do to help ease the pain of frozen shoulder themselves.",
+      "source_ids": [
+        "src-nhs-frozen-shoulder"
+      ],
+      "population": "People with frozen shoulder, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Index-level claim read from the overview; the self-help measures are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'frozen shoulder' returned NG24, NG101; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-frozen-shoulder",
+      "title": "Frozen shoulder",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/frozen-shoulder/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: frozen shoulder means the shoulder is painful and stiff for months, sometimes years; it can be treated with shoulder exercises and painkillers; there are things a person can do to help ease the pain themselves.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
