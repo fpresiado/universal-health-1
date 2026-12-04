@@ -395,4 +395,4 @@ Scripts used for the limitation text (scratchpad/a7/): rewrite_lim.py (250 claim
 
 ### Next
 
-Taxonomy continuation (new specialties and conditions, guideline-level sources, about 10 records per batch) is next. The coordinator asked for a report only at the end of the list or on an external blocker.
+The taxonomy list in the brief (12 new categories) is complete: 35 new records, rounds 1 to 4. The plan was about 36, so one planned record was not produced. No further enumerated taxonomy item is recorded in the work queue, the checkpoint or the coordinator's messages, so no new record was started. A further specialty or condition list from the coordinator is needed before more records are drafted.
