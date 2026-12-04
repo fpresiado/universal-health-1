@@ -1,0 +1,106 @@
+{
+  "id": "med:mers-who",
+  "title": "[AI-assisted draft] Middle East respiratory syndrome (MERS) (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mers-c1-def",
+      "text": "WHO says Middle East respiratory syndrome (MERS) is one of three high-impact zoonotic coronavirus diseases.",
+      "source_ids": [
+        "src-who-mers-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Middle East respiratory syndrome coronavirus (MERS-CoV) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mers-c2-symptoms",
+      "text": "WHO says typical MERS symptoms include fever, cough and shortness of breath, commonly leading to pneumonia.",
+      "source_ids": [
+        "src-who-mers-who-w"
+      ],
+      "population": "People with MERS",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Middle East respiratory syndrome coronavirus (MERS-CoV) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mers-c3-reservoir",
+      "text": "WHO says MERS-CoV is a zoonotic virus and dromedary camels are the primary reservoir.",
+      "source_ids": [
+        "src-who-mers-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Middle East respiratory syndrome coronavirus (MERS-CoV) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mers-c4-cases",
+      "text": "WHO says over 2600 laboratory-confirmed human cases of MERS-CoV infection have been reported to WHO.",
+      "source_ids": [
+        "src-who-mers-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Middle East respiratory syndrome coronavirus (MERS-CoV) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mers-c5-fatality",
+      "text": "WHO says approximately 37% of MERS cases reported to WHO have died, and this figure is likely an overestimate.",
+      "source_ids": [
+        "src-who-mers-who-w"
+      ],
+      "population": "People with MERS",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a reported figure. Not clinically reviewed. Single source (Middle East respiratory syndrome coronavirus (MERS-CoV) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mers-c6-recent",
+      "text": "WHO says since 2020 case reports have been sporadic, concentrated in the Arabian Peninsula and particularly in Saudi Arabia.",
+      "source_ids": [
+        "src-who-mers-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Middle East respiratory syndrome coronavirus (MERS-CoV) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mers-c7-treatment",
+      "text": "WHO says there is currently no specific treatment or vaccine licensed for MERS.",
+      "source_ids": [
+        "src-who-mers-who-w"
+      ],
+      "population": "People with MERS",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Middle East respiratory syndrome coronavirus (MERS-CoV) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mers-who-coverage",
+      "text": "Not written as claims in this record: infection prevention detail; the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-mers-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov) (HTTP 200, cache 1198); https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-coronavirus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://medlineplus.gov/middleeastrespiratorysyndromecoronavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/middle-east-respiratory-syndrome-coronavirus (HTTP 404 curl 0); https://cks.nice.org.uk/topics/middle-east-respiratory-syndrome-coronavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-mers-who-w",
+      "title": "Middle East respiratory syndrome coronavirus (MERS-CoV) (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1198).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Middle East respiratory syndrome coronavirus (MERS-CoV) (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

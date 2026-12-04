@@ -1,0 +1,95 @@
+{
+  "id": "med:natural-toxins-who",
+  "title": "[AI-assisted draft] Natural toxins in food (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "nt-c1-def",
+      "text": "WHO says natural toxins are toxic compounds that are naturally produced by living organisms.",
+      "source_ids": [
+        "src-who-natural-toxins-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Natural toxins in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food (HTTP 200, cache 1206); https://www.nhs.uk/conditions/natural-toxins-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/naturaltoxinsinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/natural-toxins-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/natural-toxins-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nt-c2-effects",
+      "text": "WHO says adverse health effects of natural toxins can range from allergic reactions to severe stomachache and diarrhoea, and even death, and long-term effects include cancer.",
+      "source_ids": [
+        "src-who-natural-toxins-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Natural toxins in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food (HTTP 200, cache 1206); https://www.nhs.uk/conditions/natural-toxins-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/naturaltoxinsinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/natural-toxins-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/natural-toxins-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nt-c3-algal",
+      "text": "WHO says algal toxins are generated during blooms of particular naturally occurring algal species, in ocean and fresh water.",
+      "source_ids": [
+        "src-who-natural-toxins-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Natural toxins in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food (HTTP 200, cache 1206); https://www.nhs.uk/conditions/natural-toxins-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/naturaltoxinsinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/natural-toxins-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/natural-toxins-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nt-c4-fish",
+      "text": "WHO says when people eat fish or shellfish that contain these toxins, illness can rapidly follow.",
+      "source_ids": [
+        "src-who-natural-toxins-who-w"
+      ],
+      "population": "People who eat fish or shellfish",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Natural toxins in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food (HTTP 200, cache 1206); https://www.nhs.uk/conditions/natural-toxins-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/naturaltoxinsinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/natural-toxins-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/natural-toxins-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nt-c5-shellfish",
+      "text": "WHO says shellfish such as mussels, scallops and oysters are more likely to contain these toxins than fish.",
+      "source_ids": [
+        "src-who-natural-toxins-who-w"
+      ],
+      "population": "People who eat shellfish",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Natural toxins in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food (HTTP 200, cache 1206); https://www.nhs.uk/conditions/natural-toxins-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/naturaltoxinsinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/natural-toxins-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/natural-toxins-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nt-c6-standards",
+      "text": "WHO says international standards and codes of practice to limit exposure to natural toxins from certain foods are established by the Codex Alimentarius.",
+      "source_ids": [
+        "src-who-natural-toxins-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Natural toxins in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food (HTTP 200, cache 1206); https://www.nhs.uk/conditions/natural-toxins-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/naturaltoxinsinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/natural-toxins-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/natural-toxins-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "natural-toxins-who-coverage",
+      "text": "Not written as claims in this record: individual toxin descriptions; the WHO and FAO expert committee detail; research gaps.",
+      "source_ids": [
+        "src-who-natural-toxins-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food (HTTP 200, cache 1206); https://www.nhs.uk/conditions/natural-toxins-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/naturaltoxinsinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/natural-toxins-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/natural-toxins-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-natural-toxins-who-w",
+      "title": "Natural toxins in food (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1206).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Natural toxins in food (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
