@@ -84,6 +84,53 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "General activity recommendation from a patient-information page with no evidence grade; it is not a personalised exercise prescription. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oa-g1-no-routine-imaging",
+      "text": "NICE recommends not routinely using imaging to diagnose osteoarthritis unless there are atypical features or features suggesting an alternative or additional diagnosis.",
+      "source_ids": [
+        "src-nice-ng226"
+      ],
+      "population": "Adults with suspected osteoarthritis",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oa-g2-tailored-exercise",
+      "text": "NICE recommends offering therapeutic exercise tailored to the person's needs, for example local muscle strengthening and general aerobic fitness, to all people with osteoarthritis.",
+      "source_ids": [
+        "src-nice-ng226"
+      ],
+      "population": "All people with osteoarthritis",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oa-g3-supervised-exercise",
+      "text": "NICE says to consider supervised therapeutic exercise sessions for people with osteoarthritis.",
+      "source_ids": [
+        "src-nice-ng226"
+      ],
+      "population": "People with osteoarthritis",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ost-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes; global variation; prognosis beyond the NICE chapter; research gaps.",
+      "source_ids": [
+        "src-nhs-osteoarthritis",
+        "src-medlineplus-osteoarthritis",
+        "src-who-musculoskeletal",
+        "src-nice-ng226"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-nhs-osteoarthritis, src-medlineplus-osteoarthritis, src-who-musculoskeletal, src-nice-ng226. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -116,6 +163,16 @@
       "published": "2022-07-14",
       "locator": "Burden paragraph read (osteoarthritis figures). The page date is the first date string found in the page text and must be checked before use; the page is not dated in the text as read.",
       "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Musculoskeletal health, fact sheet, accessed 2026-12-04. WHO copyright notice applies; not for commercial use or substantial reproduction without permission.\""
+    },
+    {
+      "id": "src-nice-ng226",
+      "title": "Osteoarthritis in over 16s: diagnosis and management (NICE guideline NG226)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng226/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2022-10-19",
+      "locator": "NICE guideline NG226: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

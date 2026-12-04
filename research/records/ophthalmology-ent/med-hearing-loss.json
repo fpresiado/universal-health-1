@@ -83,6 +83,41 @@
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
       "limitations": "Projection and count figures recorded as the WHO fact sheet states them; the page's percentage figures and cost figures are not recorded. Projections are WHO estimates, not observed counts. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hl-g1-ent-referral-unexplained",
+      "text": "NICE says to consider referring adults with hearing loss that is not explained by acute external or middle ear causes to an ear, nose and throat, audiovestibular medicine or specialist audiology service.",
+      "source_ids": [
+        "src-nice-ng98"
+      ],
+      "population": "Adults with hearing loss not explained by acute external or middle ear causes",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hl-g2-audiology-in-dementia",
+      "text": "NICE says to consider referring adults with diagnosed or suspected dementia or mild cognitive impairment to an audiology service for a hearing assessment, because hearing loss may be a comorbid condition.",
+      "source_ids": [
+        "src-nice-ng98"
+      ],
+      "population": "Adults with dementia or mild cognitive impairment",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hea-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes; global variation; prognosis; research gaps.",
+      "source_ids": [
+        "src-nhs-hearing-loss",
+        "src-who-deafness",
+        "src-nice-ng98"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-nhs-hearing-loss, src-who-deafness, src-nice-ng98. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -105,6 +140,16 @@
       "published": "2026-03-03",
       "locator": "Fact sheet read: key facts, overview, hearing loss and deafness definitions, causes across the life course, impact, prevention, identification and management, rehabilitation. The page is dated 3 March 2026. Percentage and cost figures were read and not recorded.",
       "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Deafness and hearing loss, accessed 2026-12-04. WHO copyright notice applies; not for commercial use or substantial reproduction without permission.\""
+    },
+    {
+      "id": "src-nice-ng98",
+      "title": "Hearing loss in adults: assessment and management (NICE guideline NG98)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2018-06-21",
+      "locator": "NICE guideline NG98: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

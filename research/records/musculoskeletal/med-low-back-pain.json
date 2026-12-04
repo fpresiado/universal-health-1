@@ -98,6 +98,65 @@
       "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Warning signs as each page states them, with the three-day (MedlinePlus) and few-week (NHS) timings recorded as stated. Flagged for clinical review; not a clinical instruction. UK emergency numbers are recorded; no US or WHO emergency numbers were read. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lbp-g1-stratify-start-tool",
+      "text": "NICE says to consider using risk stratification, for example the STarT Back risk assessment tool, at the first point of contact for each new episode of low back pain.",
+      "source_ids": [
+        "src-nice-ng59"
+      ],
+      "population": "Adults with low back pain",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lbp-g2-no-routine-imaging-non-specialist",
+      "text": "NICE recommends not routinely offering imaging in a non-specialist setting for people with low back pain with or without sciatica.",
+      "source_ids": [
+        "src-nice-ng59"
+      ],
+      "population": "Adults with low back pain with or without sciatica",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (tagged 2016). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lbp-g3-no-belts-corsets",
+      "text": "NICE recommends not offering belts or corsets for managing low back pain with or without sciatica.",
+      "source_ids": [
+        "src-nice-ng59"
+      ],
+      "population": "Adults with low back pain with or without sciatica",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (tagged 2016). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lbp-g4-group-exercise",
+      "text": "NICE says to consider a group exercise programme (biomechanical, aerobic, mind-body or a combination) within the NHS for people with a specific episode or flare-up of low back pain.",
+      "source_ids": [
+        "src-nice-ng59"
+      ],
+      "population": "Adults with a specific episode or flare-up of low back pain",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it; the full wording of the programme types is in the chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "low-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes; global variation; prognosis beyond the NICE chapter; research gaps.",
+      "source_ids": [
+        "src-who-low-back-pain",
+        "src-nhs-back-pain",
+        "src-medlineplus-back-pain",
+        "src-who-musculoskeletal",
+        "src-nice-ng59"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-who-low-back-pain, src-nhs-back-pain, src-medlineplus-back-pain, src-who-musculoskeletal, src-nice-ng59. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -140,6 +199,16 @@
       "published": "2022-07-14",
       "locator": "Burden paragraph read (low back pain figure). The page date is the first date string found in the page text and must be checked before use.",
       "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Musculoskeletal health, fact sheet, accessed 2026-12-04. WHO copyright notice applies; not for commercial use or substantial reproduction without permission.\""
+    },
+    {
+      "id": "src-nice-ng59",
+      "title": "Low back pain and sciatica in over 16s: assessment and management (NICE guideline NG59)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng59/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2016-11-30",
+      "locator": "NICE guideline NG59: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }
