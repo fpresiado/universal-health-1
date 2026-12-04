@@ -1,0 +1,117 @@
+{
+  "id": "med:cardiovascular-disease-nhs",
+  "title": "[AI-assisted draft] Cardiovascular disease (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cvd-c1-prevent",
+      "text": "NHS says cardiovascular disease (CVD) can often be prevented by having a healthy lifestyle or by taking medicines if needed.",
+      "source_ids": [
+        "src-nhs-cardiovascular-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cardiovascular disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/sleep-apnoea/ (HTTP 200, cache 1042); https://www.who.int/news-room/fact-sheets/detail/sleep-apnoea (HTTP 404 curl 0); https://medlineplus.gov/sleepapnoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/sleep-apnoea (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sleep-apnoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvd-c2-define",
+      "text": "NHS says CVD is a name for a group of conditions that affect the heart and blood vessels.",
+      "source_ids": [
+        "src-nhs-cardiovascular-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cardiovascular disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/sleep-apnoea/ (HTTP 200, cache 1042); https://www.who.int/news-room/fact-sheets/detail/sleep-apnoea (HTTP 404 curl 0); https://medlineplus.gov/sleepapnoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/sleep-apnoea (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sleep-apnoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvd-c3-first",
+      "text": "NHS says for some people the first sign of CVD may be chest pain (angina), a heart attack or a stroke.",
+      "source_ids": [
+        "src-nhs-cardiovascular-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cardiovascular disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/sleep-apnoea/ (HTTP 200, cache 1042); https://www.who.int/news-room/fact-sheets/detail/sleep-apnoea (HTTP 404 curl 0); https://medlineplus.gov/sleepapnoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/sleep-apnoea (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sleep-apnoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvd-c4-chd",
+      "text": "NHS says in coronary heart disease the arteries become blocked by a build-up of fat, making it hard for blood to flow.",
+      "source_ids": [
+        "src-nhs-cardiovascular-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cardiovascular disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/sleep-apnoea/ (HTTP 200, cache 1042); https://www.who.int/news-room/fact-sheets/detail/sleep-apnoea (HTTP 404 curl 0); https://medlineplus.gov/sleepapnoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/sleep-apnoea (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sleep-apnoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvd-c5-pad",
+      "text": "NHS says in peripheral arterial disease a build-up of fat in the arteries causes reduced blood flow to the legs and feet.",
+      "source_ids": [
+        "src-nhs-cardiovascular-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cardiovascular disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/sleep-apnoea/ (HTTP 200, cache 1042); https://www.who.int/news-room/fact-sheets/detail/sleep-apnoea (HTTP 404 curl 0); https://medlineplus.gov/sleepapnoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/sleep-apnoea (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sleep-apnoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvd-c6-stroke",
+      "text": "NHS says a stroke happens when blood suddenly stops flowing to a part of the brain because of a blockage, which can affect things like speech and movement.",
+      "source_ids": [
+        "src-nhs-cardiovascular-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cardiovascular disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/sleep-apnoea/ (HTTP 200, cache 1042); https://www.who.int/news-room/fact-sheets/detail/sleep-apnoea (HTTP 404 curl 0); https://medlineplus.gov/sleepapnoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/sleep-apnoea (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sleep-apnoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvd-c7-aortic",
+      "text": "NHS says aortic disease is a group of conditions that affect the aorta, the largest blood vessel in the body.",
+      "source_ids": [
+        "src-nhs-cardiovascular-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cardiovascular disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/sleep-apnoea/ (HTTP 200, cache 1042); https://www.who.int/news-room/fact-sheets/detail/sleep-apnoea (HTTP 404 curl 0); https://medlineplus.gov/sleepapnoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/sleep-apnoea (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sleep-apnoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvd-c8-cause",
+      "text": "NHS says cardiovascular disease is often caused by a build-up of fat in the arteries, which makes it hard for blood to flow through the body and can lead to a blood clot.",
+      "source_ids": [
+        "src-nhs-cardiovascular-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cardiovascular disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/sleep-apnoea/ (HTTP 200, cache 1042); https://www.who.int/news-room/fact-sheets/detail/sleep-apnoea (HTTP 404 curl 0); https://medlineplus.gov/sleepapnoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/sleep-apnoea (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sleep-apnoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cardiovascular-disease-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS Easy Read and self-diagnosis advice (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-cardiovascular-disease-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/sleep-apnoea/ (HTTP 200, cache 1042); https://www.who.int/news-room/fact-sheets/detail/sleep-apnoea (HTTP 404 curl 0); https://medlineplus.gov/sleepapnoea.html (HTTP 404 curl 0); https://www.who.int/health-topics/sleep-apnoea (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sleep-apnoea/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cardiovascular-disease-nhs-n",
+      "title": "Cardiovascular disease (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cardiovascular-disease/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1493).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

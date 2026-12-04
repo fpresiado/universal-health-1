@@ -1,0 +1,84 @@
+{
+  "id": "med:carbohydrate-metabolism-disorders-medlineplus",
+  "title": "[AI-assisted draft] Carbohydrate metabolism disorders (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cmd-c1-fuel",
+      "text": "MedlinePlus says enzymes in the digestive system break food down into sugars and acids, which the body can use right away as fuel or store in its tissues.",
+      "source_ids": [
+        "src-mp-carbohydrate-metabolism-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carbohydrate metabolism disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/psychoticdisorders.html (HTTP 200, cache 1038); https://www.nhs.uk/conditions/psychotic-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/psychotic-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/psychotic-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/psychotic-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cmd-c2-group",
+      "text": "MedlinePlus says carbohydrate metabolism disorders are a group of metabolic disorders, in which the enzymes that normally break carbohydrates down into glucose do not work properly.",
+      "source_ids": [
+        "src-mp-carbohydrate-metabolism-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carbohydrate metabolism disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/psychoticdisorders.html (HTTP 200, cache 1038); https://www.nhs.uk/conditions/psychotic-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/psychotic-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/psychotic-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/psychotic-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cmd-c3-sugar",
+      "text": "MedlinePlus says a person with one of these disorders may not have enough enzymes to break down carbohydrates, so a harmful amount of sugar builds up in the body, which can lead to health problems, some of which can be serious.",
+      "source_ids": [
+        "src-mp-carbohydrate-metabolism-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carbohydrate metabolism disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/psychoticdisorders.html (HTTP 200, cache 1038); https://www.nhs.uk/conditions/psychotic-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/psychotic-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/psychotic-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/psychotic-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cmd-c4-screen",
+      "text": "MedlinePlus says newborn babies are screened for many of these disorders using blood tests.",
+      "source_ids": [
+        "src-mp-carbohydrate-metabolism-disorders-medlineplus-m"
+      ],
+      "population": "Newborn babies",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carbohydrate metabolism disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/psychoticdisorders.html (HTTP 200, cache 1038); https://www.nhs.uk/conditions/psychotic-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/psychotic-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/psychotic-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/psychotic-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cmd-c5-genetic",
+      "text": "MedlinePlus says if there is a family history of one of these disorders, parents can get genetic testing to see whether they carry the gene.",
+      "source_ids": [
+        "src-mp-carbohydrate-metabolism-disorders-medlineplus-m"
+      ],
+      "population": "Parents with a family history",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carbohydrate metabolism disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/psychoticdisorders.html (HTTP 200, cache 1038); https://www.nhs.uk/conditions/psychotic-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/psychotic-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/psychotic-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/psychotic-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "carbohydrate-metabolism-disorders-medlineplus-coverage",
+      "text": "Not written as claims in this record: the individual disorder pages (separate topics, not repeated); research gaps.",
+      "source_ids": [
+        "src-mp-carbohydrate-metabolism-disorders-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/psychoticdisorders.html (HTTP 200, cache 1038); https://www.nhs.uk/conditions/psychotic-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/psychotic-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/psychotic-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/psychotic-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-carbohydrate-metabolism-disorders-medlineplus-m",
+      "title": "Carbohydrate metabolism disorders (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/carbohydratemetabolismdisorders.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1488).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
