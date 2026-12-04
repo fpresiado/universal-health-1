@@ -1,0 +1,95 @@
+{
+  "id": "med:podoconiosis-who",
+  "title": "[AI-assisted draft] Podoconiosis (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pod-c1-def",
+      "text": "WHO says podoconiosis is a non-infectious geochemical leg swelling (lymphoedema) caused by long-term exposure of bare feet to irritant soil.",
+      "source_ids": [
+        "src-who-podoconiosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Podoconiosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/podoconiosis-(non-filarial-lymphoedema) (HTTP 200, cache 1232); https://www.nhs.uk/conditions/podoconiosis/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/podoconiosis (HTTP 404 curl 0); https://medlineplus.gov/podoconiosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/podoconiosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/podoconiosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pod-c2-disability",
+      "text": "WHO says podoconiosis causes avoidable disability through swollen, deformed feet and lower legs, and painful acute attacks.",
+      "source_ids": [
+        "src-who-podoconiosis-who-w"
+      ],
+      "population": "People with podoconiosis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Podoconiosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/podoconiosis-(non-filarial-lymphoedema) (HTTP 200, cache 1232); https://www.nhs.uk/conditions/podoconiosis/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/podoconiosis (HTTP 404 curl 0); https://medlineplus.gov/podoconiosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/podoconiosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/podoconiosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pod-c3-women",
+      "text": "WHO says women and girls are more likely to contract podoconiosis and more likely to suffer its social and economic consequences.",
+      "source_ids": [
+        "src-who-podoconiosis-who-w"
+      ],
+      "population": "Women and girls",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Podoconiosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/podoconiosis-(non-filarial-lymphoedema) (HTTP 200, cache 1232); https://www.nhs.uk/conditions/podoconiosis/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/podoconiosis (HTTP 404 curl 0); https://medlineplus.gov/podoconiosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/podoconiosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/podoconiosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pod-c4-countries",
+      "text": "WHO says there is evidence of podoconiosis in 17 countries, and an estimated 4 million cases of lymphoedema occur in highland tropical and sub-tropical areas of these countries.",
+      "source_ids": [
+        "src-who-podoconiosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Podoconiosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/podoconiosis-(non-filarial-lymphoedema) (HTTP 200, cache 1232); https://www.nhs.uk/conditions/podoconiosis/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/podoconiosis (HTTP 404 curl 0); https://medlineplus.gov/podoconiosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/podoconiosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/podoconiosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pod-c5-prevention",
+      "text": "WHO says prevention is through avoiding contact with irritant soil, by wearing footwear, covering house floors and paving roads.",
+      "source_ids": [
+        "src-who-podoconiosis-who-w"
+      ],
+      "population": "People in affected communities",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Podoconiosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/podoconiosis-(non-filarial-lymphoedema) (HTTP 200, cache 1232); https://www.nhs.uk/conditions/podoconiosis/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/podoconiosis (HTTP 404 curl 0); https://medlineplus.gov/podoconiosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/podoconiosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/podoconiosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pod-c6-treatment",
+      "text": "WHO says treatment of podoconiosis is low-cost and simple, and benefits the poorest patients the most.",
+      "source_ids": [
+        "src-who-podoconiosis-who-w"
+      ],
+      "population": "People with podoconiosis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Podoconiosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/podoconiosis-(non-filarial-lymphoedema) (HTTP 200, cache 1232); https://www.nhs.uk/conditions/podoconiosis/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/podoconiosis (HTTP 404 curl 0); https://medlineplus.gov/podoconiosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/podoconiosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/podoconiosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "podoconiosis-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); country-level burden detail; research gaps.",
+      "source_ids": [
+        "src-who-podoconiosis-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/podoconiosis-(non-filarial-lymphoedema) (HTTP 200, cache 1232); https://www.nhs.uk/conditions/podoconiosis/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/podoconiosis (HTTP 404 curl 0); https://medlineplus.gov/podoconiosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/podoconiosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/podoconiosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-podoconiosis-who-w",
+      "title": "Podoconiosis (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/podoconiosis-(non-filarial-lymphoedema)",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1232).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Podoconiosis (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

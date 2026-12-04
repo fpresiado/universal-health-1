@@ -1,0 +1,95 @@
+{
+  "id": "med:physical-activity-who",
+  "title": "[AI-assisted draft] Physical activity (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pa-c1-def",
+      "text": "WHO defines physical activity as any bodily movement produced by skeletal muscles that requires energy expenditure.",
+      "source_ids": [
+        "src-who-physical-activity-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Physical activity (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/physical-activity (HTTP 200, cache 1227); https://www.nhs.uk/conditions/physical-activity/ (HTTP 404 curl 0); https://medlineplus.gov/physicalactivity.html (HTTP 404 curl 0); https://www.who.int/health-topics/physical-activity (HTTP 200, cache 1228); https://cks.nice.org.uk/topics/physical-activity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pa-c2-benefit",
+      "text": "WHO says both moderate- and vigorous-intensity physical activity improve health.",
+      "source_ids": [
+        "src-who-physical-activity-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Physical activity (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/physical-activity (HTTP 200, cache 1227); https://www.nhs.uk/conditions/physical-activity/ (HTTP 404 curl 0); https://medlineplus.gov/physicalactivity.html (HTTP 404 curl 0); https://www.who.int/health-topics/physical-activity (HTTP 200, cache 1228); https://cks.nice.org.uk/topics/physical-activity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pa-c3-adults",
+      "text": "WHO says 31% of adults and 86% of adolescents do not meet the recommended levels of physical activity.",
+      "source_ids": [
+        "src-who-physical-activity-who-w"
+      ],
+      "population": "Adults and adolescents",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Physical activity (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/physical-activity (HTTP 200, cache 1227); https://www.nhs.uk/conditions/physical-activity/ (HTTP 404 curl 0); https://medlineplus.gov/physicalactivity.html (HTTP 404 curl 0); https://www.who.int/health-topics/physical-activity (HTTP 200, cache 1228); https://cks.nice.org.uk/topics/physical-activity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pa-c4-risk",
+      "text": "WHO says people who are insufficiently active have a 20% to 30% increased risk of death compared with people who are sufficiently active.",
+      "source_ids": [
+        "src-who-physical-activity-who-w"
+      ],
+      "population": "Insufficiently active people",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Physical activity (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/physical-activity (HTTP 200, cache 1227); https://www.nhs.uk/conditions/physical-activity/ (HTTP 404 curl 0); https://medlineplus.gov/physicalactivity.html (HTTP 404 curl 0); https://www.who.int/health-topics/physical-activity (HTTP 200, cache 1228); https://cks.nice.org.uk/topics/physical-activity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pa-c5-target",
+      "text": "WHO says the global target is a 15% relative reduction in physical inactivity among adults and adolescents by 2030, compared with 2010.",
+      "source_ids": [
+        "src-who-physical-activity-who-w"
+      ],
+      "population": "Adults and adolescents",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Physical activity (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/physical-activity (HTTP 200, cache 1227); https://www.nhs.uk/conditions/physical-activity/ (HTTP 404 curl 0); https://medlineplus.gov/physicalactivity.html (HTTP 404 curl 0); https://www.who.int/health-topics/physical-activity (HTTP 200, cache 1228); https://cks.nice.org.uk/topics/physical-activity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pa-c6-cost",
+      "text": "WHO says physical inactivity is projected to cost public health care systems nearly US$ 300 billion between 2020 and 2030.",
+      "source_ids": [
+        "src-who-physical-activity-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a projection. Not clinically reviewed. Single source (Physical activity (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/physical-activity (HTTP 200, cache 1227); https://www.nhs.uk/conditions/physical-activity/ (HTTP 404 curl 0); https://medlineplus.gov/physicalactivity.html (HTTP 404 curl 0); https://www.who.int/health-topics/physical-activity (HTTP 200, cache 1228); https://cks.nice.org.uk/topics/physical-activity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "physical-activity-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (read, not used); country policy detail; research gaps. Placed in preventive-screening because no lifestyle folder exists; agent A may move it.",
+      "source_ids": [
+        "src-who-physical-activity-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/physical-activity (HTTP 200, cache 1227); https://www.nhs.uk/conditions/physical-activity/ (HTTP 404 curl 0); https://medlineplus.gov/physicalactivity.html (HTTP 404 curl 0); https://www.who.int/health-topics/physical-activity (HTTP 200, cache 1228); https://cks.nice.org.uk/topics/physical-activity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-physical-activity-who-w",
+      "title": "Physical activity (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1227).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Physical activity (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

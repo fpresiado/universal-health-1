@@ -1,0 +1,95 @@
+{
+  "id": "med:pesticide-residues-who",
+  "title": "[AI-assisted draft] Pesticide residues in food (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pest-c1-use",
+      "text": "WHO says pesticides are used to protect crops against insects, weeds, fungi and other pests, and play a significant role in food production.",
+      "source_ids": [
+        "src-who-pesticide-residues-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Pesticide residues in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food (HTTP 200, cache 1226); https://www.nhs.uk/conditions/pesticide-residues-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/pesticideresiduesinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/pesticide-residues-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pesticide-residues-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pest-c2-toxic",
+      "text": "WHO says pesticides are potentially toxic to humans and can have both acute and chronic health effects, depending on the quantity and exposure.",
+      "source_ids": [
+        "src-who-pesticide-residues-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Pesticide residues in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food (HTTP 200, cache 1226); https://www.nhs.uk/conditions/pesticide-residues-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/pesticideresiduesinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/pesticide-residues-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pesticide-residues-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pest-c3-workers",
+      "text": "WHO says the people who face the greatest health risks from pesticides are those who come into contact with them at work.",
+      "source_ids": [
+        "src-who-pesticide-residues-who-w"
+      ],
+      "population": "Workers exposed to pesticides",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Pesticide residues in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food (HTTP 200, cache 1226); https://www.nhs.uk/conditions/pesticide-residues-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/pesticideresiduesinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/pesticide-residues-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pesticide-residues-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pest-c4-number",
+      "text": "WHO says more than 1000 pesticides are used around the world.",
+      "source_ids": [
+        "src-who-pesticide-residues-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Pesticide residues in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food (HTTP 200, cache 1226); https://www.nhs.uk/conditions/pesticide-residues-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/pesticideresiduesinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/pesticide-residues-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pesticide-residues-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pest-c5-insecticides",
+      "text": "WHO says insecticides tend to be more toxic to humans than herbicides.",
+      "source_ids": [
+        "src-who-pesticide-residues-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Pesticide residues in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food (HTTP 200, cache 1226); https://www.nhs.uk/conditions/pesticide-residues-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/pesticideresiduesinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/pesticide-residues-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pesticide-residues-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pest-c6-stockholm",
+      "text": "WHO says some older, off-patent pesticides such as DDT and lindane have been banned by countries that signed the 2001 Stockholm Convention.",
+      "source_ids": [
+        "src-who-pesticide-residues-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Pesticide residues in food (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food (HTTP 200, cache 1226); https://www.nhs.uk/conditions/pesticide-residues-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/pesticideresiduesinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/pesticide-residues-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pesticide-residues-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pesticide-residues-who-coverage",
+      "text": "Not written as claims in this record: residue limits and the Codex standards (not read in full); the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-pesticide-residues-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food (HTTP 200, cache 1226); https://www.nhs.uk/conditions/pesticide-residues-in-food/ (HTTP 404 curl 0); https://medlineplus.gov/pesticideresiduesinfood.html (HTTP 404 curl 0); https://www.who.int/health-topics/pesticide-residues-in-food (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pesticide-residues-in-food/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-pesticide-residues-who-w",
+      "title": "Pesticide residues in food (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1226).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Pesticide residues in food (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
