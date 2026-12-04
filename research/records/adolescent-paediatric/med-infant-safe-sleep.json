@@ -12,7 +12,7 @@
       "population": "Babies up to 12 months, as described on the page",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Definition sentence read from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Definition sentence read from the overview; single source. Not clinically reviewed. Single source (the AAP safe-sleep statements that were in an earlier version were removed on 2026-12-04 because the AAP reuse terms could not be verified, see batch log B_REMEDIATION_R2); the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "sids-c4-risk",
@@ -35,6 +35,83 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the overview; the page gives the thresholds as stated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ism-c6-back",
+      "text": "The NHS page says to always place a baby on their back to sleep, in the feet-to-foot position, and to move them onto their back if they roll, until they can roll onto their front and back by themselves.",
+      "source_ids": [
+        "src-nhs-sids"
+      ],
+      "population": "Babies up to 12 months, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the 'things you can do to lower the risk' section. Not clinically reviewed. Single source (NHS page read 2026-12-04, cache 556). Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ism-c7-cot",
+      "text": "The NHS page says to place a baby in a separate cot or Moses basket in the same room as the parent for every sleep, for at least the first 6 months.",
+      "source_ids": [
+        "src-nhs-sids"
+      ],
+      "population": "Babies, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the advice list. Not clinically reviewed. Single source (NHS page read 2026-12-04, cache 556). Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ism-c8-bedding",
+      "text": "The NHS page says to keep the cot clear of anything that could cover the baby's face and head, and not to use pillows, duvets, cot bumpers, loose blankets, soft toys, or pods or nests.",
+      "source_ids": [
+        "src-nhs-sids"
+      ],
+      "population": "Babies, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the advice list. Not clinically reviewed. Single source (NHS page read 2026-12-04, cache 556). Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ism-c9-sofa",
+      "text": "The NHS page says not to sleep on a sofa or in an armchair with a baby.",
+      "source_ids": [
+        "src-nhs-sids"
+      ],
+      "population": "Babies, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Advice statement read from the page. Not clinically reviewed. Single source (NHS page read 2026-12-04, cache 556). Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ism-c10-smoke",
+      "text": "The NHS page says not to smoke when pregnant or around the baby after birth, and not to let anyone smoke in the same room as the baby.",
+      "source_ids": [
+        "src-nhs-sids"
+      ],
+      "population": "Pregnant people and families with babies, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the advice list. Not clinically reviewed. Single source (NHS page read 2026-12-04, cache 556). Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ism-c11-bed-share",
+      "text": "The NHS page says not to share a bed with a baby who was born before 37 weeks or weighed less than 2.5 kg, or when a parent smokes, drinks alcohol, or takes drugs or medicine that makes them drowsy.",
+      "source_ids": [
+        "src-nhs-sids"
+      ],
+      "population": "Babies born early or with low birth weight, and parents who smoke, drink or take drowsy medicine, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the advice list; the page's wording on the bed-sharing conditions is summarised. Not clinically reviewed. Single source (NHS page read 2026-12-04, cache 556). Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ism-c12-dummy",
+      "text": "The NHS page says using a dummy to settle a baby to sleep may help lower the risk of SIDS, as some research suggests.",
+      "source_ids": [
+        "src-nhs-sids"
+      ],
+      "population": "Babies, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the advice list; the page states this is based on some research. Not clinically reviewed. Single source (NHS page read 2026-12-04, cache 556). Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
