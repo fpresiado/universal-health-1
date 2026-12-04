@@ -117,7 +117,7 @@ Key: `[ ]` open, `[x]` done with proof (file or commit), `[!]` needs owner or is
 ## Coverage measure (coordinator request, 2026-12-04; agent A)
 
 - [x] A-COV.1 tools/coverage_measure.py written; fetches NHS conditions A-Z, WHO fact sheets, MedlinePlus all-topics; fetch log with date, HTTP status, bytes and sha256 in research/COVERAGE_MEASURED.md (D-037).
-- [x] A-COV.2 research/index/coverage_map.json: item-to-record map (script-produced) and manual_aliases (39 manual aliases plus one redirect, hand-checked).
+- [x] A-COV.2 research/index/coverage_map.json: item-to-record map (script-produced) and manual_aliases (40 accepted alias pairs, hand-checked: NHS 12, WHO 4, MedlinePlus 24).
 - [x] A-COV.3 research/COVERAGE_MEASURED.md: covered and uncovered counts per index, per body system and per safety category per index, with denominators.
 - [x] A-COV.4 research/batches/B_GAP_QUEUE.md generated; first 150 items given to B as B-GAP-001 to B-GAP-150 below (D-038).
 - [x] A-COV.5 Coverage statements replaced with measured n-of-denominator figures in research/COVERAGE_CHECKLIST.md, research/INDEX.md, state.json (coverage_measured) and D-014 (superseded by D-037).
