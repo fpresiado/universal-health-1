@@ -1,0 +1,84 @@
+{
+  "id": "med:drinking-water-medlineplus",
+  "title": "[AI-assisted draft] Drinking water (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dw-c1-sources",
+      "text": "MedlinePlus says the water a person drinks is a combination of surface water and groundwater, and surface water includes rivers, lakes and reservoirs.",
+      "source_ids": [
+        "src-mp-drinking-water-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Drinking Water (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dw-c2-quality",
+      "text": "MedlinePlus says the United States has one of the safest water supplies in the world, but drinking water quality can vary from place to place.",
+      "source_ids": [
+        "src-mp-drinking-water-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Drinking Water (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dw-c3-treatment",
+      "text": "MedlinePlus says drinking water treatment may include adding fluoride to prevent cavities and chlorine to kill germs.",
+      "source_ids": [
+        "src-mp-drinking-water-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Drinking Water (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dw-c4-reports",
+      "text": "MedlinePlus says a water supplier must give people annual reports on drinking water, including where the water came from and what contaminants are in it.",
+      "source_ids": [
+        "src-mp-drinking-water-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Drinking Water (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dw-c5-amount",
+      "text": "MedlinePlus says how much water a person needs depends on their size, activity level, and the weather where they live.",
+      "source_ids": [
+        "src-mp-drinking-water-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Drinking Water (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "drinking-water-medlineplus-coverage",
+      "text": "Not written as claims in this record: contaminants by name; well water; research gaps. The WHO drinking-water fact sheet is a different topic index and is not used for this item.",
+      "source_ids": [
+        "src-mp-drinking-water-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-drinking-water-medlineplus-m",
+      "title": "Drinking Water (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/drinkingwater.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1114).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

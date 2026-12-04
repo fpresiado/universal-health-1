@@ -1,0 +1,95 @@
+{
+  "id": "med:dyslipidaemia-who",
+  "title": "[AI-assisted draft] Dyslipidaemia (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dyl-c1-prev",
+      "text": "WHO says an estimated 39% of adults worldwide have raised total cholesterol.",
+      "source_ids": [
+        "src-who-dyslipidaemia-who-w"
+      ],
+      "population": "Adults worldwide",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Dyslipidaemia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia (HTTP 200, cache 1117); https://www.nhs.uk/conditions/dyslipidaemia/ (HTTP 404 curl 0); https://medlineplus.gov/dyslipidaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslipidaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslipidaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dyl-c2-deaths",
+      "text": "WHO says in 2023, elevated LDL cholesterol was responsible for an estimated 3.6 million deaths.",
+      "source_ids": [
+        "src-who-dyslipidaemia-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2023 estimate. Not clinically reviewed. Single source (Dyslipidaemia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia (HTTP 200, cache 1117); https://www.nhs.uk/conditions/dyslipidaemia/ (HTTP 404 curl 0); https://medlineplus.gov/dyslipidaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslipidaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslipidaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dyl-c3-symptoms",
+      "text": "WHO says dyslipidaemia usually causes no symptoms of its own and is identified through a blood lipid test.",
+      "source_ids": [
+        "src-who-dyslipidaemia-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Dyslipidaemia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia (HTTP 200, cache 1117); https://www.nhs.uk/conditions/dyslipidaemia/ (HTTP 404 curl 0); https://medlineplus.gov/dyslipidaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslipidaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslipidaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dyl-c4-lifestyle",
+      "text": "WHO says lipid levels can often be improved substantially through a healthier diet, regular physical activity and smoking cessation.",
+      "source_ids": [
+        "src-who-dyslipidaemia-who-w"
+      ],
+      "population": "People with dyslipidaemia",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Dyslipidaemia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia (HTTP 200, cache 1117); https://www.nhs.uk/conditions/dyslipidaemia/ (HTTP 404 curl 0); https://medlineplus.gov/dyslipidaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslipidaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslipidaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dyl-c5-ldl",
+      "text": "WHO says LDL cholesterol is the form most directly implicated in disease, as it is deposited in artery walls.",
+      "source_ids": [
+        "src-who-dyslipidaemia-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Dyslipidaemia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia (HTTP 200, cache 1117); https://www.nhs.uk/conditions/dyslipidaemia/ (HTTP 404 curl 0); https://medlineplus.gov/dyslipidaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslipidaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslipidaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dyl-c6-familial",
+      "text": "WHO says familial hypercholesterolaemia is an inherited condition present from birth.",
+      "source_ids": [
+        "src-who-dyslipidaemia-who-w"
+      ],
+      "population": "People with familial hypercholesterolaemia",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Dyslipidaemia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia (HTTP 200, cache 1117); https://www.nhs.uk/conditions/dyslipidaemia/ (HTTP 404 curl 0); https://medlineplus.gov/dyslipidaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslipidaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslipidaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dyslipidaemia-who-coverage",
+      "text": "Not written as claims in this record: treatment and drug therapy in detail; the WHO health-topic page for this item (no readable text, not used); research gaps.",
+      "source_ids": [
+        "src-who-dyslipidaemia-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia (HTTP 200, cache 1117); https://www.nhs.uk/conditions/dyslipidaemia/ (HTTP 404 curl 0); https://medlineplus.gov/dyslipidaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslipidaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslipidaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-dyslipidaemia-who-w",
+      "title": "Dyslipidaemia (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1117).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Dyslipidaemia (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

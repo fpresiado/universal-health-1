@@ -1,0 +1,95 @@
+{
+  "id": "med:echinococcosis-who",
+  "title": "[AI-assisted draft] Echinococcosis (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ech-c1-def",
+      "text": "WHO says human echinococcosis is a zoonotic disease transmitted to humans from animals.",
+      "source_ids": [
+        "src-who-echinococcosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Echinococcosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/echinococcosis (HTTP 200, cache 1121); https://www.nhs.uk/conditions/echinococcosis/ (HTTP 404 curl 0); https://medlineplus.gov/echinococcosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/echinococcosis (HTTP 200, cache 1122); https://cks.nice.org.uk/topics/echinococcosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ech-c2-forms",
+      "text": "WHO says echinococcosis occurs in four forms, and cystic echinococcosis and alveolar echinococcosis have the biggest impact on public health.",
+      "source_ids": [
+        "src-who-echinococcosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Echinococcosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/echinococcosis (HTTP 200, cache 1121); https://www.nhs.uk/conditions/echinococcosis/ (HTTP 404 curl 0); https://medlineplus.gov/echinococcosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/echinococcosis (HTTP 200, cache 1122); https://cks.nice.org.uk/topics/echinococcosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ech-c3-infection",
+      "text": "WHO says humans are infected through ingestion of parasite eggs in contaminated food, water or soil.",
+      "source_ids": [
+        "src-who-echinococcosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Echinococcosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/echinococcosis (HTTP 200, cache 1121); https://www.nhs.uk/conditions/echinococcosis/ (HTTP 404 curl 0); https://medlineplus.gov/echinococcosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/echinococcosis (HTTP 200, cache 1122); https://cks.nice.org.uk/topics/echinococcosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ech-c4-living",
+      "text": "WHO says more than 1 million people are living with the disease at any one time.",
+      "source_ids": [
+        "src-who-echinococcosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Echinococcosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/echinococcosis (HTTP 200, cache 1121); https://www.nhs.uk/conditions/echinococcosis/ (HTTP 404 curl 0); https://medlineplus.gov/echinococcosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/echinococcosis (HTTP 200, cache 1122); https://cks.nice.org.uk/topics/echinococcosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ech-c5-treatment",
+      "text": "WHO says treatment is often expensive and complicated and may require prolonged drug therapy and/or extensive surgery.",
+      "source_ids": [
+        "src-who-echinococcosis-who-w"
+      ],
+      "population": "People with echinococcosis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Echinococcosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/echinococcosis (HTTP 200, cache 1121); https://www.nhs.uk/conditions/echinococcosis/ (HTTP 404 curl 0); https://medlineplus.gov/echinococcosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/echinococcosis (HTTP 200, cache 1122); https://cks.nice.org.uk/topics/echinococcosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ech-c6-prevention",
+      "text": "WHO says prevention programmes focus on deworming of dogs.",
+      "source_ids": [
+        "src-who-echinococcosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Echinococcosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/echinococcosis (HTTP 200, cache 1121); https://www.nhs.uk/conditions/echinococcosis/ (HTTP 404 curl 0); https://medlineplus.gov/echinococcosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/echinococcosis (HTTP 200, cache 1122); https://cks.nice.org.uk/topics/echinococcosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "echinococcosis-who-coverage",
+      "text": "Not written as claims in this record: life cycle detail; country burden; the WHO health-topic page (read, not a listed index, not used); research gaps.",
+      "source_ids": [
+        "src-who-echinococcosis-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/echinococcosis (HTTP 200, cache 1121); https://www.nhs.uk/conditions/echinococcosis/ (HTTP 404 curl 0); https://medlineplus.gov/echinococcosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/echinococcosis (HTTP 200, cache 1122); https://cks.nice.org.uk/topics/echinococcosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-echinococcosis-who-w",
+      "title": "Echinococcosis (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/echinococcosis",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1121).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Echinococcosis (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

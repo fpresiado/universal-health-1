@@ -1,0 +1,84 @@
+{
+  "id": "med:ebola-disease-who",
+  "title": "[AI-assisted draft] Ebola disease (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "eb-c1-def",
+      "text": "WHO says Ebola disease is a severe, often fatal illness in humans.",
+      "source_ids": [
+        "src-who-ebola-disease-who-w"
+      ],
+      "population": "People with Ebola disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ebola disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eb-c2-cfr",
+      "text": "WHO says the average case fatality rate of Ebola disease is around 50%, and rates have varied from 25% to 90% in past outbreaks.",
+      "source_ids": [
+        "src-who-ebola-disease-who-w"
+      ],
+      "population": "People with Ebola disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an average and a range from past outbreaks. Not clinically reviewed. Single source (Ebola disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eb-c3-care",
+      "text": "WHO says early intensive supportive care, with rehydration and treatment of symptoms, improves survival.",
+      "source_ids": [
+        "src-who-ebola-disease-who-w"
+      ],
+      "population": "People with Ebola disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ebola disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eb-c4-vaccine",
+      "text": "WHO says licensed vaccines and therapeutics are available for Ebola virus disease, and approved vaccines and treatments are available for only one of the three viruses known to cause large outbreaks.",
+      "source_ids": [
+        "src-who-ebola-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ebola disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eb-c5-transmission",
+      "text": "WHO says people cannot transmit Ebola disease before they have symptoms.",
+      "source_ids": [
+        "src-who-ebola-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ebola disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ebola-disease-who-coverage",
+      "text": "Not written as claims in this record: outbreak history; vaccine trial details; the WHO health-topic page for this item (no readable text, not used); research gaps.",
+      "source_ids": [
+        "src-who-ebola-disease-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-ebola-disease-who-w",
+      "title": "Ebola disease (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ebola-disease",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 271).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Ebola disease (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

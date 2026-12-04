@@ -1,0 +1,95 @@
+{
+  "id": "med:e-coli-who",
+  "title": "[AI-assisted draft] E. coli (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ec-c1-def",
+      "text": "WHO says Escherichia coli (E. coli) is a bacterium commonly found in the lower intestine of warm-blooded organisms.",
+      "source_ids": [
+        "src-who-e-coli-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (E. coli (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ec-c2-strains",
+      "text": "WHO says most E. coli strains are harmless, but some can cause serious food poisoning.",
+      "source_ids": [
+        "src-who-e-coli-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (E. coli (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ec-c3-stec",
+      "text": "WHO says Shiga toxin-producing E. coli (STEC) can cause severe foodborne disease.",
+      "source_ids": [
+        "src-who-e-coli-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (E. coli (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ec-c4-sources",
+      "text": "WHO says the primary sources of STEC outbreaks are raw or undercooked ground meat products and raw milk.",
+      "source_ids": [
+        "src-who-e-coli-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (E. coli (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ec-c5-course",
+      "text": "WHO says in most cases the illness is self-limiting, but it may lead to a life-threatening disease.",
+      "source_ids": [
+        "src-who-e-coli-who-w"
+      ],
+      "population": "People with STEC illness",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (E. coli (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ec-c6-growth",
+      "text": "WHO says STEC can grow in temperatures ranging from 7 °C to 50 °C, with an optimum temperature of 37 °C.",
+      "source_ids": [
+        "src-who-e-coli-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (E. coli (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "e-coli-who-coverage",
+      "text": "Not written as claims in this record: the WHO Five keys to safer food in detail; haemolytic uraemic syndrome; the WHO health-topic page (no readable text, not used); research gaps. The NHS page for this item is not a listed index and is not used.",
+      "source_ids": [
+        "src-who-e-coli-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-e-coli-who-w",
+      "title": "E. coli (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/e-coli",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1118).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, E. coli (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
