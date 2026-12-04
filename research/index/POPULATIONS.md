@@ -4,7 +4,10 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## breastfeeding (54 claims)
+## adolescents (1 claims)
+- `med:childhood-immunisation-schedules` / `imm-c1-cdc-title`
+
+## breastfeeding (59 claims)
 - `med:atrial-fibrillation` / `atr-g-not-covered-phase3`
 - `med:heart-failure` / `hea-g-not-covered-phase3`
 - `med:hypertension-adult` / `hyp-g-not-covered-phase3`
@@ -51,6 +54,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-stones` / `kid-g-not-covered-phase3`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 - `med:urinary-tract-infection` / `uri-g-not-covered-phase3`
+- `med:breastfeeding` / `bf-c1-nutrients`
+- `med:breastfeeding` / `bf-c2-infection`
+- `med:breastfeeding` / `bf-c3-maternal-cancer`
+- `med:breastfeeding` / `bf-c4-duration`
+- `med:breastfeeding` / `bf-c5-nhs-topics`
 - `med:preterm-birth` / `pb-c5-newborn-care`
 - `med:asthma` / `ast-g-not-covered-phase3`
 - `med:copd` / `cop-g-not-covered-phase3`
@@ -60,7 +68,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginkgo-biloba` / `gin-g-not-covered-phase3`
 - `med:kava` / `kav-g-not-covered-phase3`
 
-## children (135 claims)
+## children (139 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -107,6 +115,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dementia` / `dem-g-not-covered-phase3`
 - `med:iron-deficiency-anaemia-children` / `ida-c1-pooled`
 - `med:iron-deficiency-anaemia-children` / `ida-c4-coverage`
+- `med:childhood-immunisation-schedules` / `imm-c1-cdc-title`
+- `med:childhood-immunisation-schedules` / `imm-c4-nhs-dob`
+- `med:childhood-immunisation-schedules` / `imm-c5-nhs-overview`
 - `med:vaccine-preventable-diseases-overview` / `vpd-c1-zero-dose`
 - `med:vaccine-preventable-diseases-overview` / `vpd-c4-nhs`
 - `med:allergic-rhinitis` / `ar-c4-coverage`
@@ -176,6 +187,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
 - `med:urinary-tract-infection` / `uti-g2-immediate-antibiotic-children`
 - `med:urinary-tract-infection` / `uri-g-not-covered-phase3`
+- `med:breastfeeding` / `bf-c1-nutrients`
 - `med:miscarriage` / `mis-g-not-covered-phase3`
 - `med:pre-eclampsia` / `pre-g-not-covered-phase3`
 - `med:preterm-birth` / `pb-c2-burden`
@@ -197,10 +209,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:childhood-myopia-control` / `myo-c1-progression`
 - `med:myopia-outdoor-time` / `out-c1-conclusion`
 
-## infants and babies (39 claims)
+## infants and babies (51 claims)
 - `med:bronchiolitis-children` / `bro-c1-definition`
 - `med:bronchiolitis-children` / `bro-c3-oxygen-saturation`
 - `med:bronchiolitis-children` / `bro-c4-respiratory-failure`
+- `med:infant-safe-sleep` / `sids-c2-environment`
+- `med:infant-safe-sleep` / `sids-c3-definition`
+- `med:infant-safe-sleep` / `sids-c4-risk`
+- `med:infant-safe-sleep` / `sids-c5-preterm`
 - `med:neonatal-jaundice` / `nj-c1-definition`
 - `med:neonatal-jaundice` / `nj-c2-harmless`
 - `med:neonatal-jaundice` / `nj-c3-cause`
@@ -211,6 +227,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diarrhoea` / `dia-c1-definition`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
 - `med:diarrhoea` / `dia-c7-when-to-seek-help`
+- `med:childhood-immunisation-schedules` / `imm-c5-nhs-overview`
 - `med:vaccine-preventable-diseases-overview` / `vpd-c4-nhs`
 - `med:hepatitis-b` / `hbv-c5-uk-vaccine`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
@@ -222,6 +239,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infant-young-child-feeding` / `iycf-c3-recommendation`
 - `med:infant-young-child-feeding` / `iycf-c4-deaths-preventable`
 - `med:hearing-loss` / `hl-c2-symptoms`
+- `med:breastfeeding` / `bf-c1-nutrients`
+- `med:breastfeeding` / `bf-c2-infection`
+- `med:breastfeeding` / `bf-c3-maternal-cancer`
+- `med:breastfeeding` / `bf-c4-duration`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 - `med:postnatal-care` / `pnc-c2-meconium`
@@ -230,6 +251,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c8-aspirin-timing-nhs`
 - `med:pre-eclampsia` / `pe-g2-aspirin-high-risk`
 - `med:pre-eclampsia` / `pe-g3-aspirin-moderate-risk-factors`
+- `med:pregnancy-care-overview` / `preg-c1-nhs-scope`
+- `med:pregnancy-care-overview` / `preg-c2-nhs-topics`
+- `med:pregnancy-care-overview` / `preg-c3-cdc-sections`
 - `med:preterm-birth` / `pb-c1-definition`
 - `med:preterm-birth` / `pb-c2-burden`
 - `med:preterm-birth` / `pb-c5-newborn-care`
@@ -238,12 +262,15 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia` / `pn-c3-at-risk-and-prevention`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## men (24 claims)
+## men (28 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
+- `med:rosacea` / `ros-c2-nhs-who`
+- `med:hyperthyroidism` / `hyper-c2-who-affected`
 - `med:irritable-bowel-syndrome` / `ibs-c2-who-is-affected`
 - `med:human-papillomavirus` / `hpv-c3-burden`
 - `med:enlarged-prostate` / `bph-c2-age`
+- `med:epididymitis` / `epid-c3-sti`
 - `med:erectile-dysfunction` / `ed-c1-common`
 - `med:erectile-dysfunction` / `ed-c3-definition`
 - `med:lower-urinary-tract-symptoms-men` / `luts-c1-tests`
@@ -252,6 +279,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lower-urinary-tract-symptoms-men` / `luts-c4-drug`
 - `med:lower-urinary-tract-symptoms-men` / `luts-c5-containment`
 - `med:lower-urinary-tract-symptoms-men` / `luts-c6-clamps`
+- `med:prostatitis` / `pros-c1-definition`
 - `med:depression` / `dep-c2-burden`
 - `med:osteoarthritis` / `oa-c5-risk-factors`
 - `med:rheumatoid-arthritis` / `ra-c2-burden`
@@ -312,7 +340,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kava` / `kav-g-not-covered-phase3`
 - `med:st-johns-wort` / `st-g-not-covered-phase3`
 
-## pregnancy (102 claims)
+## pregnancy (107 claims)
 - `med:atrial-fibrillation` / `atr-g-not-covered-phase3`
 - `med:heart-failure` / `hf-c3-risk-factors`
 - `med:heart-failure` / `hea-g-not-covered-phase3`
@@ -380,6 +408,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:antenatal-care` / `anc-c1-booking`
 - `med:antenatal-care` / `anc-c2-late-referral`
 - `med:antenatal-care` / `anc-c3-early-information`
+- `med:contraception-overview` / `contra-c1-nhs-scope`
+- `med:contraception-overview` / `contra-c5-mp-definition`
 - `med:gestational-diabetes` / `gdm-c1-definition`
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:miscarriage` / `mc-c1-definition-nhs`
@@ -401,6 +431,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-g1-seek-help-symptoms`
 - `med:pre-eclampsia` / `pe-g2-aspirin-high-risk`
 - `med:pre-eclampsia` / `pe-g3-aspirin-moderate-risk-factors`
+- `med:pregnancy-care-overview` / `preg-c1-nhs-scope`
+- `med:pregnancy-care-overview` / `preg-c2-nhs-topics`
+- `med:pregnancy-care-overview` / `preg-c3-cdc-sections`
 - `med:preterm-birth` / `pb-c1-definition`
 - `med:preterm-birth` / `pb-c3-causes`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
@@ -416,8 +449,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:endometriosis` / `endo-c7-surgery`
 - `med:infertility` / `inf-c2-three-years`
 
-## women (56 claims)
+## women (59 claims)
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
+- `med:rosacea` / `ros-c2-nhs-who`
+- `med:hyperthyroidism` / `hyper-c2-who-affected`
 - `med:lead-poisoning` / `lead-c2-groups`
 - `med:irritable-bowel-syndrome` / `ibs-c2-who-is-affected`
 - `med:female-genital-mutilation` / `fgm-c1-count`
@@ -448,6 +483,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 - `med:urinary-tract-infection` / `uti-g1-immediate-antibiotic-pregnant-men`
 - `med:antenatal-care` / `anc-c2-late-referral`
+- `med:breastfeeding` / `bf-c4-duration`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 - `med:miscarriage` / `mc-c2-definition-medlineplus`
 - `med:miscarriage` / `mc-c3-symptoms`

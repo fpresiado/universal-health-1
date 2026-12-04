@@ -4,12 +4,13 @@
 
 Folders are the classification used by the records. Each folder is listed with its records.
 
-## adolescent-paediatric (6)
+## adolescent-paediatric (7)
 - `med:adhd-diagnosis-management`
 - `med:autism-children`
 - `med:bronchiolitis-children`
 - `med:child-mortality-under-5`
 - `med:fever-under-5s`
+- `med:infant-safe-sleep`
 - `med:neonatal-jaundice`
 
 ## cardiovascular (8)
@@ -29,15 +30,19 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:haemophilia`
 - `med:thalassaemia`
 
-## dental-oral-health (3)
+## dental-oral-health (5)
 - `med:dental-caries-silver-diamine-fluoride`
+- `med:gum-disease`
+- `med:mouth-ulcers`
 - `med:oral-health-local-approaches`
 - `med:sealant-versus-fluoride-varnish`
 
-## dermatology (3)
+## dermatology (5)
 - `med:acne`
 - `med:atopic-eczema`
+- `med:hives`
 - `med:psoriasis`
+- `med:rosacea`
 
 ## emergency-injury (5)
 - `med:burns`
@@ -46,15 +51,19 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:road-traffic-injuries`
 - `med:snakebite-envenoming`
 
-## emergency-poisoning (3)
+## emergency-poisoning (6)
+- `med:alcohol-poisoning`
+- `med:carbon-monoxide-poisoning`
 - `med:head-injury`
+- `med:medication-safety-overview`
 - `med:paracetamol-overdose`
 - `med:suspected-sepsis`
 
-## endocrine-metabolic (5)
+## endocrine-metabolic (6)
 - `med:diabetes-overview`
 - `med:diabetes-type-1`
 - `med:diabetes-type-2`
+- `med:hyperthyroidism`
 - `med:hypothyroidism`
 - `med:obesity-adults`
 
@@ -65,8 +74,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:occupational-noise-hearing`
 - `med:outdoor-air-quality`
 
-## gastrointestinal (3)
+## gastrointestinal (5)
+- `med:coeliac-disease`
 - `med:diarrhoea`
+- `med:gallstones`
 - `med:gastro-oesophageal-reflux-disease`
 - `med:irritable-bowel-syndrome`
 
@@ -76,27 +87,31 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:falls`
 - `med:vascular-dementia`
 
-## haematology (5)
+## haematology (6)
 - `med:chronic-lymphocytic-leukaemia`
 - `med:deep-vein-thrombosis`
 - `med:iron-deficiency-anaemia-adults`
 - `med:iron-deficiency-anaemia-children`
 - `med:sickle-cell-disease`
+- `med:vitamin-b12-folate-deficiency-anaemia`
 
 ## harmful-practices (1)
 - `med:female-genital-mutilation`
 
-## immunisation (5)
+## immunisation (6)
+- `med:childhood-immunisation-schedules`
 - `med:diphtheria`
 - `med:human-papillomavirus`
 - `med:poliomyelitis`
 - `med:tetanus`
 - `med:vaccine-preventable-diseases-overview`
 
-## immunology-allergy (3)
+## immunology-allergy (5)
 - `med:allergic-rhinitis`
 - `med:anaphylaxis`
+- `med:angioedema`
 - `med:drug-allergy`
+- `med:food-allergy`
 
 ## infectious-disease (17)
 - `med:cholera`
@@ -117,16 +132,19 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:typhoid`
 - `med:whooping-cough`
 
-## mens-health (4)
+## mens-health (6)
 - `med:benign-prostatic-hyperplasia-alpha-blockers`
 - `med:enlarged-prostate`
+- `med:epididymitis`
 - `med:erectile-dysfunction`
 - `med:lower-urinary-tract-symptoms-men`
+- `med:prostatitis`
 
-## mental-health (11)
+## mental-health (12)
 - `med:alcohol-use-disorders`
 - `med:bipolar-disorder`
 - `med:depression`
+- `med:drug-use-and-addiction`
 - `med:eating-disorders`
 - `med:generalised-anxiety-disorder`
 - `med:mental-disorders-overview`
@@ -136,7 +154,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:suicide-prevention-overview`
 - `med:tobacco-use`
 
-## musculoskeletal (4)
+## musculoskeletal (6)
+- `med:frozen-shoulder`
+- `med:gout`
 - `med:low-back-pain`
 - `med:osteoarthritis`
 - `med:osteoporosis`
@@ -196,12 +216,15 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:kidney-stones`
 - `med:urinary-tract-infection`
 
-## reproductive-maternal-neonatal (6)
+## reproductive-maternal-neonatal (9)
 - `med:antenatal-care`
+- `med:breastfeeding`
+- `med:contraception-overview`
 - `med:gestational-diabetes`
 - `med:miscarriage`
 - `med:postnatal-care`
 - `med:pre-eclampsia`
+- `med:pregnancy-care-overview`
 - `med:preterm-birth`
 
 ## respiratory (5)

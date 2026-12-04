@@ -267,3 +267,34 @@ Result: 0 confirmed claim errors in the five sampled claims. Limit: as in sectio
 - pan-c4-treatment | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (11/11) | med:pancreatic-cancer
 - bph-c2-age | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (3/3) | med:enlarged-prostate
 - ed-c4-health | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (9/9) | med:erectile-dysfunction
+
+## 4. Batches Q15, Q16 and Q17 (23 records, 5 claims per batch), sampled 2026-12-04
+
+Scope: Batch Q15 (7 records: infant safe sleep, breastfeeding, contraception overview, pregnancy care overview, hyperthyroidism, B12 and folate deficiency anaemia, drug use and addiction), Batch Q16 (8 records: medication safety overview, childhood immunisation schedules, carbon monoxide poisoning, alcohol poisoning, food allergy, angioedema, coeliac disease, gallstones), Batch Q17 (8 records: gum disease, mouth ulcers, hives, rosacea, gout, frozen shoulder, prostatitis, epididymitis). Five claims per batch at even positions. Pages from the 2026-12-04 run (CITATION_VALIDATION section 9; all 372 URLs HTTP 200 on the first or a retried attempt).
+
+Automatic check: numbers 0 missing in all 15 claims; word overlap 0.71 to 1.00.
+
+Hand reads (page text read) for the three lowest: pros-c3-antibiotics (NHS prostatitis: "you've been taking antibiotics for prostatitis for 48 hours but your symptoms have not got better, or they've got worse"; consistent); imm-c5-nhs-overview (NHS vaccinations: "Find out about vaccinations for babies, children and adults, including why they're important and how to get them"; consistent); preg-c3-cdc-sections (CDC Healthy Pregnancy section list: Planning for Pregnancy, During Pregnancy, After the Baby Arrives, Avoiding Pregnancy; consistent).
+
+Result: 0 confirmed claim errors in 15 sampled claims. Limit: as in sections 2 and 3, word presence is not meaning; the other 46 claims of these batches were not sampled.
+
+Generated table:
+
+## Q15: 5 sampled of 33 claims (7 records)
+- sids-c1-cause | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (3/3) | med:infant-safe-sleep
+- hyper-c4-mp-definition | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (6/6) | med:hyperthyroidism
+- sud-c2-disorder | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (5/5) | med:drug-use-and-addiction
+- bf-c5-nhs-topics | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.91 (10/11) | med:breastfeeding
+- preg-c3-cdc-sections | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.83 (5/6) | med:pregnancy-care-overview
+## Q16: 5 sampled of 41 claims (8 records)
+- alc-c1-definition | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.86 (6/7) | med:alcohol-poisoning
+- medsafe-c2-mp-dailymed | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (6/6) | med:medication-safety-overview
+- coel-c5-mp-nutrients | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (8/8) | med:coeliac-disease
+- imm-c5-nhs-overview | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.71 (5/7) | med:childhood-immunisation-schedules
+- fa-c6-mp-intolerance | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.86 (6/7) | med:food-allergy
+## Q17: 5 sampled of 33 claims (8 records)
+- gum-c1-nhs-definition | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (3/3) | med:gum-disease
+- mouth-c4-irritants | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (3/3) | med:mouth-ulcers
+- ros-c4-mp-features | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (6/6) | med:rosacea
+- pros-c3-antibiotics | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 0.71 (5/7) | med:prostatitis
+- gout-c5-mp-uric-acid | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (3/3) | med:gout

@@ -78,13 +78,15 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:asthma` / `ast-c6-attack-emergency`
 - `med:copd` / `copd-c8-emergency`
 
-## urgent (18 claims)
+## urgent (20 claims)
 - `med:heart-failure` / `hf-c7-emergency`
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:influenza-seasonal` / `flu-c6-risk-groups`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:tuberculosis` / `tb-c9-emergency`
+- `med:prostatitis` / `pros-c2-urgent`
+- `med:prostatitis` / `pros-c3-antibiotics`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:epilepsy` / `ep-c8-emergency`
 - `med:migraine` / `mig-c9-urgent-and-emergency`

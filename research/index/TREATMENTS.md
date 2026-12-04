@@ -29,7 +29,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:urinary-tract-infection` / `uti-g2-immediate-antibiotic-children`
 - `med:urinary-tract-infection` / `uti-g3-back-up-prescription`
 
-## antibiotics (19 claims)
+## antibiotics (21 claims)
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:diarrhoea` / `dia-c3-causes`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c5-medicines-overview`
@@ -37,6 +37,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:influenza-seasonal` / `flu-c8-antibiotics-and-children`
 - `med:tuberculosis` / `tb-c1-definition-transmission`
 - `med:tuberculosis` / `tb-c7-treatment-overview`
+- `med:epididymitis` / `epid-c2-treatment`
+- `med:prostatitis` / `pros-c3-antibiotics`
 - `med:hearing-loss` / `hl-c5-treatment-and-rehabilitation`
 - `med:otitis-media-acute` / `om-c1-pain24h`
 - `med:otitis-media-acute` / `om-c2-pain2to3d`
@@ -87,7 +89,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## dialysis (1 claims)
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 
-## diet (18 claims)
+## diet (20 claims)
 - `med:acute-coronary-syndromes` / `acs-c2-prevention`
 - `med:cardiovascular-diseases-overview` / `cvd-c4-risk-factors`
 - `med:atopic-eczema` / `ae-c4-self-care`
@@ -95,6 +97,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-2` / `t2d-c6-lifestyle`
 - `med:irritable-bowel-syndrome` / `ibs-c5-diet-and-lifestyle`
 - `med:irritable-bowel-syndrome` / `ibs-c6-medicine-overview`
+- `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
 - `med:generalised-anxiety-disorder` / `gad-c7-self-care-and-cautions`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:bowel-cancer` / `bo-c7-prevention`
@@ -103,6 +106,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-stones` / `ks-c3-diagnosis`
 - `med:kidney-stones` / `ks-c4-causes-and-recurrence`
 - `med:kidney-stones` / `ks-c6-prevention`
+- `med:breastfeeding` / `bf-c5-nhs-topics`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
@@ -128,7 +132,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:asthma` / `ast-c4-triggers`
 - `med:asthma` / `ast-c5-symptoms`
 
-## herbal (6 claims)
+## herbal (7 claims)
+- `med:medication-safety-overview` / `medsafe-c3-mp-supplements`
 - `med:curcumin-turmeric` / `cur-g-not-covered-phase3`
 - `med:herbal-medicines-safety` / `herb-c1-safety`
 - `med:herbal-medicines-safety` / `herb-c2-children`
@@ -195,12 +200,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diarrhoea` / `dia-g-not-covered-phase3`
 - `med:cholera` / `cho-c2-treatment`
 
-## surgery (29 claims)
+## surgery (31 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:heart-failure` / `hf-c6-treatment-overview`
 - `med:obesity-adults` / `obA-c3-surgery-threshold`
 - `med:obesity-adults` / `obA-c4-ethnicity`
 - `med:diarrhoea` / `dia-c3-causes`
+- `med:gallstones` / `gall-c4-surgery`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c5-medicines-overview`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:osteoarthritis` / `oa-c5-risk-factors`
@@ -223,6 +229,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cataract` / `cat-g3-refractive-surgery-history`
 - `med:glaucoma` / `gl-c6-treatment-overview`
 - `med:kidney-stones` / `ks-c5-treatment-overview`
+- `med:contraception-overview` / `contra-c5-mp-definition`
 - `med:copd` / `copd-c7-treatment-overview`
 - `med:endometriosis` / `endo-c6-fertility`
 
@@ -231,9 +238,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:st-johns-wort` / `sj-c3-documented-drug-interactions`
 
-## vaccination (18 claims)
+## vaccination (20 claims)
 - `med:congenital-anomalies` / `ca-c2-prevention`
 - `med:diarrhoea` / `dia-c6-prevention`
+- `med:childhood-immunisation-schedules` / `imm-c3-nhs-ontime`
+- `med:childhood-immunisation-schedules` / `imm-c4-nhs-dob`
 - `med:human-papillomavirus` / `hpv-c4-vaccine`
 - `med:poliomyelitis` / `pol-c2-rarity`
 - `med:tetanus` / `tet-c2-rare-uk`
@@ -251,7 +260,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cervical-cancer` / `cc-c1-preventable`
 - `med:cervical-cancer` / `cc-c4-nhs-prevention`
 
-## vaccine (13 claims)
+## vaccine (14 claims)
+- `med:childhood-immunisation-schedules` / `imm-c3-nhs-ontime`
 - `med:diphtheria` / `dip-c3-vaccine`
 - `med:tetanus` / `tet-c2-rare-uk`
 - `med:vaccine-preventable-diseases-overview` / `vpd-c2-dtp3`

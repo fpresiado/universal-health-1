@@ -4,10 +4,11 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## anxiety (17 claims)
+## anxiety (19 claims)
 - `med:acne` / `ac-c2-symptoms-and-types`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
 - `med:dementia` / `dm-c6-treatment-and-care`
+- `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c3-effects`
 - `med:bipolar-disorder` / `bp-c3-coexisting`
 - `med:depression` / `dep-g3-treat-depression-first-with-anxiety`
 - `med:generalised-anxiety-disorder` / `gad-c1-definition`
@@ -21,6 +22,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:obsessive-compulsive-disorder` / `ocd-c2-obsession`
 - `med:migraine` / `mig-c4-causes-triggers`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
+- `med:pregnancy-care-overview` / `preg-c2-nhs-topics`
 - `med:copd` / `copd-c5-related-conditions`
 
 ## bleeding (10 claims)
@@ -65,11 +67,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia` / `pn-c2-symptoms`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## confusion (10 claims)
+## confusion (11 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:dementia` / `dm-c4-symptoms`
+- `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c3-effects`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:migraine` / `mig-c3-symptoms-phases`
@@ -103,9 +106,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cough` / `cou-c2-gp`
 - `med:cough` / `cou-c3-scope`
 
-## diarrhoea (18 claims)
+## diarrhoea (19 claims)
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:diabetes-type-2` / `t2d-c9-emergency`
+- `med:coeliac-disease` / `coel-c2-nhs-symptoms`
 - `med:diarrhoea` / `dia-c1-definition`
 - `med:diarrhoea` / `dia-c2-burden-children`
 - `med:diarrhoea` / `dia-c3-causes`
@@ -194,6 +198,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c2-symptoms`
 - `med:acupuncture-chronic-pain` / `ac-c1-chronic-pain-ipd-2012`
 
+## hives (5 claims)
+- `med:hives` / `hives-c1-symptom`
+- `med:hives` / `hives-c2-course`
+- `med:hives` / `hives-c3-mp-cause`
+- `med:hives` / `hives-c4-mp-airway`
+- `med:angioedema` / `ang-c3-hives`
+
 ## insomnia (1 claims)
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 
@@ -236,7 +247,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:migraine` / `mig-c3-symptoms-phases`
 
-## pain (75 claims)
+## pain (83 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -247,6 +258,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
+- `med:coeliac-disease` / `coel-c2-nhs-symptoms`
+- `med:gallstones` / `gall-c3-duct`
+- `med:gallstones` / `gall-c4-surgery`
 - `med:ageing-and-health` / `ag-c3-common-conditions-and-geriatric-syndromes`
 - `med:falls` / `fa-c3-urgent-advice`
 - `med:falls` / `fa-c4-what-to-do-after-a-fall`
@@ -254,6 +268,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:tuberculosis` / `tb-c9-emergency`
+- `med:frozen-shoulder` / `fro-c3-self-help`
+- `med:gout` / `gout-c1-nhs-definition`
+- `med:gout` / `gout-c2-nhs-prevent`
+- `med:gout` / `gout-c4-mp-arthritis`
 - `med:low-back-pain` / `lbp-c1-burden`
 - `med:low-back-pain` / `lbp-c2-burden-musculoskeletal-page`
 - `med:low-back-pain` / `lbp-c3-definition-duration`
@@ -297,6 +315,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:urinary-tract-infection` / `uti-c1-definition-and-who`
 - `med:urinary-tract-infection` / `uti-c2-symptoms`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
+- `med:breastfeeding` / `bf-c5-nhs-topics`
 - `med:miscarriage` / `mc-c3-symptoms`
 - `med:miscarriage` / `mc-c4-urgent-advice`
 - `med:miscarriage` / `mc-c7-recovery-recurrence-and-prevention`
@@ -318,7 +337,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:generalised-anxiety-disorder` / `gad-c3-symptoms`
 - `med:copd` / `copd-c8-emergency`
 
-## rash (7 claims)
+## rash (9 claims)
+- `med:hives` / `hives-c1-symptom`
+- `med:angioedema` / `ang-c3-hives`
 - `med:lyme-disease` / `lyme-c2-rash`
 - `med:measles` / `ms-c3-symptoms-timing`
 - `med:meningitis` / `men-c5-rash`
@@ -351,12 +372,17 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sore-throat-acute` / `st-c3-strep-tests`
 - `med:sore-throat-acute` / `st-c4-coverage`
 
-## swelling (14 claims)
+## swelling (19 claims)
 - `med:heart-failure` / `hf-c4-symptoms`
 - `med:atopic-eczema` / `ae-c1-definition`
+- `med:hives` / `hives-c4-mp-airway`
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
+- `med:angioedema` / `ang-c1-definition`
+- `med:angioedema` / `ang-c3-hives`
+- `med:angioedema` / `ang-c4-treatment`
 - `med:measles` / `ms-c4-complications`
+- `med:gout` / `gout-c4-mp-arthritis`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:osteoarthritis` / `oa-c3-symptoms`
 - `med:rheumatoid-arthritis` / `ra-c1-definition`

@@ -5,10 +5,12 @@
 Terms in parentheses in record titles (as the record writes them).
 
 - acetaminophen — `med:paracetamol-overdose`
+- addendum July 2025 — `med:childhood-immunisation-schedules`
 - AFib — `med:atrial-fibrillation`
 - atopic dermatitis — `med:atopic-eczema`
 - benign prostate enlargement — `med:enlarged-prostate`
 - birth defects — `med:congenital-anomalies`
+- CDC pages returned HTTP 404 — `med:infant-safe-sleep`
 - CKD — `med:chronic-kidney-disease`
 - Cochrane network meta-analysis — `med:childhood-myopia-control`
 - Cochrane review — `med:dental-caries-silver-diamine-fluoride`
@@ -31,10 +33,15 @@ Terms in parentheses in record titles (as the record writes them).
 - HPV — `med:human-papillomavirus`
 - hypothyroidism — `med:hypothyroidism`
 - IBS — `med:irritable-bowel-syndrome`
+- MedlinePlus — `med:drug-use-and-addiction`
+- MedlinePlus, NHS — `med:breastfeeding`
+- MedlinePlus, NHS — `med:medication-safety-overview`
 - MedlinePlus; NHS pages not found — `med:choking`
 - network meta-analysis — `med:allergic-rhinitis`
 - network meta-analysis — `med:benign-prostatic-hyperplasia-alpha-blockers`
 - NHS — `med:abdominal-pain-adults`
+- NHS — `med:alcohol-poisoning`
+- NHS — `med:angioedema`
 - NHS — `med:bowel-cancer-screening`
 - NHS — `med:bronchiectasis`
 - NHS — `med:cervical-screening`
@@ -43,19 +50,33 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:cystic-fibrosis`
 - NHS — `med:down-syndrome`
 - NHS — `med:enlarged-prostate`
+- NHS — `med:epididymitis`
 - NHS — `med:fever-adults`
+- NHS — `med:frozen-shoulder`
 - NHS — `med:haemophilia`
 - NHS — `med:herbal-medicines-safety`
 - NHS — `med:infertility`
 - NHS — `med:iron-deficiency-anaemia-adults`
+- NHS — `med:mouth-ulcers`
 - NHS — `med:nhs-health-check`
+- NHS — `med:prostatitis`
 - NHS — `med:thalassaemia`
 - NHS — `med:vascular-dementia`
 - NHS — `med:whooping-cough`
+- NHS, CDC, MedlinePlus — `med:contraception-overview`
 - NHS, CDC, MedlinePlus — `med:ovarian-cancer`
+- NHS, MedlinePlus — `med:carbon-monoxide-poisoning`
+- NHS, MedlinePlus — `med:coeliac-disease`
 - NHS, MedlinePlus — `med:erectile-dysfunction`
+- NHS, MedlinePlus — `med:food-allergy`
+- NHS, MedlinePlus — `med:gallstones`
+- NHS, MedlinePlus — `med:gout`
+- NHS, MedlinePlus — `med:gum-disease`
+- NHS, MedlinePlus — `med:hives`
+- NHS, MedlinePlus — `med:hyperthyroidism`
 - NHS, MedlinePlus — `med:osteoporosis`
 - NHS, MedlinePlus — `med:pancreatic-cancer`
+- NHS, MedlinePlus — `med:rosacea`
 - NHS, NICE CG31 — `med:obsessive-compulsive-disorder`
 - NHS, NICE CG95 — `med:chest-pain`
 - NHS, NICE CG98 — `med:neonatal-jaundice`
@@ -63,6 +84,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS, NICE NG145 — `med:hypothyroidism`
 - NHS, NICE NG69 — `med:eating-disorders`
 - NHS, NICE NG97 — `med:alzheimers-disease`
+- NHS, WHO, MedlinePlus — `med:vitamin-b12-folate-deficiency-anaemia`
 - NHS, WHO, NICE CG115 — `med:alcohol-use-disorders`
 - NHS, WHO, NICE NG116 — `med:ptsd`
 - NICE CG128 — `med:autism-children`
@@ -98,6 +120,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NICE NG9, NHS — `med:bronchiolitis-children`
 - NICE NG95, NHS — `med:lyme-disease`
 - NICE PH55 — `med:oral-health-local-approaches`
+- overactive thyroid — `med:hyperthyroidism`
 - PCOS, called PMOS by NHS — `med:polycystic-ovary-syndrome`
 - polio — `med:poliomyelitis`
 - skin cancer — `med:melanoma-skin-cancer`
@@ -108,6 +131,7 @@ Terms in parentheses in record titles (as the record writes them).
 - systematic review — `med:sickle-cell-disease`
 - systematic review and meta-analysis — `med:amblyopia-optical-treatment`
 - TB — `med:tuberculosis`
+- urticaria — `med:hives`
 - UTI — `med:urinary-tract-infection`
 - WHO — `med:asbestos-related-disease`
 - WHO — `med:child-mortality-under-5`

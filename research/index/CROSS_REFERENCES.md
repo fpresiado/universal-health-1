@@ -9,6 +9,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:diabetes-type-1` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
 - `med:alzheimers-disease` ↔ `med:dementia` — shared source ids: src-nice-ng97
 - `med:deep-vein-thrombosis` ↔ `med:pulmonary-embolism` — shared source ids: src-nice-ng158
+- `med:childhood-immunisation-schedules` ↔ `med:vaccine-preventable-diseases-overview` — shared source ids: src-nhs-vaccinations
 - `med:neglected-tropical-diseases` ↔ `med:rabies` — shared source ids: src-who-rabies
 - `med:generalised-anxiety-disorder` ↔ `med:mental-disorders-overview` — shared source ids: src-who-mental-disorders
 - `med:low-back-pain` ↔ `med:osteoarthritis` — shared source ids: src-who-musculoskeletal

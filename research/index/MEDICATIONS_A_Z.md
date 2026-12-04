@@ -40,8 +40,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## enalapril (1 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
 
-## folic acid (1 claims)
+## folic acid (2 claims)
 - `med:congenital-anomalies` / `ca-c2-prevention`
+- `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
 
 ## ginger (3 claims)
 - `med:ginger` / `gi-c1-pregnancy-nausea`
@@ -68,13 +69,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## iron (6 claims)
+## iron (7 claims)
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:iron-deficiency-anaemia-adults` / `ida-c1-cause`
 - `med:iron-deficiency-anaemia-adults` / `ida-c2-symptoms`
 - `med:iron-deficiency-anaemia-adults` / `ida-c3-treatment`
 - `med:iron-deficiency-anaemia-children` / `ida-c1-pooled`
 - `med:iron-deficiency-anaemia-children` / `ida-c4-coverage`
+- `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
 
 ## kava (2 claims)
 - `med:kava` / `kv-c1-hepatotoxicity`

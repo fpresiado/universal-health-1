@@ -46,6 +46,11 @@
    "title": "Air pollution: outdoor air quality and health (NICE NG70)"
   },
   {
+   "file": "research/records/emergency-poisoning/med-alcohol-poisoning.json",
+   "record": "med:alcohol-poisoning",
+   "title": "Alcohol poisoning: definition, caffeine advice and need for hospital monitoring (NHS)"
+  },
+  {
    "file": "research/records/mental-health/med-alcohol-use-disorders.json",
    "record": "med:alcohol-use-disorders",
    "title": "Alcohol-use disorder: definition, global burden and NICE CG115 scope (NHS, WHO, NICE CG115)"
@@ -69,6 +74,11 @@
    "file": "research/records/immunology-allergy/med-anaphylaxis.json",
    "record": "med:anaphylaxis",
    "title": "Anaphylaxis: diagnosis, management and prevention (systematic review)"
+  },
+  {
+   "file": "research/records/immunology-allergy/med-angioedema.json",
+   "record": "med:angioedema",
+   "title": "Angioedema: sudden swelling, throat involvement and link with hives (NHS)"
   },
   {
    "file": "research/records/reproductive-maternal-neonatal/med-antenatal-care.json",
@@ -131,6 +141,11 @@
    "title": "Breast cancer: definition and types, symptoms, risk factors, prevention, diagnosis, treatment overview"
   },
   {
+   "file": "research/records/reproductive-maternal-neonatal/med-breastfeeding.json",
+   "record": "med:breastfeeding",
+   "title": "Breastfeeding: nutrients, infection protection, maternal cancer association and duration advice (MedlinePlus, NHS)"
+  },
+  {
    "file": "research/records/respiratory/med-bronchiectasis.json",
    "record": "med:bronchiectasis",
    "title": "Bronchiectasis: definition, main symptoms and management (NHS)"
@@ -149,6 +164,11 @@
    "file": "research/records/oncology/med-cancer-overview.json",
    "record": "med:cancer-overview",
    "title": "Cancer (general overview): definition and spread, global burden, causes and risk factors, early detection"
+  },
+  {
+   "file": "research/records/emergency-poisoning/med-carbon-monoxide-poisoning.json",
+   "record": "med:carbon-monoxide-poisoning",
+   "title": "Carbon monoxide poisoning: source, detection and appliance risk (NHS, MedlinePlus)"
   },
   {
    "file": "research/records/cardiovascular/med-cvd-prevention-risk-assessment.json",
@@ -191,6 +211,11 @@
    "title": "Child mortality under 5 years: global deaths and neonatal share (WHO)"
   },
   {
+   "file": "research/records/immunisation/med-childhood-immunisation-schedules.json",
+   "record": "med:childhood-immunisation-schedules",
+   "title": "Childhood immunisation schedules: CDC 2025 schedule (addendum July 2025) and NHS vaccination schedule by date of birth"
+  },
+  {
    "file": "research/records/vision/med-childhood-myopia-control.json",
    "record": "med:childhood-myopia-control",
    "title": "Childhood myopia: interventions to slow progression (Cochrane network meta-analysis)"
@@ -226,6 +251,11 @@
    "title": "Chronic pain in over 16s: assessment and self-management (NICE NG193)"
   },
   {
+   "file": "research/records/gastrointestinal/med-coeliac-disease.json",
+   "record": "med:coeliac-disease",
+   "title": "Coeliac disease: immune reaction to gluten, symptoms, oats and nutrient absorption (NHS, MedlinePlus)"
+  },
+  {
    "file": "research/records/traditional/med-complementary-and-alternative-medicine.json",
    "record": "med:complementary-and-alternative-medicine",
    "title": "Complementary and alternative medicine: NHS evidence basis and acupuncture uses and safety heading (NHS)"
@@ -234,6 +264,11 @@
    "file": "research/records/congenital-genetic/med-congenital-anomalies.json",
    "record": "med:congenital-anomalies",
    "title": "Congenital anomalies (birth defects): deaths in children, prevention and rising share of child deaths (WHO)"
+  },
+  {
+   "file": "research/records/reproductive-maternal-neonatal/med-contraception-overview.json",
+   "record": "med:contraception-overview",
+   "title": "Contraception overview: definition, choice factors and where to find method information (NHS, CDC, MedlinePlus)"
   },
   {
    "file": "research/records/symptoms/med-cough.json",
@@ -306,6 +341,11 @@
    "title": "Drug allergy: diagnosis and management (NICE CG183)"
   },
   {
+   "file": "research/records/mental-health/med-drug-use-and-addiction.json",
+   "record": "med:drug-use-and-addiction",
+   "title": "Drug use, substance use disorders and addiction: definitions and linked topics (MedlinePlus)"
+  },
+  {
    "file": "research/records/mental-health/med-eating-disorders.json",
    "record": "med:eating-disorders",
    "title": "Eating disorders: definition, who is affected, recovery and assessment (NHS, NICE NG69)"
@@ -319,6 +359,11 @@
    "file": "research/records/mens-health/med-enlarged-prostate.json",
    "record": "med:enlarged-prostate",
    "title": "Enlarged prostate (benign prostate enlargement): definition, age group and main symptoms (NHS)"
+  },
+  {
+   "file": "research/records/mens-health/med-epididymitis.json",
+   "record": "med:epididymitis",
+   "title": "Epididymitis: swollen epididymis, infection cause and partner testing advice (NHS)"
   },
   {
    "file": "research/records/neurological/med-epilepsy.json",
@@ -356,6 +401,21 @@
    "title": "Fever in under 5s: assessment and initial management (NICE NG143)"
   },
   {
+   "file": "research/records/immunology-allergy/med-food-allergy.json",
+   "record": "med:food-allergy",
+   "title": "Food allergy: definition, symptoms, severity and difference from food intolerance (NHS, MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-frozen-shoulder.json",
+   "record": "med:frozen-shoulder",
+   "title": "Frozen shoulder: pain and stiffness over months, exercise and painkiller treatment (NHS)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-gallstones.json",
+   "record": "med:gallstones",
+   "title": "Gallstones: definition, common silent course, bile duct blockage and surgery (NHS, MedlinePlus)"
+  },
+  {
    "file": "research/records/gastrointestinal/med-gastro-oesophageal-reflux-disease.json",
    "record": "med:gastro-oesophageal-reflux-disease",
    "title": "Gastro-oesophageal reflux disease (GERD, heartburn and acid reflux): definition, symptoms, causes and risk, self-care, medicines overview, when to seek help"
@@ -384,6 +444,16 @@
    "file": "research/records/ophthalmology-ent/med-glaucoma.json",
    "record": "med:glaucoma",
    "title": "Glaucoma: definition, symptoms and urgent advice, causes and risk groups, diagnosis and eye tests, treatment overview, prevention"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-gout.json",
+   "record": "med:gout",
+   "title": "Gout: sudden joint pain, untreated damage, arthritis type and uric acid build-up (NHS, MedlinePlus)"
+  },
+  {
+   "file": "research/records/dental-oral-health/med-gum-disease.json",
+   "record": "med:gum-disease",
+   "title": "Gum disease: definition, plaque cause, severity range and reversal of gingivitis (NHS, MedlinePlus)"
   },
   {
    "file": "research/records/congenital-genetic/med-haemophilia.json",
@@ -441,6 +511,11 @@
    "title": "HIV and AIDS: global burden, manageable chronic condition and UK treatment (WHO, NHS)"
   },
   {
+   "file": "research/records/dermatology/med-hives.json",
+   "record": "med:hives",
+   "title": "Hives (urticaria): itchy rash, usual course, allergic triggers and rare airway swelling (NHS, MedlinePlus)"
+  },
+  {
    "file": "research/records/environmental-occupational/med-household-air-pollution.json",
    "record": "med:household-air-pollution",
    "title": "Household air pollution: 2021 global deaths and child deaths from cooking fuels (WHO)"
@@ -456,9 +531,19 @@
    "title": "Hypertension (high blood pressure) in adults: definition, thresholds, symptoms, risks, treatment overview"
   },
   {
+   "file": "research/records/endocrine-metabolic/med-hyperthyroidism.json",
+   "record": "med:hyperthyroidism",
+   "title": "Hyperthyroidism (overactive thyroid): definition, who is affected and effects (NHS, MedlinePlus)"
+  },
+  {
    "file": "research/records/nutrition/med-infant-young-child-feeding.json",
    "record": "med:infant-young-child-feeding",
    "title": "Infant and young child feeding: burden of child malnutrition and breastfeeding recommendations (WHO)"
+  },
+  {
+   "file": "research/records/adolescent-paediatric/med-infant-safe-sleep.json",
+   "record": "med:infant-safe-sleep",
+   "title": "Infant safe sleep and SIDS: AAP and NHS statements (CDC pages returned HTTP 404)"
   },
   {
    "file": "research/records/womens-health/med-infertility.json",
@@ -531,6 +616,11 @@
    "title": "Measles: definition, transmission, symptoms and rash timing, complications, who is at risk, vaccination burden"
   },
   {
+   "file": "research/records/emergency-poisoning/med-medication-safety-overview.json",
+   "record": "med:medication-safety-overview",
+   "title": "Medication safety overview: side effects, poisoning from medicines and where to find label information (MedlinePlus, NHS)"
+  },
+  {
    "file": "research/records/oncology/med-melanoma-skin-cancer.json",
    "record": "med:melanoma-skin-cancer",
    "title": "Melanoma (skin cancer): ultraviolet cause, global skin cancer burden, dermoscopy and support (NICE NG14, WHO, NHS)"
@@ -559,6 +649,11 @@
    "file": "research/records/reproductive-maternal-neonatal/med-miscarriage.json",
    "record": "med:miscarriage",
    "title": "Miscarriage: definition, symptoms and urgent advice, causes and risk factors, diagnosis and treatment options, recovery and recurrence"
+  },
+  {
+   "file": "research/records/dental-oral-health/med-mouth-ulcers.json",
+   "record": "med:mouth-ulcers",
+   "title": "Mouth ulcers: usual course, when to see a dentist or GP and irritant avoidance (NHS)"
   },
   {
    "file": "research/records/neurological/med-multiple-sclerosis.json",
@@ -691,6 +786,11 @@
    "title": "Pre-eclampsia (high blood pressure in pregnancy): definition, symptoms and urgent advice, risk factors, tests, treatment overview, prevention and aspirin"
   },
   {
+   "file": "research/records/reproductive-maternal-neonatal/med-pregnancy-care-overview.json",
+   "record": "med:pregnancy-care-overview",
+   "title": "Pregnancy care overview: NHS guide topics and CDC Healthy Pregnancy sections"
+  },
+  {
    "file": "research/records/reproductive-maternal-neonatal/med-preterm-birth.json",
    "record": "med:preterm-birth",
    "title": "Preterm birth (WHO global overview): definition and sub-categories, burden, causes, antenatal care and newborn care"
@@ -699,6 +799,11 @@
    "file": "research/records/oncology/med-prostate-cancer.json",
    "record": "med:prostate-cancer",
    "title": "Prostate cancer: definition, symptoms, risk factors, PSA test and when to seek help, diagnosis, treatment overview"
+  },
+  {
+   "file": "research/records/mens-health/med-prostatitis.json",
+   "record": "med:prostatitis",
+   "title": "Prostatitis: inflammation of the prostate, urgency and antibiotic response (NHS)"
   },
   {
    "file": "research/records/dermatology/med-psoriasis.json",
@@ -724,6 +829,11 @@
    "file": "research/records/emergency-injury/med-road-traffic-injuries.json",
    "record": "med:road-traffic-injuries",
    "title": "Road traffic injuries: annual deaths, vulnerable road users and the 2030 target (WHO)"
+  },
+  {
+   "file": "research/records/dermatology/med-rosacea.json",
+   "record": "med:rosacea",
+   "title": "Rosacea: long-term facial skin condition, who is affected and how it progresses (NHS, MedlinePlus)"
   },
   {
    "file": "research/records/mental-health/med-schizophrenia.json",
@@ -841,6 +951,11 @@
    "title": "Vascular dementia: definition, cause and early treatment (NHS)"
   },
   {
+   "file": "research/records/haematology/med-vitamin-b12-folate-deficiency-anaemia.json",
+   "record": "med:vitamin-b12-folate-deficiency-anaemia",
+   "title": "Vitamin B12 or folate deficiency anaemia: definition, effects and diet-related causes (NHS, WHO, MedlinePlus)"
+  },
+  {
    "file": "research/records/traditional/med-who-global-traditional-medicine-centre.json",
    "record": "med:who-global-traditional-medicine-centre",
    "title": "WHO Global Traditional Medicine Centre: remit, named practices and Indigenous knowledge framework (WHO)"
@@ -889,6 +1004,13 @@
    "b": "med:pulmonary-embolism",
    "shared_sources": [
     "src-nice-ng158"
+   ]
+  },
+  {
+   "a": "med:childhood-immunisation-schedules",
+   "b": "med:vaccine-preventable-diseases-overview",
+   "shared_sources": [
+    "src-nhs-vaccinations"
    ]
   },
   {
@@ -1340,6 +1462,14 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "pros-c2-urgent",
+    "record": "med:prostatitis"
+   },
+   {
+    "claim": "pros-c3-antibiotics",
+    "record": "med:prostatitis"
+   },
+   {
     "claim": "lbp-c8-when-to-seek-help",
     "record": "med:low-back-pain"
    },
@@ -1396,6 +1526,7 @@
    "med:bronchiolitis-children",
    "med:child-mortality-under-5",
    "med:fever-under-5s",
+   "med:infant-safe-sleep",
    "med:neonatal-jaundice"
   ],
   "cardiovascular": [
@@ -1417,13 +1548,17 @@
   ],
   "dental-oral-health": [
    "med:dental-caries-silver-diamine-fluoride",
+   "med:gum-disease",
+   "med:mouth-ulcers",
    "med:oral-health-local-approaches",
    "med:sealant-versus-fluoride-varnish"
   ],
   "dermatology": [
    "med:acne",
    "med:atopic-eczema",
-   "med:psoriasis"
+   "med:hives",
+   "med:psoriasis",
+   "med:rosacea"
   ],
   "emergency-injury": [
    "med:burns",
@@ -1433,7 +1568,10 @@
    "med:snakebite-envenoming"
   ],
   "emergency-poisoning": [
+   "med:alcohol-poisoning",
+   "med:carbon-monoxide-poisoning",
    "med:head-injury",
+   "med:medication-safety-overview",
    "med:paracetamol-overdose",
    "med:suspected-sepsis"
   ],
@@ -1441,6 +1579,7 @@
    "med:diabetes-overview",
    "med:diabetes-type-1",
    "med:diabetes-type-2",
+   "med:hyperthyroidism",
    "med:hypothyroidism",
    "med:obesity-adults"
   ],
@@ -1452,7 +1591,9 @@
    "med:outdoor-air-quality"
   ],
   "gastrointestinal": [
+   "med:coeliac-disease",
    "med:diarrhoea",
+   "med:gallstones",
    "med:gastro-oesophageal-reflux-disease",
    "med:irritable-bowel-syndrome"
   ],
@@ -1467,12 +1608,14 @@
    "med:deep-vein-thrombosis",
    "med:iron-deficiency-anaemia-adults",
    "med:iron-deficiency-anaemia-children",
-   "med:sickle-cell-disease"
+   "med:sickle-cell-disease",
+   "med:vitamin-b12-folate-deficiency-anaemia"
   ],
   "harmful-practices": [
    "med:female-genital-mutilation"
   ],
   "immunisation": [
+   "med:childhood-immunisation-schedules",
    "med:diphtheria",
    "med:human-papillomavirus",
    "med:poliomyelitis",
@@ -1482,7 +1625,9 @@
   "immunology-allergy": [
    "med:allergic-rhinitis",
    "med:anaphylaxis",
-   "med:drug-allergy"
+   "med:angioedema",
+   "med:drug-allergy",
+   "med:food-allergy"
   ],
   "infectious-disease": [
    "med:cholera",
@@ -1506,13 +1651,16 @@
   "mens-health": [
    "med:benign-prostatic-hyperplasia-alpha-blockers",
    "med:enlarged-prostate",
+   "med:epididymitis",
    "med:erectile-dysfunction",
-   "med:lower-urinary-tract-symptoms-men"
+   "med:lower-urinary-tract-symptoms-men",
+   "med:prostatitis"
   ],
   "mental-health": [
    "med:alcohol-use-disorders",
    "med:bipolar-disorder",
    "med:depression",
+   "med:drug-use-and-addiction",
    "med:eating-disorders",
    "med:generalised-anxiety-disorder",
    "med:mental-disorders-overview",
@@ -1523,6 +1671,8 @@
    "med:tobacco-use"
   ],
   "musculoskeletal": [
+   "med:frozen-shoulder",
+   "med:gout",
    "med:low-back-pain",
    "med:osteoarthritis",
    "med:osteoporosis",
@@ -1584,10 +1734,13 @@
   ],
   "reproductive-maternal-neonatal": [
    "med:antenatal-care",
+   "med:breastfeeding",
+   "med:contraception-overview",
    "med:gestational-diabetes",
    "med:miscarriage",
    "med:postnatal-care",
    "med:pre-eclampsia",
+   "med:pregnancy-care-overview",
    "med:preterm-birth"
   ],
   "respiratory": [
@@ -1734,6 +1887,10 @@
    {
     "claim": "ca-c2-prevention",
     "record": "med:congenital-anomalies"
+   },
+   {
+    "claim": "b12-c5-mp-diet",
+    "record": "med:vitamin-b12-folate-deficiency-anaemia"
    }
   ],
   "ginger": [
@@ -1836,6 +1993,10 @@
    {
     "claim": "ida-c4-coverage",
     "record": "med:iron-deficiency-anaemia-children"
+   },
+   {
+    "claim": "b12-c5-mp-diet",
+    "record": "med:vitamin-b12-folate-deficiency-anaemia"
    }
   ],
   "kava": [
@@ -2022,6 +2183,12 @@
   ]
  },
  "populations": {
+  "adolescents": [
+   {
+    "claim": "imm-c1-cdc-title",
+    "record": "med:childhood-immunisation-schedules"
+   }
+  ],
   "breastfeeding": [
    {
     "claim": "atr-g-not-covered-phase3",
@@ -2206,6 +2373,26 @@
    {
     "claim": "uri-g-not-covered-phase3",
     "record": "med:urinary-tract-infection"
+   },
+   {
+    "claim": "bf-c1-nutrients",
+    "record": "med:breastfeeding"
+   },
+   {
+    "claim": "bf-c2-infection",
+    "record": "med:breastfeeding"
+   },
+   {
+    "claim": "bf-c3-maternal-cancer",
+    "record": "med:breastfeeding"
+   },
+   {
+    "claim": "bf-c4-duration",
+    "record": "med:breastfeeding"
+   },
+   {
+    "claim": "bf-c5-nhs-topics",
+    "record": "med:breastfeeding"
    },
    {
     "claim": "pb-c5-newborn-care",
@@ -2424,6 +2611,18 @@
    {
     "claim": "ida-c4-coverage",
     "record": "med:iron-deficiency-anaemia-children"
+   },
+   {
+    "claim": "imm-c1-cdc-title",
+    "record": "med:childhood-immunisation-schedules"
+   },
+   {
+    "claim": "imm-c4-nhs-dob",
+    "record": "med:childhood-immunisation-schedules"
+   },
+   {
+    "claim": "imm-c5-nhs-overview",
+    "record": "med:childhood-immunisation-schedules"
    },
    {
     "claim": "vpd-c1-zero-dose",
@@ -2702,6 +2901,10 @@
     "record": "med:urinary-tract-infection"
    },
    {
+    "claim": "bf-c1-nutrients",
+    "record": "med:breastfeeding"
+   },
+   {
     "claim": "mis-g-not-covered-phase3",
     "record": "med:miscarriage"
    },
@@ -2796,6 +2999,22 @@
     "record": "med:bronchiolitis-children"
    },
    {
+    "claim": "sids-c2-environment",
+    "record": "med:infant-safe-sleep"
+   },
+   {
+    "claim": "sids-c3-definition",
+    "record": "med:infant-safe-sleep"
+   },
+   {
+    "claim": "sids-c4-risk",
+    "record": "med:infant-safe-sleep"
+   },
+   {
+    "claim": "sids-c5-preterm",
+    "record": "med:infant-safe-sleep"
+   },
+   {
     "claim": "nj-c1-definition",
     "record": "med:neonatal-jaundice"
    },
@@ -2834,6 +3053,10 @@
    {
     "claim": "dia-c7-when-to-seek-help",
     "record": "med:diarrhoea"
+   },
+   {
+    "claim": "imm-c5-nhs-overview",
+    "record": "med:childhood-immunisation-schedules"
    },
    {
     "claim": "vpd-c4-nhs",
@@ -2880,6 +3103,22 @@
     "record": "med:hearing-loss"
    },
    {
+    "claim": "bf-c1-nutrients",
+    "record": "med:breastfeeding"
+   },
+   {
+    "claim": "bf-c2-infection",
+    "record": "med:breastfeeding"
+   },
+   {
+    "claim": "bf-c3-maternal-cancer",
+    "record": "med:breastfeeding"
+   },
+   {
+    "claim": "bf-c4-duration",
+    "record": "med:breastfeeding"
+   },
+   {
     "claim": "mc-c5-causes-and-risk-factors",
     "record": "med:miscarriage"
    },
@@ -2910,6 +3149,18 @@
    {
     "claim": "pe-g3-aspirin-moderate-risk-factors",
     "record": "med:pre-eclampsia"
+   },
+   {
+    "claim": "preg-c1-nhs-scope",
+    "record": "med:pregnancy-care-overview"
+   },
+   {
+    "claim": "preg-c2-nhs-topics",
+    "record": "med:pregnancy-care-overview"
+   },
+   {
+    "claim": "preg-c3-cdc-sections",
+    "record": "med:pregnancy-care-overview"
    },
    {
     "claim": "pb-c1-definition",
@@ -2950,6 +3201,14 @@
     "record": "med:cardiovascular-diseases-overview"
    },
    {
+    "claim": "ros-c2-nhs-who",
+    "record": "med:rosacea"
+   },
+   {
+    "claim": "hyper-c2-who-affected",
+    "record": "med:hyperthyroidism"
+   },
+   {
     "claim": "ibs-c2-who-is-affected",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -2960,6 +3219,10 @@
    {
     "claim": "bph-c2-age",
     "record": "med:enlarged-prostate"
+   },
+   {
+    "claim": "epid-c3-sti",
+    "record": "med:epididymitis"
    },
    {
     "claim": "ed-c1-common",
@@ -2992,6 +3255,10 @@
    {
     "claim": "luts-c6-clamps",
     "record": "med:lower-urinary-tract-symptoms-men"
+   },
+   {
+    "claim": "pros-c1-definition",
+    "record": "med:prostatitis"
    },
    {
     "claim": "dep-c2-burden",
@@ -3494,6 +3761,14 @@
     "record": "med:antenatal-care"
    },
    {
+    "claim": "contra-c1-nhs-scope",
+    "record": "med:contraception-overview"
+   },
+   {
+    "claim": "contra-c5-mp-definition",
+    "record": "med:contraception-overview"
+   },
+   {
     "claim": "gdm-c1-definition",
     "record": "med:gestational-diabetes"
    },
@@ -3578,6 +3853,18 @@
     "record": "med:pre-eclampsia"
    },
    {
+    "claim": "preg-c1-nhs-scope",
+    "record": "med:pregnancy-care-overview"
+   },
+   {
+    "claim": "preg-c2-nhs-topics",
+    "record": "med:pregnancy-care-overview"
+   },
+   {
+    "claim": "preg-c3-cdc-sections",
+    "record": "med:pregnancy-care-overview"
+   },
+   {
     "claim": "pb-c1-definition",
     "record": "med:preterm-birth"
    },
@@ -3638,6 +3925,14 @@
    {
     "claim": "cvd-c5-warning-symptoms",
     "record": "med:cardiovascular-diseases-overview"
+   },
+   {
+    "claim": "ros-c2-nhs-who",
+    "record": "med:rosacea"
+   },
+   {
+    "claim": "hyper-c2-who-affected",
+    "record": "med:hyperthyroidism"
    },
    {
     "claim": "lead-c2-groups",
@@ -3758,6 +4053,10 @@
    {
     "claim": "anc-c2-late-referral",
     "record": "med:antenatal-care"
+   },
+   {
+    "claim": "bf-c4-duration",
+    "record": "med:breastfeeding"
    },
    {
     "claim": "gdm-c4-treatment-need",
@@ -3903,6 +4202,14 @@
    "title": "Fever in under 5s: assessment and initial management (NICE NG143)"
   },
   {
+   "claims": 5,
+   "file": "research/records/adolescent-paediatric/med-infant-safe-sleep.json",
+   "folder": "adolescent-paediatric",
+   "id": "med:infant-safe-sleep",
+   "sources": 2,
+   "title": "Infant safe sleep and SIDS: AAP and NHS statements (CDC pages returned HTTP 404)"
+  },
+  {
    "claims": 3,
    "file": "research/records/adolescent-paediatric/med-neonatal-jaundice.json",
    "folder": "adolescent-paediatric",
@@ -4023,6 +4330,22 @@
    "title": "Dental caries: silver diamine fluoride (Cochrane review)"
   },
   {
+   "claims": 5,
+   "file": "research/records/dental-oral-health/med-gum-disease.json",
+   "folder": "dental-oral-health",
+   "id": "med:gum-disease",
+   "sources": 2,
+   "title": "Gum disease: definition, plaque cause, severity range and reversal of gingivitis (NHS, MedlinePlus)"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/dental-oral-health/med-mouth-ulcers.json",
+   "folder": "dental-oral-health",
+   "id": "med:mouth-ulcers",
+   "sources": 1,
+   "title": "Mouth ulcers: usual course, when to see a dentist or GP and irritant avoidance (NHS)"
+  },
+  {
    "claims": 6,
    "file": "research/records/dental-oral-health/med-oral-health-local-approaches.json",
    "folder": "dental-oral-health",
@@ -4055,12 +4378,28 @@
    "title": "Atopic eczema (atopic dermatitis): definition, symptoms, causes and triggers, self-care, treatment overview, when to seek help"
   },
   {
+   "claims": 4,
+   "file": "research/records/dermatology/med-hives.json",
+   "folder": "dermatology",
+   "id": "med:hives",
+   "sources": 2,
+   "title": "Hives (urticaria): itchy rash, usual course, allergic triggers and rare airway swelling (NHS, MedlinePlus)"
+  },
+  {
    "claims": 10,
    "file": "research/records/dermatology/med-psoriasis.json",
    "folder": "dermatology",
    "id": "med:psoriasis",
    "sources": 3,
    "title": "Psoriasis: definition, symptoms and sites, causes and triggers, diagnosis, treatment overview, self-care and pregnancy, when to seek help"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/dermatology/med-rosacea.json",
+   "folder": "dermatology",
+   "id": "med:rosacea",
+   "sources": 2,
+   "title": "Rosacea: long-term facial skin condition, who is affected and how it progresses (NHS, MedlinePlus)"
   },
   {
    "claims": 4,
@@ -4103,12 +4442,36 @@
    "title": "Snakebite envenoming: annual bites, envenomings and permanent disability (WHO)"
   },
   {
+   "claims": 3,
+   "file": "research/records/emergency-poisoning/med-alcohol-poisoning.json",
+   "folder": "emergency-poisoning",
+   "id": "med:alcohol-poisoning",
+   "sources": 1,
+   "title": "Alcohol poisoning: definition, caffeine advice and need for hospital monitoring (NHS)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/emergency-poisoning/med-carbon-monoxide-poisoning.json",
+   "folder": "emergency-poisoning",
+   "id": "med:carbon-monoxide-poisoning",
+   "sources": 2,
+   "title": "Carbon monoxide poisoning: source, detection and appliance risk (NHS, MedlinePlus)"
+  },
+  {
    "claims": 4,
    "file": "research/records/emergency-poisoning/med-head-injury.json",
    "folder": "emergency-poisoning",
    "id": "med:head-injury",
    "sources": 1,
    "title": "Head injury: assessment and early management (NICE NG232)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/emergency-poisoning/med-medication-safety-overview.json",
+   "folder": "emergency-poisoning",
+   "id": "med:medication-safety-overview",
+   "sources": 4,
+   "title": "Medication safety overview: side effects, poisoning from medicines and where to find label information (MedlinePlus, NHS)"
   },
   {
    "claims": 4,
@@ -4149,6 +4512,14 @@
    "id": "med:diabetes-type-2",
    "sources": 4,
    "title": "Type 2 diabetes: definition, risk factors, symptoms, diagnosis, lifestyle and medicine overview, complications, emergency signs"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/endocrine-metabolic/med-hyperthyroidism.json",
+   "folder": "endocrine-metabolic",
+   "id": "med:hyperthyroidism",
+   "sources": 2,
+   "title": "Hyperthyroidism (overactive thyroid): definition, who is affected and effects (NHS, MedlinePlus)"
   },
   {
    "claims": 3,
@@ -4207,12 +4578,28 @@
    "title": "Air pollution: outdoor air quality and health (NICE NG70)"
   },
   {
+   "claims": 5,
+   "file": "research/records/gastrointestinal/med-coeliac-disease.json",
+   "folder": "gastrointestinal",
+   "id": "med:coeliac-disease",
+   "sources": 2,
+   "title": "Coeliac disease: immune reaction to gluten, symptoms, oats and nutrient absorption (NHS, MedlinePlus)"
+  },
+  {
    "claims": 10,
    "file": "research/records/gastrointestinal/med-diarrhoea.json",
    "folder": "gastrointestinal",
    "id": "med:diarrhoea",
    "sources": 4,
    "title": "Diarrhoea: definition, burden in children (WHO), causes, dehydration, prevention, treatment overview, when to seek help"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/gastrointestinal/med-gallstones.json",
+   "folder": "gastrointestinal",
+   "id": "med:gallstones",
+   "sources": 2,
+   "title": "Gallstones: definition, common silent course, bile duct blockage and surgery (NHS, MedlinePlus)"
   },
   {
    "claims": 10,
@@ -4303,12 +4690,28 @@
    "title": "Sickle cell disease: newer therapies (systematic review)"
   },
   {
+   "claims": 5,
+   "file": "research/records/haematology/med-vitamin-b12-folate-deficiency-anaemia.json",
+   "folder": "haematology",
+   "id": "med:vitamin-b12-folate-deficiency-anaemia",
+   "sources": 3,
+   "title": "Vitamin B12 or folate deficiency anaemia: definition, effects and diet-related causes (NHS, WHO, MedlinePlus)"
+  },
+  {
    "claims": 3,
    "file": "research/records/harmful-practices/med-female-genital-mutilation.json",
    "folder": "harmful-practices",
    "id": "med:female-genital-mutilation",
    "sources": 1,
    "title": "Female genital mutilation: number affected, age at practice and human rights (WHO)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/immunisation/med-childhood-immunisation-schedules.json",
+   "folder": "immunisation",
+   "id": "med:childhood-immunisation-schedules",
+   "sources": 3,
+   "title": "Childhood immunisation schedules: CDC 2025 schedule (addendum July 2025) and NHS vaccination schedule by date of birth"
   },
   {
    "claims": 4,
@@ -4368,11 +4771,27 @@
   },
   {
    "claims": 4,
+   "file": "research/records/immunology-allergy/med-angioedema.json",
+   "folder": "immunology-allergy",
+   "id": "med:angioedema",
+   "sources": 1,
+   "title": "Angioedema: sudden swelling, throat involvement and link with hives (NHS)"
+  },
+  {
+   "claims": 4,
    "file": "research/records/immunology-allergy/med-drug-allergy.json",
    "folder": "immunology-allergy",
    "id": "med:drug-allergy",
    "sources": 1,
    "title": "Drug allergy: diagnosis and management (NICE CG183)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/immunology-allergy/med-food-allergy.json",
+   "folder": "immunology-allergy",
+   "id": "med:food-allergy",
+   "sources": 2,
+   "title": "Food allergy: definition, symptoms, severity and difference from food intolerance (NHS, MedlinePlus)"
   },
   {
    "claims": 4,
@@ -4528,6 +4947,14 @@
   },
   {
    "claims": 4,
+   "file": "research/records/mens-health/med-epididymitis.json",
+   "folder": "mens-health",
+   "id": "med:epididymitis",
+   "sources": 1,
+   "title": "Epididymitis: swollen epididymis, infection cause and partner testing advice (NHS)"
+  },
+  {
+   "claims": 4,
    "file": "research/records/mens-health/med-erectile-dysfunction.json",
    "folder": "mens-health",
    "id": "med:erectile-dysfunction",
@@ -4541,6 +4968,14 @@
    "id": "med:lower-urinary-tract-symptoms-men",
    "sources": 1,
    "title": "Lower urinary tract symptoms in men: assessment and management (NICE CG97)"
+  },
+  {
+   "claims": 3,
+   "file": "research/records/mens-health/med-prostatitis.json",
+   "folder": "mens-health",
+   "id": "med:prostatitis",
+   "sources": 1,
+   "title": "Prostatitis: inflammation of the prostate, urgency and antibiotic response (NHS)"
   },
   {
    "claims": 4,
@@ -4565,6 +5000,14 @@
    "id": "med:depression",
    "sources": 4,
    "title": "Depression (depressive disorder): definition, burden, symptoms, diagnosis, causes and risk, treatment overview"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/mental-health/med-drug-use-and-addiction.json",
+   "folder": "mental-health",
+   "id": "med:drug-use-and-addiction",
+   "sources": 2,
+   "title": "Drug use, substance use disorders and addiction: definitions and linked topics (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -4629,6 +5072,22 @@
    "id": "med:tobacco-use",
    "sources": 2,
    "title": "Tobacco use: global burden, quitting and pregnancy guidance (WHO, NICE NG209)"
+  },
+  {
+   "claims": 3,
+   "file": "research/records/musculoskeletal/med-frozen-shoulder.json",
+   "folder": "musculoskeletal",
+   "id": "med:frozen-shoulder",
+   "sources": 1,
+   "title": "Frozen shoulder: pain and stiffness over months, exercise and painkiller treatment (NHS)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/musculoskeletal/med-gout.json",
+   "folder": "musculoskeletal",
+   "id": "med:gout",
+   "sources": 2,
+   "title": "Gout: sudden joint pain, untreated damage, arthritis type and uric acid build-up (NHS, MedlinePlus)"
   },
   {
    "claims": 13,
@@ -4975,6 +5434,22 @@
    "title": "Antenatal care: booking appointment timing and early pregnancy information (NICE NG201)"
   },
   {
+   "claims": 5,
+   "file": "research/records/reproductive-maternal-neonatal/med-breastfeeding.json",
+   "folder": "reproductive-maternal-neonatal",
+   "id": "med:breastfeeding",
+   "sources": 2,
+   "title": "Breastfeeding: nutrients, infection protection, maternal cancer association and duration advice (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/reproductive-maternal-neonatal/med-contraception-overview.json",
+   "folder": "reproductive-maternal-neonatal",
+   "id": "med:contraception-overview",
+   "sources": 3,
+   "title": "Contraception overview: definition, choice factors and where to find method information (NHS, CDC, MedlinePlus)"
+  },
+  {
    "claims": 6,
    "file": "research/records/reproductive-maternal-neonatal/med-gestational-diabetes.json",
    "folder": "reproductive-maternal-neonatal",
@@ -5005,6 +5480,14 @@
    "id": "med:pre-eclampsia",
    "sources": 3,
    "title": "Pre-eclampsia (high blood pressure in pregnancy): definition, symptoms and urgent advice, risk factors, tests, treatment overview, prevention and aspirin"
+  },
+  {
+   "claims": 3,
+   "file": "research/records/reproductive-maternal-neonatal/med-pregnancy-care-overview.json",
+   "folder": "reproductive-maternal-neonatal",
+   "id": "med:pregnancy-care-overview",
+   "sources": 2,
+   "title": "Pregnancy care overview: NHS guide topics and CDC Healthy Pregnancy sections"
   },
   {
    "claims": 10,
@@ -5238,6 +5721,10 @@
     "record": "med:dementia"
    },
    {
+    "claim": "b12-c3-effects",
+    "record": "med:vitamin-b12-folate-deficiency-anaemia"
+   },
+   {
     "claim": "bp-c3-coexisting",
     "record": "med:bipolar-disorder"
    },
@@ -5288,6 +5775,10 @@
    {
     "claim": "pd-c4-symptoms",
     "record": "med:parkinsons-disease"
+   },
+   {
+    "claim": "preg-c2-nhs-topics",
+    "record": "med:pregnancy-care-overview"
    },
    {
     "claim": "copd-c5-related-conditions",
@@ -5456,6 +5947,10 @@
     "record": "med:dementia"
    },
    {
+    "claim": "b12-c3-effects",
+    "record": "med:vitamin-b12-folate-deficiency-anaemia"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -5580,6 +6075,10 @@
    {
     "claim": "t2d-c9-emergency",
     "record": "med:diabetes-type-2"
+   },
+   {
+    "claim": "coel-c2-nhs-symptoms",
+    "record": "med:coeliac-disease"
    },
    {
     "claim": "dia-c1-definition",
@@ -5894,6 +6393,28 @@
     "record": "med:acupuncture-chronic-pain"
    }
   ],
+  "hives": [
+   {
+    "claim": "hives-c1-symptom",
+    "record": "med:hives"
+   },
+   {
+    "claim": "hives-c2-course",
+    "record": "med:hives"
+   },
+   {
+    "claim": "hives-c3-mp-cause",
+    "record": "med:hives"
+   },
+   {
+    "claim": "hives-c4-mp-airway",
+    "record": "med:hives"
+   },
+   {
+    "claim": "ang-c3-hives",
+    "record": "med:angioedema"
+   }
+  ],
   "insomnia": [
    {
     "claim": "pd-c4-symptoms",
@@ -6062,6 +6583,18 @@
     "record": "med:diabetes-type-1"
    },
    {
+    "claim": "coel-c2-nhs-symptoms",
+    "record": "med:coeliac-disease"
+   },
+   {
+    "claim": "gall-c3-duct",
+    "record": "med:gallstones"
+   },
+   {
+    "claim": "gall-c4-surgery",
+    "record": "med:gallstones"
+   },
+   {
     "claim": "ag-c3-common-conditions-and-geriatric-syndromes",
     "record": "med:ageing-and-health"
    },
@@ -6088,6 +6621,22 @@
    {
     "claim": "tb-c9-emergency",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "fro-c3-self-help",
+    "record": "med:frozen-shoulder"
+   },
+   {
+    "claim": "gout-c1-nhs-definition",
+    "record": "med:gout"
+   },
+   {
+    "claim": "gout-c2-nhs-prevent",
+    "record": "med:gout"
+   },
+   {
+    "claim": "gout-c4-mp-arthritis",
+    "record": "med:gout"
    },
    {
     "claim": "lbp-c1-burden",
@@ -6262,6 +6811,10 @@
     "record": "med:urinary-tract-infection"
    },
    {
+    "claim": "bf-c5-nhs-topics",
+    "record": "med:breastfeeding"
+   },
+   {
     "claim": "mc-c3-symptoms",
     "record": "med:miscarriage"
    },
@@ -6337,6 +6890,14 @@
    }
   ],
   "rash": [
+   {
+    "claim": "hives-c1-symptom",
+    "record": "med:hives"
+   },
+   {
+    "claim": "ang-c3-hives",
+    "record": "med:angioedema"
+   },
    {
     "claim": "lyme-c2-rash",
     "record": "med:lyme-disease"
@@ -6454,6 +7015,10 @@
     "record": "med:atopic-eczema"
    },
    {
+    "claim": "hives-c4-mp-airway",
+    "record": "med:hives"
+   },
+   {
     "claim": "ps-c7-when-to-seek-help",
     "record": "med:psoriasis"
    },
@@ -6462,8 +7027,24 @@
     "record": "med:irritable-bowel-syndrome"
    },
    {
+    "claim": "ang-c1-definition",
+    "record": "med:angioedema"
+   },
+   {
+    "claim": "ang-c3-hives",
+    "record": "med:angioedema"
+   },
+   {
+    "claim": "ang-c4-treatment",
+    "record": "med:angioedema"
+   },
+   {
     "claim": "ms-c4-complications",
     "record": "med:measles"
+   },
+   {
+    "claim": "gout-c4-mp-arthritis",
+    "record": "med:gout"
    },
    {
     "claim": "lbp-c8-when-to-seek-help",
@@ -6677,6 +7258,10 @@
    "term": "NICE NG143"
   },
   {
+   "record": "med:infant-safe-sleep",
+   "term": "CDC pages returned HTTP 404"
+  },
+  {
    "record": "med:neonatal-jaundice",
    "term": "NHS, NICE CG98"
   },
@@ -6737,6 +7322,14 @@
    "term": "Cochrane review"
   },
   {
+   "record": "med:gum-disease",
+   "term": "NHS, MedlinePlus"
+  },
+  {
+   "record": "med:mouth-ulcers",
+   "term": "NHS"
+  },
+  {
    "record": "med:oral-health-local-approaches",
    "term": "NICE PH55"
   },
@@ -6747,6 +7340,18 @@
   {
    "record": "med:atopic-eczema",
    "term": "atopic dermatitis"
+  },
+  {
+   "record": "med:hives",
+   "term": "urticaria"
+  },
+  {
+   "record": "med:hives",
+   "term": "NHS, MedlinePlus"
+  },
+  {
+   "record": "med:rosacea",
+   "term": "NHS, MedlinePlus"
   },
   {
    "record": "med:burns",
@@ -6769,8 +7374,20 @@
    "term": "WHO"
   },
   {
+   "record": "med:alcohol-poisoning",
+   "term": "NHS"
+  },
+  {
+   "record": "med:carbon-monoxide-poisoning",
+   "term": "NHS, MedlinePlus"
+  },
+  {
    "record": "med:head-injury",
    "term": "NICE NG232"
+  },
+  {
+   "record": "med:medication-safety-overview",
+   "term": "MedlinePlus, NHS"
   },
   {
    "record": "med:paracetamol-overdose",
@@ -6783,6 +7400,14 @@
   {
    "record": "med:suspected-sepsis",
    "term": "NICE NG253"
+  },
+  {
+   "record": "med:hyperthyroidism",
+   "term": "overactive thyroid"
+  },
+  {
+   "record": "med:hyperthyroidism",
+   "term": "NHS, MedlinePlus"
   },
   {
    "record": "med:hypothyroidism",
@@ -6821,8 +7446,16 @@
    "term": "NICE NG70"
   },
   {
+   "record": "med:coeliac-disease",
+   "term": "NHS, MedlinePlus"
+  },
+  {
    "record": "med:diarrhoea",
    "term": "WHO"
+  },
+  {
+   "record": "med:gallstones",
+   "term": "NHS, MedlinePlus"
   },
   {
    "record": "med:gastro-oesophageal-reflux-disease",
@@ -6861,8 +7494,16 @@
    "term": "systematic review"
   },
   {
+   "record": "med:vitamin-b12-folate-deficiency-anaemia",
+   "term": "NHS, WHO, MedlinePlus"
+  },
+  {
    "record": "med:female-genital-mutilation",
    "term": "WHO"
+  },
+  {
+   "record": "med:childhood-immunisation-schedules",
+   "term": "addendum July 2025"
   },
   {
    "record": "med:diphtheria",
@@ -6901,8 +7542,16 @@
    "term": "systematic review"
   },
   {
+   "record": "med:angioedema",
+   "term": "NHS"
+  },
+  {
    "record": "med:drug-allergy",
    "term": "NICE CG183"
+  },
+  {
+   "record": "med:food-allergy",
+   "term": "NHS, MedlinePlus"
   },
   {
    "record": "med:cholera",
@@ -6981,12 +7630,20 @@
    "term": "NHS"
   },
   {
+   "record": "med:epididymitis",
+   "term": "NHS"
+  },
+  {
    "record": "med:erectile-dysfunction",
    "term": "NHS, MedlinePlus"
   },
   {
    "record": "med:lower-urinary-tract-symptoms-men",
    "term": "NICE CG97"
+  },
+  {
+   "record": "med:prostatitis",
+   "term": "NHS"
   },
   {
    "record": "med:alcohol-use-disorders",
@@ -6999,6 +7656,10 @@
   {
    "record": "med:depression",
    "term": "depressive disorder"
+  },
+  {
+   "record": "med:drug-use-and-addiction",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:eating-disorders",
@@ -7027,6 +7688,14 @@
   {
    "record": "med:tobacco-use",
    "term": "WHO, NICE NG209"
+  },
+  {
+   "record": "med:frozen-shoulder",
+   "term": "NHS"
+  },
+  {
+   "record": "med:gout",
+   "term": "NHS, MedlinePlus"
   },
   {
    "record": "med:osteoporosis",
@@ -7155,6 +7824,14 @@
   {
    "record": "med:antenatal-care",
    "term": "NICE NG201"
+  },
+  {
+   "record": "med:breastfeeding",
+   "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:contraception-overview",
+   "term": "NHS, CDC, MedlinePlus"
   },
   {
    "record": "med:gestational-diabetes",
@@ -7778,6 +8455,14 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "epid-c2-treatment",
+    "record": "med:epididymitis"
+   },
+   {
+    "claim": "pros-c3-antibiotics",
+    "record": "med:prostatitis"
+   },
+   {
     "claim": "hl-c5-treatment-and-rehabilitation",
     "record": "med:hearing-loss"
    },
@@ -7968,6 +8653,10 @@
     "record": "med:irritable-bowel-syndrome"
    },
    {
+    "claim": "b12-c5-mp-diet",
+    "record": "med:vitamin-b12-folate-deficiency-anaemia"
+   },
+   {
     "claim": "gad-c7-self-care-and-cautions",
     "record": "med:generalised-anxiety-disorder"
    },
@@ -7998,6 +8687,10 @@
    {
     "claim": "ks-c6-prevention",
     "record": "med:kidney-stones"
+   },
+   {
+    "claim": "bf-c5-nhs-topics",
+    "record": "med:breastfeeding"
    },
    {
     "claim": "gdm-c4-treatment-need",
@@ -8091,6 +8784,10 @@
    }
   ],
   "herbal": [
+   {
+    "claim": "medsafe-c3-mp-supplements",
+    "record": "med:medication-safety-overview"
+   },
    {
     "claim": "cur-g-not-covered-phase3",
     "record": "med:curcumin-turmeric"
@@ -8326,6 +9023,10 @@
     "record": "med:diarrhoea"
    },
    {
+    "claim": "gall-c4-surgery",
+    "record": "med:gallstones"
+   },
+   {
     "claim": "gerd-c5-medicines-overview",
     "record": "med:gastro-oesophageal-reflux-disease"
    },
@@ -8414,6 +9115,10 @@
     "record": "med:kidney-stones"
    },
    {
+    "claim": "contra-c5-mp-definition",
+    "record": "med:contraception-overview"
+   },
+   {
     "claim": "copd-c7-treatment-overview",
     "record": "med:copd"
    },
@@ -8444,6 +9149,14 @@
    {
     "claim": "dia-c6-prevention",
     "record": "med:diarrhoea"
+   },
+   {
+    "claim": "imm-c3-nhs-ontime",
+    "record": "med:childhood-immunisation-schedules"
+   },
+   {
+    "claim": "imm-c4-nhs-dob",
+    "record": "med:childhood-immunisation-schedules"
    },
    {
     "claim": "hpv-c4-vaccine",
@@ -8511,6 +9224,10 @@
    }
   ],
   "vaccine": [
+   {
+    "claim": "imm-c3-nhs-ontime",
+    "record": "med:childhood-immunisation-schedules"
+   },
    {
     "claim": "dip-c3-vaccine",
     "record": "med:diphtheria"

@@ -92,7 +92,7 @@ Each CRQ entry above stays OPEN (reviewers 0). The retrieved text for each item 
 | CRQ-050 | St John's wort depression evidence (traditional tier) | Agent B evidence "conflicting"; source locator to be given by agent B (UR-31). OPEN, reviewers 0. |
 | CRQ-051 | Atrial fibrillation risk-group age (UR-24; claim af-c3-risk-factors now conflicting) | MedlinePlus "especially over 65" vs NHS "55 or older" (both read 2026-12-04). Reviewer to choose one authority per jurisdiction or record both. OPEN, reviewers 0. |
 | CRQ-052 | Low back pain chronic cut-off (UR-32; claim lbp-c3-definition-duration now conflicting) | WHO "over 12 weeks" vs MedlinePlus "from three months". OPEN, reviewers 0. |
-| CRQ-053 | Licence restriction: WHO website terms (LEGAL, not clinical). WHO source entries (75 of 346 source entries at 3a1b2a5) carry the website copyright notice: non-commercial use; "explicit, prior authorization" for reproduction or translation of substantial portions (WHO copyright-notice page, read 2026-12-04). CC BY-NC-SA 3.0 IGO status of each fact sheet not verified. | research/governance/LICENCE_REGISTER.md section 1; LEGAL_RISK_REGISTER LR-03. Decision for the owner and a lawyer. OPEN, reviewers 0. |
+| CRQ-053 | Licence restriction: WHO website terms (LEGAL, not clinical). WHO source entries (76 of 391 source entries at e01d7c4) carry the website copyright notice: non-commercial use; "explicit, prior authorization" for reproduction or translation of substantial portions (WHO copyright-notice page, read 2026-12-04). CC BY-NC-SA 3.0 IGO status of each fact sheet not verified. | research/governance/LICENCE_REGISTER.md section 1; LEGAL_RISK_REGISTER LR-03. Decision for the owner and a lawyer. OPEN, reviewers 0. |
 | CRQ-054 | Licence restriction: publisher copyright on journal abstracts (LEGAL, not clinical). 8 of 14 PubMed records have no copyright field in the efetch record; 6 state publisher copyright. | research/governance/LICENCE_REGISTER.md section 1; LEGAL_RISK_REGISTER LR-03. Decision for the owner and a lawyer. OPEN, reviewers 0. |
 
 ## 3. Claim-level entries from the 2026-12-04 integration pass (CRQ-055 onward)
@@ -127,9 +127,10 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-079 | med:miscarriage / mis-g-not-covered-phase3 | HIGH: NOT RETRIEVED: NICE NG126 (ectopic pregnancy and miscarriage) recommendations not extracted | Recommendations 1.9 to 1.12 are now retrieved (chapter management-of-miscarriage, HTTP 200, last updated 17 June 2026). Reviewer: do the doses in 1.9.2 (progesterone 400 mg twice daily), 1.11.1 (mifepristone 200 mg then misoprostol 800 micrograms) and 1.11.3 (misoprostol 600 micrograms) match the intended use and jurisdiction? Not recorded as clinical guidance by the worker. | NICE NG126 chapter management-of-miscarriage retrieved 2026-12-04 (HTTP 200; CITATION_VALIDATION section 10). Record text routed to agent B (B-NG126). | obstetrician or midwife (neonatal: neonatologist) | open, reviewers 0 |
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
-## 4. Record review priority (generated 2026-12-04 from the 170 committed records)
 
-Priority counts: HIGH 134, MEDIUM 0, LOW 36. HIGH = safety-priority record (rule: folder in the safety list, or claim text on medicines, doses, pregnancy, infants or children, emergencies, poisoning, self-harm, cancer or vaccines). The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). Batch Q14 (6 records) added no conflicting, UNVERIFIED or NOT RETRIEVED claims.
+## 4. Record review priority (generated 2026-12-04 from the 193 committed records, branch head e01d7c4)
+
+Priority counts: HIGH 146, MEDIUM 0, LOW 47. HIGH = safety-priority record (rule: folder in the safety list, or claim text on medicines, doses, pregnancy, infants or children, emergencies, poisoning, self-harm, cancer or vaccines). The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). Batches Q14 to Q17 (16 records) added no conflicting, UNVERIFIED or NOT RETRIEVED claims.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries |
 |---|---|---|---|---|---|---|
@@ -138,6 +139,7 @@ Priority counts: HIGH 134, MEDIUM 0, LOW 36. HIGH = safety-priority record (rule
 | med:bronchiolitis-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
 | med:child-mortality-under-5 | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | 1 |
 | med:fever-under-5s | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
+| med:infant-safe-sleep | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
 | med:neonatal-jaundice | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
 | med:acute-coronary-syndromes | cardiovascular | HIGH | yes: keywords: 999, dose | cardiologist or GP | none | 1 |
 | med:atrial-fibrillation | cardiovascular | HIGH | yes: keywords: 999, contraindicat, medicine, pregnan | cardiologist or GP | conflicting 1 | - |
@@ -153,22 +155,30 @@ Priority counts: HIGH 134, MEDIUM 0, LOW 36. HIGH = safety-priority record (rule
 | med:haemophilia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - |
 | med:thalassaemia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - |
 | med:dental-caries-silver-diamine-fluoride | dental-oral-health | LOW | no | dentist | none | - |
+| med:gum-disease | dental-oral-health | LOW | no | dentist | none | - |
+| med:mouth-ulcers | dental-oral-health | LOW | no | dentist | none | - |
 | med:oral-health-local-approaches | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - |
 | med:sealant-versus-fluoride-varnish | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - |
 | med:acne | dermatology | HIGH | yes: keywords: pregnan, supplement | dermatologist | none | - |
 | med:atopic-eczema | dermatology | HIGH | yes: keywords: 111, babies, child, medicine, pregnan | dermatologist | none | - |
+| med:hives | dermatology | HIGH | yes: keywords: drug | dermatologist | none | - |
 | med:psoriasis | dermatology | HIGH | yes: keywords: 999, medicine, pregnan | dermatologist | none | - |
+| med:rosacea | dermatology | LOW | no | dermatologist | none | - |
 | med:burns | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
 | med:choking | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - |
 | med:drowning | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
 | med:road-traffic-injuries | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
 | med:snakebite-envenoming | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
+| med:alcohol-poisoning | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
+| med:carbon-monoxide-poisoning | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
 | med:head-injury | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
+| med:medication-safety-overview | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
 | med:paracetamol-overdose | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
 | med:suspected-sepsis | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
 | med:diabetes-overview | endocrine-metabolic | HIGH | yes: keywords: pregnan | endocrinologist or GP | none | 1 |
 | med:diabetes-type-1 | endocrine-metabolic | HIGH | yes: keywords: 999, medicine, pregnan | endocrinologist or GP | conflicting 1 | 1 |
 | med:diabetes-type-2 | endocrine-metabolic | HIGH | yes: keywords: 111, medication, medicine, pregnan | endocrinologist or GP | none | 1 |
+| med:hyperthyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - |
 | med:hypothyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - |
 | med:obesity-adults | endocrine-metabolic | HIGH | yes: keywords: cancer | endocrinologist or GP | none | 1 |
 | med:asbestos-related-disease | environmental-occupational | HIGH | yes: keywords: cancer | occupational physician or public health clinician | none | 1 |
@@ -176,7 +186,9 @@ Priority counts: HIGH 134, MEDIUM 0, LOW 36. HIGH = safety-priority record (rule
 | med:lead-poisoning | environmental-occupational | HIGH | yes: keywords: child, poison | occupational physician or public health clinician | none | 1 |
 | med:occupational-noise-hearing | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - |
 | med:outdoor-air-quality | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - |
+| med:coeliac-disease | gastrointestinal | LOW | no | gastroenterologist | none | - |
 | med:diarrhoea | gastrointestinal | HIGH | yes: keywords: breastfe, child, pregnan, supplement | gastroenterologist | none | 1 |
+| med:gallstones | gastrointestinal | LOW | no | gastroenterologist | none | - |
 | med:gastro-oesophageal-reflux-disease | gastrointestinal | HIGH | yes: keywords: dose, medicine, pregnan | gastroenterologist | none | - |
 | med:irritable-bowel-syndrome | gastrointestinal | HIGH | yes: keywords: dose, medicine, pregnan | gastroenterologist | none | - |
 | med:ageing-and-health | geriatric | HIGH | yes: keywords: child, pregnan | geriatrician | none | 1 |
@@ -188,7 +200,9 @@ Priority counts: HIGH 134, MEDIUM 0, LOW 36. HIGH = safety-priority record (rule
 | med:iron-deficiency-anaemia-adults | haematology | HIGH | yes: keywords: pregnan | haematologist | none | - |
 | med:iron-deficiency-anaemia-children | haematology | HIGH | yes: keywords: child, dose, supplement | haematologist | none | - |
 | med:sickle-cell-disease | haematology | LOW | no | haematologist | none | - |
+| med:vitamin-b12-folate-deficiency-anaemia | haematology | LOW | no | haematologist | none | 1 |
 | med:female-genital-mutilation | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | 1 |
+| med:childhood-immunisation-schedules | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | - |
 | med:diphtheria | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
 | med:human-papillomavirus | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
 | med:poliomyelitis | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
@@ -196,7 +210,9 @@ Priority counts: HIGH 134, MEDIUM 0, LOW 36. HIGH = safety-priority record (rule
 | med:vaccine-preventable-diseases-overview | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
 | med:allergic-rhinitis | immunology-allergy | HIGH | yes: keywords: drug, paediatric | immunologist or allergist | none | - |
 | med:anaphylaxis | immunology-allergy | HIGH | yes: keywords: drug, emergency | immunologist or allergist | none | - |
+| med:angioedema | immunology-allergy | LOW | no | immunologist or allergist | none | - |
 | med:drug-allergy | immunology-allergy | HIGH | yes: keywords: drug | immunologist or allergist | none | - |
+| med:food-allergy | immunology-allergy | LOW | no | immunologist or allergist | none | - |
 | med:cholera | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | 1 |
 | med:covid-19 | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 |
 | med:dengue | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 |
@@ -216,11 +232,14 @@ Priority counts: HIGH 134, MEDIUM 0, LOW 36. HIGH = safety-priority record (rule
 | med:whooping-cough | infectious-disease | HIGH | yes: keywords: babies | infectious diseases physician or GP | none | - |
 | med:benign-prostatic-hyperplasia-alpha-blockers | mens-health | LOW | no | urologist or GP | none | - |
 | med:enlarged-prostate | mens-health | LOW | no | urologist or GP | none | - |
+| med:epididymitis | mens-health | HIGH | yes: keywords: antibiotic | urologist or GP | none | - |
 | med:erectile-dysfunction | mens-health | LOW | no | urologist or GP | none | - |
 | med:lower-urinary-tract-symptoms-men | mens-health | HIGH | yes: keywords: drug | urologist or GP | none | - |
+| med:prostatitis | mens-health | HIGH | yes: keywords: antibiotic | urologist or GP | none | - |
 | med:alcohol-use-disorders | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
 | med:bipolar-disorder | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
 | med:depression | mental-health | HIGH | yes: keywords: interaction, medicine, pregnan, suicid | psychiatrist or mental-health clinician | none | 1 |
+| med:drug-use-and-addiction | mental-health | HIGH | yes: keywords: drug | psychiatrist or mental-health clinician | none | - |
 | med:eating-disorders | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - |
 | med:generalised-anxiety-disorder | mental-health | HIGH | yes: keywords: child, drug, medicine, pregnan | psychiatrist or mental-health clinician | none | 1 |
 | med:mental-disorders-overview | mental-health | HIGH | yes: keywords: pregnan, self-harm | psychiatrist or mental-health clinician | none | 1 |
@@ -229,6 +248,8 @@ Priority counts: HIGH 134, MEDIUM 0, LOW 36. HIGH = safety-priority record (rule
 | med:schizophrenia | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
 | med:suicide-prevention-overview | mental-health | HIGH | yes: keywords: self-harm, suicid | psychiatrist or mental-health clinician | none | 1 |
 | med:tobacco-use | mental-health | HIGH | yes: keywords: pregnan | psychiatrist or mental-health clinician | none | 1 |
+| med:frozen-shoulder | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - |
+| med:gout | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - |
 | med:low-back-pain | musculoskeletal | HIGH | yes: keywords: 111, cancer, medicine, pregnan | rheumatologist or orthopaedic clinician | conflicting 1 | 2 |
 | med:osteoarthritis | musculoskeletal | HIGH | yes: keywords: pregnan | rheumatologist or orthopaedic clinician | none | 1 |
 | med:osteoporosis | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - |
@@ -272,10 +293,13 @@ Priority counts: HIGH 134, MEDIUM 0, LOW 36. HIGH = safety-priority record (rule
 | med:kidney-stones | renal-urological | HIGH | yes: keywords: 111, child, dose, medicine, pregnan | nephrologist or urologist | none | - |
 | med:urinary-tract-infection | renal-urological | HIGH | yes: keywords: 111, antibiotic, child, pregnan | nephrologist or urologist | none | - |
 | med:antenatal-care | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
+| med:breastfeeding | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
+| med:contraception-overview | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
 | med:gestational-diabetes | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
 | med:miscarriage | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | conflicting 2; NOT RETRIEVED 2 | - |
 | med:postnatal-care | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
 | med:pre-eclampsia | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | conflicting 2 | - |
+| med:pregnancy-care-overview | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
 | med:preterm-birth | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | 1 |
 | med:asthma | respiratory | HIGH | yes: keywords: 999, child, dose, medicine, pregnan | respiratory physician or GP | none | 1 |
 | med:bronchiectasis | respiratory | LOW | no | respiratory physician or GP | none | - |
