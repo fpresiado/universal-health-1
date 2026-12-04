@@ -1,0 +1,73 @@
+{
+  "id": "med:vaginal-bleeding",
+  "title": "[AI-assisted draft] Vaginal bleeding",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "vb-c1-def",
+      "text": "MedlinePlus says abnormal vaginal bleeding differs from a normal period: it may be between periods, very heavy, or last much longer than usual, and it includes bleeding before puberty or after menopause.",
+      "source_ids": [
+        "src-mp-vaginal-bleeding"
+      ],
+      "population": "Women and girls",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Definition as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vb-c2-serious",
+      "text": "MedlinePlus says abnormal vaginal bleeding is not always serious, but a person should contact their health care provider right away to be safe.",
+      "source_ids": [
+        "src-mp-vaginal-bleeding"
+      ],
+      "population": "Women and girls",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vb-c3-tests",
+      "text": "MedlinePlus says pelvic exams, blood tests, imaging tests and other procedures can help a health care provider diagnose the cause of abnormal vaginal bleeding.",
+      "source_ids": [
+        "src-mp-vaginal-bleeding"
+      ],
+      "population": "Women and girls",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Diagnostic steps as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vb-c4-treatment",
+      "text": "MedlinePlus says treatments for the causes of abnormal vaginal bleeding may include medicines, hormones and surgery.",
+      "source_ids": [
+        "src-mp-vaginal-bleeding"
+      ],
+      "population": "Women and girls",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Treatment options as stated on the summary; no drugs or doses are recorded. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vb-c5-coverage",
+      "text": "Not written as claims in this record: pregnancy-related bleeding; cancer screening; specific causes and their treatment; research gaps.",
+      "source_ids": [
+        "src-mp-vaginal-bleeding"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the MedlinePlus summary sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-vaginal-bleeding",
+      "title": "Vaginal bleeding (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/vaginalbleeding.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 754).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

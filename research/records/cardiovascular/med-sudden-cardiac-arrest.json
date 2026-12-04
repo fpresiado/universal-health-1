@@ -1,0 +1,73 @@
+{
+  "id": "med:sudden-cardiac-arrest",
+  "title": "[AI-assisted draft] Sudden cardiac arrest",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sca-c1-def",
+      "text": "MedlinePlus says sudden cardiac arrest is a condition in which the heart suddenly stops beating, so blood stops flowing to the brain and other vital organs.",
+      "source_ids": [
+        "src-mp-sudden-cardiac-arrest"
+      ],
+      "population": "People with sudden cardiac arrest",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Definition as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suddencardiacarrest.html (HTTP 200, cache 752); https://www.nhs.uk/conditions/sudden-cardiac-arrest/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/sudden-cardiac-arrest (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-cardiac-arrest (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-cardiac-arrest/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sca-c2-outcome",
+      "text": "MedlinePlus says sudden cardiac arrest usually causes death within minutes if not treated, but quick treatment with CPR and a defibrillator may be lifesaving.",
+      "source_ids": [
+        "src-mp-sudden-cardiac-arrest"
+      ],
+      "population": "People with sudden cardiac arrest",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the summary; no survival figures are given on the page read. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suddencardiacarrest.html (HTTP 200, cache 752); https://www.nhs.uk/conditions/sudden-cardiac-arrest/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/sudden-cardiac-arrest (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-cardiac-arrest (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-cardiac-arrest/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sca-c3-heartattack",
+      "text": "MedlinePlus says a heart attack usually does not stop the heart suddenly, and that sudden cardiac arrest can happen after or during recovery from a heart attack.",
+      "source_ids": [
+        "src-mp-sudden-cardiac-arrest"
+      ],
+      "population": "People with heart disease",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Comparison as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suddencardiacarrest.html (HTTP 200, cache 752); https://www.nhs.uk/conditions/sudden-cardiac-arrest/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/sudden-cardiac-arrest (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-cardiac-arrest (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-cardiac-arrest/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sca-c4-cause",
+      "text": "MedlinePlus says sudden cardiac arrest can happen when the heart's electrical system is not working properly and causes irregular heartbeats, and some can stop the heart pumping blood to the body.",
+      "source_ids": [
+        "src-mp-sudden-cardiac-arrest"
+      ],
+      "population": "People with sudden cardiac arrest",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Mechanism as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suddencardiacarrest.html (HTTP 200, cache 752); https://www.nhs.uk/conditions/sudden-cardiac-arrest/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/sudden-cardiac-arrest (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-cardiac-arrest (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-cardiac-arrest/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sca-c5-coverage",
+      "text": "Not written as claims in this record: defibrillator programmes; implanted devices; survival rates; research gaps.",
+      "source_ids": [
+        "src-mp-sudden-cardiac-arrest"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the MedlinePlus summary sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suddencardiacarrest.html (HTTP 200, cache 752); https://www.nhs.uk/conditions/sudden-cardiac-arrest/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/sudden-cardiac-arrest (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-cardiac-arrest (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-cardiac-arrest/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-sudden-cardiac-arrest",
+      "title": "Sudden cardiac arrest (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/suddencardiacarrest.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 752).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

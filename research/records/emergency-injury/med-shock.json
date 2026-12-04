@@ -1,0 +1,73 @@
+{
+  "id": "med:shock",
+  "title": "[AI-assisted draft] Shock",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "shk-c1-def",
+      "text": "MedlinePlus says shock causes very low blood pressure and may be life-threatening.",
+      "source_ids": [
+        "src-mp-shock"
+      ],
+      "population": "People with shock",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/shock.html (HTTP 200, cache 749); https://www.nhs.uk/conditions/shock/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/shock (HTTP 404 curl 0); https://www.who.int/health-topics/shock (HTTP 404 curl 0); https://cks.nice.org.uk/topics/shock/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "shk-c2-hypovolaemic",
+      "text": "MedlinePlus says hypovolaemic shock happens when a person loses a lot of blood or fluids, and lists internal or external bleeding, dehydration, burns, and severe vomiting or diarrhoea as causes.",
+      "source_ids": [
+        "src-mp-shock"
+      ],
+      "population": "People with shock",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Causes as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/shock.html (HTTP 200, cache 749); https://www.nhs.uk/conditions/shock/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/shock (HTTP 404 curl 0); https://www.who.int/health-topics/shock (HTTP 404 curl 0); https://cks.nice.org.uk/topics/shock/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "shk-c3-septic",
+      "text": "MedlinePlus says septic shock is caused by infections in the bloodstream.",
+      "source_ids": [
+        "src-mp-shock"
+      ],
+      "population": "People with shock",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/shock.html (HTTP 200, cache 749); https://www.nhs.uk/conditions/shock/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/shock (HTTP 404 curl 0); https://www.who.int/health-topics/shock (HTTP 404 curl 0); https://cks.nice.org.uk/topics/shock/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "shk-c4-other",
+      "text": "MedlinePlus says a severe allergic reaction can cause anaphylactic shock, cardiogenic shock happens when the heart cannot pump blood effectively, and neurogenic shock is caused by damage to the nervous system.",
+      "source_ids": [
+        "src-mp-shock"
+      ],
+      "population": "People with shock",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Types as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/shock.html (HTTP 200, cache 749); https://www.nhs.uk/conditions/shock/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/shock (HTTP 404 curl 0); https://www.who.int/health-topics/shock (HTTP 404 curl 0); https://cks.nice.org.uk/topics/shock/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "shk-c5-coverage",
+      "text": "Not written as claims in this record: treatment of shock; fluid volumes; survival figures; research gaps.",
+      "source_ids": [
+        "src-mp-shock"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the MedlinePlus summary sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/shock.html (HTTP 200, cache 749); https://www.nhs.uk/conditions/shock/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/shock (HTTP 404 curl 0); https://www.who.int/health-topics/shock (HTTP 404 curl 0); https://cks.nice.org.uk/topics/shock/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-shock",
+      "title": "Shock (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/shock.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 749).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
