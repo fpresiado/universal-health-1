@@ -26,17 +26,6 @@
       "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'ovarian cancer' returned CG122, NG241, QS18, NG12; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/ovarian-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
-      "id": "ova-c3-group",
-      "text": "The CDC ovarian cancer page describes it as a group of diseases that originates in the ovaries, fallopian tubes or peritoneum, and says it often causes symptoms.",
-      "source_ids": [
-        "src-cdc-ovarian-cancer"
-      ],
-      "population": "Women, as described on the page",
-      "jurisdiction": "US (CDC)",
-      "evidence": "insufficient",
-      "limitations": "Paraphrased from the about page; CDC reuse terms are not verified (see licence line). Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'ovarian cancer' returned CG122, NG241, QS18, NG12; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/ovarian-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: CDC topic page (US federal agency page; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
-    },
-    {
       "id": "ova-c4-epithelial",
       "text": "MedlinePlus says ovarian cancer is a cancerous tumour that forms in the tissues of an ovary, and that the most common type is epithelial cancer.",
       "source_ids": [
@@ -68,15 +57,6 @@
       "accessed": "2026-12-04",
       "locator": "Overview read 2026-12-04: symptoms such as bloating are not always obvious; often diagnosed late; any symptoms should be checked as soon as possible; can affect fallopian tubes and peritoneum.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
-    },
-    {
-      "id": "src-cdc-ovarian-cancer",
-      "title": "Ovarian cancer: about (CDC)",
-      "issuer": "Centers for Disease Control and Prevention (cdc.gov)",
-      "url": "https://www.cdc.gov/ovarian-cancer/about/index.html",
-      "accessed": "2026-12-04",
-      "locator": "About page read 2026-12-04: a group of diseases originating in the ovaries, fallopian tubes or peritoneum; often causes symptoms; various tumour types and subtypes.",
-      "license": "CDC reuse terms NOT VERIFIED: the CDC policies page read 2026-12-04 (https://www.cdc.gov/other/policies.html) has no reuse statement, and https://www.cdc.gov/other/copyright.html returned HTTP 404. Treat as non-commercial pending owner decision. Attribution: \"Source: Centers for Disease Control and Prevention, accessed 2026-12-04.\""
     },
     {
       "id": "src-mp-ovarian-cancer",

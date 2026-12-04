@@ -4,28 +4,6 @@
   "status": "draft",
   "claims": [
     {
-      "id": "imm-c1-cdc-title",
-      "text": "The CDC child and adolescent schedule page is titled Recommendations for Ages 18 Years or Younger, United States, 2025, and its addendum was updated on July 2, 2025.",
-      "source_ids": [
-        "src-cdc-child-schedule"
-      ],
-      "population": "Children and adolescents up to 18 years, United States",
-      "jurisdiction": "US (CDC)",
-      "evidence": "insufficient",
-      "limitations": "Title and addendum date read from the page. No vaccine dose or interval is restated in this record. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'childhood immunization schedule' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage; CDC https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: CDC topic page (US federal agency page; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
-    },
-    {
-      "id": "imm-c2-cdc-structure",
-      "text": "The CDC page presents separate schedules for birth to 15 months and for 18 months to 18 years, and refers to a catch-up schedule for minimum intervals between doses.",
-      "source_ids": [
-        "src-cdc-child-schedule"
-      ],
-      "population": "Children and adolescents up to 18 years, United States",
-      "jurisdiction": "US (CDC)",
-      "evidence": "insufficient",
-      "limitations": "Structure read from the page; single source for this claim. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'childhood immunization schedule' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage; CDC https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: CDC topic page (US federal agency page; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
-    },
-    {
       "id": "imm-c3-nhs-ontime",
       "text": "The NHS vaccination page says vaccines should be given on time for the best protection, and that a missed vaccine can be caught up by contacting the GP.",
       "source_ids": [
@@ -60,15 +38,6 @@
     }
   ],
   "sources": [
-    {
-      "id": "src-cdc-child-schedule",
-      "title": "Child and Adolescent Immunization Schedule by Age",
-      "issuer": "Centers for Disease Control and Prevention (cdc.gov)",
-      "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
-      "accessed": "2026-12-04",
-      "locator": "Schedule page read 2026-12-04: titled Recommendations for Ages 18 Years or Younger, United States, 2025; addendum updated July 2, 2025; separate schedules for birth to 15 months and 18 months to 18 years; catch-up schedule (Table 2) gives minimum intervals between doses.",
-      "license": "CDC reuse terms NOT VERIFIED: the CDC policies page read 2026-12-04 (https://www.cdc.gov/other/policies.html) has no reuse statement, and https://www.cdc.gov/other/copyright.html returned HTTP 404. Treat as non-commercial pending owner decision. Attribution: \"Source: Centers for Disease Control and Prevention, accessed 2026-12-04.\""
-    },
     {
       "id": "src-nhs-vaccinations",
       "title": "Vaccinations (NHS overview)",

@@ -50,16 +50,59 @@
       "limitations": "Risk-factor lists from two pages with no evidence grade and no risk ratios. The thresholds (over 50, 8 years, three drinks a day, 1 centimeter) are as each page states them and are flagged for clinical review. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
-      "id": "bo-c5-screening-and-diagnosis",
-      "text": "MedlinePlus says screening tests look for signs of disease before symptoms appear and can help find cancer early. It says most experts recommend starting screening at 45 and continuing until at least age 75, that people over 75 or at high risk should discuss the timing and test type with their provider, and that the tests include stool tests and procedures such as colonoscopy and flexible sigmoidoscopy. For diagnosis, MedlinePlus lists a physical exam, a digital rectal exam, the screening tests and a biopsy, and other blood and tissue tests. The NHS page says that if a GP refers a person to a specialist, the main test is a colonoscopy, in which a thin, flexible tube with a camera is used to look inside the bowel; it may be uncomfortable but should not be painful, a sedative and painkillers are offered, and a small sample of the bowel lining may be taken as a biopsy.",
+      "id": "bo-c5a-us-screening-age",
+      "text": "MedlinePlus says screening tests look for signs of disease before symptoms appear and can help find cancer early, and that most experts recommend starting screening at 45 and continuing until at least age 75.",
       "source_ids": [
-        "src-medlineplus-colorectal-cancer",
+        "src-medlineplus-colorectal-cancer"
+      ],
+      "population": "People considered for bowel cancer screening, as stated on the page",
+      "jurisdiction": "US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "US expert advice as stated on the MedlinePlus page (read 2026-12-04; page dated March 5, 2024); not the UK programme range. Not clinically reviewed. Jurisdiction labelled per claim; the US and UK screening age statements are recorded side by side and not reconciled (CRQ-080, clinical review). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bo-c5b-us-tests",
+      "text": "MedlinePlus says people over 75 or at high risk should discuss the timing and type of screening test with their provider, and that the tests include stool tests and procedures such as colonoscopy and flexible sigmoidoscopy.",
+      "source_ids": [
+        "src-medlineplus-colorectal-cancer"
+      ],
+      "population": "People over 75 or at high risk, as stated on the page",
+      "jurisdiction": "US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the MedlinePlus page; test types are named as on the page and no test performance figure is stated. Not clinically reviewed. Jurisdiction labelled per claim; the US and UK screening age statements are recorded side by side and not reconciled (CRQ-080, clinical review). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bo-c5c-us-diagnosis",
+      "text": "MedlinePlus lists a physical exam, a digital rectal exam, the screening tests and a biopsy, and other blood and tissue tests for diagnosing colorectal cancer.",
+      "source_ids": [
+        "src-medlineplus-colorectal-cancer"
+      ],
+      "population": "People being assessed for bowel cancer, as stated on the page",
+      "jurisdiction": "US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the MedlinePlus page; the treatment section was truncated in the read. Not clinically reviewed. Jurisdiction labelled per claim; the US and UK screening age statements are recorded side by side and not reconciled (CRQ-080, clinical review). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bo-c5d-uk-colonoscopy",
+      "text": "The NHS page says that if a GP refers a person to a specialist, the main test is a colonoscopy, in which a thin, flexible tube with a camera is used to look inside the bowel; it may be uncomfortable but should not be painful, a sedative and painkillers are offered, and a small sample of the bowel lining may be taken as a biopsy.",
+      "source_ids": [
         "src-nhs-bowel-cancer"
       ],
-      "population": "Adults; screening ages as the MedlinePlus page states them",
-      "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
+      "population": "People referred to a specialist, as stated on the page",
+      "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Screening age and interval statements from a US page, recorded as stated and flagged for clinical review. The NHS national screening programme was not read and is not cited. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Paraphrased from the NHS page; single source for this claim. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bo-c8-uk-screening-age",
+      "text": "The NHS bowel cancer screening page says bowel cancer screening is offered to people aged 50 to 74 every 2 years.",
+      "source_ids": [
+        "src-nhs-bowel-cancer-screening"
+      ],
+      "population": "People in the UK national screening programme, as stated on the page",
+      "jurisdiction": "UK (NHS England) national screening programme",
+      "evidence": "insufficient",
+      "limitations": "UK programme range as stated on the NHS page (read 2026-12-04). The US advice in bo-c5a (45 to at least 75) is a different jurisdiction and is recorded side by side, not reconciled (CRQ-080). Single source for this claim. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "bo-c6-treatment-overview",
@@ -161,6 +204,15 @@
       "published": "2015-06-23",
       "locator": "NICE guideline NG12: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
       "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nhs-bowel-cancer-screening",
+      "title": "Bowel cancer screening",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bowel-cancer-screening/",
+      "accessed": "2026-12-04",
+      "locator": "Page read 2026-12-04 (cache 373): bowel cancer screening is offered to people aged 50 to 74 every 2 years.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-09-08. Released under the Open Government Licence.\""
     }
   ]
 }

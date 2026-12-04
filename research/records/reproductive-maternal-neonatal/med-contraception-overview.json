@@ -26,28 +26,6 @@
       "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'contraception' returned QS129, CG30, PH51, QS199; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/emergency-contraception; CDC https://www.cdc.gov/contraception/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
-      "id": "contra-c3-cdc-factors",
-      "text": "The CDC page says that when choosing a method, a person might consider safety, effectiveness, availability (including accessibility and affordability), side effects, user control, reversibility, and ease of removal or discontinuation.",
-      "source_ids": [
-        "src-cdc-contraception"
-      ],
-      "population": "People choosing a contraceptive method, as described on the page",
-      "jurisdiction": "US (CDC topic page)",
-      "evidence": "insufficient",
-      "limitations": "Paraphrased from the topic page; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'contraception' returned QS129, CG30, PH51, QS199; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/emergency-contraception; CDC https://www.cdc.gov/contraception/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: CDC topic page (US federal agency page; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
-    },
-    {
-      "id": "contra-c4-cdc-voluntary",
-      "text": "The CDC page says contraceptive methods should be chosen through voluntary, informed choice.",
-      "source_ids": [
-        "src-cdc-contraception"
-      ],
-      "population": "People choosing a contraceptive method, as described on the page",
-      "jurisdiction": "US (CDC topic page)",
-      "evidence": "insufficient",
-      "limitations": "Statement read from the topic page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'contraception' returned QS129, CG30, PH51, QS199; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/emergency-contraception; CDC https://www.cdc.gov/contraception/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: CDC topic page (US federal agency page; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
-    },
-    {
       "id": "contra-c5-mp-definition",
       "text": "MedlinePlus says birth control, also known as contraception, is the use of medicines, devices, or surgery to prevent pregnancy.",
       "source_ids": [
@@ -68,15 +46,6 @@
       "accessed": "2026-12-04",
       "locator": "Overview read 2026-12-04: find out about different types of contraception, where to get them and how well they work at preventing pregnancy; things to think about include how to use each type, side effects and how well it works.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
-    },
-    {
-      "id": "src-cdc-contraception",
-      "title": "Contraception: About (CDC)",
-      "issuer": "Centers for Disease Control and Prevention (cdc.gov)",
-      "url": "https://www.cdc.gov/contraception/about/index.html",
-      "accessed": "2026-12-04",
-      "locator": "Topic page read 2026-12-04: the factors a person might consider when choosing a method; contraceptive methods should be chosen through voluntary, informed choice.",
-      "license": "CDC reuse terms NOT VERIFIED: the CDC policies page read 2026-12-04 (https://www.cdc.gov/other/policies.html) has no reuse statement, and https://www.cdc.gov/other/copyright.html returned HTTP 404. Treat as non-commercial pending owner decision. Attribution: \"Source: Centers for Disease Control and Prevention, accessed 2026-12-04.\""
     },
     {
       "id": "src-mp-birth-control",

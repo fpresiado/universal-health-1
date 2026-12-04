@@ -21,9 +21,20 @@
         "src-nhs-bowel-cancer-screening"
       ],
       "population": "People aged 50 to 74, as described on the page",
-      "jurisdiction": "UK (NHS England)",
+      "jurisdiction": "UK (NHS England) national screening programme",
       "evidence": "insufficient",
       "limitations": "Stated on the page; the page does not restate eligibility beyond this age range. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bowel cancer screening' returned NG12, QS156, QS54, QS177; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bcs-c3-us-age",
+      "text": "MedlinePlus says most experts recommend starting bowel cancer screening at 45 and continuing until at least age 75. This US advice is recorded beside the UK programme range in bcs-c2 and is not reconciled with it.",
+      "source_ids": [
+        "src-medlineplus-colorectal-cancer"
+      ],
+      "population": "People considered for bowel cancer screening, as stated on the page",
+      "jurisdiction": "US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "US expert advice as stated on the MedlinePlus page (read 2026-12-04; page dated March 5, 2024). Not clinically reviewed. CRQ-080 (clinical review) covers the difference between the two authorities. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -35,6 +46,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview read on 2026-12-04: a test done at home that checks for signs of bowel cancer; offered to people aged 50 to 74.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-medlineplus-colorectal-cancer",
+      "title": "Colorectal Cancer (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/colorectalcancer.html",
+      "accessed": "2026-12-04",
+      "locator": "Page read 2026-12-04 (cache 8): most experts recommend starting screening at 45 and continuing until at least age 75.",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
     }
   ]
 }

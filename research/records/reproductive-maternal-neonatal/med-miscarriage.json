@@ -86,18 +86,18 @@
     },
     {
       "id": "mc-g1-scope-ng126",
-      "text": "The NICE guideline NG126 is titled 'Ectopic pregnancy and miscarriage: diagnosis and initial management'; its recommendations on miscarriage were not extracted and are not recorded here.",
+      "text": "NICE NG126 is titled 'Ectopic pregnancy and miscarriage: diagnosis and initial management'; its chapter 'Management of miscarriage' has sections on threatened miscarriage, expectant management, medical management and surgical management. Recommendation wording and doses are not recorded here.",
       "source_ids": [
         "src-nice-ng126"
       ],
       "population": "Women with suspected miscarriage or ectopic pregnancy",
       "jurisdiction": "UK (NICE, England)",
       "evidence": "insufficient",
-      "limitations": "Scope as the page title states it. Recommendation text: NOT RETRIEVED (chapter extraction returned evidence sections only). Not clinically reviewed. Single source. Second-authority search on 2026-12-04 for this record's topic: PubMed, query 'miscarriage definition diagnosis management systematic review', top three titles screened; NICE search for 'miscarriage' returned NG126, NG257, NG89, QS69; WHO fact-sheet index had no matching fact sheet; CDC pages probed for this topic: https://www.cdc.gov/pregnancy/loss/index.html HTTP 404; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). No sentence on the fetched NICE, WHO or CDC pages contained at least half of this claim's content words, so no second source is added. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Section headings read from the NICE chapter (https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage, read 2026-12-04, HTTP 200). Recommendation text beyond the headings is not transcribed in this record; no drug dose or regimen is recorded (CRQ-078, CRQ-079). Not clinically reviewed. Single source. Second-authority search on 2026-12-04 for this record's topic: PubMed, query 'miscarriage definition diagnosis management systematic review', top three titles screened; NICE search for 'miscarriage' returned NG126, NG257, NG89, QS69; WHO fact-sheet index had no matching fact sheet; CDC pages probed for this topic: https://www.cdc.gov/pregnancy/loss/index.html HTTP 404; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). No sentence on the fetched NICE, WHO or CDC pages contained at least half of this claim's content words, so no second source is added. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mis-g-not-covered-phase3",
-      "text": "Not covered by the sources read for this record: pregnancy-specific recommendations on miscarriage management (not extracted); paediatric notes; global variation; prognosis; research gaps.",
+      "text": "Not covered by the sources read for this record: wording of the expectant, medical and surgical management recommendations (headings only); paediatric notes; global variation; prognosis; research gaps; drug doses and regimens (see the clinical review queue).",
       "source_ids": [
         "src-nhs-miscarriage",
         "src-medlineplus-miscarriage",
