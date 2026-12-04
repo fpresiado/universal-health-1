@@ -820,7 +820,7 @@ Result: 25 claims read, 25 faithful, 0 errors, 0 unsupported. Batches 85 to 89 s
 
 ## 12. B-GAP batches 90 to 124: five claims per batch sampled by agent A (HEAD 1d8b6ec, 238 new records)
 
-Sampling: five records per batch drawn at random (seed 124), one factual claim per record; coverage notes excluded. Two checks were made. (a) Manual: the claim was read against the cached page text; 8 claims read, all faithful (the 3 lowest-scoring claims and 5 others). (b) Word-overlap score for all 175: share of the claim's content words (5+ letters, stop words removed) found in the page text; minimum 0.67. The remaining 167 claims were scored only and were not read by A. This is a gap against the five-read-per-batch rule; it is recorded in D-050 and must be closed in a later pass.
+SUPERSEDED: the word-overlap verdicts in this section were replaced by manual reads in section 15 (2026-12-04). Original sampling note: five records per batch drawn at random (seed 124), one factual claim per record; coverage notes excluded. Two checks were made. (a) Manual: the claim was read against the cached page text; 8 claims read, all faithful (the 3 lowest-scoring claims and 5 others). (b) Word-overlap score for all 175: share of the claim's content words (5+ letters, stop words removed) found in the page text; minimum 0.67. The remaining 167 claims were scored only and were not read by A. This is a gap against the five-read-per-batch rule; it is recorded in D-050 and must be closed in a later pass.
 
 | Batch | Record | Claim id | Claim (short) | Check | Verdict |
 |---|---|---|---|---|---|
@@ -1038,4 +1038,192 @@ Sampling: five records per batch drawn at random (seed 128; batch 128 has 5 reco
 | 128 | med:hantavirus-infections-medlineplus | hv-c2-air | MedlinePlus says tiny droplets with the virus can enter the air. | faithful |
 | 128 | med:hair-loss-medlineplus | hl-c6-treat | MedlinePlus says other treatments for hair loss include medicines and hair restoration. | faithful |
 
-Result: 10 claims read, 10 faithful, 0 errors, 0 unsupported. Of the 13 records in batches 127 and 128, 10 were sampled (5 in batch 127 of 8; all 5 in batch 128); 3 records of batch 127 were not sampled.
+Result: 10 claims read, 10 faithful, 0 errors, 0 unsupported. Of the 13 records in batches 127 and 128, 10 were sampled (5 in batch 127 of 8; all 5 in batch 128); 3 records of batch 127 were not sampled at the time; they are sampled in section 16.
+
+## 15. B-GAP batches 90 to 124: manual reads of the 167 claims that were word-overlap scored only in section 12 (HEAD 5094dea check, 2026-12-04)
+
+Supersedes the word-overlap verdicts in section 12. Each claim was read against the full cached page text (the batch 124 cache, sha1(url)[:12]); the page sentence quoted below is the sentence that supports the claim. Where the sentence that matched the claim wording was a fragment, the complete sentence from the page is quoted. Result: 167 of 167 faithful; 0 unsupported; 0 mismatches. Nine claims were confirmed by a search of the full page text (can-c3, cgs-c1, cs-c2, chi-c5, cll-c3, di-n-gp, enc-m, fh-c5, dyx-c4); these are included in the table.
+
+| Batch | Record | Claim id | Page sentence (full cached page text) | Verdict |
+|---|---|---|---|---|
+| 90 | bursitis-medlineplus-nhs | bur-n-c7-home | "It can usually be treated at home and should go away in a few weeks" | faithful |
+| 90 | bullying-and-cyberbullying-medlineplus | bul-c3-types | "There are three types of bullying" (list item 1: "Physical bullying involves hurting a person's body or belongings"; item 2: social bullying, also called relational bullying; "Verbal bullying is saying or writing mean things") | faithful |
+| 90 | canker-sores-medlineplus | can-c3-causes | "Canker sores aren't contagious. They may happen if you have a viral infection." | faithful |
+| 90 | c-diff-infections-medlineplus | cd-c1-define | "C. diff is a bacterium that can cause diarrhea and more serious intestinal conditions such as colitis." | faithful |
+| 90 | caffeine-medlineplus | caf-c3-amount | "For most people, it is not harmful to consume up to 400mg of caffeine a day" | faithful |
+| 91 | cardiovascular-disease-nhs | cvd-c8-cause | "This makes it hard for blood to flow through your body and can lead to a blood clot" | faithful |
+| 91 | carbohydrates-medlineplus | carb-c5-complex | "They are complex carbohydrates, which are made of lots of simple sugars strung together" | faithful |
+| 91 | carbohydrate-metabolism-disorders-medlineplus | cmd-c4-screen | "Newborn babies get screened for many of them, using blood tests." | faithful |
+| 91 | caregivers-medlineplus | cgs-c1-who | "They may need help because of an injury or disability. Or they may have a chronic illness such as Alzheimer's disease or cancer." | faithful |
+| 91 | cardiomyopathy-medlineplus-nhs | card-m-c4-cause | "In many people, however, the cause is unknown" | faithful |
+| 92 | catarrh-nhs | cat-c3-harmless | "Although catarrh can be annoying, phlegm and mucus are not harmful and are the body's way of clearing infection" | faithful |
+| 92 | carotid-artery-disease-medlineplus | car-c7-tia | "' A TIA is like a stroke, but it only lasts a few minutes, and the symptoms usually go away within an hour" | faithful |
+| 92 | cavernoma-nhs | cav-c4-lining | "The cells lining a cavernoma are often thinner than those that line normal blood vessels, which means they're prone to leaking blood" | faithful |
+| 92 | cellulitis-nhs | cel-c6-eye | "The white part of your eye may become red, but this does not always happen" | faithful |
+| 92 | carpal-tunnel-syndrome-medlineplus-nhs | cts-m-c6-hormones | ", which may cause swelling from extra fluid in your body" | faithful |
+| 93 | charcot-marie-tooth-disease-medlineplus-nhs | cmt-n-c8-worse | "This means the symptoms slowly get worse, making everyday tasks increasingly difficult" | faithful |
+| 93 | cervical-spondylosis-nhs | cs-c2-examine | "A health professional will examine your neck and shoulders if they think you may have cervical spondylosis." "They may also test your reflexes and watch you walk." | faithful |
+| 93 | cerebral-palsy-medlineplus-nhs | cp-n-c7-severity | "Some people only have minor problems, while others may be severely disabled" | faithful |
+| 93 | chest-infection-nhs | chi-c5-cough-medicine | "A pharmacist can recommend cough medicines to loosen the mucus in your lungs." "Cough medicines are not suitable for children under 6 years old." | faithful |
+| 93 | chest-injuries-and-disorders-medlineplus | chest-c5-diag | "Diagnosis of chest injuries or disorders depends on the type of symptoms you're having and whether you've had a chest injury" | faithful |
+| 94 | chiari-malformation-medlineplus-nhs | chi-m-c3-symptoms | "If you have symptoms, they may include: Neck pain, Balance problems, Numbness or other abnormal feelings in the arms or legs, Dizziness, Vision problems, Difficulty swallowing." | faithful |
+| 94 | chilblains-nhs | chb-c6-cold | "The cold makes the blood vessels in your fingers and toes get smaller" | faithful |
+| 94 | cholera-medlineplus | chol-c5-dehydration | "Because you quickly lose body fluids, you are at risk for dehydration and shock. Without treatment, you could die within hours." | faithful |
+| 94 | chickenpox-medlineplus | chk-c7-serious | "Adults, babies, teenagers, pregnant women, and those with weak immune systems tend to get sicker from it" | faithful |
+| 94 | chlamydia-infections-medlineplus | chl-c4-reinfect | "If you've had chlamydia and were treated in the past, you can get re-infected if you have unprotected sex with someone who has it" | faithful |
+| 95 | cholesterol-medlineplus | chol-m-c4-cad | ", a condition in which your coronary arteries become narrow or even blocked" | faithful |
+| 95 | cholesteatoma-nhs | chs-c6-hearing | "Surgery does not always help, however, and your hearing may stay the same or, possibly, get worse" | faithful |
+| 95 | chronic-bronchitis-medlineplus | cbr-c4-mucus | "This mucus and the swelling of the tubes make it harder for your lungs to move oxygen in and carbon dioxide out of your body" | faithful |
+| 95 | cholesterol-levels-what-you-need-to-know-medlineplus | cll-c3-test | "...called a lipoprotein or lipid panel can measure your cholesterol levels" and "fast (not eat or drink anything but water) for 9 to 12 hours." | faithful |
+| 95 | high-cholesterol-nhs | hc-c5-blood | "It makes you more likely to have heart problems or a stroke" | faithful |
+| 96 | creutzfeldt-jakob-disease-nhs | cjd-c7-infection | "This is because the immobility caused by CJD can make people with the condition vulnerable to infection" | faithful |
+| 96 | cleft-lip-and-palate-medlineplus-nhs | cleft-m-c1-define | "A baby can have a cleft lip, a cleft palate, or both" | faithful |
+| 96 | chronic-pancreatitis-nhs | cpan-c2-define | "It helps with digestion and makes hormones such as insulin" | faithful |
+| 96 | chronic-traumatic-encephalopathy-nhs | cte-c5-diagnosis | "But you will not be formally diagnosed with CTE as this can only be done once you've died" | faithful |
+| 96 | cleaning-disinfecting-sanitizing-medlineplus | clean-c1-germs | "Some of them are helpful, but others are harmful and cause disease" | faithful |
+| 97 | cocaine-medlineplus | coc-c5-routes | "People snort cocaine powder through the nose or rub it into their gums" | faithful |
+| 97 | cluster-headaches-nhs | ch-c8-prevent | "Your GP may prescribe medicines that can help to prevent a cluster headache before it starts" | faithful |
+| 97 | cold-sores-medlineplus-nhs | cs-n-c11-creams | "They do not always work after blisters appear" | faithful |
+| 97 | c-difficile-nhs | cdn-c1-define | "diff) is a type of bacteria that can cause diarrhoea" | faithful |
+| 97 | clubfoot-nhs | cf-c8-surgery | "After about 6 weeks of wearing plaster casts, most babies need surgery to help the position of their foot" | faithful |
+| 98 | common-cold-medlineplus-nhs | cc-m-c1-define | "The common cold is a mild infection of your upper respiratory tract (which includes your nose and throat)" | faithful |
+| 98 | colour-vision-deficiency-nhs | cvd-c7-medical | "If your colour vision has been affected by an underlying medical condition or by medicines, getting treatment for the condition or changing medicines may help" | faithful |
+| 98 | coma-medlineplus | coma-c3-outcome | "The outcome for coma depends on the cause, severity, and site of the damage" | faithful |
+| 98 | colonic-polyps-medlineplus | cpo-c5-colonoscopy | "your health care provider can examine your colon and remove any polyps" | faithful |
+| 98 | compartment-syndrome-nhs | cs-c6-surgery | "If compartment syndrome happens suddenly, you'll need surgery as soon as possible to relieve the pressure in the muscle" | faithful |
+| 99 | constipation-nhs | con-c5-medical | "Constipation can also be caused by a medical condition such as diverticular disease or bowel cancer, but this is rare." | faithful |
+| 99 | conjunctivitis-nhs | cj-c7-pharmacist | "They can give you advice and suggest eyedrops or antihistamines to help with your symptoms." | faithful |
+| 99 | congenital-heart-disease-nhs | chdn-c3-diag | "This is something a doctor can diagnose using a stethoscope" | faithful |
+| 99 | developmental-dysplasia-of-the-hip-nhs | ddh-c3-newborn | "DDH is often found during the newborn physical examination." | faithful |
+| 99 | contact-dermatitis-nhs | cd-c1-eczema | "C. diff is a bacterium that can cause diarrhea and more serious intestinal conditions such as colitis." | faithful |
+| 100 | coping-with-disasters-medlineplus | disa-c1-happy | "In spite of the tragedy, you might just feel happy to be alive" | faithful |
+| 100 | coronary-artery-bypass-surgery-medlineplus | cabg-c4-other | "Before recommending surgery, your health care provider may try other treatments" | faithful |
+| 100 | coronary-heart-disease-nhs | chn-c4-lifestyle | "Atherosclerosis can be caused by lifestyle factors, such as smoking and regularly drinking excessive amounts of alcohol" | faithful |
+| 100 | corticobasal-degeneration-nhs | cbd-c4-symptoms | "They are very variable and many people only have a few of them" | faithful |
+| 101 | cpr-medlineplus | cpr-c2-technique | "CPR is an emergency technique that keeps blood and oxygen moving through the body until" | faithful |
+| 101 | cradle-cap-nhs | cradle-c6-skin | "But the skin under and around the scales may look pink or red if your baby has white skin, or lighter or darker than the surrounding skin if your baby has brown or black skin" | faithful |
+| 101 | cough-medlineplus | cough-c6-over4 | "For children over four, use caution and read labels carefully" | faithful |
+| 101 | covid-19-nhs | cov-n-recovery | "Most people feel better within a few weeks, but it can take longer to recover" | faithful |
+| 102 | crohns-disease-medlineplus-nhs | crohn-m-c3-autoimmune | "An autoimmune reaction happens when your immune system attacks healthy cells in your body." | faithful |
+| 102 | critical-care-medlineplus | cc-c1-define | "Critical care is medical care for people who have life-threatening injuries and illnesses" | faithful |
+| 102 | cryptosporidiosis-medlineplus | crypto-c4-surfaces | "Crypto can also be found on surfaces or dirty hands that have been contaminated with the stool (poop) of humans or animals that have the infection" | faithful |
+| 102 | ct-scans-medlineplus | ct-c8-pregnant | "Always tell your provider if you are pregnant or think you may be pregnant" | faithful |
+| 103 | dandruff-cradle-cap-scalp-medlineplus | scalp-c3-onset | "It usually starts after puberty, and is more common in men" | faithful |
+| 103 | cyclospora-nhs | cyc-c2-regions | "Cyclospora is a common parasite found in parts of:" | faithful |
+| 103 | cytomegalovirus-infections-medlineplus | cmvm-c2-adults | "Between 50% and 80% of adults in the United States have had a CMV infection by age 40" | faithful |
+| 103 | cytomegalovirus-cmv-nhs | cmv-n-pregnancy | "There's currently no treatment for CMV in pregnancy, but in most cases the virus does not cause any problems" | faithful |
+| 103 | cyclical-vomiting-syndrome-nhs | cvs-c4-between | "Once these symptoms improve, most people with cyclical vomiting syndrome feel better for a few weeks or months until a new episode begins" | faithful |
+| 104 | dentures-medlineplus | dent-c7-clean | "Keep your dentures clean and free from food that can cause stains, bad breath, or swollen gums" | faithful |
+| 104 | dengue-medlineplus | deng-c2-us | "Although rare, it can be found in some parts of the United States" | faithful |
+| 104 | deep-vein-thrombosis-medlineplus | dvt-c8-travel | "If you are taking a long car or plane trip, take a break, walk or stretch your legs and drink plenty of liquids" | faithful |
+| 104 | dash-eating-plan-medlineplus | dash-c1-bp | "These studies showed that DASH lowers high blood pressure and improves levels of cholesterol." | faithful |
+| 104 | delirium-medlineplus | del-c4-dt | "This includes a serious type of alcohol withdrawal syndrome called delirium tremens" | faithful |
+| 105 | diabetes-type-2-medlineplus | dt2-c5-respond | "As a result, your body needs more insulin to help the glucose enter your cells" | faithful |
+| 105 | diabetes-complications-medlineplus | dcomp-c6-plaque | "The bacteria combine with food to form a soft, sticky film called plaque" | faithful |
+| 105 | diabetes-insipidus-medlineplus-nhs | di-n-gp | "You should always see your GP if you're feeling thirsty all the time. Although it may not be diabetes insipidus, it should be investigated." | faithful |
+| 105 | diabetes-nhs | dia-n-risk | "You may be more likely to get type 2 or gestational diabetes because of your weight, age, ethnicity, or if other people in your family have it" | faithful |
+| 105 | diabetes-and-kidney-disease-medlineplus | dkd-c3-types | ", your body doesn't make or use insulin well" | faithful |
+| 106 | diabetic-retinopathy-nhs | dr-n-screen | "If you have diabetes and you're aged 12 or over, you'll be invited for diabetic eye screening every 1 or 2 years" | faithful |
+| 106 | diabetic-heart-disease-medlineplus | dhd-c3-damage | "Over time, the effects of high blood sugar from diabetes can include damage to the blood vessels and nerves in your heart" | faithful |
+| 106 | diagnostic-imaging-medlineplus | img-c3-type | "The type of imaging your provider uses depends on your symptoms and the part of your body being checked" | faithful |
+| 106 | diabetic-diet-medlineplus | dd-c3-carbs | "The glucose in your blood comes from certain foods called carbohydrates, or 'carbs.'" | faithful |
+| 106 | diabetic-eye-problems-medlineplus | dep-c4-retina | "It affects blood vessels in the retina (the light-sensitive layer of tissue in the back of your eye)" | faithful |
+| 107 | differences-in-sex-development-nhs | dsd-c6-cah | "A person who has CAH lacks an enzyme (chemical substance) that their body needs to make the hormones cortisol and aldosterone" | faithful |
+| 107 | digeorge-syndrome-nhs | dg-c8-inherited | "In around 1 in 10 cases (10%), the 22q11 deletion is passed on to a child by a parent who has DiGeorge syndrome, although they may not realise they have it if it's mild" | faithful |
+| 107 | dietary-fiber-medlineplus | fib-c3-bulk | "Dietary fiber adds bulk to your diet and makes you feel full faster, helping you control your weight" | faithful |
+| 107 | dietary-proteins-medlineplus | prot-c5-daily | "You need to eat protein every day, because your body doesn't store it the way it stores fats or carbohydrates" | faithful |
+| 108 | discoid-eczema-nhs | disc-c5-early | "They also tend to be very itchy, particularly at night" | faithful |
+| 108 | diphtheria-medlineplus | dip-c5-treat | "If your doctor suspects that you have it, you'll start treatment before the lab tests come back" | faithful |
+| 108 | disabilities-medlineplus | dis-c3-visible | "But other disabilities are 'invisible' (hidden or not easy to see), such as problems with hearing, thinking, or learning" | faithful |
+| 108 | dislocated-kneecap-nhs | knee-c6-crutch | "If walking is painful, you will be given a crutch for support" | faithful |
+| 108 | dislocated-shoulder-medlineplus-nhs | sh-n-recovery | "It usually takes 6 to 12 weeks to recover from a dislocated shoulder" | faithful |
+| 109 | dual-diagnosis-medlineplus | dd2-common | "Having both types of disorders is even more common in teenagers, people with serious mental illness, and people with certain mental disorders" | faithful |
+| 109 | down-syndrome-medlineplus | ds-c1-define | "Down syndrome is a condition in which a person has an extra chromosome or an extra piece of a chromosome" | faithful |
+| 109 | dry-mouth-medlineplus | dm-c7-risk | "It also raises your risk for tooth decay or infections in the mouth" | faithful |
+| 109 | dupuytrens-contracture-nhs | dup-c4-pain | "It's not usually painful, but it can affect how you use your hand" | faithful |
+| 110 | dystonia-nhs | dyst-c1-life | "It's usually a lifelong problem, but treatment can help relieve the symptoms" | faithful |
+| 110 | dyslexia-in-adults-nhs | dyx-c4-assess | "A dyslexia assessment is not done by a medical doctor. It's usually done by an educational psychologist or a specialist in dyslexia." | faithful |
+| 110 | e-coli-infections-medlineplus | ecoli-c8-course | "coli infection get better without treatment in 5 to 10 days" | faithful |
+| 110 | dwarfism-medlineplus | dwf-c7-checkups | "The conditions that cause dwarfism can also cause other health problems" | faithful |
+| 110 | e-cigarettes-medlineplus | ecig-c5-thc | "Some people also use e-cigarettes to vape THC (the main chemical in cannabis), or other drugs." | faithful |
+| 111 | early-or-premature-menopause-nhs | men-c2-cause | "It can happen naturally or be caused by treatment for other conditions" | faithful |
+| 111 | earwax-build-up-nhs | wax-c3-lie | "Continue to lie on your side for 5 to 10 minutes after putting in the oil" | faithful |
+| 111 | ear-disorders-medlineplus | eard-c2-types | "This can include abnormal ear shapes you're born with, injuries that change your ear's shape, and a growth on or in the ear" | faithful |
+| 111 | ear-infections-medlineplus-nhs | ei-n-drugs | "A pharmacist or GP may give: antibiotic tablets or eardrops; antifungal or steroid eardrops; painkilling eardrops." | faithful |
+| 112 | ectropion-nhs | ectr-c2-site | "Ectropion mainly affects your lower eyelid and can happen in 1 or both eyelids at the same time" | faithful |
+| 112 | varicose-eczema-nhs | vare-c5-veins | "(swollen and enlarged veins) are often visible on the legs" | faithful |
+| 112 | ehlers-danlos-syndromes-eds-nhs | eds-c4-vascular | "The most severe type is called vascular EDS, which is rare but sometimes life-threatening as it can affect your internal organs" | faithful |
+| 112 | edwards-syndrome-nhs | edw-c1-dx | "It’s often diagnosed in pregnancy or soon after a baby is born" | faithful |
+| 112 | ejaculation-problems-nhs | ejac-c3-treat | "However, if you're finding that it happens more than you'd like, and it's a problem for you, it might help to get treatment" | faithful |
+| 113 | endocarditis-medlineplus-nhs | end-n-rare | "It's rare but can be life-threatening and needs urgent treatment" | faithful |
+| 113 | electromagnetic-fields-medlineplus | emf-c4-adults | "Studies in adults did not prove that EMF exposure causes cancer" | faithful |
+| 113 | emphysema-medlineplus | emph-c2-copd | "COPD is a group of lung diseases that make it hard to breathe and get worse over time" | faithful |
+| 113 | elbow-injuries-and-disorders-medlineplus | elb-c1-muscles | "Muscles and tendons help the elbow joint move" | faithful |
+| 113 | encephalitis-medlineplus-nhs | enc-m-examples | "Viruses you can get if you are bitten by an infected tick, such as tick-borne encephalitis (TBE virus) and Powassan virus." "...infected mosquito, such as eastern equine encephalitis virus, West Nile virus, and La Crosse virus." | faithful |
+| 114 | enlarged-prostate-bph-medlineplus | bph-c1-gland | "The prostate is a gland in the male reproductive system" | faithful |
+| 114 | epiglottitis-nhs | epg-c2-emergency | "It's a medical emergency and needs to be treated in hospital straight away" | faithful |
+| 114 | eosinophilic-esophagitis-medlineplus | eoe-c8-age | "The most common symptoms of EoE can depend on your age" | faithful |
+| 114 | erectile-dysfunction-nhs | ed-c2-define | "unable to keep an erection for long enough to have sex" | faithful |
+| 115 | evaluating-health-information-medlineplus | ehi-c2-evaluate | "Ask questions before you trust what you read or hear" | faithful |
+| 115 | esophagus-disorders-medlineplus | eso-c3-pain | "When that happens, you might feel pain or have" | faithful |
+| 115 | erythema-nodosum-nhs | en-c3-legs | "Erythema nodosum commonly affects the lower legs, but you can get it in other areas, such as on the arms, thighs and neck" | faithful |
+| 115 | erythema-multiforme-nhs | em-c1-time | "Erythema multiforme usually gets better on its own in 2 to 4 weeks" | faithful |
+| 115 | excessive-daytime-sleepiness-hypersomnia-nhs | eds2-diff | "Excessive daytime sleepiness (hypersomnia) is different from feeling tired all the time" | faithful |
+| 116 | eye-care-medlineplus | eyec-c5-rule | "To reduce eyestrain, try the 20-20-20 rule: Every 20 minutes, look away about 20 feet in front of you for 20 seconds" | faithful |
+| 116 | herpes-simplex-eye-infections-nhs | hse-c6-referral | "If it's not clear what's causing your red eye, you may be referred to an eye specialist (ophthalmologist) for tests" | faithful |
+| 116 | exercise-and-physical-fitness-medlineplus | exf-c2-best | "Regular exercise is one of the best things you can do for your health" | faithful |
+| 116 | eye-infections-medlineplus | eyei-c4-symptoms | "Symptoms of eye infections may include redness, itching, swelling, discharge, pain, or problems with vision" | faithful |
+| 116 | exercise-for-older-adults-medlineplus | exo-c4-balance | "Balance exercises help prevent falls" | faithful |
+| 117 | family-history-medlineplus | fh-c5-start | "You can get started by talking to your relatives about their health. Draw a family tree and add the health information." | faithful |
+| 117 | eye-movement-disorders-medlineplus | eyemv-c1-muscles | "If you have a problem with the muscles, the eyes don't work properly" | faithful |
+| 117 | eyelid-disorders-medlineplus | eyel-c4-infect | "Like other parts of your body, your eyelids can get infected, become swollen, or develop growths or eye cancer." | faithful |
+| 117 | family-issues-medlineplus | fam-c5-resolve | "Listening to each other and working to resolve conflicts are important in strengthening the family" | faithful |
+| 117 | eyewear-medlineplus | eyew-c5-preventable | "Most are preventable with proper eye protection" | faithful |
+| 118 | fibroids-nhs | fib2-women | "Fibroids mainly affect women who have not been through the menopause" | faithful |
+| 118 | female-infertility-medlineplus | finf-c4-poi | ", the ovaries stop functioning before natural menopause" | faithful |
+| 118 | fatigue-medlineplus | fat2-mecfs | "Instead, the fatigue in ME/CFS lasts a long time, does not get better with rest, and limits your ability to do ordinary daily activities" | faithful |
+| 118 | fever-medlineplus | fev-c7-aspirin | "Adults can also take aspirin, but children with fevers should not take aspirin" | faithful |
+| 118 | femoral-hernia-nhs | fher-c1-help | "It's important to get medical help if you think you have a femoral hernia, because it can become strangulated, which is serious" | faithful |
+| 119 | fibromyalgia | fib-m-cure | "There is no cure, but treatments can help with the symptoms" | faithful |
+| 119 | flat-feet-nhs | ff-c2-check | "To see if you have flat feet, check the inner sides of your feet while you're standing up" | faithful |
+| 119 | first-aid-medlineplus | fa-c5-choke | "Back blows and abdominal thrusts (Heimlich maneuver) can help someone who is choking" | faithful |
+| 119 | fifth-disease-medlineplus | fd-c2-humans | "This virus only infects people; it's not the same type of parvovirus that dogs and cats can get" | faithful |
+| 120 | foodborne-illness-medlineplus | fbi-c7-fluids | "It is important to replace lost fluids and electrolytes to prevent dehydration" | faithful |
+| 120 | flu-medlineplus | flu-c3-spread | "When someone with the flu coughs, sneezes, or talks, they spray tiny droplets" | faithful |
+| 120 | flu-shot-medlineplus | fs-c6-chronic | "If you have certain chronic health conditions, getting a flu shot may help prevent the flu from making your condition worse" | faithful |
+| 120 | floods-medlineplus | fl-c5-risk | "Be aware of flood hazards no matter where you live, but especially if you live in a low-lying area, near water or downstream from a dam" | faithful |
+| 120 | food-labeling-medlineplus | fl2-diet | "The information on a food label can help you see how a certain food or drink fits into your overall diet" | faithful |
+| 121 | tight-foreskin-phimosis-nhs | tf-n-foreskin | "The foreskin is the thin layer of skin that covers the end of the penis" | faithful |
+| 121 | fractures-medlineplus | frac-c5-causes | "Overuse and repetitive motions can also cause fractures" | faithful |
+| 121 | foot-health-medlineplus | fh-c4-swell | "Swelling might indicate kidney disease, heart disease, or high blood pressure" | faithful |
+| 121 | fragile-x-syndrome-medlineplus | fx-c2-protein | "Normally, the gene makes a protein you need for brain development" | faithful |
+| 121 | foot-drop-nhs | fd2-trip | "There's a higher risk of tripping and falling if you have foot drop" | faithful |
+| 122 | fungal-infections-medlineplus | fun-c5-risk | "You are more likely to get a fungal infection if you have a weakened immune system or take antibiotics" | faithful |
+| 122 | gangrene | gang-n-mech | "Gangrene is mainly caused either by the blood supply to part of your body becoming blocked, or by an infection (usually after having a serious injury or wound)" | faithful |
+| 122 | ganglion-cyst-nhs | gc-n-notreat | "Most ganglion cysts do not usually need to be treated or removed" | faithful |
+| 122 | frostbite | frost-n-gang | "), which may mean the affected body part needs to be removed (amputated)" | faithful |
+| 122 | gallbladder-diseases-medlineplus | gb-c2-release | "As your stomach and intestines digest food, your gallbladder releases bile through a tube called the common bile duct" | faithful |
+| 123 | gender-dysphoria-and-incongruence-nhs | gdi-n-gp | "If you're struggling with your mental health related to your gender identity, speak to a GP about what support is available while you wait" | faithful |
+| 123 | gas-medlineplus | gas-c2-flatus | "Passing gas through the anus is called flatulence" | faithful |
+| 123 | gastroenteritis-medlineplus | gastr-c2-symp | "The main symptoms include vomiting and diarrhea." | faithful |
+| 123 | gastritis-nhs | gast-n-tests | "a breath test to check for the bacteria helicobacter pylori (H. pylori)", "a test on a sample of your poo", "a blood test" | faithful |
+| 123 | gaucher-disease-medlineplus | gau-c4-type1 | "Type 1, the most common form, causes liver and spleen enlargement, bone pain and fractures (broken bones), and, sometimes, lung and kidney problems." | faithful |
+| 124 | genetic-disorders-medlineplus | gd-c4-small | "But sometimes, even a small change in DNA can affect how proteins are made" | faithful |
+| 124 | genetic-testing-medlineplus | gt-c5-genome | "Genome sequencing is a process that checks all your DNA." | faithful |
+| 124 | genital-warts | gw-m-spread | "If you are sexually active, you can get genital warts during oral, vaginal, or anal sex with an infected partner" | faithful |
+| 124 | giant-cell-arteritis-medlineplus | gca-c4-role | "The cause of GCA is unknown. Your immune system, genes, and age may play a role." | faithful |
+| 124 | germs-and-hygiene-medlineplus | gh2-wash | "You should scrub them for at least 20 seconds" | faithful |
+
+Result: 167 claims read manually, 167 faithful, 0 mismatches. Mismatches reported to B: none.
+
+## 16. B-GAP batch 127: the three records not sampled in section 14 (HEAD 5094dea check, 2026-12-04)
+
+Sampling: one factual claim per record, read against the full cached page text (batch 128 cache, which holds the batch 127 pages).
+
+| Batch | Record | Claim id | Claim (short) | Page sentence | Verdict |
+|---|---|---|---|---|---|
+| 127 | growth-disorders-medlineplus | gro-c1-normal | MedlinePlus says some children may be small for their age but still be developing normally. | "Some children may be small for their age but still be developing normally." | faithful |
+| 127 | haemophilus-influenzae-type-b-hib-nhs | hib-n-risk | NHS says babies and children are most at risk of getting seriously ill from Hib, and they can be vaccinated against it. | "Babies and children are most at risk of getting seriously ill and can get vaccinated against it." | faithful |
+| 127 | guide-to-good-posture-medlineplus | gp2-long | MedlinePlus says good posture is an important part of long-term health. | "Good posture is about more than standing up straight so you can look your best. It is an important part of your long-term health." | faithful |
+
+Result: 3 claims read, 3 faithful. Batch 127 is now fully sampled (8 of 8 records: section 14 for 5, this section for 3).

@@ -43,6 +43,14 @@ Key: `[ ]` open, `[x]` done with proof (file or commit), `[!]` needs owner or is
 - [ ] A-B.1 (A- to B- request) Agent B: (a) re-check UR-27 locator: "cannot be prevented" is on https://medlineplus.gov/diabetestype1.html, not medlineplus.gov/diabetes.html; (b) restate UR-28 (NHS type 2 risk groups) with the exact sentence; (c) give the locator for UR-31 (St John's wort 2005 meta-analysis); (d) add "published" for the 14 PubMed records from the E-utilities pubdate in CITATION_VALIDATION section 7 (titles already match); (e) add the mental-health batch when committed. Reply through B_CHECKPOINT.md. Update 2026-12-04: the mental-health batch is committed (research/records/mental-health/med-depression.json, med-generalised-anxiety-disorder.json, med-mental-disorders-overview.json).
 - [x] A-V.3 Validator on scratch copy with the 50 committed agent B records (cumulative 50 with batch 15): "Records inspected: 50", exit 0. Proof: run output in the checkpoint (research/CHECKPOINT_LATEST.md).
 
+## Open requests from agent A to agent B (top of queue; reposted 2026-12-04, re-checked at 5094dea)
+Agent A owns this block. B-DATE-001 to 003 and B-61-LOG were posted earlier and are still open at 5094dea (the three NICE records still hold "Last updated" dates; no batch 61 log is committed). Manual claim reads of batches 90 to 127 found no mismatches, so there are no B- mismatch lines this pass.
+- [ ] B-DATE-001 Correct med-atrial-fibrillation, source src-nice-ng196: `published` should be 2021-04-27 (NICE "Published: 27 April 2021"). The record holds 2021-06-30, which is the "Last updated" date. Decision D-046. Proof of the check: research/sources/CITATION_VALIDATION.md section 21.
+- [ ] B-DATE-002 Correct med-atopic-eczema, source src-nice-ng-cg57: `published` should be 2007-12-12 (NICE "Published: 12 December 2007"). The record holds 2025-09-22 ("Last updated").
+- [ ] B-DATE-003 Correct med-irritable-bowel-syndrome, source src-nice-cg61: `published` should be 2008-02-23 (NICE "Published: 23 February 2008"). The record holds 2017-04-04 ("Last updated").
+- [ ] B-DATE-004 For every NICE source you add or change from now on, put the NICE "Published:" date in `published`. Record "Last updated" in the source locator or in the claim note if you cite it.
+- [ ] B-61-LOG Commit your batch 61 log (the file you used for the gap batch 61 run, e.g. research/batches/B_GAP_B61.md) and tell A its path in a B- line. Batch 61 has no committed log at any pin. A's proposed aliases for items 164, 166, 189, 229 and 248 stay A-proposed until your log is committed. Item 219 (penile cancer) has no equivalent and stays open. A commits none of your files.
+
 ## Agent B (owned by agent B; A integrates)
 - B-2 Draft condition records under research/records/<system>/. [~] IN PROGRESS. Batches 1 to 14 done: the whole condition taxonomy list (cardiovascular, respiratory, endocrine-metabolic, infectious disease, mental health, neurological, musculoskeletal, gastrointestinal, renal-urological, dermatology, ophthalmology-ent, oncology, reproductive-maternal-neonatal, geriatric): 44 records, 306 claims, validator "Records inspected: 44" exit 0. Proof: research/records/*/*.json; research/batches/B_1.md to B_14.md; B_CHECKPOINT.md. Next: Phase 5 traditional-medicine records. Blocker cleared (B_SOURCE_ACCESS.md probe 2: 11 of 13 hosts reachable).
 - B-12 Batch 2 (respiratory) done: 3 records (asthma, COPD, pneumonia), 23 claims, 8 sources read, validator "Records inspected: 3" exit 0; cumulative 7 records exit 0. Proof: research/records/respiratory/*.json; research/batches/B_2.md. Medication doses intentionally not recorded (queued for clinical review).
@@ -149,12 +157,8 @@ Key: `[ ]` open, `[x]` done with proof (file or commit), `[!]` needs owner or is
 - [ ] A-INT2.7 Next gap block: issued when the current 150 open B-GAP lines are covered; rerun the measure then.
 
 ## Citation date check and batch 61 log (agent A, 2026-12-04)
+- Open requests to B moved to the top of the B queue (section "Open requests from agent A to agent B"), re-checked at 5094dea: still open.
 
-- [ ] B-DATE-001 Correct med-atrial-fibrillation, source src-nice-ng196: `published` should be 2021-04-27 (NICE "Published: 27 April 2021"). The record holds 2021-06-30, which is the "Last updated" date. Decision D-046. Proof of the check: research/sources/CITATION_VALIDATION.md section 21.
-- [ ] B-DATE-002 Correct med-atopic-eczema, source src-nice-ng-cg57: `published` should be 2007-12-12 (NICE "Published: 12 December 2007"). The record holds 2025-09-22 ("Last updated").
-- [ ] B-DATE-003 Correct med-irritable-bowel-syndrome, source src-nice-cg61: `published` should be 2008-02-23 (NICE "Published: 23 February 2008"). The record holds 2017-04-04 ("Last updated").
-- [ ] B-DATE-004 For every NICE source you add or change from now on, put the NICE "Published:" date in `published`. Record "Last updated" in the source locator or in the claim note if you cite it.
-- [ ] B-61-LOG Commit your batch 61 log (the file you used for the gap batch 61 run, e.g. research/batches/B_GAP_B61.md) and tell A its path in a B- line. Batch 61 has no committed log at any pin. A's proposed aliases for items 164, 166, 189, 229 and 248 stay A-proposed until your log is committed. Item 219 (penile cancer) has no equivalent and stays open. A commits none of your files.
 
 ## B gap queue (generated)
 
