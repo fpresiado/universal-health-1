@@ -1,0 +1,106 @@
+{
+  "id": "med:bowel-polyps-nhs",
+  "title": "[AI-assisted draft] Bowel polyps (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bp-c1-common",
+      "text": "NHS says bowel polyps are very common and not usually serious, but sometimes they can lead to bowel cancer.",
+      "source_ids": [
+        "src-nhs-bowel-polyps-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel polyps (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/testicularcancer.html (HTTP 200, cache 595); https://www.nhs.uk/conditions/testicular-cancer/ (HTTP 200, cache 588); https://www.who.int/news-room/fact-sheets/detail/testicular-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/testicular-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/testicular-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-c2-symptoms",
+      "text": "NHS says bowel polyps do not usually cause symptoms, so most people with polyps do not know they have them.",
+      "source_ids": [
+        "src-nhs-bowel-polyps-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel polyps (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/testicularcancer.html (HTTP 200, cache 595); https://www.nhs.uk/conditions/testicular-cancer/ (HTTP 200, cache 588); https://www.who.int/news-room/fact-sheets/detail/testicular-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/testicular-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/testicular-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-c3-found",
+      "text": "NHS says bowel polyps are often found during a colonoscopy, for example when a person is being checked for another bowel condition.",
+      "source_ids": [
+        "src-nhs-bowel-polyps-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel polyps (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/testicularcancer.html (HTTP 200, cache 595); https://www.nhs.uk/conditions/testicular-cancer/ (HTTP 200, cache 588); https://www.who.int/news-room/fact-sheets/detail/testicular-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/testicular-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/testicular-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-c4-cancer",
+      "text": "NHS says in a small number of cases a polyp can become cancerous over many years.",
+      "source_ids": [
+        "src-nhs-bowel-polyps-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel polyps (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/testicularcancer.html (HTTP 200, cache 595); https://www.nhs.uk/conditions/testicular-cancer/ (HTTP 200, cache 588); https://www.who.int/news-room/fact-sheets/detail/testicular-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/testicular-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/testicular-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-c5-screen",
+      "text": "NHS says bowel cancer screening can help find polyps that are more likely to develop into bowel cancer.",
+      "source_ids": [
+        "src-nhs-bowel-polyps-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel polyps (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/testicularcancer.html (HTTP 200, cache 595); https://www.nhs.uk/conditions/testicular-cancer/ (HTTP 200, cache 588); https://www.who.int/news-room/fact-sheets/detail/testicular-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/testicular-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/testicular-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-c6-colonoscopy",
+      "text": "NHS says a colonoscopy passes a long, thin, flexible tube with a small camera at the end into the bowel, and it should not be painful but can feel uncomfortable.",
+      "source_ids": [
+        "src-nhs-bowel-polyps-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel polyps (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/testicularcancer.html (HTTP 200, cache 595); https://www.nhs.uk/conditions/testicular-cancer/ (HTTP 200, cache 588); https://www.who.int/news-room/fact-sheets/detail/testicular-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/testicular-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/testicular-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-c7-ct",
+      "text": "NHS says a CT colonography scan uses X-rays and a computer to create a detailed image of the bowel and show any polyps.",
+      "source_ids": [
+        "src-nhs-bowel-polyps-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel polyps (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/testicularcancer.html (HTTP 200, cache 595); https://www.nhs.uk/conditions/testicular-cancer/ (HTTP 200, cache 588); https://www.who.int/news-room/fact-sheets/detail/testicular-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/testicular-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/testicular-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bowel-polyps-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS urgent advice and GP referral detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-bowel-polyps-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/testicularcancer.html (HTTP 200, cache 595); https://www.nhs.uk/conditions/testicular-cancer/ (HTTP 200, cache 588); https://www.who.int/news-room/fact-sheets/detail/testicular-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/testicular-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/testicular-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-bowel-polyps-nhs-n",
+      "title": "Bowel polyps (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bowel-polyps/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1453).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

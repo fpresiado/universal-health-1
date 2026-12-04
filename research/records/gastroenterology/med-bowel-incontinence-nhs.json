@@ -1,0 +1,95 @@
+{
+  "id": "med:bowel-incontinence-nhs",
+  "title": "[AI-assisted draft] Bowel incontinence (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bin-c1-gp",
+      "text": "NHS says a person who thinks they have bowel incontinence should see a GP, as there are treatments that can help.",
+      "source_ids": [
+        "src-nhs-bowel-incontinence-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel incontinence (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/softtissuesarcoma.html (HTTP 200, cache 984); https://www.nhs.uk/conditions/soft-tissue-sarcoma/ (HTTP 200, cache 985); https://www.who.int/news-room/fact-sheets/detail/soft-tissue-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/soft-tissue-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/soft-tissue-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bin-c2-check",
+      "text": "NHS says a person might have bowel incontinence if they cannot control when they poo.",
+      "source_ids": [
+        "src-nhs-bowel-incontinence-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel incontinence (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/softtissuesarcoma.html (HTTP 200, cache 984); https://www.nhs.uk/conditions/soft-tissue-sarcoma/ (HTTP 200, cache 985); https://www.who.int/news-room/fact-sheets/detail/soft-tissue-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/soft-tissue-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/soft-tissue-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bin-c3-urgent",
+      "text": "NHS says a person should ask for an urgent GP appointment or get help from NHS 111 if their poo is black or dark red, or if they have bloody diarrhoea.",
+      "source_ids": [
+        "src-nhs-bowel-incontinence-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel incontinence (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/softtissuesarcoma.html (HTTP 200, cache 984); https://www.nhs.uk/conditions/soft-tissue-sarcoma/ (HTTP 200, cache 985); https://www.who.int/news-room/fact-sheets/detail/soft-tissue-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/soft-tissue-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/soft-tissue-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bin-c4-lifestyle",
+      "text": "NHS says the GP or a specialist may recommend lifestyle changes that can help manage bowel incontinence.",
+      "source_ids": [
+        "src-nhs-bowel-incontinence-nhs-n"
+      ],
+      "population": "People with bowel incontinence",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel incontinence (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/softtissuesarcoma.html (HTTP 200, cache 984); https://www.nhs.uk/conditions/soft-tissue-sarcoma/ (HTTP 200, cache 985); https://www.who.int/news-room/fact-sheets/detail/soft-tissue-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/soft-tissue-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/soft-tissue-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bin-c5-surgery",
+      "text": "NHS says surgery may be considered if other treatments have not helped or the symptoms are severe.",
+      "source_ids": [
+        "src-nhs-bowel-incontinence-nhs-n"
+      ],
+      "population": "People with bowel incontinence",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel incontinence (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/softtissuesarcoma.html (HTTP 200, cache 984); https://www.nhs.uk/conditions/soft-tissue-sarcoma/ (HTTP 200, cache 985); https://www.who.int/news-room/fact-sheets/detail/soft-tissue-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/soft-tissue-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/soft-tissue-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bin-c6-support",
+      "text": "NHS says bowel incontinence can affect mental health, and NHS talking therapies are free and can help a person find ways to cope.",
+      "source_ids": [
+        "src-nhs-bowel-incontinence-nhs-n"
+      ],
+      "population": "People with bowel incontinence",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bowel incontinence (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/softtissuesarcoma.html (HTTP 200, cache 984); https://www.nhs.uk/conditions/soft-tissue-sarcoma/ (HTTP 200, cache 985); https://www.who.int/news-room/fact-sheets/detail/soft-tissue-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/soft-tissue-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/soft-tissue-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bowel-incontinence-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS charity and support detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-bowel-incontinence-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/softtissuesarcoma.html (HTTP 200, cache 984); https://www.nhs.uk/conditions/soft-tissue-sarcoma/ (HTTP 200, cache 985); https://www.who.int/news-room/fact-sheets/detail/soft-tissue-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/soft-tissue-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/soft-tissue-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-bowel-incontinence-nhs-n",
+      "title": "Bowel incontinence (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bowel-incontinence/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1451).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

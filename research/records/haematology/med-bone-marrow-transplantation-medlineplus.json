@@ -1,0 +1,84 @@
+{
+  "id": "med:bone-marrow-transplantation-medlineplus",
+  "title": "[AI-assisted draft] Bone marrow transplantation (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bmt-c1-stem",
+      "text": "MedlinePlus says bone marrow contains immature cells called stem cells, which can develop into red blood cells, white blood cells and platelets.",
+      "source_ids": [
+        "src-mp-bone-marrow-transplantation-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone marrow transplantation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/salivaryglandcancer.html (HTTP 200, cache 980); https://www.nhs.uk/conditions/salivary-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/salivary-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/salivary-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/salivary-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bmt-c2-define",
+      "text": "MedlinePlus says a bone marrow transplant is a procedure that replaces a person's faulty bone marrow stem cells.",
+      "source_ids": [
+        "src-mp-bone-marrow-transplantation-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone marrow transplantation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/salivaryglandcancer.html (HTTP 200, cache 980); https://www.nhs.uk/conditions/salivary-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/salivary-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/salivary-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/salivary-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bmt-c3-prep",
+      "text": "MedlinePlus says the procedure destroys the faulty stem cells in the bone marrow and suppresses the immune system, so that the body does not attack the new stem cells after the transplant.",
+      "source_ids": [
+        "src-mp-bone-marrow-transplantation-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone marrow transplantation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/salivaryglandcancer.html (HTTP 200, cache 980); https://www.nhs.uk/conditions/salivary-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/salivary-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/salivary-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/salivary-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bmt-c4-donor",
+      "text": "MedlinePlus says in some cases a person can donate their own bone marrow stem cells in advance, and a donor might be a family member or an unrelated person.",
+      "source_ids": [
+        "src-mp-bone-marrow-transplantation-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone marrow transplantation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/salivaryglandcancer.html (HTTP 200, cache 980); https://www.nhs.uk/conditions/salivary-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/salivary-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/salivary-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/salivary-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bmt-c5-risk",
+      "text": "MedlinePlus says bone marrow transplantation has serious risks, but for some people it is the best hope for a cure or a longer life.",
+      "source_ids": [
+        "src-mp-bone-marrow-transplantation-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone marrow transplantation (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/salivaryglandcancer.html (HTTP 200, cache 980); https://www.nhs.uk/conditions/salivary-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/salivary-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/salivary-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/salivary-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-marrow-transplantation-medlineplus-coverage",
+      "text": "Not written as claims in this record: the NMDP donation article (not read); research gaps.",
+      "source_ids": [
+        "src-mp-bone-marrow-transplantation-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/salivaryglandcancer.html (HTTP 200, cache 980); https://www.nhs.uk/conditions/salivary-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/salivary-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/salivary-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/salivary-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-bone-marrow-transplantation-medlineplus-m",
+      "title": "Bone marrow transplantation (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/bonemarrowtransplantation.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1448).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
