@@ -1,0 +1,84 @@
+{
+  "id": "med:corporal-punishment-of-children",
+  "title": "[AI-assisted draft] Corporal punishment of children",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cp-c1-harm",
+      "text": "WHO says evidence shows corporal punishment harms children's physical and mental health, increases behavioural problems over time, and has no positive outcomes.",
+      "source_ids": [
+        "src-who-corporal-punishment"
+      ],
+      "population": "Children",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO fact sheet): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-c2-escalation",
+      "text": "WHO says all corporal punishment, however mild, carries an inbuilt risk of escalation, and that studies suggest parents who use it are at heightened risk of perpetrating severe maltreatment.",
+      "source_ids": [
+        "src-who-corporal-punishment"
+      ],
+      "population": "Children and parents",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; the studies are not named on the page read. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO fact sheet): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-c3-rights",
+      "text": "WHO says corporal punishment violates children's rights to physical integrity and dignity, health, development, education and freedom from cruel or degrading treatment.",
+      "source_ids": [
+        "src-who-corporal-punishment"
+      ],
+      "population": "Children",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO fact sheet): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-c4-scope",
+      "text": "WHO says 1.2 billion children aged 0 to 18 years are subjected to corporal punishment in the home each year, and that some 17% of children have experienced severe physical punishment in the past month (the population base for the 17% is not restated on the page read).",
+      "source_ids": [
+        "src-who-corporal-punishment"
+      ],
+      "population": "Children aged 0 to 18 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO fact sheet): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-c5-school",
+      "text": "WHO says in some countries almost all students report being physically punished by school staff, and that the risk is similar for boys and girls.",
+      "source_ids": [
+        "src-who-corporal-punishment"
+      ],
+      "population": "Students",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; no country is named here. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO fact sheet): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-c6-coverage",
+      "text": "Not written as claims in this record: legal reform by country; parenting programmes and their evidence; research gaps.",
+      "source_ids": [
+        "src-who-corporal-punishment"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the WHO fact sheet sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO fact sheet): https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health (HTTP 200, cache 763); https://www.nhs.uk/conditions/corporal-punishment-of-children-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://medlineplus.gov/corporalpunishmentofchildrenandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/corporal-punishment-of-children-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/corporal-punishment-of-children-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-corporal-punishment",
+      "title": "Corporal punishment of children and health (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health",
+      "accessed": "2026-12-04",
+      "locator": "Key facts and scope sections read. Page read 2026-12-04 (cache 763).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Corporal punishment of children and health (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

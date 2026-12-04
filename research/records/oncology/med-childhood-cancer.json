@@ -1,0 +1,105 @@
+{
+  "id": "med:childhood-cancer",
+  "title": "[AI-assisted draft] Childhood cancer",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cc-c1-leading",
+      "text": "WHO says cancer is a leading cause of death for children and adolescents.",
+      "source_ids": [
+        "src-who-cancer-in-children"
+      ],
+      "population": "Children and adolescents",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the WHO page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/cancer-in-children (HTTP 200, cache 758); https://www.nhs.uk/conditions/childhood-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-cancer (HTTP 200, cache 759); https://medlineplus.gov/childhoodcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cancer (HTTP 200, cache 760); https://cks.nice.org.uk/topics/childhood-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c2-types",
+      "text": "WHO says the most common types of cancer affecting children include leukaemias, brain tumours, and solid tumours such as neuroblastoma and Wilms tumour.",
+      "source_ids": [
+        "src-who-cancer-in-children"
+      ],
+      "population": "Children",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Types as listed on the WHO page; the list is not complete here. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/cancer-in-children (HTTP 200, cache 758); https://www.nhs.uk/conditions/childhood-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-cancer (HTTP 200, cache 759); https://medlineplus.gov/childhoodcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cancer (HTTP 200, cache 760); https://cks.nice.org.uk/topics/childhood-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c3-cure",
+      "text": "WHO says more than 80% of children with cancer are cured in high-income countries, and less than 30% in most low- and middle-income countries (denominator: children with cancer in each income group).",
+      "source_ids": [
+        "src-who-cancer-in-children"
+      ],
+      "population": "Children with cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Denominators as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/cancer-in-children (HTTP 200, cache 758); https://www.nhs.uk/conditions/childhood-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-cancer (HTTP 200, cache 759); https://medlineplus.gov/childhoodcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cancer (HTTP 200, cache 760); https://cks.nice.org.uk/topics/childhood-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c4-medicines",
+      "text": "WHO says 29% of low-income countries report that cancer medicines are generally available to their populations, compared with 96% of high-income countries (denominator: countries in each income group).",
+      "source_ids": [
+        "src-who-cancer-in-children"
+      ],
+      "population": "Children with cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Denominators as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/cancer-in-children (HTTP 200, cache 758); https://www.nhs.uk/conditions/childhood-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-cancer (HTTP 200, cache 759); https://medlineplus.gov/childhoodcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cancer (HTTP 200, cache 760); https://cks.nice.org.uk/topics/childhood-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c5-lmic",
+      "text": "WHO lists delay in diagnosis, inaccurate diagnosis, inaccessible therapy, abandonment of treatment and death from toxicity as reasons for lower survival in low- and middle-income countries.",
+      "source_ids": [
+        "src-who-childhood-cancer-topic"
+      ],
+      "population": "Children with cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Reasons as listed on the WHO health topic. Not clinically reviewed. Single source (WHO health topic; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/cancer-in-children (HTTP 200, cache 758); https://www.nhs.uk/conditions/childhood-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-cancer (HTTP 200, cache 759); https://medlineplus.gov/childhoodcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cancer (HTTP 200, cache 760); https://cks.nice.org.uk/topics/childhood-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c6-prevent",
+      "text": "WHO says childhood cancer cannot generally be prevented or identified through screening, but most types can be cured with generic medicines and other forms of treatment.",
+      "source_ids": [
+        "src-who-childhood-cancer-topic"
+      ],
+      "population": "Children with cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the WHO health topic; treatment regimens are not recorded. Not clinically reviewed. Single source (WHO health topic; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/cancer-in-children (HTTP 200, cache 758); https://www.nhs.uk/conditions/childhood-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-cancer (HTTP 200, cache 759); https://medlineplus.gov/childhoodcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cancer (HTTP 200, cache 760); https://cks.nice.org.uk/topics/childhood-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c7-coverage",
+      "text": "Not written as claims in this record: treatment regimens; drug doses; survival by cancer type; research gaps.",
+      "source_ids": [
+        "src-who-cancer-in-children",
+        "src-who-childhood-cancer-topic"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the two WHO pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO, two pages): https://www.who.int/news-room/fact-sheets/detail/cancer-in-children (HTTP 200, cache 758); https://www.nhs.uk/conditions/childhood-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-cancer (HTTP 200, cache 759); https://medlineplus.gov/childhoodcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cancer (HTTP 200, cache 760); https://cks.nice.org.uk/topics/childhood-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-cancer-in-children",
+      "title": "Cancer in children (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cancer-in-children",
+      "accessed": "2026-12-04",
+      "locator": "Overview and key facts read. Page read 2026-12-04 (cache 758).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Cancer in children (WHO fact sheet), accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-childhood-cancer-topic",
+      "title": "Childhood cancer (WHO health topic)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/health-topics/childhood-cancer",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 760).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Childhood cancer (WHO health topic), accessed 2026-12-04.\""
+    }
+  ]
+}
