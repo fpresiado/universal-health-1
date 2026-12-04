@@ -1,0 +1,95 @@
+{
+  "id": "med:electricity-health-facilities-who",
+  "title": "[AI-assisted draft] Electricity in health-care facilities (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "el-c1-need",
+      "text": "WHO says electricity is needed to power critical and lifesaving medical devices as well as the most basic services such as lighting.",
+      "source_ids": [
+        "src-who-electricity-health-facilities-who-w"
+      ],
+      "population": "Health-care facilities",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electricity in health-care facilities (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities (HTTP 200, cache 1124); https://www.nhs.uk/conditions/electricity-in-health-care-facilities/ (HTTP 404 curl 0); https://medlineplus.gov/electricityinhealthcarefacilities.html (HTTP 404 curl 0); https://www.who.int/health-topics/electricity-in-health-care-facilities (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electricity-in-health-care-facilities/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "el-c2-ssa",
+      "text": "WHO says in sub-Saharan Africa only half of hospitals have reliable electricity access.",
+      "source_ids": [
+        "src-who-electricity-health-facilities-who-w"
+      ],
+      "population": "Hospitals in sub-Saharan Africa",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electricity in health-care facilities (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities (HTTP 200, cache 1124); https://www.nhs.uk/conditions/electricity-in-health-care-facilities/ (HTTP 404 curl 0); https://medlineplus.gov/electricityinhealthcarefacilities.html (HTTP 404 curl 0); https://www.who.int/health-topics/electricity-in-health-care-facilities (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electricity-in-health-care-facilities/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "el-c3-rural",
+      "text": "WHO says the energy access challenge is higher for health-care facilities in remote and rural areas.",
+      "source_ids": [
+        "src-who-electricity-health-facilities-who-w"
+      ],
+      "population": "Health-care facilities in remote and rural areas",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electricity in health-care facilities (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities (HTTP 200, cache 1124); https://www.nhs.uk/conditions/electricity-in-health-care-facilities/ (HTTP 404 curl 0); https://medlineplus.gov/electricityinhealthcarefacilities.html (HTTP 404 curl 0); https://www.who.int/health-topics/electricity-in-health-care-facilities (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electricity-in-health-care-facilities/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "el-c4-facilities",
+      "text": "WHO says in sub-Saharan Africa only 40% of facilities have reliable electricity.",
+      "source_ids": [
+        "src-who-electricity-health-facilities-who-w"
+      ],
+      "population": "Health-care facilities in sub-Saharan Africa",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electricity in health-care facilities (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities (HTTP 200, cache 1124); https://www.nhs.uk/conditions/electricity-in-health-care-facilities/ (HTTP 404 curl 0); https://medlineplus.gov/electricityinhealthcarefacilities.html (HTTP 404 curl 0); https://www.who.int/health-topics/electricity-in-health-care-facilities (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electricity-in-health-care-facilities/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "el-c5-uhc",
+      "text": "WHO says reliable energy provision, particularly electricity, is a major enabler of universal health coverage.",
+      "source_ids": [
+        "src-who-electricity-health-facilities-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electricity in health-care facilities (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities (HTTP 200, cache 1124); https://www.nhs.uk/conditions/electricity-in-health-care-facilities/ (HTTP 404 curl 0); https://medlineplus.gov/electricityinhealthcarefacilities.html (HTTP 404 curl 0); https://www.who.int/health-topics/electricity-in-health-care-facilities (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electricity-in-health-care-facilities/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "el-c6-solar",
+      "text": "WHO says clean and cost-effective energy solutions, such as those based on solar photovoltaic systems, are available.",
+      "source_ids": [
+        "src-who-electricity-health-facilities-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electricity in health-care facilities (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities (HTTP 200, cache 1124); https://www.nhs.uk/conditions/electricity-in-health-care-facilities/ (HTTP 404 curl 0); https://medlineplus.gov/electricityinhealthcarefacilities.html (HTTP 404 curl 0); https://www.who.int/health-topics/electricity-in-health-care-facilities (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electricity-in-health-care-facilities/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "electricity-health-facilities-who-coverage",
+      "text": "Not written as claims in this record: the South Asia figures (cached sentence truncated, not used); financing; the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-electricity-health-facilities-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities (HTTP 200, cache 1124); https://www.nhs.uk/conditions/electricity-in-health-care-facilities/ (HTTP 404 curl 0); https://medlineplus.gov/electricityinhealthcarefacilities.html (HTTP 404 curl 0); https://www.who.int/health-topics/electricity-in-health-care-facilities (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electricity-in-health-care-facilities/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-electricity-health-facilities-who-w",
+      "title": "Electricity in health-care facilities (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1124).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Electricity in health-care facilities (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

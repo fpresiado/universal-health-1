@@ -1,0 +1,95 @@
+{
+  "id": "med:family-planning-who",
+  "title": "[AI-assisted draft] Family planning/contraception methods (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "fp-c1-right",
+      "text": "WHO says access to contraception supports the fundamental human right to decide freely and responsibly the number and spacing of children.",
+      "source_ids": [
+        "src-who-family-planning-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Family planning/contraception (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception (HTTP 200, cache 1128); https://www.nhs.uk/conditions/family-planning-contraception-methods/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception-methods (HTTP 404 curl 0); https://medlineplus.gov/familyplanningcontraceptionmethods.html (HTTP 404 curl 0); https://www.who.int/health-topics/family-planning-contraception-methods (HTTP 404 curl 0); https://cks.nice.org.uk/topics/family-planning-contraception-methods/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fp-c2-benefits",
+      "text": "WHO says family planning helps prevent unintended pregnancies and reduces related health risks.",
+      "source_ids": [
+        "src-who-family-planning-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Family planning/contraception (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception (HTTP 200, cache 1128); https://www.nhs.uk/conditions/family-planning-contraception-methods/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception-methods (HTTP 404 curl 0); https://medlineplus.gov/familyplanningcontraceptionmethods.html (HTTP 404 curl 0); https://www.who.int/health-topics/family-planning-contraception-methods (HTTP 404 curl 0); https://cks.nice.org.uk/topics/family-planning-contraception-methods/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fp-c3-condoms",
+      "text": "WHO says only one contraceptive method, condoms, can prevent both pregnancy and the transmission of sexually transmitted infections.",
+      "source_ids": [
+        "src-who-family-planning-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Family planning/contraception (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception (HTTP 200, cache 1128); https://www.nhs.uk/conditions/family-planning-contraception-methods/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception-methods (HTTP 404 curl 0); https://medlineplus.gov/familyplanningcontraceptionmethods.html (HTTP 404 curl 0); https://www.who.int/health-topics/family-planning-contraception-methods (HTTP 404 curl 0); https://cks.nice.org.uk/topics/family-planning-contraception-methods/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fp-c4-users",
+      "text": "WHO says 874 million women now use modern contraceptives.",
+      "source_ids": [
+        "src-who-family-planning-who-w"
+      ],
+      "population": "Women",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a current global figure as stated on the page. Not clinically reviewed. Single source (Family planning/contraception (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception (HTTP 200, cache 1128); https://www.nhs.uk/conditions/family-planning-contraception-methods/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception-methods (HTTP 404 curl 0); https://medlineplus.gov/familyplanningcontraceptionmethods.html (HTTP 404 curl 0); https://www.who.int/health-topics/family-planning-contraception-methods (HTTP 404 curl 0); https://cks.nice.org.uk/topics/family-planning-contraception-methods/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fp-c5-projected",
+      "text": "WHO says an additional 70 million women are projected to gain access to family planning by 2030.",
+      "source_ids": [
+        "src-who-family-planning-who-w"
+      ],
+      "population": "Women",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a projection. Not clinically reviewed. Single source (Family planning/contraception (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception (HTTP 200, cache 1128); https://www.nhs.uk/conditions/family-planning-contraception-methods/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception-methods (HTTP 404 curl 0); https://medlineplus.gov/familyplanningcontraceptionmethods.html (HTTP 404 curl 0); https://www.who.int/health-topics/family-planning-contraception-methods (HTTP 404 curl 0); https://cks.nice.org.uk/topics/family-planning-contraception-methods/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fp-c6-barriers",
+      "text": "WHO says many people still face challenges in accessing family planning services, including limited availability of certain methods in low-resource or rural settings.",
+      "source_ids": [
+        "src-who-family-planning-who-w"
+      ],
+      "population": "People in low-resource or rural settings",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Family planning/contraception (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception (HTTP 200, cache 1128); https://www.nhs.uk/conditions/family-planning-contraception-methods/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception-methods (HTTP 404 curl 0); https://medlineplus.gov/familyplanningcontraceptionmethods.html (HTTP 404 curl 0); https://www.who.int/health-topics/family-planning-contraception-methods (HTTP 404 curl 0); https://cks.nice.org.uk/topics/family-planning-contraception-methods/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "family-planning-who-coverage",
+      "text": "Not written as claims in this record: individual contraceptive methods; infertility treatment; the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-family-planning-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception (HTTP 200, cache 1128); https://www.nhs.uk/conditions/family-planning-contraception-methods/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception-methods (HTTP 404 curl 0); https://medlineplus.gov/familyplanningcontraceptionmethods.html (HTTP 404 curl 0); https://www.who.int/health-topics/family-planning-contraception-methods (HTTP 404 curl 0); https://cks.nice.org.uk/topics/family-planning-contraception-methods/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-family-planning-who-w",
+      "title": "Family planning/contraception (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1128).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Family planning/contraception (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "med:e-waste-who",
+  "title": "[AI-assisted draft] Electronic waste (e-waste) (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ew-c1-produced",
+      "text": "WHO says an estimated 62 million tonnes of e-waste were produced globally in 2022.",
+      "source_ids": [
+        "src-who-e-waste-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2022 estimate. Not clinically reviewed. Single source (Electronic waste (e-waste) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ew-c2-collected",
+      "text": "WHO says only 22.3% of e-waste was documented as formally collected and recycled.",
+      "source_ids": [
+        "src-who-e-waste-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electronic waste (e-waste) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ew-c3-lead",
+      "text": "WHO says lead is a common substance released into the environment when e-waste is recycled, stored or dumped using informal activities.",
+      "source_ids": [
+        "src-who-e-waste-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electronic waste (e-waste) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ew-c4-vulnerable",
+      "text": "WHO says children and pregnant women are particularly vulnerable to the adverse health effects of informal e-waste recycling.",
+      "source_ids": [
+        "src-who-e-waste-who-w"
+      ],
+      "population": "Children and pregnant women",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electronic waste (e-waste) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ew-c5-chemicals",
+      "text": "WHO says when e-waste is recycled using unsound activities, it can release up to 1000 different chemical substances into the environment.",
+      "source_ids": [
+        "src-who-e-waste-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electronic waste (e-waste) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ew-c6-growth",
+      "text": "WHO says electronic waste is one of the fastest growing solid waste streams in the world.",
+      "source_ids": [
+        "src-who-e-waste-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Electronic waste (e-waste) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ew-c7-labour",
+      "text": "WHO says the ILO and WHO estimate that millions of women and child labourers work in the informal recycling sector globally.",
+      "source_ids": [
+        "src-who-e-waste-who-w"
+      ],
+      "population": "Women and child labourers",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Electronic waste (e-waste) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "e-waste-who-coverage",
+      "text": "Not written as claims in this record: the ILO child labour figure (truncated in the cached text, not used); regulation; the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-e-waste-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-e-waste-who-w",
+      "title": "Electronic waste (e-waste) (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste)",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1125).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Electronic waste (e-waste) (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

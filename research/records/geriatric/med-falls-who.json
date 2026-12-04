@@ -1,0 +1,95 @@
+{
+  "id": "med:falls-who",
+  "title": "[AI-assisted draft] Falls (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "fa-c1-def",
+      "text": "WHO says a fall is an event in which a person comes to rest inadvertently on the ground, floor or another lower level.",
+      "source_ids": [
+        "src-who-falls-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Falls (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fa-c2-deaths",
+      "text": "WHO says its Global Health Estimates estimated about 842 000 deaths from falls worldwide in 2023.",
+      "source_ids": [
+        "src-who-falls-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2023 estimate. Not clinically reviewed. Single source (Falls (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fa-c3-older",
+      "text": "WHO says about 71% of the estimated fall deaths in 2023 occurred among adults aged 60 years and older.",
+      "source_ids": [
+        "src-who-falls-who-w"
+      ],
+      "population": "Adults aged 60 years and older",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Falls (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fa-c4-second",
+      "text": "WHO says falls were the second-leading cause of unintentional injury death, after road injuries.",
+      "source_ids": [
+        "src-who-falls-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Falls (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fa-c5-fatal",
+      "text": "WHO says most falls are non-fatal, but injuries can have lasting physical, psychological and economic effects.",
+      "source_ids": [
+        "src-who-falls-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Falls (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fa-c6-dalys",
+      "text": "WHO says falls ranked eighth among all causes of global disability-adjusted life years (DALYs) in the 2023 Global Health Estimates.",
+      "source_ids": [
+        "src-who-falls-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Falls (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "falls-who-coverage",
+      "text": "Not written as claims in this record: prevention measures in detail; regional figures; the WHO health-topic page (no readable text, not used); research gaps. The NHS and MedlinePlus falls pages are not listed indexes for this item and are not used.",
+      "source_ids": [
+        "src-who-falls-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-falls-who-w",
+      "title": "Falls (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/falls",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1126).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Falls (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
