@@ -1,0 +1,92 @@
+{
+  "id": "med:hypertension-adult",
+  "title": "[AI-assisted draft] Hypertension (high blood pressure) in adults: definition, thresholds, symptoms, risks, treatment overview",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "htn-c1-no-symptoms",
+      "text": "High blood pressure usually has no symptoms, so the only way to know is to have blood pressure measured.",
+      "source_ids": ["src-medlineplus-hbp", "src-nhs-hbp"],
+      "population": "General adult population, as described on both pages",
+      "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England); both pages state the same point",
+      "evidence": "insufficient",
+      "limitations": "Descriptive statement from two patient-information pages. Neither page gives an evidence grade, so no evidence grade is assigned here. Not clinically reviewed."
+    },
+    {
+      "id": "htn-c2-us-categories",
+      "text": "MedlinePlus classifies blood pressure as: normal, below 120 systolic and below 80 diastolic; elevated, 120-129 systolic and below 80 diastolic; stage 1, 130-139 systolic or 80-89 diastolic; stage 2, 140 systolic or higher or 90 diastolic or higher.",
+      "source_ids": ["src-medlineplus-hbp"],
+      "population": "Adults; the page says children and teens are compared with age, height and sex norms",
+      "jurisdiction": "US (MedlinePlus page, NLM)",
+      "evidence": "conflicting",
+      "limitations": "CONFLICT: the NHS page gives different thresholds for diagnosis (see htn-c3-uk-thresholds). Both are recorded; neither is chosen as the applicable standard. Not clinically reviewed."
+    },
+    {
+      "id": "htn-c3-uk-thresholds",
+      "text": "The NHS page states that a person is usually considered to have high blood pressure if the reading is 140/90 or higher when checked by a healthcare professional, or 135/85 or higher when checked at home.",
+      "source_ids": ["src-nhs-hbp"],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "conflicting",
+      "limitations": "CONFLICT: differs from the MedlinePlus categories (htn-c2-us-categories) for the same condition. Both are recorded; neither is chosen. Not clinically reviewed."
+    },
+    {
+      "id": "htn-c4-hypertensive-crisis",
+      "text": "MedlinePlus lists a hypertensive crisis (dangerously high blood pressure) as a reading higher than 180 systolic and higher than 120 diastolic, and states that medical care should be sought right away.",
+      "source_ids": ["src-medlineplus-hbp"],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "US (MedlinePlus page, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Descriptive threshold from a patient-information page with no evidence grade. The NHS page in this session gave no crisis threshold, so no comparison is possible. Not clinically reviewed."
+    },
+    {
+      "id": "htn-c5-types",
+      "text": "There are two main types of high blood pressure: primary (essential), the most common, which develops over time with age; and secondary, caused by another medical condition or by certain medicines, which usually improves when the cause is treated or the medicine stopped.",
+      "source_ids": ["src-medlineplus-hbp"],
+      "population": "Adults",
+      "jurisdiction": "US (MedlinePlus page, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Classification statement from a patient-information page with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "htn-c6-risks",
+      "text": "Persistently high blood pressure can lead to heart attack, stroke, heart failure and kidney failure (MedlinePlus). The NHS page also names heart disease, kidney disease and vascular dementia as risks.",
+      "source_ids": ["src-medlineplus-hbp", "src-nhs-hbp"],
+      "population": "Adults",
+      "jurisdiction": "US (MedlinePlus) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Descriptive list of complications from two patient-information pages. Neither page gives an evidence grade or a risk figure, so no incidence or risk number is recorded. Not clinically reviewed."
+    },
+    {
+      "id": "htn-c7-treatment-overview",
+      "text": "Treatment combines heart-healthy lifestyle changes with medicines when lifestyle changes alone do not control the blood pressure; some people need more than one type of medicine. The NHS page states that most blood pressure medicines are taken once a day as tablets.",
+      "source_ids": ["src-medlineplus-hbp", "src-nhs-hbp"],
+      "population": "Adults",
+      "jurisdiction": "US (MedlinePlus) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No drug names, doses or thresholds for starting medicine are recorded, because none were stated in a form this record can cite. Medicine choice depends on the page's stated factors (blood pressure level, age, ethnicity), and this record does not rank them. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-medlineplus-hbp",
+      "title": "High Blood Pressure",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/highbloodpressure.html",
+      "accessed": "2026-12-04",
+      "published": "2026-01-22",
+      "locator": "Page sections: Summary ('What is blood pressure?', 'How is high blood pressure diagnosed?' with category table, 'What are the different types of high blood pressure?', 'Why do I need to worry...?', 'What are the treatments...?')",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-hbp",
+      "title": "High blood pressure",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/high-blood-pressure/",
+      "accessed": "2026-12-04",
+      "published": "2024-07-19",
+      "locator": "Page sections: 'Symptoms of high blood pressure', 'What your blood pressure reading means', 'Risks of having high blood pressure', 'Medicines for high blood pressure'. Page states 'Page last reviewed: 19 July 2024'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}

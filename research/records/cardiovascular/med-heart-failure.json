@@ -1,0 +1,92 @@
+{
+  "id": "med:heart-failure",
+  "title": "[AI-assisted draft] Heart failure: definition, causes, risk factors, symptoms, diagnosis, treatment overview, emergency signs",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hf-c1-definition",
+      "text": "Heart failure is when the heart cannot pump blood properly; the NHS page states that it does not mean the heart has stopped working or is about to stop.",
+      "source_ids": ["src-nhs-hf"],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition from a patient-information page with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "hf-c2-causes",
+      "text": "Heart failure can start suddenly after a medical condition or injury damages the heart muscle, or develop slowly from long-term conditions. Conditions listed as causes include arrhythmia, cardiomyopathy, congenital heart defects, coronary artery disease, endocarditis, heart attack, heart valve disease, high blood pressure, a blood clot in the lung, diabetes, COPD and obesity (MedlinePlus); the NHS page also lists heart valve disease, cardiomyopathy, heart rhythm problems, chronic kidney disease, anaemia, haemochromatosis and thyroid problems.",
+      "source_ids": ["src-medlineplus-hf", "src-nhs-hf"],
+      "population": "Adults",
+      "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Two patient-information pages with different lists. Neither gives an evidence grade or a proportion of cases per cause, so no proportion is recorded. The lists are recorded as stated, not merged into a ranking. Not clinically reviewed."
+    },
+    {
+      "id": "hf-c3-risk-factors",
+      "text": "Risk rises with age (MedlinePlus: from age 65 or older; NHS: 65 or older), smoking, obesity, heavy alcohol use, and a family history of heart failure. MedlinePlus also lists illegal drug use, high-fat, high-salt diets, inactivity, diabetes, chronic kidney disease, sleep apnoea and cancer treatments that can harm the heart. The NHS page lists pregnancy and cocaine use.",
+      "source_ids": ["src-medlineplus-hf", "src-nhs-hf"],
+      "population": "Adults; the NHS page includes pregnancy as a risk factor",
+      "jurisdiction": "US (MedlinePlus) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Lists from two patient-information pages with no evidence grade and no risk figures. MedlinePlus also states that African American people are more likely to develop heart failure at younger ages; this is recorded as the page states it. Not clinically reviewed."
+    },
+    {
+      "id": "hf-c4-symptoms",
+      "text": "Symptoms include breathlessness on exertion or when lying flat, fatigue or weakness, cough (including at night), and swelling of the feet, ankles, legs or abdomen with weight gain. MedlinePlus also lists difficulty sleeping when lying flat, nausea and loss of appetite, and frequent urination. The NHS page lists feeling light-headed or dizzy, and coughing up frothy pink phlegm.",
+      "source_ids": ["src-medlineplus-hf", "src-nhs-hf"],
+      "population": "Adults",
+      "jurisdiction": "US (MedlinePlus) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Symptom lists from two patient-information pages. MedlinePlus states that symptoms may be absent or mild at first. No evidence grade is given. Not clinically reviewed."
+    },
+    {
+      "id": "hf-c5-diagnosis",
+      "text": "Diagnosis involves history and symptom review, blood and urine samples, an electrocardiogram (ECG), imaging such as chest X-ray, echocardiogram and MRI, and lung tests such as peak flow and spirometry; the NHS page says referral to a cardiologist is usual.",
+      "source_ids": ["src-nhs-hf", "src-medlineplus-hf"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Test list from patient-information pages. The pages do not state test accuracy, so limitations of individual tests are not recorded here. Not clinically reviewed."
+    },
+    {
+      "id": "hf-c6-treatment-overview",
+      "text": "There is no cure. Treatment aims to ease symptoms and prevent worsening, and usually includes medicines, limits on salt and fluid intake (MedlinePlus), and cardiac rehabilitation. The NHS page names medicine classes: diuretics such as furosemide, medicines that widen blood vessels such as candesartan or enalapril, and beta blockers. Surgery or devices may be used, and heart transplant is an option for severe, unresponsive disease.",
+      "source_ids": ["src-nhs-hf", "src-medlineplus-hf"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No doses, thresholds or durations are recorded because none were in a form this record can cite. Medicine choice depends on the type and stage of heart failure, which the pages say the doctor will discuss. Not clinically reviewed."
+    },
+    {
+      "id": "hf-c7-emergency",
+      "text": "The NHS page says to call 999 for severe difficulty breathing, for lips or skin that are pale, blue or grey, or when someone has passed out and is not responding normally. It advises urgent GP or NHS 111 contact for breathlessness when lying down or during everyday activity, frothy pink phlegm, or sudden weight gain. MedlinePlus states that heart failure can worsen suddenly.",
+      "source_ids": ["src-nhs-hf", "src-medlineplus-hf"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Emergency triage wording from the NHS page, which is UK-specific (999 and 111). The US emergency number is not recorded because it was not stated on the MedlinePlus page read. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-medlineplus-hf",
+      "title": "Heart Failure",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/heartfailure.html",
+      "accessed": "2026-12-04",
+      "published": "2025-03-11",
+      "locator": "Page sections: 'What causes heart failure?', 'Who is more likely to develop heart failure?', 'What are the symptoms of heart failure?', 'How is heart failure diagnosed?', 'What are the treatments for heart failure?'. Page states 'updated March 11, 2025'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-hf",
+      "title": "Heart failure",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/heart-failure/",
+      "accessed": "2026-12-04",
+      "published": "2026-06-26",
+      "locator": "Page sections: 'Symptoms of heart failure', 'When and where to get medical help', 'Causes of heart failure', 'Who's most at risk', 'Tests for heart failure', 'Treatments for heart failure'. Page states 'Page last reviewed: 26 June 2026'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}

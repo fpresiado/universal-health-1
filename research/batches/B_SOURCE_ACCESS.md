@@ -1,34 +1,33 @@
 # B_SOURCE_ACCESS - reachability of authoritative hosts (agent B)
 
-Probe date (UTC): 2026-12-04, `date -u` = Fri Dec 4 01:53:31 UTC 2026.
-Method: one `curl -sS -I --max-time 25` per host, from this container, through the session's configured proxy. No retries. No WebFetch, WebSearch or other route around the proxy. Proxy policy (/root/.ccr/README.md, "403 / 407 from the proxy"): a 403 is a policy denial; do not retry or route around it; report the host.
+## Probe 2 (after the owner widened the allowlist): 2026-12-04, `date -u` = Fri Dec 4 05:10:09 UTC 2026
 
-## Result per host
+Method: one `curl -sS -L --max-time 40` per host, redirects followed, through the session proxy. No WebFetch, no WebSearch, no route around the proxy. Only hosts on the owner's allowlist were used as sources.
 
-| Host (candidate URL) | Probe result (exact) | Reachable |
-|---|---|---|
-| https://www.who.int/news-room/fact-sheets | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
-| https://medlineplus.gov/ | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
-| https://www.nhs.uk/ | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
-| https://www.cdc.gov/ | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
-| https://www.nice.org.uk/ | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
-| https://www.cochranelibrary.com/ | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
-| https://pubmed.ncbi.nlm.nih.gov/ | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
-| https://dailymed.nlm.nih.gov/dailymed/ | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
-| https://www.ncbi.nlm.nih.gov/books/ | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
-| https://www.healthychildren.org/ | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
-| https://icd.who.int/ | `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000) | NO |
+| Host (candidate URL) | HTTP | Final URL after redirects | Reachable for sources |
+|---|---|---|---|
+| https://www.who.int/news-room/fact-sheets | 200 | same | YES |
+| https://icd.who.int/ | 200 | https://icd.who.int/en/ (1 redirect) | YES (not used yet) |
+| https://medlineplus.gov/ | 200 | same | YES |
+| https://www.nhs.uk/ | 200 | same | YES |
+| https://www.cdc.gov/ | 200 | https://www.cdc.gov/index.html (1 redirect) | YES (not used yet) |
+| https://www.nice.org.uk/ | 200 | same | YES (not used yet) |
+| https://pubmed.ncbi.nlm.nih.gov/ | 200 | same | YES (not used yet) |
+| https://www.ncbi.nlm.nih.gov/books/ | 200 | same | YES (not used yet) |
+| https://eutils.ncbi.nlm.nih.gov/entrez/eutils/einfo.fcgi | 200 | same | YES (not used yet) |
+| https://dailymed.nlm.nih.gov/dailymed/ | 200 | same | YES (not used yet) |
+| https://www.healthychildren.org/ | 200 | https://www.healthychildren.org/English/Pages/default.aspx (3 redirects) | YES (not used yet) |
+| https://www.cochranelibrary.com/ | 403 | same (HTTP 403 from the server, not a proxy CONNECT failure) | NO: HTTP 403, not retried |
+| https://doi.org/ | CONNECT tunnel failed, response 403 | redirects to https://www.doi.org/, which is not on the allowlist | NO: proxy 403, not retried |
 
-Reachable hosts: 0 of 11.
+Reachable: 11 of 13 candidate hosts. Two fail: cochranelibrary.com (site returns 403) and doi.org (proxy 403 after redirect to a non-allowlisted host).
 
-## Notes on earlier results (not re-tested here)
+## Probe 1 (before the allowlist change, 2026-12-04 01:53:31 UTC)
 
-- Agent A recorded `getaddrinfo ENOTFOUND icd.who.int` and `getaddrinfo ENOTFOUND www.healthychildren.org` earlier (research/sources/SOURCE_REGISTER.md section 2). This probe returned the proxy 403 for the same hosts. The failure class changed between probes; both are recorded here and neither is retried.
-- Agent A recorded cdc.gov as a 403 policy denial; this probe agrees.
+All 11 candidate hosts returned `curl: (56) CONNECT tunnel failed, response 403` (HTTP 000). Those results are superseded by probe 2 and are kept only as history.
 
-## Consequence for batches
+## Notes
 
-- No source page was retrieved in this session by agent B. Every claim that depends on a page is UNVERIFIED and stays out of record bodies (work order item 3).
-- Schema requires at least one claim and at least one source per record (medical-record.schema.json: `claims.minItems` 1, `sources.minItems` 1; each source requires `accessed`, `locator`, `license`). A record without retrieved sources would carry only UNVERIFIED content, so no record body can be written honestly. Batch 1 is therefore BLOCKED(external: proxy policy 403 on all candidate authoritative hosts).
-- Owner action needed: allow the hosts listed above in the session network settings (OWNER_QUESTIONS item 9). After that, this probe is re-run before any batch.
-- Not probed in this file: ESHRE, ASCCP, FIGO, Lullaby Trust, NIAID, ACOG, FDA, which agent A listed separately. Not added to the candidate list because the work order named the candidates above.
+- Agent A recorded `getaddrinfo ENOTFOUND` for icd.who.int and healthychildren.org in an earlier session. Probe 2 shows both reachable.
+- cochranelibrary.com returns HTTP 403 from the server itself, with no proxy error line. It is not used as a source. No retry.
+- Licence and reuse terms were NOT read for any host in this session. Every source record carries `license: "UNVERIFIED: ..."` until those terms are read.
