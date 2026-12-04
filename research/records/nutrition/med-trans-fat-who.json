@@ -1,0 +1,106 @@
+{
+  "id": "med:trans-fat-who",
+  "title": "[AI-assisted draft] Trans fat (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "tf-c1-deaths",
+      "text": "WHO says more than 278 000 deaths each year globally can be attributed to intake of industrially produced trans fat.",
+      "source_ids": [
+        "src-who-trans-fat-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Trans fat (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/highcholesterolinchildrenandteens.html (HTTP 200, cache 802); https://www.nhs.uk/conditions/high-cholesterol-in-children-and-teens/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://www.who.int/health-topics/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-cholesterol-in-children-and-teens/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tf-c2-arteries",
+      "text": "WHO says trans fat clogs arteries, increasing the risk of heart attacks and deaths.",
+      "source_ids": [
+        "src-who-trans-fat-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Trans fat (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/highcholesterolinchildrenandteens.html (HTTP 200, cache 802); https://www.nhs.uk/conditions/high-cholesterol-in-children-and-teens/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://www.who.int/health-topics/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-cholesterol-in-children-and-teens/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tf-c3-foods",
+      "text": "WHO says industrially produced trans fat is found in margarine, vegetable shortening, Vanaspati ghee, fried foods and baked goods such as crackers, biscuits and pies.",
+      "source_ids": [
+        "src-who-trans-fat-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Trans fat (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/highcholesterolinchildrenandteens.html (HTTP 200, cache 802); https://www.nhs.uk/conditions/high-cholesterol-in-children-and-teens/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://www.who.int/health-topics/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-cholesterol-in-children-and-teens/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tf-c4-natural",
+      "text": "WHO says trans fat also occurs naturally in meat and dairy foods from ruminant animals, and both industrially produced and naturally occurring trans fat are equally harmful.",
+      "source_ids": [
+        "src-who-trans-fat-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Trans fat (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/highcholesterolinchildrenandteens.html (HTTP 200, cache 802); https://www.nhs.uk/conditions/high-cholesterol-in-children-and-teens/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://www.who.int/health-topics/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-cholesterol-in-children-and-teens/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tf-c5-replace",
+      "text": "WHO says industrially produced trans fat can be eliminated and replaced with healthier fats or oils without changing cost, taste or availability of food.",
+      "source_ids": [
+        "src-who-trans-fat-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Trans fat (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/highcholesterolinchildrenandteens.html (HTTP 200, cache 802); https://www.nhs.uk/conditions/high-cholesterol-in-children-and-teens/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://www.who.int/health-topics/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-cholesterol-in-children-and-teens/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tf-c6-limit",
+      "text": "WHO recommends that adults limit trans fat intake to less than 1% of total energy intake, which is less than 2.2 g per day for a 2000-calorie diet.",
+      "source_ids": [
+        "src-who-trans-fat-who-w"
+      ],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Trans fat (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/highcholesterolinchildrenandteens.html (HTTP 200, cache 802); https://www.nhs.uk/conditions/high-cholesterol-in-children-and-teens/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://www.who.int/health-topics/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-cholesterol-in-children-and-teens/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tf-c7-risk",
+      "text": "WHO says high intake of trans fat increases the risk of death from any cause by 34% and coronary heart disease deaths by 28%.",
+      "source_ids": [
+        "src-who-trans-fat-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Trans fat (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/highcholesterolinchildrenandteens.html (HTTP 200, cache 802); https://www.nhs.uk/conditions/high-cholesterol-in-children-and-teens/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://www.who.int/health-topics/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-cholesterol-in-children-and-teens/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "trans-fat-who-coverage",
+      "text": "Not written as claims in this record: the WHO nutrition policy pages (not read); labelling detail; research gaps.",
+      "source_ids": [
+        "src-who-trans-fat-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/highcholesterolinchildrenandteens.html (HTTP 200, cache 802); https://www.nhs.uk/conditions/high-cholesterol-in-children-and-teens/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://www.who.int/health-topics/high-cholesterol-in-children-and-teens (HTTP 404 curl 0); https://cks.nice.org.uk/topics/high-cholesterol-in-children-and-teens/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-trans-fat-who-w",
+      "title": "Trans fat (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/trans-fat",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1294).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Trans fat (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

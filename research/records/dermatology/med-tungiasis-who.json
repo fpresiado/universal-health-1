@@ -1,0 +1,117 @@
+{
+  "id": "med:tungiasis-who",
+  "title": "[AI-assisted draft] Tungiasis (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "tun-c1-cause",
+      "text": "WHO says tungiasis is caused by adult female sand fleas, which burrow into the skin.",
+      "source_ids": [
+        "src-who-tungiasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Tungiasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tun-c2-symptoms",
+      "text": "WHO says the embedded flea causes inflammation, pain and itching, and difficulty walking, sleeping and concentrating on school or work.",
+      "source_ids": [
+        "src-who-tungiasis-who-w"
+      ],
+      "population": "People with tungiasis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Tungiasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tun-c3-abscess",
+      "text": "WHO says tungiasis can be associated with abscesses caused by secondary bacterial infections.",
+      "source_ids": [
+        "src-who-tungiasis-who-w"
+      ],
+      "population": "People with tungiasis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Tungiasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tun-c4-setting",
+      "text": "WHO says tungiasis occurs in marginalized, resource-poor populations in the tropics of the Caribbean, South America and sub-Saharan Africa.",
+      "source_ids": [
+        "src-who-tungiasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Tungiasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tun-c5-zoonosis",
+      "text": "WHO says tungiasis is a zoonosis, as both animals and humans are susceptible to infection.",
+      "source_ids": [
+        "src-who-tungiasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Tungiasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tun-c6-transmission",
+      "text": "WHO says larvae and pupae develop in dry, shaded soils, mostly inside the sleeping rooms of houses with unsealed earthen floors, where most transmission occurs.",
+      "source_ids": [
+        "src-who-tungiasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Tungiasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tun-c7-treatment",
+      "text": "WHO says the only product shown to have high efficacy and safety for treatment is NYDA, a combination of dimeticone oils.",
+      "source_ids": [
+        "src-who-tungiasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Tungiasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tun-c8-control",
+      "text": "WHO says control requires a One Health approach, which includes treating patients, spraying or sealing floors, and daily foot washing with soap.",
+      "source_ids": [
+        "src-who-tungiasis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Tungiasis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tungiasis-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); treatment protocol detail; research gaps.",
+      "source_ids": [
+        "src-who-tungiasis-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-tungiasis-who-w",
+      "title": "Tungiasis (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/tungiasis",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1299).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Tungiasis (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

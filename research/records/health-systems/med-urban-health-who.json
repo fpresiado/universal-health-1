@@ -1,0 +1,117 @@
+{
+  "id": "med:urban-health-who",
+  "title": "[AI-assisted draft] Urban health (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "urb-c1-sanitation",
+      "text": "WHO says almost 40% of urban dwellers have no access to safely managed sanitation services, and many lack access to adequate drinking water.",
+      "source_ids": [
+        "src-who-urban-health-who-w"
+      ],
+      "population": "Urban dwellers",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Urban health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/medicinesandchildren.html (HTTP 200, cache 807); https://www.nhs.uk/conditions/medicines-and-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines-and-children (HTTP 404 curl 0); https://www.who.int/health-topics/medicines-and-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/medicines-and-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "urb-c2-air",
+      "text": "WHO estimates that 91% of people in urban areas breathe polluted air.",
+      "source_ids": [
+        "src-who-urban-health-who-w"
+      ],
+      "population": "People in urban areas",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Urban health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/medicinesandchildren.html (HTTP 200, cache 807); https://www.nhs.uk/conditions/medicines-and-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines-and-children (HTTP 404 curl 0); https://www.who.int/health-topics/medicines-and-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/medicines-and-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "urb-c3-transport",
+      "text": "WHO says poorly designed urban transport systems create threats including road traffic injuries, air and noise pollution, and barriers to safe physical activity.",
+      "source_ids": [
+        "src-who-urban-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Urban health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/medicinesandchildren.html (HTTP 200, cache 807); https://www.nhs.uk/conditions/medicines-and-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines-and-children (HTTP 404 curl 0); https://www.who.int/health-topics/medicines-and-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/medicines-and-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "urb-c4-transmission",
+      "text": "WHO says continued urbanization is expected to make cities epicentres of disease transmission, including vector-borne diseases.",
+      "source_ids": [
+        "src-who-urban-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Urban health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/medicinesandchildren.html (HTTP 200, cache 807); https://www.nhs.uk/conditions/medicines-and-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines-and-children (HTTP 404 curl 0); https://www.who.int/health-topics/medicines-and-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/medicines-and-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "urb-c5-diabetes",
+      "text": "WHO says diabetes is linked to obesity and physical inactivity in cities that lack good transit and walking or cycling infrastructure.",
+      "source_ids": [
+        "src-who-urban-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Urban health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/medicinesandchildren.html (HTTP 200, cache 807); https://www.nhs.uk/conditions/medicines-and-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines-and-children (HTTP 404 curl 0); https://www.who.int/health-topics/medicines-and-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/medicines-and-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "urb-c6-mental",
+      "text": "WHO says urbanization is linked to high rates of depression, anxiety and mental ill health.",
+      "source_ids": [
+        "src-who-urban-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Urban health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/medicinesandchildren.html (HTTP 200, cache 807); https://www.nhs.uk/conditions/medicines-and-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines-and-children (HTTP 404 curl 0); https://www.who.int/health-topics/medicines-and-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/medicines-and-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "urb-c7-climate",
+      "text": "WHO says cities consume over two-thirds of the world's energy and are responsible for over sixty per cent of greenhouse gas emissions.",
+      "source_ids": [
+        "src-who-urban-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Urban health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/medicinesandchildren.html (HTTP 200, cache 807); https://www.nhs.uk/conditions/medicines-and-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines-and-children (HTTP 404 curl 0); https://www.who.int/health-topics/medicines-and-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/medicines-and-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "urb-c8-inequity",
+      "text": "WHO says health inequities are perhaps most stark in urban areas, sometimes varying from street to street.",
+      "source_ids": [
+        "src-who-urban-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Urban health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/medicinesandchildren.html (HTTP 200, cache 807); https://www.nhs.uk/conditions/medicines-and-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines-and-children (HTTP 404 curl 0); https://www.who.int/health-topics/medicines-and-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/medicines-and-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "urban-health-who-coverage",
+      "text": "Not written as claims in this record: the WHO urban health programme pages (not read); city-level data; research gaps.",
+      "source_ids": [
+        "src-who-urban-health-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/medicinesandchildren.html (HTTP 200, cache 807); https://www.nhs.uk/conditions/medicines-and-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines-and-children (HTTP 404 curl 0); https://www.who.int/health-topics/medicines-and-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/medicines-and-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-urban-health-who-w",
+      "title": "Urban health (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/urban-health",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1266).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Urban health (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

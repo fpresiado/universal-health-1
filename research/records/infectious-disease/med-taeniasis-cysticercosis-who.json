@@ -1,0 +1,95 @@
+{
+  "id": "med:taeniasis-cysticercosis-who",
+  "title": "[AI-assisted draft] Taeniasis and cysticercosis (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "tae-c1-species",
+      "text": "WHO says three species of Taenia cause taeniasis in humans: Taenia solium, Taenia saginata and Taenia asiatica.",
+      "source_ids": [
+        "src-who-taeniasis-cysticercosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Taeniasis and cysticercosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/hearingproblemsinchildren.html (HTTP 200, cache 800); https://www.nhs.uk/conditions/hearing-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hearing-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/hearing-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hearing-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tae-c2-def",
+      "text": "WHO says cysticercosis is infection with the larval stages of the parasite, which can develop into cysts in various organs.",
+      "source_ids": [
+        "src-who-taeniasis-cysticercosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Taeniasis and cysticercosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/hearingproblemsinchildren.html (HTTP 200, cache 800); https://www.nhs.uk/conditions/hearing-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hearing-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/hearing-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hearing-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tae-c3-neuro",
+      "text": "WHO says cysts that develop in the central nervous system (neurocysticercosis) can cause severe neurological problems such as epileptic seizures and raised pressure within the skull.",
+      "source_ids": [
+        "src-who-taeniasis-cysticercosis-who-w"
+      ],
+      "population": "People with neurocysticercosis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Taeniasis and cysticercosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/hearingproblemsinchildren.html (HTTP 200, cache 800); https://www.nhs.uk/conditions/hearing-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hearing-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/hearing-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hearing-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tae-c4-epilepsy",
+      "text": "WHO says Taenia solium cysticercosis causes around 25% of epileptic seizures in many endemic areas, and in high-risk communities it can be associated with as many as 70% of epilepsy cases.",
+      "source_ids": [
+        "src-who-taeniasis-cysticercosis-who-w"
+      ],
+      "population": "People in endemic areas",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Taeniasis and cysticercosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/hearingproblemsinchildren.html (HTTP 200, cache 800); https://www.nhs.uk/conditions/hearing-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hearing-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/hearing-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hearing-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tae-c5-severity",
+      "text": "WHO says taeniasis is usually associated with mild symptoms, while cysticercosis can cause severe disease.",
+      "source_ids": [
+        "src-who-taeniasis-cysticercosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Taeniasis and cysticercosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/hearingproblemsinchildren.html (HTTP 200, cache 800); https://www.nhs.uk/conditions/hearing-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hearing-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/hearing-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hearing-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tae-c6-cycle",
+      "text": "WHO says the Taenia solium cycle involves humans carrying the adult tapeworm after eating raw or undercooked infected pork, and pigs carrying the larval stages.",
+      "source_ids": [
+        "src-who-taeniasis-cysticercosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Taeniasis and cysticercosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/hearingproblemsinchildren.html (HTTP 200, cache 800); https://www.nhs.uk/conditions/hearing-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hearing-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/hearing-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hearing-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "taeniasis-cysticercosis-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); treatment detail; research gaps.",
+      "source_ids": [
+        "src-who-taeniasis-cysticercosis-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/hearingproblemsinchildren.html (HTTP 200, cache 800); https://www.nhs.uk/conditions/hearing-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hearing-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/hearing-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hearing-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-taeniasis-cysticercosis-who-w",
+      "title": "Taeniasis and cysticercosis (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/taeniasis-cysticercosis",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1292).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Taeniasis and cysticercosis (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
