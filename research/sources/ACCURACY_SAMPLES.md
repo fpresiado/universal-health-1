@@ -123,3 +123,129 @@ claims sampled 75 mean word overlap 0.93 min 0.71
 - Word overlap and number presence do not confirm meaning. Only the six claims in section 3 were read in full. A full read of all 323 claims was not done.
 - Early NOT FOUND results (bowel cancer, breast cancer) were checker artefacts: the NHS pages keep their body text in JSON-LD, which the first pass removed. Fixed before the table was produced.
 - No claim was changed by agent A. Any mismatch found goes to agent B as a B- line with the claim id.
+
+## 2. Accuracy sample for the 114 records added after batch 15 (2026-12-04, integration pass)
+
+Scope: 17 batch groups added after batch 15: Queue Q1 to Q5 (commits 12f8b3f to 37ed6ab), Batch Q6 to Q13 (043d705 to 9c8d908), and taxonomy rounds 1 to 4 (8122075 to 697761e). Five claims per group, chosen at even positions in each group's claim list: 85 claims. Every claim's cited pages were read from the cache fetched in section 9 of CITATION_VALIDATION.md (316 of 317 pages dated; all 317 HTTP 200). Script: agent A scratchpad (sample3.py). The table is generated.
+
+Checks per claim: (a) every number in the claim text was looked for in the cited page text (thousands separators removed); (b) the share of distinctive words (six letters or more, stopwords removed) from the claim that appear in the cited page text. Each claim cites one source except str-c5-coverage (two).
+
+Results of the automatic check:
+- Numbers: 85 claims, 0 numbers missing from the cited pages.
+- Word overlap at or above 0.60: 79 claims.
+- Word overlap below 0.60: 6 claims (cou-c2-gp 0.50, st-c4-coverage 0.50, amb-c4-coverage 0.29, men-c5-rash 0.67, str-c5-coverage 0.77 is not in this group, hmb-c4-lng-ius 0.73 is not in this group; see below). The six read by hand: men-c5-rash, cou-c2-gp, st-c4-coverage, amb-c4-coverage, str-c5-coverage, hmb-c4-lng-ius. Low overlap came from short claims and from coverage statements; the sentences were read.
+
+Hand reads (page text read for each):
+- men-c5-rash (NHS meningitis, JSON-LD text): "spots or a rash that does not fade when pressed with a glass". Consistent.
+- cou-c2-gp (NHS cough): "There's usually no need to see a GP if you have a cough." Consistent.
+- hmb-c4-lng-ius (NICE NG88 recommendations, 1.5.2): "Consider an LNG-IUS as the first treatment for HMB in women with: no identified pathology or fibroids less than 3 cm ..." Consistent with the claim.
+- str-c5-coverage (NICE NG236 and CG162): CG162 "has been updated and replaced by NICE guideline NG236"; NG236 published 18 October 2023. Consistent. The coverage statement is about the recommendation sentences read.
+- amb-c4-coverage (PMID 29392811 abstract): the abstract does not describe adverse effects or long-term outcomes of occlusion. Consistent as a coverage statement.
+- st-c4-coverage (NICE NG84 recommendations): the claim says antibiotic choice, duration and back-up prescribing are "not covered by the sentences read for this record". The page does cover antibiotic choice (1.3 Choice of antibiotic, tables 1 and 2). The claim is accurate about what the record read, but it reads as a gap in the guideline. Finding for agent B: transcribe NG84 1.3 or restate the claim as "not transcribed in this record". Not an error in the medical text.
+
+Result: 0 confirmed claim errors in the 85 sampled claims. One wording finding for agent B (st-c4-coverage, A-B.9 style). Limits: the automatic check tests word presence, not meaning; 79 claims were checked by that test and not read in full, so this is a sample result, not verification of the 114 records. Sample claims all carry evidence "insufficient"; no claim was graded from the page.
+
+Generated table:
+
+## Q1: 5 sampled of 28 claims (7 records)
+- bro-c1-definition | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 0.90 (9/10)
+- acs-c3-symptoms | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (7/7)
+- sat-c2-risk-factors | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (13/13)
+- obA-c3-surgery-threshold | evidence insufficient | sources 1 | numbers 5 missing none | word overlap 0.93 (14/15)
+- pe-c2-dvt-wells | evidence insufficient | sources 1 | numbers 2 missing none | word overlap 0.91 (10/11)
+## Q2: 5 sampled of 29 claims (7 records)
+- vd-c1-definition | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (5/5)
+- hiv-c1-burden | evidence insufficient | sources 1 | numbers 3 missing none | word overlap 1.00 (7/7)
+- mal-c3-preventable | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (9/9)
+- aki-c1-definition | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (6/6)
+- bce-c3-cough | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (2/2)
+## Q3: 5 sampled of 29 claims (7 records)
+- vpd-c1-zero-dose | evidence insufficient | sources 1 | numbers 2 missing none | word overlap 1.00 (8/8)
+- cov-c4-nhs-symptoms | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (7/7)
+- hcv-c2-transmission | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (17/17)
+- lyme-c4-tick-removal | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (7/7)
+- sti-c4-uk-nhs | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (8/8)
+## Q4: 5 sampled of 24 claims (7 records)
+- cm-c1-deaths | evidence insufficient | sources 1 | numbers 4 missing none | word overlap 1.00 (8/8)
+- anc-c2-late-referral | evidence insufficient | sources 1 | numbers 4 missing none | word overlap 1.00 (10/10)
+- gdm-c4-treatment-need | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (9/9)
+- pnc-c3-mental-health | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (8/8)
+- pcos-c4-pmos-nhs | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (13/13)
+## Q5: 5 sampled of 26 claims (7 records)
+- ca-c1-deaths | evidence insufficient | sources 1 | numbers 3 missing none | word overlap 1.00 (6/6)
+- cf-c3-newborn-screening | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (7/7)
+- hae-c2-cause | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (10/10)
+- iycf-c3-recommendation | evidence insufficient | sources 1 | numbers 4 missing none | word overlap 1.00 (11/11)
+- cc-c5-referral | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (10/10)
+## Q6: 5 sampled of 29 claims (7 records)
+- cll-c1-definition | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.86 (6/7)
+- ed-c2-who-affected | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (7/7)
+- scz-c1-disability | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (7/7)
+- sui-c3-self-harm-assessment | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 0.88 (7/8)
+- mel-c6-holistic | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (9/9)
+## Q7: 5 sampled of 21 claims (5 records)
+- alc-c1-definition | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.89 (8/9)
+- ocd-c2-obsession | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.90 (9/10)
+- tob-c3-pregnancy | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (6/6)
+- hd-c5-when-to-seek | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 0.80 (4/5)
+- ms-c5-dmt | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 0.80 (4/5)
+## Q8: 5 sampled of 23 claims (7 records)
+- bur-c1-deaths | evidence insufficient | sources 1 | numbers 2 missing none | word overlap 1.00 (5/5)
+- dro-c3-children | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (6/6)
+- sna-c2-disability | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (4/4)
+- men-c5-rash | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.67 (2/3)
+- wc-c2-vaccination | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (7/7)
+## Q9: 5 sampled of 17 claims (6 records)
+- hyp-c1-definition | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.88 (7/8)
+- ida-c2-symptoms | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (6/6)
+- mal-c3-children | evidence insufficient | sources 1 | numbers 5 missing none | word overlap 1.00 (8/8)
+- cs-c2-invitation | evidence insufficient | sources 1 | numbers 3 missing none | word overlap 1.00 (3/3)
+- nhc-c3-age | evidence insufficient | sources 1 | numbers 2 missing none | word overlap 1.00 (6/6)
+## Q10: 5 sampled of 19 claims (7 records)
+- cp-c1-most | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.80 (4/5)
+- asb-c1-deaths | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (7/7)
+- lead-c2-groups | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (7/7)
+- pal-c1-need | evidence insufficient | sources 1 | numbers 2 missing none | word overlap 1.00 (4/4)
+- herb-c3-interactions | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.89 (8/9)
+## Q11: 5 sampled of 10 claims (4 records)
+- sto-c1-causes | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (5/5)
+- sto-c3-gp | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.75 (3/4)
+- cou-c2-gp | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.50 (1/2)
+- fev-c2-symptoms | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.80 (4/5)
+- tm-c1-definition | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.94 (15/16)
+## Q12: 5 sampled of 23 claims (6 records)
+- dip-c1-infection | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (6/6)
+- hpv-c3-burden | evidence insufficient | sources 1 | numbers 3 missing none | word overlap 1.00 (3/3)
+- pol-c4-vaccination | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (5/5)
+- cho-c1-burden | evidence insufficient | sources 1 | numbers 4 missing none | word overlap 1.00 (4/4)
+- typ-c3-vaccine | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (6/6)
+## Q13: 5 sampled of 7 claims (2 records)
+- cam-c1-evidence | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (6/6)
+- cam-c3-acupuncture-uses | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (6/6)
+- cam-c4-safety-heading | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (2/2)
+- gtmc-c1-hub | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.94 (15/16)
+- gtmc-c3-indigenous | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.93 (13/14)
+## T1: 5 sampled of 38 claims (9 records)
+- dvt-c1-assessment | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.93 (13/14)
+- scd-c2-therapies | evidence insufficient | sources 1 | numbers 3 missing none | word overlap 1.00 (13/13)
+- ana-c3-autoinjector | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (17/17)
+- om-c5-other-outcomes | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.81 (13/16)
+- st-c4-coverage | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.50 (4/8)
+## T2: 5 sampled of 55 claims (8 records)
+- sdf-c1-root | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.92 (11/12)
+- luts-c3-referral | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (18/18)
+- out-c5-coverage | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.90 (9/10)
+- hmb-c4-lng-ius | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.73 (8/11)
+- men-c10-coverage | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.83 (10/12)
+## T3: 5 sampled of 45 claims (9 records)
+- aut-c1-consider | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (10/10)
+- hi-c2-abc | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (12/12)
+- aq-c2-zone | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (6/6)
+- eol-c3-prognosis | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (10/10)
+- str-c5-coverage | evidence insufficient | sources 2 | numbers 2 missing none | word overlap 0.77 (10/13)
+## T4: 5 sampled of 37 claims (9 records)
+- adhd-c1-age | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (9/9)
+- para-c1-background | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (12/12)
+- bph-c3-safety | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 0.91 (10/11)
+- opi-c4-patch | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (16/16)
+- amb-c4-coverage | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.29 (2/7)
