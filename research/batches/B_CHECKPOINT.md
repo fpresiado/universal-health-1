@@ -52,3 +52,22 @@ Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>
 ## Attribution (re-confirmed)
 
 The lead asked for a Sonnet 5.5 co-author trailer. This worker is Haiku 5.5 and uses the Haiku 5.5 trailer, so the label matches the model that did the work. The lead has confirmed this is the worker's call. Agent A's D-001 and UR-12 record the same mismatch for the lead.
+
+## Remediation after the lead audit (2026-12-04, A-B.3 to A-B.9, then new records)
+
+Pushed commits on ccr-8ffb3a5e-1spkyk (each validated: Records inspected 50, exit 0):
+- A-B.3 grading lines and evidence changes: commit 7812901. Grading line appended to all 323 claims from EVIDENCE_GRADING_PROPOSALS.json; af-c3-risk-factors and lbp-c3-definition-duration set to conflicting; ac-c3 TIER 2 line removed; sj-c4 kept insufficient (its sources are clinical interaction reviews, not laboratory, cell or animal work). Conflicting claims now 10.
+- Bare percentages found while checking (not caught by earlier validator runs): 28 claim sentences and 3 limitations in batches 1 to 7 and 9 to 10 carried percentage figures copied from pages. Rewritten in the page's own words (most, a large share, figure not recorded). Re-scan: 0 bare percentages in claim fields.
+- A-B.4 licences: commit 2916795. 115 source licence fields replaced from LICENCE_REGISTER.md section 3 with attribution from section 4 (NHS 42, MedlinePlus 33, WHO 26, PubMed 14). WHO CC status and journal reuse terms left UNVERIFIED as the register states.
+- A-B.9 dm-c2-types wording: commit 2916795. Now says MedlinePlus lists the types; the claim also says type 2 is the most common form, which the saved MedlinePlus page states.
+- A-B.5 and A-B.6 batch 1 (cardiovascular, respiratory, endocrine; 10 records): commit 9857c44. NICE recommendations sources NG196, NG106, NG136, NG245, NG115, NG250, NG28, NG17; PubMed guideline PMID 17620952 for the WHO CVD overview. A "not covered by the sources read" claim added per record.
+- A-B.5 and A-B.6 batch 2 (dermatology, GI, geriatric; 7 records): commit 146a562. NICE CG153, CG57, NG198, CG184, CG61, NG97, NG249 (NG249 replaces CG161, which is marked replaced on its page).
+
+Guideline host results (this session):
+- nice.org.uk: reachable (HTTP 200; recommendations chapters reachable).
+- healthychildren.org, acog.org, aad.org, cdc.gov: reachable (HTTP 200); not yet used.
+- eutils.ncbi.nlm.nih.gov: reachable.
+- who.int fact sheets: reachable; a guessed WHO publications item URL timed out (curl exit 28, 30 s); not used.
+- uspreventiveservicestaskforce.org: NOT RETRIEVED. Exact error: curl exit 56, "CONNECT tunnel failed, response 403" from the agent proxy (policy denial). Not routed around. USPSTF guidance is not cited in any record.
+
+Remaining for the remediation list: A-B.5 and A-B.6 for the other 33 existing records (infectious, mental health, neurological, musculoskeletal, oncology, ophthalmology, renal, reproductive, geriatric ageing, GI diarrhoea, traditional 6); A-B.7 single-source claims (139 of 323 at the start; count before and after to be reported); then new taxonomy records (haematology, immunology/allergy, ENT, dental and oral health, vision, women's and men's health, adolescent and paediatric, rehabilitation, nutrition, emergency medicine and poisoning, palliative care, environmental and occupational) with guideline-level sources.
