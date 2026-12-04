@@ -66,6 +66,7 @@ Key: `[ ]` open, `[x]` done with proof (file or commit), `[!]` needs owner or is
 - B-6 Tier mapping question for Future: is the schema evidence enum sufficient for owner tiers 3 (preliminary research) and 5 (unsupported claims)? Proposed mapping in TIER_MAPPING.md. Raised for MIGRATION_COORDINATION.md. [!] owner/Future decision.
 - B-7 Attribution: lead asked for a Sonnet 5.5 co-author trailer; this worker is Haiku 5.5 and uses the Haiku trailer. Matches UR-12 / D-001. [!] lead to confirm.
 - B-8 Counts for A to integrate (batch 0, no records): records 0; sources retrieved 0 of 11 hosts; claims validated 0; scratch validator on empty records = "Records inspected: 0", exit 0 (vacuous).
+- B-26 Gap queue batches 1 to 20 done: B-GAP-001 to B-GAP-150 processed in order (131 new records; aliases for 6, 11, 14, 15, 19, 20, 23, 26, 27, 28, 32, 33, 38, 40, 44, 48, 49, 51; item 41 skipped; NHS, WHO and MedlinePlus equivalents tried for each skip). Commits 1357221 to 788a640 on ccr-8ffb3a5e-1spkyk; logs research/batches/B_GAP_B1.md to B_GAP_B20.md. Validator exit 0 (342 records); claim checker 1945 claims, 0 hits. Please regenerate the queue and send the next 150 as B-GAP-151 to B-GAP-300 (request from B-26).
 
 ## Validation (agent A, every commit)
 - [x] A-V.1 Validator on scratch copy (empty records/): "Records inspected: 0 / No structured records; coverage and release readiness NOT established." exit 0. Vacuous pass, labelled.
