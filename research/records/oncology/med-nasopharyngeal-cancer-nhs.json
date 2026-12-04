@@ -1,0 +1,95 @@
+{
+  "id": "med:nasopharyngeal-cancer-nhs",
+  "title": "[AI-assisted draft] Nasopharyngeal cancer (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "npc-c1-uk",
+      "text": "NHS says about 260 people in the UK are diagnosed with nasopharyngeal cancer each year.",
+      "source_ids": [
+        "src-nhs-nasopharyngeal-cancer-nhs-n"
+      ],
+      "population": "People diagnosed with nasopharyngeal cancer in the UK",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Figure as stated on the page; the page gives no date range. Not clinically reviewed. Single source (Nasopharyngeal cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/nasopharyngeal-cancer/ (HTTP 200, cache 973); https://www.who.int/news-room/fact-sheets/detail/nasopharyngeal-cancer (HTTP 404 curl 0); https://medlineplus.gov/nasopharyngealcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/nasopharyngeal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nasopharyngeal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "npc-c2-sex",
+      "text": "NHS says about three times as many men as women are affected by nasopharyngeal cancer, and the average age at diagnosis is about 50.",
+      "source_ids": [
+        "src-nhs-nasopharyngeal-cancer-nhs-n"
+      ],
+      "population": "People with nasopharyngeal cancer",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page. Not clinically reviewed. Single source (Nasopharyngeal cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/nasopharyngeal-cancer/ (HTTP 200, cache 973); https://www.who.int/news-room/fact-sheets/detail/nasopharyngeal-cancer (HTTP 404 curl 0); https://medlineplus.gov/nasopharyngealcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/nasopharyngeal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nasopharyngeal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "npc-c3-cause",
+      "text": "NHS says the exact cause of nasopharyngeal cancer is unknown, but a number of things can increase the risk of developing it.",
+      "source_ids": [
+        "src-nhs-nasopharyngeal-cancer-nhs-n"
+      ],
+      "population": "People at risk of nasopharyngeal cancer",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; the risk factors are not listed in the sentences read. Not clinically reviewed. Single source (Nasopharyngeal cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/nasopharyngeal-cancer/ (HTTP 200, cache 973); https://www.who.int/news-room/fact-sheets/detail/nasopharyngeal-cancer (HTTP 404 curl 0); https://medlineplus.gov/nasopharyngealcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/nasopharyngeal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nasopharyngeal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "npc-c4-symptoms",
+      "text": "NHS says many people with nasopharyngeal cancer do not have any symptoms until the cancer reaches an advanced stage.",
+      "source_ids": [
+        "src-nhs-nasopharyngeal-cancer-nhs-n"
+      ],
+      "population": "People with nasopharyngeal cancer",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Nasopharyngeal cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/nasopharyngeal-cancer/ (HTTP 200, cache 973); https://www.who.int/news-room/fact-sheets/detail/nasopharyngeal-cancer (HTTP 404 curl 0); https://medlineplus.gov/nasopharyngealcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/nasopharyngeal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nasopharyngeal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "npc-c5-treatment",
+      "text": "NHS says the 2 main treatments for nasopharyngeal cancer are radiotherapy and chemotherapy, and that radiotherapy is the most commonly used treatment.",
+      "source_ids": [
+        "src-nhs-nasopharyngeal-cancer-nhs-n"
+      ],
+      "population": "People with nasopharyngeal cancer",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Nasopharyngeal cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/nasopharyngeal-cancer/ (HTTP 200, cache 973); https://www.who.int/news-room/fact-sheets/detail/nasopharyngeal-cancer (HTTP 404 curl 0); https://medlineplus.gov/nasopharyngealcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/nasopharyngeal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nasopharyngeal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "npc-c6-surgery",
+      "text": "NHS says surgery is not usually used to treat nasopharyngeal cancer because it is difficult for surgeons to access the affected area.",
+      "source_ids": [
+        "src-nhs-nasopharyngeal-cancer-nhs-n"
+      ],
+      "population": "People with nasopharyngeal cancer",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Nasopharyngeal cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/nasopharyngeal-cancer/ (HTTP 200, cache 973); https://www.who.int/news-room/fact-sheets/detail/nasopharyngeal-cancer (HTTP 404 curl 0); https://medlineplus.gov/nasopharyngealcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/nasopharyngeal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nasopharyngeal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nasopharyngeal-cancer-nhs-coverage",
+      "text": "Not written as claims in this record: staging detail; treatment side effects; survival figures; research gaps. Nasopharyngeal cancer is not the same as the throat cancers named on the page; those are not restated here.",
+      "source_ids": [
+        "src-nhs-nasopharyngeal-cancer-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/nasopharyngeal-cancer/ (HTTP 200, cache 973); https://www.who.int/news-room/fact-sheets/detail/nasopharyngeal-cancer (HTTP 404 curl 0); https://medlineplus.gov/nasopharyngealcancer.html (HTTP 404 curl 0); https://www.who.int/health-topics/nasopharyngeal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nasopharyngeal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-nasopharyngeal-cancer-nhs-n",
+      "title": "Nasopharyngeal cancer (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/nasopharyngeal-cancer/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 973).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "med:oral-cancer-medlineplus",
+  "title": "[AI-assisted draft] Oral cancer (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "oc-c1-def",
+      "text": "MedlinePlus says oral cancer begins in the flat cells that cover the surfaces of the mouth, tongue and lips.",
+      "source_ids": [
+        "src-mp-oral-cancer-medlineplus-m"
+      ],
+      "population": "People with oral cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Oral Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/oralcancer.html (HTTP 200, cache 976); https://www.nhs.uk/conditions/oral-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/oral-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/oral-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c2-causes",
+      "text": "MedlinePlus says most oral cancers are related to tobacco use, heavy alcohol use or HPV infection.",
+      "source_ids": [
+        "src-mp-oral-cancer-medlineplus-m"
+      ],
+      "population": "People with oral cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page; the denominator is oral cancers. Not clinically reviewed. Single source (Oral Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/oralcancer.html (HTTP 200, cache 976); https://www.nhs.uk/conditions/oral-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/oral-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/oral-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c3-risk",
+      "text": "MedlinePlus says people are more likely to develop oral cancer if they use tobacco or drink lots of alcohol, and that the risk is even higher if they do both.",
+      "source_ids": [
+        "src-mp-oral-cancer-medlineplus-m"
+      ],
+      "population": "People at risk of oral cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Oral Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/oralcancer.html (HTTP 200, cache 976); https://www.nhs.uk/conditions/oral-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/oral-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/oral-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c4-spread",
+      "text": "MedlinePlus says oral cancer can spread quickly, so it is important to find it early.",
+      "source_ids": [
+        "src-mp-oral-cancer-medlineplus-m"
+      ],
+      "population": "People with oral cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Oral Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/oralcancer.html (HTTP 200, cache 976); https://www.nhs.uk/conditions/oral-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/oral-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/oral-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c5-tests",
+      "text": "MedlinePlus says tests for oral cancer may include a physical exam of the lips and mouth, and a biopsy to collect cells from the lip or oral cavity.",
+      "source_ids": [
+        "src-mp-oral-cancer-medlineplus-m"
+      ],
+      "population": "People being assessed for oral cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Oral Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/oralcancer.html (HTTP 200, cache 976); https://www.nhs.uk/conditions/oral-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/oral-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/oral-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c6-treatment",
+      "text": "MedlinePlus says treatments for oral cancer include surgery, radiation therapy or both, and that after surgery some people also need chemotherapy.",
+      "source_ids": [
+        "src-mp-oral-cancer-medlineplus-m"
+      ],
+      "population": "People with oral cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Oral Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/oralcancer.html (HTTP 200, cache 976); https://www.nhs.uk/conditions/oral-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/oral-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/oral-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oral-cancer-medlineplus-coverage",
+      "text": "Not written as claims in this record: survival figures; staging; named drugs; research gaps. The NHS mouth cancer page is not restated here.",
+      "source_ids": [
+        "src-mp-oral-cancer-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/oralcancer.html (HTTP 200, cache 976); https://www.nhs.uk/conditions/oral-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/oral-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/oral-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-oral-cancer-medlineplus-m",
+      "title": "Oral Cancer (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/oralcancer.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 976).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
