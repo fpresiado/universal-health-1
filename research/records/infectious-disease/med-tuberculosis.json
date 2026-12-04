@@ -107,6 +107,52 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "UK emergency wording (999, 111). The US contact was not read and is not recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tb-g1-bcg-new-entrants",
+      "text": "NICE recommends offering BCG vaccination to new entrants who are Mantoux-negative and who meet the criteria listed in the recommendation.",
+      "source_ids": [
+        "src-nice-ng33"
+      ],
+      "population": "New entrants who are Mantoux-negative",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it; the criteria are in the chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tb-g2-bcg-contacts",
+      "text": "NICE recommends offering BCG vaccination to Mantoux-negative contacts of people with pulmonary and laryngeal TB if they meet the criteria listed in the recommendation.",
+      "source_ids": [
+        "src-nice-ng33"
+      ],
+      "population": "Mantoux-negative contacts of people with pulmonary or laryngeal TB",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it; the criteria are in the chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tb-g3-bcg-healthcare-workers",
+      "text": "NICE recommends offering BCG vaccination to healthcare workers and other NHS employees as advised in the Green Book.",
+      "source_ids": [
+        "src-nice-ng33"
+      ],
+      "population": "Healthcare workers and other NHS employees",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (tagged 2006, amended 2016). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tub-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes beyond the BCG recommendations; global variation; prognosis; research gaps.",
+      "source_ids": [
+        "src-who-tb",
+        "src-nhs-tb",
+        "src-nice-ng33"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-who-tb, src-nhs-tb, src-nice-ng33. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -129,6 +175,16 @@
       "published": "2026-09-10",
       "locator": "Page sections read: 'Symptoms', 'When and where to get medical help', 'Tests to check for tuberculosis', 'Treatment for tuberculosis', 'Causes', 'People who are more likely to get TB', 'Vaccination'. Page states 'Page last reviewed: 10 September 2026'.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-09-10. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng33",
+      "title": "Tuberculosis (NICE guideline NG33)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng33/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2016-01-13",
+      "locator": "NICE guideline NG33: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

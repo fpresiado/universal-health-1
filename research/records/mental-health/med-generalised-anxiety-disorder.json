@@ -91,6 +91,52 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "UK support contacts as listed on the NHS page. Numbers are recorded as the page states them and were not separately verified with the service. No US or other-country contacts are recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gad-g1-ssri-if-drug-chosen",
+      "text": "NICE says that if a person with GAD chooses drug treatment, a selective serotonin reuptake inhibitor (SSRI) should be offered.",
+      "source_ids": [
+        "src-nice-cg113"
+      ],
+      "population": "Adults with GAD who choose drug treatment",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (guideline published 2011). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gad-g2-cbt-or-relaxation",
+      "text": "NICE says that if a person with GAD chooses a high-intensity psychological intervention, either cognitive behavioural therapy or applied relaxation should be offered.",
+      "source_ids": [
+        "src-nice-cg113"
+      ],
+      "population": "Adults with GAD who choose high-intensity psychological intervention",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (tagged 2011). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gad-g3-learning-disability-adjust",
+      "text": "NICE says that for people with GAD who have a mild learning disability or mild acquired cognitive impairment, the same interventions should be offered as for other people with GAD, adjusting the method of delivery or the duration.",
+      "source_ids": [
+        "src-nice-cg113"
+      ],
+      "population": "Adults with GAD and mild learning disability or mild acquired cognitive impairment",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gen-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes; global variation; prognosis; research gaps.",
+      "source_ids": [
+        "src-nhs-gad",
+        "src-who-mental-disorders",
+        "src-nice-cg113"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-nhs-gad, src-who-mental-disorders, src-nice-cg113. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -113,6 +159,16 @@
       "published": "2026-09-11",
       "locator": "Fact sheet 'Key facts' and 'Anxiety disorders' section. Page dated 11 September 2026.",
       "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Mental disorders, fact sheet, accessed 2026-12-04. WHO copyright notice applies; not for commercial use or substantial reproduction without permission.\""
+    },
+    {
+      "id": "src-nice-cg113",
+      "title": "Generalised anxiety disorder and panic disorder in adults: management (NICE guideline CG113)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2011-01-26",
+      "locator": "NICE guideline CG113: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

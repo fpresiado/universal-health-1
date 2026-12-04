@@ -68,6 +68,29 @@
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
       "limitations": "Vaccine statement from a WHO fact sheet. The page describes the vaccine as safe and cost-effective but gives no evidence grade and cites no review, so no evidence grade is assigned here. A grade needs a retrieved systematic review or guideline. Efficacy figures and schedules are not recorded. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ms-g1-vaccine-effectiveness-africa",
+      "text": "A 2024 systematic review and meta-analysis of 18 cross-sectional studies (26,470 children from 13 African countries) reports pooled measles vaccine effectiveness in children aged nine months and over, with significant heterogeneity, and states that effectiveness varied by study period and African region. The pooled figure is not recorded here.",
+      "source_ids": [
+        "src-pubmed-39574018"
+      ],
+      "population": "Children aged nine months and over in African countries",
+      "jurisdiction": "International (published review; African studies)",
+      "evidence": "insufficient",
+      "limitations": "Statement from the abstract read; the review's pooled figure is in the abstract and is not recorded (no bare percentages). Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mea-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; contraindications; medication information; prognosis; research gaps.",
+      "source_ids": [
+        "src-who-measles",
+        "src-pubmed-39574018"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-who-measles, src-pubmed-39574018. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -80,6 +103,15 @@
       "published": "2026-11-27",
       "locator": "Fact sheet sections read: 'Key facts', 'Overview', 'Signs and symptoms', 'Who is at risk?'. The vaccination and treatment sections were not read in full. Page dated 27 November 2026.",
       "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Measles, fact sheet, accessed 2026-12-04. WHO copyright notice applies; not for commercial use or substantial reproduction without permission.\""
+    },
+    {
+      "id": "src-pubmed-39574018",
+      "title": "Measles vaccine effectiveness in African children: a systematic review and meta-analysis.",
+      "issuer": "BMC infectious diseases (PubMed PMID 39574018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39574018/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 39574018). The PubMed page was not fetched. Full text not read. Year 2024.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }
