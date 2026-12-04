@@ -33,7 +33,9 @@ Terms in parentheses in record titles (as the record writes them).
 - HPV — `med:human-papillomavirus`
 - hypothyroidism — `med:hypothyroidism`
 - IBS — `med:irritable-bowel-syndrome`
+- MedlinePlus — `med:advance-directives`
 - MedlinePlus — `med:drug-use-and-addiction`
+- MedlinePlus — `med:hospice-care`
 - MedlinePlus, NHS — `med:breastfeeding`
 - MedlinePlus, NHS — `med:medication-safety-overview`
 - MedlinePlus; NHS pages not found — `med:choking`
@@ -48,23 +50,29 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:chronic-lymphocytic-leukaemia`
 - NHS — `med:complementary-and-alternative-medicine`
 - NHS — `med:cystic-fibrosis`
+- NHS — `med:detached-retina`
 - NHS — `med:down-syndrome`
 - NHS — `med:enlarged-prostate`
 - NHS — `med:epididymitis`
+- NHS — `med:fainting`
 - NHS — `med:fever-adults`
 - NHS — `med:frozen-shoulder`
+- NHS — `med:glomerulonephritis`
 - NHS — `med:haemophilia`
 - NHS — `med:herbal-medicines-safety`
 - NHS — `med:infertility`
 - NHS — `med:iron-deficiency-anaemia-adults`
 - NHS — `med:mouth-ulcers`
+- NHS — `med:nephrotic-syndrome`
 - NHS — `med:nhs-health-check`
 - NHS — `med:prostatitis`
+- NHS — `med:tension-headaches`
 - NHS — `med:thalassaemia`
 - NHS — `med:vascular-dementia`
 - NHS — `med:whooping-cough`
 - NHS, CDC, MedlinePlus — `med:contraception-overview`
 - NHS, CDC, MedlinePlus — `med:ovarian-cancer`
+- NHS, MedlinePlus — `med:age-related-macular-degeneration`
 - NHS, MedlinePlus — `med:carbon-monoxide-poisoning`
 - NHS, MedlinePlus — `med:coeliac-disease`
 - NHS, MedlinePlus — `med:erectile-dysfunction`

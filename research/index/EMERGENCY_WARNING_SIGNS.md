@@ -25,7 +25,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## 911 (1 claims)
+## 911 (2 claims)
+- `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
 
 ## 999 (22 claims)
@@ -68,20 +69,23 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (8 claims)
+## emergency (10 claims)
 - `med:stroke-and-tia` / `sat-c5-rosier`
 - `med:head-injury` / `hi-c2-abc`
 - `med:head-injury` / `hi-c3-ct-assess`
+- `med:elder-abuse` / `ea-c10-response`
 - `med:anaphylaxis` / `ana-c2-adrenaline`
 - `med:depression` / `dep-c9-crisis`
 - `med:glaucoma` / `gl-c3-urgent-advice`
+- `med:abdominal-aortic-aneurysm` / `aaa-c4-rupture`
 - `med:asthma` / `ast-c6-attack-emergency`
 - `med:copd` / `copd-c8-emergency`
 
-## urgent (20 claims)
+## urgent (21 claims)
 - `med:heart-failure` / `hf-c7-emergency`
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
+- `med:elder-abuse` / `ea-c11-urgent`
 - `med:influenza-seasonal` / `flu-c6-risk-groups`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:tuberculosis` / `tb-c9-emergency`

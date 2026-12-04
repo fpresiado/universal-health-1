@@ -81,10 +81,12 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:gastro-oesophageal-reflux-disease`
 - `med:irritable-bowel-syndrome`
 
-## geriatric (4)
+## geriatric (6)
 - `med:ageing-and-health`
 - `med:dementia`
+- `med:dementia-with-lewy-bodies`
 - `med:falls`
+- `med:frontotemporal-dementia`
 - `med:vascular-dementia`
 
 ## haematology (6)
@@ -95,8 +97,11 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sickle-cell-disease`
 - `med:vitamin-b12-folate-deficiency-anaemia`
 
-## harmful-practices (1)
+## harmful-practices (4)
+- `med:child-abuse`
+- `med:elder-abuse`
 - `med:female-genital-mutilation`
+- `med:intimate-partner-violence`
 
 ## immunisation (6)
 - `med:childhood-immunisation-schedules`
@@ -170,7 +175,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:multiple-sclerosis`
 - `med:parkinsons-disease`
 
-## nutrition (4)
+## nutrition (5)
+- `med:dehydration`
 - `med:infant-young-child-feeding`
 - `med:malnutrition`
 - `med:nutrition-support-adults`
@@ -195,25 +201,33 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sinusitis-acute`
 - `med:sore-throat-acute`
 
-## palliative-care (3)
+## palliative-care (5)
+- `med:advance-directives`
 - `med:end-of-life-care-adults`
+- `med:hospice-care`
 - `med:palliative-care-overview`
 - `med:strong-opioids-palliative`
 
-## preventive-screening (3)
+## preventive-screening (5)
+- `med:abdominal-aortic-aneurysm`
 - `med:bowel-cancer-screening`
 - `med:cervical-screening`
 - `med:nhs-health-check`
+- `med:prostate-cancer-screening`
 
-## rehabilitation (3)
+## rehabilitation (5)
+- `med:broken-hip`
 - `med:cardiac-rehabilitation-heart-failure`
 - `med:chronic-pain`
+- `med:spinal-cord-injury`
 - `med:stroke-rehabilitation`
 
-## renal-urological (4)
+## renal-urological (6)
 - `med:acute-kidney-injury`
 - `med:chronic-kidney-disease`
+- `med:glomerulonephritis`
 - `med:kidney-stones`
+- `med:nephrotic-syndrome`
 - `med:urinary-tract-infection`
 
 ## reproductive-maternal-neonatal (9)
@@ -234,10 +248,12 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:pneumonia`
 - `med:pulmonary-embolism`
 
-## symptoms (3)
+## symptoms (5)
 - `med:abdominal-pain-adults`
 - `med:cough`
+- `med:fainting`
 - `med:fever-adults`
+- `med:tension-headaches`
 
 ## traditional (10)
 - `med:acupuncture-chronic-pain`
@@ -251,9 +267,11 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:traditional-medicine-who-overview`
 - `med:who-global-traditional-medicine-centre`
 
-## vision (3)
+## vision (5)
+- `med:age-related-macular-degeneration`
 - `med:amblyopia-optical-treatment`
 - `med:childhood-myopia-control`
+- `med:detached-retina`
 - `med:myopia-outdoor-time`
 
 ## womens-health (5)

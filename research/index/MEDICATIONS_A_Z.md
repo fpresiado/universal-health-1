@@ -69,11 +69,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## iron (7 claims)
+## iron (9 claims)
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:iron-deficiency-anaemia-adults` / `ida-c1-cause`
 - `med:iron-deficiency-anaemia-adults` / `ida-c2-symptoms`
 - `med:iron-deficiency-anaemia-adults` / `ida-c3-treatment`
+- `med:iron-deficiency-anaemia-adults` / `ida-pm-bsg-gi`
+- `med:iron-deficiency-anaemia-adults` / `ida-pm-bsg-scope`
 - `med:iron-deficiency-anaemia-children` / `ida-c1-pooled`
 - `med:iron-deficiency-anaemia-children` / `ida-c4-coverage`
 - `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
@@ -95,6 +97,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 
 ## morphine (1 claims)
 - `med:strong-opioids-palliative` / `opi-c3-morphine`
+
+## nifedipine (1 claims)
+- `med:pre-eclampsia` / `pe-p3-pregnancy-contraindication`
 
 ## oral rehydration (5 claims)
 - `med:diarrhoea` / `dia-c5-treatment-overview`

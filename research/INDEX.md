@@ -1,6 +1,6 @@
 # Research index (Phase 7 index, agent A, branch ccr-8ffb3a5e-1spkyk)
 
-Written at Phase 1 close. Counts are real counts. Nothing here is a clinical approval. Nothing here is a coverage percentage (measured completeness is UNAVAILABLE; see research/COVERAGE_CHECKLIST.md section C).
+Written at Phase 1 close. Counts are real counts. Nothing here is a clinical approval. Coverage is not stated here. Measured coverage (n of denominator per index) is in research/COVERAGE_MEASURED.md; the gap queue is research/batches/B_GAP_QUEUE.md.
 
 ## Start here
 

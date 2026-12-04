@@ -67,7 +67,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia` / `pn-c2-symptoms`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## confusion (11 claims)
+## confusion (12 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
@@ -76,6 +76,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:migraine` / `mig-c3-symptoms-phases`
+- `med:dehydration` / `deh-c4-urgent`
 - `med:urinary-tract-infection` / `uti-c2-symptoms`
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c2-symptoms`
@@ -106,7 +107,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cough` / `cou-c2-gp`
 - `med:cough` / `cou-c3-scope`
 
-## diarrhoea (19 claims)
+## diarrhoea (20 claims)
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:diabetes-type-2` / `t2d-c9-emergency`
 - `med:coeliac-disease` / `coel-c2-nhs-symptoms`
@@ -122,6 +123,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:irritable-bowel-syndrome` / `ibs-c1-definition-symptoms`
 - `med:cholera` / `cho-c3-uk`
 - `med:measles` / `ms-c4-complications`
+- `med:dehydration` / `deh-c3-causes`
 - `med:bowel-cancer` / `bo-c2-symptoms`
 - `med:bowel-cancer` / `bo-c3-urgent-advice`
 - `med:otitis-media-acute` / `om-c4-adverse`
@@ -143,10 +145,15 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c3-symptoms-phases`
 - `med:hearing-loss` / `hl-c3-causes`
 
-## fainting (3 claims)
+## fainting (8 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
+- `med:dehydration` / `deh-c4-urgent`
+- `med:fainting` / `faint-c1-definition`
+- `med:fainting` / `faint-c2-gp`
+- `med:fainting` / `faint-c3-sudden`
+- `med:fainting` / `faint-c4-standing`
 
 ## fatigue (7 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
@@ -157,7 +164,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pancreatic-cancer` / `pan-c3-symptoms`
 - `med:pre-eclampsia` / `pe-c2-symptoms`
 
-## fever (15 claims)
+## fever (17 claims)
 - `med:fever-under-5s` / `f5-c3-duration`
 - `med:fever-under-5s` / `f5-c4-dehydration`
 - `med:cardiovascular-diseases-overview` / `cvd-c6-rheumatic`
@@ -167,14 +174,16 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:influenza-seasonal` / `flu-c3-symptoms`
 - `med:measles` / `ms-c3-symptoms-timing`
 - `med:tuberculosis` / `tb-c4-symptoms`
+- `med:dehydration` / `deh-c3-causes`
 - `med:hearing-loss` / `hl-c3-causes`
 - `med:kidney-stones` / `ks-c2-symptoms`
 - `med:urinary-tract-infection` / `uti-c2-symptoms`
 - `med:copd` / `copd-c8-emergency`
 - `med:fever-adults` / `fev-c1-definition`
 - `med:fever-adults` / `fev-c2-symptoms`
+- `med:fever-adults` / `fev-pm-fever-therapy`
 
-## headache (22 claims)
+## headache (23 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:influenza-seasonal` / `flu-c3-symptoms`
@@ -196,6 +205,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-g4-no-opioids-tension`
 - `med:glaucoma` / `gl-c2-symptoms`
 - `med:pre-eclampsia` / `pe-c2-symptoms`
+- `med:tension-headaches` / `th-nice-diagnosis`
 - `med:acupuncture-chronic-pain` / `ac-c1-chronic-pain-ipd-2012`
 
 ## hives (5 claims)
@@ -247,7 +257,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:migraine` / `mig-c3-symptoms-phases`
 
-## pain (83 claims)
+## pain (88 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -256,6 +266,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chest-pain` / `cp-c3-999`
 - `med:chest-pain` / `cp-c4-scope`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
+- `med:mouth-ulcers` / `mou-pm-first-aid`
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:coeliac-disease` / `coel-c2-nhs-symptoms`
@@ -268,7 +279,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:tuberculosis` / `tb-c9-emergency`
+- `med:prostatitis` / `pro-pm-aua-part2`
 - `med:frozen-shoulder` / `fro-c3-self-help`
+- `med:frozen-shoulder` / `fs-pm-nma`
 - `med:gout` / `gout-c1-nhs-definition`
 - `med:gout` / `gout-c2-nhs-prevent`
 - `med:gout` / `gout-c4-mp-arthritis`
@@ -284,6 +297,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-g2-no-routine-imaging-non-specialist`
 - `med:low-back-pain` / `lbp-g3-no-belts-corsets`
 - `med:low-back-pain` / `lbp-g4-group-exercise`
+- `med:low-back-pain` / `lbp-p3-geriatric`
+- `med:low-back-pain` / `lbp-p3-contraindication`
 - `med:osteoarthritis` / `oa-c3-symptoms`
 - `med:osteoarthritis` / `oa-c4-diagnosis`
 - `med:rheumatoid-arthritis` / `ra-c1-definition`
@@ -365,14 +380,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c1-definition`
 - `med:pneumonia` / `pn-c2-symptoms`
 
-## sore throat (5 claims)
+## sore throat (4 claims)
 - `med:cardiovascular-diseases-overview` / `cvd-c6-rheumatic`
 - `med:covid-19` / `cov-c2-symptoms`
 - `med:influenza-seasonal` / `flu-c3-symptoms`
 - `med:sore-throat-acute` / `st-c3-strep-tests`
-- `med:sore-throat-acute` / `st-c4-coverage`
 
-## swelling (19 claims)
+## swelling (20 claims)
 - `med:heart-failure` / `hf-c4-symptoms`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:hives` / `hives-c4-mp-airway`
@@ -390,6 +404,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-cancer` / `bc-c2-symptoms`
 - `med:breast-cancer` / `bc-c7-when-to-seek-help`
 - `med:acute-kidney-injury` / `aki-c2-causes`
+- `med:nephrotic-syndrome` / `ns-c2-swelling`
 - `med:pre-eclampsia` / `pe-c2-symptoms`
 - `med:copd` / `copd-c8-emergency`
 
@@ -411,7 +426,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## tremor (1 claims)
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 
-## vomiting (15 claims)
+## vomiting (16 claims)
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:diabetes-type-2` / `t2d-c9-emergency`
@@ -421,6 +436,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:migraine` / `mig-c1-definition`
 - `med:migraine` / `mig-c7-treatment-symptoms`
+- `med:dehydration` / `deh-c3-causes`
 - `med:otitis-media-acute` / `om-c4-adverse`
 - `med:acute-kidney-injury` / `aki-c4-acei-arb-illness`
 - `med:kidney-stones` / `ks-c2-symptoms`

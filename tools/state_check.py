@@ -95,6 +95,15 @@ def check(state, truth):
     return bad
 
 
+def _existing_coverage():
+    """Coverage block is written by tools/coverage_measure.py; keep it when this file regenerates state.json."""
+    try:
+        with open(STATE, encoding="utf-8") as fh:
+            return json.load(fh).get("coverage_measured")
+    except (OSError, ValueError):
+        return None
+
+
 def narrative(truth):
     return {
         "project": "universal-health-1 (Universal Medical Knowledge Repository)",
@@ -113,6 +122,7 @@ def narrative(truth):
         "branch_heads_recorded": {k: v for k, v in truth["branch_heads_remote"].items()},
         "clinical_reviewers_assigned": 0,
         "licence_status": "all source licence fields UNVERIFIED in committed records; LICENCE_REGISTER.md gives issuer terms (A-B.4 pending)",
+        "coverage_measured": _existing_coverage(),
         "icd11": "PARTIAL, EXTERNALLY BLOCKED: four chapter names from WHO pages; full list not retrieved (D-029, D-021)",
         "check_command": "python3 tools/state_check.py",
         "next_action": "agent B: apply A-B.3 (grading lines), A-B.4 (licence terms), A-B.5 (source plan); agent A: rerun tools/state_check.py and the count check after each B commit",

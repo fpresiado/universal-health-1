@@ -2,7 +2,7 @@
 
 ## Status of this checklist
 
-- Measured completeness: UNAVAILABLE. No recognised classification could be fetched, so no denominator exists. Counting directories or files is not coverage (governance/COVERAGE.md: "Never calculate completeness from directory counts").
+- Measured coverage: measured by tools/coverage_measure.py (research/COVERAGE_MEASURED.md; index pages fetched 2026-12-04; committed records at HEAD 2fa616f, 211 record files): NHS conditions A-Z 99 of 640 items cited by a record (111 of 640 with accepted aliases); WHO fact sheets 67 of 243 (71 of 243); MedlinePlus health topics 58 of 1005 (82 of 1005). ICD-11 not measured: four chapter names sourced, full chapter list not retrieved. Counting directories or files is not coverage (governance/COVERAGE.md: "Never calculate completeness from directory counts").
 - Classification fetch attempted: WHO ICD-11, https://icd.who.int/browse/2024-01/mms/en. Result: `getaddrinfo ENOTFOUND icd.who.int`. The session's network does not resolve this host. Nothing was filled from memory as a fetched source. Fix: allow icd.who.int in the session network settings, then re-fetch and record the URL, date accessed and release version.
 - Categories below come from two places only: (a) the owner brief, Phase 2 list (SOURCE = brief); (b) ICD-11 chapter names written from the assistant's own knowledge (PROPOSED-UNSOURCED, to be replaced by the fetched list).
 - "Branch coverage" = content present on remote branches as of the heads in PHASE1_INVENTORY.md. "PARTIAL" means some files exist; "ABSENT" means no file found.
@@ -78,11 +78,11 @@ Replace with the fetched list from icd.who.int when reachable. Mapping is coarse
 1. Owner allows icd.who.int (and the chosen WHO or national classification); re-fetch; replace section B; record URL, date accessed, release version. Record the exact error if it fails again.
 2. Owner decides the schema (OWNER_QUESTIONS.md item 2) before any record is written.
 3. Owner decides whether pediatric-health and womens-health are merged or kept (item 3).
-4. Measured completeness stays UNAVAILABLE until a denominator (fetched classification) and a per-item record ID exist.
+4. Measured coverage now exists for three indexes (section C, item 1 and research/COVERAGE_MEASURED.md), each with its own denominator. ICD-11 stays unmeasured until the full chapter list is fetched (D-021, D-029).
 
 ## D. Counts at this checkpoint (agent A, Phase 1 close; integrates agent B output)
 
-Counts are real counts from the files on this branch. None of them is a coverage percentage: measured completeness stays UNAVAILABLE (section C, item 1).
+Counts are real counts from the files on this branch. They are not coverage. Measured coverage is stated only as n of denominator in the status section and in research/COVERAGE_MEASURED.md.
 
 | Item | Count | Where |
 |---|---|---|
@@ -111,12 +111,12 @@ Effect on the checklist categories in section A:
 - Agent B records (committed, batches 1 to 4): 13 records (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3); 98 claims. research/records/mental-health (1 record, med-depression) is uncommitted at this run and is not counted.
 - Agent B sources: 24 unique URLs (research/sources/CITATION_VALIDATION.md section 5): 24 HTTP 200; page dates confirmed for 13 of 24.
 - Agent B contradictions: 3 recorded in UR-24 to UR-26 (one is a confirmed factual difference between two pages: atrial fibrillation age).
-- Measured completeness: still UNAVAILABLE. No classification denominator exists (ICD-11 not fetched). The counts above are counts, not coverage.
+- Measured coverage: measured by tools/coverage_measure.py (research/COVERAGE_MEASURED.md; index pages fetched 2026-12-04; committed records at HEAD 2fa616f, 211 record files): NHS conditions A-Z 99 of 640 items cited by a record (111 of 640 with accepted aliases); WHO fact sheets 67 of 243 (71 of 243); MedlinePlus health topics 58 of 1005 (82 of 1005). ICD-11 not measured: four chapter names sourced, full chapter list not retrieved. The counts above are counts, not coverage.
 
 ## F. Second pass, 2026-12-04 (agent A; supersedes the ICD-11 status in sections B and E)
 
 - ICD-11 chapter and block listing: NOT RETRIEVED. Section B stays PROPOSED-UNSOURCED. Nothing in section B was replaced, because no chapter or block list was actually fetched. Exact results are in research/sources/CITATION_VALIDATION.md section 6.4 (browser shells HTTP 200; id.who.int HTTP 401 without bearer token; icdcdn HTTP 000; API docs and token paths HTTP 404). No credential requested, no account created. Owner item D-021.
-- Measurable coverage: still UNAVAILABLE (no denominator). The counts below are counts of files and records, not coverage.
+- Measured coverage: see the status section (n of denominator per index). The counts below are counts of files and records, not coverage.
 - Agent B output (committed through batch 15): 50 records; 323 claims; 104 unique source URLs (all validated, section 7 of CITATION_VALIDATION.md: 90 with the recorded date visible on the page; 14 PubMed pages read through E-utilities). Evidence values across claims: insufficient 310, conflicting 8, traditional_only 3, known_harm 2.
 - Records by system: research/INDEX.md "Records by system".
 - Agent B mental-health batch: uncommitted at this checkpoint; not counted.
@@ -131,4 +131,4 @@ Effect on the checklist categories in section A:
 ## H. Phase 7 indexes, 2026-12-04 (agent A)
 
 - Generated indexes: research/index/ (11 files). Generator tools/build_indexes.py; check tools/check_indexes.py. Check result at e01d7c4 records: OK (193 records; conditions 193; folders 193 entries; cross-references 28).
-- Counts in this section are counts of record files, not coverage. Measured completeness stays UNAVAILABLE (section C, item 1: no classification denominator).
+- Counts in this section are counts of record files, not coverage. Measured coverage is in the status section and research/COVERAGE_MEASURED.md (n of denominator per index).

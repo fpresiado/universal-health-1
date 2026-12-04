@@ -7,13 +7,20 @@ Two records are listed as related when they cite at least one source in common.
 - `med:diabetes-overview` ↔ `med:diabetes-type-1` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
 - `med:diabetes-overview` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-nice-ng28, src-who-diabetes
 - `med:diabetes-type-1` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
+- `med:hyperthyroidism` ↔ `med:hypothyroidism` — shared source ids: src-nice-ng145
 - `med:alzheimers-disease` ↔ `med:dementia` — shared source ids: src-nice-ng97
+- `med:alzheimers-disease` ↔ `med:vascular-dementia` — shared source ids: src-nice-ng97
+- `med:dementia` ↔ `med:vascular-dementia` — shared source ids: src-nice-ng97
 - `med:deep-vein-thrombosis` ↔ `med:pulmonary-embolism` — shared source ids: src-nice-ng158
 - `med:childhood-immunisation-schedules` ↔ `med:vaccine-preventable-diseases-overview` — shared source ids: src-nhs-vaccinations
 - `med:neglected-tropical-diseases` ↔ `med:rabies` — shared source ids: src-who-rabies
+- `med:enlarged-prostate` ↔ `med:lower-urinary-tract-symptoms-men` — shared source ids: src-nice-cg97
 - `med:generalised-anxiety-disorder` ↔ `med:mental-disorders-overview` — shared source ids: src-who-mental-disorders
 - `med:low-back-pain` ↔ `med:osteoarthritis` — shared source ids: src-who-musculoskeletal
 - `med:headache-disorders` ↔ `med:migraine` — shared source ids: src-nice-cg150, src-who-headache
+- `med:headache-disorders` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
+- `med:migraine` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
+- `med:bowel-cancer` ↔ `med:bowel-cancer-screening` — shared source ids: src-medlineplus-colorectal-cancer, src-nhs-bowel-cancer-screening
 - `med:bowel-cancer` ↔ `med:cancer-overview` — shared source ids: src-nice-ng12
 - `med:bowel-cancer` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
 - `med:cancer-overview` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12

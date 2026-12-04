@@ -91,7 +91,7 @@ def main():
             elif not filecmp.cmp(os.path.join(tmp, name), target, shallow=False):
                 problems.append(f"index file stale (differs from rebuild): {name}")
         for name in sorted(os.listdir(bi.OUT)) if os.path.isdir(bi.OUT) else []:
-            if name not in os.listdir(tmp):
+            if name not in os.listdir(tmp) and name != "coverage_map.json":  # written by tools/coverage_measure.py
                 problems.append(f"unexpected file in research/index: {name}")
 
     print(f"records {len(rec_ids)}; conditions entries {len(cond_ids)}; folder entries {len(folder_ids)}; "

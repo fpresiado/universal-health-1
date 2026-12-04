@@ -7,19 +7,23 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## a1c (1 claims)
 - `med:diabetes-overview` / `dm-c7-testing`
 
-## biopsy (5 claims)
+## biopsy (8 claims)
 - `med:tuberculosis` / `tb-c6-diagnosis`
-- `med:bowel-cancer` / `bo-c5-screening-and-diagnosis`
+- `med:bowel-cancer` / `bo-c5c-us-diagnosis`
+- `med:bowel-cancer` / `bo-c5d-uk-colonoscopy`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:breast-cancer` / `bcr-g2-no-routine-preop-mri`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
+- `med:prostate-cancer-screening` / `pcs-c4-guideline`
+- `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 
-## blood test (9 claims)
+## blood test (10 claims)
 - `med:diabetes-type-2` / `t2d-c5-diagnosis`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:rheumatoid-arthritis` / `ra-g1-rheumatoid-factor-test`
 - `med:prostate-cancer` / `pc-c4-psa-test-and-when-to-seek-help`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
+- `med:prostate-cancer-screening` / `pcs-c1-psa`
 - `med:chronic-kidney-disease` / `ckd-g3-meat-before-egfr`
 - `med:pre-eclampsia` / `pe-c5-tests-and-diagnosis`
 - `med:asthma` / `ast-c7-diagnosis`
@@ -51,9 +55,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:copd` / `copd-c6-diagnosis`
 
-## colonoscopy (2 claims)
+## colonoscopy (3 claims)
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
-- `med:bowel-cancer` / `bo-c5-screening-and-diagnosis`
+- `med:bowel-cancer` / `bo-c5b-us-tests`
+- `med:bowel-cancer` / `bo-c5d-uk-colonoscopy`
 
 ## ct scan (3 claims)
 - `med:tuberculosis` / `tb-c6-diagnosis`
@@ -104,9 +109,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:prostate-cancer` / `pc-c5-diagnosis`
 - `med:heavy-menstrual-bleeding` / `hmb-c3-imaging`
 
-## psa (2 claims)
+## psa (5 claims)
+- `med:enlarged-prostate` / `ep-nice-5ari-threshold`
 - `med:prostate-cancer` / `pc-c4-psa-test-and-when-to-seek-help`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
+- `med:prostate-cancer-screening` / `pcs-c1-psa`
+- `med:prostate-cancer-screening` / `pcs-c2-other-causes`
 
 ## smear test (1 claims)
 - `med:cervical-screening` / `cs-c1-purpose`
@@ -116,11 +124,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c6-diagnosis`
 - `med:copd` / `cp-g3-spirometry-chronic-bronchitis`
 
-## ultrasound (10 claims)
+## ultrasound (13 claims)
+- `med:gallstones` / `gs-nice-investigation`
+- `med:gallstones` / `gs-nice-mrcp-eus`
 - `med:deep-vein-thrombosis` / `dvt-c3-ultrasound`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
+- `med:abdominal-aortic-aneurysm` / `aaa-c2-test`
 - `med:kidney-stones` / `ks-c3-diagnosis`
 - `med:kidney-stones` / `ks-g1-urgent-low-dose-ct`
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`

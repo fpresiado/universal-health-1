@@ -15,7 +15,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:complementary-and-alternative-medicine` / `cam-c4-safety-heading`
 - `med:who-global-traditional-medicine-centre` / `gtmc-c2-practices`
 
-## antibiotic (12 claims)
+## antibiotic (13 claims)
 - `med:suspected-sepsis` / `sep-c7-coverage`
 - `med:otitis-media-acute` / `om-c6-coverage`
 - `med:sinusitis-acute` / `sin-c1-no-antibiotic`
@@ -28,8 +28,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:urinary-tract-infection` / `uti-g1-immediate-antibiotic-pregnant-men`
 - `med:urinary-tract-infection` / `uti-g2-immediate-antibiotic-children`
 - `med:urinary-tract-infection` / `uti-g3-back-up-prescription`
+- `med:bronchiectasis` / `bro-nice-scope`
 
-## antibiotics (21 claims)
+## antibiotics (22 claims)
+- `med:mouth-ulcers` / `mou-pm-first-aid`
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:diarrhoea` / `dia-c3-causes`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c5-medicines-overview`
@@ -63,11 +65,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:obsessive-compulsive-disorder` / `ocd-c4-cbt-erp`
 - `med:migraine` / `mig-c8-prevention-self-care`
 
-## chemotherapy (7 claims)
+## chemotherapy (8 claims)
 - `med:tuberculosis` / `tb-c5-risk-factors`
 - `med:bowel-cancer` / `bo-c6-treatment-overview`
 - `med:breast-cancer` / `bc-c6-treatment-overview`
 - `med:lung-cancer` / `lc-c4-treatment`
+- `med:ovarian-cancer` / `ova-pm-pcs-nact`
 - `med:pancreatic-cancer` / `pan-c4-treatment`
 - `med:prostate-cancer` / `pc-c6-treatment-overview`
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
@@ -170,21 +173,23 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c6-prevention-lifestyle`
 - `med:polycystic-ovary-syndrome` / `pcos-c4-pmos-nhs`
 
-## oxygen (8 claims)
+## oxygen (9 claims)
 - `med:bronchiolitis-children` / `bro-c3-oxygen-saturation`
 - `med:bronchiolitis-children` / `bro-c4-respiratory-failure`
 - `med:bronchiolitis-children` / `bro-c5-oximeter`
 - `med:thalassaemia` / `thal-c1-definition`
+- `med:carbon-monoxide-poisoning` / `com-pm-oxygen-prehospital`
 - `med:suspected-sepsis` / `sep-c4-oxygen`
 - `med:anaphylaxis` / `ana-c4-coverage`
 - `med:copd` / `copd-c7-treatment-overview`
 - `med:pneumonia` / `pn-c5-course-and-treatment-overview`
 
-## physiotherapy (5 claims)
+## physiotherapy (6 claims)
 - `med:down-syndrome` / `ds-c3-health-needs`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:rheumatoid-arthritis` / `ra-c6-treatment-overview`
 - `med:parkinsons-disease` / `pd-c7-treatment-overview`
+- `med:broken-hip` / `bh-c4-physio`
 - `med:stroke-rehabilitation` / `str-c1-needs`
 
 ## radiotherapy (4 claims)
@@ -200,7 +205,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diarrhoea` / `dia-g-not-covered-phase3`
 - `med:cholera` / `cho-c2-treatment`
 
-## surgery (31 claims)
+## surgery (37 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:heart-failure` / `hf-c6-treatment-overview`
 - `med:obesity-adults` / `obA-c3-surgery-threshold`
@@ -218,6 +223,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bowel-cancer` / `bo-c6-treatment-overview`
 - `med:breast-cancer` / `bc-c6-treatment-overview`
 - `med:lung-cancer` / `lc-c4-treatment`
+- `med:ovarian-cancer` / `ova-pm-pcs-nact`
 - `med:pancreatic-cancer` / `pan-c4-treatment`
 - `med:prostate-cancer` / `pc-c6-treatment-overview`
 - `med:cataract` / `ca-c1-definition`
@@ -228,9 +234,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cataract` / `cat-g2-topography-consider`
 - `med:cataract` / `cat-g3-refractive-surgery-history`
 - `med:glaucoma` / `gl-c6-treatment-overview`
+- `med:abdominal-aortic-aneurysm` / `aaa-c5-guideline`
+- `med:broken-hip` / `bh-c2-surgery`
+- `med:broken-hip` / `bh-c4-physio`
+- `med:spinal-cord-injury` / `sci-c3-treatment`
 - `med:kidney-stones` / `ks-c5-treatment-overview`
 - `med:contraception-overview` / `contra-c5-mp-definition`
 - `med:copd` / `copd-c7-treatment-overview`
+- `med:detached-retina` / `dr-c3-referral`
 - `med:endometriosis` / `endo-c6-fertility`
 
 ## transplant (3 claims)
