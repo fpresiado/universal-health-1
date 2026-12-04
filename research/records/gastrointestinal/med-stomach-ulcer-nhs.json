@@ -1,0 +1,117 @@
+{
+  "id": "med:stomach-ulcer-nhs",
+  "title": "[AI-assisted draft] Stomach ulcer (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "su-serious",
+      "text": "NHS says stomach ulcers can be serious, but most people recover with treatment.",
+      "source_ids": [
+        "src-nhs-stomach-ulcer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach ulcer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "su-sym",
+      "text": "NHS says the main symptom of a stomach ulcer is tummy (abdominal) pain, usually in the upper part of the tummy, which may feel like burning and is often worse at night.",
+      "source_ids": [
+        "src-nhs-stomach-ulcer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach ulcer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "su-other",
+      "text": "NHS lists indigestion, heartburn, bloating, and feeling or being sick as other symptoms of a stomach ulcer.",
+      "source_ids": [
+        "src-nhs-stomach-ulcer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach ulcer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "su-tests",
+      "text": "NHS says a GP may arrange tests such as a breath test for H pylori bacteria, a stool test, or a blood test, and may refer the person for a gastroscopy.",
+      "source_ids": [
+        "src-nhs-stomach-ulcer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach ulcer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "su-tx",
+      "text": "NHS says treatment depends on what is causing the ulcer, and may include antibiotics to treat H pylori infection and medicines that reduce stomach acid, such as proton pump inhibitors.",
+      "source_ids": [
+        "src-nhs-stomach-ulcer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach ulcer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "su-duration",
+      "text": "NHS says treatment usually lasts from 1 week to 2 months, depending on what is causing the ulcer.",
+      "source_ids": [
+        "src-nhs-stomach-ulcer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach ulcer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "su-follow",
+      "text": "NHS says tests may be needed after treatment to check it has worked, and if symptoms come back the person should speak to a GP.",
+      "source_ids": [
+        "src-nhs-stomach-ulcer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach ulcer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "su-compl",
+      "text": "NHS says if a stomach ulcer is not treated, it can lead to serious problems that may be life-threatening.",
+      "source_ids": [
+        "src-nhs-stomach-ulcer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach ulcer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "stomach-ulcer-nhs-coverage",
+      "text": "Covers the seriousness of stomach ulcers and their main and other symptoms, the GP tests and gastroscopy, treatment by cause with acid-reducing medicines, its typical duration, follow-up if symptoms return, and the risk of untreated complications (NHS). The page body was read in full; the links and the shared footer are not repeated. The MedlinePlus peptic ulcer record is a separate source.",
+      "source_ids": [
+        "src-nhs-stomach-ulcer-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-stomach-ulcer-nhs-n",
+      "title": "Stomach ulcer (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/stomach-ulcer/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. The 'Better Health' promotion and the 999 instruction are not recorded. Page read 2026-12-04 (cache 2141).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
