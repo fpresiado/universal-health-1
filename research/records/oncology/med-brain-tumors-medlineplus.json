@@ -1,0 +1,73 @@
+{
+  "id": "med:brain-tumors-medlineplus",
+  "title": "[AI-assisted draft] Brain tumors (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bt-c1-type",
+      "text": "MedlinePlus says brain tumours can be benign, with no cancer cells, or malignant, with cancer cells that grow quickly.",
+      "source_ids": [
+        "src-mp-brain-tumors-medlineplus-m"
+      ],
+      "population": "People with brain tumours",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain Tumors (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/braintumors.html (HTTP 200, cache 926); https://www.nhs.uk/conditions/brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bt-c2-primary",
+      "text": "MedlinePlus says primary brain tumours start in the brain, while metastatic brain tumours start somewhere else in the body and move to the brain.",
+      "source_ids": [
+        "src-mp-brain-tumors-medlineplus-m"
+      ],
+      "population": "People with brain tumours",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain Tumors (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/braintumors.html (HTTP 200, cache 926); https://www.nhs.uk/conditions/brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bt-c3-treatment",
+      "text": "MedlinePlus says treatment options for brain tumours include watchful waiting, surgery, radiation therapy, chemotherapy and targeted therapy.",
+      "source_ids": [
+        "src-mp-brain-tumors-medlineplus-m"
+      ],
+      "population": "People with brain tumours",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain Tumors (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/braintumors.html (HTTP 200, cache 926); https://www.nhs.uk/conditions/brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bt-c4-targeted",
+      "text": "MedlinePlus says targeted therapy uses drugs or other substances that attack cancer cells with less harm to normal cells.",
+      "source_ids": [
+        "src-mp-brain-tumors-medlineplus-m"
+      ],
+      "population": "People with cancer receiving targeted therapy",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain Tumors (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/braintumors.html (HTTP 200, cache 926); https://www.nhs.uk/conditions/brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brain-tumors-medlineplus-coverage",
+      "text": "Not written as claims in this record: named drugs; survival figures; the childhood brain tumour record (oncology/med-childhood-brain-tumours) and the NHS brain tumour page (separate record) are not restated here.",
+      "source_ids": [
+        "src-mp-brain-tumors-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/braintumors.html (HTTP 200, cache 926); https://www.nhs.uk/conditions/brain-tumors/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-tumors (HTTP 404 curl 0); https://www.who.int/health-topics/brain-tumors (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-tumors/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-brain-tumors-medlineplus-m",
+      "title": "Brain Tumors (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/braintumors.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 926).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
