@@ -1,0 +1,92 @@
+{
+  "id": "med:dementia",
+  "title": "[AI-assisted draft] Dementia: definition, types, risk factors, symptoms, diagnosis, treatment and care overview, prevention and self-care",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dm-c1-definition",
+      "text": "MedlinePlus says dementia is a loss of mental functions that is severe enough to affect daily life and activities, including memory, language skills, visual perception, problem solving, the ability to focus and pay attention, and the ability to do everyday tasks. It says it is normal to become a bit more forgetful with age, but dementia is not a normal part of ageing. The WHO fact sheet describes dementia as a condition that affects memory, thinking and the ability to perform daily activities, which can be caused by many different diseases that damage the brain. It says dementia gets worse over time, is more common after age 65, and is not an inevitable part of ageing.",
+      "source_ids": ["src-medlineplus-dementia", "src-who-dementia"],
+      "population": "Older adults (more common after age 65, per WHO)",
+      "jurisdiction": "US (MedlinePlus, NLM) and WHO global",
+      "evidence": "insufficient",
+      "limitations": "Definitions from two sources with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "dm-c2-types",
+      "text": "MedlinePlus says the most common types of dementia are neurodegenerative disorders in which brain cells stop working or die, and lists Alzheimer's disease (the most common form among older people), Lewy body dementia (with movement symptoms), frontotemporal disorders, vascular dementia (involving changes to the brain's blood supply, often after a stroke or atherosclerosis), and mixed dementia. It lists other conditions that can cause dementia or dementia-like symptoms: Creutzfeldt-Jakob disease, Huntington's disease, chronic traumatic encephalopathy and HIV-associated dementia. The WHO fact sheet says Alzheimer disease is the most common form, and says dementia can also develop after a stroke, in the context of certain infections such as HIV, because of harmful alcohol use, after repeated injuries to the brain, or because of nutritional deficiencies. WHO says the boundaries between forms are not always clear and mixed forms often co-exist.",
+      "source_ids": ["src-medlineplus-dementia", "src-who-dementia"],
+      "population": "Older adults and others",
+      "jurisdiction": "US (MedlinePlus, NLM) and WHO global",
+      "evidence": "insufficient",
+      "limitations": "Type lists from two sources with different scope. The WHO share of cases attributed to Alzheimer disease is a percentage and is not recorded. Not clinically reviewed."
+    },
+    {
+      "id": "dm-c3-risk-factors",
+      "text": "MedlinePlus says the biggest risk factor for dementia is ageing, and lists smoking, uncontrolled diabetes, high blood pressure, drinking too much alcohol, and having close family members who have dementia as factors that can raise the risk. The WHO fact sheet lists health conditions (high blood pressure, high blood sugar, being overweight or obese, depression, vision and hearing loss, poor sleep, traumatic brain injury and stroke), lifestyle factors (smoking tobacco, harmful alcohol use, physical inactivity, social isolation and low educational attainment), and environmental factors (air pollution) as increasing the risk. The WHO fact sheet also says that young-onset dementia, with symptoms beginning before age 65, is possible.",
+      "source_ids": ["src-medlineplus-dementia", "src-who-dementia"],
+      "population": "Older adults and younger adults (young-onset, per WHO)",
+      "jurisdiction": "US (MedlinePlus, NLM) and WHO global",
+      "evidence": "insufficient",
+      "limitations": "Risk-factor lists from two sources with no evidence grade and no risk ratios. The WHO share of cases from young-onset dementia is a percentage and is not recorded. Not clinically reviewed."
+    },
+    {
+      "id": "dm-c4-symptoms",
+      "text": "MedlinePlus says forgetfulness is often the first symptom, and that dementia also causes problems with thinking, problem solving and reasoning, such as getting lost in a familiar neighbourhood, using unusual words for familiar objects, forgetting the names of close family members or friends, forgetting old memories, and needing help with tasks the person used to do alone. It says some people with dementia cannot control their emotions and may become apathetic or lose their inhibitions, that some types cause problems with balance and movement, and that the stages range from mild to severe. The WHO fact sheet lists early signs as forgetting recent events, losing or misplacing things, getting lost when walking or driving, confusion even in familiar places, losing track of time, difficulty solving problems or making decisions, trouble following conversations or finding words, difficulty with familiar tasks, and misjudging distances. WHO says mood and behaviour changes sometimes happen before memory problems. As the condition progresses, WHO lists increasing need for personal care, not recognising family members, difficulty moving, loss of bladder and bowel control, trouble eating and drinking, and distressing behaviour changes such as aggression.",
+      "source_ids": ["src-medlineplus-dementia", "src-who-dementia"],
+      "population": "Older adults and others",
+      "jurisdiction": "US (MedlinePlus, NLM) and WHO global",
+      "evidence": "insufficient",
+      "limitations": "Symptom descriptions from two sources with no evidence grade. The sources differ in emphasis and are recorded side by side. Not clinically reviewed."
+    },
+    {
+      "id": "dm-c5-diagnosis",
+      "text": "MedlinePlus says a health care provider may use a medical history (including symptoms), a physical exam, tests of thinking, memory and language abilities, other tests such as blood tests, genetic tests and brain scans, and a mental health evaluation to see whether a mental disorder contributes to the symptoms.",
+      "source_ids": ["src-medlineplus-dementia"],
+      "population": "Older adults and others",
+      "jurisdiction": "US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Diagnostic description from a US patient-information page with no evidence grade. The WHO fact sheet's diagnosis section was not read in full and is not recorded. Not clinically reviewed."
+    },
+    {
+      "id": "dm-c6-treatment-and-care",
+      "text": "MedlinePlus says there is no cure for most types of dementia, including Alzheimer's disease and Lewy body dementia, and that treatments may help maintain mental function longer, manage behavioural symptoms and slow symptoms. It says medicines may temporarily improve memory and thinking or slow their decline, but only work in some people, that other medicines can treat anxiety, depression, sleep problems and muscle stiffness, and that some of these can cause strong side effects, so a health care provider should advise which medicines are safe. It lists occupational therapy, speech therapy, mental health counselling, and music or art therapy. The WHO fact sheet says there is no cure but much can be done to support people with dementia and their carers, and that non-drug interventions (rehabilitation, psychoeducation, physical activity, social engagement, cognitive stimulation and carer support) can improve quality of life. It names cholinesterase inhibitors such as donepezil for Alzheimer disease, NMDA receptor antagonists such as memantine for severe Alzheimer disease and vascular dementia, and medicines to control blood pressure and cholesterol to prevent further vascular damage. It says SSRIs can help severe depression in people with dementia if lifestyle and social changes do not work, but should not be the first option, and that medicines such as haloperidol and risperidone may be considered with caution under close supervision only when clearly needed for a risk of harm.",
+      "source_ids": ["src-medlineplus-dementia", "src-who-dementia"],
+      "population": "People with dementia and their carers",
+      "jurisdiction": "US (MedlinePlus, NLM) and WHO global",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview from two sources. Drug names are recorded as the WHO page names them. No doses, durations or outcome figures are recorded. The antipsychotic wording is flagged for clinical review. Not clinically reviewed."
+    },
+    {
+      "id": "dm-c7-prevention-and-self-care",
+      "text": "MedlinePlus says researchers have not found a proven way to prevent dementia, and that a healthy lifestyle might influence some risk factors. The WHO fact sheet says people can reduce the risk of cognitive decline and dementia by adopting healthy behaviours, managing health conditions that increase the risk, and reducing environmental risk factors, including being physically active and not smoking. For people who have dementia, the WHO fact sheet lists staying physically active, eating healthily, stopping smoking and alcohol use, keeping regular check-ups, keeping up hobbies, spending time with family and friends, planning ahead, and joining local support groups. It says carers should reach out to family, friends and professionals and take regular breaks, and it describes WHO's iSupport self-help programme for carers.",
+      "source_ids": ["src-medlineplus-dementia", "src-who-dementia"],
+      "population": "All ages (prevention); people with dementia and carers (self-care)",
+      "jurisdiction": "US (MedlinePlus, NLM) and WHO global",
+      "evidence": "insufficient",
+      "limitations": "Prevention and self-care advice from two sources with no evidence grade. The WHO prevention statement is general and does not state effect sizes. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-medlineplus-dementia",
+      "title": "Dementia",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/dementia.html",
+      "accessed": "2026-12-04",
+      "published": "2025-03-19",
+      "locator": "Summary section read (what dementia is, types, who is at risk, symptoms, diagnosis, treatments, prevention). Page states 'Last updated March 19, 2025'. The linked resources were not read.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-who-dementia",
+      "title": "Dementia",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dementia",
+      "accessed": "2026-12-04",
+      "published": "2026-10-26",
+      "locator": "Fact sheet read: key facts, overview, signs and symptoms, common forms, treatment and care, self-care, risk factors and prevention (in part). The page is dated 26 October 2026. Percentage and cost figures were read and not recorded.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
