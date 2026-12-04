@@ -1,0 +1,105 @@
+{
+  "id": "med:antidepressants",
+  "title": "[AI-assisted draft] Antidepressants",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ad-c1-def",
+      "text": "MedlinePlus says antidepressants are prescription medicines to treat depression, which is a serious illness that affects mood and general mental health and is more than feeling a little sad for a few days.",
+      "source_ids": [
+        "src-mp-antidepressants-m"
+      ],
+      "population": "People with depression",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antidepressants (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c2-help",
+      "text": "MedlinePlus says antidepressants can help many people who have depression.",
+      "source_ids": [
+        "src-mp-antidepressants-m"
+      ],
+      "population": "People with depression",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antidepressants (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c3-use",
+      "text": "NHS says antidepressants are mainly used to treat the symptoms of depression, and that it is thought they work by affecting chemicals in the brain called neurotransmitters, such as serotonin and noradrenaline.",
+      "source_ids": [
+        "src-nhs-antidepressants-n"
+      ],
+      "population": "People with depression",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antidepressants (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c4-types",
+      "text": "NHS says all types of antidepressant generally work about as well as each other, but that they differ in who can take them and in their side effects, and that SSRIs are usually the first type prescribed because their side effects are generally easier to manage.",
+      "source_ids": [
+        "src-nhs-antidepressants-n"
+      ],
+      "population": "People with depression",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Antidepressants (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c5-duration",
+      "text": "NHS says that if antidepressants are prescribed, they are usually taken for at least 6 months after the person feels better.",
+      "source_ids": [
+        "src-nhs-antidepressants-n"
+      ],
+      "population": "People with depression",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antidepressants (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c6-side",
+      "text": "NHS says antidepressants can cause side effects and affect other medicines taken, that many side effects may ease after a couple of weeks, and that it can take several weeks for symptoms to start to improve.",
+      "source_ids": [
+        "src-nhs-antidepressants-n"
+      ],
+      "population": "People with depression",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Antidepressants (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "antidepressants-coverage",
+      "text": "Not written as claims in this record: named antidepressants and doses; withdrawal effects; psychological therapies; research gaps.",
+      "source_ids": [
+        "src-mp-antidepressants-m",
+        "src-nhs-antidepressants-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/antidepressants.html (HTTP 200, cache 858); https://www.nhs.uk/conditions/antidepressants/ (HTTP 200, cache 859); https://www.who.int/news-room/fact-sheets/detail/antidepressants (HTTP 404 curl 0); https://www.who.int/health-topics/antidepressants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antidepressants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-antidepressants-m",
+      "title": "Antidepressants (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/antidepressants.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 858).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-antidepressants-n",
+      "title": "Antidepressants (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/antidepressants/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 859).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
