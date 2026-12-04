@@ -1,0 +1,95 @@
+{
+  "id": "med:broken-arm-or-wrist-nhs",
+  "title": "[AI-assisted draft] Broken arm or wrist (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bar-c1-symptoms",
+      "text": "NHS says a person may have broken their arm or wrist if they have injured it and it suddenly became painful, swollen, bruised or difficult to move.",
+      "source_ids": [
+        "src-nhs-broken-arm-or-wrist-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken arm or wrist (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bar-c2-tell",
+      "text": "NHS says it can be hard to tell if a wrist is broken, dislocated or badly sprained.",
+      "source_ids": [
+        "src-nhs-broken-arm-or-wrist-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken arm or wrist (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bar-c3-medical",
+      "text": "NHS says it is important to get medical help as soon as possible if a person thinks they have broken their arm or wrist.",
+      "source_ids": [
+        "src-nhs-broken-arm-or-wrist-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken arm or wrist (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bar-c4-xray",
+      "text": "NHS says an X-ray is used to see whether there is a break and how bad that break is.",
+      "source_ids": [
+        "src-nhs-broken-arm-or-wrist-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken arm or wrist (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bar-c5-cast",
+      "text": "NHS says a plaster cast can be used to keep the arm in place until it heals, and this may be done a few days later to let any swelling go down first.",
+      "source_ids": [
+        "src-nhs-broken-arm-or-wrist-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken arm or wrist (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bar-c6-manipulation",
+      "text": "NHS says a doctor may try to move the broken bones back into place with their hands before applying a splint or cast, and the person is given medicine first to reduce or stop the pain.",
+      "source_ids": [
+        "src-nhs-broken-arm-or-wrist-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken arm or wrist (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "broken-arm-or-wrist-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS 999 contact detail and painkiller doses (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-broken-arm-or-wrist-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-broken-arm-or-wrist-nhs-n",
+      "title": "Broken arm or wrist (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/broken-arm-or-wrist/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1466).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

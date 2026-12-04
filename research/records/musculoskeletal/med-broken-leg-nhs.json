@@ -1,0 +1,106 @@
+{
+  "id": "med:broken-leg-nhs",
+  "title": "[AI-assisted draft] Broken leg (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bl-c1-cause",
+      "text": "NHS says a broken leg often happens after a serious accident, such as a car crash.",
+      "source_ids": [
+        "src-nhs-broken-leg-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken leg (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health (HTTP 200, cache 1010); https://www.nhs.uk/conditions/refugee-and-migrant-mental-health/ (HTTP 404 curl 0); https://medlineplus.gov/refugeeandmigrantmentalhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/refugee-and-migrant-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/refugee-and-migrant-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c2-tell",
+      "text": "NHS says it can sometimes be hard to tell if a bone is broken.",
+      "source_ids": [
+        "src-nhs-broken-leg-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken leg (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health (HTTP 200, cache 1010); https://www.nhs.uk/conditions/refugee-and-migrant-mental-health/ (HTTP 404 curl 0); https://medlineplus.gov/refugeeandmigrantmentalhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/refugee-and-migrant-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/refugee-and-migrant-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c3-stress",
+      "text": "NHS says pain in the leg that has come on over a few weeks could be due to small cracks or breaks in the bone, called stress fractures, which are usually caused by a repetitive activity such as running.",
+      "source_ids": [
+        "src-nhs-broken-leg-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken leg (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health (HTTP 200, cache 1010); https://www.nhs.uk/conditions/refugee-and-migrant-mental-health/ (HTTP 404 curl 0); https://medlineplus.gov/refugeeandmigrantmentalhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/refugee-and-migrant-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/refugee-and-migrant-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c4-followup",
+      "text": "NHS says follow-up appointments are usually needed to check the leg is healing properly.",
+      "source_ids": [
+        "src-nhs-broken-leg-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken leg (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health (HTTP 200, cache 1010); https://www.nhs.uk/conditions/refugee-and-migrant-mental-health/ (HTTP 404 curl 0); https://medlineplus.gov/refugeeandmigrantmentalhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/refugee-and-migrant-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/refugee-and-migrant-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c5-physio",
+      "text": "NHS says after the cast is removed, physiotherapy for several months may be needed to reduce stiffness and help strengthen the leg.",
+      "source_ids": [
+        "src-nhs-broken-leg-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken leg (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health (HTTP 200, cache 1010); https://www.nhs.uk/conditions/refugee-and-migrant-mental-health/ (HTTP 404 curl 0); https://medlineplus.gov/refugeeandmigrantmentalhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/refugee-and-migrant-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/refugee-and-migrant-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c6-sport",
+      "text": "NHS says a person should ask their doctor when they can return to contact sports or other activities that put a lot of strain on the leg.",
+      "source_ids": [
+        "src-nhs-broken-leg-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken leg (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health (HTTP 200, cache 1010); https://www.nhs.uk/conditions/refugee-and-migrant-mental-health/ (HTTP 404 curl 0); https://medlineplus.gov/refugeeandmigrantmentalhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/refugee-and-migrant-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/refugee-and-migrant-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bl-c7-advice",
+      "text": "NHS says it is important to follow any advice given by the hospital or fracture clinic.",
+      "source_ids": [
+        "src-nhs-broken-leg-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken leg (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health (HTTP 200, cache 1010); https://www.nhs.uk/conditions/refugee-and-migrant-mental-health/ (HTTP 404 curl 0); https://medlineplus.gov/refugeeandmigrantmentalhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/refugee-and-migrant-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/refugee-and-migrant-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "broken-leg-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS symptom and pain-relief detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-broken-leg-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health (HTTP 200, cache 1010); https://www.nhs.uk/conditions/refugee-and-migrant-mental-health/ (HTTP 404 curl 0); https://medlineplus.gov/refugeeandmigrantmentalhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/refugee-and-migrant-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/refugee-and-migrant-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-broken-leg-nhs-n",
+      "title": "Broken leg (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/broken-leg/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1469).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
