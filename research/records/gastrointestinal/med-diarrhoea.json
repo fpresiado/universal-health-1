@@ -1,0 +1,102 @@
+{
+  "id": "med:diarrhoea",
+  "title": "[AI-assisted draft] Diarrhoea: definition, burden in children (WHO), causes, dehydration, prevention, treatment overview, when to seek help",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dia-c1-definition",
+      "text": "WHO defines diarrhoea as the passage of 3 or more loose or liquid stools per day (or more frequent passage than is normal for the individual), and says it is usually a symptom of an infection in the intestinal tract. MedlinePlus describes diarrhoea as loose, watery stools three or more times in one day, and says acute diarrhoea usually lasts about one or two days, while chronic diarrhoea lasts at least four weeks. The NHS page says diarrhoea and vomiting are common in adults, children and babies, are often caused by a stomach bug, and should stop in a few days.",
+      "source_ids": ["src-who-diarrhoeal-disease", "src-medlineplus-diarrhea", "src-nhs-diarrhoea-and-vomiting"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definitions from three pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "dia-c2-burden-children",
+      "text": "The WHO fact sheet states that diarrhoeal disease is the third leading cause of death in children aged 1 to 59 months, that each year it kills around 443 832 children under 5 and a further 50 851 children aged 5 to 9, and that there are nearly 1.7 billion cases of childhood diarrhoeal disease every year. It states that diarrhoea is a leading cause of malnutrition in children under 5, and that a significant proportion of diarrhoeal disease can be prevented through safe drinking-water and adequate sanitation and hygiene.",
+      "source_ids": ["src-who-diarrhoeal-disease"],
+      "population": "Children; the figures are for children and the 5 to 9-year-old group",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the WHO fact sheet dated 7 March 2024. The WHO page is written for childhood diarrhoea and does not give adult burden figures; none are recorded. Not checked against the underlying data. Not clinically reviewed."
+    },
+    {
+      "id": "dia-c3-causes",
+      "text": "WHO states that diarrhoea is usually a symptom of infection by bacterial, viral or parasitic organisms, spread through food or drinking-water contaminated with faeces or from person to person through poor hygiene. Among children under 5, WHO lists rotavirus, norovirus, and adenovirus and astrovirus among the common viral causes. MedlinePlus lists bacteria from contaminated food or water, viruses such as flu, norovirus or rotavirus (rotavirus is the most common cause of acute diarrhoea in children), parasites, medicines such as antibiotics, cancer drugs and magnesium-containing antacids, food intolerances such as lactose intolerance, diseases such as Crohn's disease, irritable bowel syndrome, and some stomach surgery. MedlinePlus says sometimes no cause can be found.",
+      "source_ids": ["src-who-diarrhoeal-disease", "src-medlineplus-diarrhea"],
+      "population": "All ages; WHO's pathogen list is for children",
+      "jurisdiction": "Global (WHO), US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Cause lists from two pages with no evidence grade and no frequency figures. WHO notes that location-specific patterns matter. Not clinically reviewed."
+    },
+    {
+      "id": "dia-c4-dehydration",
+      "text": "WHO states that the most severe threat posed by diarrhoea is dehydration, which occurs when water and electrolytes lost through liquid stools, vomit, sweat, urine and breathing are not replaced. WHO rates dehydration as none, some or severe using signs; severe dehydration includes lethargy or unconsciousness, sunken eyes, inability to drink or drinking poorly, and a skin pinch that goes back very slowly (WHO gives this as 2 seconds or more). Some dehydration includes restlessness or irritability, sunken eyes, and drinking eagerly or being thirsty.",
+      "source_ids": ["src-who-diarrhoeal-disease"],
+      "population": "Children and adults; the WHO classification is written for children",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Classification signs as WHO states them. The skin-pinch time is a clinical threshold recorded as stated and flagged for clinical review; it is not a clinical instruction. Not clinically reviewed."
+    },
+    {
+      "id": "dia-c5-treatment-overview",
+      "text": "WHO says diarrhoea should be treated with oral rehydration solution (ORS), a mixture of clean water, sugar and salt, that intravenous fluids are used for severe dehydration or shock, and that continuing nutrient-rich food, including breast milk, during an episode helps break the cycle of malnutrition and diarrhoea. The WHO page also says a supplementary course of dispersible zinc tablets for 10 to 14 days shortens diarrhoea duration. The NHS page says diarrhoea and vomiting can usually be treated at home with plenty of fluids, eating when able, and avoiding fruit juice and fizzy drinks; it advises not to make baby formula weaker, to take paracetamol for discomfort (checking the leaflet for children), and not to give children under 12 medicine to stop diarrhoea, and not to give aspirin to children under 16. The NHS page says a pharmacist may recommend an oral rehydration powder or loperamide for a few hours (loperamide is not suitable for children under 12).",
+      "source_ids": ["src-who-diarrhoeal-disease", "src-nhs-diarrhoea-and-vomiting"],
+      "population": "All ages; the zinc and ORS statements are WHO's, and the medicine cautions are NHS's",
+      "jurisdiction": "Global (WHO), UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No ORS volumes, zinc doses or loperamide doses are recorded; medication and treatment-duration items are clinical review items. The WHO zinc percentage effects are not recorded here. MedlinePlus treatment section was not read. Not clinically reviewed."
+    },
+    {
+      "id": "dia-c6-prevention",
+      "text": "WHO lists key prevention measures as access to safe drinking-water, improved sanitation, hand washing with soap, exclusive breastfeeding for the first 6 months of life, good personal and food hygiene, health education about how infections spread, and rotavirus vaccination. The NHS page advises washing hands often with soap and water, not sharing towels or utensils, cleaning shared surfaces daily, and staying off school or work until 2 days after the last sickness or diarrhoea; it advises not to use a swimming pool until at least 48 hours after symptoms stop.",
+      "source_ids": ["src-who-diarrhoeal-disease", "src-nhs-diarrhoea-and-vomiting"],
+      "population": "All ages; the breastfeeding and rotavirus vaccination points concern infants and children",
+      "jurisdiction": "Global (WHO), UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Prevention statements from two pages with no evidence grade and no efficacy figures. Vaccine schedule is not recorded. Not clinically reviewed."
+    },
+    {
+      "id": "dia-c7-when-to-seek-help",
+      "text": "The NHS page says to speak to a pharmacist if a person or child over 5 has signs of dehydration such as dark, smelly urine or passing less urine than usual, or if the person is older, has a weakened immune system, or has other conditions that increase the risk of dehydration. It says to call NHS 111 urgently if a parent or carer is worried about a baby under 12 months, if a child stops breast or bottle feeding while ill, a child under 5 with signs of dehydration such as fewer wet nappies, dehydration that persists after using oral rehydration sachets, being unable to keep fluid down, bloody diarrhoea or bleeding from the bottom, or diarrhoea for more than 7 days or vomiting for more than 2 days. It says to call 999 or go to A&E for vomiting blood or vomit that looks like ground coffee, and for green vomit in adults.",
+      "source_ids": ["src-nhs-diarrhoea-and-vomiting"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "UK wording recorded as the NHS page states it, including its day and age thresholds, flagged for clinical review. The page's full emergency list was not read to the end; only the items shown are recorded. No US or WHO helpline is recorded. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-diarrhoeal-disease",
+      "title": "Diarrhoeal disease, fact sheet",
+      "issuer": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+      "accessed": "2026-12-04",
+      "published": "2024-03-07",
+      "locator": "Fact sheet sections read: 'Key facts', 'Overview', 'Scope of diarrhoeal disease', 'Dehydration', 'Causes', 'Prevention and treatment' (first part). Page dated 7 March 2024.",
+      "license": "UNVERIFIED: WHO reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-diarrhoea-and-vomiting",
+      "title": "Diarrhoea and vomiting",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/",
+      "accessed": "2026-12-04",
+      "published": "2026-07-09",
+      "locator": "Rendered main section read (how to treat at home, how long it lasts, spreading, pharmacist advice, urgent advice, the start of the 999 list). Page dateModified 2026-07-09; page states 'Page last reviewed: 21 December 2023'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-diarrhea",
+      "title": "Diarrhea",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/diarrhea.html",
+      "accessed": "2026-12-04",
+      "published": "2025-06-01",
+      "locator": "Summary section read (what it is, causes, who is at risk). The treatment and prevention sections were not read. Page states 'Last updated June 1, 2025'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}

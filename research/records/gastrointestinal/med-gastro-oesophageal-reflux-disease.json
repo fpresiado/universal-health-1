@@ -1,0 +1,83 @@
+{
+  "id": "med:gastro-oesophageal-reflux-disease",
+  "title": "[AI-assisted draft] Gastro-oesophageal reflux disease (GERD, heartburn and acid reflux): definition, symptoms, causes and risk, self-care, medicines overview, when to seek help",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "gerd-c1-definition",
+      "text": "The NHS page says heartburn is a burning feeling in the chest caused by stomach acid travelling up towards the throat (acid reflux), and that if it keeps happening it may be called gastro-oesophageal reflux disease (GORD). MedlinePlus describes gastro-oesophageal reflux (GER) as acid coming up into the throat, often after a large meal or lying down soon after eating, because the muscle at the end of the oesophagus does not close properly. It says occasional reflux is common, but if symptoms occur two or more times a week, or cause damage to the lining of the oesophagus, a person may have GERD, which is a chronic condition.",
+      "source_ids": ["src-nhs-heartburn-and-acid-reflux", "src-medlineplus-gerd"],
+      "population": "All ages; MedlinePlus says anyone can have GERD, including infants and children",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Definitions from two pages with no evidence grade. The NHS and MedlinePlus names (GORD, GERD) are used by each page and are recorded as stated. Not clinically reviewed."
+    },
+    {
+      "id": "gerd-c2-symptoms",
+      "text": "The NHS page lists the main symptoms of acid reflux as heartburn (a burning sensation in the middle of the chest) and an unpleasant sour taste in the mouth; it says people may also have a cough or hiccups that keep coming back, a hoarse voice, bad breath, bloating and feeling sick, and that symptoms are often worse after eating, when lying down and when bending over. MedlinePlus says heartburn is the most common symptom, a burning feeling in the chest or throat, and that GERD can occur without heartburn.",
+      "source_ids": ["src-nhs-heartburn-and-acid-reflux", "src-medlineplus-gerd"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Symptom descriptions from two pages with no evidence grade. The MedlinePlus symptom list beyond heartburn was not read in full. Not clinically reviewed."
+    },
+    {
+      "id": "gerd-c3-causes-risk",
+      "text": "The NHS page says lots of people get heartburn from time to time, often with no obvious reason, but that it can be caused or made worse by certain foods and drinks (such as coffee, tomatoes, alcohol, chocolate and fatty or spicy foods), being overweight, smoking, pregnancy, stress and anxiety, changes in hormones such as progesterone and oestrogen, some medicines such as anti-inflammatory painkillers (like ibuprofen), a hiatus hernia, a stomach ulcer, and a bacterial infection in the stomach. MedlinePlus says the muscle at the bottom of the oesophagus may become weak or relax at the wrong time, and lists being overweight or having obesity, pregnancy, smoking or being around secondhand smoke, and a hiatal hernia as making GERD more likely; it says certain foods, drinks and medicines can also make it worse.",
+      "source_ids": ["src-nhs-heartburn-and-acid-reflux", "src-medlineplus-gerd"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Causes and risk factors from two pages with no evidence grade and no risk ratios. Not clinically reviewed."
+    },
+    {
+      "id": "gerd-c4-self-care",
+      "text": "The NHS page advises eating smaller, more frequent meals, losing weight if overweight, finding ways to relax, avoiding foods and drinks that trigger symptoms, not eating within 3 or 4 hours before bed, not wearing clothes tight around the waist, not smoking, and not drinking too much alcohol. It says raising the head of the bed by around 10 to 20 cm, using wood, bricks or books under the bed legs, may help; it advises against using extra pillows for this, as this can increase pressure on the belly. It also advises not to stop any prescribed medicine without first speaking to a doctor.",
+      "source_ids": ["src-nhs-heartburn-and-acid-reflux"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Self-care advice from a patient-information page with no evidence grade and no effect sizes. The 10 to 20 cm figure is recorded as the page gives it and is not a clinical instruction. Not clinically reviewed."
+    },
+    {
+      "id": "gerd-c5-medicines-overview",
+      "text": "The NHS page says a pharmacist can recommend antacids or alginates, which help symptoms in the short term, should be taken with food or soon after eating, and should not be taken regularly for long periods. It says a GP may prescribe a proton pump inhibitor (PPI) that reduces the acid the stomach makes, usually for 4 or 8 weeks depending on how serious the reflux is; if a PPI does not help, a different type of medicine called an H2 receptor antagonist, such as famotidine, may be tried. For severe symptoms or when medicines do not help, a GP may refer the person to a specialist for tests such as gastroscopy, tests for bacteria that can cause heartburn (treated with antibiotics and PPIs), or surgery on the stomach or oesophagus. The MedlinePlus treatment section was not read, so no MedlinePlus treatment statement is recorded here.",
+      "source_ids": ["src-nhs-heartburn-and-acid-reflux"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Medicine names (antacids, alginates, PPIs omeprazole and lansoprazole, H2 antagonist famotidine) and the 4 or 8 week duration are recorded as the NHS page states them. No doses are recorded. Medicine choice and duration are clinical review items. Not clinically reviewed."
+    },
+    {
+      "id": "gerd-c6-when-to-seek-help",
+      "text": "The NHS page says to see a GP if lifestyle changes and pharmacy medicines are not helping, if heartburn occurs most days, or if other symptoms occur such as food getting stuck in the throat. It says that if symptoms get worse at any time, contact a GP, go to 111.nhs.uk or call 111.",
+      "source_ids": ["src-nhs-heartburn-and-acid-reflux"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Care-seeking advice recorded as the NHS page states it. The list of other symptoms on the page continues beyond the part read and is not recorded in full. No US or WHO guidance was read. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-heartburn-and-acid-reflux",
+      "title": "Heartburn and acid reflux",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/",
+      "accessed": "2026-12-04",
+      "published": "2026-08-17",
+      "locator": "Rendered main section read (symptoms, causes, self-help, pharmacist advice, GP advice and treatment, specialist tests and surgery). Page dateModified 2026-08-17; page states 'Page last reviewed: 20 November 2023'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-gerd",
+      "title": "Gastroesophageal Reflux Disease (GERD)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/gerd.html",
+      "accessed": "2026-12-04",
+      "published": "2025-11-24",
+      "locator": "Summary section read (what GERD is, causes, common symptoms, who can have it). The URL https://medlineplus.gov/gastroesophagealrefluxdisease.html returned HTTP 404 and was not used. Page states 'Last updated November 24, 2025'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
