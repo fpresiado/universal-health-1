@@ -692,3 +692,13 @@ HTTP status counts: 200: 317. Pages with a visible date: 316 of 317. Undated: 1 
 | 317 | https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation | 200 | 2022-06-21T22:00:00.0000000+00:00 | JSON-LD dateModified | 197890 | 2d1d172ee364 | 1 |
 
 Note: https://www.who.int/initiatives/who-global-centre-for-traditional-medicine has no visible date in the page text read (HTTP 200). It is recorded as "not visible", not as a date.
+
+## 10. Added 2026-12-04: NICE NG126 miscarriage chapter (retrieval for UR-33)
+
+| URL | HTTP | Page date | Result |
+|---|---|---|---|
+| https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage | 200 (final URL same) | Last updated 17 June 2026; guideline published 17 April 2019 (NG126 overview page) | Recommendations 1.9 to 1.12 read in full text: 1.9.1 to 1.9.3 threatened miscarriage (progesterone 400 mg twice daily, continue until 16 completed weeks, for intrauterine pregnancy with previous miscarriage); 1.10 expectant management 7 to 14 days first line; 1.11.1 mifepristone 200 mg then misoprostol 800 micrograms (medical management of missed miscarriage), 1.11.3 misoprostol 600 micrograms (incomplete miscarriage); 1.12 manual vacuum aspiration or surgical management. |
+| https://www.nice.org.uk/guidance/ng126 | 200 | Published 17 April 2019; last updated 17 June 2026 | Overview page; chapter list used to find the miscarriage chapter. |
+| https://www.nice.org.uk/guidance/ng126/chapter/recommendations | 200, redirects to recommendations-for-research | not used | Not the miscarriage recommendations. |
+
+Not checked by this retrieval: the other chapters of NG126 (ectopic pregnancy), and the NICE page licence (NICE UK open content licence, as in LICENCE_REGISTER.md). The record text is for agent B (B-NG126).

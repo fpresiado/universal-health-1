@@ -92,5 +92,207 @@ Each CRQ entry above stays OPEN (reviewers 0). The retrieved text for each item 
 | CRQ-050 | St John's wort depression evidence (traditional tier) | Agent B evidence "conflicting"; source locator to be given by agent B (UR-31). OPEN, reviewers 0. |
 | CRQ-051 | Atrial fibrillation risk-group age (UR-24; claim af-c3-risk-factors now conflicting) | MedlinePlus "especially over 65" vs NHS "55 or older" (both read 2026-12-04). Reviewer to choose one authority per jurisdiction or record both. OPEN, reviewers 0. |
 | CRQ-052 | Low back pain chronic cut-off (UR-32; claim lbp-c3-definition-duration now conflicting) | WHO "over 12 weeks" vs MedlinePlus "from three months". OPEN, reviewers 0. |
-| CRQ-053 | Licence restriction: WHO website terms (LEGAL, not clinical). WHO fact-sheet pages (26 source entries) carry the website copyright notice: non-commercial, prior written authorisation for substantial reproduction. CC BY-NC-SA 3.0 IGO status of each fact sheet not verified. | research/governance/LICENCE_REGISTER.md section 1; LEGAL_RISK_REGISTER LR-03. Decision for the owner and a lawyer. OPEN, reviewers 0. |
+| CRQ-053 | Licence restriction: WHO website terms (LEGAL, not clinical). WHO source entries (75 of 335 source entries at 9c8d908) carry the website copyright notice: non-commercial, prior written authorisation for substantial reproduction. CC BY-NC-SA 3.0 IGO status of each fact sheet not verified. | research/governance/LICENCE_REGISTER.md section 1; LEGAL_RISK_REGISTER LR-03. Decision for the owner and a lawyer. OPEN, reviewers 0. |
 | CRQ-054 | Licence restriction: publisher copyright on journal abstracts (LEGAL, not clinical). 8 of 14 PubMed records have no copyright field in the efetch record; 6 state publisher copyright. | research/governance/LICENCE_REGISTER.md section 1; LEGAL_RISK_REGISTER LR-03. Decision for the owner and a lawyer. OPEN, reviewers 0. |
+
+## 3. Claim-level entries from the 2026-12-04 integration pass (CRQ-055 onward)
+
+Every conflicting claim, every claim-level UNVERIFIED item and every item recorded as NOT RETRIEVED in the 164 committed records (9c8d908), with priority. Priority HIGH = safety-priority record (folder in the safety list, or claim text on medicines, doses, pregnancy, infants or children, emergencies, poisoning, self-harm, cancer or vaccines). The reviewer type is the clinician type a reviewer needs. No reviewer is assigned. Nothing here is clinically approved.
+
+| CRQ | Claim (record / claim id) | Priority and finding | Question for reviewer | Source status | Reviewer type | Status |
+|---|---|---|---|---|---|---|
+| CRQ-056 | med:atrial-fibrillation / af-c3-risk-factors | HIGH: conflicting claim; topic entry CRQ-051 / UR-24 | Which statement is current for the target jurisdiction, and should the record show both sources? | two retrieved pages differ (read 2026-12-04) | cardiologist or GP | open, reviewers 0 |
+| CRQ-057 | med:hypertension-adult / htn-c2-us-categories | HIGH: conflicting claim; topic entry UR-25 | Which category set is the reference for the record (US stage table or UK thresholds)? State the jurisdiction on the page. | two retrieved pages differ (read 2026-12-04) | cardiologist or GP | open, reviewers 0 |
+| CRQ-058 | med:hypertension-adult / htn-c3-uk-thresholds | HIGH: conflicting claim; topic entry UR-25 | Which UK threshold statement is current, and should the record show the stage table or only the usual threshold? | two retrieved pages differ (read 2026-12-04) | cardiologist or GP | open, reviewers 0 |
+| CRQ-059 | med:diabetes-type-1 / t1d-c2-causes | HIGH: conflicting claim; topic entry UR-27 | Does the WHO statement that type 1 diabetes cannot be prevented conflict with the other source, or is it a framing difference (UR-27)? | two retrieved pages differ (read 2026-12-04) | endocrinologist or GP | open, reviewers 0 |
+| CRQ-060 | med:low-back-pain / lbp-c3-definition-duration | HIGH: conflicting claim; topic entry CRQ-052 / UR-32 | Which statement is current for the target jurisdiction, and should the record show both sources? | two retrieved pages differ (read 2026-12-04) | rheumatologist or orthopaedic clinician | open, reviewers 0 |
+| CRQ-061 | med:miscarriage / mc-c1-definition-nhs | HIGH: conflicting claim; topic entry CRQ-048 / UR-29 | Which statement is current for the target jurisdiction, and should the record show both sources? | two retrieved pages differ (read 2026-12-04) | obstetrician or midwife (neonatal: neonatologist) | open, reviewers 0 |
+| CRQ-062 | med:miscarriage / mc-c2-definition-medlineplus | HIGH: conflicting claim; topic entry CRQ-048 / UR-29 | Which statement is current for the target jurisdiction, and should the record show both sources? | two retrieved pages differ (read 2026-12-04) | obstetrician or midwife (neonatal: neonatologist) | open, reviewers 0 |
+| CRQ-063 | med:pre-eclampsia / pe-c8-aspirin-timing-nhs | HIGH: conflicting claim; topic entry CRQ-049 / UR-30 | Which statement is current for the target jurisdiction, and should the record show both sources? | two retrieved pages differ (read 2026-12-04) | obstetrician or midwife (neonatal: neonatologist) | open, reviewers 0 |
+| CRQ-064 | med:pre-eclampsia / pe-c9-aspirin-timing-medlineplus | HIGH: conflicting claim; topic entry CRQ-049 / UR-30 | Which statement is current for the target jurisdiction, and should the record show both sources? | two retrieved pages differ (read 2026-12-04) | obstetrician or midwife (neonatal: neonatologist) | open, reviewers 0 |
+| CRQ-065 | med:st-johns-wort / sj-c1-depression-evidence | HIGH: conflicting claim; topic entry CRQ-050 / UR-31 | Which statement is current for the target jurisdiction, and should the record show both sources? | two retrieved pages differ (read 2026-12-04) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-066 | med:acupuncture-chronic-pain / ac-c1-chronic-pain-ipd-2012 | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-067 | med:acupuncture-chronic-pain / ac-c2-chronic-pain-ipd-update-2018 | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-068 | med:acupuncture-chronic-pain / ac-c3-nhs-service-statement | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-069 | med:curcumin-turmeric / tc-c1-knee-oa-umbrella-review | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-070 | med:curcumin-turmeric / tc-c3-traditional-use | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-071 | med:ginger / gi-c1-pregnancy-nausea | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-072 | med:ginger / gi-c2-pregnancy-safety-outcomes | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-073 | med:ginger / gi-c3-chemotherapy-nausea-subgroup | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-074 | med:ginkgo-biloba / gk-c1-dementia-prevention-rct | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-075 | med:ginkgo-biloba / gk-c2-dementia-prevention-meta-analysis | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-076 | med:st-johns-wort / sj-c2-traditional-use | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-077 | med:st-johns-wort / sj-c4-mechanism-and-variability | HIGH: claim-level UNVERIFIED: no source retrieved for the specific statement (safety-relevant: herbal, pregnancy, medicine interaction or toxicity) | Is there a source for this statement, and is the statement true for the product or use described? Until then the claim stays unsourced. | no retrieved source for this claim (see the record limitations text) | clinical pharmacist or pharmacologist (herbal/supplement safety) | open, reviewers 0 |
+| CRQ-078 | med:miscarriage / mc-g1-scope-ng126 | HIGH: NOT RETRIEVED: NICE NG126 (ectopic pregnancy and miscarriage) recommendations not extracted | Recommendations 1.9 to 1.12 are now retrieved (chapter management-of-miscarriage, HTTP 200, last updated 17 June 2026). Reviewer: do the doses in 1.9.2 (progesterone 400 mg twice daily), 1.11.1 (mifepristone 200 mg then misoprostol 800 micrograms) and 1.11.3 (misoprostol 600 micrograms) match the intended use and jurisdiction? Not recorded as clinical guidance by the worker. | NICE NG126 chapter management-of-miscarriage retrieved 2026-12-04 (HTTP 200; CITATION_VALIDATION section 10). Record text routed to agent B (B-NG126). | obstetrician or midwife (neonatal: neonatologist) | open, reviewers 0 |
+| CRQ-079 | med:miscarriage / mis-g-not-covered-phase3 | HIGH: NOT RETRIEVED: NICE NG126 (ectopic pregnancy and miscarriage) recommendations not extracted | Recommendations 1.9 to 1.12 are now retrieved (chapter management-of-miscarriage, HTTP 200, last updated 17 June 2026). Reviewer: do the doses in 1.9.2 (progesterone 400 mg twice daily), 1.11.1 (mifepristone 200 mg then misoprostol 800 micrograms) and 1.11.3 (misoprostol 600 micrograms) match the intended use and jurisdiction? Not recorded as clinical guidance by the worker. | NICE NG126 chapter management-of-miscarriage retrieved 2026-12-04 (HTTP 200; CITATION_VALIDATION section 10). Record text routed to agent B (B-NG126). | obstetrician or midwife (neonatal: neonatologist) | open, reviewers 0 |
+
+## 4. Record review priority (generated 2026-12-04 from the 164 committed records)
+
+Priority counts: HIGH 131, MEDIUM 0, LOW 33. HIGH = safety-priority record (rule: folder in the safety list, or claim text on medicines, doses, pregnancy, infants or children, emergencies, poisoning, self-harm, cancer or vaccines). The rule is broad and deliberately conservative: 131 of 164 records match it, so HIGH does not rank records against each other. Reviewer type is a placeholder for the clinician type needed; no reviewer is assigned. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item).
+
+| Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries |
+|---|---|---|---|---|---|---|
+| med:adhd-diagnosis-management | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
+| med:autism-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
+| med:bronchiolitis-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
+| med:child-mortality-under-5 | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | 1 |
+| med:fever-under-5s | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
+| med:neonatal-jaundice | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
+| med:acute-coronary-syndromes | cardiovascular | HIGH | yes: keywords: 999, dose | cardiologist or GP | none | 1 |
+| med:atrial-fibrillation | cardiovascular | HIGH | yes: keywords: 999, contraindicat, medicine, pregnan | cardiologist or GP | conflicting 1 | - |
+| med:chest-pain | cardiovascular | HIGH | yes: keywords: 999 | cardiologist or GP | none | - |
+| med:cvd-prevention-risk-assessment | cardiovascular | LOW | no | cardiologist or GP | none | - |
+| med:heart-failure | cardiovascular | HIGH | yes: keywords: 999, drug, medicine, pregnan | cardiologist or GP | none | - |
+| med:hypertension-adult | cardiovascular | HIGH | yes: keywords: drug, medicine, paediatric | cardiologist or GP | conflicting 2 | - |
+| med:stroke-and-tia | cardiovascular | HIGH | yes: keywords: 999, contraindicat, emergency | cardiologist or GP | none | 1 |
+| med:cardiovascular-diseases-overview | cardiovascular | HIGH | yes: keywords: child, pregnan | cardiologist or GP | none | 1 |
+| med:congenital-anomalies | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | 1 |
+| med:cystic-fibrosis | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - |
+| med:down-syndrome | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - |
+| med:haemophilia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - |
+| med:thalassaemia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - |
+| med:dental-caries-silver-diamine-fluoride | dental-oral-health | LOW | no | dentist | none | - |
+| med:oral-health-local-approaches | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - |
+| med:sealant-versus-fluoride-varnish | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - |
+| med:acne | dermatology | HIGH | yes: keywords: pregnan, supplement | dermatologist | none | - |
+| med:atopic-eczema | dermatology | HIGH | yes: keywords: 111, babies, child, medicine, pregnan | dermatologist | none | - |
+| med:psoriasis | dermatology | HIGH | yes: keywords: 999, medicine, pregnan | dermatologist | none | - |
+| med:burns | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
+| med:drowning | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
+| med:road-traffic-injuries | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
+| med:snakebite-envenoming | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
+| med:head-injury | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
+| med:paracetamol-overdose | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
+| med:suspected-sepsis | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
+| med:diabetes-overview | endocrine-metabolic | HIGH | yes: keywords: pregnan | endocrinologist or GP | none | 1 |
+| med:diabetes-type-1 | endocrine-metabolic | HIGH | yes: keywords: 999, medicine, pregnan | endocrinologist or GP | conflicting 1 | 1 |
+| med:diabetes-type-2 | endocrine-metabolic | HIGH | yes: keywords: 111, medication, medicine, pregnan | endocrinologist or GP | none | 1 |
+| med:hypothyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - |
+| med:obesity-adults | endocrine-metabolic | HIGH | yes: keywords: cancer | endocrinologist or GP | none | 1 |
+| med:asbestos-related-disease | environmental-occupational | HIGH | yes: keywords: cancer | occupational physician or public health clinician | none | 1 |
+| med:household-air-pollution | environmental-occupational | HIGH | yes: keywords: child | occupational physician or public health clinician | none | 1 |
+| med:lead-poisoning | environmental-occupational | HIGH | yes: keywords: child, poison | occupational physician or public health clinician | none | 1 |
+| med:occupational-noise-hearing | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - |
+| med:outdoor-air-quality | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - |
+| med:diarrhoea | gastrointestinal | HIGH | yes: keywords: breastfe, child, pregnan, supplement | gastroenterologist | none | 1 |
+| med:gastro-oesophageal-reflux-disease | gastrointestinal | HIGH | yes: keywords: dose, medicine, pregnan | gastroenterologist | none | - |
+| med:irritable-bowel-syndrome | gastrointestinal | HIGH | yes: keywords: dose, medicine, pregnan | gastroenterologist | none | - |
+| med:ageing-and-health | geriatric | HIGH | yes: keywords: child, pregnan | geriatrician | none | 1 |
+| med:dementia | geriatric | HIGH | yes: keywords: medicine, paediatric | geriatrician | none | 1 |
+| med:falls | geriatric | HIGH | yes: keywords: 999, medication, medicine, pregnan | geriatrician | none | - |
+| med:vascular-dementia | geriatric | LOW | no | geriatrician | none | - |
+| med:chronic-lymphocytic-leukaemia | haematology | HIGH | yes: keywords: cancer | haematologist | none | - |
+| med:deep-vein-thrombosis | haematology | HIGH | yes: keywords: dose | haematologist | none | - |
+| med:iron-deficiency-anaemia-adults | haematology | HIGH | yes: keywords: pregnan | haematologist | none | - |
+| med:iron-deficiency-anaemia-children | haematology | HIGH | yes: keywords: child, dose, supplement | haematologist | none | - |
+| med:sickle-cell-disease | haematology | LOW | no | haematologist | none | - |
+| med:female-genital-mutilation | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | 1 |
+| med:diphtheria | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
+| med:human-papillomavirus | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
+| med:poliomyelitis | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
+| med:tetanus | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
+| med:vaccine-preventable-diseases-overview | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
+| med:allergic-rhinitis | immunology-allergy | HIGH | yes: keywords: drug, paediatric | immunologist or allergist | none | - |
+| med:anaphylaxis | immunology-allergy | HIGH | yes: keywords: drug, emergency | immunologist or allergist | none | - |
+| med:drug-allergy | immunology-allergy | HIGH | yes: keywords: drug | immunologist or allergist | none | - |
+| med:cholera | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | 1 |
+| med:covid-19 | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 |
+| med:dengue | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 |
+| med:hepatitis-b | infectious-disease | HIGH | yes: keywords: child, vaccin | infectious diseases physician or GP | none | 1 |
+| med:hepatitis-c | infectious-disease | HIGH | yes: keywords: drug | infectious diseases physician or GP | none | 1 |
+| med:hiv | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 |
+| med:influenza-seasonal | infectious-disease | HIGH | yes: keywords: 111, antibiotic, child, pregnan, vaccin | infectious diseases physician or GP | none | 1 |
+| med:lyme-disease | infectious-disease | LOW | no | infectious diseases physician or GP | none | - |
+| med:malaria | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | 1 |
+| med:measles | infectious-disease | HIGH | yes: keywords: child, pregnan, vaccin | infectious diseases physician or GP | none | 1 |
+| med:meningitis | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 |
+| med:neglected-tropical-diseases | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | 3 |
+| med:rabies | infectious-disease | HIGH | yes: keywords: child, vaccin | infectious diseases physician or GP | none | 1 |
+| med:sexually-transmitted-infections | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 |
+| med:tuberculosis | infectious-disease | HIGH | yes: keywords: 999, antibiotic, child, drug, medicine, pregnan, vaccin | infectious diseases physician or GP | none | 1 |
+| med:typhoid | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 |
+| med:whooping-cough | infectious-disease | HIGH | yes: keywords: babies | infectious diseases physician or GP | none | - |
+| med:benign-prostatic-hyperplasia-alpha-blockers | mens-health | LOW | no | urologist or GP | none | - |
+| med:lower-urinary-tract-symptoms-men | mens-health | HIGH | yes: keywords: drug | urologist or GP | none | - |
+| med:alcohol-use-disorders | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
+| med:bipolar-disorder | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
+| med:depression | mental-health | HIGH | yes: keywords: interaction, medicine, pregnan, suicid | psychiatrist or mental-health clinician | none | 1 |
+| med:eating-disorders | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - |
+| med:generalised-anxiety-disorder | mental-health | HIGH | yes: keywords: child, drug, medicine, pregnan | psychiatrist or mental-health clinician | none | 1 |
+| med:mental-disorders-overview | mental-health | HIGH | yes: keywords: pregnan, self-harm | psychiatrist or mental-health clinician | none | 1 |
+| med:obsessive-compulsive-disorder | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - |
+| med:ptsd | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
+| med:schizophrenia | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
+| med:suicide-prevention-overview | mental-health | HIGH | yes: keywords: self-harm, suicid | psychiatrist or mental-health clinician | none | 1 |
+| med:tobacco-use | mental-health | HIGH | yes: keywords: pregnan | psychiatrist or mental-health clinician | none | 1 |
+| med:low-back-pain | musculoskeletal | HIGH | yes: keywords: 111, cancer, medicine, pregnan | rheumatologist or orthopaedic clinician | conflicting 1 | 2 |
+| med:osteoarthritis | musculoskeletal | HIGH | yes: keywords: pregnan | rheumatologist or orthopaedic clinician | none | 1 |
+| med:rheumatoid-arthritis | musculoskeletal | HIGH | yes: keywords: breastfe, medicine, pregnan | rheumatologist or orthopaedic clinician | none | 1 |
+| med:alzheimers-disease | neurological | LOW | no | neurologist | none | - |
+| med:epilepsy | neurological | HIGH | yes: keywords: 999, child, medication, medicine, pregnan, tumour | neurologist | none | 1 |
+| med:headache-disorders | neurological | HIGH | yes: keywords: 999 | neurologist | none | 1 |
+| med:migraine | neurological | HIGH | yes: keywords: 111, medication, medicine, neonat, pregnan | neurologist | none | 1 |
+| med:multiple-sclerosis | neurological | LOW | no | neurologist | none | 1 |
+| med:parkinsons-disease | neurological | HIGH | yes: keywords: medicine, pregnan | neurologist | none | 1 |
+| med:infant-young-child-feeding | nutrition | HIGH | yes: keywords: child, infant | dietitian or public health nutritionist | none | 1 |
+| med:malnutrition | nutrition | HIGH | yes: keywords: child | dietitian or public health nutritionist | none | 1 |
+| med:nutrition-support-adults | nutrition | LOW | no | dietitian or public health nutritionist | none | - |
+| med:obesity-children-young-people | nutrition | HIGH | yes: keywords: child, medicine | dietitian or public health nutritionist | none | - |
+| med:bowel-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
+| med:breast-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
+| med:cancer-overview | oncology | HIGH | yes: folder | oncologist | none | 1 |
+| med:cervical-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 |
+| med:lung-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 |
+| med:melanoma-skin-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 |
+| med:prostate-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
+| med:cataract | ophthalmology-ent | HIGH | yes: keywords: medicine, pregnan | ophthalmologist or ENT surgeon | none | - |
+| med:glaucoma | ophthalmology-ent | HIGH | yes: keywords: 999, child, medicine, pregnan | ophthalmologist or ENT surgeon | none | - |
+| med:hearing-loss | ophthalmology-ent | HIGH | yes: keywords: 111, antibiotic, child, medicine, pregnan | ophthalmologist or ENT surgeon | none | 1 |
+| med:otitis-media-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic | ophthalmologist or ENT surgeon | none | - |
+| med:sinusitis-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic, dose | ophthalmologist or ENT surgeon | none | - |
+| med:sore-throat-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic | ophthalmologist or ENT surgeon | none | - |
+| med:end-of-life-care-adults | palliative-care | HIGH | yes: folder | palliative care physician | none | - |
+| med:palliative-care-overview | palliative-care | HIGH | yes: folder | palliative care physician | none | 1 |
+| med:strong-opioids-palliative | palliative-care | HIGH | yes: folder | palliative care physician | none | - |
+| med:bowel-cancer-screening | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - |
+| med:cervical-screening | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - |
+| med:nhs-health-check | preventive-screening | LOW | no | public health clinician | none | - |
+| med:cardiac-rehabilitation-heart-failure | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - |
+| med:chronic-pain | rehabilitation | HIGH | yes: keywords: drug | rehabilitation physician or physiotherapist | none | - |
+| med:stroke-rehabilitation | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - |
+| med:acute-kidney-injury | renal-urological | HIGH | yes: keywords: child, tumour | nephrologist or urologist | none | - |
+| med:chronic-kidney-disease | renal-urological | HIGH | yes: keywords: medicine, pregnan | nephrologist or urologist | none | - |
+| med:kidney-stones | renal-urological | HIGH | yes: keywords: 111, child, dose, medicine, pregnan | nephrologist or urologist | none | - |
+| med:urinary-tract-infection | renal-urological | HIGH | yes: keywords: 111, antibiotic, child, pregnan | nephrologist or urologist | none | - |
+| med:antenatal-care | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
+| med:gestational-diabetes | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
+| med:miscarriage | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | conflicting 2; NOT RETRIEVED 2 | - |
+| med:postnatal-care | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
+| med:pre-eclampsia | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | conflicting 2 | - |
+| med:preterm-birth | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | 1 |
+| med:asthma | respiratory | HIGH | yes: keywords: 999, child, dose, medicine, pregnan | respiratory physician or GP | none | 1 |
+| med:bronchiectasis | respiratory | LOW | no | respiratory physician or GP | none | - |
+| med:copd | respiratory | HIGH | yes: keywords: 999, cancer, child, pregnan, vaccin | respiratory physician or GP | none | 1 |
+| med:pneumonia | respiratory | HIGH | yes: keywords: 999, antibiotic, babies, child, medicine, pregnan | respiratory physician or GP | none | 1 |
+| med:pulmonary-embolism | respiratory | LOW | no | respiratory physician or GP | none | - |
+| med:abdominal-pain-adults | symptoms | LOW | no | GP | none | - |
+| med:cough | symptoms | LOW | no | GP | none | - |
+| med:fever-adults | symptoms | LOW | no | GP | none | - |
+| med:acupuncture-chronic-pain | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 3 | - |
+| med:complementary-and-alternative-medicine | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - |
+| med:curcumin-turmeric | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 2 | - |
+| med:ginger | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 3 | - |
+| med:ginkgo-biloba | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 2 | - |
+| med:herbal-medicines-safety | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - |
+| med:kava | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - |
+| med:st-johns-wort | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | conflicting 1; UNVERIFIED 2 | - |
+| med:traditional-medicine-who-overview | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | 1 |
+| med:who-global-traditional-medicine-centre | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | 1 |
+| med:amblyopia-optical-treatment | vision | LOW | no | optometrist or ophthalmologist | none | - |
+| med:childhood-myopia-control | vision | HIGH | yes: keywords: child | optometrist or ophthalmologist | none | - |
+| med:myopia-outdoor-time | vision | HIGH | yes: keywords: child | optometrist or ophthalmologist | none | - |
+| med:endometriosis | womens-health | HIGH | yes: keywords: medicine, pregnan | gynaecologist or GP | none | - |
+| med:heavy-menstrual-bleeding | womens-health | LOW | no | gynaecologist or GP | none | - |
+| med:infertility | womens-health | HIGH | yes: keywords: pregnan | gynaecologist or GP | none | - |
+| med:menopause | womens-health | HIGH | yes: keywords: contraindicat, dose | gynaecologist or GP | none | - |
+| med:polycystic-ovary-syndrome | womens-health | LOW | no | gynaecologist or GP | none | 1 |
