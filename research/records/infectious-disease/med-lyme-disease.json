@@ -1,0 +1,71 @@
+{
+  "id": "med:lyme-disease",
+  "title": "[AI-assisted draft] Lyme disease: tick transmission, early rash and tick removal (NICE NG95, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "lyme-c1-definition",
+      "text": "The NHS Lyme disease page says Lyme disease is a bacterial infection that can be spread to humans by infected ticks, and that it is usually easier to treat if diagnosed early.",
+      "source_ids": [
+        "src-nhs-lyme"
+      ],
+      "population": "Adults and children, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'Lyme disease' returned NG95, QS186, NG182, NG127; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/lyme-disease/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lyme-c2-rash",
+      "text": "The NHS page says a circular or oval rash around a tick bite can be an early symptom of Lyme disease in some people, and that the rash can appear up to 3 months after the bite, usually within 1 to 4 weeks.",
+      "source_ids": [
+        "src-nhs-lyme"
+      ],
+      "population": "Adults and children, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Symptom timing read from the symptoms section. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'Lyme disease' returned NG95, QS186, NG182, NG127; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/lyme-disease/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lyme-c3-transmission",
+      "text": "NICE NG95 notes that the bacteria that cause Lyme disease are transmitted by the bite of an infected tick, and that ticks are mainly found in grassy and wooded areas, including urban gardens and parks.",
+      "source_ids": [
+        "src-nice-ng95"
+      ],
+      "population": "People in the UK and Ireland exposed to ticks",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Statement read in the recommendations chapter; prevalence data are described by the guideline as incomplete. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'Lyme disease' returned NG95, QS186, NG182, NG127; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/lyme-disease/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lyme-c4-tick-removal",
+      "text": "NICE NG95 says most tick bites do not transmit Lyme disease, and that prompt, correct removal of the tick reduces the risk of transmission.",
+      "source_ids": [
+        "src-nice-ng95"
+      ],
+      "population": "People with tick bites",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'Lyme disease' returned NG95, QS186, NG182, NG127; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/lyme-disease/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng95",
+      "title": "Lyme disease (NICE NG95)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng95/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: transmission, tick habitat and tick removal statements.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nhs-lyme",
+      "title": "Lyme disease",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/lyme-disease/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptoms sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

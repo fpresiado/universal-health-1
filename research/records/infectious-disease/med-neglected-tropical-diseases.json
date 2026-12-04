@@ -1,0 +1,69 @@
+{
+  "id": "med:neglected-tropical-diseases",
+  "title": "[AI-assisted draft] Neglected tropical diseases: overview, rabies and trachoma burden (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ntd-c1-definition",
+      "text": "The WHO neglected tropical diseases page describes these diseases as a diverse group of conditions caused by a variety of pathogens, including viruses, bacteria, parasites, fungi and toxins, with devastating health, social and economic consequences.",
+      "source_ids": [
+        "src-who-ntd-topic"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the definition paragraph; the list of diseases is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'neglected tropical diseases' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ntd-c2-rabies",
+      "text": "The WHO rabies fact sheet describes rabies as a viral, zoonotic neglected tropical disease that causes tens of thousands of deaths a year, with 40% of these deaths in children under 15.",
+      "source_ids": [
+        "src-who-rabies"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'neglected tropical diseases' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ntd-c3-trachoma",
+      "text": "The WHO trachoma fact sheet says trachoma is responsible for the blindness or visual impairment of about 1.9 million people, and that it is a public health problem in at least part of 28 countries.",
+      "source_ids": [
+        "src-who-trachoma"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's estimates; blindness from trachoma is described as difficult to reverse. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'neglected tropical diseases' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-ntd-topic",
+      "title": "Neglected tropical diseases",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/health-topics/neglected-tropical-diseases",
+      "accessed": "2026-12-04",
+      "locator": "Health-topic page read on 2026-12-04 (definition paragraph).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Neglected tropical diseases, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-rabies",
+      "title": "Rabies",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 'a viral, zoonotic, neglected tropical disease that causes tens of thousands of deaths annually, with 40% being children under 15'; dog bite statement.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Rabies, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-trachoma",
+      "title": "Trachoma",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/trachoma",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 'responsible for the blindness or visual impairment of about 1.9 million people'; 28 countries statement.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Trachoma, accessed 2026-12-04.\""
+    }
+  ]
+}

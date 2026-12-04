@@ -405,3 +405,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - Items 3 (the 175 single-source claims) and the remaining batches: pending, see B_QUEUE.md.
 - Batch Q2 done: research/batches/B_QUEUE_Q2.md. 7 records (bronchiectasis, vascular dementia, acute kidney injury, lung cancer, HIV, malaria, hepatitis B). Validator 99 records exit 0; claim checker 719 claims 0 hits.
 - Search statement rule: WHO index matches are worded "(cited)" only when the record cites that page; otherwise "(not cited; not read)". The suffix pass is applied to new records only.
+- Batch Q3 done: research/batches/B_QUEUE_Q3.md. 7 records. Validator 106 records exit 0; claim checker 748 claims 0 hits. NICE NG191 read, no treatment claim written.

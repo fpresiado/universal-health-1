@@ -1,0 +1,71 @@
+{
+  "id": "med:sexually-transmitted-infections",
+  "title": "[AI-assisted draft] Sexually transmitted infections: global burden, common infections and where to be treated (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sti-c1-daily",
+      "text": "The WHO STI fact sheet states that more than 1 million curable sexually transmitted infections are acquired every day worldwide in people aged 15 to 49, most of which are asymptomatic.",
+      "source_ids": [
+        "src-who-stis"
+      ],
+      "population": "People aged 15 to 49, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure read from the key facts; the fact sheet's year for it is as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sexually transmitted infections' returned NG68, NG221, QS178, QS156; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis) (cited); CDC https://www.cdc.gov/std/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sti-c2-curable",
+      "text": "The WHO STI fact sheet says that in 2020 there were an estimated 374 million new infections in people aged 15 to 49 with one of four curable STIs: chlamydia, gonorrhoea, syphilis and trichomoniasis.",
+      "source_ids": [
+        "src-who-stis"
+      ],
+      "population": "People aged 15 to 49, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's 2020 estimate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sexually transmitted infections' returned NG68, NG221, QS178, QS156; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis) (cited); CDC https://www.cdc.gov/std/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sti-c3-hsv2",
+      "text": "The WHO STI fact sheet estimates that 520 million people aged 15 to 49 have herpes simplex virus type 2 (HSV-2) infection, the main cause of genital herpes.",
+      "source_ids": [
+        "src-who-stis"
+      ],
+      "population": "People aged 15 to 49, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's estimate; the prevalence percentage on the page is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sexually transmitted infections' returned NG68, NG221, QS178, QS156; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis) (cited); CDC https://www.cdc.gov/std/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sti-c4-uk-nhs",
+      "text": "The NHS STI page says STIs are common, can be passed on during sex or through sexual contact, and can usually be treated at a sexual health clinic.",
+      "source_ids": [
+        "src-nhs-stis"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sexually transmitted infections' returned NG68, NG221, QS178, QS156; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis) (cited); CDC https://www.cdc.gov/std/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-stis",
+      "title": "Sexually transmitted infections (STIs)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: more than 1 million curable STIs acquired every day; 374 million new infections in 2020 with one of four curable STIs; HSV-2 prevalence statement.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Sexually transmitted infections (STIs), accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-stis",
+      "title": "Sexually transmitted infections (STIs)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/sexually-transmitted-infections-stis/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptoms sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

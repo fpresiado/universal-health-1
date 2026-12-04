@@ -1,0 +1,71 @@
+{
+  "id": "med:dengue",
+  "title": "[AI-assisted draft] Dengue: global burden, mosquito transmission and severity (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "den-c1-burden",
+      "text": "The WHO dengue fact sheet says about half of the world's population is now at risk of dengue, with an estimated 100 to 400 million infections occurring each year.",
+      "source_ids": [
+        "src-who-dengue"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure read from the key facts; the year is as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'dengue' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue (cited); CDC https://www.cdc.gov/dengue/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "den-c2-transmission",
+      "text": "The WHO dengue fact sheet says dengue is a viral infection transmitted to humans through the bite of infected mosquitoes.",
+      "source_ids": [
+        "src-who-dengue"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'dengue' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue (cited); CDC https://www.cdc.gov/dengue/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "den-c3-severity",
+      "text": "The WHO dengue fact sheet says most people who get dengue do not have symptoms, while some infections can cause severe cases and even death.",
+      "source_ids": [
+        "src-who-dengue"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts; the severe-dengue criteria are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'dengue' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue (cited); CDC https://www.cdc.gov/dengue/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "den-c4-daytime",
+      "text": "The NHS dengue page says the mosquitoes that carry the dengue virus bite during the day.",
+      "source_ids": [
+        "src-nhs-dengue"
+      ],
+      "population": "People in areas where dengue occurs",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'dengue' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue (cited); CDC https://www.cdc.gov/dengue/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-dengue",
+      "title": "Dengue and severe dengue",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: about half of the world's population at risk; 100 to 400 million infections each year; mosquito transmission; most people do not have symptoms.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Dengue and severe dengue, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-dengue",
+      "title": "Dengue",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/dengue/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: 'Dengue, also known as dengue fever, is an infection spread by mosquitoes.'; 'The mosquitoes that carry the dengue virus bite during the day.'",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

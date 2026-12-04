@@ -1,0 +1,82 @@
+{
+  "id": "med:hepatitis-c",
+  "title": "[AI-assisted draft] Hepatitis C: global burden, transmission, symptoms and cure (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hcv-c1-burden",
+      "text": "The WHO hepatitis C fact sheet states that globally an estimated 47 million people have chronic hepatitis C virus infection, with about 0.9 million new infections a year.",
+      "source_ids": [
+        "src-who-hepatitis-c"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's estimates; their years are as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hepatitis C' returned PH43, QS23, CG165, PH52; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hepatitis-c (cited); CDC https://www.cdc.gov/hepatitis-c/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hcv-c2-transmission",
+      "text": "The WHO hepatitis C fact sheet says most infection occurs through exposure to blood from unsafe injections and procedures in health care, unscreened blood transfusions, sharing needles and syringes among people who inject drugs, and sexual practices that lead to exposure to blood.",
+      "source_ids": [
+        "src-who-hepatitis-c"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the transmission paragraph. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hepatitis C' returned PH43, QS23, CG165, PH52; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hepatitis-c (cited); CDC https://www.cdc.gov/hepatitis-c/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hcv-c3-cure",
+      "text": "The WHO hepatitis C fact sheet says treatment can cure more than 95% of people with hepatitis C infection, but access to diagnosis and treatment is low.",
+      "source_ids": [
+        "src-who-hepatitis-c"
+      ],
+      "population": "People with hepatitis C infection",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts; access figures are not given on the page read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hepatitis C' returned PH43, QS23, CG165, PH52; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hepatitis-c (cited); CDC https://www.cdc.gov/hepatitis-c/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hcv-c4-symptoms",
+      "text": "The NHS hepatitis C page says many people have no symptoms, but that if it is not treated it can cause serious damage to the liver.",
+      "source_ids": [
+        "src-nhs-hepatitis-c"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the symptoms section. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hepatitis C' returned PH43, QS23, CG165, PH52; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hepatitis-c (cited); CDC https://www.cdc.gov/hepatitis-c/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hcv-c5-treatment",
+      "text": "The NHS page says treatment cures the infection for most people.",
+      "source_ids": [
+        "src-nhs-hepatitis-c"
+      ],
+      "population": "Adults with hepatitis C",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the treatment section. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'hepatitis C' returned PH43, QS23, CG165, PH52; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/hepatitis-c (cited); CDC https://www.cdc.gov/hepatitis-c/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-hepatitis-c",
+      "title": "Hepatitis C",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-c",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 47 million people with chronic HCV infection; about 0.9 million new infections per year; cure statement; transmission paragraph.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Hepatitis C, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-hepatitis-c",
+      "title": "Hepatitis C",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/hepatitis-c/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptoms sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "med:covid-19",
+  "title": "[AI-assisted draft] COVID-19: global burden, symptoms and vaccination (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cov-c1-burden",
+      "text": "The WHO COVID-19 fact sheet states that nearly 780 million cases and more than 7.1 million deaths due to COVID-19 have been reported worldwide since December 2019, and that the actual number is thought to be higher.",
+      "source_ids": [
+        "src-who-covid-19"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are reported counts; the fact sheet says the actual number is thought to be higher. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'COVID-19 coronavirus' returned NG191, NG188, NG164; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19) (cited); CDC https://www.cdc.gov/covid-19/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cov-c2-symptoms",
+      "text": "The WHO COVID-19 fact sheet says the most common symptoms reported for currently circulating variants are fever, chills and sore throat.",
+      "source_ids": [
+        "src-who-covid-19"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts; the variant list is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'COVID-19 coronavirus' returned NG191, NG188, NG164; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19) (cited); CDC https://www.cdc.gov/covid-19/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cov-c3-vaccine",
+      "text": "The WHO COVID-19 fact sheet says WHO continues to recommend COVID-19 vaccination using a risk-based approach.",
+      "source_ids": [
+        "src-who-covid-19"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'COVID-19 coronavirus' returned NG191, NG188, NG164; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19) (cited); CDC https://www.cdc.gov/covid-19/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cov-c4-nhs-symptoms",
+      "text": "The NHS COVID-19 page says the symptoms are very similar to those of other illnesses such as cold and flu, and that for some people the illness can be more serious and symptoms can last longer.",
+      "source_ids": [
+        "src-nhs-covid-19"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the symptoms section. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'COVID-19 coronavirus' returned NG191, NG188, NG164; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19) (cited); CDC https://www.cdc.gov/covid-19/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cov-c5-nhs-vaccine",
+      "text": "The NHS COVID-19 page says it is important to have the COVID-19 vaccine if eligible.",
+      "source_ids": [
+        "src-nhs-covid-19"
+      ],
+      "population": "Eligible people in the UK",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the page; eligibility rules are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'COVID-19 coronavirus' returned NG191, NG188, NG164; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19) (cited); CDC https://www.cdc.gov/covid-19/about/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-covid-19",
+      "title": "Coronavirus disease (COVID-19)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19)",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: nearly 780 million cases and more than 7.1 million deaths reported since December 2019; common symptoms; vaccination recommendation statement.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Coronavirus disease (COVID-19), accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-covid-19",
+      "title": "COVID-19",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/coronavirus-covid-19/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptoms sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

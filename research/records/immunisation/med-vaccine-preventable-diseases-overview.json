@@ -1,0 +1,71 @@
+{
+  "id": "med:vaccine-preventable-diseases-overview",
+  "title": "[AI-assisted draft] Vaccine-preventable diseases: coverage, zero-dose children and measles prevention (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "vpd-c1-zero-dose",
+      "text": "The WHO immunization coverage fact sheet states that globally in 2025 there were 13.5 million children missing out on any vaccination, so-called zero-dose children.",
+      "source_ids": [
+        "src-who-immunization-coverage"
+      ],
+      "population": "Children, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's 2025 estimate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'vaccine preventable diseases immunisation' returned NG218, PH36; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage (cited); CDC https://www.cdc.gov/vaccines/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vpd-c2-dtp3",
+      "text": "The WHO immunization coverage fact sheet says coverage of the third dose of the vaccine against diphtheria, tetanus and pertussis (DTP3) was 85% in 2025.",
+      "source_ids": [
+        "src-who-immunization-coverage"
+      ],
+      "population": "Children, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's 2025 coverage estimate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'vaccine preventable diseases immunisation' returned NG218, PH36; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage (cited); CDC https://www.cdc.gov/vaccines/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vpd-c3-measles",
+      "text": "The WHO immunization coverage fact sheet says community-wide vaccination is the most effective way to prevent measles.",
+      "source_ids": [
+        "src-who-immunization-coverage"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the measles sentence on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'vaccine preventable diseases immunisation' returned NG218, PH36; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage (cited); CDC https://www.cdc.gov/vaccines/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vpd-c4-nhs",
+      "text": "The NHS vaccinations page gives information about vaccinations for babies, children and adults, including why they are important and how to get them.",
+      "source_ids": [
+        "src-nhs-vaccinations"
+      ],
+      "population": "Babies, children and adults in the UK",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Describes the page's purpose; the schedule is not restated here. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'vaccine preventable diseases immunisation' returned NG218, PH36; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage (cited); CDC https://www.cdc.gov/vaccines/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-immunization-coverage",
+      "title": "Immunization coverage",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 13.5 million zero-dose children in 2025; DTP3 coverage statement; measles prevention statement.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Immunization coverage, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-vaccinations",
+      "title": "Vaccinations",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/vaccinations/",
+      "accessed": "2026-12-04",
+      "locator": "Overview page read on 2026-12-04: information about vaccinations for babies, children and adults.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
