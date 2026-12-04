@@ -1,0 +1,106 @@
+{
+  "id": "med:nosebleed-nhs",
+  "title": "[AI-assisted draft] Nosebleed (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "nb-n-common",
+      "text": "NHS says nosebleeds are common, particularly in children, and most can be easily treated at home.",
+      "source_ids": [
+        "src-nhs-nosebleed-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Nosebleed (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nb-n-cause",
+      "text": "NHS says the inside of the nose is easy to damage, and that is when nosebleeds happen.",
+      "source_ids": [
+        "src-nhs-nosebleed-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Nosebleed (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nb-n-causes",
+      "text": "NHS says nosebleeds can be caused by an injury or broken nose, conditions that affect the blood vessels or how the blood clots, and certain medicines such as warfarin.",
+      "source_ids": [
+        "src-nhs-nosebleed-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Nosebleed (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nb-n-unknown",
+      "text": "NHS says sometimes the cause of a nosebleed is unknown.",
+      "source_ids": [
+        "src-nhs-nosebleed-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Nosebleed (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nb-n-pack",
+      "text": "NHS says if the usual treatment is not possible, a doctor might pack the nose with ribbon gauze or sponge to stop the bleeding.",
+      "source_ids": [
+        "src-nhs-nosebleed-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Nosebleed (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nb-n-hosp",
+      "text": "NHS says a person may need to stay in hospital for a day or two after a nosebleed that needs this kind of treatment.",
+      "source_ids": [
+        "src-nhs-nosebleed-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Nosebleed (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nb-n-cream",
+      "text": "NHS says a doctor may prescribe an antiseptic cream to use inside the nose once the nosebleed has stopped, and the ingredients should be checked first, as the cream may not suit a person with a peanut or soya allergy.",
+      "source_ids": [
+        "src-nhs-nosebleed-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Nosebleed (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nosebleed-nhs-coverage",
+      "text": "Covers how common nosebleeds are, their causes including medicines, and the hospital and aftercare treatments the page describes (NHS). The extracted NHS text is incomplete: it omits the first-aid steps and the conditions for urgent help, so those are not recorded. The video link and the shared footer are not repeated.",
+      "source_ids": [
+        "src-nhs-nosebleed-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-nosebleed-nhs-n",
+      "title": "Nosebleed (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/nosebleed/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 2045).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
