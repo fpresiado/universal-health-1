@@ -1,0 +1,92 @@
+{
+  "id": "med:breast-cancer",
+  "title": "[AI-assisted draft] Breast cancer: definition and types, symptoms, risk factors, prevention, diagnosis, treatment overview",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bc-c1-definition",
+      "text": "MedlinePlus says breast cancer is a cancer that starts in breast tissue, when cells in the breast change and grow out of control, and that these extra cells can form a mass called a tumour. It says a cancer that does not spread beyond the breast is called in situ, and one that spreads outside the breast is called invasive. MedlinePlus says breast cancer is the second most common type of cancer in women in the United States and that it can rarely affect men. The NHS page says anyone can get breast cancer and that it is not always clear what causes it.",
+      "source_ids": ["src-nhs-breast-cancer", "src-medlineplus-breast-cancer"],
+      "population": "Mainly women; rarely men (MedlinePlus); anyone can get it (NHS)",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Definitions from two pages with no evidence grade. The US frequency statement is MedlinePlus's own and is not a UK figure. Not clinically reviewed."
+    },
+    {
+      "id": "bc-c2-symptoms",
+      "text": "The NHS page says symptoms of breast cancer in women may include a lump or swelling in the breast, chest or armpit; a change in the skin of the breast such as dimpling; a change in skin colour; a change in size or shape of one or both breasts; nipple discharge (if not pregnant or breastfeeding), which may contain blood; and a change in the shape or look of the nipple, such as turning inwards, or a rash on it. The NHS page says pain may occur with these symptoms but can also occur without them, and that breast pain by itself is not usually a symptom of breast cancer. MedlinePlus lists a new lump or thickening in or near the breast or armpit, a change in the size or shape of the breast, a dimple or puckering in the skin, a nipple turned inward, nipple discharge other than breast milk, scaly, red or swollen skin of the nipple or breast, and pain in any area of the breast.",
+      "source_ids": ["src-nhs-breast-cancer", "src-medlineplus-breast-cancer"],
+      "population": "Women (NHS wording); MedlinePlus lists symptoms for all people with breasts",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Symptom lists from two pages that differ in scope and wording; both are recorded and not reconciled. No evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "bc-c3-risk-factors",
+      "text": "The NHS page says a person may be more likely to get breast cancer if they are over 50, have dense breast tissue, have relatives who have had breast or ovarian cancer (including an inherited faulty gene such as a BRCA gene), have certain breast conditions, have higher levels of the hormones oestrogen, progesterone or testosterone, started periods before the age of 12, went through the menopause after turning 55, have not given birth or had a first birth after 30, did not breastfeed, or have used the contraceptive pill in the last 10 years or take hormone replacement therapy (the NHS page says these only slightly increase the risk). It says smoking is linked to many breast cancers. MedlinePlus lists older age, a history of breast cancer or benign breast disease, inherited BRCA1 or BRCA2 changes, dense breast tissue, a reproductive history that leads to more exposure to oestrogen, radiation therapy to the breast or chest, obesity and drinking alcohol.",
+      "source_ids": ["src-nhs-breast-cancer", "src-medlineplus-breast-cancer"],
+      "population": "Women (NHS wording); risk lists as each page gives them",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Risk-factor lists from two pages with no evidence grade and no risk ratios. The age and time thresholds (over 50, before 12, after 55, after 30, last 10 years) are as the NHS page states them and are flagged for clinical review. Not clinically reviewed."
+    },
+    {
+      "id": "bc-c4-prevention",
+      "text": "The NHS page says breast cancer cannot always be prevented, that going for breast screening (mammogram) when invited can help find cancers too small to see or feel, and that a person can lower their chance by trying to cut down on alcohol and avoid drinking more than 14 units a week, trying to lose weight if overweight, trying to quit smoking, and talking to a GP if worried about the effect of the contraceptive pill or hormone replacement therapy on their risk.",
+      "source_ids": ["src-nhs-breast-cancer"],
+      "population": "Women (NHS wording)",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Prevention advice from a patient-information page with no evidence grade. The 14-unit weekly alcohol figure is recorded as the NHS page states it and is flagged for clinical review. Not clinically reviewed."
+    },
+    {
+      "id": "bc-c5-diagnosis",
+      "text": "The NHS page says a person may be referred to a breast clinic if a GP thinks they may have breast cancer symptoms, or after an abnormal breast screening result, and that the clinic may carry out an examination of the breasts, a mammogram, an ultrasound, and a biopsy (a small sample of cells, usually taken with a needle) that also looks for certain proteins in the cancer cells to help decide treatment. MedlinePlus lists a physical exam including a clinical breast exam, a medical history, imaging tests such as a mammogram, ultrasound or MRI, a breast biopsy, and blood chemistry tests. MedlinePlus says that if cancer is found, further tests on the cancer cells can include genetic tests (for example for BRCA and TP53 genes) and a HER2 test.",
+      "source_ids": ["src-nhs-breast-cancer", "src-medlineplus-breast-cancer"],
+      "population": "Women (NHS wording); all people with breasts (MedlinePlus)",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Diagnostic descriptions from two pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "bc-c6-treatment-overview",
+      "text": "The NHS page says the treatment for breast cancer depends on the size and type of the cancer, where it is, whether it has spread to other parts of the body, and the person's general health. It says surgery is usually the main treatment for breast cancer in women and people with breasts, and that other common treatments include chemotherapy, radiotherapy, hormone therapy, targeted medicines and immunotherapy. It says the specialist team will explain the treatments and their side effects and make a treatment plan with the person.",
+      "source_ids": ["src-nhs-breast-cancer"],
+      "population": "Women and people with breasts (NHS wording)",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview from the NHS page only. The MedlinePlus treatment sections were not read in full, so nothing is recorded from them. No drug names, doses or outcome figures are recorded. Not clinically reviewed."
+    },
+    {
+      "id": "bc-c7-when-to-seek-help",
+      "text": "The NHS page lists the following situations in a list, presented as reasons to get checked: a lump or swelling in the breast, chest or armpit; any change in the breasts or nipples that is not normal for the person; and breast or armpit pain together with other people in the family who have had breast cancer or ovarian cancer. The NHS page says a person with symptoms they are worried about should talk to their specialists, and that they do not need to wait for their next check-up.",
+      "source_ids": ["src-nhs-breast-cancer"],
+      "population": "Women and people with breasts (NHS wording)",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "The structured-data text used for the NHS page did not carry the list heading, so the list is recorded as a list of reasons to get checked without a heading attribution. Flagged for clinical review. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-breast-cancer",
+      "title": "Breast cancer",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/breast-cancer/",
+      "accessed": "2026-12-04",
+      "published": "2024-03-15",
+      "locator": "Structured-data text read (the rendered main block was not extracted from the static HTML): symptoms, causes, prevention, diagnosis, medical treatments, support. Page dateModified 2024-03-15. The page text read does not carry a last-reviewed date.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-breast-cancer",
+      "title": "Breast cancer",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/breastcancer.html",
+      "accessed": "2026-12-04",
+      "published": "2026-08-03",
+      "locator": "Summary section read (what breast cancer is, types, causes, who is at risk, signs and symptoms, diagnosis). Treatment sections were not read in full. Page states 'Last updated August 3, 2026'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
