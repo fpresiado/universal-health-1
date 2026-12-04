@@ -197,6 +197,7 @@ DUPLICATE_PAIRS = [
     ("med:malaria-medlineplus", "med:malaria", "X-204"),
     ("med:malnutrition-medlineplus-nhs", "med:malnutrition", "X-209"),
     ("med:measles-medlineplus-nhs", "med:measles", "X-215"),
+    ("med:mers-nhs", "med:mers-who", "X-226"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -298,6 +299,15 @@ RELATED_PAIRS = [
     ("med:methamphetamine-medlineplus", "med:cocaine-medlineplus", "X-223"),
     ("med:metabolic-disorders-medlineplus", "med:metabolic-syndrome-medlineplus-nhs", "X-224"),
     ("med:menstruation-medlineplus", "med:menstrual-health-who", "X-225"),
+    ("med:mitral-valve-prolapse-medlineplus", "med:heart-valve-diseases-medlineplus", "X-227"),
+    ("med:minerals-medlineplus", "med:b-vitamins-medlineplus", "X-228"),
+    ("med:mild-cognitive-impairment-medlineplus", "med:alzheimers-disease-medlineplus", "X-229"),
+    ("med:mobility-aids-medlineplus", "med:disabilities-medlineplus", "X-230"),
+    ("med:mortons-neuroma-nhs", "med:foot-health-medlineplus", "X-231"),
+    ("med:moles-medlineplus-nhs", "med:melanoma-skin-cancer", "X-232"),
+    ("med:molds-medlineplus", "med:indoor-air-pollution-medlineplus", "X-233"),
+    ("med:mood-disorders-medlineplus", "med:depression", "X-234"),
+    ("med:motion-sickness-medlineplus-nhs", "med:dizziness-and-vertigo-medlineplus", "X-235"),
 ]
 
 

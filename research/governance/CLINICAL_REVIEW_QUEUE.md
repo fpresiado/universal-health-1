@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1225 committed records at HEAD 2ab628c)
+## 4. Record review priority (generated 2026-12-04 from the 1237 committed records at HEAD fb3f925)
 
-Priority counts: HIGH 943, MEDIUM 0, LOW 282 (1225 records). Records committed before batches 157 and 158 (1215 at 7eaf2ca): HIGH 935, LOW 280. B-GAP batches 157 and 158 (10 records): HIGH 8, LOW 2.
+Priority counts: HIGH 952, MEDIUM 0, LOW 285 (1237 records). Records committed before batches 159 and 160 (1225 at 2ab628c): HIGH 943, LOW 282. B-GAP batches 159 and 160 (12 records): HIGH 9, LOW 3.
 
 HIGH = safety-priority record. The rule has three parts, any one of which is enough: (a) the record is in the safety folder list; (b) a claim's text matches the keyword list (medicine, dose, drug, overdose, poison, self-harm, pregnancy, breastfeeding, infant, child, newborn, paediatric, emergency, emergency numbers, interaction, contraindication, herbal, supplement, antibiotic, vaccine, cancer, tumour); (c) a claim carries dose text: a number followed by mg, mcg, µg, g, ml, mL, units, IU, mmol or %, or the words dose, dosage or dosing. Rule (c) was added in this pass, so every dose-bearing claim is HIGH; 180 records carry dose text. The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. Open items count conflicting, unverified and not-retrieved claim flags in each record. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). The Added column names the B-GAP batch that added the record (base set: -).
 
@@ -869,14 +869,23 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:mental-health-medlineplus-who | mental-health | HIGH | yes: keywords: child | psychiatrist or mental-health clinician | none | 1 | B-GAP 21-37 |
 | med:mercury-medlineplus | environmental-occupational | HIGH | yes: keywords: pregnan | occupational physician or public health clinician | none | - | B-GAP 38-57 |
 | med:mercury-who | environmental-occupational | HIGH | yes: keywords: child, vaccin | occupational physician or public health clinician | none | 1 | B-GAP 64 |
+| med:mers-nhs | infectious-disease | HIGH | yes: keywords: 111, 999, vaccin | infectious diseases physician or GP | none | - | B-GAP batch 159 |
 | med:mers-who | respiratory | HIGH | yes: keywords: vaccin; dose text | respiratory physician or GP | none | 1 | B-GAP 38-57 |
 | med:mesothelioma-medlineplus | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
 | med:metabolic-syndrome-medlineplus-nhs | metabolic | HIGH | yes: keywords: cancer, medicine | GP or relevant specialist | none | - | B-GAP batch 158 |
 | med:migraine | neurological | HIGH | yes: keywords: 111, contraindicat, medication, medicine, neonat, pregnan | neurologist | none | 1 | - |
+| med:mild-cognitive-impairment-medlineplus | neurological | HIGH | yes: keywords: drug, medicine | neurologist | none | - | B-GAP batch 159 |
 | med:millennium-development-goals-who | preventive-screening | HIGH | yes: keywords: child; dose text | public health clinician | none | 1 | B-GAP 38-57 |
+| med:minerals-medlineplus | nutrition | HIGH | yes: keywords: medicine, supplement | dietitian or public health nutritionist | none | - | B-GAP batch 159 |
 | med:miscarriage | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: breastfe, paediatric, pregnan; dose text | obstetrician or midwife (neonatal: neonatologist) | 2 conflicting, 2 not retrieved | - | - |
+| med:mitochondrial-diseases-medlineplus | metabolic | HIGH | yes: keywords: infant, supplement | GP or relevant specialist | none | - | B-GAP batch 159 |
+| med:mitral-valve-prolapse-medlineplus | cardiovascular | HIGH | yes: keywords: antibiotic | cardiologist or GP | none | - | B-GAP batch 159 |
 | med:molar-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: cancer, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
+| med:moles-medlineplus-nhs | dermatology | HIGH | yes: keywords: cancer | dermatologist | none | - | B-GAP batch 160 |
+| med:molluscum-contagiosum-nhs | dermatology | HIGH | yes: keywords: child | dermatologist | none | - | B-GAP batch 160 |
+| med:mood-disorders-medlineplus | mental-health | HIGH | yes: keywords: medication | psychiatrist or mental-health clinician | none | - | B-GAP batch 160 |
 | med:mosquito-bites | emergency-injury | HIGH | yes: folder; keywords: vaccin | emergency medicine physician | none | - | B-GAP 21-37 |
+| med:motion-sickness-medlineplus-nhs | ear-nose-throat | HIGH | yes: keywords: child | GP or relevant specialist | none | - | B-GAP batch 160 |
 | med:mouth-ulcers | dental-oral-health | HIGH | yes: keywords: antibiotic | dentist | none | - | - |
 | med:mpox-medlineplus | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | B-GAP 38-57 |
 | med:mpox-nhs-who | infectious-disease | HIGH | yes: keywords: pregnan, vaccin | infectious diseases physician or GP | none | 1 | B-GAP 64 |
@@ -1318,6 +1327,9 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:mental-health-strengthening-who | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 | B-GAP 38-57 |
 | med:metabolic-disorders-medlineplus | metabolic | LOW | no | GP or relevant specialist | none | - | B-GAP batch 158 |
 | med:methamphetamine-medlineplus | substance-use | LOW | no | GP or relevant specialist | none | - | B-GAP batch 158 |
+| med:mobility-aids-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP batch 159 |
+| med:molds-medlineplus | environmental-health | LOW | no | GP or relevant specialist | none | - | B-GAP batch 160 |
+| med:mortons-neuroma-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 160 |
 | med:multiple-sclerosis | neurological | LOW | no | neurologist | none | 1 | - |
 | med:mycetoma-who | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:nhs-health-check | preventive-screening | LOW | no | public health clinician | none | - | - |

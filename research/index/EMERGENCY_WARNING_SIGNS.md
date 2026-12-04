@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (57 claims)
+## 111 (58 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -32,6 +32,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hepatitis` / `hep-n-urgent`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:legionnaires-disease-medlineplus-nhs` / `leg-n-urgent`
+- `med:mers-nhs` / `mers-n-urgent`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c6-urgent`
 - `med:kidney-infection-nhs` / `ki-n-111`
@@ -71,7 +72,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
 
-## 999 (58 claims)
+## 999 (59 claims)
 - `med:colic-nhs` / `col-c8-emergency`
 - `med:allergies-nhs` / `all-c3-anaphylaxis`
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
@@ -104,6 +105,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:long-qt-syndrome-nhs` / `long-qt-syndrome-nhs-coverage`
 - `med:anaphylaxis-medlineplus-nhs` / `ana-c6-999`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
+- `med:mers-nhs` / `mers-n-999`
 - `med:sepsis` / `sep-c5-urgent`
 - `med:toxic-shock-syndrome` / `tss-c3-action`
 - `med:tuberculosis` / `tb-c9-emergency`
@@ -237,7 +239,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (62 claims)
+## urgent (65 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -269,6 +271,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:legionnaires-disease-medlineplus-nhs` / `leg-n-urgent`
 - `med:legionnaires-disease-medlineplus-nhs` / `legionnaires-disease-medlineplus-nhs-coverage`
+- `med:mers-nhs` / `mers-n-rare`
+- `med:mers-nhs` / `mers-n-urgent`
+- `med:mers-nhs` / `mers-nhs-coverage`
 - `med:toxic-shock-syndrome` / `tss-c2-onset`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c6-urgent`

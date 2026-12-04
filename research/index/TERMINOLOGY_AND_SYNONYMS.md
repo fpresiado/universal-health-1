@@ -461,6 +461,13 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:mesothelioma-medlineplus`
 - MedlinePlus — `med:metabolic-disorders-medlineplus`
 - MedlinePlus — `med:methamphetamine-medlineplus`
+- MedlinePlus — `med:mild-cognitive-impairment-medlineplus`
+- MedlinePlus — `med:minerals-medlineplus`
+- MedlinePlus — `med:mitochondrial-diseases-medlineplus`
+- MedlinePlus — `med:mitral-valve-prolapse-medlineplus`
+- MedlinePlus — `med:mobility-aids-medlineplus`
+- MedlinePlus — `med:molds-medlineplus`
+- MedlinePlus — `med:mood-disorders-medlineplus`
 - MedlinePlus — `med:mpox-medlineplus`
 - MedlinePlus — `med:multiple-myeloma-medlineplus`
 - MedlinePlus — `med:nasal-cancer-medlineplus`
@@ -559,6 +566,8 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus, NHS — `med:measles-medlineplus-nhs`
 - MedlinePlus, NHS — `med:medication-safety-overview`
 - MedlinePlus, NHS — `med:metabolic-syndrome-medlineplus-nhs`
+- MedlinePlus, NHS — `med:moles-medlineplus-nhs`
+- MedlinePlus, NHS — `med:motion-sickness-medlineplus-nhs`
 - MedlinePlus, NHS — `med:pulmonary-embolism-medlineplus-nhs`
 - MedlinePlus, NHS, WHO — `med:botulism-medlineplus-nhs-who`
 - MedlinePlus, NHS, WHO fact sheet — `med:scabies-medlineplus-nhs-who`
@@ -572,6 +581,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus, WHO fact sheet — `med:west-nile-virus-medlineplus-who`
 - MedlinePlus, WHO fact sheet — `med:wildfires-medlineplus-who`
 - MedlinePlus; NHS pages not found — `med:choking`
+- MERS — `med:mers-nhs`
 - MERS — `med:mers-who`
 - network meta-analysis — `med:allergic-rhinitis`
 - network meta-analysis — `med:benign-prostatic-hyperplasia-alpha-blockers`
@@ -817,6 +827,9 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:mastoiditis-nhs`
 - NHS — `med:medically-unexplained-symptoms-nhs`
 - NHS — `med:meniscus-tear-nhs`
+- NHS — `med:mers-nhs`
+- NHS — `med:molluscum-contagiosum-nhs`
+- NHS — `med:mortons-neuroma-nhs`
 - NHS — `med:mouth-ulcers`
 - NHS — `med:nasopharyngeal-cancer-nhs`
 - NHS — `med:nephrotic-syndrome`

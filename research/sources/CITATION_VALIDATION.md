@@ -19,9 +19,9 @@ Method as section 28. All 12 URLs fetched for this pass and returned HTTP 200; a
 | https://medlineplus.gov/lipidmetabolismdisorders.html | 200 | 2025-06-22 | medlineplus 'Last updated' |
 | https://medlineplus.gov/limbloss.html | 200 | 2025-03-21 | medlineplus 'Last updated' |
 
-## 33. B-GAP batches 152 to 158: citation dates and HTTP status (pin 2ab628c, 40 new records, 46 unique URLs)
+## 33. B-GAP batches 152 to 160: citation dates and HTTP status (pin fb3f925, 52 new records, 60 unique URLs)
 
-Method as section 28. Batches 152 to 156 were fetched at pins 4a25a8c and 7eaf2ca (records unchanged between pins) and batches 157 and 158 at 2ab628c. All 46 unique URLs returned HTTP 200 and all dates were extracted. The 40 records carry no published field, so no published-date comparison applies (only NICE sources carry one).
+Method as section 28. Batches 152 to 156 were fetched at pins 4a25a8c and 7eaf2ca (records unchanged between pins), batches 157 and 158 at 2ab628c, and batches 159 and 160 at fb3f925. All 60 unique URLs returned HTTP 200 and all dates were extracted. The 52 records carry no published field, so no published-date comparison applies (only NICE sources carry one).
 
 | URL | HTTP | Extracted date | Method |
 |---|---|---|---|
@@ -71,3 +71,17 @@ Method as section 28. Batches 152 to 156 were fetched at pins 4a25a8c and 7eaf2c
 | https://medlineplus.gov/memory.html | 200 | 2026-09-29 | medlineplus 'Last updated' |
 | https://medlineplus.gov/methamphetamine.html | 200 | 2024-10-12 | medlineplus 'Last updated' |
 | https://medlineplus.gov/menstruation.html | 200 | 2026-05-28 | medlineplus 'Last updated' |
+| https://medlineplus.gov/mitralvalveprolapse.html | 200 | 2024-05-20 | medlineplus 'Last updated' |
+| https://medlineplus.gov/moles.html | 200 | 2026-07-20 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/moles/ | 200 | 2026-07-29 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/molluscum-contagiosum/ | 200 | 2026-05-20 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/motionsickness.html | 200 | 2024-09-23 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/motion-sickness/ | 200 | 2025-05-23 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/molds.html | 200 | 2026-08-30 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-mers/ | 200 | 2025-12-09 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/mooddisorders.html | 200 | 2026-01-12 | medlineplus 'Last updated' |
+| https://medlineplus.gov/mitochondrialdiseases.html | 200 | 2025-12-21 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/mortons-neuroma/ | 200 | 2026-04-13 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/mildcognitiveimpairment.html | 200 | 2018-10-22 | medlineplus 'Last updated' |
+| https://medlineplus.gov/minerals.html | 200 | 2024-07-17 | medlineplus 'Last updated' |
+| https://medlineplus.gov/mobilityaids.html | 200 | 2024-12-10 | medlineplus 'Last updated' |

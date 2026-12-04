@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "2ab628c",
+ "generated_from_commit": "fb3f925",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -5740,12 +5740,12 @@
    "slug": "middle-east-respiratory-syndrome-mers",
    "name": "Middle East respiratory syndrome (MERS)",
    "url": "https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-mers/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:mers-who"
+   "covered": true,
+   "cited_by": [
+    "med:mers-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "lungs and breathing"
   },
@@ -5796,8 +5796,10 @@
    "slug": "moles",
    "name": "Moles",
    "url": "https://www.nhs.uk/conditions/moles/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:moles-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5808,8 +5810,10 @@
    "slug": "molluscum-contagiosum",
    "name": "Molluscum contagiosum",
    "url": "https://www.nhs.uk/conditions/molluscum-contagiosum/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:molluscum-contagiosum-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5820,8 +5824,10 @@
    "slug": "mortons-neuroma",
    "name": "Morton's neuroma",
    "url": "https://www.nhs.uk/conditions/mortons-neuroma/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mortons-neuroma-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5832,8 +5838,10 @@
    "slug": "motion-sickness",
    "name": "Motion sickness",
    "url": "https://www.nhs.uk/conditions/motion-sickness/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:motion-sickness-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20862,8 +20870,10 @@
    "slug": "mildcognitiveimpairment",
    "name": "Mild Cognitive Impairment",
    "url": "https://medlineplus.gov/mildcognitiveimpairment.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mild-cognitive-impairment-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20874,8 +20884,10 @@
    "slug": "minerals",
    "name": "Minerals",
    "url": "https://medlineplus.gov/minerals.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:minerals-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20900,8 +20912,10 @@
    "slug": "mitochondrialdiseases",
    "name": "Mitochondrial Diseases",
    "url": "https://medlineplus.gov/mitochondrialdiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mitochondrial-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20912,8 +20926,10 @@
    "slug": "mitralvalveprolapse",
    "name": "Mitral Valve Prolapse",
    "url": "https://medlineplus.gov/mitralvalveprolapse.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mitral-valve-prolapse-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20924,8 +20940,10 @@
    "slug": "mobilityaids",
    "name": "Mobility Aids",
    "url": "https://medlineplus.gov/mobilityaids.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mobility-aids-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20936,8 +20954,10 @@
    "slug": "molds",
    "name": "Molds",
    "url": "https://medlineplus.gov/molds.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:molds-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20948,8 +20968,10 @@
    "slug": "moles",
    "name": "Moles",
    "url": "https://medlineplus.gov/moles.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:moles-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20960,8 +20982,10 @@
    "slug": "mooddisorders",
    "name": "Mood Disorders",
    "url": "https://medlineplus.gov/mooddisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mood-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20986,8 +21010,10 @@
    "slug": "motionsickness",
    "name": "Motion Sickness",
    "url": "https://medlineplus.gov/motionsickness.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:motion-sickness-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

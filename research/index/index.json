@@ -4861,6 +4861,11 @@
    "title": "Methamphetamine (MedlinePlus)"
   },
   {
+   "file": "research/records/infectious-disease/med-mers-nhs.json",
+   "record": "med:mers-nhs",
+   "title": "Middle East respiratory syndrome (MERS) (NHS)"
+  },
+  {
    "file": "research/records/respiratory/med-mers-who.json",
    "record": "med:mers-who",
    "title": "Middle East respiratory syndrome (MERS) (WHO fact sheet)"
@@ -4871,9 +4876,19 @@
    "title": "Migraine: definition, burden, symptoms and phases, triggers, diagnosis, treatment overview, self-care, urgent advice"
   },
   {
+   "file": "research/records/neurological/med-mild-cognitive-impairment-medlineplus.json",
+   "record": "med:mild-cognitive-impairment-medlineplus",
+   "title": "Mild Cognitive Impairment (MedlinePlus)"
+  },
+  {
    "file": "research/records/preventive-screening/med-millennium-development-goals-who.json",
    "record": "med:millennium-development-goals-who",
    "title": "Millennium Development Goals (WHO fact sheet, no longer updated)"
+  },
+  {
+   "file": "research/records/nutrition/med-minerals-medlineplus.json",
+   "record": "med:minerals-medlineplus",
+   "title": "Minerals (MedlinePlus)"
   },
   {
    "file": "research/records/reproductive-maternal-neonatal/med-miscarriage.json",
@@ -4881,14 +4896,59 @@
    "title": "Miscarriage: definition, symptoms and urgent advice, causes and risk factors, diagnosis and treatment options, recovery and recurrence"
   },
   {
+   "file": "research/records/metabolic/med-mitochondrial-diseases-medlineplus.json",
+   "record": "med:mitochondrial-diseases-medlineplus",
+   "title": "Mitochondrial Diseases (MedlinePlus)"
+  },
+  {
+   "file": "research/records/cardiovascular/med-mitral-valve-prolapse-medlineplus.json",
+   "record": "med:mitral-valve-prolapse-medlineplus",
+   "title": "Mitral Valve Prolapse (MedlinePlus)"
+  },
+  {
+   "file": "research/records/rehabilitation/med-mobility-aids-medlineplus.json",
+   "record": "med:mobility-aids-medlineplus",
+   "title": "Mobility Aids (MedlinePlus)"
+  },
+  {
    "file": "research/records/reproductive-maternal-neonatal/med-molar-pregnancy.json",
    "record": "med:molar-pregnancy",
    "title": "Molar pregnancy"
   },
   {
+   "file": "research/records/environmental-health/med-molds-medlineplus.json",
+   "record": "med:molds-medlineplus",
+   "title": "Molds (MedlinePlus)"
+  },
+  {
+   "file": "research/records/dermatology/med-moles-medlineplus-nhs.json",
+   "record": "med:moles-medlineplus-nhs",
+   "title": "Moles (MedlinePlus, NHS)"
+  },
+  {
+   "file": "research/records/dermatology/med-molluscum-contagiosum-nhs.json",
+   "record": "med:molluscum-contagiosum-nhs",
+   "title": "Molluscum contagiosum (NHS)"
+  },
+  {
+   "file": "research/records/mental-health/med-mood-disorders-medlineplus.json",
+   "record": "med:mood-disorders-medlineplus",
+   "title": "Mood Disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-mortons-neuroma-nhs.json",
+   "record": "med:mortons-neuroma-nhs",
+   "title": "Morton's neuroma (NHS)"
+  },
+  {
    "file": "research/records/emergency-injury/med-mosquito-bites.json",
    "record": "med:mosquito-bites",
    "title": "Mosquito bites"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-motion-sickness-medlineplus-nhs.json",
+   "record": "med:motion-sickness-medlineplus-nhs",
+   "title": "Motion sickness (MedlinePlus, NHS)"
   },
   {
    "file": "research/records/dental-oral-health/med-mouth-ulcers.json",
@@ -7559,6 +7619,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:mers-nhs",
+   "b": "med:mers-who",
+   "reason": "duplicate topic; both kept (X-226)",
+   "shared_sources": []
+  },
+  {
    "a": "med:metabolic-disorders-medlineplus",
    "b": "med:metabolic-syndrome-medlineplus-nhs",
    "reason": "related topic; cross-reference only (X-224)",
@@ -7576,6 +7642,60 @@
    "shared_sources": [
     "src-nice-cg150"
    ]
+  },
+  {
+   "a": "med:mild-cognitive-impairment-medlineplus",
+   "b": "med:alzheimers-disease-medlineplus",
+   "reason": "related topic; cross-reference only (X-229)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:minerals-medlineplus",
+   "b": "med:b-vitamins-medlineplus",
+   "reason": "related topic; cross-reference only (X-228)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:mitral-valve-prolapse-medlineplus",
+   "b": "med:heart-valve-diseases-medlineplus",
+   "reason": "related topic; cross-reference only (X-227)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:mobility-aids-medlineplus",
+   "b": "med:disabilities-medlineplus",
+   "reason": "related topic; cross-reference only (X-230)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:molds-medlineplus",
+   "b": "med:indoor-air-pollution-medlineplus",
+   "reason": "related topic; cross-reference only (X-233)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:moles-medlineplus-nhs",
+   "b": "med:melanoma-skin-cancer",
+   "reason": "related topic; cross-reference only (X-232)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:mood-disorders-medlineplus",
+   "b": "med:depression",
+   "reason": "related topic; cross-reference only (X-234)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:mortons-neuroma-nhs",
+   "b": "med:foot-health-medlineplus",
+   "reason": "related topic; cross-reference only (X-231)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:motion-sickness-medlineplus-nhs",
+   "b": "med:dizziness-and-vertigo-medlineplus",
+   "reason": "related topic; cross-reference only (X-235)",
+   "shared_sources": []
   },
   {
    "a": "med:mpox-nhs-who",
@@ -7814,6 +7934,10 @@
    {
     "claim": "leg-n-urgent",
     "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "mers-n-urgent",
+    "record": "med:mers-nhs"
    },
    {
     "claim": "tb-c9-emergency",
@@ -8090,6 +8214,10 @@
    {
     "claim": "flu-c7-when-to-get-help",
     "record": "med:influenza-seasonal"
+   },
+   {
+    "claim": "mers-n-999",
+    "record": "med:mers-nhs"
    },
    {
     "claim": "sep-c5-urgent",
@@ -8734,6 +8862,18 @@
     "record": "med:legionnaires-disease-medlineplus-nhs"
    },
    {
+    "claim": "mers-n-rare",
+    "record": "med:mers-nhs"
+   },
+   {
+    "claim": "mers-n-urgent",
+    "record": "med:mers-nhs"
+   },
+   {
+    "claim": "mers-nhs-coverage",
+    "record": "med:mers-nhs"
+   },
+   {
     "claim": "tss-c2-onset",
     "record": "med:toxic-shock-syndrome"
    },
@@ -8947,6 +9087,7 @@
    "med:ischemic-stroke-medlineplus",
    "med:ldl-bad-cholesterol-medlineplus",
    "med:low-blood-pressure-nhs",
+   "med:mitral-valve-prolapse-medlineplus",
    "med:pulmonary-embolism-medlineplus-nhs",
    "med:rheumatic-heart-disease-who",
    "med:statins",
@@ -9032,6 +9173,8 @@
    "med:lichen-planus-nhs",
    "med:lichen-sclerosus-nhs",
    "med:lipoma-nhs",
+   "med:moles-medlineplus-nhs",
+   "med:molluscum-contagiosum-nhs",
    "med:psoriasis",
    "med:ringworm-who",
    "med:rosacea",
@@ -9055,7 +9198,8 @@
    "med:labyrinthitis-nhs",
    "med:laryngitis-nhs",
    "med:mastoiditis-nhs",
-   "med:menieres-disease-medlineplus"
+   "med:menieres-disease-medlineplus",
+   "med:motion-sickness-medlineplus-nhs"
   ],
   "emergency-injury": [
    "med:acid-and-chemical-burns",
@@ -9158,6 +9302,7 @@
    "med:air-pollution-medlineplus",
    "med:electromagnetic-fields-medlineplus",
    "med:indoor-air-pollution-medlineplus",
+   "med:molds-medlineplus",
    "med:wildfires-medlineplus-who"
   ],
   "environmental-occupational": [
@@ -9528,6 +9673,7 @@
    "med:meningitis-medlineplus",
    "med:meningitis",
    "med:meningococcal-disease-medlineplus",
+   "med:mers-nhs",
    "med:mpox-medlineplus",
    "med:mpox-nhs-who",
    "med:multidrug-resistant-gonorrhoea",
@@ -9664,6 +9810,7 @@
    "med:mental-health-in-emergencies",
    "med:mental-health-medlineplus-who",
    "med:mental-health-strengthening-who",
+   "med:mood-disorders-medlineplus",
    "med:obsessive-compulsive-disorder-medlineplus",
    "med:obsessive-compulsive-disorder",
    "med:older-adult-mental-health-medlineplus",
@@ -9698,7 +9845,8 @@
    "med:how-to-prevent-diabetes-medlineplus",
    "med:lipid-metabolism-disorders-medlineplus",
    "med:metabolic-disorders-medlineplus",
-   "med:metabolic-syndrome-medlineplus-nhs"
+   "med:metabolic-syndrome-medlineplus-nhs",
+   "med:mitochondrial-diseases-medlineplus"
   ],
   "musculoskeletal": [
    "med:bakers-cyst-nhs",
@@ -9751,6 +9899,7 @@
    "med:low-back-pain",
    "med:mallet-finger-nhs",
    "med:meniscus-tear-nhs",
+   "med:mortons-neuroma-nhs",
    "med:osteoarthritis-who",
    "med:osteoarthritis",
    "med:osteoporosis",
@@ -9795,6 +9944,7 @@
    "med:leukodystrophies-medlineplus",
    "med:memory-medlineplus",
    "med:migraine",
+   "med:mild-cognitive-impairment-medlineplus",
    "med:multiple-sclerosis",
    "med:parkinsons-disease",
    "med:seizures",
@@ -9836,6 +9986,7 @@
    "med:iron-medlineplus",
    "med:malnutrition-medlineplus-nhs",
    "med:malnutrition",
+   "med:minerals-medlineplus",
    "med:nutrition-support-adults",
    "med:obesity-children-young-people",
    "med:obesity-in-children",
@@ -10010,6 +10161,7 @@
    "med:cardiac-rehabilitation-heart-failure",
    "med:chronic-pain",
    "med:disability-who",
+   "med:mobility-aids-medlineplus",
    "med:rehabilitation-medlineplus",
    "med:rehabilitation-who",
    "med:spinal-cord-injury-who",
@@ -10525,6 +10677,10 @@
     "record": "med:low-back-pain"
    },
    {
+    "claim": "mort-n-self",
+    "record": "med:mortons-neuroma-nhs"
+   },
+   {
     "claim": "ch-c7-painkillers",
     "record": "med:cluster-headaches-nhs"
    },
@@ -10861,6 +11017,10 @@
     "record": "med:malnutrition-medlineplus-nhs"
    },
    {
+    "claim": "min-m-trace",
+    "record": "med:minerals-medlineplus"
+   },
+   {
     "claim": "pn-c3-folic",
     "record": "med:pregnancy-and-nutrition"
    },
@@ -11049,6 +11209,10 @@
     "record": "med:low-back-pain"
    },
    {
+    "claim": "mort-n-self",
+    "record": "med:mortons-neuroma-nhs"
+   },
+   {
     "claim": "ch-c7-painkillers",
     "record": "med:cluster-headaches-nhs"
    },
@@ -11213,6 +11377,10 @@
    {
     "claim": "dia-g-not-covered-phase3",
     "record": "med:diarrhoea"
+   },
+   {
+    "claim": "min-m-trace",
+    "record": "med:minerals-medlineplus"
    }
   ]
  },
@@ -12035,6 +12203,18 @@
     "record": "med:lichen-sclerosus-nhs"
    },
    {
+    "claim": "moll-n-who",
+    "record": "med:molluscum-contagiosum-nhs"
+   },
+   {
+    "claim": "moll-n-sites",
+    "record": "med:molluscum-contagiosum-nhs"
+   },
+   {
+    "claim": "molluscum-contagiosum-nhs-coverage",
+    "record": "med:molluscum-contagiosum-nhs"
+   },
+   {
     "claim": "pso-g-not-covered-phase3",
     "record": "med:psoriasis"
    },
@@ -12089,6 +12269,10 @@
    {
     "claim": "most-n-urgent",
     "record": "med:mastoiditis-nhs"
+   },
+   {
+    "claim": "mot-m-def",
+    "record": "med:motion-sickness-medlineplus-nhs"
    },
    {
     "claim": "ab2-c4-dog",
@@ -14353,6 +14537,10 @@
     "record": "med:lipid-metabolism-disorders-medlineplus"
    },
    {
+    "claim": "mito-m-range",
+    "record": "med:mitochondrial-diseases-medlineplus"
+   },
+   {
     "claim": "ddh-c1-treat",
     "record": "med:developmental-dysplasia-of-the-hip-nhs"
    },
@@ -15781,6 +15969,10 @@
     "record": "med:mental-health-medlineplus-who"
    },
    {
+    "claim": "mood-m-prev",
+    "record": "med:mood-disorders-medlineplus"
+   },
+   {
     "claim": "oam-c3-risk",
     "record": "med:older-adult-mental-health-medlineplus"
    },
@@ -15983,6 +16175,10 @@
    {
     "claim": "bh-c5-cpg",
     "record": "med:broken-hip"
+   },
+   {
+    "claim": "mob-m-benefit",
+    "record": "med:mobility-aids-medlineplus"
    },
    {
     "claim": "rhw-c1-def",
@@ -16213,6 +16409,10 @@
    {
     "claim": "eard-c6-shape",
     "record": "med:ear-disorders-medlineplus"
+   },
+   {
+    "claim": "mot-m-def",
+    "record": "med:motion-sickness-medlineplus-nhs"
    },
    {
     "claim": "sep-c7-coverage",
@@ -17279,6 +17479,10 @@
    {
     "claim": "tun-c1-cause",
     "record": "med:tungiasis-who"
+   },
+   {
+    "claim": "mot-m-def",
+    "record": "med:motion-sickness-medlineplus-nhs"
    },
    {
     "claim": "mb-c2-bite",
@@ -18878,6 +19082,15 @@
    "title": "Low blood pressure (NHS)"
   },
   {
+   "claims": 10,
+   "file": "research/records/cardiovascular/med-mitral-valve-prolapse-medlineplus.json",
+   "folder": "cardiovascular",
+   "id": "med:mitral-valve-prolapse-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mitral Valve Prolapse (MedlinePlus)"
+  },
+  {
    "claims": 9,
    "file": "research/records/cardiovascular/med-pulmonary-embolism-medlineplus-nhs.json",
    "folder": "cardiovascular",
@@ -19571,6 +19784,24 @@
    "title": "Lipoma (NHS)"
   },
   {
+   "claims": 12,
+   "file": "research/records/dermatology/med-moles-medlineplus-nhs.json",
+   "folder": "dermatology",
+   "id": "med:moles-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Moles (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dermatology/med-molluscum-contagiosum-nhs.json",
+   "folder": "dermatology",
+   "id": "med:molluscum-contagiosum-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Molluscum contagiosum (NHS)"
+  },
+  {
    "claims": 11,
    "file": "research/records/dermatology/med-psoriasis.json",
    "folder": "dermatology",
@@ -19767,6 +19998,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Meniere's Disease (MedlinePlus)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/ear-nose-throat/med-motion-sickness-medlineplus-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:motion-sickness-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Motion sickness (MedlinePlus, NHS)"
   },
   {
    "claims": 6,
@@ -20595,6 +20835,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Indoor air pollution (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/environmental-health/med-molds-medlineplus.json",
+   "folder": "environmental-health",
+   "id": "med:molds-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Molds (MedlinePlus)"
   },
   {
    "claims": 12,
@@ -23675,6 +23924,15 @@
    "title": "Meningococcal Disease (MedlinePlus)"
   },
   {
+   "claims": 12,
+   "file": "research/records/infectious-disease/med-mers-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:mers-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Middle East respiratory syndrome (MERS) (NHS)"
+  },
+  {
    "claims": 8,
    "file": "research/records/infectious-disease/med-mpox-medlineplus.json",
    "folder": "infectious-disease",
@@ -24792,6 +25050,15 @@
   },
   {
    "claims": 6,
+   "file": "research/records/mental-health/med-mood-disorders-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:mood-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mood Disorders (MedlinePlus)"
+  },
+  {
+   "claims": 6,
    "file": "research/records/mental-health/med-obsessive-compulsive-disorder-medlineplus.json",
    "folder": "mental-health",
    "id": "med:obsessive-compulsive-disorder-medlineplus",
@@ -25086,6 +25353,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Metabolic syndrome (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/metabolic/med-mitochondrial-diseases-medlineplus.json",
+   "folder": "metabolic",
+   "id": "med:mitochondrial-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mitochondrial Diseases (MedlinePlus)"
   },
   {
    "claims": 6,
@@ -25538,6 +25814,15 @@
    "title": "Meniscus tear (knee cartilage damage) (NHS)"
   },
   {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-mortons-neuroma-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:mortons-neuroma-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Morton's neuroma (NHS)"
+  },
+  {
    "claims": 7,
    "file": "research/records/musculoskeletal/med-osteoarthritis-who.json",
    "folder": "musculoskeletal",
@@ -25916,6 +26201,15 @@
    "title": "Migraine: definition, burden, symptoms and phases, triggers, diagnosis, treatment overview, self-care, urgent advice"
   },
   {
+   "claims": 8,
+   "file": "research/records/neurological/med-mild-cognitive-impairment-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:mild-cognitive-impairment-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mild Cognitive Impairment (MedlinePlus)"
+  },
+  {
    "claims": 5,
    "file": "research/records/neurological/med-multiple-sclerosis.json",
    "folder": "neurological",
@@ -26247,6 +26541,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Malnutrition: forms and 2022 global counts for adults and children under 5 (WHO)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/nutrition/med-minerals-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:minerals-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Minerals (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -27651,6 +27954,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Disability (WHO fact sheet)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/rehabilitation/med-mobility-aids-medlineplus.json",
+   "folder": "rehabilitation",
+   "id": "med:mobility-aids-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mobility Aids (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -29168,6 +29480,10 @@
  "symptoms": {
   "anxiety": [
    {
+    "claim": "mvp-m-sympt",
+    "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
     "claim": "ac-c2-symptoms-and-types",
     "record": "med:acne"
    },
@@ -29440,6 +29756,10 @@
    {
     "claim": "oh2-c6-periodontal",
     "record": "med:oral-health-who"
+   },
+   {
+    "claim": "mole-n-gp",
+    "record": "med:moles-medlineplus-nhs"
    },
    {
     "claim": "chs-c7-packing",
@@ -29946,6 +30266,10 @@
     "record": "med:ldl-bad-cholesterol-medlineplus"
    },
    {
+    "claim": "mvp-m-sympt",
+    "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
     "claim": "hbn-c6-chest",
     "record": "med:heartburn-medlineplus"
    },
@@ -30186,6 +30510,10 @@
    {
     "claim": "hf-c4-symptoms",
     "record": "med:heart-failure"
+   },
+   {
+    "claim": "mvp-m-sympt",
+    "record": "med:mitral-valve-prolapse-medlineplus"
    },
    {
     "claim": "cf-c4-lung-symptom",
@@ -30736,6 +31064,10 @@
     "record": "med:atrial-fibrillation"
    },
    {
+    "claim": "mvp-m-sympt",
+    "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
     "claim": "lab-n-sym",
     "record": "med:labyrinthitis-nhs"
    },
@@ -30758,6 +31090,14 @@
    {
     "claim": "men-m-treat",
     "record": "med:menieres-disease-medlineplus"
+   },
+   {
+    "claim": "mot-m-start",
+    "record": "med:motion-sickness-medlineplus-nhs"
+   },
+   {
+    "claim": "mot-n-symp",
+    "record": "med:motion-sickness-medlineplus-nhs"
    },
    {
     "claim": "con-c3-symptoms",
@@ -30894,6 +31234,10 @@
    {
     "claim": "hf-c4-symptoms",
     "record": "med:heart-failure"
+   },
+   {
+    "claim": "mvp-m-sympt",
+    "record": "med:mitral-valve-prolapse-medlineplus"
    },
    {
     "claim": "ad-c4-symptoms",
@@ -31088,6 +31432,10 @@
    {
     "claim": "gang-m-internal",
     "record": "med:gangrene"
+   },
+   {
+    "claim": "mvp-m-who",
+    "record": "med:mitral-valve-prolapse-medlineplus"
    },
    {
     "claim": "rhd-c2-cause",
@@ -31518,6 +31866,10 @@
    {
     "claim": "most-n-symp",
     "record": "med:mastoiditis-nhs"
+   },
+   {
+    "claim": "mot-n-symp",
+    "record": "med:motion-sickness-medlineplus-nhs"
    },
    {
     "claim": "con-c5-activity",
@@ -32240,6 +32592,10 @@
     "record": "med:low-back-pain"
    },
    {
+    "claim": "mort-n-sympt",
+    "record": "med:mortons-neuroma-nhs"
+   },
+   {
     "claim": "bo-c2-symptoms",
     "record": "med:bowel-cancer"
    },
@@ -32312,6 +32668,10 @@
    {
     "claim": "lab-n-rehab",
     "record": "med:labyrinthitis-nhs"
+   },
+   {
+    "claim": "mot-m-start",
+    "record": "med:motion-sickness-medlineplus-nhs"
    },
    {
     "claim": "con-c3-symptoms",
@@ -32480,6 +32840,10 @@
     "record": "med:low-back-pain"
    },
    {
+    "claim": "mort-n-sympt",
+    "record": "med:mortons-neuroma-nhs"
+   },
+   {
     "claim": "chi-m-c3-symptoms",
     "record": "med:chiari-malformation-medlineplus-nhs"
    },
@@ -32548,6 +32912,10 @@
    {
     "claim": "ldl-c5-chd",
     "record": "med:ldl-bad-cholesterol-medlineplus"
+   },
+   {
+    "claim": "mvp-m-sympt",
+    "record": "med:mitral-valve-prolapse-medlineplus"
    },
    {
     "claim": "cvd-c5-warning-symptoms",
@@ -33318,6 +33686,14 @@
     "record": "med:meniscus-tear-nhs"
    },
    {
+    "claim": "mort-n-sympt",
+    "record": "med:mortons-neuroma-nhs"
+   },
+   {
+    "claim": "mort-n-self",
+    "record": "med:mortons-neuroma-nhs"
+   },
+   {
     "claim": "oa-c1-def",
     "record": "med:osteoarthritis-who"
    },
@@ -33816,6 +34192,10 @@
     "record": "med:brugada-syndrome-nhs"
    },
    {
+    "claim": "mvp-m-sympt",
+    "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
     "claim": "lqt-n-symp",
     "record": "med:long-qt-syndrome-nhs"
    },
@@ -33900,6 +34280,10 @@
    {
     "claim": "lp-n-creams",
     "record": "med:lichen-planus-nhs"
+   },
+   {
+    "claim": "molluscum-contagiosum-nhs-coverage",
+    "record": "med:molluscum-contagiosum-nhs"
    },
    {
     "claim": "rw-c2-symptoms",
@@ -34180,6 +34564,10 @@
    {
     "claim": "card-n-c8-failure",
     "record": "med:cardiomyopathy-medlineplus-nhs"
+   },
+   {
+    "claim": "mvp-m-sympt",
+    "record": "med:mitral-valve-prolapse-medlineplus"
    },
    {
     "claim": "thal-c3-complications",
@@ -34748,6 +35136,10 @@
     "record": "med:cardiovascular-diseases-overview"
    },
    {
+    "claim": "mot-m-start",
+    "record": "med:motion-sickness-medlineplus-nhs"
+   },
+   {
     "claim": "shk-c2-hypovolaemic",
     "record": "med:shock"
    },
@@ -35281,6 +35673,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:mitral-valve-prolapse-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:pulmonary-embolism-medlineplus-nhs",
    "term": "MedlinePlus, NHS"
   },
@@ -35593,6 +35989,14 @@
    "term": "NHS"
   },
   {
+   "record": "med:moles-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:molluscum-contagiosum-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:ringworm-who",
    "term": "tinea"
   },
@@ -35679,6 +36083,10 @@
   {
    "record": "med:menieres-disease-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:motion-sickness-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
   },
   {
    "record": "med:animal-and-human-bites",
@@ -35986,6 +36394,10 @@
   },
   {
    "record": "med:indoor-air-pollution-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:molds-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -37317,6 +37729,14 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:mers-nhs",
+   "term": "MERS"
+  },
+  {
+   "record": "med:mers-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:mpox-medlineplus",
    "term": "MedlinePlus"
   },
@@ -37809,6 +38229,10 @@
    "term": "WHO fact sheet"
   },
   {
+   "record": "med:mood-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:obsessive-compulsive-disorder-medlineplus",
    "term": "MedlinePlus"
   },
@@ -37927,6 +38351,10 @@
   {
    "record": "med:metabolic-syndrome-medlineplus-nhs",
    "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:mitochondrial-diseases-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:bakers-cyst-nhs",
@@ -38129,6 +38557,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:mortons-neuroma-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:osteoarthritis-who",
    "term": "WHO fact sheet"
   },
@@ -38297,6 +38729,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:mild-cognitive-impairment-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:multiple-sclerosis",
    "term": "WHO, NICE NG220, NHS"
   },
@@ -38419,6 +38855,10 @@
   {
    "record": "med:malnutrition",
    "term": "WHO"
+  },
+  {
+   "record": "med:minerals-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:nutrition-support-adults",
@@ -38959,6 +39399,10 @@
   {
    "record": "med:disability-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:mobility-aids-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:rehabilitation-medlineplus",
@@ -40254,6 +40698,10 @@
    {
     "claim": "hf-c5-diagnosis",
     "record": "med:heart-failure"
+   },
+   {
+    "claim": "mvp-m-diag",
+    "record": "med:mitral-valve-prolapse-medlineplus"
    }
   ],
   "electrocardiogram": [
@@ -40526,6 +40974,10 @@
    {
     "claim": "dvt-n-scan",
     "record": "med:dvt-nhs"
+   },
+   {
+    "claim": "mvp-m-diag",
+    "record": "med:mitral-valve-prolapse-medlineplus"
    },
    {
     "claim": "cleft-n-c10-scan",
@@ -40954,6 +41406,10 @@
    {
     "claim": "gang-m-treat",
     "record": "med:gangrene"
+   },
+   {
+    "claim": "mvp-m-prev",
+    "record": "med:mitral-valve-prolapse-medlineplus"
    },
    {
     "claim": "mou-pm-first-aid",
@@ -42008,6 +42464,10 @@
     "record": "med:malnutrition-medlineplus-nhs"
    },
    {
+    "claim": "minerals-medlineplus-coverage",
+    "record": "med:minerals-medlineplus"
+   },
+   {
     "claim": "obesity-in-children-coverage",
     "record": "med:obesity-in-children"
    },
@@ -42926,6 +43386,14 @@
     "record": "med:lung-diseases-medlineplus"
    },
    {
+    "claim": "mito-m-role",
+    "record": "med:mitochondrial-diseases-medlineplus"
+   },
+   {
+    "claim": "mito-m-defect",
+    "record": "med:mitochondrial-diseases-medlineplus"
+   },
+   {
     "claim": "ba-c7-emergency",
     "record": "med:brain-abscess-nhs"
    },
@@ -43108,6 +43576,14 @@
     "record": "med:hemorrhoids-medlineplus"
    },
    {
+    "claim": "min-m-diet",
+    "record": "med:minerals-medlineplus"
+   },
+   {
+    "claim": "minerals-medlineplus-coverage",
+    "record": "med:minerals-medlineplus"
+   },
+   {
     "claim": "hm-c1-def",
     "record": "med:herbal-medicine"
    }
@@ -43182,6 +43658,10 @@
     "record": "med:heart-valve-disease-nhs"
    },
    {
+    "claim": "mvp-m-prev",
+    "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
     "claim": "cleft-m-c5-surgery",
     "record": "med:cleft-lip-and-palate-medlineplus-nhs"
    },
@@ -43228,6 +43708,10 @@
    {
     "claim": "bm-mp-c4-treat",
     "record": "med:birthmarks-medlineplus-nhs"
+   },
+   {
+    "claim": "mole-n-treat",
+    "record": "med:moles-medlineplus-nhs"
    },
    {
     "claim": "chs-c4-surgery",
@@ -44578,6 +45062,14 @@
    {
     "claim": "ms-g1-vaccine-effectiveness-africa",
     "record": "med:measles"
+   },
+   {
+    "claim": "mers-n-vacc",
+    "record": "med:mers-nhs"
+   },
+   {
+    "claim": "mers-nhs-coverage",
+    "record": "med:mers-nhs"
    },
    {
     "claim": "nip-c5-treatment",

@@ -203,9 +203,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:long-qt-syndrome-nhs` / `long-qt-syndrome-nhs-coverage`
 - `med:epilepsy` / `ep-c4-diagnosis`
 
-## echocardiogram (2 claims)
+## echocardiogram (3 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
+- `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 
 ## electrocardiogram (8 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
@@ -293,8 +294,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## stool test (1 claims)
 - `med:lactose-intolerance-medlineplus-nhs` / `li-m-test`
 
-## ultrasound (27 claims)
+## ultrasound (28 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
+- `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
 - `med:hyperparathyroidism-nhs` / `hpt-n-scans`

@@ -101,7 +101,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (16 claims)
+## ibuprofen (17 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:laryngitis-nhs` / `lar-n-pharm`
@@ -114,6 +114,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:costochondritis-nhs` / `cost-c3-painkillers`
 - `med:leg-cramps-nhs` / `lc-n-para`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
+- `med:mortons-neuroma-nhs` / `mort-n-self`
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:fever-medlineplus` / `fev-c6-medicine`
@@ -173,7 +174,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## iron (30 claims)
+## iron (31 claims)
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:haemochromatosis-nhs` / `hae-n-iron`
 - `med:haemochromatosis-nhs` / `hae-n-late`
@@ -201,6 +202,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:iron-medlineplus` / `iron-c7-anaemia`
 - `med:iron-medlineplus` / `iron-medlineplus-coverage`
 - `med:malnutrition-medlineplus-nhs` / `mal-m-vit`
+- `med:minerals-medlineplus` / `min-m-trace`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:pregnancy-overview` / `po-c3-nutrients`
 - `med:menstrual-health-who` / `mh-c4-bleeding`
@@ -248,7 +250,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (24 claims)
+## paracetamol (25 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:broken-nose-nhs` / `bn-c3-painkiller`
@@ -266,6 +268,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kyphosis-nhs` / `kyp-n-meds`
 - `med:leg-cramps-nhs` / `lc-n-para`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
+- `med:mortons-neuroma-nhs` / `mort-n-self`
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:migraine` / `mig-g3-tension-acute-analgesia`
@@ -319,9 +322,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:blood-thinners-medlineplus` / `bt-c2-anticoag`
 - `med:st-johns-wort` / `sj-c3-documented-drug-interactions`
 
-## zinc (4 claims)
+## zinc (5 claims)
 - `med:acne` / `ac-c4-self-care`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
 - `med:diarrhoea` / `dia-g2-who-feeding-statement`
 - `med:diarrhoea` / `dia-g-not-covered-phase3`
+- `med:minerals-medlineplus` / `min-m-trace`
 
