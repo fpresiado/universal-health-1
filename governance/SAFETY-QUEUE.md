@@ -11,6 +11,6 @@ All entries are open; no clinical correction or approval is implied.
 | S005 | Endometriosis | Reconcile staging and diagnostic pathways |
 | S006 | Urogynecology | Verify jurisdiction-specific mesh restrictions |
 | S007 | Medication and surgery | Review doses, contraindications and thresholds |
-| S008 | Translations | Qualified clinical and language review |
+| S008 | Translations | Source and language verification; clinical certification only if claimed |
 
-Research agent must locate exact paths and claims, cite primary sources, propose corrections, and record independent clinical review requirements.
+Research agent must locate exact paths and claims, cite primary sources, propose corrections, and record evidence limitations and flag content requiring independent clinical review as excluded from the educational scope until resolved.
