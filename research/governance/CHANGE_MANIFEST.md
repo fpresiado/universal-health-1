@@ -146,3 +146,10 @@
 - research/batches/B_GAP_NO_BODY.md: 71 items with no usable body text, with reasons from B's batch logs and a cross-source check.
 - D-068 recorded. B is to be told the queue is pushed.
 
+## Coordinator decisions on the GAP2 queue and widened fidelity sample (agent A, 2026-12-04)
+
+- research/batches/B_GAP_NO_BODY.md: same-topic records from another source do not cover an item; the 71 items stay uncovered; official equivalents added as rows.
+- research/batches/B_GAP_EXTRA.json (new) and tools/coverage_measure.py: extra official rows GAP2-0398 and GAP2-0399 (NHS symptom pages); queue 399 rows.
+- research/sources/ACCURACY_SAMPLES.md section 31: 64 claims from batches 150 to 185, all source pages re-fetched; 0 statement mismatches; 3 coverage-summary wording items logged as B-ACC-002.
+- .futureai/DECISIONS_AND_BLOCKED.md D-069.
+

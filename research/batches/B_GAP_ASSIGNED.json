@@ -2382,6 +2382,18 @@
    "key": "yeastinfections",
    "name": "Yeast Infections",
    "source": "measure run (queue row, not yet handed out)"
+  },
+  {
+   "id": "GAP2-0398",
+   "key": "extra-nhs-symptoms-hair-loss",
+   "name": "Hair loss (NHS symptom page; equivalent of MedlinePlus Hair Problems, GAP2-0057)",
+   "source": "measure run (queue row, not yet handed out)"
+  },
+  {
+   "id": "GAP2-0399",
+   "key": "extra-nhs-symptoms-heel-pain",
+   "name": "Heel pain (NHS symptom page; equivalent of MedlinePlus Heel Injuries and Disorders, GAP2-0060)",
+   "source": "measure run (queue row, not yet handed out)"
   }
  ]
 }

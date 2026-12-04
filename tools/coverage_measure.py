@@ -351,6 +351,13 @@ def main():
         queue.append((order_key, g))
     queue.sort(key=lambda x: x[0])
     queue_items = [g for _, g in queue]
+    # Extra official pages decided by the coordinator (research/batches/B_GAP_EXTRA.json): appended after
+    # the measured rows, outside the index denominators, with ledger ids like any other row.
+    extra_path = os.path.join(ROOT, "research", "batches", "B_GAP_EXTRA.json")
+    if os.path.exists(extra_path):
+        for x in json.load(open(extra_path, encoding="utf-8")).get("rows", []):
+            queue_items.append({"key": x["key"], "name": x["name"], "indexes": [x["index"]], "urls": [x["url"]],
+                                "safety": x["safety"], "body_system": x["body_system"], "candidates": set()})
 
     # Write coverage_map.json (script-produced map; manual_aliases kept from before)
     map_out = {

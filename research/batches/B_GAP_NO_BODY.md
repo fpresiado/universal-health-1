@@ -78,6 +78,26 @@ Items: 71.
 | GAP2-0076 | Occupational Health | MedlinePlus | B164 | No usable source: the page body is one sentence listing four items, below the statement threshold |
 | GAP2-0077 | Orthodontia | MedlinePlus | B166 | No usable source: the body has five substantive statements, below the six-statement threshold; no record written |
 
-## Cross-source check
+## Decision and equivalent pages (coordinator, 2026-12-04)
 
-Ten items have a record for the same topic from another source (for example an NHS record for a MedlinePlus item). The listed page is still uncovered for its own source, so these are not false negatives for that source: GAP2-0014 (Brain Aneurysm), GAP2-0019 (Cardiac Rehabilitation), GAP2-0033 (Creutzfeldt-Jakob Disease), GAP2-0036 (Dental Health), GAP2-0041 (Edema), GAP2-0063 (Infection Control), GAP2-0076 (Occupational Health), GAP2-0008 (Bladder Diseases; the match is gallbladder, a different topic), GAP2-0031 (COVID-19; record is another source) and GAP2-0072 (Myelodysplastic syndrome; record is MedlinePlus). The decision on these is whether the same-topic record from another source is enough.
+Decision: a same-topic record from another source does not cover the MedlinePlus or NHS item itself. The 71 items stay uncovered in the queue. Topic-level coverage is listed separately below and is not counted as coverage.
+
+Official equivalent pages checked against the NHS A-Z list (640 entries), the WHO fact-sheet list (243 entries) and direct NHS slug fetches:
+
+| No-body item | Equivalent page | Result |
+|---|---|---|
+| GAP2-0057 Hair Problems (MedlinePlus) | nhs.uk/symptoms/hair-loss/ (HTTP 200 after 301; NHS symptom page, outside the A-Z conditions list) | added as GAP2-0398 |
+| GAP2-0060 Heel Injuries and Disorders (MedlinePlus) | nhs.uk/symptoms/foot-pain/heel-pain/ (HTTP 200 after 301) | added as GAP2-0399 |
+| GAP2-0065 Menopause and perimenopause (NHS) | WHO fact sheet menopause (on the WHO list; covered by med-menopause-who) | covered; no row |
+| GAP2-0033 Creutzfeldt-Jakob Disease (MedlinePlus) | nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/ (301 target; on the A-Z list) | covered at topic level by med-creutzfeldt-jakob-disease-nhs; item stays uncovered |
+| GAP2-0014 Brain Aneurysm (MedlinePlus) | nhs.uk/conditions/brain-aneurysm/ (HTTP 200; on the A-Z list) | topic-level only (med-brain-aneurysm-nhs); item stays uncovered |
+| GAP2-0031 COVID-19 (MedlinePlus) | nhs.uk/conditions/covid-19/ (on the A-Z list) | topic-level only (med-covid-19); item stays uncovered |
+| GAP2-0008 Bladder Diseases (MedlinePlus) | no official equivalent; the only match was gallbladder (different topic) | none |
+| GAP2-0019 Cardiac Rehabilitation (MedlinePlus) | nhs.uk/conditions/cardiac-rehabilitation/ returns 404 | none found; topic-level only (med-cardiac-rehabilitation-heart-failure) |
+| GAP2-0063 Infection Control (MedlinePlus) | WHO infection-prevention page not on the WHO fact-sheet list | topic-level only (med-infection-control-who) |
+| GAP2-0036 Dental Health (MedlinePlus) | no NHS A-Z equivalent | topic-level only (med-child-dental-health) |
+| GAP2-0041 Edema (MedlinePlus) | NHS oedema page (A-Z) | topic-level only (med-oedema-nhs) |
+| GAP2-0072 Myelodysplastic syndrome (NHS) | MedlinePlus record med-myelodysplastic-syndromes-medlineplus | topic-level only |
+| GAP2-0076 Occupational Health (MedlinePlus) | no NHS A-Z equivalent | topic-level only (med-occupational-health-healthcare-providers-medlineplus) |
+
+Other MedlinePlus topic groupings (for example Blood Disorders, Bone Diseases, Digestive Diseases, Endoscopy, Medical Encyclopedia) have no NHS or WHO page with the same topic. Candidate slugs tested that returned 404: colour-blindness, cat-scratch-disease, friedreichs-ataxia, folic-acid, braces, connective-tissue-disease, diabetic-neuropathy, cardiac-rehabilitation, cerebral-aneurysm.
