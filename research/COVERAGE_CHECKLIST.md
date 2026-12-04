@@ -130,5 +130,5 @@ Effect on the checklist categories in section A:
 
 ## H. Phase 7 indexes, 2026-12-04 (agent A)
 
-- Generated indexes: research/index/ (11 files). Generator tools/build_indexes.py; check tools/check_indexes.py. Check result at 3a1b2a5 records: OK (170 records; conditions 170; folders 170 entries; cross-references 27).
+- Generated indexes: research/index/ (11 files). Generator tools/build_indexes.py; check tools/check_indexes.py. Check result at e01d7c4 records: OK (193 records; conditions 193; folders 193 entries; cross-references 28).
 - Counts in this section are counts of record files, not coverage. Measured completeness stays UNAVAILABLE (section C, item 1: no classification denominator).

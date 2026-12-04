@@ -73,17 +73,17 @@ Key: `[ ]` open, `[x]` done with proof (file or commit), `[!]` needs owner or is
 - [x] A-E.1 Evidence grading audit of all 323 claims (coordinator gap 2). Enum meaning checked in the schema and governance docs (no definitions). Result: 308 insufficient (fallback, mandatory line), 10 conflicting (2 new: af-c3-risk-factors, lbp-c3-definition-duration), 3 traditional_only, 2 known_harm. Proof: research/governance/EVIDENCE_GRADING_AUDIT.md; research/governance/EVIDENCE_GRADING_PROPOSALS.json.
 - [x] A-M.1 Enum gap raised for Future as M-12 (research/governance/MIGRATION_COORDINATION.md). Schema not changed.
 - [x] A-E.2 Register and review queue updated for the two new conflicts: UR-32 and CRQ-051 (UR-24 existing) and CRQ-052.
-- [x] A-B.2 (grading lines for batches 16 onward) Every claim carries a GRADING line. Proof: 969 of 969 claims in the 170 committed records have "GRADING:" in limitations (2026-12-04 measurement).
-- [x] A-B.3 (grading lines on the 50 committed records, extended to all records) Every claim carries the GRADING line. Proof: 969 of 969 (2026-12-04).
+- [x] A-B.2 (grading lines for batches 16 onward) Every claim carries a GRADING line. Proof: 1,076 of 1,076 claims in the 193 committed records (e01d7c4) have "GRADING:" in limitations (2026-12-04 measurement).
+- [x] A-B.3 (grading lines on the 50 committed records, extended to all records) Every claim carries the GRADING line. Proof: 1,076 of 1,076 at e01d7c4 (2026-12-04).
 - [x] A-L.1 state.json regenerated from real files; tools/state_check.py computes counts and branch heads and fails on mismatch. Proof: tools/state_check.py (run output in the phase report); commit 24fa266.
 - [x] A-L.2 Licence register: research/governance/LICENCE_REGISTER.md (NHS OGL, MedlinePlus public-domain summaries, WHO website restriction, PubMed publisher copyright; NICE, ACOG, AAD, FDA read for completeness). Restrictions recorded in CRQ-053, CRQ-054 and OWNER_QUESTIONS 17 to 20.
 - [x] A-L.3 Legal risk register: research/governance/LEGAL_RISK_REGISTER.md (LR-01 to LR-12). Facts only; owner or lawyer items named.
 - [x] A-L.4 README_PROPOSED.md medical disclaimer: not medical advice; AI-assisted drafts; not clinically reviewed; not approved for clinical use; consult a clinician; emergency numbers vary by country.
 - [x] A-B.4 (licence fields) Applied by agent B (commit 2916795): no licence field starts with UNVERIFIED. Residual: 111 fields state an UNVERIFIED status (WHO 75, NCBI 35, CDC 1); WHO wording is B-LIC below. Proof: LICENCE_REGISTER section 6.
-- [ ] A-B.5 (guideline or systematic-review source per record) OPEN, agent B. Status 2026-12-04: 115 of 170 records have at least one NICE, PubMed or other guideline-type URL (broad test; not verified per record). Target: every record.
+- [ ] A-B.5 (guideline or systematic-review source per record) OPEN, agent B. Status at e01d7c4: 115 of 170 records (measured at 3a1b2a5; re-measure) have at least one NICE, PubMed or other guideline-type URL (broad test; not verified per record). Target: every record.
 - [ ] A-B.6 (Phase 3 fields) OPEN, agent B. Not verified per record in the integration pass; add a field only where a cited page states it, otherwise "not covered by the sources read".
-- [ ] A-B.7 (single-source claims) OPEN, agent B. Status 2026-12-04: 732 of 969 claims have one source_id (was 139 of 323).
-- [x] A-B.8 (grading lines and value changes) Applied by agent B: 969 of 969 claims carry GRADING lines (2026-12-04).
+- [ ] A-B.7 (single-source claims) OPEN, agent B. Status at e01d7c4: 839 of 1,076 claims have one source_id (was 139 of 323).
+- [x] A-B.8 (grading lines and value changes) Applied by agent B: 1,076 of 1,076 claims carry GRADING lines at e01d7c4 (2026-12-04).
 
 - [x] A-B.9 (dm-c2-types) Applied by agent B: the diabetes-overview claim now lists type 1, type 2 and gestational diabetes; "three main types" is gone (2026-12-04 read).
 - [x] A-S.1 Accuracy sample: research/sources/ACCURACY_SAMPLES.md (75 claims, five per batch; 6 read in full; 0 confirmed errors; 1 wording item to B as A-B.9).
@@ -112,4 +112,4 @@ Key: `[ ]` open, `[x]` done with proof (file or commit), `[!]` needs owner or is
 - [ ] B-ST (agent B) st-c4-coverage in med-sore-throat-acute: NG84 section 1.3 covers antibiotic choice (tables 1 and 2). Either transcribe it or say "not transcribed in this record".
 - [ ] B-X01 (agent B) Label the jurisdiction on med-bowel-cancer (MedlinePlus, US expert advice: 45 to at least 75) and med-bowel-cancer-screening (NHS programme: 50 to 74). CRQ-080.
 - [ ] B-CDC (agent B) Four CDC licence entries (med-ovarian-cancer, med-childhood-immunisation-schedules, med-contraception-overview, med-pregnancy-care-overview) and one AAP entry (med-infant-safe-sleep) say NOT VERIFIED. Find the reuse term or remove the entries.
-- [ ] B-UNTRACKED (agent B) Seven record files are in the working tree and not committed (adolescent-paediatric infant-safe-sleep, endocrine-metabolic hyperthyroidism, haematology B12 and folate, mental-health drug use, reproductive-maternal-neonatal breastfeeding, contraception overview, pregnancy-care overview). Commit them with their batch, or remove them. Agent A counts committed files only (D-031).
+- [x] B-UNTRACKED (agent B) CLOSED: the seven files were committed by agent B in 8ecf93a (Batch Q15). Original note: seven record files are in the working tree and not committed (adolescent-paediatric infant-safe-sleep, endocrine-metabolic hyperthyroidism, haematology B12 and folate, mental-health drug use, reproductive-maternal-neonatal breastfeeding, contraception overview, pregnancy-care overview). Commit them with their batch, or remove them. Agent A counts committed files only (D-031).
