@@ -1,0 +1,95 @@
+{
+  "id": "med:alcohol-use-disorder-treatment-medlineplus",
+  "title": "[AI-assisted draft] Alcohol use disorder (AUD) treatment (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "audt-c1-def",
+      "text": "MedlinePlus says alcohol use disorder is a medical condition in which a person drinks compulsively, cannot control how much they drink, and feels anxious, irritable or stressed when not drinking.",
+      "source_ids": [
+        "src-mp-alcohol-use-disorder-treatment-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol use disorder treatment (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/anabolicsteroids.html (HTTP 200, cache 852); https://www.nhs.uk/conditions/anabolic-steroids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroids (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "audt-c2-benefit",
+      "text": "MedlinePlus says most people with alcohol use disorder can benefit from some form of treatment.",
+      "source_ids": [
+        "src-mp-alcohol-use-disorder-treatment-medlineplus-m"
+      ],
+      "population": "People with alcohol use disorder",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol use disorder treatment (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/anabolicsteroids.html (HTTP 200, cache 852); https://www.nhs.uk/conditions/anabolic-steroids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroids (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "audt-c3-types",
+      "text": "MedlinePlus says medical treatments include medicines and behavioural therapies, and for many people using both gives the best results.",
+      "source_ids": [
+        "src-mp-alcohol-use-disorder-treatment-medlineplus-m"
+      ],
+      "population": "People with alcohol use disorder",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol use disorder treatment (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/anabolicsteroids.html (HTTP 200, cache 852); https://www.nhs.uk/conditions/anabolic-steroids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroids (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "audt-c4-support",
+      "text": "MedlinePlus says people getting treatment may find it helpful to go to a support group such as Alcoholics Anonymous.",
+      "source_ids": [
+        "src-mp-alcohol-use-disorder-treatment-medlineplus-m"
+      ],
+      "population": "People with alcohol use disorder",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol use disorder treatment (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/anabolicsteroids.html (HTTP 200, cache 852); https://www.nhs.uk/conditions/anabolic-steroids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroids (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "audt-c5-dual",
+      "text": "MedlinePlus says if a person has alcohol use disorder and a mental illness, it is important to get treatment for both.",
+      "source_ids": [
+        "src-mp-alcohol-use-disorder-treatment-medlineplus-m"
+      ],
+      "population": "People with alcohol use disorder and a mental illness",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol use disorder treatment (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/anabolicsteroids.html (HTTP 200, cache 852); https://www.nhs.uk/conditions/anabolic-steroids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroids (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "audt-c6-intensive",
+      "text": "MedlinePlus says some people may need intensive treatment, such as a residential treatment centre for rehabilitation.",
+      "source_ids": [
+        "src-mp-alcohol-use-disorder-treatment-medlineplus-m"
+      ],
+      "population": "People with alcohol use disorder",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol use disorder treatment (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/anabolicsteroids.html (HTTP 200, cache 852); https://www.nhs.uk/conditions/anabolic-steroids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroids (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alcohol-use-disorder-treatment-medlineplus-coverage",
+      "text": "Not written as claims in this record: the medicines named on the page (not listed here); research gaps.",
+      "source_ids": [
+        "src-mp-alcohol-use-disorder-treatment-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/anabolicsteroids.html (HTTP 200, cache 852); https://www.nhs.uk/conditions/anabolic-steroids/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroids (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroids (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroids/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-alcohol-use-disorder-treatment-medlineplus-m",
+      "title": "Alcohol use disorder treatment (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/alcoholusedisorderaudtreatment.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1335).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

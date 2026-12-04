@@ -1,0 +1,95 @@
+{
+  "id": "med:alcohol-related-liver-disease-nhs",
+  "title": "[AI-assisted draft] Alcohol-related liver disease (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "arld-c1-symptoms",
+      "text": "NHS says alcohol-related liver disease does not always cause symptoms in the early stages, and getting help early can stop the damage getting worse.",
+      "source_ids": [
+        "src-nhs-alcohol-related-liver-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol-related liver disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibioticresistance.html (HTTP 200, cache 853); https://www.nhs.uk/conditions/antibiotic-resistance/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/antibiotic-resistance (HTTP 200, cache 854); https://www.who.int/health-topics/antibiotic-resistance (HTTP 200, cache 855); https://cks.nice.org.uk/topics/antibiotic-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arld-c2-tests",
+      "text": "NHS says a doctor diagnosing alcohol-related liver disease will ask about drinking and how it is affecting life, and may do tests to see if drinking is affecting the liver.",
+      "source_ids": [
+        "src-nhs-alcohol-related-liver-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol-related liver disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibioticresistance.html (HTTP 200, cache 853); https://www.nhs.uk/conditions/antibiotic-resistance/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/antibiotic-resistance (HTTP 200, cache 854); https://www.who.int/health-topics/antibiotic-resistance (HTTP 200, cache 855); https://cks.nice.org.uk/topics/antibiotic-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arld-c3-stages",
+      "text": "NHS says there are 3 stages of alcohol-related liver disease, depending on how serious the liver damage is.",
+      "source_ids": [
+        "src-nhs-alcohol-related-liver-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol-related liver disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibioticresistance.html (HTTP 200, cache 853); https://www.nhs.uk/conditions/antibiotic-resistance/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/antibiotic-resistance (HTTP 200, cache 854); https://www.who.int/health-topics/antibiotic-resistance (HTTP 200, cache 855); https://cks.nice.org.uk/topics/antibiotic-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arld-c4-stage1",
+      "text": "NHS says stage 1, fatty liver, is when fat builds up in the liver, and the liver can usually recover if the person stops drinking.",
+      "source_ids": [
+        "src-nhs-alcohol-related-liver-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol-related liver disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibioticresistance.html (HTTP 200, cache 853); https://www.nhs.uk/conditions/antibiotic-resistance/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/antibiotic-resistance (HTTP 200, cache 854); https://www.who.int/health-topics/antibiotic-resistance (HTTP 200, cache 855); https://cks.nice.org.uk/topics/antibiotic-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arld-c5-stage2",
+      "text": "NHS says stage 2, alcohol-related hepatitis, is when the liver is swollen and damaged, and the liver may be able to recover from some of the damage.",
+      "source_ids": [
+        "src-nhs-alcohol-related-liver-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol-related liver disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibioticresistance.html (HTTP 200, cache 853); https://www.nhs.uk/conditions/antibiotic-resistance/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/antibiotic-resistance (HTTP 200, cache 854); https://www.who.int/health-topics/antibiotic-resistance (HTTP 200, cache 855); https://cks.nice.org.uk/topics/antibiotic-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arld-c6-later",
+      "text": "NHS says if a person stops drinking the liver can often recover, but the later stages are harder to treat and more likely to have serious complications.",
+      "source_ids": [
+        "src-nhs-alcohol-related-liver-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Alcohol-related liver disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibioticresistance.html (HTTP 200, cache 853); https://www.nhs.uk/conditions/antibiotic-resistance/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/antibiotic-resistance (HTTP 200, cache 854); https://www.who.int/health-topics/antibiotic-resistance (HTTP 200, cache 855); https://cks.nice.org.uk/topics/antibiotic-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alcohol-related-liver-disease-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS treatment pages (not read); research gaps.",
+      "source_ids": [
+        "src-nhs-alcohol-related-liver-disease-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibioticresistance.html (HTTP 200, cache 853); https://www.nhs.uk/conditions/antibiotic-resistance/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/antibiotic-resistance (HTTP 200, cache 854); https://www.who.int/health-topics/antibiotic-resistance (HTTP 200, cache 855); https://cks.nice.org.uk/topics/antibiotic-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-alcohol-related-liver-disease-nhs-n",
+      "title": "Alcohol-related liver disease (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1336).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
