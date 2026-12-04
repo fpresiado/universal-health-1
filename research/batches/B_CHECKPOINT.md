@@ -572,3 +572,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B139: rows 647 to 654 written (6 records, one combined; rows 649 and 650 open as thin pages); validator exit 0; claim checks 0 hits
 - B_GAP_B140: rows 655 to 662 written (6 records, one combined; rows 660 and 661 open as thin pages); validator exit 0; claim checks 0 hits
 - B_GAP_B141: rows 663 to 670 written (6 records; row 666 partial, NHS only; row 668 open as thin page); validator exit 0; claim checks 0 hits
+- B_GAP_B142: rows 671 to 678 written (8 records, one combined); validator exit 0; claim checks 0 hits
