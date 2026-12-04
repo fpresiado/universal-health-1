@@ -4,6 +4,7 @@
 
 Terms in parentheses in record titles (as the record writes them).
 
+- 22q11 deletion — `med:digeorge-syndrome-nhs`
 - 5 to 14 years — `med:older-children-young-adolescent-mortality`
 - acetaminophen — `med:paracetamol-overdose`
 - addendum July 2025 — `med:childhood-immunisation-schedules`
@@ -17,9 +18,12 @@ Terms in parentheses in record titles (as the record writes them).
 - benign — `med:non-cancerous-brain-tumours-nhs`
 - benign prostate enlargement — `med:enlarged-prostate`
 - birth defects — `med:congenital-anomalies`
+- BPH — `med:enlarged-prostate-bph-medlineplus`
 - C-section — `med:caesarean-delivery`
+- C. diff — `med:c-difficile-nhs`
 - CDC pages returned HTTP 404 — `med:infant-safe-sleep`
 - CKD — `med:chronic-kidney-disease`
+- CMV — `med:cytomegalovirus-cmv-nhs`
 - Cochrane network meta-analysis — `med:childhood-myopia-control`
 - Cochrane review — `med:dental-caries-silver-diamine-fluoride`
 - Cochrane review — `med:myopia-outdoor-time`
@@ -30,17 +34,22 @@ Terms in parentheses in record titles (as the record writes them).
 - COPD — `med:copd`
 - corticosteroids — `med:steroids`
 - CVDs — `med:cardiovascular-diseases-overview`
+- deep vein thrombosis — `med:dvt-nhs`
 - depressive disorder — `med:depression`
+- difficulty speaking — `med:dysarthria-nhs`
 - DVT — `med:deep-vein-thrombosis`
 - dyspraxia — `med:developmental-coordination-disorder`
 - e-waste — `med:e-waste-who`
+- EDS — `med:ehlers-danlos-syndromes-eds-nhs`
 - ENSO — `med:enso-who`
 - eye cancer in children — `med:retinoblastoma`
+- face blindness — `med:face-blindness-nhs`
 - flu — `med:influenza-seasonal`
 - GAD — `med:generalised-anxiety-disorder`
 - GBS — `med:group-b-streptococcus-who`
 - general overview — `med:cancer-overview`
 - GERD, heartburn and acid reflux — `med:gastro-oesophageal-reflux-disease`
+- German measles — `med:rubella-nhs`
 - global burden — `med:pneumonia`
 - Guinea-worm disease — `med:dracunculiasis-who`
 - herpes zoster — `med:shingles-who`
@@ -48,9 +57,12 @@ Terms in parentheses in record titles (as the record writes them).
 - high blood pressure in pregnancy — `med:pre-eclampsia`
 - HPV — `med:human-papillomavirus`
 - HTLV-1 — `med:htlv-1-who`
+- hypersomnia — `med:excessive-daytime-sleepiness-hypersomnia-nhs`
 - hypothyroidism — `med:hypothyroidism`
 - IBS — `med:irritable-bowel-syndrome`
+- impotence — `med:erectile-dysfunction-nhs`
 - jellyfish and others — `med:sea-creature-stings`
+- ME/CFS — `med:chronic-fatigue-syndrome-nhs`
 - MedlinePlus — `med:a1c-medlineplus`
 - MedlinePlus — `med:abdominal-pain-medlineplus`
 - MedlinePlus — `med:abscess-medlineplus`
@@ -140,26 +152,155 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:breast-diseases-medlineplus`
 - MedlinePlus — `med:breast-reconstruction-medlineplus`
 - MedlinePlus — `med:bruises-medlineplus`
+- MedlinePlus — `med:bullying-and-cyberbullying-medlineplus`
 - MedlinePlus — `med:burns-medlineplus`
+- MedlinePlus — `med:c-diff-infections-medlineplus`
+- MedlinePlus — `med:caffeine-medlineplus`
+- MedlinePlus — `med:calcium-medlineplus`
+- MedlinePlus — `med:campylobacter-infections-medlineplus`
 - MedlinePlus — `med:cancer-alternative-therapies-medlineplus`
 - MedlinePlus — `med:cancer-chemotherapy-medlineplus`
 - MedlinePlus — `med:cancer-children-medlineplus`
 - MedlinePlus — `med:cancer-immunotherapy-medlineplus`
+- MedlinePlus — `med:canker-sores-medlineplus`
+- MedlinePlus — `med:cannabis-medlineplus`
+- MedlinePlus — `med:carbohydrate-metabolism-disorders-medlineplus`
+- MedlinePlus — `med:carbohydrates-medlineplus`
 - MedlinePlus — `med:carcinoid-tumours-medlineplus`
+- MedlinePlus — `med:caregiver-health-medlineplus`
+- MedlinePlus — `med:caregivers-medlineplus`
+- MedlinePlus — `med:carotid-artery-disease-medlineplus`
 - MedlinePlus — `med:cervical-cancer-screening-medlineplus`
+- MedlinePlus — `med:cervix-disorders-medlineplus`
+- MedlinePlus — `med:chest-injuries-and-disorders-medlineplus`
+- MedlinePlus — `med:chickenpox-medlineplus`
 - MedlinePlus — `med:chikungunya-medlineplus`
+- MedlinePlus — `med:chlamydia-infections-medlineplus`
+- MedlinePlus — `med:cholera-medlineplus`
+- MedlinePlus — `med:cholesterol-levels-what-you-need-to-know-medlineplus`
+- MedlinePlus — `med:cholesterol-medlineplus`
+- MedlinePlus — `med:chronic-bronchitis-medlineplus`
 - MedlinePlus — `med:chronic-lymphocytic-leukaemia-medlineplus`
 - MedlinePlus — `med:chronic-myeloid-leukaemia-medlineplus`
+- MedlinePlus — `med:chronic-pain-medlineplus`
+- MedlinePlus — `med:circumcision-medlineplus`
+- MedlinePlus — `med:cleaning-disinfecting-sanitizing-medlineplus`
 - MedlinePlus — `med:climate-change-medlineplus`
+- MedlinePlus — `med:clinical-trials-medlineplus`
+- MedlinePlus — `med:cocaine-medlineplus`
+- MedlinePlus — `med:colonic-polyps-medlineplus`
+- MedlinePlus — `med:colonoscopy-medlineplus`
+- MedlinePlus — `med:coma-medlineplus`
 - MedlinePlus — `med:compulsive-gambling-medlineplus`
+- MedlinePlus — `med:congenital-heart-defects-medlineplus`
+- MedlinePlus — `med:coping-with-chronic-illness-medlineplus`
+- MedlinePlus — `med:coping-with-disasters-medlineplus`
+- MedlinePlus — `med:coronary-artery-bypass-surgery-medlineplus`
+- MedlinePlus — `med:coronary-artery-disease-medlineplus`
+- MedlinePlus — `med:cosmetics-medlineplus`
+- MedlinePlus — `med:cough-medlineplus`
+- MedlinePlus — `med:covid-19-testing-medlineplus`
+- MedlinePlus — `med:cpr-medlineplus`
+- MedlinePlus — `med:critical-care-medlineplus`
+- MedlinePlus — `med:cryptosporidiosis-medlineplus`
+- MedlinePlus — `med:ct-scans-medlineplus`
+- MedlinePlus — `med:cushing-syndrome-medlineplus`
+- MedlinePlus — `med:cystic-fibrosis-medlineplus`
+- MedlinePlus — `med:cytomegalovirus-infections-medlineplus`
+- MedlinePlus — `med:dandruff-cradle-cap-scalp-medlineplus`
+- MedlinePlus — `med:dash-eating-plan-medlineplus`
+- MedlinePlus — `med:deep-vein-thrombosis-medlineplus`
+- MedlinePlus — `med:delirium-medlineplus`
+- MedlinePlus — `med:dengue-medlineplus`
+- MedlinePlus — `med:dentures-medlineplus`
+- MedlinePlus — `med:developmental-disabilities-medlineplus`
+- MedlinePlus — `med:diabetes-and-kidney-disease-medlineplus`
+- MedlinePlus — `med:diabetes-complications-medlineplus`
+- MedlinePlus — `med:diabetes-type-1-medlineplus`
+- MedlinePlus — `med:diabetes-type-2-medlineplus`
+- MedlinePlus — `med:diabetic-diet-medlineplus`
+- MedlinePlus — `med:diabetic-eye-problems-medlineplus`
+- MedlinePlus — `med:diabetic-foot-medlineplus`
+- MedlinePlus — `med:diabetic-heart-disease-medlineplus`
+- MedlinePlus — `med:diagnostic-imaging-medlineplus`
+- MedlinePlus — `med:dialysis-medlineplus`
+- MedlinePlus — `med:dietary-fats-medlineplus`
+- MedlinePlus — `med:dietary-fiber-medlineplus`
+- MedlinePlus — `med:dietary-proteins-medlineplus`
+- MedlinePlus — `med:diets-medlineplus`
+- MedlinePlus — `med:diphtheria-medlineplus`
+- MedlinePlus — `med:disabilities-medlineplus`
+- MedlinePlus — `med:disaster-preparation-and-recovery-medlineplus`
+- MedlinePlus — `med:dislocations-medlineplus`
+- MedlinePlus — `med:diverticulosis-and-diverticulitis-medlineplus`
+- MedlinePlus — `med:dizziness-and-vertigo-medlineplus`
+- MedlinePlus — `med:down-syndrome-medlineplus`
 - MedlinePlus — `med:drinking-water-medlineplus`
 - MedlinePlus — `med:drowning-medlineplus`
 - MedlinePlus — `med:drug-use-and-addiction`
+- MedlinePlus — `med:dry-mouth-medlineplus`
+- MedlinePlus — `med:dual-diagnosis-medlineplus`
+- MedlinePlus — `med:dwarfism-medlineplus`
+- MedlinePlus — `med:e-cigarettes-medlineplus`
+- MedlinePlus — `med:e-coli-infections-medlineplus`
+- MedlinePlus — `med:ear-disorders-medlineplus`
+- MedlinePlus — `med:earthquakes-medlineplus`
 - MedlinePlus — `med:eating-disorders-medlineplus`
+- MedlinePlus — `med:ebola-medlineplus`
+- MedlinePlus — `med:elbow-injuries-and-disorders-medlineplus`
+- MedlinePlus — `med:electrical-injuries-medlineplus`
+- MedlinePlus — `med:electromagnetic-fields-medlineplus`
+- MedlinePlus — `med:emphysema-medlineplus`
+- MedlinePlus — `med:endocrine-diseases-medlineplus`
 - MedlinePlus — `med:endometriosis-medlineplus`
+- MedlinePlus — `med:enlarged-prostate-bph-medlineplus`
+- MedlinePlus — `med:eosinophilic-esophagitis-medlineplus`
 - MedlinePlus — `med:esophageal-cancer-medlineplus`
+- MedlinePlus — `med:esophagus-disorders-medlineplus`
+- MedlinePlus — `med:evaluating-health-information-medlineplus`
+- MedlinePlus — `med:exercise-and-physical-fitness-medlineplus`
+- MedlinePlus — `med:exercise-for-older-adults-medlineplus`
+- MedlinePlus — `med:eye-care-medlineplus`
+- MedlinePlus — `med:eye-diseases-medlineplus`
+- MedlinePlus — `med:eye-infections-medlineplus`
+- MedlinePlus — `med:eye-injuries-medlineplus`
+- MedlinePlus — `med:eye-movement-disorders-medlineplus`
+- MedlinePlus — `med:eyelid-disorders-medlineplus`
+- MedlinePlus — `med:eyewear-medlineplus`
+- MedlinePlus — `med:facial-injuries-and-disorders-medlineplus`
+- MedlinePlus — `med:fainting-medlineplus`
+- MedlinePlus — `med:family-history-medlineplus`
+- MedlinePlus — `med:family-issues-medlineplus`
+- MedlinePlus — `med:fatigue-medlineplus`
+- MedlinePlus — `med:female-infertility-medlineplus`
+- MedlinePlus — `med:fetal-alcohol-spectrum-disorders-medlineplus`
+- MedlinePlus — `med:fetal-health-and-development-medlineplus`
+- MedlinePlus — `med:fever-medlineplus`
+- MedlinePlus — `med:fifth-disease-medlineplus`
+- MedlinePlus — `med:finger-injuries-and-disorders-medlineplus`
+- MedlinePlus — `med:first-aid-medlineplus`
+- MedlinePlus — `med:floods-medlineplus`
+- MedlinePlus — `med:flu-medlineplus`
+- MedlinePlus — `med:flu-shot-medlineplus`
+- MedlinePlus — `med:fluid-and-electrolyte-balance-medlineplus`
+- MedlinePlus — `med:food-labeling-medlineplus`
 - MedlinePlus — `med:food-safety-medlineplus`
+- MedlinePlus — `med:foodborne-illness-medlineplus`
+- MedlinePlus — `med:foot-health-medlineplus`
+- MedlinePlus — `med:fractures-medlineplus`
+- MedlinePlus — `med:fragile-x-syndrome-medlineplus`
+- MedlinePlus — `med:fungal-infections-medlineplus`
+- MedlinePlus — `med:g6pd-deficiency-medlineplus`
 - MedlinePlus — `med:gallbladder-cancer-medlineplus`
+- MedlinePlus — `med:gallbladder-diseases-medlineplus`
+- MedlinePlus — `med:gas-medlineplus`
+- MedlinePlus — `med:gastroenteritis-medlineplus`
+- MedlinePlus — `med:gaucher-disease-medlineplus`
+- MedlinePlus — `med:genes-and-gene-therapy-medlineplus`
+- MedlinePlus — `med:genetic-disorders-medlineplus`
+- MedlinePlus — `med:genetic-testing-medlineplus`
+- MedlinePlus — `med:germs-and-hygiene-medlineplus`
+- MedlinePlus — `med:giant-cell-arteritis-medlineplus`
 - MedlinePlus — `med:head-and-neck-cancer-medlineplus`
 - MedlinePlus — `med:head-injuries-medlineplus`
 - MedlinePlus — `med:hemorrhagic-stroke-medlineplus`
@@ -242,6 +383,29 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus, NHS — `med:birthmarks-medlineplus-nhs`
 - MedlinePlus, NHS — `med:blisters-medlineplus-nhs`
 - MedlinePlus, NHS — `med:breastfeeding`
+- MedlinePlus, NHS — `med:bursitis-medlineplus-nhs`
+- MedlinePlus, NHS — `med:cardiomyopathy-medlineplus-nhs`
+- MedlinePlus, NHS — `med:carpal-tunnel-syndrome-medlineplus-nhs`
+- MedlinePlus, NHS — `med:cerebral-palsy-medlineplus-nhs`
+- MedlinePlus, NHS — `med:charcot-marie-tooth-disease-medlineplus-nhs`
+- MedlinePlus, NHS — `med:chiari-malformation-medlineplus-nhs`
+- MedlinePlus, NHS — `med:cirrhosis-medlineplus-nhs`
+- MedlinePlus, NHS — `med:cleft-lip-and-palate-medlineplus-nhs`
+- MedlinePlus, NHS — `med:cold-sores-medlineplus-nhs`
+- MedlinePlus, NHS — `med:common-cold-medlineplus-nhs`
+- MedlinePlus, NHS — `med:complex-regional-pain-syndrome-medlineplus-nhs`
+- MedlinePlus, NHS — `med:corns-and-calluses-medlineplus-nhs`
+- MedlinePlus, NHS — `med:crohns-disease-medlineplus-nhs`
+- MedlinePlus, NHS — `med:diabetes-insipidus-medlineplus-nhs`
+- MedlinePlus, NHS — `med:dislocated-shoulder-medlineplus-nhs`
+- MedlinePlus, NHS — `med:ear-infections-medlineplus-nhs`
+- MedlinePlus, NHS — `med:encephalitis-medlineplus-nhs`
+- MedlinePlus, NHS — `med:endocarditis-medlineplus-nhs`
+- MedlinePlus, NHS — `med:fibromyalgia`
+- MedlinePlus, NHS — `med:frostbite`
+- MedlinePlus, NHS — `med:gangrene`
+- MedlinePlus, NHS — `med:genital-herpes`
+- MedlinePlus, NHS — `med:genital-warts`
 - MedlinePlus, NHS — `med:heart-attack-medlineplus-nhs`
 - MedlinePlus, NHS — `med:medication-safety-overview`
 - MedlinePlus, NHS — `med:pulmonary-embolism-medlineplus-nhs`
@@ -319,34 +483,116 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:bronchitis-nhs`
 - NHS — `med:brugada-syndrome-nhs`
 - NHS — `med:bullous-pemphigoid-nhs`
+- NHS — `med:bunions-nhs`
+- NHS — `med:c-difficile-nhs`
 - NHS — `med:cancer-nhs`
+- NHS — `med:cardiovascular-disease-nhs`
+- NHS — `med:catarrh-nhs`
+- NHS — `med:cavernoma-nhs`
+- NHS — `med:cellulitis-nhs`
 - NHS — `med:cervical-screening`
+- NHS — `med:cervical-spondylosis-nhs`
+- NHS — `med:charles-bonnet-syndrome-nhs`
+- NHS — `med:chest-infection-nhs`
+- NHS — `med:chilblains-nhs`
 - NHS — `med:chlamydia-nhs`
+- NHS — `med:cholesteatoma-nhs`
+- NHS — `med:chronic-fatigue-syndrome-nhs`
 - NHS — `med:chronic-lymphocytic-leukaemia`
+- NHS — `med:chronic-pancreatitis-nhs`
+- NHS — `med:chronic-traumatic-encephalopathy-nhs`
+- NHS — `med:clubfoot-nhs`
+- NHS — `med:cluster-headaches-nhs`
+- NHS — `med:colic-nhs`
+- NHS — `med:colour-vision-deficiency-nhs`
+- NHS — `med:compartment-syndrome-nhs`
 - NHS — `med:complementary-and-alternative-medicine`
 - NHS — `med:concussion-nhs`
+- NHS — `med:congenital-heart-disease-nhs`
+- NHS — `med:conjunctivitis-nhs`
+- NHS — `med:constipation-nhs`
+- NHS — `med:contact-dermatitis-nhs`
+- NHS — `med:coronary-heart-disease-nhs`
+- NHS — `med:corticobasal-degeneration-nhs`
+- NHS — `med:costochondritis-nhs`
+- NHS — `med:covid-19-nhs`
+- NHS — `med:cradle-cap-nhs`
+- NHS — `med:craniosynostosis-nhs`
+- NHS — `med:creutzfeldt-jakob-disease-nhs`
+- NHS — `med:cushings-syndrome-nhs`
+- NHS — `med:cuts-and-grazes-nhs`
+- NHS — `med:cyclical-vomiting-syndrome-nhs`
+- NHS — `med:cyclospora-nhs`
 - NHS — `med:cystic-fibrosis`
+- NHS — `med:cytomegalovirus-cmv-nhs`
+- NHS — `med:dandruff-nhs`
 - NHS — `med:detached-retina`
+- NHS — `med:developmental-dysplasia-of-the-hip-nhs`
+- NHS — `med:diabetes-nhs`
+- NHS — `med:diabetic-ketoacidosis-nhs`
+- NHS — `med:diabetic-retinopathy-nhs`
+- NHS — `med:differences-in-sex-development-nhs`
+- NHS — `med:digeorge-syndrome-nhs`
+- NHS — `med:discoid-eczema-nhs`
+- NHS — `med:dislocated-kneecap-nhs`
+- NHS — `med:diverticular-disease-and-diverticulitis-nhs`
 - NHS — `med:down-syndrome`
+- NHS — `med:dupuytrens-contracture-nhs`
+- NHS — `med:dvt-nhs`
+- NHS — `med:dysarthria-nhs`
+- NHS — `med:dysentery-nhs`
+- NHS — `med:dyslexia-in-adults-nhs`
+- NHS — `med:dyspraxia-in-adults-nhs`
+- NHS — `med:dystonia-nhs`
+- NHS — `med:early-or-delayed-puberty-nhs`
+- NHS — `med:early-or-premature-menopause-nhs`
+- NHS — `med:earwax-build-up-nhs`
+- NHS — `med:ebola-virus-disease-nhs`
+- NHS — `med:ectropion-nhs`
+- NHS — `med:edwards-syndrome-nhs`
+- NHS — `med:ehlers-danlos-syndromes-eds-nhs`
+- NHS — `med:ejaculation-problems-nhs`
 - NHS — `med:enlarged-prostate`
+- NHS — `med:epidermolysis-bullosa-nhs`
 - NHS — `med:epididymitis`
+- NHS — `med:epiglottitis-nhs`
+- NHS — `med:erectile-dysfunction-nhs`
+- NHS — `med:erythema-multiforme-nhs`
+- NHS — `med:erythema-nodosum-nhs`
+- NHS — `med:erythrocytosis-nhs`
+- NHS — `med:erythromelalgia-nhs`
+- NHS — `med:excessive-daytime-sleepiness-hypersomnia-nhs`
+- NHS — `med:face-blindness-nhs`
 - NHS — `med:fainting`
+- NHS — `med:femoral-hernia-nhs`
+- NHS — `med:fetal-alcohol-spectrum-disorder-nhs`
 - NHS — `med:fever-adults`
+- NHS — `med:fibroids-nhs`
+- NHS — `med:flat-feet-nhs`
 - NHS — `med:flat-head-syndrome-nhs`
+- NHS — `med:food-intolerance-nhs`
 - NHS — `med:food-poisoning`
+- NHS — `med:foot-drop-nhs`
 - NHS — `med:frozen-shoulder`
+- NHS — `med:fungal-nail-infection-nhs`
+- NHS — `med:ganglion-cyst-nhs`
+- NHS — `med:gastritis-nhs`
+- NHS — `med:gender-dysphoria-and-incongruence-nhs`
 - NHS — `med:glomerulonephritis`
 - NHS — `med:guillain-barre-nhs`
 - NHS — `med:haemophilia`
 - NHS — `med:hantavirus-nhs`
 - NHS — `med:heart-rhythm-problems-nhs`
 - NHS — `med:herbal-medicines-safety`
+- NHS — `med:herpes-simplex-eye-infections-nhs`
+- NHS — `med:high-cholesterol-nhs`
 - NHS — `med:infertility`
 - NHS — `med:iron-deficiency-anaemia-adults`
 - NHS — `med:japanese-encephalitis-nhs`
 - NHS — `med:lazy-eye-nhs`
 - NHS — `med:listeriosis-nhs`
 - NHS — `med:low-blood-pressure-nhs`
+- NHS — `med:medically-unexplained-symptoms-nhs`
 - NHS — `med:mouth-ulcers`
 - NHS — `med:nasopharyngeal-cancer-nhs`
 - NHS — `med:nephrotic-syndrome`
@@ -354,12 +600,16 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:non-cancerous-brain-tumours-nhs`
 - NHS — `med:oedema-nhs`
 - NHS — `med:prostatitis`
+- NHS — `med:restricted-growth-nhs`
 - NHS — `med:rsv-nhs`
+- NHS — `med:rubella-nhs`
 - NHS — `med:schistosomiasis-nhs`
 - NHS — `med:sleep-apnoea-nhs`
 - NHS — `med:sleep-paralysis-nhs`
 - NHS — `med:tension-headaches`
 - NHS — `med:thalassaemia`
+- NHS — `med:tight-foreskin-phimosis-nhs`
+- NHS — `med:varicose-eczema-nhs`
 - NHS — `med:vascular-dementia`
 - NHS — `med:whooping-cough`
 - NHS — `med:womb-cancer-nhs`
@@ -431,6 +681,7 @@ Terms in parentheses in record titles (as the record writes them).
 - outdoor — `med:ambient-air-pollution-who`
 - overactive thyroid — `med:hyperthyroidism`
 - PCOS, called PMOS by NHS — `med:polycystic-ovary-syndrome`
+- phimosis — `med:tight-foreskin-phimosis-nhs`
 - polio — `med:poliomyelitis`
 - RSV — `med:rsv-nhs`
 - RSV — `med:rsv-who`
@@ -447,6 +698,7 @@ Terms in parentheses in record titles (as the record writes them).
 - systematic review and meta-analysis — `med:amblyopia-optical-treatment`
 - TB — `med:tuberculosis`
 - tinea — `med:ringworm-who`
+- trisomy 18 — `med:edwards-syndrome-nhs`
 - UHC — `med:universal-health-coverage-who`
 - UK — `med:snake-bites`
 - urticaria — `med:hives`

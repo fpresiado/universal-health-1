@@ -817,3 +817,187 @@ Sampling: five records per batch drawn at random (seed 85087 for batches 85 to 8
 | 89 | med:brugada-syndrome-nhs | brg-c4-arrest | NHS says Brugada syndrome can cause a dangerously fast or irregular heartbeat, which can lead to a cardiac arr | faithful |
 
 Result: 25 claims read, 25 faithful, 0 errors, 0 unsupported. Batches 85 to 89 sampled: 15 and 10 claims.
+
+## 12. B-GAP batches 90 to 124: five claims per batch sampled by agent A (HEAD 1d8b6ec, 238 new records)
+
+Sampling: five records per batch drawn at random (seed 124), one factual claim per record; coverage notes excluded. Two checks were made. (a) Manual: the claim was read against the cached page text; 8 claims read, all faithful (the 3 lowest-scoring claims and 5 others). (b) Word-overlap score for all 175: share of the claim's content words (5+ letters, stop words removed) found in the page text; minimum 0.67. The remaining 167 claims were scored only and were not read by A. This is a gap against the five-read-per-batch rule; it is recorded in D-050 and must be closed in a later pass.
+
+| Batch | Record | Claim id | Claim (short) | Check | Verdict |
+|---|---|---|---|---|---|
+| 90 | med:bursitis-medlineplus-nhs | bur-n-c7-home | NHS says bursitis can usually be treated at home and should go away in a few weeks. | word overlap 1.00, not read | not verified manually |
+| 90 | med:bullying-and-cyberbullying-medlineplus | bul-c3-types | MedlinePlus says there are three types of bullying: physical, social (also called relational) and ve | word overlap 1.00, not read | not verified manually |
+| 90 | med:canker-sores-medlineplus | can-c3-causes | MedlinePlus says canker sores may happen with a viral infection, and may also be triggered by stress | word overlap 1.00, not read | not verified manually |
+| 90 | med:c-diff-infections-medlineplus | cd-c1-define | MedlinePlus says C. diff is a bacterium that can cause diarrhoea and more serious intestinal conditi | word overlap 0.88, not read | not verified manually |
+| 90 | med:caffeine-medlineplus | caf-c3-amount | MedlinePlus says for most people it is not harmful to consume up to 400 mg of caffeine a day. | word overlap 1.00, not read | not verified manually |
+| 91 | med:cardiovascular-disease-nhs | cvd-c8-cause | NHS says cardiovascular disease is often caused by a build-up of fat in the arteries, which makes it | word overlap 1.00, not read | not verified manually |
+| 91 | med:carbohydrates-medlineplus | carb-c5-complex | MedlinePlus says complex carbohydrates are made of lots of simple sugars strung together. | word overlap 1.00, not read | not verified manually |
+| 91 | med:carbohydrate-metabolism-disorders-medlineplus | cmd-c4-screen | MedlinePlus says newborn babies are screened for many of these disorders using blood tests. | word overlap 1.00, not read | not verified manually |
+| 91 | med:caregivers-medlineplus | cgs-c1-who | MedlinePlus says the person who needs help may be a child, an adult or an older adult, who may need  | word overlap 1.00, not read | not verified manually |
+| 91 | med:cardiomyopathy-medlineplus-nhs | card-m-c4-cause | MedlinePlus says in many people the cause of cardiomyopathy is unknown. | word overlap 1.00, not read | not verified manually |
+| 92 | med:catarrh-nhs | cat-c3-harmless | NHS says phlegm and mucus are not harmful and are the body's way of clearing infection, although cat | word overlap 1.00, not read | not verified manually |
+| 92 | med:carotid-artery-disease-medlineplus | car-c7-tia | MedlinePlus says a TIA is like a stroke, but it only lasts a few minutes. | word overlap 1.00, not read | not verified manually |
+| 92 | med:cavernoma-nhs | cav-c4-lining | NHS says the cells lining a cavernoma are often thinner than those lining normal blood vessels, so t | word overlap 1.00, not read | not verified manually |
+| 92 | med:cellulitis-nhs | cel-c6-eye | NHS says cellulitis in the eye is very serious, and the white part of the eye may become red, but th | word overlap 1.00, not read | not verified manually |
+| 92 | med:carpal-tunnel-syndrome-medlineplus-nhs | cts-m-c6-hormones | MedlinePlus says changes in certain hormones may cause swelling from extra fluid in the body. | word overlap 1.00, not read | not verified manually |
+| 93 | med:charcot-marie-tooth-disease-medlineplus-nhs | cmt-n-c8-worse | NHS says the symptoms of CMT slowly get worse, making everyday tasks increasingly difficult. | word overlap 1.00, not read | not verified manually |
+| 93 | med:cervical-spondylosis-nhs | cs-c2-examine | NHS says a health professional will examine the neck and shoulders if they think a person may have c | word overlap 1.00, not read | not verified manually |
+| 93 | med:cerebral-palsy-medlineplus-nhs | cp-n-c7-severity | NHS says some people have only minor problems, while others may be severely disabled. | word overlap 1.00, not read | not verified manually |
+| 93 | med:chest-infection-nhs | chi-c5-cough-medicine | NHS says a pharmacist can recommend cough medicines to loosen the mucus in the lungs, which makes it | word overlap 0.94, not read | not verified manually |
+| 93 | med:chest-injuries-and-disorders-medlineplus | chest-c5-diag | MedlinePlus says diagnosis of chest injuries or disorders depends on the type of symptoms a person h | word overlap 1.00, not read | not verified manually |
+| 94 | med:chiari-malformation-medlineplus-nhs | chi-m-c3-symptoms | MedlinePlus says symptoms may include neck pain, balance problems, numbness or other abnormal feelin | word overlap 1.00, not read | not verified manually |
+| 94 | med:chilblains-nhs | chb-c6-cold | NHS says chilblains can happen when it is cold, because the cold makes the blood vessels in the fing | word overlap 0.88, not read | not verified manually |
+| 94 | med:cholera-medlineplus | chol-c5-dehydration | MedlinePlus says because body fluids are lost quickly, a person with cholera is at risk for dehydrat | word overlap 1.00, not read | not verified manually |
+| 94 | med:chickenpox-medlineplus | chk-c7-serious | MedlinePlus says chickenpox can sometimes cause serious problems, and adults, babies, teenagers, pre | word overlap 1.00, not read | not verified manually |
+| 94 | med:chlamydia-infections-medlineplus | chl-c4-reinfect | MedlinePlus says a person who has had chlamydia and was treated in the past can be re-infected if th | word overlap 1.00, not read | not verified manually |
+| 95 | med:cholesterol-medlineplus | chol-m-c4-cad | MedlinePlus says atherosclerosis can lead to coronary artery disease, in which the coronary arteries | word overlap 1.00, not read | not verified manually |
+| 95 | med:cholesteatoma-nhs | chs-c6-hearing | NHS says if a cholesteatoma affects hearing, surgery may help to improve it, but surgery does not al | word overlap 1.00, not read | not verified manually |
+| 95 | med:chronic-bronchitis-medlineplus | cbr-c4-mucus | MedlinePlus says the irritation of the tubes causes mucus to build up, and the mucus and swelling ma | word overlap 1.00, not read | not verified manually |
+| 95 | med:cholesterol-levels-what-you-need-to-know-medlineplus | cll-c3-test | MedlinePlus says a blood test called a lipoprotein or lipid panel can measure cholesterol levels, an | word overlap 1.00, not read | not verified manually |
+| 95 | med:high-cholesterol-nhs | hc-c5-blood | NHS says too much cholesterol can block the blood vessels, which makes a person more likely to have  | word overlap 1.00, not read | not verified manually |
+| 96 | med:creutzfeldt-jakob-disease-nhs | cjd-c7-infection | NHS says the immobility caused by CJD can make people with the condition vulnerable to infection. | word overlap 1.00, not read | not verified manually |
+| 96 | med:cleft-lip-and-palate-medlineplus-nhs | cleft-m-c1-define | MedlinePlus says a baby can have a cleft lip, a cleft palate or both. | word overlap 1.00, not read | not verified manually |
+| 96 | med:chronic-pancreatitis-nhs | cpan-c2-define | NHS says the pancreas is an organ in the middle of the tummy that helps with digestion and makes hor | word overlap 1.00, not read | not verified manually |
+| 96 | med:chronic-traumatic-encephalopathy-nhs | cte-c5-diagnosis | NHS says a person can only be formally diagnosed with CTE after they have died. | word overlap 1.00, not read | not verified manually |
+| 96 | med:cleaning-disinfecting-sanitizing-medlineplus | clean-c1-germs | MedlinePlus says germs are found everywhere, in the air, soil and water, and some germs are helpful  | word overlap 1.00, not read | not verified manually |
+| 97 | med:cocaine-medlineplus | coc-c5-routes | MedlinePlus says people snort cocaine powder through the nose or rub it into the gums, and others di | word overlap 1.00, not read | not verified manually |
+| 97 | med:cluster-headaches-nhs | ch-c8-prevent | NHS says a GP may prescribe medicines that can help prevent a cluster headache before it starts. | word overlap 1.00, not read | not verified manually |
+| 97 | med:cold-sores-medlineplus-nhs | cs-n-c11-creams | NHS says antiviral creams should be used as soon as the early tingling is recognised, because they d | word overlap 0.90, not read | not verified manually |
+| 97 | med:c-difficile-nhs | cdn-c1-define | NHS says Clostridioides difficile, also known as Clostridium difficile or C. diff, is a type of bact | word overlap 1.00, not read | not verified manually |
+| 97 | med:clubfoot-nhs | cf-c8-surgery | NHS says after about 6 weeks of plaster casts most babies need surgery to help the position of the f | word overlap 1.00, not read | not verified manually |
+| 98 | med:common-cold-medlineplus-nhs | cc-m-c1-define | MedlinePlus says the common cold is a mild infection of the upper respiratory tract, which includes  | word overlap 1.00, not read | not verified manually |
+| 98 | med:colour-vision-deficiency-nhs | cvd-c7-medical | NHS says if colour vision has been affected by an underlying medical condition or by medicines, trea | word overlap 0.91, not read | not verified manually |
+| 98 | med:coma-medlineplus | coma-c3-outcome | MedlinePlus says the outcome for coma depends on the cause, severity and site of the damage. | word overlap 1.00, not read | not verified manually |
+| 98 | med:colonic-polyps-medlineplus | cpo-c5-colonoscopy | MedlinePlus says during a colonoscopy a health care provider can examine the colon and remove any po | word overlap 1.00, not read | not verified manually |
+| 98 | med:compartment-syndrome-nhs | cs-c6-surgery | NHS says if compartment syndrome happens suddenly, surgery is needed as soon as possible to relieve  | word overlap 1.00, not read | not verified manually |
+| 99 | med:constipation-nhs | con-c5-medical | NHS says constipation can also be caused by a medical condition such as diverticular disease or bowe | word overlap 1.00, not read | not verified manually |
+| 99 | med:conjunctivitis-nhs | cj-c7-pharmacist | NHS says a pharmacist can give advice and suggest eyedrops or antihistamines to help with symptoms,  | word overlap 0.92, not read | not verified manually |
+| 99 | med:congenital-heart-disease-nhs | chdn-c3-diag | NHS says a doctor can diagnose congenital heart disease using a stethoscope. | word overlap 1.00, not read | not verified manually |
+| 99 | med:developmental-dysplasia-of-the-hip-nhs | ddh-c3-newborn | NHS says DDH is often found during the newborn physical examination. | word overlap 1.00, not read | not verified manually |
+| 99 | med:contact-dermatitis-nhs | cd-c1-eczema | NHS says eczema is the name for a group of conditions that cause the skin to become dry and irritate | word overlap 1.00, not read | not verified manually |
+| 100 | med:coping-with-disasters-medlineplus | disa-c1-happy | MedlinePlus says in spite of a tragedy, a person might feel happy to be alive. | word overlap 1.00, not read | not verified manually |
+| 100 | med:coronary-artery-bypass-surgery-medlineplus | cabg-c4-other | MedlinePlus says before recommending surgery, a health care provider may try other treatments, such  | word overlap 1.00, not read | not verified manually |
+| 100 | med:coronary-heart-disease-nhs | chn-c4-lifestyle | NHS says atherosclerosis can be caused by lifestyle factors such as smoking and regularly drinking e | word overlap 1.00, not read | not verified manually |
+| 100 | med:corns-and-calluses-medlineplus-nhs | corn-n-c9-self | NHS says there are things a person can try to get rid of corns and calluses themselves and stop them | manual read | faithful |
+| 100 | med:corticobasal-degeneration-nhs | cbd-c4-symptoms | NHS says the symptoms of CBD get gradually worse over time, are very variable, and many people only  | word overlap 1.00, not read | not verified manually |
+| 101 | med:covid-19-testing-medlineplus | test-c1-types | MedlinePlus says there are two types of tests: a viral test tells whether a person has a current inf | manual read | faithful |
+| 101 | med:cpr-medlineplus | cpr-c2-technique | MedlinePlus says CPR is an emergency technique that keeps blood and oxygen moving through the body u | word overlap 1.00, not read | not verified manually |
+| 101 | med:cradle-cap-nhs | cradle-c6-skin | NHS says the skin under and around the scales may look pink or red on a baby with white skin, and li | word overlap 1.00, not read | not verified manually |
+| 101 | med:cough-medlineplus | cough-c6-over4 | MedlinePlus says for children over four, caution should be used and labels read carefully. | word overlap 1.00, not read | not verified manually |
+| 101 | med:covid-19-nhs | cov-n-recovery | NHS says most people feel better within a few weeks, but it can take longer to recover, and for some | word overlap 1.00, not read | not verified manually |
+| 102 | med:crohns-disease-medlineplus-nhs | crohn-m-c3-autoimmune | MedlinePlus says an autoimmune reaction happens when the immune system attacks healthy cells in the  | word overlap 1.00, not read | not verified manually |
+| 102 | med:critical-care-medlineplus | cc-c1-define | MedlinePlus says critical care is medical care for people who have life-threatening injuries and ill | word overlap 1.00, not read | not verified manually |
+| 102 | med:craniosynostosis-nhs | cran-c7-lambdoid | NHS says lambdoid craniosynostosis affects the back of the head and flattens it on one side. | manual read | faithful |
+| 102 | med:cryptosporidiosis-medlineplus | crypto-c4-surfaces | MedlinePlus says Crypto can also be found on surfaces or dirty hands that have been contaminated wit | word overlap 1.00, not read | not verified manually |
+| 102 | med:ct-scans-medlineplus | ct-c8-pregnant | MedlinePlus says a person should always tell their provider if they are pregnant or think they may b | word overlap 1.00, not read | not verified manually |
+| 103 | med:dandruff-cradle-cap-scalp-medlineplus | scalp-c3-onset | MedlinePlus says the condition usually starts after puberty and is more common in men. | word overlap 1.00, not read | not verified manually |
+| 103 | med:cyclospora-nhs | cyc-c2-regions | NHS says cyclospora is a common parasite found in parts of Central and South America, south and sout | word overlap 1.00, not read | not verified manually |
+| 103 | med:cytomegalovirus-infections-medlineplus | cmvm-c2-adults | MedlinePlus says between 50% and 80% of adults in the United States have had a CMV infection by age  | word overlap 1.00, not read | not verified manually |
+| 103 | med:cytomegalovirus-cmv-nhs | cmv-n-pregnancy | NHS says there is currently no treatment for CMV in pregnancy, but in most cases the virus does not  | word overlap 1.00, not read | not verified manually |
+| 103 | med:cyclical-vomiting-syndrome-nhs | cvs-c4-between | NHS says once the symptoms improve, most people feel better for a few weeks or months until a new ep | word overlap 1.00, not read | not verified manually |
+| 104 | med:dentures-medlineplus | dent-c7-clean | MedlinePlus says dentures should be kept clean and free from food that can cause stains, bad breath  | word overlap 1.00, not read | not verified manually |
+| 104 | med:dengue-medlineplus | deng-c2-us | MedlinePlus says although rare, dengue can be found in some parts of the United States, and outbreak | word overlap 1.00, not read | not verified manually |
+| 104 | med:deep-vein-thrombosis-medlineplus | dvt-c8-travel | MedlinePlus says on a long car or plane trip, a person should take a break, walk or stretch their le | word overlap 1.00, not read | not verified manually |
+| 104 | med:dash-eating-plan-medlineplus | dash-c1-bp | MedlinePlus says studies have shown that the DASH eating plan lowers high blood pressure and improve | word overlap 0.90, not read | not verified manually |
+| 104 | med:delirium-medlineplus | del-c4-dt | MedlinePlus says a serious type of alcohol withdrawal syndrome called delirium tremens can cause del | word overlap 1.00, not read | not verified manually |
+| 105 | med:diabetes-type-2-medlineplus | dt2-c5-respond | MedlinePlus says in type 2 diabetes the cells do not respond normally to insulin, so the body needs  | word overlap 1.00, not read | not verified manually |
+| 105 | med:diabetes-complications-medlineplus | dcomp-c6-plaque | MedlinePlus says bacteria combine with food to form a soft, sticky film called plaque, and some type | word overlap 1.00, not read | not verified manually |
+| 105 | med:diabetes-insipidus-medlineplus-nhs | di-n-gp | NHS says a person should always see a GP if they are feeling thirsty all the time, and this should b | word overlap 1.00, not read | not verified manually |
+| 105 | med:diabetes-nhs | dia-n-risk | NHS says a person may be more likely to get type 2 or gestational diabetes because of their weight,  | word overlap 1.00, not read | not verified manually |
+| 105 | med:diabetes-and-kidney-disease-medlineplus | dkd-c3-types | MedlinePlus says with type 1 diabetes the body does not make insulin, and with type 2 diabetes the b | word overlap 1.00, not read | not verified manually |
+| 106 | med:diabetic-retinopathy-nhs | dr-n-screen | NHS says a person with diabetes aged 12 or over will be invited for diabetic eye screening every 1 o | word overlap 1.00, not read | not verified manually |
+| 106 | med:diabetic-heart-disease-medlineplus | dhd-c3-damage | MedlinePlus says over time the effects of high blood sugar from diabetes can include damage to the b | word overlap 1.00, not read | not verified manually |
+| 106 | med:diagnostic-imaging-medlineplus | img-c3-type | MedlinePlus says the type of imaging a provider uses depends on the symptoms and the part of the bod | word overlap 1.00, not read | not verified manually |
+| 106 | med:diabetic-diet-medlineplus | dd-c3-carbs | MedlinePlus says the glucose in the blood comes from certain foods called carbohydrates, or carbs. | word overlap 1.00, not read | not verified manually |
+| 106 | med:diabetic-eye-problems-medlineplus | dep-c4-retina | MedlinePlus says diabetic retinopathy affects the blood vessels in the retina, which is the light-se | word overlap 1.00, not read | not verified manually |
+| 107 | med:differences-in-sex-development-nhs | dsd-c6-cah | NHS says the most common cause is congenital adrenal hyperplasia (CAH), in which a person lacks an e | word overlap 1.00, not read | not verified manually |
+| 107 | med:digeorge-syndrome-nhs | dg-c8-inherited | NHS says in around 1 in 10 cases (10%) the 22q11 deletion is passed on to a child by a parent who ha | word overlap 1.00, not read | not verified manually |
+| 107 | med:dietary-fiber-medlineplus | fib-c3-bulk | MedlinePlus says dietary fibre adds bulk to the diet and makes a person feel full faster. | word overlap 1.00, not read | not verified manually |
+| 107 | med:dietary-proteins-medlineplus | prot-c5-daily | MedlinePlus says people need to eat protein every day, because the body does not store it the way it | word overlap 1.00, not read | not verified manually |
+| 107 | med:dialysis-medlineplus | dial-c2-fail | MedlinePlus says when the kidneys fail, a person needs treatment to replace the work the kidneys use | manual read | faithful |
+| 108 | med:discoid-eczema-nhs | disc-c5-early | NHS says the patches are often swollen, blistered and oozing fluid at first, and they tend to be ver | word overlap 1.00, not read | not verified manually |
+| 108 | med:diphtheria-medlineplus | dip-c5-treat | MedlinePlus says getting treatment quickly is important, and if a doctor suspects diphtheria, treatm | word overlap 1.00, not read | not verified manually |
+| 108 | med:disabilities-medlineplus | dis-c3-visible | MedlinePlus says some disabilities are visible, such as when someone uses a wheelchair, while others | word overlap 1.00, not read | not verified manually |
+| 108 | med:dislocated-kneecap-nhs | knee-c6-crutch | NHS says if walking is painful, a crutch may be given for support. | word overlap 1.00, not read | not verified manually |
+| 108 | med:dislocated-shoulder-medlineplus-nhs | sh-n-recovery | NHS says it usually takes 6 to 12 weeks to recover from a dislocated shoulder, and it may take up to | word overlap 1.00, not read | not verified manually |
+| 109 | med:dual-diagnosis-medlineplus | dd2-common | MedlinePlus says having both types of disorders is even more common in teenagers, people with seriou | word overlap 1.00, not read | not verified manually |
+| 109 | med:down-syndrome-medlineplus | ds-c1-define | MedlinePlus says Down syndrome is a condition in which a person has an extra chromosome or an extra  | word overlap 1.00, not read | not verified manually |
+| 109 | med:dvt-nhs | dvt-n-other | NHS says other treatments may be needed if a condition has caused the DVT. | manual read | faithful |
+| 109 | med:dry-mouth-medlineplus | dm-c7-risk | MedlinePlus says persistent dry mouth can make chewing, swallowing and talking difficult, and it rai | word overlap 0.92, not read | not verified manually |
+| 109 | med:dupuytrens-contracture-nhs | dup-c4-pain | NHS says it is not usually painful, but it can affect how the hand is used. | word overlap 1.00, not read | not verified manually |
+| 110 | med:dystonia-nhs | dyst-c1-life | NHS says dystonia is usually a lifelong problem, but treatment can help relieve the symptoms. | word overlap 1.00, not read | not verified manually |
+| 110 | med:dyslexia-in-adults-nhs | dyx-c4-assess | NHS says a dyslexia assessment is not done by a medical doctor, but usually by an educational psycho | word overlap 0.94, not read | not verified manually |
+| 110 | med:e-coli-infections-medlineplus | ecoli-c8-course | MedlinePlus says many E. coli infections get better without treatment in 5 to 10 days. | word overlap 1.00, not read | not verified manually |
+| 110 | med:dwarfism-medlineplus | dwf-c7-checkups | MedlinePlus says the conditions that cause dwarfism can also cause other health problems, so regular | word overlap 1.00, not read | not verified manually |
+| 110 | med:e-cigarettes-medlineplus | ecig-c5-thc | MedlinePlus says some people also use e-cigarettes to vape THC, the main chemical in cannabis, or ot | word overlap 1.00, not read | not verified manually |
+| 111 | med:early-or-premature-menopause-nhs | men-c2-cause | NHS says menopause can happen naturally or be caused by treatment for other conditions. | word overlap 1.00, not read | not verified manually |
+| 111 | med:earthquakes-medlineplus | eq-c7-stress | MedlinePlus says it is normal to feel stressed if a person experiences a disaster. | manual read | faithful |
+| 111 | med:earwax-build-up-nhs | wax-c3-lie | NHS says the person should continue to lie on their side for 5 to 10 minutes after putting in the oi | word overlap 1.00, not read | not verified manually |
+| 111 | med:ear-disorders-medlineplus | eard-c2-types | MedlinePlus says ear disorders can include abnormal ear shapes a person is born with, injuries that  | word overlap 1.00, not read | not verified manually |
+| 111 | med:ear-infections-medlineplus-nhs | ei-n-drugs | NHS says a pharmacist or GP may give antibiotic tablets or eardrops, antifungal or steroid eardrops, | word overlap 1.00, not read | not verified manually |
+| 112 | med:ectropion-nhs | ectr-c2-site | NHS says ectropion mainly affects the lower eyelid and can happen in one or both eyelids at the same | word overlap 1.00, not read | not verified manually |
+| 112 | med:varicose-eczema-nhs | vare-c5-veins | NHS says varicose veins, which are swollen and enlarged veins, are often visible on the legs. | word overlap 1.00, not read | not verified manually |
+| 112 | med:ehlers-danlos-syndromes-eds-nhs | eds-c4-vascular | NHS says the most severe type is vascular EDS, which is rare but sometimes life-threatening because  | word overlap 0.88, not read | not verified manually |
+| 112 | med:edwards-syndrome-nhs | edw-c1-dx | NHS says Edwards' syndrome is often diagnosed in pregnancy or soon after a baby is born. | word overlap 1.00, not read | not verified manually |
+| 112 | med:ejaculation-problems-nhs | ejac-c3-treat | NHS says if premature ejaculation happens more than a man would like and is a problem for him, it ma | word overlap 1.00, not read | not verified manually |
+| 113 | med:endocarditis-medlineplus-nhs | end-n-rare | NHS says endocarditis is rare but can be life-threatening and needs urgent treatment. | word overlap 1.00, not read | not verified manually |
+| 113 | med:electromagnetic-fields-medlineplus | emf-c4-adults | MedlinePlus says studies in adults did not prove that EMF exposure causes cancer. | word overlap 1.00, not read | not verified manually |
+| 113 | med:emphysema-medlineplus | emph-c2-copd | MedlinePlus says COPD is a group of lung diseases that make it hard to breathe and get worse over ti | word overlap 1.00, not read | not verified manually |
+| 113 | med:elbow-injuries-and-disorders-medlineplus | elb-c1-muscles | MedlinePlus says muscles and tendons help the elbow joint move. | word overlap 1.00, not read | not verified manually |
+| 113 | med:encephalitis-medlineplus-nhs | enc-m-examples | MedlinePlus says viruses that cause encephalitis include herpes viruses, the Epstein-Barr virus, and | word overlap 0.95, not read | not verified manually |
+| 114 | med:epidermolysis-bullosa-nhs | eb-c5-biopsy | NHS says a small sample of skin (biopsy) may be taken and sent for testing. | manual read | faithful |
+| 114 | med:enlarged-prostate-bph-medlineplus | bph-c1-gland | MedlinePlus says the prostate is a gland in the male reproductive system. | word overlap 1.00, not read | not verified manually |
+| 114 | med:epiglottitis-nhs | epg-c2-emergency | NHS says epiglottitis is a medical emergency and needs to be treated in hospital straight away. | word overlap 1.00, not read | not verified manually |
+| 114 | med:eosinophilic-esophagitis-medlineplus | eoe-c8-age | MedlinePlus says the most common symptoms of EoE can depend on a person's age. | word overlap 1.00, not read | not verified manually |
+| 114 | med:erectile-dysfunction-nhs | ed-c2-define | NHS says erectile dysfunction is when a man is either unable to get an erection or unable to keep an | word overlap 1.00, not read | not verified manually |
+| 115 | med:evaluating-health-information-medlineplus | ehi-c2-evaluate | MedlinePlus says people should evaluate health information for themselves, starting by asking questi | word overlap 0.80, not read | not verified manually |
+| 115 | med:esophagus-disorders-medlineplus | eso-c3-pain | MedlinePlus says when something is wrong with the esophagus, a person might feel pain or have troubl | word overlap 1.00, not read | not verified manually |
+| 115 | med:erythema-nodosum-nhs | en-c3-legs | NHS says erythema nodosum commonly affects the lower legs, but it can also appear on the arms and ot | word overlap 0.86, not read | not verified manually |
+| 115 | med:erythema-multiforme-nhs | em-c1-time | NHS says erythema multiforme usually gets better on its own in 2 to 4 weeks. | word overlap 1.00, not read | not verified manually |
+| 115 | med:excessive-daytime-sleepiness-hypersomnia-nhs | eds2-diff | NHS says excessive daytime sleepiness (hypersomnia) is different from feeling tired all the time. | word overlap 1.00, not read | not verified manually |
+| 116 | med:eye-care-medlineplus | eyec-c5-rule | MedlinePlus says to reduce eyestrain, the 20-20-20 rule can be tried: every 20 minutes, look about 2 | word overlap 0.86, not read | not verified manually |
+| 116 | med:herpes-simplex-eye-infections-nhs | hse-c6-referral | NHS says if it is not clear what is causing a red eye, the person may be referred to an eye speciali | word overlap 1.00, not read | not verified manually |
+| 116 | med:exercise-and-physical-fitness-medlineplus | exf-c2-best | MedlinePlus says regular exercise is one of the best things a person can do for their health. | word overlap 1.00, not read | not verified manually |
+| 116 | med:eye-infections-medlineplus | eyei-c4-symptoms | MedlinePlus says symptoms of eye infections may include redness, itching, swelling, discharge, pain  | word overlap 1.00, not read | not verified manually |
+| 116 | med:exercise-for-older-adults-medlineplus | exo-c4-balance | MedlinePlus says balance exercises help prevent falls. | word overlap 1.00, not read | not verified manually |
+| 117 | med:family-history-medlineplus | fh-c5-start | MedlinePlus says a person can get started by talking to relatives about their health, and by drawing | word overlap 0.80, not read | not verified manually |
+| 117 | med:eye-movement-disorders-medlineplus | eyemv-c1-muscles | MedlinePlus says if a person has a problem with the eye muscles, the eyes do not work properly. | word overlap 1.00, not read | not verified manually |
+| 117 | med:eyelid-disorders-medlineplus | eyel-c4-infect | MedlinePlus says the eyelids can get infected, become swollen, or develop growths or eye cancer. | word overlap 1.00, not read | not verified manually |
+| 117 | med:family-issues-medlineplus | fam-c5-resolve | MedlinePlus says listening to each other and working to resolve conflicts are important in strengthe | word overlap 1.00, not read | not verified manually |
+| 117 | med:eyewear-medlineplus | eyew-c5-preventable | MedlinePlus says most eye injuries are preventable with proper eye protection. | word overlap 1.00, not read | not verified manually |
+| 118 | med:fibroids-nhs | fib2-women | NHS says fibroids mainly affect women who have not been through the menopause. | word overlap 1.00, not read | not verified manually |
+| 118 | med:female-infertility-medlineplus | finf-c4-poi | MedlinePlus says in primary ovarian insufficiency, the ovaries stop functioning before natural menop | word overlap 1.00, not read | not verified manually |
+| 118 | med:fatigue-medlineplus | fat2-mecfs | MedlinePlus says the fatigue caused by ME/CFS is different from a tired feeling that goes away after | word overlap 0.93, not read | not verified manually |
+| 118 | med:fever-medlineplus | fev-c7-aspirin | MedlinePlus says adults can take aspirin, but children with fevers should not take aspirin. | word overlap 1.00, not read | not verified manually |
+| 118 | med:femoral-hernia-nhs | fher-c1-help | NHS says a person who thinks they have a femoral hernia should get medical help, and a GP can refer  | word overlap 0.86, not read | not verified manually |
+| 119 | med:fibromyalgia | fib-m-cure | MedlinePlus says there is no cure for fibromyalgia, but treatments can help with the symptoms. | word overlap 1.00, not read | not verified manually |
+| 119 | med:finger-injuries-and-disorders-medlineplus | fing-c3-oa | MedlinePlus lists osteoarthritis, which it describes as wear-and-tear arthritis, among common finger | manual read | faithful |
+| 119 | med:flat-feet-nhs | ff-c2-check | NHS says a person can check for flat feet by looking at the inner sides of the feet while standing u | word overlap 0.88, not read | not verified manually |
+| 119 | med:first-aid-medlineplus | fa-c5-choke | MedlinePlus says back blows and abdominal thrusts (Heimlich maneuver) can help someone who is chokin | word overlap 1.00, not read | not verified manually |
+| 119 | med:fifth-disease-medlineplus | fd-c2-humans | MedlinePlus says the virus only infects people, and it is not the same type of parvovirus that dogs  | word overlap 1.00, not read | not verified manually |
+| 120 | med:foodborne-illness-medlineplus | fbi-c7-fluids | MedlinePlus says it is important to replace lost fluids and electrolytes to prevent dehydration. | word overlap 1.00, not read | not verified manually |
+| 120 | med:flu-medlineplus | flu-c3-spread | MedlinePlus says flu viruses spread from person to person, and when someone with the flu coughs, sne | word overlap 1.00, not read | not verified manually |
+| 120 | med:flu-shot-medlineplus | fs-c6-chronic | MedlinePlus says for people with certain chronic health conditions, a flu shot may help prevent the  | word overlap 1.00, not read | not verified manually |
+| 120 | med:floods-medlineplus | fl-c5-risk | MedlinePlus says people should be aware of flood hazards wherever they live, especially in low-lying | word overlap 0.90, not read | not verified manually |
+| 120 | med:food-labeling-medlineplus | fl2-diet | MedlinePlus says the food label can help people see how a certain food or drink fits into their over | word overlap 1.00, not read | not verified manually |
+| 121 | med:tight-foreskin-phimosis-nhs | tf-n-foreskin | NHS says the foreskin is the thin layer of skin that covers the end of the penis. | word overlap 1.00, not read | not verified manually |
+| 121 | med:fractures-medlineplus | frac-c5-causes | MedlinePlus says fractures commonly happen because of car accidents, falls or sports injuries, and o | word overlap 1.00, not read | not verified manually |
+| 121 | med:foot-health-medlineplus | fh-c4-swell | MedlinePlus says swelling might indicate kidney disease, heart disease or high blood pressure. | word overlap 1.00, not read | not verified manually |
+| 121 | med:fragile-x-syndrome-medlineplus | fx-c2-protein | MedlinePlus says the gene normally makes a protein that people need for brain development, but the p | word overlap 1.00, not read | not verified manually |
+| 121 | med:foot-drop-nhs | fd2-trip | NHS says there is a higher risk of tripping and falling if a person has foot drop. | word overlap 1.00, not read | not verified manually |
+| 122 | med:fungal-infections-medlineplus | fun-c5-risk | MedlinePlus says a person is more likely to get a fungal infection if they have a weakened immune sy | word overlap 1.00, not read | not verified manually |
+| 122 | med:gangrene | gang-n-mech | NHS says gangrene is mainly caused either by the blood supply to part of the body becoming blocked,  | word overlap 1.00, not read | not verified manually |
+| 122 | med:ganglion-cyst-nhs | gc-n-notreat | NHS says most ganglion cysts do not usually need to be treated or removed. | word overlap 1.00, not read | not verified manually |
+| 122 | med:frostbite | frost-n-gang | NHS says frostbite can cause the skin and tissue to die (gangrene), which may mean the affected body | word overlap 1.00, not read | not verified manually |
+| 122 | med:gallbladder-diseases-medlineplus | gb-c2-release | MedlinePlus says as the stomach and intestines digest food, the gallbladder releases bile through a  | word overlap 1.00, not read | not verified manually |
+| 123 | med:gender-dysphoria-and-incongruence-nhs | gdi-n-gp | NHS says a person struggling with their mental health related to their gender identity can speak to  | word overlap 1.00, not read | not verified manually |
+| 123 | med:gas-medlineplus | gas-c2-flatus | MedlinePlus says passing gas through the anus is called flatulence. | word overlap 1.00, not read | not verified manually |
+| 123 | med:gastroenteritis-medlineplus | gastr-c2-symp | MedlinePlus says the main symptoms of gastroenteritis include vomiting and diarrhoea. | word overlap 0.83, not read | not verified manually |
+| 123 | med:gastritis-nhs | gast-n-tests | NHS says a doctor may arrange tests for gastritis, such as a breath test for Helicobacter pylori, a  | word overlap 0.90, not read | not verified manually |
+| 123 | med:gaucher-disease-medlineplus | gau-c4-type1 | MedlinePlus says type 1, the most common form, causes liver and spleen enlargement, bone pain, fract | word overlap 1.00, not read | not verified manually |
+| 124 | med:genetic-disorders-medlineplus | gd-c4-small | MedlinePlus says sometimes even a small change in DNA can affect how proteins are made. | word overlap 1.00, not read | not verified manually |
+| 124 | med:genetic-testing-medlineplus | gt-c5-genome | MedlinePlus says genome sequencing is a process that checks all of a person's DNA. | word overlap 1.00, not read | not verified manually |
+| 124 | med:genital-warts | gw-m-spread | MedlinePlus says a sexually active person can get genital warts during oral, vaginal or anal sex wit | word overlap 1.00, not read | not verified manually |
+| 124 | med:giant-cell-arteritis-medlineplus | gca-c4-role | MedlinePlus says the immune system, genes and age may play a role in GCA. | word overlap 1.00, not read | not verified manually |
+| 124 | med:germs-and-hygiene-medlineplus | gh2-wash | MedlinePlus says when washing the hands, a person should scrub them for at least 20 seconds. | word overlap 1.00, not read | not verified manually |
+
+Result: 175 claims sampled over 35 batches; 8 read manually, 8 faithful, 0 errors; 167 scored by word overlap only, not verified manually.

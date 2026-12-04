@@ -48,35 +48,63 @@ Two records are listed as related when they cite at least one source in common.
 - `med:broken-leg-nhs` ↔ `med:broken-hip` — related topic; cross-reference only (X-94)
 - `med:bronchitis-nhs` ↔ `med:acute-bronchitis-medlineplus` — duplicate topic; both kept (X-93)
 - `med:cancer-overview` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
+- `med:cardiovascular-disease-nhs` ↔ `med:cardiovascular-diseases-overview` — related topic; cross-reference only (X-120)
 - `med:cervical-cancer-screening-medlineplus` ↔ `med:cervical-screening` — duplicate topic; both kept (X-21)
 - `med:chikungunya-who` ↔ `med:chikungunya-medlineplus` — duplicate topic; both kept (X-38)
 - `med:child-mortality-under-5` ↔ `med:children-under-five-mortality-who` — duplicate topic; both kept (X-30)
 - `med:childhood-immunisation-schedules` ↔ `med:vaccine-preventable-diseases-overview` — shared source ids: src-nhs-vaccinations
 - `med:chlamydia-who` ↔ `med:chlamydia-nhs` — duplicate topic; both kept (X-39)
+- `med:cholera-medlineplus` ↔ `med:cholera` — duplicate topic; both kept (X-105)
 - `med:chronic-kidney-disease` ↔ `med:kidney-disease-who` — related topic; cross-reference only (X-34)
 - `med:chronic-lymphocytic-leukaemia-medlineplus` ↔ `med:chronic-lymphocytic-leukaemia` — duplicate topic; both kept (X-20)
+- `med:chronic-pain` ↔ `med:chronic-pain-medlineplus` — duplicate topic; both kept (X-110)
 - `med:climate-change-who` ↔ `med:climate-change-medlineplus` — duplicate topic; both kept (X-40)
+- `med:colonic-polyps-medlineplus` ↔ `med:bowel-polyps-nhs` — duplicate topic; both kept (X-112)
 - `med:complementary-and-alternative-medicine` ↔ `med:complementary-and-integrative-medicine` — duplicate topic; both kept (X-16)
+- `med:congenital-heart-disease-nhs` ↔ `med:congenital-heart-defects-medlineplus` — duplicate topic; both kept (X-114)
+- `med:coronary-artery-disease-medlineplus` ↔ `med:acute-coronary-syndromes` — related topic; cross-reference only (X-121)
+- `med:coronary-artery-disease-medlineplus` ↔ `med:coronary-heart-disease-nhs` — duplicate topic; both kept (X-113)
+- `med:cough-medlineplus` ↔ `med:cough` — duplicate topic; both kept (X-111)
 - `med:covid-19` ↔ `med:post-covid-19-condition-who` — related topic; cross-reference only (X-35)
+- `med:covid-19-nhs` ↔ `med:covid-19` — duplicate topic; both kept (X-106)
+- `med:covid-19-testing-medlineplus` ↔ `med:covid-19` — related topic; cross-reference only (X-119)
 - `med:curcumin-turmeric` ↔ `med:ginger` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:ginkgo-biloba` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:herbal-medicines-safety` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:kava` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:cystic-fibrosis` ↔ `med:cystic-fibrosis-medlineplus` — duplicate topic; both kept (X-100)
 - `med:deep-vein-thrombosis` ↔ `med:pulmonary-embolism` — shared source ids: src-nice-ng158
+- `med:deep-vein-thrombosis-medlineplus` ↔ `med:deep-vein-thrombosis` — duplicate topic; both kept (X-98)
 - `med:dementia` ↔ `med:vascular-dementia` — shared source ids: src-nice-ng97
 - `med:dementia-with-lewy-bodies` ↔ `med:lewy-body-dementia-medlineplus` — duplicate topic; both kept (X-25)
+- `med:dengue-medlineplus` ↔ `med:dengue` — duplicate topic; both kept (X-107)
 - `med:diabetes-overview` ↔ `med:diabetes-type-1` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
 - `med:diabetes-overview` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-nice-ng28, src-who-diabetes
+- `med:diabetes-type-1` ↔ `med:diabetes-type-1-medlineplus` — duplicate topic; both kept (X-102)
 - `med:diabetes-type-1` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
+- `med:diabetes-type-2` ↔ `med:diabetes-type-2-medlineplus` — duplicate topic; both kept (X-103)
+- `med:diphtheria` ↔ `med:diphtheria-medlineplus` — duplicate topic; both kept (X-104)
+- `med:dislocated-shoulder-medlineplus-nhs` ↔ `med:frozen-shoulder` — related topic; cross-reference only (X-122)
+- `med:down-syndrome-medlineplus` ↔ `med:down-syndrome` — duplicate topic; both kept (X-101)
 - `med:drinking-water-who` ↔ `med:drinking-water-medlineplus` — duplicate topic; both kept (X-41)
 - `med:drug-use-and-addiction` ↔ `med:drug-use-and-addiction-overview` — duplicate topic; both kept (X-12)
+- `med:dyslexia-in-adults-nhs` ↔ `med:dyslexia-children` — related topic; cross-reference only (X-125)
+- `med:early-or-premature-menopause-nhs` ↔ `med:menopause-medlineplus` — related topic; cross-reference only (X-124)
 - `med:eating-disorders-medlineplus` ↔ `med:eating-disorders` — duplicate topic; both kept (X-24)
+- `med:ebola-medlineplus` ↔ `med:ebola-disease-who` — duplicate topic; both kept (X-115)
+- `med:ebola-virus-disease-nhs` ↔ `med:ebola-disease-who` — duplicate topic; both kept (X-116)
 - `med:endometriosis` ↔ `med:endometriosis-medlineplus` — duplicate topic; both kept (X-42)
 - `med:endometriosis` ↔ `med:endometriosis-nhs-who` — duplicate topic; both kept (X-42)
 - `med:endometriosis-medlineplus` ↔ `med:endometriosis-nhs-who` — duplicate topic; both kept (X-42)
 - `med:enlarged-prostate` ↔ `med:lower-urinary-tract-symptoms-men` — shared source ids: src-nice-cg97
+- `med:enlarged-prostate-bph-medlineplus` ↔ `med:enlarged-prostate` — duplicate topic; both kept (X-117)
+- `med:erectile-dysfunction-nhs` ↔ `med:erectile-dysfunction` — duplicate topic; both kept (X-109)
+- `med:fainting-medlineplus` ↔ `med:fainting` — duplicate topic; both kept (X-99)
+- `med:fetal-alcohol-spectrum-disorder-nhs` ↔ `med:fetal-alcohol-spectrum-disorders-medlineplus` — duplicate topic; both kept (X-118)
+- `med:fever-medlineplus` ↔ `med:fever-under-5s` — related topic; cross-reference only (X-126)
 - `med:food-safety-who` ↔ `med:food-safety-medlineplus` — duplicate topic; both kept (X-43)
+- `med:fractures-medlineplus` ↔ `med:fragility-fractures-who` — related topic; cross-reference only (X-123)
 - `med:generalised-anxiety-disorder` ↔ `med:mental-disorders-overview` — shared source ids: src-who-mental-disorders
 - `med:ginger` ↔ `med:ginkgo-biloba` — shared source ids: src-nhs-herbal-medicines
 - `med:ginger` ↔ `med:herbal-medicines-safety` — shared source ids: src-nhs-herbal-medicines
@@ -127,6 +155,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:refugee-migrant-health-who` ↔ `med:refugee-migrant-mental-health-who` — related topic; cross-reference only (X-36)
 - `med:rehabilitation-who` ↔ `med:rehabilitation-medlineplus` — duplicate topic; both kept (X-57)
 - `med:rsv-who` ↔ `med:rsv-nhs` — duplicate topic; both kept (X-58)
+- `med:rubella-medlineplus-who` ↔ `med:rubella-nhs` — duplicate topic; both kept (X-108)
 - `med:schistosomiasis-nhs` ↔ `med:schistosomiasis-who` — duplicate topic; both kept (X-77)
 - `med:sickle-cell-disease-medlineplus-nhs-who` ↔ `med:sickle-cell-disease` — duplicate topic; both kept (X-59)
 - `med:spinal-cord-injury-who` ↔ `med:spinal-cord-injury` — duplicate topic; both kept (X-61)

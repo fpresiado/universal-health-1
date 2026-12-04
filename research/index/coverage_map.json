@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "86e3aee",
+ "generated_from_commit": "1d8b6ec",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -1685,8 +1685,10 @@
    "slug": "bunions",
    "name": "Bunions",
    "url": "https://www.nhs.uk/conditions/bunions/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bunions-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1711,8 +1713,10 @@
    "slug": "bursitis",
    "name": "Bursitis",
    "url": "https://www.nhs.uk/conditions/bursitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bursitis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1723,8 +1727,10 @@
    "slug": "c-difficile",
    "name": "Clostridioides difficile (C. diff) infection",
    "url": "https://www.nhs.uk/conditions/c-difficile/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:c-difficile-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1763,8 +1769,10 @@
    "slug": "cardiomyopathy",
    "name": "Cardiomyopathy",
    "url": "https://www.nhs.uk/conditions/cardiomyopathy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cardiomyopathy-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1775,12 +1783,12 @@
    "slug": "cardiovascular-disease",
    "name": "Cardiovascular disease",
    "url": "https://www.nhs.uk/conditions/cardiovascular-disease/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:cvd-prevention-risk-assessment"
+   "covered": true,
+   "cited_by": [
+    "med:cardiovascular-disease-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -1789,8 +1797,10 @@
    "slug": "carpal-tunnel-syndrome",
    "name": "Carpal tunnel syndrome",
    "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:carpal-tunnel-syndrome-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1815,8 +1825,10 @@
    "slug": "catarrh",
    "name": "Catarrh",
    "url": "https://www.nhs.uk/conditions/catarrh/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:catarrh-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1827,8 +1839,10 @@
    "slug": "cavernoma",
    "name": "Cavernoma",
    "url": "https://www.nhs.uk/conditions/cavernoma/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cavernoma-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1839,8 +1853,10 @@
    "slug": "cellulitis",
    "name": "Cellulitis",
    "url": "https://www.nhs.uk/conditions/cellulitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cellulitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1851,8 +1867,10 @@
    "slug": "cerebral-palsy",
    "name": "Cerebral palsy",
    "url": "https://www.nhs.uk/conditions/cerebral-palsy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cerebral-palsy-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1877,8 +1895,10 @@
    "slug": "cervical-spondylosis",
    "name": "Cervical spondylosis",
    "url": "https://www.nhs.uk/conditions/cervical-spondylosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cervical-spondylosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1889,8 +1909,10 @@
    "slug": "charcot-marie-tooth-disease",
    "name": "Charcot-Marie-Tooth disease",
    "url": "https://www.nhs.uk/conditions/charcot-marie-tooth-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:charcot-marie-tooth-disease-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1901,8 +1923,10 @@
    "slug": "charles-bonnet-syndrome",
    "name": "Charles Bonnet syndrome",
    "url": "https://www.nhs.uk/conditions/charles-bonnet-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:charles-bonnet-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1913,8 +1937,10 @@
    "slug": "chest-infection",
    "name": "Chest infection",
    "url": "https://www.nhs.uk/conditions/chest-infection/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chest-infection-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1925,8 +1951,10 @@
    "slug": "chiari-malformation",
    "name": "Chiari malformation",
    "url": "https://www.nhs.uk/conditions/chiari-malformation/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chiari-malformation-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1949,8 +1977,10 @@
    "slug": "chilblains",
    "name": "Chilblains",
    "url": "https://www.nhs.uk/conditions/chilblains/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chilblains-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2015,8 +2045,10 @@
    "slug": "cholesteatoma",
    "name": "Cholesteatoma",
    "url": "https://www.nhs.uk/conditions/cholesteatoma/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cholesteatoma-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2027,8 +2059,10 @@
    "slug": "chronic-fatigue-syndrome-cfs",
    "name": "Chronic fatigue syndrome (ME/CFS), see Myalgic encephalomyelitis or chronic fatigue syndrome (ME/CFS)",
    "url": "https://www.nhs.uk/conditions/chronic-fatigue-syndrome-cfs/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chronic-fatigue-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2091,8 +2125,10 @@
    "slug": "chronic-pancreatitis",
    "name": "Chronic pancreatitis",
    "url": "https://www.nhs.uk/conditions/chronic-pancreatitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chronic-pancreatitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2103,8 +2139,10 @@
    "slug": "chronic-traumatic-encephalopathy",
    "name": "Chronic traumatic encephalopathy",
    "url": "https://www.nhs.uk/conditions/chronic-traumatic-encephalopathy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chronic-traumatic-encephalopathy-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2115,8 +2153,10 @@
    "slug": "cirrhosis",
    "name": "Cirrhosis",
    "url": "https://www.nhs.uk/conditions/cirrhosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cirrhosis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2127,8 +2167,10 @@
    "slug": "cleft-lip-and-palate",
    "name": "Cleft lip and palate",
    "url": "https://www.nhs.uk/conditions/cleft-lip-and-palate/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cleft-lip-and-palate-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2139,8 +2181,10 @@
    "slug": "club-foot",
    "name": "Clubfoot",
    "url": "https://www.nhs.uk/conditions/club-foot/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:clubfoot-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2151,8 +2195,10 @@
    "slug": "cluster-headaches",
    "name": "Cluster headaches",
    "url": "https://www.nhs.uk/conditions/cluster-headaches/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cluster-headaches-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2177,8 +2223,10 @@
    "slug": "cold-sores",
    "name": "Cold sores",
    "url": "https://www.nhs.uk/conditions/cold-sores/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cold-sores-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2189,8 +2237,10 @@
    "slug": "colic",
    "name": "Colic",
    "url": "https://www.nhs.uk/conditions/colic/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:colic-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2201,8 +2251,10 @@
    "slug": "colour-vision-deficiency",
    "name": "Colour vision deficiency (colour blindness)",
    "url": "https://www.nhs.uk/conditions/colour-vision-deficiency/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:colour-vision-deficiency-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2213,8 +2265,10 @@
    "slug": "common-cold",
    "name": "Common cold",
    "url": "https://www.nhs.uk/conditions/common-cold/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:common-cold-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2225,8 +2279,10 @@
    "slug": "compartment-syndrome",
    "name": "Compartment syndrome",
    "url": "https://www.nhs.uk/conditions/compartment-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:compartment-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2237,8 +2293,10 @@
    "slug": "complex-regional-pain-syndrome",
    "name": "Complex regional pain syndrome",
    "url": "https://www.nhs.uk/conditions/complex-regional-pain-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:complex-regional-pain-syndrome-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2249,12 +2307,12 @@
    "slug": "congenital-heart-disease",
    "name": "Congenital heart disease",
    "url": "https://www.nhs.uk/conditions/congenital-heart-disease/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:rheumatic-heart-disease-who"
+   "covered": true,
+   "cited_by": [
+    "med:congenital-heart-disease-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -2263,8 +2321,10 @@
    "slug": "conjunctivitis",
    "name": "Conjunctivitis",
    "url": "https://www.nhs.uk/conditions/conjunctivitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:conjunctivitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2275,8 +2335,10 @@
    "slug": "constipation",
    "name": "Constipation",
    "url": "https://www.nhs.uk/conditions/constipation/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:constipation-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2287,8 +2349,10 @@
    "slug": "contact-dermatitis",
    "name": "Contact dermatitis",
    "url": "https://www.nhs.uk/conditions/contact-dermatitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:contact-dermatitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2299,8 +2363,10 @@
    "slug": "corns-and-calluses",
    "name": "Corns and calluses",
    "url": "https://www.nhs.uk/conditions/corns-and-calluses/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:corns-and-calluses-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2311,13 +2377,12 @@
    "slug": "coronary-heart-disease",
    "name": "Coronary heart disease",
    "url": "https://www.nhs.uk/conditions/coronary-heart-disease/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:acute-coronary-syndromes",
-    "med:rheumatic-heart-disease-who"
+   "covered": true,
+   "cited_by": [
+    "med:coronary-heart-disease-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -2326,8 +2391,10 @@
    "slug": "corticobasal-degeneration",
    "name": "Corticobasal degeneration",
    "url": "https://www.nhs.uk/conditions/corticobasal-degeneration/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:corticobasal-degeneration-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2338,8 +2405,10 @@
    "slug": "costochondritis",
    "name": "Costochondritis",
    "url": "https://www.nhs.uk/conditions/costochondritis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:costochondritis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2350,8 +2419,10 @@
    "slug": "covid-19",
    "name": "COVID-19",
    "url": "https://www.nhs.uk/conditions/covid-19/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:covid-19-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2362,8 +2433,10 @@
    "slug": "cradle-cap",
    "name": "Cradle cap",
    "url": "https://www.nhs.uk/conditions/cradle-cap/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cradle-cap-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2374,8 +2447,10 @@
    "slug": "craniosynostosis",
    "name": "Craniosynostosis",
    "url": "https://www.nhs.uk/conditions/craniosynostosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:craniosynostosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2386,8 +2461,10 @@
    "slug": "creutzfeldt-jakob-disease-cjd",
    "name": "CJD, see Creutzfeldt-Jakob disease",
    "url": "https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:creutzfeldt-jakob-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2398,8 +2475,10 @@
    "slug": "crohns-disease",
    "name": "Crohn's disease",
    "url": "https://www.nhs.uk/conditions/crohns-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:crohns-disease-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2424,8 +2503,10 @@
    "slug": "cushings-syndrome",
    "name": "Cushing's syndrome",
    "url": "https://www.nhs.uk/conditions/cushings-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cushings-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2436,8 +2517,10 @@
    "slug": "cuts-and-grazes",
    "name": "Cuts and grazes",
    "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cuts-and-grazes-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2448,8 +2531,10 @@
    "slug": "cyclical-vomiting-syndrome",
    "name": "Cyclical vomiting syndrome",
    "url": "https://www.nhs.uk/conditions/cyclical-vomiting-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cyclical-vomiting-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2460,8 +2545,10 @@
    "slug": "cyclospora",
    "name": "Cyclospora",
    "url": "https://www.nhs.uk/conditions/cyclospora/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cyclospora-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2486,8 +2573,10 @@
    "slug": "cytomegalovirus-cmv",
    "name": "Cytomegalovirus (CMV)",
    "url": "https://www.nhs.uk/conditions/cytomegalovirus-cmv/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cytomegalovirus-cmv-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2498,8 +2587,10 @@
    "slug": "dandruff",
    "name": "Dandruff",
    "url": "https://www.nhs.uk/conditions/dandruff/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dandruff-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2510,14 +2601,14 @@
    "slug": "deep-vein-thrombosis-dvt",
    "name": "DVT (deep vein thrombosis)",
    "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dvt-nhs"
+   ],
    "manual_alias_records": [
     "med:deep-vein-thrombosis"
    ],
-   "title_candidates": [
-    "med:deep-vein-thrombosis"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -2622,12 +2713,12 @@
    "slug": "developmental-coordination-disorder-dyspraxia-in-adults",
    "name": "Developmental co-ordination disorder (dyspraxia) in adults, see Dyspraxia in adults",
    "url": "https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia-in-adults/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:developmental-coordination-disorder"
+   "covered": true,
+   "cited_by": [
+    "med:dyspraxia-in-adults-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -2636,8 +2727,10 @@
    "slug": "developmental-dysplasia-of-the-hip",
    "name": "Congenital hip dislocation, see Developmental dysplasia of the hip",
    "url": "https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:developmental-dysplasia-of-the-hip-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2648,8 +2741,10 @@
    "slug": "diabetes",
    "name": "Diabetes",
    "url": "https://www.nhs.uk/conditions/diabetes/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diabetes-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2660,8 +2755,10 @@
    "slug": "diabetes-insipidus",
    "name": "Diabetes insipidus",
    "url": "https://www.nhs.uk/conditions/diabetes-insipidus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diabetes-insipidus-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2672,12 +2769,12 @@
    "slug": "diabetic-ketoacidosis",
    "name": "Diabetic ketoacidosis",
    "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:diabetes-type-1"
+   "covered": true,
+   "cited_by": [
+    "med:diabetic-ketoacidosis-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -2686,8 +2783,10 @@
    "slug": "diabetic-retinopathy",
    "name": "Diabetic retinopathy",
    "url": "https://www.nhs.uk/conditions/diabetic-retinopathy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diabetic-retinopathy-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2698,8 +2797,10 @@
    "slug": "differences-in-sex-development",
    "name": "Differences in sex development",
    "url": "https://www.nhs.uk/conditions/differences-in-sex-development/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:differences-in-sex-development-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2710,8 +2811,10 @@
    "slug": "digeorge-syndrome",
    "name": "DiGeorge syndrome (22q11 deletion)",
    "url": "https://www.nhs.uk/conditions/digeorge-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:digeorge-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2736,8 +2839,10 @@
    "slug": "discoid-eczema",
    "name": "Discoid eczema",
    "url": "https://www.nhs.uk/conditions/discoid-eczema/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:discoid-eczema-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2748,8 +2853,10 @@
    "slug": "dislocated-kneecap",
    "name": "Dislocated kneecap",
    "url": "https://www.nhs.uk/conditions/dislocated-kneecap/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dislocated-kneecap-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2760,8 +2867,10 @@
    "slug": "dislocated-shoulder",
    "name": "Dislocated shoulder",
    "url": "https://www.nhs.uk/conditions/dislocated-shoulder/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dislocated-shoulder-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2772,8 +2881,10 @@
    "slug": "diverticular-disease-and-diverticulitis",
    "name": "Diverticular disease and diverticulitis",
    "url": "https://www.nhs.uk/conditions/diverticular-disease-and-diverticulitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diverticular-disease-and-diverticulitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2798,8 +2909,10 @@
    "slug": "dupuytrens-contracture",
    "name": "Dupuytren's contracture",
    "url": "https://www.nhs.uk/conditions/dupuytrens-contracture/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dupuytrens-contracture-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2810,8 +2923,10 @@
    "slug": "dysarthria",
    "name": "Dysarthria (difficulty speaking)",
    "url": "https://www.nhs.uk/conditions/dysarthria/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dysarthria-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2822,8 +2937,10 @@
    "slug": "dysentery",
    "name": "Dysentery",
    "url": "https://www.nhs.uk/conditions/dysentery/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dysentery-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2834,8 +2951,10 @@
    "slug": "dyslexia-in-adults",
    "name": "Dyslexia in adults",
    "url": "https://www.nhs.uk/conditions/dyslexia-in-adults/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dyslexia-in-adults-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2860,8 +2979,10 @@
    "slug": "dystonia",
    "name": "Dystonia",
    "url": "https://www.nhs.uk/conditions/dystonia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dystonia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2872,8 +2993,10 @@
    "slug": "ear-infections",
    "name": "Ear infections",
    "url": "https://www.nhs.uk/conditions/ear-infections/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ear-infections-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2884,8 +3007,10 @@
    "slug": "early-or-delayed-puberty",
    "name": "Early or delayed puberty",
    "url": "https://www.nhs.uk/conditions/early-or-delayed-puberty/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:early-or-delayed-puberty-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2896,8 +3021,10 @@
    "slug": "early-or-premature-menopause",
    "name": "Early or premature menopause",
    "url": "https://www.nhs.uk/conditions/early-or-premature-menopause/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:early-or-premature-menopause-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2908,8 +3035,10 @@
    "slug": "earwax-build-up",
    "name": "Earwax build-up",
    "url": "https://www.nhs.uk/conditions/earwax-build-up/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:earwax-build-up-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2920,14 +3049,12 @@
    "slug": "ebola",
    "name": "Ebola virus disease",
    "url": "https://www.nhs.uk/conditions/ebola/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ebola-disease-who",
-    "med:marburg-virus-disease-who",
-    "med:oropouche-virus-disease-who"
+   "covered": true,
+   "cited_by": [
+    "med:ebola-virus-disease-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "infection"
   },
@@ -2950,8 +3077,10 @@
    "slug": "ectropion",
    "name": "Ectropion",
    "url": "https://www.nhs.uk/conditions/ectropion/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ectropion-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2962,8 +3091,10 @@
    "slug": "edwards-syndrome",
    "name": "Edwards' syndrome (trisomy 18)",
    "url": "https://www.nhs.uk/conditions/edwards-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:edwards-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2974,8 +3105,10 @@
    "slug": "ehlers-danlos-syndromes-eds",
    "name": "Ehlers-Danlos syndromes (EDS)",
    "url": "https://www.nhs.uk/conditions/ehlers-danlos-syndromes-eds/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ehlers-danlos-syndromes-eds-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2986,8 +3119,10 @@
    "slug": "ejaculation-problems",
    "name": "Ejaculation problems",
    "url": "https://www.nhs.uk/conditions/ejaculation-problems/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ejaculation-problems-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2998,8 +3133,10 @@
    "slug": "encephalitis",
    "name": "Encephalitis",
    "url": "https://www.nhs.uk/conditions/encephalitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:encephalitis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3010,8 +3147,10 @@
    "slug": "endocarditis",
    "name": "Endocarditis",
    "url": "https://www.nhs.uk/conditions/endocarditis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:endocarditis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3050,8 +3189,10 @@
    "slug": "epidermolysis-bullosa",
    "name": "Epidermolysis bullosa",
    "url": "https://www.nhs.uk/conditions/epidermolysis-bullosa/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:epidermolysis-bullosa-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3076,8 +3217,10 @@
    "slug": "epiglottitis",
    "name": "Epiglottitis",
    "url": "https://www.nhs.uk/conditions/epiglottitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:epiglottitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3102,14 +3245,14 @@
    "slug": "erection-problems-erectile-dysfunction",
    "name": "Erectile dysfunction (impotence)",
    "url": "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:erectile-dysfunction-nhs"
+   ],
    "manual_alias_records": [
     "med:erectile-dysfunction"
    ],
-   "title_candidates": [
-    "med:erectile-dysfunction"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "reproductive and sexual health"
   },
@@ -3118,8 +3261,10 @@
    "slug": "erythema-multiforme",
    "name": "Erythema multiforme",
    "url": "https://www.nhs.uk/conditions/erythema-multiforme/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:erythema-multiforme-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3130,8 +3275,10 @@
    "slug": "erythema-nodosum",
    "name": "Erythema nodosum",
    "url": "https://www.nhs.uk/conditions/erythema-nodosum/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:erythema-nodosum-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3142,8 +3289,10 @@
    "slug": "erythrocytosis",
    "name": "Erythrocytosis",
    "url": "https://www.nhs.uk/conditions/erythrocytosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:erythrocytosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3154,8 +3303,10 @@
    "slug": "erythromelalgia",
    "name": "Erythromelalgia",
    "url": "https://www.nhs.uk/conditions/erythromelalgia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:erythromelalgia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3166,8 +3317,10 @@
    "slug": "excessive-daytime-sleepiness-hypersomnia",
    "name": "Excessive daytime sleepiness (hypersomnia)",
    "url": "https://www.nhs.uk/conditions/excessive-daytime-sleepiness-hypersomnia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:excessive-daytime-sleepiness-hypersomnia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3216,8 +3369,10 @@
    "slug": "face-blindness",
    "name": "Face blindness, see Prosopagnosia (face blindness)",
    "url": "https://www.nhs.uk/conditions/face-blindness/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:face-blindness-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3270,8 +3425,10 @@
    "slug": "femoral-hernia",
    "name": "Femoral hernia",
    "url": "https://www.nhs.uk/conditions/femoral-hernia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:femoral-hernia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3282,8 +3439,10 @@
    "slug": "fetal-alcohol-spectrum-disorder",
    "name": "Fetal alcohol spectrum disorder",
    "url": "https://www.nhs.uk/conditions/fetal-alcohol-spectrum-disorder/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fetal-alcohol-spectrum-disorder-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3294,8 +3453,10 @@
    "slug": "fibroids",
    "name": "Fibroids",
    "url": "https://www.nhs.uk/conditions/fibroids/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fibroids-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3306,8 +3467,10 @@
    "slug": "fibromyalgia",
    "name": "Fibromyalgia",
    "url": "https://www.nhs.uk/conditions/fibromyalgia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fibromyalgia"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3318,8 +3481,10 @@
    "slug": "flat-feet",
    "name": "Flat feet",
    "url": "https://www.nhs.uk/conditions/flat-feet/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:flat-feet-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3372,12 +3537,12 @@
    "slug": "food-intolerance",
    "name": "Food intolerance",
    "url": "https://www.nhs.uk/conditions/food-intolerance/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:food-allergy"
+   "covered": true,
+   "cited_by": [
+    "med:food-intolerance-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -3400,8 +3565,10 @@
    "slug": "foot-drop",
    "name": "Foot drop",
    "url": "https://www.nhs.uk/conditions/foot-drop/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:foot-drop-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3426,8 +3593,10 @@
    "slug": "frostbite",
    "name": "Frostbite",
    "url": "https://www.nhs.uk/conditions/frostbite/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:frostbite"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3452,8 +3621,10 @@
    "slug": "fungal-nail-infection",
    "name": "Fungal nail infection",
    "url": "https://www.nhs.uk/conditions/fungal-nail-infection/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fungal-nail-infection-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3494,8 +3665,10 @@
    "slug": "ganglion-cyst",
    "name": "Ganglion cyst",
    "url": "https://www.nhs.uk/conditions/ganglion-cyst/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ganglion-cyst-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3506,8 +3679,10 @@
    "slug": "gangrene",
    "name": "Gangrene",
    "url": "https://www.nhs.uk/conditions/gangrene/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gangrene"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3518,8 +3693,10 @@
    "slug": "gastritis",
    "name": "Gastritis",
    "url": "https://www.nhs.uk/conditions/gastritis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gastritis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3542,8 +3719,10 @@
    "slug": "gender-dysphoria-and-incongruence",
    "name": "Gender dysphoria and incongruence",
    "url": "https://www.nhs.uk/conditions/gender-dysphoria-and-incongruence/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gender-dysphoria-and-incongruence-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3554,8 +3733,10 @@
    "slug": "genital-herpes",
    "name": "Genital herpes",
    "url": "https://www.nhs.uk/conditions/genital-herpes/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:genital-herpes"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3566,8 +3747,10 @@
    "slug": "genital-warts",
    "name": "Genital warts",
    "url": "https://www.nhs.uk/conditions/genital-warts/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:genital-warts"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3957,6 +4140,9 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:congenital-heart-disease-nhs",
+    "med:coronary-heart-disease-nhs",
+    "med:diabetic-heart-disease-medlineplus",
     "med:rheumatic-heart-disease-who"
    ],
    "safety": "other",
@@ -4123,8 +4309,10 @@
    "slug": "herpes-simplex-eye-infections",
    "name": "Eye infection (herpes), see Herpes simplex eye infections",
    "url": "https://www.nhs.uk/conditions/herpes-simplex-eye-infections/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:herpes-simplex-eye-infections-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4209,12 +4397,12 @@
    "slug": "high-cholesterol",
    "name": "Cholesterol (high), see High cholesterol",
    "url": "https://www.nhs.uk/conditions/high-cholesterol/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:high-cholesterol-children-teens"
+   "covered": true,
+   "cited_by": [
+    "med:high-cholesterol-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -5277,8 +5465,10 @@
    "slug": "medically-unexplained-symptoms",
    "name": "Functional neurological disorder, see Medically unexplained symptoms",
    "url": "https://www.nhs.uk/conditions/medically-unexplained-symptoms/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:medically-unexplained-symptoms-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6320,8 +6510,10 @@
    "slug": "phimosis",
    "name": "Foreskin problems, see Tight foreskin (phimosis)",
    "url": "https://www.nhs.uk/conditions/phimosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tight-foreskin-phimosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6872,8 +7064,10 @@
    "slug": "restricted-growth",
    "name": "Dwarfism, see Restricted growth (dwarfism)",
    "url": "https://www.nhs.uk/conditions/restricted-growth/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:restricted-growth-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7024,8 +7218,10 @@
    "slug": "rubella",
    "name": "German measles, see Rubella (german measles)",
    "url": "https://www.nhs.uk/conditions/rubella/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rubella-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7721,7 +7917,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:giant-cell-arteritis-medlineplus"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -8280,8 +8478,10 @@
    "slug": "varicose-eczema",
    "name": "Eczema (varicose), see Varicose eczema",
    "url": "https://www.nhs.uk/conditions/varicose-eczema/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:varicose-eczema-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12700,7 +12900,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -13838,8 +14042,10 @@
    "slug": "bullyingandcyberbullying",
    "name": "Bullying and Cyberbullying",
    "url": "https://medlineplus.gov/bullyingandcyberbullying.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bullying-and-cyberbullying-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13864,8 +14070,10 @@
    "slug": "bursitis",
    "name": "Bursitis",
    "url": "https://medlineplus.gov/bursitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bursitis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13890,8 +14098,10 @@
    "slug": "caffeine",
    "name": "Caffeine",
    "url": "https://medlineplus.gov/caffeine.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:caffeine-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13902,8 +14112,10 @@
    "slug": "calcium",
    "name": "Calcium",
    "url": "https://medlineplus.gov/calcium.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:calcium-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13914,8 +14126,10 @@
    "slug": "campylobacterinfections",
    "name": "Campylobacter Infections",
    "url": "https://medlineplus.gov/campylobacterinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:campylobacter-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14010,8 +14224,10 @@
    "slug": "cankersores",
    "name": "Canker Sores",
    "url": "https://medlineplus.gov/cankersores.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:canker-sores-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14022,8 +14238,10 @@
    "slug": "cannabis",
    "name": "Cannabis",
    "url": "https://medlineplus.gov/cannabis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cannabis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14034,12 +14252,12 @@
    "slug": "carbohydratemetabolismdisorders",
    "name": "Carbohydrate Metabolism Disorders",
    "url": "https://medlineplus.gov/carbohydratemetabolismdisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:amino-acid-metabolism-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:carbohydrate-metabolism-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -14048,8 +14266,10 @@
    "slug": "carbohydrates",
    "name": "Carbohydrates",
    "url": "https://medlineplus.gov/carbohydrates.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:carbohydrates-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14102,8 +14322,10 @@
    "slug": "cardiomyopathy",
    "name": "Cardiomyopathy",
    "url": "https://medlineplus.gov/cardiomyopathy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cardiomyopathy-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14114,8 +14336,10 @@
    "slug": "caregiverhealth",
    "name": "Caregiver Health",
    "url": "https://medlineplus.gov/caregiverhealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:caregiver-health-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14126,8 +14350,10 @@
    "slug": "caregivers",
    "name": "Caregivers",
    "url": "https://medlineplus.gov/caregivers.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:caregivers-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14138,8 +14364,10 @@
    "slug": "carotidarterydisease",
    "name": "Carotid Artery Disease",
    "url": "https://medlineplus.gov/carotidarterydisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:carotid-artery-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14150,8 +14378,10 @@
    "slug": "carpaltunnelsyndrome",
    "name": "Carpal Tunnel Syndrome",
    "url": "https://medlineplus.gov/carpaltunnelsyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:carpal-tunnel-syndrome-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14200,8 +14430,10 @@
    "slug": "cdiffinfections",
    "name": "C. diff Infections",
    "url": "https://medlineplus.gov/cdiffinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:c-diff-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14250,8 +14482,10 @@
    "slug": "cerebralpalsy",
    "name": "Cerebral Palsy",
    "url": "https://medlineplus.gov/cerebralpalsy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cerebral-palsy-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14290,8 +14524,10 @@
    "slug": "cervixdisorders",
    "name": "Cervix Disorders",
    "url": "https://medlineplus.gov/cervixdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cervix-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14330,8 +14566,10 @@
    "slug": "charcotmarietoothdisease",
    "name": "Charcot-Marie-Tooth Disease",
    "url": "https://medlineplus.gov/charcotmarietoothdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:charcot-marie-tooth-disease-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14356,12 +14594,12 @@
    "slug": "chestinjuriesanddisorders",
    "name": "Chest Injuries and Disorders",
    "url": "https://medlineplus.gov/chestinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:chest-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -14386,8 +14624,10 @@
    "slug": "chiarimalformation",
    "name": "Chiari Malformation",
    "url": "https://medlineplus.gov/chiarimalformation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chiari-malformation-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14398,8 +14638,10 @@
    "slug": "chickenpox",
    "name": "Chickenpox",
    "url": "https://medlineplus.gov/chickenpox.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chickenpox-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14632,8 +14874,10 @@
    "slug": "chlamydiainfections",
    "name": "Chlamydia Infections",
    "url": "https://medlineplus.gov/chlamydiainfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chlamydia-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14658,8 +14902,10 @@
    "slug": "cholera",
    "name": "Cholera",
    "url": "https://medlineplus.gov/cholera.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cholera-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14670,8 +14916,10 @@
    "slug": "cholesterol",
    "name": "Cholesterol",
    "url": "https://medlineplus.gov/cholesterol.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cholesterol-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14682,8 +14930,10 @@
    "slug": "cholesterollevelswhatyouneedtoknow",
    "name": "Cholesterol Levels: What You Need to Know",
    "url": "https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cholesterol-levels-what-you-need-to-know-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14720,8 +14970,10 @@
    "slug": "chronicbronchitis",
    "name": "Chronic Bronchitis",
    "url": "https://medlineplus.gov/chronicbronchitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chronic-bronchitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14776,13 +15028,12 @@
    "slug": "chronicpain",
    "name": "Chronic Pain",
    "url": "https://medlineplus.gov/chronicpain.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:acupuncture-chronic-pain",
-    "med:chronic-pain"
+   "covered": true,
+   "cited_by": [
+    "med:chronic-pain-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -14791,8 +15042,10 @@
    "slug": "circumcision",
    "name": "Circumcision",
    "url": "https://medlineplus.gov/circumcision.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:circumcision-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14803,8 +15056,10 @@
    "slug": "cirrhosis",
    "name": "Cirrhosis",
    "url": "https://medlineplus.gov/cirrhosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cirrhosis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14815,8 +15070,10 @@
    "slug": "cleaningdisinfectingandsanitizing",
    "name": "Cleaning, Disinfecting, and Sanitizing",
    "url": "https://medlineplus.gov/cleaningdisinfectingandsanitizing.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cleaning-disinfecting-sanitizing-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14827,8 +15084,10 @@
    "slug": "cleftlipandpalate",
    "name": "Cleft Lip and Palate",
    "url": "https://medlineplus.gov/cleftlipandpalate.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cleft-lip-and-palate-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14853,8 +15112,10 @@
    "slug": "clinicaltrials",
    "name": "Clinical Trials",
    "url": "https://medlineplus.gov/clinicaltrials.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:clinical-trials-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14891,8 +15152,10 @@
    "slug": "cocaine",
    "name": "Cocaine",
    "url": "https://medlineplus.gov/cocaine.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cocaine-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14929,8 +15192,10 @@
    "slug": "coldsores",
    "name": "Cold Sores",
    "url": "https://medlineplus.gov/coldsores.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cold-sores-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14977,8 +15242,10 @@
    "slug": "colonicpolyps",
    "name": "Colonic Polyps",
    "url": "https://medlineplus.gov/colonicpolyps.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:colonic-polyps-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14989,8 +15256,10 @@
    "slug": "colonoscopy",
    "name": "Colonoscopy",
    "url": "https://medlineplus.gov/colonoscopy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:colonoscopy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15028,8 +15297,10 @@
    "slug": "coma",
    "name": "Coma",
    "url": "https://medlineplus.gov/coma.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:coma-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15040,8 +15311,10 @@
    "slug": "commoncold",
    "name": "Common Cold",
    "url": "https://medlineplus.gov/commoncold.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:common-cold-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15080,8 +15353,10 @@
    "slug": "complexregionalpainsyndrome",
    "name": "Complex Regional Pain Syndrome",
    "url": "https://medlineplus.gov/complexregionalpainsyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:complex-regional-pain-syndrome-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15120,12 +15395,12 @@
    "slug": "congenitalheartdefects",
    "name": "Congenital Heart Defects",
    "url": "https://medlineplus.gov/congenitalheartdefects.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:congenital-anomalies"
+   "covered": true,
+   "cited_by": [
+    "med:congenital-heart-defects-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -15172,8 +15447,10 @@
    "slug": "copingwithchronicillness",
    "name": "Coping with Chronic Illness",
    "url": "https://medlineplus.gov/copingwithchronicillness.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:coping-with-chronic-illness-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15184,8 +15461,10 @@
    "slug": "copingwithdisasters",
    "name": "Coping with Disasters",
    "url": "https://medlineplus.gov/copingwithdisasters.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:coping-with-disasters-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15208,8 +15487,10 @@
    "slug": "cornsandcalluses",
    "name": "Corns and Calluses",
    "url": "https://medlineplus.gov/cornsandcalluses.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:corns-and-calluses-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15220,8 +15501,10 @@
    "slug": "coronaryarterybypasssurgery",
    "name": "Coronary Artery Bypass Surgery",
    "url": "https://medlineplus.gov/coronaryarterybypasssurgery.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:coronary-artery-bypass-surgery-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15232,8 +15515,10 @@
    "slug": "coronaryarterydisease",
    "name": "Coronary Artery Disease",
    "url": "https://medlineplus.gov/coronaryarterydisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:coronary-artery-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15244,8 +15529,10 @@
    "slug": "cosmetics",
    "name": "Cosmetics",
    "url": "https://medlineplus.gov/cosmetics.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cosmetics-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15256,8 +15543,10 @@
    "slug": "cough",
    "name": "Cough",
    "url": "https://medlineplus.gov/cough.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cough-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15280,8 +15569,10 @@
    "slug": "covid19testing",
    "name": "COVID-19 Testing",
    "url": "https://medlineplus.gov/covid19testing.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:covid-19-testing-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15306,8 +15597,10 @@
    "slug": "cpr",
    "name": "CPR",
    "url": "https://medlineplus.gov/cpr.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cpr-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15333,7 +15626,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:creutzfeldt-jakob-disease-nhs"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -15342,8 +15637,10 @@
    "slug": "criticalcare",
    "name": "Critical Care",
    "url": "https://medlineplus.gov/criticalcare.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:critical-care-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15354,8 +15651,10 @@
    "slug": "crohnsdisease",
    "name": "Crohn's Disease",
    "url": "https://medlineplus.gov/crohnsdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:crohns-disease-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15380,8 +15679,10 @@
    "slug": "cryptosporidiosis",
    "name": "Cryptosporidiosis",
    "url": "https://medlineplus.gov/cryptosporidiosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cryptosporidiosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15392,8 +15693,10 @@
    "slug": "ctscans",
    "name": "CT Scans",
    "url": "https://medlineplus.gov/ctscans.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ct-scans-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15404,8 +15707,10 @@
    "slug": "cushingsyndrome",
    "name": "Cushing Syndrome",
    "url": "https://medlineplus.gov/cushingsyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cushing-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15416,12 +15721,12 @@
    "slug": "cysticfibrosis",
    "name": "Cystic Fibrosis",
    "url": "https://medlineplus.gov/cysticfibrosis.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:cystic-fibrosis"
+   "covered": true,
+   "cited_by": [
+    "med:cystic-fibrosis-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "hormones and metabolism"
   },
@@ -15430,8 +15735,10 @@
    "slug": "cytomegalovirusinfections",
    "name": "Cytomegalovirus Infections",
    "url": "https://medlineplus.gov/cytomegalovirusinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cytomegalovirus-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15442,8 +15749,10 @@
    "slug": "dandruffcradlecapandotherscalpconditions",
    "name": "Dandruff, Cradle Cap, and Other Scalp Conditions",
    "url": "https://medlineplus.gov/dandruffcradlecapandotherscalpconditions.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dandruff-cradle-cap-scalp-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15454,8 +15763,10 @@
    "slug": "dasheatingplan",
    "name": "DASH Eating Plan",
    "url": "https://medlineplus.gov/dasheatingplan.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dash-eating-plan-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15466,12 +15777,12 @@
    "slug": "deepveinthrombosis",
    "name": "Deep Vein Thrombosis",
    "url": "https://medlineplus.gov/deepveinthrombosis.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:deep-vein-thrombosis"
+   "covered": true,
+   "cited_by": [
+    "med:deep-vein-thrombosis-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -15506,8 +15817,10 @@
    "slug": "delirium",
    "name": "Delirium",
    "url": "https://medlineplus.gov/delirium.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:delirium-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15532,8 +15845,10 @@
    "slug": "dengue",
    "name": "Dengue",
    "url": "https://medlineplus.gov/dengue.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dengue-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15558,8 +15873,10 @@
    "slug": "dentures",
    "name": "Dentures",
    "url": "https://medlineplus.gov/dentures.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dentures-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15584,8 +15901,10 @@
    "slug": "developmentaldisabilities",
    "name": "Developmental Disabilities",
    "url": "https://medlineplus.gov/developmentaldisabilities.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:developmental-disabilities-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15612,15 +15931,12 @@
    "slug": "diabetesandkidneydisease",
    "name": "Diabetes and Kidney Disease",
    "url": "https://medlineplus.gov/diabetesandkidneydisease.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:autosomal-dominant-polycystic-kidney-disease-nhs",
-    "med:autosomal-recessive-polycystic-kidney-disease-nhs",
-    "med:chronic-kidney-disease",
-    "med:kidney-disease-who"
+   "covered": true,
+   "cited_by": [
+    "med:diabetes-and-kidney-disease-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"
   },
@@ -15643,14 +15959,12 @@
    "slug": "diabetescomplications",
    "name": "Diabetes Complications",
    "url": "https://medlineplus.gov/diabetescomplications.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:diabetes-overview",
-    "med:diabetes-type-2",
-    "med:gestational-diabetes"
+   "covered": true,
+   "cited_by": [
+    "med:diabetes-complications-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "hormones and metabolism"
   },
@@ -15673,8 +15987,10 @@
    "slug": "diabetesinsipidus",
    "name": "Diabetes Insipidus",
    "url": "https://medlineplus.gov/diabetesinsipidus.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diabetes-insipidus-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15699,13 +16015,12 @@
    "slug": "diabetestype1",
    "name": "Diabetes Type 1",
    "url": "https://medlineplus.gov/diabetestype1.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:diabetes-type-1",
-    "med:diabetes-type-2"
+   "covered": true,
+   "cited_by": [
+    "med:diabetes-type-1-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "hormones and metabolism"
   },
@@ -15714,13 +16029,12 @@
    "slug": "diabetestype2",
    "name": "Diabetes Type 2",
    "url": "https://medlineplus.gov/diabetestype2.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:diabetes-type-1",
-    "med:diabetes-type-2"
+   "covered": true,
+   "cited_by": [
+    "med:diabetes-type-2-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "hormones and metabolism"
   },
@@ -15729,8 +16043,10 @@
    "slug": "diabeticdiet",
    "name": "Diabetic Diet",
    "url": "https://medlineplus.gov/diabeticdiet.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diabetic-diet-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15741,8 +16057,10 @@
    "slug": "diabeticeyeproblems",
    "name": "Diabetic Eye Problems",
    "url": "https://medlineplus.gov/diabeticeyeproblems.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diabetic-eye-problems-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15753,8 +16071,10 @@
    "slug": "diabeticfoot",
    "name": "Diabetic Foot",
    "url": "https://medlineplus.gov/diabeticfoot.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diabetic-foot-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15765,12 +16085,12 @@
    "slug": "diabeticheartdisease",
    "name": "Diabetic Heart Disease",
    "url": "https://medlineplus.gov/diabeticheartdisease.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:rheumatic-heart-disease-who"
+   "covered": true,
+   "cited_by": [
+    "med:diabetic-heart-disease-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -15782,7 +16102,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:diabetic-eye-problems-medlineplus"
+   ],
    "safety": "other",
    "body_system": "nervous system"
   },
@@ -15791,8 +16113,10 @@
    "slug": "diagnosticimaging",
    "name": "Diagnostic Imaging",
    "url": "https://medlineplus.gov/diagnosticimaging.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diagnostic-imaging-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15803,8 +16127,10 @@
    "slug": "dialysis",
    "name": "Dialysis",
    "url": "https://medlineplus.gov/dialysis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dialysis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15829,8 +16155,10 @@
    "slug": "dietaryfats",
    "name": "Dietary Fats",
    "url": "https://medlineplus.gov/dietaryfats.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dietary-fats-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15841,8 +16169,10 @@
    "slug": "dietaryfiber",
    "name": "Dietary Fiber",
    "url": "https://medlineplus.gov/dietaryfiber.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dietary-fiber-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15853,8 +16183,10 @@
    "slug": "dietaryproteins",
    "name": "Dietary Proteins",
    "url": "https://medlineplus.gov/dietaryproteins.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dietary-proteins-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15877,8 +16209,10 @@
    "slug": "diets",
    "name": "Diets",
    "url": "https://medlineplus.gov/diets.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diets-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15901,8 +16235,10 @@
    "slug": "diphtheria",
    "name": "Diphtheria",
    "url": "https://medlineplus.gov/diphtheria.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diphtheria-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15913,8 +16249,10 @@
    "slug": "disabilities",
    "name": "Disabilities",
    "url": "https://medlineplus.gov/disabilities.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:disabilities-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15925,8 +16263,10 @@
    "slug": "disasterpreparationandrecovery",
    "name": "Disaster Preparation and Recovery",
    "url": "https://medlineplus.gov/disasterpreparationandrecovery.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:disaster-preparation-and-recovery-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15937,8 +16277,10 @@
    "slug": "dislocatedshoulder",
    "name": "Dislocated Shoulder",
    "url": "https://medlineplus.gov/dislocatedshoulder.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dislocated-shoulder-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15949,8 +16291,10 @@
    "slug": "dislocations",
    "name": "Dislocations",
    "url": "https://medlineplus.gov/dislocations.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dislocations-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15961,8 +16305,10 @@
    "slug": "diverticulosisanddiverticulitis",
    "name": "Diverticulosis and Diverticulitis",
    "url": "https://medlineplus.gov/diverticulosisanddiverticulitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diverticulosis-and-diverticulitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15973,8 +16319,10 @@
    "slug": "dizzinessandvertigo",
    "name": "Dizziness and Vertigo",
    "url": "https://medlineplus.gov/dizzinessandvertigo.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dizziness-and-vertigo-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15985,12 +16333,12 @@
    "slug": "downsyndrome",
    "name": "Down Syndrome",
    "url": "https://medlineplus.gov/downsyndrome.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:down-syndrome"
+   "covered": true,
+   "cited_by": [
+    "med:down-syndrome-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -16097,8 +16445,10 @@
    "slug": "drymouth",
    "name": "Dry Mouth",
    "url": "https://medlineplus.gov/drymouth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dry-mouth-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16109,8 +16459,10 @@
    "slug": "dualdiagnosis",
    "name": "Dual Diagnosis",
    "url": "https://medlineplus.gov/dualdiagnosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dual-diagnosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16121,8 +16473,10 @@
    "slug": "dwarfism",
    "name": "Dwarfism",
    "url": "https://medlineplus.gov/dwarfism.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dwarfism-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16145,8 +16499,10 @@
    "slug": "eardisorders",
    "name": "Ear Disorders",
    "url": "https://medlineplus.gov/eardisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ear-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16157,8 +16513,10 @@
    "slug": "earinfections",
    "name": "Ear Infections",
    "url": "https://medlineplus.gov/earinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ear-infections-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16169,8 +16527,10 @@
    "slug": "earthquakes",
    "name": "Earthquakes",
    "url": "https://medlineplus.gov/earthquakes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:earthquakes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16195,8 +16555,10 @@
    "slug": "ebola",
    "name": "Ebola",
    "url": "https://medlineplus.gov/ebola.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ebola-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16207,8 +16569,10 @@
    "slug": "ecigarettes",
    "name": "E-Cigarettes",
    "url": "https://medlineplus.gov/ecigarettes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:e-cigarettes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16219,8 +16583,10 @@
    "slug": "ecoliinfections",
    "name": "E. coli Infections",
    "url": "https://medlineplus.gov/ecoliinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:e-coli-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16274,7 +16640,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ehlers-danlos-syndromes-eds-nhs"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -16283,12 +16651,12 @@
    "slug": "elbowinjuriesanddisorders",
    "name": "Elbow Injuries and Disorders",
    "url": "https://medlineplus.gov/elbowinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:elbow-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -16311,8 +16679,10 @@
    "slug": "electricalinjuries",
    "name": "Electrical Injuries",
    "url": "https://medlineplus.gov/electricalinjuries.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:electrical-injuries-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16323,8 +16693,10 @@
    "slug": "electromagneticfields",
    "name": "Electromagnetic Fields",
    "url": "https://medlineplus.gov/electromagneticfields.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:electromagnetic-fields-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16349,8 +16721,10 @@
    "slug": "emphysema",
    "name": "Emphysema",
    "url": "https://medlineplus.gov/emphysema.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:emphysema-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16361,8 +16735,10 @@
    "slug": "encephalitis",
    "name": "Encephalitis",
    "url": "https://medlineplus.gov/encephalitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:encephalitis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16385,8 +16761,10 @@
    "slug": "endocarditis",
    "name": "Endocarditis",
    "url": "https://medlineplus.gov/endocarditis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:endocarditis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16397,8 +16775,10 @@
    "slug": "endocrinediseases",
    "name": "Endocrine Diseases",
    "url": "https://medlineplus.gov/endocrinediseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:endocrine-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16447,12 +16827,12 @@
    "slug": "enlargedprostatebph",
    "name": "Enlarged Prostate (BPH)",
    "url": "https://medlineplus.gov/enlargedprostatebph.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:enlarged-prostate"
+   "covered": true,
+   "cited_by": [
+    "med:enlarged-prostate-bph-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "reproductive and sexual health"
   },
@@ -16485,8 +16865,10 @@
    "slug": "eosinophilicesophagitis",
    "name": "Eosinophilic Esophagitis",
    "url": "https://medlineplus.gov/eosinophilicesophagitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:eosinophilic-esophagitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16551,8 +16933,10 @@
    "slug": "esophagusdisorders",
    "name": "Esophagus Disorders",
    "url": "https://medlineplus.gov/esophagusdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:esophagus-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16563,8 +16947,10 @@
    "slug": "evaluatinghealthinformation",
    "name": "Evaluating Health Information",
    "url": "https://medlineplus.gov/evaluatinghealthinformation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:evaluating-health-information-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16575,8 +16961,10 @@
    "slug": "exerciseandphysicalfitness",
    "name": "Exercise and Physical Fitness",
    "url": "https://medlineplus.gov/exerciseandphysicalfitness.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:exercise-and-physical-fitness-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16601,14 +16989,12 @@
    "slug": "exerciseforolderadults",
    "name": "Exercise for Older Adults",
    "url": "https://medlineplus.gov/exerciseforolderadults.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:cardiac-rehabilitation-heart-failure",
-    "med:older-adults-mental-health-who",
-    "med:urinary-tract-infection"
+   "covered": true,
+   "cited_by": [
+    "med:exercise-for-older-adults-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -16631,8 +17017,10 @@
    "slug": "eyecare",
    "name": "Eye Care",
    "url": "https://medlineplus.gov/eyecare.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:eye-care-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16643,8 +17031,10 @@
    "slug": "eyediseases",
    "name": "Eye Diseases",
    "url": "https://medlineplus.gov/eyediseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:eye-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16655,8 +17045,10 @@
    "slug": "eyeinfections",
    "name": "Eye Infections",
    "url": "https://medlineplus.gov/eyeinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:eye-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16667,8 +17059,10 @@
    "slug": "eyeinjuries",
    "name": "Eye Injuries",
    "url": "https://medlineplus.gov/eyeinjuries.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:eye-injuries-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16679,8 +17073,10 @@
    "slug": "eyeliddisorders",
    "name": "Eyelid Disorders",
    "url": "https://medlineplus.gov/eyeliddisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:eyelid-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16691,8 +17087,10 @@
    "slug": "eyemovementdisorders",
    "name": "Eye Movement Disorders",
    "url": "https://medlineplus.gov/eyemovementdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:eye-movement-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16703,8 +17101,10 @@
    "slug": "eyewear",
    "name": "Eyewear",
    "url": "https://medlineplus.gov/eyewear.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:eyewear-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16715,12 +17115,12 @@
    "slug": "facialinjuriesanddisorders",
    "name": "Facial Injuries and Disorders",
    "url": "https://medlineplus.gov/facialinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:facial-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -16729,8 +17129,10 @@
    "slug": "fainting",
    "name": "Fainting",
    "url": "https://medlineplus.gov/fainting.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fainting-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16755,8 +17157,10 @@
    "slug": "familyhistory",
    "name": "Family History",
    "url": "https://medlineplus.gov/familyhistory.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:family-history-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16767,8 +17171,10 @@
    "slug": "familyissues",
    "name": "Family Issues",
    "url": "https://medlineplus.gov/familyissues.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:family-issues-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16779,8 +17185,10 @@
    "slug": "fatigue",
    "name": "Fatigue",
    "url": "https://medlineplus.gov/fatigue.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fatigue-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16791,8 +17199,10 @@
    "slug": "femaleinfertility",
    "name": "Female Infertility",
    "url": "https://medlineplus.gov/femaleinfertility.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:female-infertility-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16803,8 +17213,10 @@
    "slug": "fetalalcoholspectrumdisorders",
    "name": "Fetal Alcohol Spectrum Disorders",
    "url": "https://medlineplus.gov/fetalalcoholspectrumdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fetal-alcohol-spectrum-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16815,8 +17227,10 @@
    "slug": "fetalhealthanddevelopment",
    "name": "Fetal Health and Development",
    "url": "https://medlineplus.gov/fetalhealthanddevelopment.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fetal-health-and-development-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16827,8 +17241,10 @@
    "slug": "fever",
    "name": "Fever",
    "url": "https://medlineplus.gov/fever.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fever-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16839,8 +17255,10 @@
    "slug": "fibromyalgia",
    "name": "Fibromyalgia",
    "url": "https://medlineplus.gov/fibromyalgia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fibromyalgia"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16851,8 +17269,10 @@
    "slug": "fifthdisease",
    "name": "Fifth Disease",
    "url": "https://medlineplus.gov/fifthdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fifth-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16875,12 +17295,12 @@
    "slug": "fingerinjuriesanddisorders",
    "name": "Finger Injuries and Disorders",
    "url": "https://medlineplus.gov/fingerinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -16901,8 +17321,10 @@
    "slug": "firstaid",
    "name": "First Aid",
    "url": "https://medlineplus.gov/firstaid.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:first-aid-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16925,8 +17347,10 @@
    "slug": "floods",
    "name": "Floods",
    "url": "https://medlineplus.gov/floods.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:floods-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16937,8 +17361,10 @@
    "slug": "flu",
    "name": "Flu",
    "url": "https://medlineplus.gov/flu.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:flu-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16949,8 +17375,10 @@
    "slug": "fluidandelectrolytebalance",
    "name": "Fluid and Electrolyte Balance",
    "url": "https://medlineplus.gov/fluidandelectrolytebalance.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fluid-and-electrolyte-balance-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16961,8 +17389,10 @@
    "slug": "flushot",
    "name": "Flu Shot",
    "url": "https://medlineplus.gov/flushot.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:flu-shot-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16999,8 +17429,10 @@
    "slug": "foodborneillness",
    "name": "Foodborne Illness",
    "url": "https://medlineplus.gov/foodborneillness.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:foodborne-illness-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17011,8 +17443,10 @@
    "slug": "foodlabeling",
    "name": "Food Labeling",
    "url": "https://medlineplus.gov/foodlabeling.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:food-labeling-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17037,8 +17471,10 @@
    "slug": "foothealth",
    "name": "Foot Health",
    "url": "https://medlineplus.gov/foothealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:foot-health-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17053,7 +17489,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -17075,8 +17515,10 @@
    "slug": "fractures",
    "name": "Fractures",
    "url": "https://medlineplus.gov/fractures.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fractures-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17087,8 +17529,10 @@
    "slug": "fragilexsyndrome",
    "name": "Fragile X Syndrome",
    "url": "https://medlineplus.gov/fragilexsyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fragile-x-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17111,8 +17555,10 @@
    "slug": "frostbite",
    "name": "Frostbite",
    "url": "https://medlineplus.gov/frostbite.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:frostbite"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17123,8 +17569,10 @@
    "slug": "fungalinfections",
    "name": "Fungal Infections",
    "url": "https://medlineplus.gov/fungalinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fungal-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17135,8 +17583,10 @@
    "slug": "g6pddeficiency",
    "name": "G6PD Deficiency",
    "url": "https://medlineplus.gov/g6pddeficiency.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:g6pd-deficiency-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17161,8 +17611,10 @@
    "slug": "gallbladderdiseases",
    "name": "Gallbladder Diseases",
    "url": "https://medlineplus.gov/gallbladderdiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gallbladder-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17187,8 +17639,10 @@
    "slug": "gangrene",
    "name": "Gangrene",
    "url": "https://medlineplus.gov/gangrene.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gangrene"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17199,8 +17653,10 @@
    "slug": "gas",
    "name": "Gas",
    "url": "https://medlineplus.gov/gas.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gas-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17211,8 +17667,10 @@
    "slug": "gastroenteritis",
    "name": "Gastroenteritis",
    "url": "https://medlineplus.gov/gastroenteritis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gastroenteritis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17237,8 +17695,10 @@
    "slug": "gaucherdisease",
    "name": "Gaucher Disease",
    "url": "https://medlineplus.gov/gaucherdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gaucher-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17249,8 +17709,10 @@
    "slug": "genesandgenetherapy",
    "name": "Genes and Gene Therapy",
    "url": "https://medlineplus.gov/genesandgenetherapy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:genes-and-gene-therapy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17264,7 +17726,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:genetic-disorders-medlineplus"
+   ],
    "safety": "other",
    "body_system": "nervous system"
   },
@@ -17285,8 +17749,10 @@
    "slug": "geneticdisorders",
    "name": "Genetic Disorders",
    "url": "https://medlineplus.gov/geneticdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:genetic-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17297,8 +17763,10 @@
    "slug": "genetictesting",
    "name": "Genetic Testing",
    "url": "https://medlineplus.gov/genetictesting.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:genetic-testing-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17309,8 +17777,10 @@
    "slug": "genitalherpes",
    "name": "Genital Herpes",
    "url": "https://medlineplus.gov/genitalherpes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:genital-herpes"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17321,8 +17791,10 @@
    "slug": "genitalwarts",
    "name": "Genital Warts",
    "url": "https://medlineplus.gov/genitalwarts.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:genital-warts"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17347,8 +17819,10 @@
    "slug": "germsandhygiene",
    "name": "Germs and Hygiene",
    "url": "https://medlineplus.gov/germsandhygiene.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:germs-and-hygiene-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17359,8 +17833,10 @@
    "slug": "giantcellarteritis",
    "name": "Giant Cell Arteritis",
    "url": "https://medlineplus.gov/giantcellarteritis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:giant-cell-arteritis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17565,7 +18041,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -17731,6 +18211,9 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:congenital-heart-disease-nhs",
+    "med:coronary-heart-disease-nhs",
+    "med:diabetic-heart-disease-medlineplus",
     "med:rheumatic-heart-disease-who"
    ],
    "safety": "other",
@@ -17831,7 +18314,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18021,6 +18508,7 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:herpes-simplex-eye-infections-nhs",
     "med:herpes-simplex-virus-who"
    ],
    "safety": "other",
@@ -18113,7 +18601,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18391,6 +18883,9 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:congenital-heart-disease-nhs",
+    "med:coronary-heart-disease-nhs",
+    "med:diabetic-heart-disease-medlineplus",
     "med:rheumatic-heart-disease-who"
    ],
    "safety": "other",
@@ -18915,7 +19410,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -19081,7 +19580,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -19195,7 +19698,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -19289,7 +19796,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:amino-acid-metabolism-disorders-medlineplus"
+    "med:amino-acid-metabolism-disorders-medlineplus",
+    "med:carbohydrate-metabolism-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
@@ -20098,7 +20606,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:eye-movement-disorders-medlineplus"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -20327,7 +20837,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -20453,7 +20967,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -20515,6 +21033,7 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:exercise-for-older-adults-medlineplus",
     "med:nutrition-support-adults",
     "med:older-adults-mental-health-who",
     "med:urinary-tract-infection"
@@ -22710,7 +23229,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -23071,7 +23594,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -23867,7 +24394,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -24909,7 +25440,11 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:ankle-injuries-medlineplus"
+    "med:ankle-injuries-medlineplus",
+    "med:chest-injuries-and-disorders-medlineplus",
+    "med:elbow-injuries-and-disorders-medlineplus",
+    "med:facial-injuries-and-disorders-medlineplus",
+    "med:finger-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"

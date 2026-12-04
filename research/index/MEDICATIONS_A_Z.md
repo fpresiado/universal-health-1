@@ -4,8 +4,9 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## acetaminophen (1 claims)
+## acetaminophen (2 claims)
 - `med:acute-bronchitis-medlineplus` / `ab-c7-treat`
+- `med:fever-medlineplus` / `fev-c6-medicine`
 
 ## adalimumab (1 claims)
 - `med:behcets-syndrome-medlineplus` / `behcets-syndrome-medlineplus-coverage`
@@ -24,12 +25,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
-## aspirin (15 claims)
+## aspirin (18 claims)
 - `med:acute-coronary-syndromes` / `acs-c4-aspirin`
 - `med:atrial-fibrillation` / `af-g2-no-aspirin-monotherapy`
 - `med:stroke-and-tia` / `sat-c4-tia-aspirin`
+- `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
 - `med:blood-thinners-medlineplus` / `bt-c3-antiplatelet`
+- `med:chickenpox-medlineplus` / `chk-c6-aspirin`
 - `med:influenza-seasonal` / `flu-c8-antibiotics-and-children`
 - `med:acute-bronchitis-medlineplus` / `ab-c7-treat`
 - `med:migraine` / `mig-g3-tension-acute-analgesia`
@@ -40,6 +43,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-g2-aspirin-high-risk`
 - `med:pre-eclampsia` / `pe-g3-aspirin-moderate-risk-factors`
 - `med:pre-eclampsia` / `pre-g-not-covered-phase3`
+- `med:fever-medlineplus` / `fev-c7-aspirin`
 
 ## azithromycin (3 claims)
 - `med:multidrug-resistant-gonorrhoea` / `mdrg-c2-amr`
@@ -63,11 +67,17 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:curcumin-turmeric` / `tc-c2-knee-oa-network-meta-analysis`
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
+## dapoxetine (1 claims)
+- `med:ejaculation-problems-nhs` / `ejac-c8-dapox`
+
 ## enalapril (1 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
 
 ## evolocumab (1 claims)
 - `med:statins` / `st-c5-alternatives`
+
+## fluoxetine (1 claims)
+- `med:ejaculation-problems-nhs` / `ejac-c5-ssri`
 
 ## folic acid (4 claims)
 - `med:congenital-anomalies` / `ca-c2-prevention`
@@ -89,13 +99,19 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (4 claims)
+## ibuprofen (10 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
+- `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
+- `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
+- `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
+- `med:costochondritis-nhs` / `cost-c3-painkillers`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
+- `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
+- `med:fever-medlineplus` / `fev-c6-medicine`
 
-## insulin (19 claims)
+## insulin (36 claims)
 - `med:diabetes-and-pregnancy` / `dp-c1-def`
 - `med:diabetes-and-pregnancy` / `dp-c2-gdm`
 - `med:diabetes-and-pregnancy` / `diabetes-and-pregnancy-coverage`
@@ -112,7 +128,24 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
 - `med:blood-glucose-medlineplus` / `bg-c2-insulin`
 - `med:blood-glucose-medlineplus` / `bg-c3-diabetes`
+- `med:diabetes-insipidus-medlineplus-nhs` / `di-m-not-dm`
+- `med:diabetes-nhs` / `dia-n-cause`
+- `med:diabetes-nhs` / `dia-n-glucose`
+- `med:diabetes-type-1-medlineplus` / `dt1-c2-insulin`
+- `med:diabetes-type-1-medlineplus` / `dt1-c3-without`
+- `med:diabetes-type-1-medlineplus` / `dt1-c5-dka`
+- `med:diabetes-type-1-medlineplus` / `dt1-c7-immune`
+- `med:diabetes-type-2-medlineplus` / `dt2-c2-insulin`
+- `med:diabetes-type-2-medlineplus` / `dt2-c5-respond`
+- `med:diabetes-type-2-medlineplus` / `dt2-c6-rise`
+- `med:diabetic-foot-medlineplus` / `df-c5-insulin`
+- `med:diabetic-ketoacidosis-nhs` / `dka-n-define`
+- `med:diabetic-ketoacidosis-nhs` / `dka-n-who`
+- `med:diabetic-ketoacidosis-nhs` / `dka-n-treat`
 - `med:acute-pancreatitis-nhs` / `ap-c1-pancreas`
+- `med:chronic-pancreatitis-nhs` / `cpan-c2-define`
+- `med:diabetes-and-kidney-disease-medlineplus` / `dkd-c2-insulin`
+- `med:diabetes-and-kidney-disease-medlineplus` / `dkd-c3-types`
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
@@ -135,6 +168,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## kava (2 claims)
 - `med:kava` / `kv-c1-hepatotoxicity`
 - `med:kava` / `kv-c2-traditional-use`
+
+## ketoconazole (1 claims)
+- `med:dandruff-nhs` / `dand-n-ingredients`
 
 ## levothyroxine (1 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
@@ -167,22 +203,35 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (12 claims)
+## paracetamol (16 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:broken-nose-nhs` / `bn-c3-painkiller`
+- `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
 - `med:paracetamol-overdose` / `para-c1-background`
 - `med:paracetamol-overdose` / `para-c2-acetylcysteine`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
 - `med:chikungunya-who` / `chik-c4-treatment`
+- `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
+- `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
+- `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:migraine` / `mig-g3-tension-acute-analgesia`
 - `med:kidney-stones` / `ks-g3-iv-paracetamol-alternative`
 - `med:miscarriage` / `mc-c7-recovery-recurrence-and-prevention`
 - `med:endometriosis` / `endo-c4-first-line`
 
+## paroxetine (1 claims)
+- `med:ejaculation-problems-nhs` / `ejac-c5-ssri`
+
+## prednisolone (1 claims)
+- `med:cushings-syndrome-nhs` / `cush-n-c1-steroid`
+
 ## salbutamol (1 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
+
+## sertraline (1 claims)
+- `med:ejaculation-problems-nhs` / `ejac-c5-ssri`
 
 ## simvastatin (1 claims)
 - `med:st-johns-wort` / `sj-c3-documented-drug-interactions`
@@ -199,7 +248,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (6 claims)
+## vitamin d (7 claims)
+- `med:cholesterol-medlineplus` / `chol-m-c2-need`
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
 - `med:falls` / `fa-c5-prevention`

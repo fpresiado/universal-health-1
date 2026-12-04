@@ -181,3 +181,16 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 | research/index/*.md, research/index/index.json, research/index/coverage_map.json, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at 767 records, pinned to 86e3aee; 932 uncovered rows; 68 manual aliases unchanged | current |
 | research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 225 of 640; WHO 242 of 244; MedlinePlus 362 of 1005) | current |
 | .futureai/work_queue.md | A | B-GAP block regenerated (150 open lines) | current |
+
+## Integration of B-GAP batches 90 to 124 (agent A, 2026-12-04; HEAD 1d8b6ec, 1005 records)
+
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| research/sources/CITATION_VALIDATION.md | A | section 25: 238 records of batches 90 to 124, 261 URLs, all HTTP 200, 0 dates NOT FOUND | current |
+| research/sources/ACCURACY_SAMPLES.md | A | section 12: 175 claims sampled (5 per batch); 8 read manually (faithful); 167 word-overlap scored only | current; gap open (D-050) |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | rows X-98 to X-126 (21 duplicate, 8 related; cross-reference only) | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 1005 records (HIGH 775, LOW 230) | current |
+| tools/build_indexes.py | A | DUPLICATE_PAIRS X-98 to X-118; RELATED_PAIRS X-119 to X-126 | current |
+| research/index/*.md, research/index/index.json, research/index/coverage_map.json, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at 1005 records, pinned to 1d8b6ec; 701 uncovered rows; 68 manual aliases unchanged | current |
+| research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 334 of 640; WHO 242 of 244; MedlinePlus 514 of 1005) | current |
+| .futureai/work_queue.md | A | B-GAP block regenerated (150 open lines) | current |

@@ -1622,3 +1622,9 @@ Scope: 31 record files, 31 source entries, 31 unique URLs (15 MedlinePlus, 16 NH
 | 89 | med:bullous-pemphigoid-nhs | https://www.nhs.uk/conditions/bullous-pemphigoid/ | 200 | 2025-05-14 (nhs JSON-LD dateModified) |
 
 Result: all source entries HTTP 200; 0 dates NOT FOUND. Records' accessed dates were not compared with page dates in this run.
+
+## 25. Citation run for records added in B-GAP batches 90 to 124 (committed records at 1d8b6ec, 1005 files)
+
+Scope: 238 record files, 261 source entries, 261 unique URLs (152 MedlinePlus, 109 NHS). HTTP status on 2026-12-04: 261 of 261 returned 200 (curl, redirects followed). No source carries a `published` field. Page dates from tools/citation_dates.py are for information; 0 dates NOT FOUND.
+
+Per-batch detail for 238 records is in the scratchpad table (not committed). Records' accessed dates were not compared with page dates in this run.
