@@ -1,0 +1,62 @@
+{
+  "id": "med:developmental-coordination-disorder",
+  "title": "[AI-assisted draft] Developmental co-ordination disorder (dyspraxia)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dcd-c1-def",
+      "text": "NHS says developmental co-ordination disorder (DCD) causes a child to perform less well than expected in daily activities for their age and to appear to move clumsily.",
+      "source_ids": [
+        "src-nhs-developmental-coordination-disorder"
+      ],
+      "population": "Children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition as stated on the page. Not clinically reviewed. Single source (Developmental coordination disorder (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dcd-c2-milestones",
+      "text": "NHS says early developmental milestones such as crawling, walking, self-feeding and dressing may be delayed in young children with DCD, and that a definite diagnosis usually does not happen until the child is 5 years or older.",
+      "source_ids": [
+        "src-nhs-developmental-coordination-disorder"
+      ],
+      "population": "Children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental coordination disorder (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dcd-c3-cause",
+      "text": "NHS says it is not usually clear why co-ordination does not develop as well as other abilities in children with DCD, although some risk factors have been identified.",
+      "source_ids": [
+        "src-nhs-developmental-coordination-disorder"
+      ],
+      "population": "Children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; the risk factors are not listed here. Not clinically reviewed. Single source (Developmental coordination disorder (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "developmental-coordination-disorder-coverage",
+      "text": "Not written as claims in this record: treatment and therapy; diagnostic assessment steps; adult outcomes in full; research gaps.",
+      "source_ids": [
+        "src-nhs-developmental-coordination-disorder"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-developmental-coordination-disorder",
+      "title": "Developmental coordination disorder (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 793).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

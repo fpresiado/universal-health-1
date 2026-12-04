@@ -1,0 +1,73 @@
+{
+  "id": "med:haemolytic-disease-fetus-newborn",
+  "title": "[AI-assisted draft] Haemolytic disease of the fetus and newborn",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hdfn-c1-cause",
+      "text": "NHS says haemolytic disease of the fetus and newborn (HDFN, sometimes called rhesus disease) can happen when the mother has a D-negative blood type that differs from her baby's, which may mean she has antibodies that break down the baby's red blood cells.",
+      "source_ids": [
+        "src-nhs-haemolytic-disease-fetus-newborn"
+      ],
+      "population": "Pregnant women and newborn babies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Haemolytic disease of the fetus and newborn (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hdfn-c2-tests",
+      "text": "NHS says the mother is offered a blood test at the first antenatal appointment at 8 to 12 weeks, and then offered extra scans and blood tests to monitor the baby.",
+      "source_ids": [
+        "src-nhs-haemolytic-disease-fetus-newborn"
+      ],
+      "population": "Pregnant women and newborn babies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Timing as stated on the page. Not clinically reviewed. Single source (Haemolytic disease of the fetus and newborn (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hdfn-c3-after",
+      "text": "NHS says after birth the baby is monitored for signs of jaundice and anaemia.",
+      "source_ids": [
+        "src-nhs-haemolytic-disease-fetus-newborn"
+      ],
+      "population": "Pregnant women and newborn babies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Haemolytic disease of the fetus and newborn (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hdfn-c4-treat",
+      "text": "NHS says treatment during pregnancy includes blood transfusions for the baby, and that a caesarean section before the due date may be needed if the baby develops anaemia later in pregnancy.",
+      "source_ids": [
+        "src-nhs-haemolytic-disease-fetus-newborn"
+      ],
+      "population": "Pregnant women and newborn babies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; no transfusion details are recorded. Not clinically reviewed. Single source (Haemolytic disease of the fetus and newborn (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "haemolytic-disease-fetus-newborn-coverage",
+      "text": "Not written as claims in this record: antibody testing detail; intensive neonatal care; long-term outcomes; research gaps.",
+      "source_ids": [
+        "src-nhs-haemolytic-disease-fetus-newborn"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-haemolytic-disease-fetus-newborn",
+      "title": "Haemolytic disease of the fetus and newborn (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/rhesus-disease-hdfn/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 799).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

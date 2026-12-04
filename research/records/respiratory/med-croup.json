@@ -1,0 +1,83 @@
+{
+  "id": "med:croup",
+  "title": "[AI-assisted draft] Croup",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cr-c1-def",
+      "text": "MedlinePlus says croup is an inflammation of the vocal cords and windpipe, usually caused by a virus, often parainfluenza virus, and causes difficulty breathing, a barking cough and a hoarse voice.",
+      "source_ids": [
+        "src-mp-croup"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Description as stated on the page. Not clinically reviewed. Single source (Croup (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c2-age",
+      "text": "MedlinePlus says children between 6 months and 3 years have the highest risk of croup, and that symptoms are usually worse at night and last about three to five days.",
+      "source_ids": [
+        "src-mp-croup"
+      ],
+      "population": "Children aged 6 months to 3 years",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Croup (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c3-mild",
+      "text": "MedlinePlus says most cases of viral croup are mild and can be treated at home, but that croup can rarely become serious and interfere with breathing.",
+      "source_ids": [
+        "src-mp-croup"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Croup (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c4-nhs",
+      "text": "NHS says croup is usually mild, that it usually gets better on its own within 48 hours, and that a parent should call NHS 111 or see a GP if they think their child has croup.",
+      "source_ids": [
+        "src-nhs-croup"
+      ],
+      "population": "Children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Croup (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "croup-coverage",
+      "text": "Not written as claims in this record: treatment; steroid or other medicines; when to call emergency services in full; research gaps.",
+      "source_ids": [
+        "src-mp-croup",
+        "src-nhs-croup"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-croup",
+      "title": "Croup (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/croup.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary and main text read. Page read 2026-12-04 (cache 791).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-croup",
+      "title": "Croup (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/croup/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 792).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

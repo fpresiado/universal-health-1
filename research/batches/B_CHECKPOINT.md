@@ -440,3 +440,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B7: items 43-50: records newborn-mortality, older-children-young-adolescent-mortality, violence-against-children, reflux-in-babies, baby-health-checkup; aliases 44 (newborn), 48 (adhd-diagnosis-management), 49 (asthma). Validator 243 exit 0; claim checker 1464 claims 0 hits.
 - B_GAP_B8: items 51-58 done; 51 alias of oncology/med-childhood-cancer; 52-58 new records
 - B_GAP_B9: items 59-66 done; eight new records
+- B_GAP_B10: items 67-74 done; eight new records (73 thin: introduction only)
