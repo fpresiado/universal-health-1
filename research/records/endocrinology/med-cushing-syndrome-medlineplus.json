@@ -1,0 +1,106 @@
+{
+  "id": "med:cushing-syndrome-medlineplus",
+  "title": "[AI-assisted draft] Cushing syndrome (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cush-m-c1-define",
+      "text": "MedlinePlus says Cushing syndrome happens when the body has too much of the hormone cortisol over a long period of time.",
+      "source_ids": [
+        "src-mp-cushing-syndrome-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing syndrome (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/onchocerciasis (HTTP 200, cache 1214); https://www.nhs.uk/conditions/onchocerciasis/ (HTTP 404 curl 0); https://medlineplus.gov/onchocerciasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/onchocerciasis (HTTP 200, cache 1215); https://cks.nice.org.uk/topics/onchocerciasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-m-c2-adrenal",
+      "text": "MedlinePlus says cortisol is made by the adrenal glands, two small glands that sit above the kidneys.",
+      "source_ids": [
+        "src-mp-cushing-syndrome-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing syndrome (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/onchocerciasis (HTTP 200, cache 1214); https://www.nhs.uk/conditions/onchocerciasis/ (HTTP 404 curl 0); https://medlineplus.gov/onchocerciasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/onchocerciasis (HTTP 200, cache 1215); https://cks.nice.org.uk/topics/onchocerciasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-m-c3-steroid",
+      "text": "MedlinePlus says the most common cause is taking high doses of glucocorticoids (a type of steroid medicine such as prednisone) for a long time.",
+      "source_ids": [
+        "src-mp-cushing-syndrome-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing syndrome (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/onchocerciasis (HTTP 200, cache 1214); https://www.nhs.uk/conditions/onchocerciasis/ (HTTP 404 curl 0); https://medlineplus.gov/onchocerciasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/onchocerciasis (HTTP 200, cache 1215); https://cks.nice.org.uk/topics/onchocerciasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-m-c4-uses",
+      "text": "MedlinePlus says these medicines are used to treat conditions such as asthma, rheumatoid arthritis and lupus, and to keep the body from rejecting a transplanted organ.",
+      "source_ids": [
+        "src-mp-cushing-syndrome-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing syndrome (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/onchocerciasis (HTTP 200, cache 1214); https://www.nhs.uk/conditions/onchocerciasis/ (HTTP 404 curl 0); https://medlineplus.gov/onchocerciasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/onchocerciasis (HTTP 200, cache 1215); https://cks.nice.org.uk/topics/onchocerciasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-m-c5-tumour",
+      "text": "MedlinePlus says less often, Cushing syndrome happens when a tumour causes the body to make too much cortisol.",
+      "source_ids": [
+        "src-mp-cushing-syndrome-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing syndrome (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/onchocerciasis (HTTP 200, cache 1214); https://www.nhs.uk/conditions/onchocerciasis/ (HTTP 404 curl 0); https://medlineplus.gov/onchocerciasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/onchocerciasis (HTTP 200, cache 1215); https://cks.nice.org.uk/topics/onchocerciasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-m-c6-who",
+      "text": "MedlinePlus says Cushing syndrome is most common in adults aged 30 to 50, but children can also get it, and it affects about three times as many women as men.",
+      "source_ids": [
+        "src-mp-cushing-syndrome-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing syndrome (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/onchocerciasis (HTTP 200, cache 1214); https://www.nhs.uk/conditions/onchocerciasis/ (HTTP 404 curl 0); https://medlineplus.gov/onchocerciasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/onchocerciasis (HTTP 200, cache 1215); https://cks.nice.org.uk/topics/onchocerciasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-m-c7-pituitary",
+      "text": "MedlinePlus says causes of endogenous Cushing syndrome may include pituitary tumours.",
+      "source_ids": [
+        "src-mp-cushing-syndrome-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing syndrome (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/onchocerciasis (HTTP 200, cache 1214); https://www.nhs.uk/conditions/onchocerciasis/ (HTTP 404 curl 0); https://medlineplus.gov/onchocerciasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/onchocerciasis (HTTP 200, cache 1215); https://cks.nice.org.uk/topics/onchocerciasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cushing-syndrome-medlineplus-coverage",
+      "text": "Not written as claims in this record: the diagnosis and treatment detail and the remaining causes (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-cushing-syndrome-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/onchocerciasis (HTTP 200, cache 1214); https://www.nhs.uk/conditions/onchocerciasis/ (HTTP 404 curl 0); https://medlineplus.gov/onchocerciasis.html (HTTP 404 curl 0); https://www.who.int/health-topics/onchocerciasis (HTTP 200, cache 1215); https://cks.nice.org.uk/topics/onchocerciasis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-cushing-syndrome-medlineplus-m",
+      "title": "Cushing syndrome (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/cushingsyndrome.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1596).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

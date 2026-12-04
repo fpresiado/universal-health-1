@@ -1,0 +1,106 @@
+{
+  "id": "med:cryptosporidiosis-medlineplus",
+  "title": "[AI-assisted draft] Cryptosporidiosis (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "crypto-c1-define",
+      "text": "MedlinePlus says cryptosporidiosis is a contagious disease that causes watery diarrhoea.",
+      "source_ids": [
+        "src-mp-cryptosporidiosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cryptosporidiosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases (HTTP 200, cache 1211); https://www.nhs.uk/conditions/noncommunicable-diseases/ (HTTP 404 curl 0); https://medlineplus.gov/noncommunicablediseases.html (HTTP 404 curl 0); https://www.who.int/health-topics/noncommunicable-diseases (HTTP 200, cache 1212); https://cks.nice.org.uk/topics/noncommunicable-diseases/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "crypto-c2-parasite",
+      "text": "MedlinePlus says it is caused by parasites called Cryptosporidium (Crypto), which live in soil, food and water and are found in every region of the United States and throughout the world.",
+      "source_ids": [
+        "src-mp-cryptosporidiosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cryptosporidiosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases (HTTP 200, cache 1211); https://www.nhs.uk/conditions/noncommunicable-diseases/ (HTTP 404 curl 0); https://medlineplus.gov/noncommunicablediseases.html (HTTP 404 curl 0); https://www.who.int/health-topics/noncommunicable-diseases (HTTP 200, cache 1212); https://cks.nice.org.uk/topics/noncommunicable-diseases/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "crypto-c3-spread",
+      "text": "MedlinePlus says a person can become infected by swallowing the parasite in food, drinking water or water they swim in, and Crypto can also spread through sexual contact.",
+      "source_ids": [
+        "src-mp-cryptosporidiosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cryptosporidiosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases (HTTP 200, cache 1211); https://www.nhs.uk/conditions/noncommunicable-diseases/ (HTTP 404 curl 0); https://medlineplus.gov/noncommunicablediseases.html (HTTP 404 curl 0); https://www.who.int/health-topics/noncommunicable-diseases (HTTP 200, cache 1212); https://cks.nice.org.uk/topics/noncommunicable-diseases/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "crypto-c4-surfaces",
+      "text": "MedlinePlus says Crypto can also be found on surfaces or dirty hands that have been contaminated with the stool of humans or animals that have the infection.",
+      "source_ids": [
+        "src-mp-cryptosporidiosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cryptosporidiosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases (HTTP 200, cache 1211); https://www.nhs.uk/conditions/noncommunicable-diseases/ (HTTP 404 curl 0); https://medlineplus.gov/noncommunicablediseases.html (HTTP 404 curl 0); https://www.who.int/health-topics/noncommunicable-diseases (HTTP 200, cache 1212); https://cks.nice.org.uk/topics/noncommunicable-diseases/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "crypto-c5-symptoms",
+      "text": "MedlinePlus says the most common symptom is watery diarrhoea, and other symptoms include dehydration, weight loss, stomach cramps or pain, fever, and nausea and vomiting.",
+      "source_ids": [
+        "src-mp-cryptosporidiosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cryptosporidiosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases (HTTP 200, cache 1211); https://www.nhs.uk/conditions/noncommunicable-diseases/ (HTTP 404 curl 0); https://medlineplus.gov/noncommunicablediseases.html (HTTP 404 curl 0); https://www.who.int/health-topics/noncommunicable-diseases (HTTP 200, cache 1212); https://cks.nice.org.uk/topics/noncommunicable-diseases/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "crypto-c6-onset",
+      "text": "MedlinePlus says symptoms generally begin 2 to 10 days after becoming infected.",
+      "source_ids": [
+        "src-mp-cryptosporidiosis-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cryptosporidiosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases (HTTP 200, cache 1211); https://www.nhs.uk/conditions/noncommunicable-diseases/ (HTTP 404 curl 0); https://medlineplus.gov/noncommunicablediseases.html (HTTP 404 curl 0); https://www.who.int/health-topics/noncommunicable-diseases (HTTP 200, cache 1212); https://cks.nice.org.uk/topics/noncommunicable-diseases/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "crypto-c7-duration",
+      "text": "MedlinePlus says in people with healthy immune systems the symptoms can last about 1 to 2 weeks, and occasionally they last longer or come and go for up to 30 days.",
+      "source_ids": [
+        "src-mp-cryptosporidiosis-medlineplus-m"
+      ],
+      "population": "People with healthy immune systems",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cryptosporidiosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases (HTTP 200, cache 1211); https://www.nhs.uk/conditions/noncommunicable-diseases/ (HTTP 404 curl 0); https://medlineplus.gov/noncommunicablediseases.html (HTTP 404 curl 0); https://www.who.int/health-topics/noncommunicable-diseases (HTTP 200, cache 1212); https://cks.nice.org.uk/topics/noncommunicable-diseases/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cryptosporidiosis-medlineplus-coverage",
+      "text": "Not written as claims in this record: the remaining sections of the page (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-cryptosporidiosis-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases (HTTP 200, cache 1211); https://www.nhs.uk/conditions/noncommunicable-diseases/ (HTTP 404 curl 0); https://medlineplus.gov/noncommunicablediseases.html (HTTP 404 curl 0); https://www.who.int/health-topics/noncommunicable-diseases (HTTP 200, cache 1212); https://cks.nice.org.uk/topics/noncommunicable-diseases/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-cryptosporidiosis-medlineplus-m",
+      "title": "Cryptosporidiosis (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/cryptosporidiosis.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1594).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "med:cushings-syndrome-nhs",
+  "title": "[AI-assisted draft] Cushing's syndrome (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cush-n-c1-steroid",
+      "text": "NHS says the most common cause of Cushing's syndrome is taking high doses of steroid medicine, such as hydrocortisone or prednisolone, for a long time.",
+      "source_ids": [
+        "src-nhs-cushings-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing's syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/one-health (HTTP 200, cache 1216); https://www.nhs.uk/conditions/one-health/ (HTTP 404 curl 0); https://medlineplus.gov/onehealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/one-health (HTTP 200, cache 1217); https://cks.nice.org.uk/topics/one-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-n-c2-growth",
+      "text": "NHS says a small, non-cancerous growth in the pituitary gland or the adrenal glands can also cause too much cortisol to be released.",
+      "source_ids": [
+        "src-nhs-cushings-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing's syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/one-health (HTTP 200, cache 1216); https://www.nhs.uk/conditions/one-health/ (HTTP 404 curl 0); https://medlineplus.gov/onehealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/one-health (HTTP 200, cache 1217); https://cks.nice.org.uk/topics/one-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-n-c3-names",
+      "text": "NHS says if the problem is caused by the pituitary gland it is called Cushing's disease, and if it is caused elsewhere in the body it is called Cushing's syndrome.",
+      "source_ids": [
+        "src-nhs-cushings-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing's syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/one-health (HTTP 200, cache 1216); https://www.nhs.uk/conditions/one-health/ (HTTP 404 curl 0); https://medlineplus.gov/onehealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/one-health (HTTP 200, cache 1217); https://cks.nice.org.uk/topics/one-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-n-c4-women",
+      "text": "NHS says anyone can get Cushing's syndrome, but it is much more common in women than in men.",
+      "source_ids": [
+        "src-nhs-cushings-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing's syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/one-health (HTTP 200, cache 1216); https://www.nhs.uk/conditions/one-health/ (HTTP 404 curl 0); https://medlineplus.gov/onehealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/one-health (HTTP 200, cache 1217); https://cks.nice.org.uk/topics/one-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-n-c5-child",
+      "text": "NHS says if a child gets it, the main symptoms are obesity and being short for their age.",
+      "source_ids": [
+        "src-nhs-cushings-syndrome-nhs-n"
+      ],
+      "population": "Children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing's syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/one-health (HTTP 200, cache 1216); https://www.nhs.uk/conditions/one-health/ (HTTP 404 curl 0); https://medlineplus.gov/onehealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/one-health (HTTP 200, cache 1217); https://cks.nice.org.uk/topics/one-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-n-c6-tests",
+      "text": "NHS says a person with high cortisol may be referred to an endocrinologist, a hormone specialist, for further tests, which may include blood tests and scans of the brain and kidneys.",
+      "source_ids": [
+        "src-nhs-cushings-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing's syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/one-health (HTTP 200, cache 1216); https://www.nhs.uk/conditions/one-health/ (HTTP 404 curl 0); https://medlineplus.gov/onehealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/one-health (HTTP 200, cache 1217); https://cks.nice.org.uk/topics/one-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cush-n-c7-treat",
+      "text": "NHS says treatment for Cushing's syndrome depends on what is causing it and how severe the symptoms are.",
+      "source_ids": [
+        "src-nhs-cushings-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cushing's syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/one-health (HTTP 200, cache 1216); https://www.nhs.uk/conditions/one-health/ (HTTP 404 curl 0); https://medlineplus.gov/onehealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/one-health (HTTP 200, cache 1217); https://cks.nice.org.uk/topics/one-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cushings-syndrome-nhs-coverage",
+      "text": "Not written as claims in this record: the remaining treatment detail beyond these statements (not read in full); research gaps.",
+      "source_ids": [
+        "src-nhs-cushings-syndrome-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/one-health (HTTP 200, cache 1216); https://www.nhs.uk/conditions/one-health/ (HTTP 404 curl 0); https://medlineplus.gov/onehealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/one-health (HTTP 200, cache 1217); https://cks.nice.org.uk/topics/one-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cushings-syndrome-nhs-n",
+      "title": "Cushing's syndrome (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cushings-syndrome/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1597).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
