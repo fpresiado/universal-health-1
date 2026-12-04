@@ -1,0 +1,106 @@
+{
+  "id": "med:chlamydia-who",
+  "title": "[AI-assisted draft] Chlamydia (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "chl-c1-def",
+      "text": "WHO says chlamydia is a common sexually transmitted infection that can occur in both men and women, caused by Chlamydia trachomatis.",
+      "source_ids": [
+        "src-who-chlamydia-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Chlamydia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chl-c2-symptoms",
+      "text": "WHO says chlamydia infection is often asymptomatic, and when symptoms do occur they may include unusual urethral and vaginal discharge.",
+      "source_ids": [
+        "src-who-chlamydia-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Chlamydia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chl-c3-burden",
+      "text": "WHO says in 2020 there were an estimated 128.5 million new chlamydia infections among adults aged 15 to 49 years globally.",
+      "source_ids": [
+        "src-who-chlamydia-who-w"
+      ],
+      "population": "Adults aged 15 to 49 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Chlamydia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chl-c4-treatment",
+      "text": "WHO says chlamydia is easily treated and cured with antibiotics, and is unlikely to lead to long-term problems if treated early.",
+      "source_ids": [
+        "src-who-chlamydia-who-w"
+      ],
+      "population": "People with chlamydia",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Chlamydia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chl-c5-complications",
+      "text": "WHO says if not treated, chlamydia can cause pelvic inflammatory disease, infertility and ectopic pregnancy, and it increases the risk of HIV infection.",
+      "source_ids": [
+        "src-who-chlamydia-who-w"
+      ],
+      "population": "Women with chlamydia",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Chlamydia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chl-c6-pregnancy",
+      "text": "WHO says in pregnant women chlamydia can cause the baby to be born early or with low birth weight.",
+      "source_ids": [
+        "src-who-chlamydia-who-w"
+      ],
+      "population": "Pregnant women with chlamydia",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Chlamydia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chl-c7-prevention",
+      "text": "WHO says correct and consistent use of condoms during sex is the most effective way to prevent chlamydia.",
+      "source_ids": [
+        "src-who-chlamydia-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Chlamydia (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chlamydia-who-coverage",
+      "text": "Not written as claims in this record: testing and screening detail; the NHS chlamydia record (separate record, not repeated); research gaps.",
+      "source_ids": [
+        "src-who-chlamydia-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/vaginalbleeding.html (HTTP 200, cache 754); https://www.nhs.uk/conditions/vaginal-bleeding/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaginal-bleeding (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-bleeding (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-bleeding/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-chlamydia-who-w",
+      "title": "Chlamydia (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chlamydia",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1090).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Chlamydia (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

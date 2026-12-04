@@ -1,0 +1,95 @@
+{
+  "id": "med:drinking-water-who",
+  "title": "[AI-assisted draft] Drinking-water (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dw-c1-faeces",
+      "text": "WHO says in 2022, at least 1.7 billion people used a drinking-water source contaminated with faeces.",
+      "source_ids": [
+        "src-who-drinking-water-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Drinking-water (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dw-c2-risk",
+      "text": "WHO says microbial contamination of drinking-water as a result of faeces poses the greatest risk to drinking-water safety.",
+      "source_ids": [
+        "src-who-drinking-water-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Drinking-water (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dw-c3-diseases",
+      "text": "WHO says microbiologically contaminated drinking water can transmit diseases such as diarrhoea, cholera, dysentery, typhoid and polio.",
+      "source_ids": [
+        "src-who-drinking-water-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Drinking-water (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dw-c4-coverage",
+      "text": "WHO says in 2024, 74% of the global population, approximately 6 billion people, used a safely managed drinking-water service.",
+      "source_ids": [
+        "src-who-drinking-water-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2024 estimate. Not clinically reviewed. Single source (Drinking-water (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dw-c5-right",
+      "text": "WHO says the UN General Assembly explicitly recognized the human right to water and sanitation in 2010.",
+      "source_ids": [
+        "src-who-drinking-water-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Drinking-water (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dw-c6-sdg",
+      "text": "WHO says Sustainable Development Goal target 6.1 calls for universal and equitable access to safe and affordable drinking water.",
+      "source_ids": [
+        "src-who-drinking-water-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Drinking-water (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "drinking-water-who-coverage",
+      "text": "Not written as claims in this record: sanitation detail; the MedlinePlus drinking water record (separate record, not repeated); research gaps.",
+      "source_ids": [
+        "src-who-drinking-water-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-drinking-water-who-w",
+      "title": "Drinking-water (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1115).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Drinking-water (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

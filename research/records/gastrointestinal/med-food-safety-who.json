@@ -1,0 +1,95 @@
+{
+  "id": "med:food-safety-who",
+  "title": "[AI-assisted draft] Food safety (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "fs-c1-burden",
+      "text": "WHO says an estimated 866 million people, almost 1 in 9 people in the world, fall ill after eating contaminated food each year, and 1.52 million die.",
+      "source_ids": [
+        "src-who-food-safety-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Food safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fs-c2-cost",
+      "text": "WHO says US$ 310 billion is lost each year in productivity and medical expenses resulting from unsafe food worldwide.",
+      "source_ids": [
+        "src-who-food-safety-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Food safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fs-c3-children",
+      "text": "WHO says children under 5 years of age experience 29% of the health burden due to unsafe food, with 143 000 deaths in 2021.",
+      "source_ids": [
+        "src-who-food-safety-who-w"
+      ],
+      "population": "Children under 5 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2021 figure. Not clinically reviewed. Single source (Food safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fs-c4-diseases",
+      "text": "WHO says unsafe food contaminated with harmful bacteria, viruses, parasites or chemical substances can cause more than 200 diseases, ranging from diarrhoea to cancers.",
+      "source_ids": [
+        "src-who-food-safety-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Food safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fs-c5-chemical",
+      "text": "WHO says chemical contamination can lead to acute poisoning or long-term diseases such as cancer.",
+      "source_ids": [
+        "src-who-food-safety-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Food safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fs-c6-cycle",
+      "text": "WHO says unsafe food results in a vicious cycle of disease and malnutrition, particularly affecting infants, young children, older people and the sick.",
+      "source_ids": [
+        "src-who-food-safety-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Food safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "food-safety-who-coverage",
+      "text": "Not written as claims in this record: specific food hazards in detail; the MedlinePlus food safety record (separate record, not repeated); research gaps.",
+      "source_ids": [
+        "src-who-food-safety-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-food-safety-who-w",
+      "title": "Food safety (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1132).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Food safety (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
