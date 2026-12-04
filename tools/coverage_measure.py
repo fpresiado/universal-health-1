@@ -336,7 +336,7 @@ def main():
     safety_rank = {s: i for i, s in enumerate(SAFETY_ORDER)}
     gap = {}
     for r in rows:
-        if r["covered"]:
+        if r["covered"] or r["manual_alias_records"]:  # accepted aliases are not handed out again (D-045)
             continue
         k = re.sub(r"[^a-z0-9]", "", r["name"].lower())
         g = gap.setdefault(k, {"key": k, "name": r["name"], "indexes": [], "urls": [], "safety": r["safety"],

@@ -74,7 +74,7 @@ Counting rule: an index item is covered when at least one committed record cites
 
 ## 7. Gap queue
 
-1094 uncovered item rows (merged by name) are in `research/batches/B_GAP_QUEUE.md`. The first 150 are given to agent B as B-GAP lines in `.futureai/work_queue.md`.
+1047 uncovered item rows (merged by name) are in `research/batches/B_GAP_QUEUE.md`. The first 150 are given to agent B as B-GAP lines in `.futureai/work_queue.md`.
 
 ## 8. NHS-only items: body check and equivalents (checked 2026-12-04)
 
