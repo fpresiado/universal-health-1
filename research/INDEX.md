@@ -60,3 +60,26 @@ Written at Phase 1 close. Counts are real counts. Nothing here is a clinical app
 | ../.futureai/DECISIONS_AND_BLOCKED.md | A | Decisions and [!] owner items |
 
 | research/sources/CITATION_VALIDATION.md | A | Per-URL fetch results, 2026-12-04 |
+
+## Records by system (agent B output, integrated 2026-12-04; records through batch 15)
+
+| Folder | Records | Claims | Unique source URLs | Evidence values (claims) |
+|---|---|---|---|---|
+| records/cardiovascular/ | 4 | 27 | 7 | insufficient 25, conflicting 2 |
+| records/dermatology/ | 3 | 18 | 6 | insufficient 18 |
+| records/endocrine-metabolic/ | 3 | 24 | 4 | insufficient 23, conflicting 1 |
+| records/gastrointestinal/ | 3 | 19 | 7 | insufficient 19 |
+| records/geriatric/ | 3 | 17 | 5 | insufficient 17 |
+| records/infectious-disease/ | 3 | 24 | 5 | insufficient 24 |
+| records/mental-health/ | 3 | 20 | 5 | insufficient 20 |
+| records/musculoskeletal/ | 3 | 22 | 9 | insufficient 22 |
+| records/neurological/ | 3 | 27 | 9 | insufficient 27 |
+| records/oncology/ | 4 | 24 | 7 | insufficient 24 |
+| records/ophthalmology-ent/ | 3 | 21 | 6 | insufficient 21 |
+| records/renal-urological/ | 3 | 18 | 6 | insufficient 18 |
+| records/reproductive-maternal-neonatal/ | 3 | 22 | 5 | insufficient 18, conflicting 4 |
+| records/respiratory/ | 3 | 23 | 8 | insufficient 23 |
+| records/traditional/ | 6 | 17 | 15 | insufficient 11, traditional_only 3, known_harm 2, conflicting 1 |
+| **Total** | **50** | **323** | **104** | insufficient 310, conflicting 8, traditional_only 3, known_harm 2 |
+
+All records carry status draft and are not clinically reviewed (reviewers 0). Evidence values are agent B's grades and are not clinical approval. Records folder counts are from the committed files at this checkpoint; agent B mental-health and later batches are counted when committed.

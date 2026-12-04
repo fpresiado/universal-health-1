@@ -112,3 +112,11 @@ Effect on the checklist categories in section A:
 - Agent B sources: 24 unique URLs (research/sources/CITATION_VALIDATION.md section 5): 24 HTTP 200; page dates confirmed for 13 of 24.
 - Agent B contradictions: 3 recorded in UR-24 to UR-26 (one is a confirmed factual difference between two pages: atrial fibrillation age).
 - Measured completeness: still UNAVAILABLE. No classification denominator exists (ICD-11 not fetched). The counts above are counts, not coverage.
+
+## F. Second pass, 2026-12-04 (agent A; supersedes the ICD-11 status in sections B and E)
+
+- ICD-11 chapter and block listing: NOT RETRIEVED. Section B stays PROPOSED-UNSOURCED. Nothing in section B was replaced, because no chapter or block list was actually fetched. Exact results are in research/sources/CITATION_VALIDATION.md section 6.4 (browser shells HTTP 200; id.who.int HTTP 401 without bearer token; icdcdn HTTP 000; API docs and token paths HTTP 404). No credential requested, no account created. Owner item D-021.
+- Measurable coverage: still UNAVAILABLE (no denominator). The counts below are counts of files and records, not coverage.
+- Agent B output (committed through batch 15): 50 records; 323 claims; 104 unique source URLs (all validated, section 7 of CITATION_VALIDATION.md: 90 with the recorded date visible on the page; 14 PubMed pages read through E-utilities). Evidence values across claims: insufficient 310, conflicting 8, traditional_only 3, known_harm 2.
+- Records by system: research/INDEX.md "Records by system".
+- Agent B mental-health batch: uncommitted at this checkpoint; not counted.

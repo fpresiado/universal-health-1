@@ -9,7 +9,7 @@ Each entry states the claim as it appears, the internal conflict (if any), the s
 | CRQ-001 | Juice (apple, pear, prune) for babies over about 1 month (pediatric-health constipation.md) | S-1 CRITICAL | Is any juice recommended under 12 months in the target jurisdiction? | UNVERIFIED | none | queued |
 | CRQ-002 | Eucalyptus oil "outside the clothing" (natural-remedies, fil) | S-2 CRITICAL | Is any essential oil acceptable near infants? | UNVERIFIED | none | queued |
 | CRQ-003 | Ibuprofen from 3 months (fever, de) vs 6 months (en fever and teething) | S-3 CRITICAL | Which age limit applies by jurisdiction and date? | UNVERIFIED | none | queued |
-| CRQ-004 | Routine immunisation schedule omitting HPV, MenACWY, Tdap, infant RSV; COVID-19 rules; stamp VERIFIED 2026-05-11 against 2024-2025 schedule | S-4 CRITICAL | Which current national schedule applies, by jurisdiction and date? | UNVERIFIED | none | queued |
+| CRQ-004 | Schedule omissions | CDC schedule addendum July 2, 2025 (U-1) lists RSV monoclonal antibody, HPV, MenACWY, Tdap, MenB. MHLW routine vaccines (2026-05-18 update): maternal RSV 28 to 36 weeks, HPV 12 years, DT 11 years, 2-month set. CONFLICT with file; the two authorities differ on infant RSV product and route. |
 | CRQ-005 | Safe-sleep room temperature table 70-72 F "AAP recommended" vs 68-72 F note; TOG rows TODO | S-5 HIGH | Which temperature range and TOG rule apply? | UNVERIFIED | none | queued |
 | CRQ-006 | "Fevers do NOT cause brain damage (only above 108 F)" | S-6 HIGH | Is the claim supported at all? | UNVERIFIED | none | queued |
 | CRQ-007 | "Any fever under 3 months = call 911" | S-7 HIGH | Which action applies for fever under 3 months? | UNVERIFIED | none | queued |
@@ -17,12 +17,12 @@ Each entry states the claim as it appears, the internal conflict (if any), the s
 | CRQ-009 | Wet diapers threshold: 6 a day (en) vs fewer than 4 (fil) | S-9 HIGH | Which threshold applies? | UNVERIFIED | none | queued |
 | CRQ-010 | Honey 2-5 mL from age 1 | S-10 HIGH | Is a dose appropriate, and by what authority? | UNVERIFIED | none | queued |
 | CRQ-011 | Obstetric drug doses (MgSO4, labetalol, dexamethasone, aspirin, calcium gluconate antidote in two forms) | S-11 HIGH | Doses by jurisdiction and date; resolve the antidote wording | UNVERIFIED | none | queued |
-| CRQ-012 | Gynaecology and menopause drug doses (TXA, NSAIDs, norethisterone, MPA, letrozole, clomiphene, spironolactone, HRT, SSRIs/SNRIs, botulinum toxin) | S-12 HIGH | Doses by jurisdiction and date | UNVERIFIED | none | queued |
-| CRQ-013 | Lithium prophylaxis from 34 weeks; citalopram and PPHN | S-13 HIGH | Clinical accuracy of timing and risk statements | UNVERIFIED | none | queued |
-| CRQ-014 | Dyslipidaemia screening at 4 years; M-CHAT at 18 months required | S-14 MEDIUM | Which screening rule applies? | UNVERIFIED | none | queued |
-| CRQ-015 | Sunscreen rule: none on newborns, SPF over 6 months | S-15 MEDIUM | Which rule applies? | UNVERIFIED | none | queued |
-| CRQ-016 | Feeding-volume tables (de, ko); no plain water under 6 months (ko) | S-16 MEDIUM | Volumes and water rule by jurisdiction | UNVERIFIED | none | queued |
-| CRQ-017 | Japanese two-month vaccine list (PCV13 or PCV15, Hib, HB, rotavirus) | S-17 MEDIUM | Current national schedule | UNVERIFIED | none | queued |
+| CRQ-012 | Per-drug doses (gyn and menopause) | Clomiphene label: 50 mg daily for 5 days, starting about day 5 (file says day 2 to 6): CONFLICT on start day. Letrozole label: breast cancer indication only, no ovulation dose: NOT SUPPORTED. MPA injection label: 150 mg every 3 months: CONSISTENT. TXA: NHS 2 to 3 times a day, no 1 g dose on page. PARTIAL. |
+| CRQ-013 | Perinatal lithium and citalopram | NICE CG192 recommendation 1.4.33 fragment advises against offering lithium in pregnancy unless antipsychotic therapy has been ineffective; "34 weeks" not found; citalopram and PPHN figures not found. PARTIAL (CONFLICT with fragment). |
+| CRQ-014 | Dyslipidaemia screening and M-CHAT | AAP autism page and CDC screening page: AAP recommends ASD screening at 18 and 24 months (age CONSISTENT; "required" NOT SUPPORTED). Dyslipidaemia at 4 years: NOT SUPPORTED by retrieved pages. PARTIAL. |
+| CRQ-015 | Sunscreen | NHS (U-9, U-10): keep babies under 6 months out of direct sunlight; SPF at least 30 from 6 months. CONSISTENT on age split and SPF; wording differs. |
+| CRQ-016 | Feeding volumes and water under 6 months | NHS drinks page (U-11): breast milk only food or drink in first 6 months. Water rule CONSISTENT. Ml-per-feed figures: not in NHS formula page (U-12). PARTIAL. |
+| CRQ-017 | Japanese two-month vaccines | MHLW routine vaccine page (2026-05-18 update): rotavirus, 5-in-1, child pneumococcal, hepatitis B from 2 months. Set CONSISTENT; PCV13 or PCV15 valency not stated. PARTIAL. |
 | CRQ-018 | EPDS "reverse-scored" label for items 1 and 2 vs option mapping (womens-health perinatal-screening-epds) | C-13 | Scoring rule against the instrument source | UNVERIFIED | none | queued |
 | CRQ-019 | Stool-colour Kasai window and "liver failure by age 2" (pediatric stool files) | C-12 | Claim accuracy | UNVERIFIED | none | queued |
 | CRQ-020 | Endometriosis classification attribution ("FIGO/ASRM" header vs r-ASRM) | C-10 | Attribution accuracy | UNVERIFIED | none | queued |
@@ -68,7 +68,7 @@ Each CRQ entry above stays OPEN (reviewers 0). The retrieved text for each item 
 | CRQ-001 | Juice for constipation | AAP infant constipation (row 12): apple or pear juice from 1 month, and "not recommended ... under a year"; NHS (row 3): fibre foods, no juice rule. CONFLICT (AAP internal; AAP vs NHS). |
 | CRQ-002 | Eucalyptus oil | AAP coughs and colds (row 1): mentholated rub from 2 years. NOT SUPPORTED. |
 | CRQ-003 | Ibuprofen age | NHS (U-3): over 3 months, 3 to 6 months if over 5 kg; US OTC label (U-6): under 2 years ask a doctor. CONFLICT across jurisdictions. |
-| CRQ-004 | Schedule omissions | CDC schedule addendum July 2, 2025 (U-1) lists RSV monoclonal antibody, HPV, MenACWY, Tdap, MenB. CONFLICT with file (US schedule). |
+| CRQ-004 | Schedule omissions | CDC schedule addendum July 2, 2025 (U-1) lists RSV monoclonal antibody, HPV, MenACWY, Tdap, MenB. MHLW routine vaccines (2026-05-18 update): maternal RSV 28 to 36 weeks, HPV 12 years, DT 11 years, 2-month set. CONFLICT with file; the two authorities differ on infant RSV product and route. |
 | CRQ-005 | Room temperature | AAP safe sleep (row 11): incline over 10 degrees unsafe; room temperature range not found. PARTIAL. |
 | CRQ-006 | Brain damage claim | Not found in AAP fever page (row 7). NOT SUPPORTED. |
 | CRQ-007 | Fever under 3 months = 911 | AAP fever page (row 7): call the pediatrician; 911 for breathing trouble or seizure over 15 minutes. CONFLICT. |
@@ -76,9 +76,17 @@ Each CRQ entry above stays OPEN (reviewers 0). The retrieved text for each item 
 | CRQ-009 | Wet diapers threshold | AAP dehydration (row 6): fewer than six. English consistent; fil fewer than 4 differs. CONFLICT (fil). |
 | CRQ-010 | Honey dose | AAP (row 1): 1 year and older, 2 to 5 mL; under 1 year no honey. CONSISTENT. Clinical review still required. |
 | CRQ-011 | Obstetric drugs | Magnesium 4 g load and 1 to 2 g/h maintenance match US label (U-7). Other drugs and the calcium gluconate antidote NOT RESOLVED. |
-| CRQ-012 | Per-drug doses (gyn and menopause) | No retrieved source. NOT RESOLVED. |
-| CRQ-013 | Perinatal lithium and citalopram | NICE CG192 recommendations (U-5b): 1.4.33 fragment "Do not offer lithium to women who are planning a pregnancy or pregnant, unless antipsychotic medication has not been effective"; "34 weeks" not found; citalopram and PPHN figures not found. PARTIAL (CONFLICT with fragment). |
-| CRQ-014 | Dyslipidaemia screening and M-CHAT | CDC 18-month milestones (U-2): no M-CHAT text. NOT RESOLVED. |
-| CRQ-015 | Sunscreen | Page not located. NOT RESOLVED. |
-| CRQ-016 | Feeding volumes and water under 6 months | Not resolved. NOT RESOLVED. |
-| CRQ-017 | Japanese two-month vaccines | Host not on the owner's list. BLOCKED. |
+| CRQ-012 | Per-drug doses (gyn and menopause) | Clomiphene label: 50 mg daily for 5 days, starting about day 5 (file says day 2 to 6): CONFLICT on start day. Letrozole label: breast cancer indication only, no ovulation dose: NOT SUPPORTED. MPA injection label: 150 mg every 3 months: CONSISTENT. TXA: NHS 2 to 3 times a day, no 1 g dose on page. PARTIAL. |
+| CRQ-013 | Perinatal lithium and citalopram | NICE CG192 recommendation 1.4.33 fragment advises against offering lithium in pregnancy unless antipsychotic therapy has been ineffective; "34 weeks" not found; citalopram and PPHN figures not found. PARTIAL (CONFLICT with fragment). |
+| CRQ-014 | Dyslipidaemia screening and M-CHAT | AAP autism page and CDC screening page: AAP recommends ASD screening at 18 and 24 months (age CONSISTENT; "required" NOT SUPPORTED). Dyslipidaemia at 4 years: NOT SUPPORTED by retrieved pages. PARTIAL. |
+| CRQ-015 | Sunscreen | NHS (U-9, U-10): keep babies under 6 months out of direct sunlight; SPF at least 30 from 6 months. CONSISTENT on age split and SPF; wording differs. |
+| CRQ-016 | Feeding volumes and water under 6 months | NHS drinks page (U-11): breast milk only food or drink in first 6 months. Water rule CONSISTENT. Ml-per-feed figures: not in NHS formula page (U-12). PARTIAL. |
+| CRQ-017 | Japanese two-month vaccines | MHLW routine vaccine page (2026-05-18 update): rotavirus, 5-in-1, child pneumococcal, hepatitis B from 2 months. Set CONSISTENT; PCV13 or PCV15 valency not stated. PARTIAL. |
+
+### Added 2026-12-04 from agent B records (batches 13 and 15)
+
+| CRQ | Item | Retrieved evidence (status) |
+|---|---|---|
+| CRQ-048 | Miscarriage gestational cut-off | NHS miscarriage page: "before 24 weeks"; MedlinePlus miscarriage page: "before the 20th week". Differ. OPEN, reviewers 0. |
+| CRQ-049 | Pre-eclampsia aspirin timing (in records med:pre-eclampsia, no dose recorded) | NHS: "every day from week 12 ... if at higher risk"; MedlinePlus: "in the second trimester, if at risk and recommended". Wording differs. OPEN, reviewers 0. |
+| CRQ-050 | St John's wort depression evidence (traditional tier) | Agent B evidence "conflicting"; source locator to be given by agent B (UR-31). OPEN, reviewers 0. |

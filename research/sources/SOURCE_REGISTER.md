@@ -103,3 +103,9 @@ Agent B's source entries are integrated here by reference; the per-URL results a
 Batch 4 (infectious disease: influenza, measles, tuberculosis) adds 5 URLs (WHO and NHS), all HTTP 200; 2 page dates match (NHS flu, NHS tuberculosis).
 
 Totals for section 6 (batches 1 to 4): 24 unique URLs, all HTTP 200; 13 page dates match B values; 11 not confirmed. Claim-level validation of agent B claims is not done here.
+
+## 7. Second pass and agent B records through batch 15 (2026-12-04)
+
+- Agent A citation URLs: 47. Read with HTTP 200 after the second pass: 26 (first pass 20; second pass 6). Replaced by allowed-host primary or topic-level pages: 17 of the remaining 21 (secondary hosts). UNVERIFIED with secondary citation kept: 3 (rows 30, 31, 42). Not read because of bot challenges: publications.aap.org and pmc.ncbi.nlm.nih.gov. womenshealth.gov refused by the proxy. See CITATION_VALIDATION section 6.
+- Agent B records: 50 records, 323 claims, 104 unique URLs; all 104 requested; 90 HTTP 200 with the recorded date visible; 14 PubMed pages through E-utilities (titles match agent B's records; pubdates to be added by agent B, request A-B.1).
+- Status change for SAFETY sources: SR-05 (CDC) and SR-08 (NHS), SR-20 (DailyMed) and the MHLW (SR-24) entry is now RETRIEVED (S-17 page read). ICD-11 (SR-18) remains NOT RETRIEVED (authentication required).

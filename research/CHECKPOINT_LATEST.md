@@ -10,21 +10,21 @@ Branch: ccr-8ffb3a5e-1spkyk. Checkpoint date 2026-12-04 (session date). Model: c
 - Citation URLs (agent A, from the three branches): 47. Fetched with HTTP 200: 20. Attempt failed: 1 (fda.gov, not on list). Not fetched, host not on the owner's list: 26.
 - Citation URLs (agent B committed records, batches 1 to 4): 24 unique, all HTTP 200; page date matched B value for 13.
 - Source register: 25 entries; 5 with a page read and used; claim-level citations validated: 0 (no claim-level identifiers in the source files).
-- Safety register: S-1 to S-17 source-checked against retrieved pages (research/safety/SAFETY_AUDIT.md section 3): CONSISTENT 1, CONFLICT 6, NOT SUPPORTED 2, PARTIAL 3, NOT RESOLVED 4, BLOCKED 1. Source-checked is not clinical verification. Proposed candidates: 15 (S-18 to S-33, S-30 unused).
-- Clinical review queue: 47 entries (CRQ-001 to CRQ-047), all open. Reviewers assigned: 0.
-- Unresolved register: UR-01 to UR-28 (UR-27 and UR-28 from agent B batch 3).
-- ICD-11 chapter and block listing: NOT RETRIEVED. Browser page fetched as an HTML shell only; the data API host is not on the owner's list. Section B of the coverage checklist stays PROPOSED-UNSOURCED.
-- Agent B (committed, batches 1 to 4): 13 draft records (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3), 98 claims. Validator on scratch copy: "Records inspected: 13" for the committed set; the uncommitted mental-health record (med-depression) makes 14 in the scratch run, exit 0.
-- Owner questions: 16 (items 1-9 open, 10-16 open).
+- Safety register: S-1 to S-17 source-checked (second pass, research/safety/SAFETY_AUDIT.md section 4): CONSISTENT 2, CONFLICT 6, NOT SUPPORTED 2, PARTIAL 7, NOT RESOLVED 0, BLOCKED 0. Source-checked is not clinical verification. Proposed candidates: 15 (S-18 to S-33, S-30 unused).
+- Clinical review queue: 50 entries (CRQ-001 to CRQ-050), all open. Reviewers assigned: 0.
+- Unresolved register: UR-01 to UR-31.
+- ICD-11 chapter and block listing: NOT RETRIEVED. id.who.int now reachable but returns HTTP 401 (bearer token). No credential requested (D-025). Section B of the coverage checklist stays PROPOSED-UNSOURCED.
+- Agent B (committed through batch 15, second pass 2026-12-04): 50 draft records, 323 claims, 104 source URLs validated (90 match, 14 PubMed via E-utilities). Earlier figure for batches 1 to 4: 13 draft records (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3), 98 claims. Validator on scratch copy: "Records inspected: 13" for the committed set; the uncommitted mental-health record (med-depression) makes 14 in the scratch run, exit 0.
+- Owner questions: 16 (items 1-9 open, 10-16 open). Plus D-021 to D-023 in DECISIONS_AND_BLOCKED.md.
 - Link check and state.json: state.json parses (re-checked in this checkpoint).
 
 ## Blockers
 
-- ICD-11 API host id.who.int: not on the owner's list; the API needs a bearer token. Owner item D-021.
-- Citation hosts not on the owner's list: 26 URLs (research/sources/CITATION_VALIDATION.md section 4). Owner item D-023.
+- ICD-11 chapter list: NOT RETRIEVED. Needs a WHO API bearer token (id.who.int 401). No credential requested (coordinator instruction). Owner decision D-021. The only item in Phase 1 and Phase 4 that is not closed by a fetch.
 - Safety holds S-1 to S-4: owner or clinical decision (D-022). No clinical reviewer.
-- S-12, S-14, S-15, S-16: no source page found on the allowed hosts in the attempts made. Not a network block; a locate gap. Classified NOT RESOLVED.
-- S-17: Japanese schedule host not on the list. BLOCKED.
+- Secondary citations kept and labelled "secondary, not retrieved" where no allowed primary page was read (3 rows, UNVERIFIED): CITATION_VALIDATION section 6.2.
+- Two publications.aap.org and pmc.ncbi.nlm.nih.gov pages behind bot challenges (not read).
+- S-12 to S-16 are closed with statuses (not owner items); see section 4 of SAFETY_AUDIT.md.
 - Z: backup BLOCKED (Z: unreachable). PowerShell N/A.
 
 ## Git
@@ -37,5 +37,5 @@ Branch: ccr-8ffb3a5e-1spkyk. Checkpoint date 2026-12-04 (session date). Model: c
 
 1. Owner decisions: D-021 (ICD-11 host and credential), D-022 (holds), D-023 (host gaps); OWNER_QUESTIONS 10-16.
 2. Locate sources for S-12, S-14, S-15, S-16 on allowed hosts (DailyMed per-drug labels, NICE full guideline texts, a HealthyChildren sun-safety page), or record them as owner-classified.
-3. Count agent B batch 5 (mental-health, 1 record so far) when committed; confirm the 11 unconfirmed page dates (CITATION_VALIDATION section 5).
+3. Agent B: answer A-B.1 in work_queue.md; add PubMed published dates; count the mental-health batch when committed.
 4. Qualified reviewer: none assigned. No CRQ entry can close.

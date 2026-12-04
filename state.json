@@ -32,7 +32,7 @@
   },
   "coverage": {
     "classification_fetch": {
-      "icd11": "BLOCKED - browser page fetched as HTML shell (no chapter text); API host id.who.int not on owner allow-list and API needs bearer token; no token requested (D-021)",
+      "icd11": "NOT RETRIEVED - id.who.int returns HTTP 401 (bearer token required); browser pages are HTML shells; icdcdn not on list; no credential requested (D-025); owner item D-021",
       "checklist_basis": "owner brief Phase 2 list plus PROPOSED-UNSOURCED items"
     },
     "measured_completeness": "UNAVAILABLE - no recognised classification fetched"
@@ -77,38 +77,38 @@
   "phase_6_status": {
     "safety_items": 17,
     "proposed_candidates": 15,
-    "source_check_2026_12_04": {
-      "CONSISTENT": 1,
+    "final_status_2026_12_04": {
+      "CONSISTENT": 2,
       "CONFLICT": 6,
       "NOT_SUPPORTED": 2,
-      "PARTIAL": 3,
-      "NOT_RESOLVED": 4,
-      "BLOCKED": 1
+      "PARTIAL": 7,
+      "NOT_RESOLVED": 0,
+      "BLOCKED": 0
     },
-    "source_status_verified": 0,
     "clinical_reviewers_assigned": 0,
-    "note": "source-checked is not clinical verification"
+    "note": "source-checked is not clinical verification; S-1 to S-17 in research/safety/SAFETY_AUDIT.md section 4"
   },
   "source_register": {
     "entries": 25,
-    "retrieved_used": 5,
+    "retrieved_used": "see SOURCE_REGISTER section 5 and 7",
     "validated_citation_urls_a": {
       "total": 47,
-      "fetched_http200": 20,
-      "attempt_failed": 1,
-      "not_fetched_host_not_on_list": 26
+      "read_http200": 26,
+      "replaced_or_unverified": 21,
+      "not_read_bot_challenge": 2,
+      "refused_proxy": 1
     },
     "validated_citation_urls_b": {
-      "total": 24,
-      "http200": 24,
-      "page_date_matches_b_value": 13
+      "total": 104,
+      "http200_date_match": 90,
+      "pubmed_via_eutils": 14
     },
     "validated_claim_level_citations": 0
   },
   "last_commit": "see research/CHECKPOINT_LATEST.md and the push receipt in the phase report (no hash is written here before the commit exists)",
-  "next_action": "agent A: commit checkpoint; owner items D-021 (ICD-11 host and credential), D-022 (S-1 to S-4 holds), D-023 (remaining host gaps); S-12, S-14, S-15, S-16 not resolved (sources not located on allowed hosts); agent B batch 3 to be counted when committed.",
+  "next_action": "agent A: commit and push this checkpoint; ICD-11 remains the single open item needing an owner decision (D-021); agent B to answer A-B.1; re-run citation validation and records index when agent B commits more batches",
   "clinical_review_queue": {
-    "entries": 47,
+    "entries": 50,
     "reviewers_assigned": 0
   },
   "contradictions": {
@@ -118,14 +118,18 @@
     "file": "research/governance/CORRECTION_NOTES.md"
   },
   "agent_b": {
-    "records_committed": 13,
-    "claims_committed": 98,
-    "records_uncommitted": 1,
-    "uncommitted_note": "research/records/mental-health/med-depression.json (batch 5 in progress)",
-    "sources_unique": 24,
-    "sources_http200": 24,
-    "page_date_matches": 13,
-    "traditional_tier_mapping": "written",
-    "contradictions_registered": "UR-24 to UR-26"
-  }
+    "records_committed": 50,
+    "claims_committed": 323,
+    "sources_unique": 104,
+    "evidence_values": {
+      "insufficient": 310,
+      "conflicting": 8,
+      "traditional_only": 3,
+      "known_harm": 2
+    },
+    "validator": "Records inspected: 50, exit 0",
+    "contradictions_registered": "UR-24 to UR-31; CRQ-048 to CRQ-050",
+    "uncommitted": "mental-health batch 5 (at this checkpoint)"
+  },
+  "unresolved_register": "UR-01 to UR-31"
 }
