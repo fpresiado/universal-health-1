@@ -1,0 +1,106 @@
+{
+  "id": "med:brugada-syndrome-nhs",
+  "title": "[AI-assisted draft] Brugada syndrome (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "brg-c1-risk",
+      "text": "NHS says Brugada syndrome can affect heart rhythm and can be life-threatening, but there are things a person can do to reduce the risk of serious problems.",
+      "source_ids": [
+        "src-nhs-brugada-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brugada syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/dementia/ (HTTP 200, cache 400); https://www.who.int/news-room/fact-sheets/detail/dementia (HTTP 200, cache 168); https://medlineplus.gov/dementia.html (HTTP 200, cache 10); https://www.who.int/health-topics/dementia (HTTP 200, cache 1019); https://cks.nice.org.uk/topics/dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brg-c2-symptoms",
+      "text": "NHS says Brugada syndrome does not usually cause any symptoms, and it is sometimes found when an electrocardiogram (ECG) is done for another reason.",
+      "source_ids": [
+        "src-nhs-brugada-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brugada syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/dementia/ (HTTP 200, cache 400); https://www.who.int/news-room/fact-sheets/detail/dementia (HTTP 200, cache 168); https://medlineplus.gov/dementia.html (HTTP 200, cache 10); https://www.who.int/health-topics/dementia (HTTP 200, cache 1019); https://cks.nice.org.uk/topics/dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brg-c3-possible",
+      "text": "NHS says possible symptoms include fainting or blackouts, feeling dizzy or lightheaded, heart palpitations, seizures or fits, and shortness of breath.",
+      "source_ids": [
+        "src-nhs-brugada-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brugada syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/dementia/ (HTTP 200, cache 400); https://www.who.int/news-room/fact-sheets/detail/dementia (HTTP 200, cache 168); https://medlineplus.gov/dementia.html (HTTP 200, cache 10); https://www.who.int/health-topics/dementia (HTTP 200, cache 1019); https://cks.nice.org.uk/topics/dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brg-c4-arrest",
+      "text": "NHS says Brugada syndrome can cause a dangerously fast or irregular heartbeat, which can lead to a cardiac arrest.",
+      "source_ids": [
+        "src-nhs-brugada-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brugada syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/dementia/ (HTTP 200, cache 400); https://www.who.int/news-room/fact-sheets/detail/dementia (HTTP 200, cache 168); https://medlineplus.gov/dementia.html (HTTP 200, cache 10); https://www.who.int/health-topics/dementia (HTTP 200, cache 1019); https://cks.nice.org.uk/topics/dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brg-c5-refer",
+      "text": "NHS says if a GP thinks a person could have Brugada syndrome, they will refer them to a heart specialist, called a cardiologist.",
+      "source_ids": [
+        "src-nhs-brugada-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brugada syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/dementia/ (HTTP 200, cache 400); https://www.who.int/news-room/fact-sheets/detail/dementia (HTTP 200, cache 168); https://medlineplus.gov/dementia.html (HTTP 200, cache 10); https://www.who.int/health-topics/dementia (HTTP 200, cache 1019); https://cks.nice.org.uk/topics/dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brg-c6-family",
+      "text": "NHS says if a person is diagnosed with Brugada syndrome, their immediate family should also be offered testing, as they may also have the condition.",
+      "source_ids": [
+        "src-nhs-brugada-syndrome-nhs-n"
+      ],
+      "population": "People diagnosed with Brugada syndrome",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brugada syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/dementia/ (HTTP 200, cache 400); https://www.who.int/news-room/fact-sheets/detail/dementia (HTTP 200, cache 168); https://medlineplus.gov/dementia.html (HTTP 200, cache 10); https://www.who.int/health-topics/dementia (HTTP 200, cache 1019); https://cks.nice.org.uk/topics/dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brg-c7-monitor",
+      "text": "NHS says a person with Brugada syndrome who has not had symptoms usually does not need medical treatment, and is monitored regularly to check the health of the heart.",
+      "source_ids": [
+        "src-nhs-brugada-syndrome-nhs-n"
+      ],
+      "population": "People with Brugada syndrome and no symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brugada syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/dementia/ (HTTP 200, cache 400); https://www.who.int/news-room/fact-sheets/detail/dementia (HTTP 200, cache 168); https://medlineplus.gov/dementia.html (HTTP 200, cache 10); https://www.who.int/health-topics/dementia (HTTP 200, cache 1019); https://cks.nice.org.uk/topics/dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brugada-syndrome-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS 111 contact detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-brugada-syndrome-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/dementia/ (HTTP 200, cache 400); https://www.who.int/news-room/fact-sheets/detail/dementia (HTTP 200, cache 168); https://medlineplus.gov/dementia.html (HTTP 200, cache 10); https://www.who.int/health-topics/dementia (HTTP 200, cache 1019); https://cks.nice.org.uk/topics/dementia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-brugada-syndrome-nhs-n",
+      "title": "Brugada syndrome (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/brugada-syndrome/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1475).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

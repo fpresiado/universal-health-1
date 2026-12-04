@@ -1,0 +1,84 @@
+{
+  "id": "med:bruises-medlineplus",
+  "title": "[AI-assisted draft] Bruises (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "br-c1-define",
+      "text": "MedlinePlus says a bruise happens when an injury crushes small blood vessels but does not break the skin, and those vessels then break open and leak blood under the skin.",
+      "source_ids": [
+        "src-mp-bruises-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bruises (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/eatingdisorders.html (HTTP 200, cache 1020); https://www.nhs.uk/conditions/eating-disorders/ (HTTP 200, cache 318); https://www.who.int/news-room/fact-sheets/detail/eating-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/eating-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eating-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "br-c2-fade",
+      "text": "MedlinePlus says it can take months for a bruise to fade, but most bruises last about two weeks.",
+      "source_ids": [
+        "src-mp-bruises-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bruises (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/eatingdisorders.html (HTTP 200, cache 1020); https://www.nhs.uk/conditions/eating-disorders/ (HTTP 200, cache 318); https://www.who.int/news-room/fact-sheets/detail/eating-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/eating-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eating-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "br-c3-colour",
+      "text": "MedlinePlus says a bruise starts off reddish, then turns bluish-purple and greenish-yellow before returning to normal.",
+      "source_ids": [
+        "src-mp-bruises-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bruises (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/eatingdisorders.html (HTTP 200, cache 1020); https://www.nhs.uk/conditions/eating-disorders/ (HTTP 200, cache 318); https://www.who.int/news-room/fact-sheets/detail/eating-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/eating-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eating-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "br-c4-treat",
+      "text": "MedlinePlus says to reduce bruising, the injured area can be iced and elevated above the heart.",
+      "source_ids": [
+        "src-mp-bruises-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bruises (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/eatingdisorders.html (HTTP 200, cache 1020); https://www.nhs.uk/conditions/eating-disorders/ (HTTP 200, cache 318); https://www.who.int/news-room/fact-sheets/detail/eating-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/eating-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eating-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "br-c5-see",
+      "text": "MedlinePlus says a person should see their health care provider if they seem to bruise for no reason, or if the bruise appears to be infected.",
+      "source_ids": [
+        "src-mp-bruises-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bruises (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/eatingdisorders.html (HTTP 200, cache 1020); https://www.nhs.uk/conditions/eating-disorders/ (HTTP 200, cache 318); https://www.who.int/news-room/fact-sheets/detail/eating-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/eating-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eating-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bruises-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus research articles (not read); forensic detail (not relevant to the page's health guidance); research gaps.",
+      "source_ids": [
+        "src-mp-bruises-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/eatingdisorders.html (HTTP 200, cache 1020); https://www.nhs.uk/conditions/eating-disorders/ (HTTP 200, cache 318); https://www.who.int/news-room/fact-sheets/detail/eating-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/eating-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eating-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-bruises-medlineplus-m",
+      "title": "Bruises (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/bruises.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1476).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

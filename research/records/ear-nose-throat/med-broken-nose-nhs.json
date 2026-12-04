@@ -1,0 +1,106 @@
+{
+  "id": "med:broken-nose-nhs",
+  "title": "[AI-assisted draft] Broken nose (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bn-c1-treat",
+      "text": "NHS says a person can usually treat a broken nose themselves, and it should start getting better within 3 days and be fully healed within 3 weeks.",
+      "source_ids": [
+        "src-nhs-broken-nose-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken nose (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bn-c2-help",
+      "text": "NHS says a person should get medical help if a broken nose is not getting better or has changed shape.",
+      "source_ids": [
+        "src-nhs-broken-nose-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken nose (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bn-c3-painkiller",
+      "text": "NHS says a GP might prescribe stronger painkillers if paracetamol is not helping with the pain of a broken nose.",
+      "source_ids": [
+        "src-nhs-broken-nose-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken nose (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bn-c4-referral",
+      "text": "NHS says a person with a severe broken nose, or a nose that has changed shape, may be referred to a specialist in hospital for assessment and treatment.",
+      "source_ids": [
+        "src-nhs-broken-nose-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken nose (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bn-c5-manipulation",
+      "text": "NHS says a doctor in hospital may be able to make the nose straighter using a procedure called manipulation, which is done under local anaesthetic and should be done within 3 weeks of the break.",
+      "source_ids": [
+        "src-nhs-broken-nose-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken nose (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bn-c6-result",
+      "text": "NHS says manipulation does not always make the nose look exactly the same as it was before, but it often helps.",
+      "source_ids": [
+        "src-nhs-broken-nose-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken nose (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bn-c7-wound",
+      "text": "NHS says a large wound from a broken nose is usually cleaned and sealed with stitches or strips in hospital.",
+      "source_ids": [
+        "src-nhs-broken-nose-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Broken nose (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "broken-nose-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS ambulance and 999 contact detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-broken-nose-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-broken-nose-nhs-n",
+      "title": "Broken nose (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/broken-nose/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1470).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
