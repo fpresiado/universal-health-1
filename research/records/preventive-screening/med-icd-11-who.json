@@ -1,0 +1,95 @@
+{
+  "id": "med:icd-11-who",
+  "title": "[AI-assisted draft] ICD-11 (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "icd-c1-standard",
+      "text": "WHO says ICD-11 is the international standard for systematic recording, reporting, analysis, interpretation and comparison of mortality data.",
+      "source_ids": [
+        "src-who-icd-11-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (ICD-11 (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/icd-11 (HTTP 200, cache 1169); https://www.nhs.uk/conditions/icd-11/ (HTTP 404 curl 0); https://medlineplus.gov/icd11.html (HTTP 404 curl 0); https://www.who.int/health-topics/icd-11 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/icd-11/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "icd-c2-revision",
+      "text": "WHO says ICD-11 is the 11th revision, the result of an unprecedented collaboration with clinicians, statisticians, classification and IT experts.",
+      "source_ids": [
+        "src-who-icd-11-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (ICD-11 (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/icd-11 (HTTP 200, cache 1169); https://www.nhs.uk/conditions/icd-11/ (HTTP 404 curl 0); https://medlineplus.gov/icd11.html (HTTP 404 curl 0); https://www.who.int/health-topics/icd-11 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/icd-11/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "icd-c3-clinical",
+      "text": "WHO says ICD-11 has more meaningful clinical content than ICD-10.",
+      "source_ids": [
+        "src-who-icd-11-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (ICD-11 (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/icd-11 (HTTP 200, cache 1169); https://www.nhs.uk/conditions/icd-11/ (HTTP 404 curl 0); https://medlineplus.gov/icd11.html (HTTP 404 curl 0); https://www.who.int/health-topics/icd-11 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/icd-11/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "icd-c4-coding",
+      "text": "WHO says ICD-11 coding requires less user training than previous revisions.",
+      "source_ids": [
+        "src-who-icd-11-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (ICD-11 (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/icd-11 (HTTP 200, cache 1169); https://www.nhs.uk/conditions/icd-11/ (HTTP 404 curl 0); https://medlineplus.gov/icd11.html (HTTP 404 curl 0); https://www.who.int/health-topics/icd-11 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/icd-11/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "icd-c5-digital",
+      "text": "WHO says ICD-11 is digital health ready, for use in multiple IT environments, with a new API.",
+      "source_ids": [
+        "src-who-icd-11-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (ICD-11 (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/icd-11 (HTTP 200, cache 1169); https://www.nhs.uk/conditions/icd-11/ (HTTP 404 curl 0); https://medlineplus.gov/icd11.html (HTTP 404 curl 0); https://www.who.int/health-topics/icd-11 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/icd-11/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "icd-c6-free",
+      "text": "WHO says ICD-11 is easy to install and use online or offline, using free container software.",
+      "source_ids": [
+        "src-who-icd-11-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (ICD-11 (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/icd-11 (HTTP 200, cache 1169); https://www.nhs.uk/conditions/icd-11/ (HTTP 404 curl 0); https://medlineplus.gov/icd11.html (HTTP 404 curl 0); https://www.who.int/health-topics/icd-11 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/icd-11/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "icd-11-who-coverage",
+      "text": "Not written as claims in this record: the content of individual ICD-11 categories; translation; the WHO health-topic page (not read); research gaps. Placed in preventive-screening because no classification folder exists; agent A may move it.",
+      "source_ids": [
+        "src-who-icd-11-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/icd-11 (HTTP 200, cache 1169); https://www.nhs.uk/conditions/icd-11/ (HTTP 404 curl 0); https://medlineplus.gov/icd11.html (HTTP 404 curl 0); https://www.who.int/health-topics/icd-11 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/icd-11/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-icd-11-who-w",
+      "title": "ICD-11 (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/icd-11",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1169).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, ICD-11 (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

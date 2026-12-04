@@ -1,0 +1,106 @@
+{
+  "id": "med:injuries-violence-who",
+  "title": "[AI-assisted draft] Injuries and violence (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "inj-c1-unintentional",
+      "text": "WHO says of the 4.4 million injury-related deaths, unintentional injuries take the lives of 3.16 million people every year.",
+      "source_ids": [
+        "src-who-injuries-violence-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Injuries and violence (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inj-c2-young",
+      "text": "WHO says for people aged 5-29 years, 3 of the top 5 causes of death are injury-related, namely road traffic injuries, homicide and suicide.",
+      "source_ids": [
+        "src-who-injuries-violence-who-w"
+      ],
+      "population": "People aged 5-29 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Injuries and violence (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inj-c3-dalys",
+      "text": "WHO says injuries and violence are responsible for an estimated 10% of all years lived with disability.",
+      "source_ids": [
+        "src-who-injuries-violence-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Injuries and violence (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inj-c4-lmic",
+      "text": "WHO says about 90% of injury-related deaths occur in low- and middle-income countries.",
+      "source_ids": [
+        "src-who-injuries-violence-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Injuries and violence (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inj-c5-falls",
+      "text": "WHO says falls account for over 684,000 deaths each year.",
+      "source_ids": [
+        "src-who-injuries-violence-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Injuries and violence (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inj-c6-drowning",
+      "text": "WHO says drowning is the sixth leading cause of death for children aged 5 to 14 years.",
+      "source_ids": [
+        "src-who-injuries-violence-who-w"
+      ],
+      "population": "Children aged 5 to 14 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Injuries and violence (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inj-c7-prevention",
+      "text": "WHO says injuries and violence are predictable, and there is compelling scientific evidence for what works to prevent them.",
+      "source_ids": [
+        "src-who-injuries-violence-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Injuries and violence (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "injuries-violence-who-coverage",
+      "text": "Not written as claims in this record: the cost figures and SDG links; economic benefits of prevention; the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-injuries-violence-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-injuries-violence-who-w",
+      "title": "Injuries and violence (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1172).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Injuries and violence (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

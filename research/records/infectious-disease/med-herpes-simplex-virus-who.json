@@ -1,0 +1,106 @@
+{
+  "id": "med:herpes-simplex-virus-who",
+  "title": "[AI-assisted draft] Herpes simplex virus (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hsv-c1-def",
+      "text": "WHO says herpes simplex virus (HSV) is a common infection that can cause painful blisters or ulcers.",
+      "source_ids": [
+        "src-who-herpes-simplex-virus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Herpes simplex virus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus (HTTP 200, cache 1161); https://www.nhs.uk/conditions/herpes-simplex-virus/ (HTTP 404 curl 0); https://medlineplus.gov/herpessimplexvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/herpes-simplex-virus (HTTP 200, cache 1162); https://cks.nice.org.uk/topics/herpes-simplex-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hsv-c2-types",
+      "text": "WHO says HSV-1 mostly spreads by oral contact and causes infections in or around the mouth, while HSV-2 spreads by sexual contact and causes genital herpes.",
+      "source_ids": [
+        "src-who-herpes-simplex-virus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Herpes simplex virus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus (HTTP 200, cache 1161); https://www.nhs.uk/conditions/herpes-simplex-virus/ (HTTP 404 curl 0); https://medlineplus.gov/herpessimplexvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/herpes-simplex-virus (HTTP 200, cache 1162); https://cks.nice.org.uk/topics/herpes-simplex-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hsv-c3-hsv2",
+      "text": "WHO says an estimated 520 million people aged 15–49 (13%) worldwide have HSV-2 infection.",
+      "source_ids": [
+        "src-who-herpes-simplex-virus-who-w"
+      ],
+      "population": "People aged 15–49",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Herpes simplex virus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus (HTTP 200, cache 1161); https://www.nhs.uk/conditions/herpes-simplex-virus/ (HTTP 404 curl 0); https://medlineplus.gov/herpessimplexvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/herpes-simplex-virus (HTTP 200, cache 1162); https://cks.nice.org.uk/topics/herpes-simplex-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hsv-c4-hiv",
+      "text": "WHO says infection with HSV-2 increases the risk of acquiring and transmitting HIV infection.",
+      "source_ids": [
+        "src-who-herpes-simplex-virus-who-w"
+      ],
+      "population": "People with HSV-2",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Herpes simplex virus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus (HTTP 200, cache 1161); https://www.nhs.uk/conditions/herpes-simplex-virus/ (HTTP 404 curl 0); https://medlineplus.gov/herpessimplexvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/herpes-simplex-virus (HTTP 200, cache 1162); https://cks.nice.org.uk/topics/herpes-simplex-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hsv-c5-cure",
+      "text": "WHO says medicines can reduce the symptoms of herpes but cannot cure the infection.",
+      "source_ids": [
+        "src-who-herpes-simplex-virus-who-w"
+      ],
+      "population": "People with herpes",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Herpes simplex virus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus (HTTP 200, cache 1161); https://www.nhs.uk/conditions/herpes-simplex-virus/ (HTTP 404 curl 0); https://medlineplus.gov/herpessimplexvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/herpes-simplex-virus (HTTP 200, cache 1162); https://cks.nice.org.uk/topics/herpes-simplex-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hsv-c6-asymptomatic",
+      "text": "WHO says most HSV infections are asymptomatic or unrecognized.",
+      "source_ids": [
+        "src-who-herpes-simplex-virus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Herpes simplex virus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus (HTTP 200, cache 1161); https://www.nhs.uk/conditions/herpes-simplex-virus/ (HTTP 404 curl 0); https://medlineplus.gov/herpessimplexvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/herpes-simplex-virus (HTTP 200, cache 1162); https://cks.nice.org.uk/topics/herpes-simplex-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hsv-c7-genital",
+      "text": "WHO says an estimated 205 million people aged 15–49 (5.3%) experienced at least one symptomatic episode of genital herpes in 2020.",
+      "source_ids": [
+        "src-who-herpes-simplex-virus-who-w"
+      ],
+      "population": "People aged 15–49",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2020 estimate. Not clinically reviewed. Single source (Herpes simplex virus (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus (HTTP 200, cache 1161); https://www.nhs.uk/conditions/herpes-simplex-virus/ (HTTP 404 curl 0); https://medlineplus.gov/herpessimplexvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/herpes-simplex-virus (HTTP 200, cache 1162); https://cks.nice.org.uk/topics/herpes-simplex-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "herpes-simplex-virus-who-coverage",
+      "text": "Not written as claims in this record: testing and treatment in detail; stigma and relationships in detail; the WHO health-topic page (no readable text, not used); research gaps.",
+      "source_ids": [
+        "src-who-herpes-simplex-virus-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus (HTTP 200, cache 1161); https://www.nhs.uk/conditions/herpes-simplex-virus/ (HTTP 404 curl 0); https://medlineplus.gov/herpessimplexvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/herpes-simplex-virus (HTTP 200, cache 1162); https://cks.nice.org.uk/topics/herpes-simplex-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-herpes-simplex-virus-who-w",
+      "title": "Herpes simplex virus (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1161).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Herpes simplex virus (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
