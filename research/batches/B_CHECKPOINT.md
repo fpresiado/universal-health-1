@@ -181,3 +181,218 @@ Second sources added in this pass: 0. The title screen did not show a same-state
 Open gap: the NICE and WHO second-source search was not run claim by claim. The grading and limitation text is accurate to the search performed; it does not claim that no NICE or WHO page exists. Candidates named in the limitations (for example PMID 33714390 for the global hearing loss projection, PMID 37356446 for global diabetes burden) need a read before any are added. The 35 new records from rounds 1 to 4 were not screened under A-B.7; each has one or more guideline-level sources, and their single-source claims carry the GRADING line only.
 
 Validator (scratch copy): Records inspected 85, exit 0 after the A-B.7 limitation text.
+
+
+## Lead audit (2026-12-04)
+
+This section supersedes the earlier A-B.7 single-source pass limitation text. Its statement that NICE and WHO were not searched is replaced by the per-record searches below. The earlier count of 0 second sources still stands.
+
+### Defects 1 and 2 (citation mismatches)
+
+- sep-c7-coverage (med-suspected-sepsis, src-nice-ng51 added): the NG51 overview page was re-fetched (HTTP 200) and the replacement sentence was read. The NG51 chapter URLs returned HTTP 302, so the overview URL is cited. Source src-nice-ng253-ant kept.
+- ob-c6-coverage (med-obesity-children-young-people, src-nice-cg189 added): CG189 overview re-fetched and read. The CG189 chapter URL returned HTTP 302.
+- str-c5-coverage (med-stroke-rehabilitation, src-nice-cg162 added): CG162 overview re-fetched and read. The CG162 chapter URL returned HTTP 302. Source src-nice-ng236 kept.
+- ht-g1-scope-adults-18: the NG136 recommendations page does not contain the text "18". The claim now reads "NICE states that the recommendations on measuring blood pressure and diagnosing hypertension apply to all adults, including people with type 2 diabetes." Population: "Adults, including people with type 2 diabetes". Claim id unchanged.
+
+### Defect 3 (pass over all 662 claims)
+
+Checker: scratchpad/check/check_claims.py. It reads the cached text of each cited source and tests each number token (commas removed), each NG/CG/PH/QS/CKS/NICE code, each Month YYYY date, and the words replaced, superseded and withdrawn. A token that is not found in any cited page is a hit.
+
+```python
+import json, glob, re, os, sys
+S="/tmp/claude-0/-home-user-universal-health-1/fb490b95-0ad2-5b94-883b-d81b27f51693/scratchpad/cache"
+REPO="/home/user/universal-health-1"
+urls=[l.strip() for l in open(S+"/urls.txt") if l.strip()]
+idx={u:i+1 for i,u in enumerate(urls)}
+def load_text(u):
+    n=idx.get(u)
+    if n is None: return None
+    parts=[]
+    for ext in ('.txt','.full.txt'):
+        p=f"{S}/{n}{ext}"
+        if os.path.exists(p) and os.path.getsize(p)>0: parts.append(open(p,encoding='utf-8',errors='replace').read())
+    return "\n".join(parts) if parts else None
+def norm(s):
+    s=s.replace('‑','-').replace('–','-').replace('−','-').replace(' ',' ')
+    return re.sub(r'\s+',' ',s).lower()
+def numkey(x): return x.replace(',','').replace(' ','')
+NUM=re.compile(r'(?<![A-Za-z0-9.])\d+(?:[.,]\d+)*(?![A-Za-z0-9])')
+CODE=re.compile(r'\b(NG|CG|PH|QS|CKS|NICE)\s?(\d{1,3})\b')
+MONTHS='January|February|March|April|May|June|July|August|September|October|November|December'
+DATE=re.compile(r'\b\d{1,2}\s+(?:'+MONTHS+r')\s+\d{4}\b|\b(?:'+MONTHS+r')\s+\d{4}\b')
+out=[]
+hits=0; total=0
+for f in sorted(glob.glob(REPO+'/research/records/**/*.json',recursive=True)):
+    d=json.load(open(f,encoding='utf-8'))
+    rel=f.replace(REPO+'/','')
+    for c in d['claims']:
+        total+=1
+        srcs=[s for s in d['sources'] if s['id'] in c['source_ids']]
+        texts=[]; missing=[]
+        for s in srcs:
+            t=load_text(s['url'])
+            if t is None: missing.append(s['id'])
+            else: texts.append(t)
+        if not srcs: continue
+        blob=norm(' '.join(texts))
+        blobnum=numkey(blob)
+        claim_text=c['text']
+        bad=[]
+        if texts:
+            for m in NUM.finditer(claim_text):
+                tok=m.group(0)
+                if tok.lstrip('0')=='' : continue
+                if numkey(tok).lower() not in blobnum: bad.append(('number',tok))
+            for m in CODE.finditer(claim_text):
+                code=(m.group(1)+m.group(2)).lower()
+                if code not in blob.replace(' ','') and (m.group(1)+' '+m.group(2)).lower() not in blob: bad.append(('code',m.group(0)))
+            for m in DATE.finditer(claim_text):
+                if norm(m.group(0)) not in blob: bad.append(('date',m.group(0)))
+            for w in re.findall(r'\b(replaced|superseded|withdrawn)\b',claim_text,flags=re.I):
+                if w.lower() not in blob: bad.append(('word',w))
+        if missing and not texts:
+            bad.append(('source-not-cached',','.join(missing)))
+        if bad:
+            hits+=1
+            out.append(f"{rel} | {c['id']} | sources={','.join(c['source_ids'])} | {bad}")
+print("\n".join(out))
+print(f"SUMMARY claims checked={total} claims with hits={hits}")
+```
+
+Output (scratchpad/check/run7.txt):
+
+```
+
+SUMMARY claims checked=662 claims with hits=0
+```
+
+Names checker (capitalised tokens not on any cited page): scratchpad/check/names_check.py.
+
+```python
+import json,glob,re,os
+S="/tmp/claude-0/-home-user-universal-health-1/fb490b95-0ad2-5b94-883b-d81b27f51693/scratchpad"
+C=S+"/cache"
+urls=[l.strip() for l in open(C+"/urls.txt") if l.strip()]
+idx={u:i+1 for i,u in enumerate(urls)}
+def txt(u):
+    n=idx.get(u); out=""
+    for ext in ('.txt','.full.txt'):
+        p=f"{C}/{n}{ext}"
+        if n and os.path.exists(p): out+=open(p,encoding='utf-8',errors='replace').read()+"\n"
+    return out.lower()
+ACR=re.compile(r'\b[A-Z][A-Za-z]*[A-Z][A-Za-z0-9]*\b|\b[A-Z]{2,}\b')
+STOP={'NHS','A','I','II','III','IV','UK','US','MMHg','Not','The','This','It','If','In','An','As','We','No','Yes','OK'}
+n=0
+for f in sorted(glob.glob('/home/user/universal-health-1/research/records/**/*.json',recursive=True)):
+    d=json.load(open(f,encoding='utf-8'))
+    for c in d['claims']:
+        if c['population'].startswith('Not applicable'): continue
+        blob="".join(txt(s['url']) for s in d['sources'] if s['id'] in c['source_ids']).lower().replace('‑','-')
+        toks={m.group(0) for m in ACR.finditer(c['text']) if m.group(0) not in STOP and len(m.group(0))>=3}
+        miss=[t for t in toks if t.lower() not in blob]
+        if miss:
+            n+=1; print(f.split('/records/')[1], '|', c['id'], '|', miss)
+print("SUMMARY capitalised names not found:", n)
+```
+
+Output (scratchpad/check/names_run2.txt):
+
+```
+cardiovascular/med-atrial-fibrillation.json | af-g1-doac-anticoagulation | ['CHA2DS2']
+SUMMARY capitalised names not found: 1
+```
+
+Result: 0 hits for numbers, codes, dates and replacement words across 662 claims. One names item, CHA2DS2 (claim af-g1-doac-anticoagulation), is accepted: NICE renders the score as "CHA 2 DS 2 -VASc", so the token does not match the claim spelling.
+
+Fixes made in this pass (found by reading the claim texts against the cached pages, in addition to the checker hits):
+- traditional/med-acupuncture-chronic-pain: ac-c2 uses ".5 SDs" and ".2" to match the abstract's notation.
+- traditional/med-ginkgo-biloba: gk-c1 uses "three thousand sixty-nine community volunteers", the abstract's words for the count, not a bare comma number.
+- traditional/med-st-johns-wort: sj-c4 inline PMIDs removed from claim text. sj-c3 rewritten to the abstract's wording ("possible pharmacodynamic interactions with selective serotonin re-uptake inhibitors and with triptans"); the earlier "SSRIs" and "increased risk of adverse reactions" wording was not in the cited abstracts.
+- endocrine-metabolic/med-diabetes-type-1: t1d-c8-complications text now uses only the NHS and WHO attributions that were read.
+- gastrointestinal/med-gastro-oesophageal-reflux-disease: gerd-c5 uncited MedlinePlus sentence removed from claim text; "MedlinePlus treatment section not read." added to limitations before GRADING.
+- endocrine-metabolic/med-diabetes-type-2: src-nice-ng28 url changed to https://www.nice.org.uk/guidance/ng28/chapter/Further-medication, which holds the committee statement read (the overview page did not).
+
+### A-B.7 per-record search (all 85 records, including the 35 new ones)
+
+Per record, one targeted search each on NICE (search term per record), WHO (fact-sheet index), CDC (topic pages probed) and MedlinePlus (search endpoint). Results are in scratchpad/a7/search_results.json. Summary across 85 records:
+- NICE: search returned guidance links for 78 records.
+- WHO: fact-sheet index matched for 31 records. In 52 claim-level matches the WHO page was the claim's own cited source (reworded in the limitation text).
+- CDC: guessed /index.html topic URLs returned HTTP 404 for 78 records and HTTP 200 for 7. Candidate CDC pages probed under /about/ paths: 54 probes (HTTP 200 for 25, HTTP 404 for 29).
+- MedlinePlus: search endpoint blocked for all records (see failed hosts).
+
+Candidate pages fetched: 152 NICE, 33 WHO, 25 CDC (scratchpad/a7/candidates.json). A content-word match (scratchpad/a7/match.py) scored each single-source claim against its record's fetched candidate sentences, excluding the claim's own source URLs. Summary line:
+
+```
+med:endometriosis | endo-c1-long-term | cov=0.80 | WHO https://www.who.int/news-room/fact-sheets/detail/endometriosis | BEST: Endometriosis can impact sexual intercourse, bowel movements and/or urination; and mental health (including depression and anxiety).
+```
+
+Each of the 40 flagged claims was reviewed by reading its closest candidate sentence against the claim text. None stated the claim in full, so no second source was added and no claim was marked 'conflicting'. Flagged claims (record | claim | coverage | closest candidate):
+
+```
+med:adhd-diagnosis-management | adhd-c4-complex | cov=0.92 | NICE https://www.nice.org.uk/guidance/cg128/chapter/recommendations | BEST:  making sure the relevant professionals (healthcare, social care, education and voluntary sector) are aware of the local autism pathway and how to access diagnostic services
+med:autism-children | aut-c2-single-point | cov=1.00 | NICE https://www.nice.org.uk/guidance/cg170/chapter/recommendations | BEST:  Local autism teams should provide (or organise) the interventions and care recommended in this guideline for autistic children and young people who have particular needs, including:
+med:autism-children | aut-c3-team | cov=0.90 | NICE https://www.nice.org.uk/guidance/cg170/chapter/recommendations | BEST:  The assessment, management and coordination of care for autistic children and young people should be provided through local specialist community-based multidisciplinary teams ('local autism teams') which should include professionals from health, mental health
+med:autism-children | aut-c4-advice | cov=0.94 | NICE https://www.nice.org.uk/guidance/cg170/chapter/recommendations | BEST:  Provide autistic children and young people, and their families and carers, with information about autism and its management and the support available on an ongoing basis, suitable for the child or young person's needs and developmental level.
+med:fever-under-5s | f5-c4-dehydration | cov=1.00 | NICE https://www.nice.org.uk/guidance/ng224/chapter/recommendations | BEST:  Assess the level of illness in babies and children in accordance with the section on clinical assessment of children with fever in the NICE guideline on fever in under 5s: assessment and initial management .
+med:hypertension-adult | htn-c3-uk-thresholds | cov=0.78 | WHO https://www.who.int/news-room/fact-sheets/detail/hypertension | BEST: People with very high blood pressure (usually 180/120 or higher) can experience symptoms including:
+med:head-injury | hi-c3-ct-assess | cov=0.77 | NICE https://www.nice.org.uk/guidance/ng41/chapter/recommendations | BEST:  Assess the person for spinal injury, initially taking into account the factors listed below.
+med:diabetes-overview | dm-c6-complications | cov=0.76 | CDC https://www.cdc.gov/diabetes/about/index.html | BEST: Over time, that can cause serious health problems, such as heart disease , vision loss , and kidney disease .
+med:diabetes-overview | dmo-g1-nice-scope-type2 | cov=0.82 | NICE https://www.nice.org.uk/guidance/ph35/chapter/recommendations | BEST: See NICE's guideline on managing type 2 diabetes in adults .
+med:diabetes-type-1 | t1-g1-no-age-bmi-diagnosis | cov=1.00 | NICE https://www.nice.org.uk/guidance/ng18/chapter/recommendations | BEST: As for adults, the committee agreed that CGM should not be considered for all children and young people with type 2 diabetes because some will be able to maintain their blood glucose levels within the target range using glucose-lowering agents that do not incr
+med:diabetes-type-1 | t1-g2-no-routine-c-peptide | cov=0.88 | NICE https://www.nice.org.uk/guidance/ng18/chapter/recommendations | BEST:  Refer children and young people with suspected type 1 diabetes immediately (on the same day) to a multidisciplinary paediatric diabetes team with the competencies needed to confirm diagnosis and provide immediate care.
+med:diabetes-type-1 | t1-g3-structured-education | cov=0.77 | NICE https://www.nice.org.uk/guidance/ng18/chapter/recommendations | BEST:  Offer children and young people with type 1 diabetes and their families or carers a continuing programme of education from diagnosis.
+med:diabetes-type-2 | t2d-c9-emergency | cov=0.85 | NICE https://www.nice.org.uk/guidance/ng18/chapter/recommendations | BEST:  When diagnosing diabetes in a child or young person, assume type 1 diabetes unless there are strong indications of type 2 diabetes, monogenic or mitochondrial diabetes.
+med:outdoor-air-quality | aq-c2-zone | cov=0.75 | WHO https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health | BEST:  for transport:  shifting to clean modes of power generation; prioritizing rapid urban transit, walking and cycling networks in cities as well as rail interurban freight and passenger travel; shifting to cleaner heavy-duty diesel vehicles and low-emissions veh
+med:measles | ms-c1-definition-transmission | cov=0.77 | CDC https://www.cdc.gov/measles/about/index.html | BEST:  Measles is very contagious and can cause serious health complications.
+med:lower-urinary-tract-symptoms-men | luts-c1-tests | cov=0.88 | NICE https://www.nice.org.uk/guidance/cg148/chapter/recommendations | BEST:  Use renal imaging to investigate symptoms that suggest upper urinary tract disease.
+med:lower-urinary-tract-symptoms-men | luts-c3-referral | cov=0.82 | NICE https://www.nice.org.uk/guidance/cg148/chapter/recommendations | BEST:  Refer for investigation with urinary tract imaging and cystoscopy using a suspected cancer pathway referral , people with:
+med:lower-urinary-tract-symptoms-men | luts-c6-clamps | cov=0.75 | NICE https://www.nice.org.uk/guidance/cg148/chapter/recommendations | BEST:  Monitor the upper urinary tract after artificial urinary sphincter surgery (for example, using annual ultrasound scans), as bladder storage function can deteriorate in some people after treatment of their neurogenic stress incontinence.
+med:depression | dep-g2-no-withhold-suicide-risk | cov=0.86 | NICE https://www.nice.org.uk/guidance/ng134/chapter/recommendations | BEST:  Healthcare professionals specialising in depression in children and young people should work with local child and adolescent mental health services (CAMHS) to enhance specialist knowledge and skills regarding depression in these existing services.
+med:depression | dep-g3-treat-depression-first-with-anxiety | cov=0.88 | NICE https://www.nice.org.uk/guidance/ng134/chapter/recommendations | BEST:  The CAMHS team currently providing treatment and care for a young person aged 17 to 18 who either has ongoing symptoms from a first episode that are not resolving or has, or is recovering from, a second or subsequent episode of depression, should normally arr
+med:generalised-anxiety-disorder | gad-c6-treatment-overview | cov=0.78 | NICE https://www.nice.org.uk/guidance/cg159/chapter/recommendations | BEST:  Offer adults with social anxiety disorder individual cognitive behavioural therapy (CBT) that has been specifically developed to treat social anxiety disorder (based on the Clark and Wells model or the Heimberg model; see recommendations 1.3.13 and 1.3.14 in 
+med:generalised-anxiety-disorder | gad-g1-ssri-if-drug-chosen | cov=0.86 | NICE https://www.nice.org.uk/guidance/cg159/chapter/recommendations | BEST:  If the person wishes to proceed with a pharmacological intervention, offer a selective serotonin reuptake inhibitor (SSRI) (escitalopram or sertraline).
+med:generalised-anxiety-disorder | gad-g3-learning-disability-adjust | cov=0.82 | NICE https://www.nice.org.uk/guidance/cg159/chapter/recommendations | BEST:  a validated measure of cognitive ability for a child or young person with a suspected learning disability 
+med:osteoarthritis | oa-c2-burden | cov=0.83 | WHO https://www.who.int/news-room/fact-sheets/detail/osteoarthritis | BEST:  Osteoarthritis is one of the significant contributors to years lived with disability among the musculoskeletal conditions.
+med:parkinsons-disease | pd-g1-specialist-contact | cov=0.82 | NICE https://www.nice.org.uk/guidance/ng97/chapter/recommendations | BEST:  other healthcare professionals (such as GPs, nurse consultants and advanced nurse practitioners), if they have specialist expertise in diagnosing and treating Alzheimer's disease.
+med:parkinsons-disease | pd-g3-driving-notify | cov=0.91 | NICE https://www.nice.org.uk/guidance/ng97/chapter/recommendations | BEST:  if appropriate, how dementia affects driving, and that they need to tell the Driver and Vehicle Licensing Agency (DVLA) and their car insurer about their dementia diagnosis
+med:bowel-cancer | bc-g3-rectal-mass-referral | cov=0.88 | NICE https://www.nice.org.uk/guidance/ng151/chapter/recommendations | BEST:  Consider aspirin, to be taken daily and for a period of more than 2 years, to reduce the risk of colorectal cancer in people with Lynch syndrome.
+med:breast-cancer | bc-c6-treatment-overview | cov=0.84 | WHO https://www.who.int/news-room/fact-sheets/detail/breast-cancer | BEST: Treatment for breast cancer depends on the subtype of cancer and how much it has spread outside of the breast to lymph nodes (stages II or III) or to other parts of the body (stage IV) and may be combined t o minimize the chances of the cancer coming back (rec
+med:breast-cancer | bcr-g3-brca-triple-negative | cov=0.80 | NICE https://www.nice.org.uk/guidance/cg164/chapter/recommendations | BEST:  A third-degree family history should be taken in a specialist genetic clinic for a person with no personal history of breast cancer, if this has not been done previously.
+med:cancer-overview | cn-c4-early-detection | cov=0.75 | WHO https://www.who.int/news-room/fact-sheets/detail/breast-cancer | BEST:  Mortality is reduced when breast cancer cases are detected and treated early.
+med:cataract | cat-g1-no-visual-acuity-restriction | cov=0.75 | NICE https://www.nice.org.uk/guidance/ng242/chapter/recommendations | BEST:  1.2 Cataract surgery for people with diabetic retinopathy or diabetic macular oedema
+med:end-of-life-care-adults | eol-c3-prognosis | cov=0.78 | NICE https://www.nice.org.uk/guidance/ng142/chapter/recommendations | BEST: For advice on this, see the NICE guideline on care of dying adults in the last days of life .
+med:end-of-life-care-adults | eol-c4-info | cov=0.78 | NICE https://www.nice.org.uk/guidance/ng142/chapter/recommendations | BEST: For advice on this, see the NICE guideline on care of dying adults in the last days of life .
+med:urinary-tract-infection | uti-g1-immediate-antibiotic-pregnant-men | cov=0.75 | NICE https://www.nice.org.uk/guidance/ng113/chapter/recommendations | BEST:  antibiotic treatment is not routinely needed for asymptomatic bacteriuria in people with a catheter (see the NICE guideline on lower UTI: antimicrobial prescribing for managing asymptomatic bacteriuria in pregnant women).
+med:urinary-tract-infection | uti-g2-immediate-antibiotic-children | cov=0.76 | NICE https://www.nice.org.uk/guidance/ng113/chapter/recommendations | BEST:  Recommendations | Urinary tract infection (catheter-associated): antimicrobial prescribing | Guidance | NICE 
+med:urinary-tract-infection | uti-g3-back-up-prescription | cov=0.89 | NICE https://www.nice.org.uk/guidance/ng113/chapter/recommendations | BEST:  symptoms do not start to improve within 48 hours of taking the antibiotic or 
+med:miscarriage | mc-c1-definition-nhs | cov=0.83 | NICE https://www.nice.org.uk/guidance/ng89/chapter/recommendations | BEST:  Assess all patients to identify the risk of venous thromboembolism (VTE) and bleeding (see the recommendation for all medical patients , for all surgical patients , for all pregnant women and all women who gave birth or had a miscarriage or termination of pre
+med:pre-eclampsia | pe-g1-seek-help-symptoms | cov=0.78 | NICE https://www.nice.org.uk/guidance/ng3/chapter/recommendations | BEST:  Immediately admit pregnant women with suspected diabetic ketoacidosis for level 2 critical care , where they can receive both medical and obstetric care.
+med:pneumonia | pn-c7-children-causes | cov=0.79 | CDC https://www.cdc.gov/pneumonia/about/index.html | BEST:  The following bacterial infections can cause pneumonia, but are less common causes:
+med:endometriosis | endo-c1-long-term | cov=0.80 | WHO https://www.who.int/news-room/fact-sheets/detail/endometriosis | BEST: Endometriosis can impact sexual intercourse, bowel movements and/or urination; and mental health (including depression and anxiety).
+```
+
+Limitation text: 250 claims that carried the PubMed-only sentence now list the actual searches for their record (PubMed query and title screen kept; NICE search term and codes returned; WHO fact-sheet match or none; CDC pages probed with HTTP codes; MedlinePlus blocked with its exact error; and the outcome of the closest-candidate review). The other 175 single-source claims (NICE or WHO-sourced) state no search of their own and are unchanged.
+
+Scripts used for the limitation text (scratchpad/a7/): rewrite_lim.py (250 claims rewritten), fix_cdc.py (CDC wording set to the /about/ pages actually probed and read; 250 claims), fix_who.py (52 own-source WHO matches reworded).
+
+### Failed hosts and blockers (exact errors)
+
+- search.cdc.gov (CDC site search): curl exit 56, "CONNECT tunnel failed, response 403" (proxy policy denial). Not routed around.
+- www.cdc.gov/sitemap.xml (and wcms and sitemap_index variants): HTTP 404.
+- CDC guessed topic URLs: HTTP 404 for 78 of 85 record probes (list in scratchpad/a7/search_results.json and scratchpad/a7/cdc_probe.json).
+- wsearch.nlm.nih.gov (MedlinePlus search, db=healthTopics): curl exit 56, "CONNECT tunnel failed, response 403", for all records.
+- MedlinePlus healthtopics index: HTTP 200, but topic links could not be parsed from it.
+- who.int/home/search-results: HTTP 200, JS-rendered, no results in the HTML. The WHO fact-sheet index was used instead (HTTP 200, 244 detail links).
+- WHO blindness fact sheet: curl exit 28, timed out after 60001 ms, HTTP 000. NOT RETRIEVED.
+- USPSTF: curl exit 56, HTTP 403. NOT RETRIEVED.
+- NICE chapter URLs for CG162, CG189, NG51, NG246 and NG253: HTTP 302 (replaced or renamed chapters). Overview URLs used where the sentence was read.
+
+### Validation
+
+- Validator (scratch copy, 85 records): "Records inspected: 85", exit 0 after the lead-audit edits.
+- Claim checker: 662 claims checked, 0 hits.
+- Names checker: 1 accepted item (CHA2DS2).
+
+### Next
+
+Taxonomy continuation (new specialties and conditions, guideline-level sources, about 10 records per batch) is next. The coordinator asked for a report only at the end of the list or on an external blocker.
