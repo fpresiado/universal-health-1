@@ -1,0 +1,84 @@
+{
+  "id": "med:adolescent-young-adult-health-who",
+  "title": "[AI-assisted draft] Adolescent and young adult health (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ay-c1-lowest",
+      "text": "WHO says young adolescents aged 10–14 years have the lowest risk of death among all age groups.",
+      "source_ids": [
+        "src-who-adolescent-young-adult-health-who-w"
+      ],
+      "population": "Young adolescents aged 10–14 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Adolescents: health risks and solutions (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ay-c2-causes",
+      "text": "WHO says injuries (including road traffic injuries and drowning), interpersonal violence, self-harm and maternal conditions are the leading causes of death among adolescents and young adults.",
+      "source_ids": [
+        "src-who-adolescent-young-adult-health-who-w"
+      ],
+      "population": "Adolescents and young adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Adolescents: health risks and solutions (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ay-c3-mental",
+      "text": "WHO says half of all mental health disorders in adulthood start by age 18, but most cases are undetected and untreated.",
+      "source_ids": [
+        "src-who-adolescent-young-adult-health-who-w"
+      ],
+      "population": "Adolescents",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Adolescents: health risks and solutions (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ay-c4-births",
+      "text": "WHO says the global adolescent birth rate in 2021 was 42 births per 1000 girls aged 15–19 years.",
+      "source_ids": [
+        "src-who-adolescent-young-adult-health-who-w"
+      ],
+      "population": "Girls aged 15–19 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a global figure for 2021. Not clinically reviewed. Single source (Adolescents: health risks and solutions (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ay-c5-sub-saharan",
+      "text": "WHO says in 2021 the average probability of a 10-year-old dying before age 24 was about 6 times higher in sub-Saharan Africa than in North America and Europe.",
+      "source_ids": [
+        "src-who-adolescent-young-adult-health-who-w"
+      ],
+      "population": "Children and young people",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2021 estimate. Not clinically reviewed. Single source (Adolescents: health risks and solutions (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adolescent-young-adult-health-who-coverage",
+      "text": "Not written as claims in this record: alcohol, drug and tobacco use; road traffic, drowning and violence in detail; HIV and tuberculosis; research gaps. Overlaps the adolescent pregnancy record (reproductive-maternal-neonatal/med-adolescent-pregnancy) and the adolescent mental health record (mental-health/med-adolescent-mental-health-who) on topic; both are kept. The WHO health-topic page was not listed for this item and is not used.",
+      "source_ids": [
+        "src-who-adolescent-young-adult-health-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-adolescent-young-adult-health-who-w",
+      "title": "Adolescents: health risks and solutions (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1054).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Adolescents: health risks and solutions (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

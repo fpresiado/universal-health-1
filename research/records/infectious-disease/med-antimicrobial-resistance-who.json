@@ -1,0 +1,84 @@
+{
+  "id": "med:antimicrobial-resistance-who",
+  "title": "[AI-assisted draft] Antimicrobial resistance (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "amr-c1-def",
+      "text": "WHO says antimicrobial resistance (AMR) occurs when bacteria, viruses, fungi and parasites do not respond to antimicrobial medicines.",
+      "source_ids": [
+        "src-who-antimicrobial-resistance-who-w"
+      ],
+      "population": "People with infections",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Antimicrobial resistance (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "amr-c2-misuse",
+      "text": "WHO says the misuse and overuse of antimicrobials are driving the development and spread of drug-resistant pathogens.",
+      "source_ids": [
+        "src-who-antimicrobial-resistance-who-w"
+      ],
+      "population": "People worldwide",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Antimicrobial resistance (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "amr-c3-deaths",
+      "text": "WHO says bacterial AMR was estimated to be associated with more than 4.7 million deaths globally in 2021.",
+      "source_ids": [
+        "src-who-antimicrobial-resistance-who-w"
+      ],
+      "population": "People worldwide",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate for 2021. Not clinically reviewed. Single source (Antimicrobial resistance (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "amr-c4-1in6",
+      "text": "WHO says approximately 1 in 6 laboratory-confirmed bacterial infections worldwide were resistant to antibiotics in 2023.",
+      "source_ids": [
+        "src-who-antimicrobial-resistance-who-w"
+      ],
+      "population": "People with bacterial infections",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a figure for 2023. Not clinically reviewed. Single source (Antimicrobial resistance (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "amr-c5-cost",
+      "text": "WHO says with the current level of action, total cost to treat resistant bacterial infections alone is predicted to reach US$ 412 billion annually up to 2035.",
+      "source_ids": [
+        "src-who-antimicrobial-resistance-who-w"
+      ],
+      "population": "Health systems",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a prediction, not an observed figure. Not clinically reviewed. Single source (Antimicrobial resistance (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "antimicrobial-resistance-who-coverage",
+      "text": "Not written as claims in this record: the One Health approach in detail; the GLASS surveillance report; access and watch antibiotic targets; research gaps. The WHO health-topic page for this item is not used.",
+      "source_ids": [
+        "src-who-antimicrobial-resistance-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-antimicrobial-resistance-who-w",
+      "title": "Antimicrobial resistance (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 274).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Antimicrobial resistance (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -467,3 +467,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B33: B_GAP_B33: 7 records (246, 247, 249 to 253), 248 not written (listed NHS index unusable)
 - B_GAP_B34: B_GAP_B34: 8 records (254 to 261), MedlinePlus index used for each
 - B_GAP_B35: B_GAP_B35: 8 records (262 to 269)
+- B_GAP_B36: batch 36, items 270 to 277 except 272 (open); 7 records, validator exit 0, claim hits 0, URLs in cache

@@ -1,0 +1,105 @@
+{
+  "id": "med:arsenic-medlineplus-who",
+  "title": "[AI-assisted draft] Arsenic (MedlinePlus, WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ars-c1-def",
+      "text": "MedlinePlus says arsenic is a natural element found in soil and minerals.",
+      "source_ids": [
+        "src-mp-arsenic-medlineplus-who-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arsenic (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/arsenic.html (HTTP 200, cache 1056); https://www.nhs.uk/conditions/arsenic/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/arsenic (HTTP 200, cache 1057); https://www.who.int/health-topics/arsenic (HTTP 200, cache 1058); https://cks.nice.org.uk/topics/arsenic/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ars-c2-high",
+      "text": "MedlinePlus says exposure to high levels of arsenic can cause death.",
+      "source_ids": [
+        "src-mp-arsenic-medlineplus-who-m"
+      ],
+      "population": "People exposed to high levels of arsenic",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arsenic (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/arsenic.html (HTTP 200, cache 1056); https://www.nhs.uk/conditions/arsenic/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/arsenic (HTTP 200, cache 1057); https://www.who.int/health-topics/arsenic (HTTP 200, cache 1058); https://cks.nice.org.uk/topics/arsenic/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ars-c3-skin",
+      "text": "MedlinePlus says being exposed to low levels for a long time can change the color of your skin.",
+      "source_ids": [
+        "src-mp-arsenic-medlineplus-who-m"
+      ],
+      "population": "People with long-term low-level exposure",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arsenic (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/arsenic.html (HTTP 200, cache 1056); https://www.nhs.uk/conditions/arsenic/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/arsenic (HTTP 200, cache 1057); https://www.who.int/health-topics/arsenic (HTTP 200, cache 1058); https://cks.nice.org.uk/topics/arsenic/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ars-c4-carcinogen",
+      "text": "WHO says inorganic arsenic is a confirmed carcinogen and is the most significant chemical contaminant in drinking-water globally.",
+      "source_ids": [
+        "src-who-arsenic-medlineplus-who-w"
+      ],
+      "population": "People drinking contaminated water",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Arsenic (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/arsenic.html (HTTP 200, cache 1056); https://www.nhs.uk/conditions/arsenic/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/arsenic (HTTP 200, cache 1057); https://www.who.int/health-topics/arsenic (HTTP 200, cache 1058); https://cks.nice.org.uk/topics/arsenic/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ars-c5-people",
+      "text": "WHO says an estimated 140 million people in at least 70 countries have been drinking water containing arsenic at levels above the WHO provisional guideline value of 10 μg/L.",
+      "source_ids": [
+        "src-who-arsenic-medlineplus-who-w"
+      ],
+      "population": "People drinking contaminated water",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Arsenic (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/arsenic.html (HTTP 200, cache 1056); https://www.nhs.uk/conditions/arsenic/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/arsenic (HTTP 200, cache 1057); https://www.who.int/health-topics/arsenic (HTTP 200, cache 1058); https://cks.nice.org.uk/topics/arsenic/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ars-c6-prevention",
+      "text": "WHO says the most important action in affected communities is the prevention of further exposure to arsenic by provision of a safe water supply.",
+      "source_ids": [
+        "src-who-arsenic-medlineplus-who-w"
+      ],
+      "population": "Affected communities",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Arsenic (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/arsenic.html (HTTP 200, cache 1056); https://www.nhs.uk/conditions/arsenic/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/arsenic (HTTP 200, cache 1057); https://www.who.int/health-topics/arsenic (HTTP 200, cache 1058); https://cks.nice.org.uk/topics/arsenic/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arsenic-medlineplus-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page for arsenic has no readable text in the cache and is not used; cancer types in detail; JECFA re-evaluation; research gaps.",
+      "source_ids": [
+        "src-mp-arsenic-medlineplus-who-m",
+        "src-who-arsenic-medlineplus-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, WHO): https://medlineplus.gov/arsenic.html (HTTP 200, cache 1056); https://www.nhs.uk/conditions/arsenic/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/arsenic (HTTP 200, cache 1057); https://www.who.int/health-topics/arsenic (HTTP 200, cache 1058); https://cks.nice.org.uk/topics/arsenic/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-arsenic-medlineplus-who-m",
+      "title": "Arsenic (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/arsenic.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1056).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-arsenic-medlineplus-who-w",
+      "title": "Arsenic (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/arsenic",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1057).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Arsenic (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
