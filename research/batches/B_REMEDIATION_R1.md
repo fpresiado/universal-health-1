@@ -39,3 +39,10 @@ Source of items: .futureai/work_queue.md (B-NG126, B-UNV, B-LIC, B-ST, B-X01, B-
 
 ## Not yet done in R1
 - A-B.5 (guideline or systematic-review source per record), A-B.6 (Phase 3 fields), A-B.7 (single-source claims: 839 at e01d7c4). Those are the next items.
+
+## Progress after R1 (same session)
+- Second authority added: med-cervical-cancer claim cc-c3-hpv now cites MedlinePlus cervical cancer page (https://medlineplus.gov/cervicalcancer.html, cache 631), which states the HPV cause; the WHO source stays.
+- A-B.5 (records lacking a guideline or systematic-review source, broad test: NICE, PubMed, Cochrane or guideline URL): 86 of 201 records lack one (list in the work queue reply). Not done: each needs a NICE or SR source with a claim the page supports.
+- A-B.6 (Phase 3 coverage claims): a keyword check of the cited cached pages flags 48 records where a listed "not covered" field (pregnancy, breastfeeding, paediatric, geriatric, contraindications, interactions, prognosis, global) appears in cited text. Each needs a manual check: either a claim that the page states, or the field stays listed as not covered. Not done.
+- A-B.7 (single-source claims): 866 of 1,103 claims still have one source. Cross-check against sources already cited in the same record found no new match at a strict threshold; a few candidates were rejected because the second page states only part of the claim (for example emergency-poisoning CO, medication-safety, head-injury, suspected-sepsis, lung-cancer, bipolar records). Priority folders not yet done: adolescent-paediatric, reproductive-maternal-neonatal, emergency-poisoning, emergency-injury, oncology, mental-health.
+- Q19 records (child abuse, intimate partner violence, AAA, spinal cord injury, broken hip, dementia subtype, dehydration) were planned but NOT written: the work queue came first.
