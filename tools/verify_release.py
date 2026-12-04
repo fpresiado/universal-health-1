@@ -5,9 +5,11 @@ import re
 import sys
 from datetime import date
 from pathlib import Path
-from validate_records import validate
+from tools.validate_records import validate
 
 def verify(root, manifest, today):
+    if not isinstance(manifest, dict):
+        raise ValueError("Invalid manifest")
     if validate(root):
         raise ValueError("Structural validation failed")
     if manifest.get("scope") != "educational" or not manifest.get("owner_approval_reference"):
@@ -19,7 +21,12 @@ def verify(root, manifest, today):
         raise ValueError("Empty release")
     seen = set()
     for entry in entries:
-        path = root / entry["path"]
+        if not isinstance(entry, dict):
+            raise ValueError("Invalid entry")
+        rel = Path(entry["path"])
+        if rel.is_absolute() or ".." in rel.parts or not rel.parts or rel.parts[0] != "records":
+            raise ValueError("Invalid record path")
+        path = root / rel
         if not path.resolve().is_relative_to((root/"records").resolve()) or path.suffix != ".json":
             raise ValueError("Invalid record path")
         if path.resolve() in seen:
