@@ -20,7 +20,17 @@ Two records are listed as related when they cite at least one source in common.
 - `med:ambient-air-pollution-who` ↔ `med:household-air-pollution` — related topic; cross-reference only (X-33)
 - `med:anaphylaxis` ↔ `med:anaphylaxis-medlineplus-nhs` — duplicate topic; both kept (X-31)
 - `med:animal-diseases-medlineplus` ↔ `med:zoonoses-who` — related topic; cross-reference only (X-75)
+- `med:arrhythmia-medlineplus` ↔ `med:heart-rhythm-problems-nhs` — duplicate topic; both kept (X-78)
+- `med:arthritis-medlineplus-nhs` ↔ `med:rheumatoid-arthritis` — related topic; cross-reference only (X-85)
+- `med:asbestos-medlineplus` ↔ `med:asbestosis-nhs` — related topic; cross-reference only (X-80)
+- `med:assistive-devices-medlineplus` ↔ `med:assistive-technology-who` — related topic; cross-reference only (X-86)
+- `med:ataxia-nhs` ↔ `med:ataxia-telangiectasia-medlineplus` — related topic; cross-reference only (X-81)
 - `med:autism-spectrum-disorders-who` ↔ `med:autism-spectrum-disorder-medlineplus` — duplicate topic; both kept (X-37)
+- `med:autosomal-dominant-polycystic-kidney-disease-nhs` ↔ `med:autosomal-recessive-polycystic-kidney-disease-nhs` — related topic; cross-reference only (X-82)
+- `med:behcets-disease-nhs` ↔ `med:behcets-syndrome-medlineplus` — duplicate topic; both kept (X-79)
+- `med:benefits-of-exercise-medlineplus` ↔ `med:exercise-for-children` — related topic; cross-reference only (X-84)
+- `med:bird-flu-medlineplus` ↔ `med:bird-flu-nhs` — duplicate topic; both kept (X-76)
+- `med:bladder-stones-nhs` ↔ `med:kidney-stones` — related topic; cross-reference only (X-83)
 - `med:bowel-cancer` ↔ `med:bowel-cancer-screening` — shared source ids: src-medlineplus-colorectal-cancer, src-nhs-bowel-cancer-screening
 - `med:bowel-cancer` ↔ `med:cancer-overview` — shared source ids: src-nice-ng12
 - `med:bowel-cancer` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
@@ -106,6 +116,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:refugee-migrant-health-who` ↔ `med:refugee-migrant-mental-health-who` — related topic; cross-reference only (X-36)
 - `med:rehabilitation-who` ↔ `med:rehabilitation-medlineplus` — duplicate topic; both kept (X-57)
 - `med:rsv-who` ↔ `med:rsv-nhs` — duplicate topic; both kept (X-58)
+- `med:schistosomiasis-nhs` ↔ `med:schistosomiasis-who` — duplicate topic; both kept (X-77)
 - `med:sickle-cell-disease-medlineplus-nhs-who` ↔ `med:sickle-cell-disease` — duplicate topic; both kept (X-59)
 - `med:spinal-cord-injury-who` ↔ `med:spinal-cord-injury` — duplicate topic; both kept (X-61)
 - `med:statins` ↔ `med:cholesterol-medicines` — duplicate topic; both kept (X-14)

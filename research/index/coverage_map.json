@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "e26e5a3",
+ "generated_from_commit": "d8c0d0d",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -825,8 +825,10 @@
    "slug": "arrhythmia",
    "name": "Arrhythmia, see Heart rhythm problems (arrhythmia)",
    "url": "https://www.nhs.uk/conditions/arrhythmia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heart-rhythm-problems-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -837,8 +839,10 @@
    "slug": "arthritis",
    "name": "Arthritis",
    "url": "https://www.nhs.uk/conditions/arthritis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:arthritis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -849,8 +853,10 @@
    "slug": "asbestosis",
    "name": "Asbestosis",
    "url": "https://www.nhs.uk/conditions/asbestosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:asbestosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -861,8 +867,10 @@
    "slug": "aspergillosis",
    "name": "Aspergillosis",
    "url": "https://www.nhs.uk/conditions/aspergillosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:aspergillosis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -887,8 +895,10 @@
    "slug": "astigmatism",
    "name": "Astigmatism",
    "url": "https://www.nhs.uk/conditions/astigmatism/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:astigmatism-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -899,8 +909,10 @@
    "slug": "ataxia",
    "name": "Ataxia",
    "url": "https://www.nhs.uk/conditions/ataxia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ataxia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -911,8 +923,10 @@
    "slug": "atherosclerosis",
    "name": "Atherosclerosis",
    "url": "https://www.nhs.uk/conditions/atherosclerosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:atherosclerosis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -923,8 +937,10 @@
    "slug": "athletes-foot",
    "name": "Athlete's foot",
    "url": "https://www.nhs.uk/conditions/athletes-foot/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:athletes-foot-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -963,8 +979,10 @@
    "slug": "auditory-processing-disorder",
    "name": "Auditory processing disorder (APD)",
    "url": "https://www.nhs.uk/conditions/auditory-processing-disorder/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:auditory-processing-disorder-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -989,8 +1007,10 @@
    "slug": "autosomal-dominant-polycystic-kidney-disease-adpkd",
    "name": "Autosomal dominant polycystic kidney disease",
    "url": "https://www.nhs.uk/conditions/autosomal-dominant-polycystic-kidney-disease-adpkd/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:autosomal-dominant-polycystic-kidney-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1001,8 +1021,10 @@
    "slug": "autosomal-recessive-polycystic-kidney-disease-arpkd",
    "name": "Autosomal recessive polycystic kidney disease",
    "url": "https://www.nhs.uk/conditions/autosomal-recessive-polycystic-kidney-disease-arpkd/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:autosomal-recessive-polycystic-kidney-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1041,8 +1063,10 @@
    "slug": "bakers-cyst",
    "name": "Baker's cyst",
    "url": "https://www.nhs.uk/conditions/bakers-cyst/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bakers-cyst-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1053,8 +1077,10 @@
    "slug": "balanitis",
    "name": "Balanitis",
    "url": "https://www.nhs.uk/conditions/balanitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:balanitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1065,8 +1091,10 @@
    "slug": "bartholins-cyst",
    "name": "Bartholin's cyst",
    "url": "https://www.nhs.uk/conditions/bartholins-cyst/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bartholins-cyst-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1077,8 +1105,10 @@
    "slug": "bedbugs",
    "name": "Bedbugs",
    "url": "https://www.nhs.uk/conditions/bedbugs/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bedbugs-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1089,8 +1119,10 @@
    "slug": "behcets-disease",
    "name": "Behçet's disease",
    "url": "https://www.nhs.uk/conditions/behcets-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:behcets-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1101,8 +1133,10 @@
    "slug": "bells-palsy",
    "name": "Bell's palsy",
    "url": "https://www.nhs.uk/conditions/bells-palsy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bells-palsy-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1129,8 +1163,10 @@
    "slug": "bird-flu",
    "name": "Avian flu, see Bird flu",
    "url": "https://www.nhs.uk/conditions/bird-flu/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bird-flu-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1141,8 +1177,10 @@
    "slug": "birthmarks",
    "name": "Birthmarks",
    "url": "https://www.nhs.uk/conditions/birthmarks/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:birthmarks-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1181,8 +1219,10 @@
    "slug": "bladder-pain-syndrome",
    "name": "Bladder pain syndrome (BPS)",
    "url": "https://www.nhs.uk/conditions/bladder-pain-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bladder-pain-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1193,8 +1233,10 @@
    "slug": "bladder-stones",
    "name": "Bladder stones",
    "url": "https://www.nhs.uk/conditions/bladder-stones/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bladder-stones-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1205,8 +1247,10 @@
    "slug": "blepharitis",
    "name": "Blepharitis",
    "url": "https://www.nhs.uk/conditions/blepharitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:blepharitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1217,8 +1261,10 @@
    "slug": "blisters",
    "name": "Blisters",
    "url": "https://www.nhs.uk/conditions/blisters/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:blisters-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4961,15 +5007,12 @@
    "slug": "low-blood-pressure-hypotension",
    "name": "Blood pressure (low), see Low blood pressure (hypotension)",
    "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:blood-pressure-medicines",
-    "med:high-blood-pressure-in-pregnancy",
-    "med:hypertension-adult",
-    "med:pre-eclampsia"
+   "covered": true,
+   "cited_by": [
+    "med:low-blood-pressure-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -7025,8 +7068,10 @@
    "slug": "schistosomiasis",
    "name": "Bilharzia, see Schistosomiasis (bilharzia)",
    "url": "https://www.nhs.uk/conditions/schistosomiasis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:schistosomiasis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12633,8 +12678,10 @@
    "slug": "arrhythmia",
    "name": "Arrhythmia",
    "url": "https://medlineplus.gov/arrhythmia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:arrhythmia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12659,8 +12706,10 @@
    "slug": "arteriovenousmalformations",
    "name": "Arteriovenous Malformations",
    "url": "https://medlineplus.gov/arteriovenousmalformations.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:arteriovenous-malformations-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12671,8 +12720,10 @@
    "slug": "arthritis",
    "name": "Arthritis",
    "url": "https://medlineplus.gov/arthritis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:arthritis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12683,8 +12734,10 @@
    "slug": "artificiallimbs",
    "name": "Artificial Limbs",
    "url": "https://medlineplus.gov/artificiallimbs.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:artificial-limbs-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12695,8 +12748,10 @@
    "slug": "asbestos",
    "name": "Asbestos",
    "url": "https://medlineplus.gov/asbestos.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:asbestos-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12707,8 +12762,10 @@
    "slug": "aspergillosis",
    "name": "Aspergillosis",
    "url": "https://medlineplus.gov/aspergillosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:aspergillosis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12719,13 +12776,12 @@
    "slug": "assistedliving",
    "name": "Assisted Living",
    "url": "https://medlineplus.gov/assistedliving.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:advance-directives",
-    "med:living-with-cancer-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:assisted-living-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -12734,12 +12790,12 @@
    "slug": "assistedreproductivetechnology",
    "name": "Assisted Reproductive Technology",
    "url": "https://medlineplus.gov/assistedreproductivetechnology.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:assistive-technology-who"
+   "covered": true,
+   "cited_by": [
+    "med:assisted-reproductive-technology-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -12748,8 +12804,10 @@
    "slug": "assistivedevices",
    "name": "Assistive Devices",
    "url": "https://medlineplus.gov/assistivedevices.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:assistive-devices-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12788,8 +12846,10 @@
    "slug": "ataxiatelangiectasia",
    "name": "Ataxia Telangiectasia",
    "url": "https://medlineplus.gov/ataxiatelangiectasia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ataxia-telangiectasia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12800,8 +12860,10 @@
    "slug": "atherosclerosis",
    "name": "Atherosclerosis",
    "url": "https://medlineplus.gov/atherosclerosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:atherosclerosis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12812,8 +12874,10 @@
    "slug": "athletesfoot",
    "name": "Athlete's Foot",
    "url": "https://medlineplus.gov/athletesfoot.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:athletes-foot-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12838,14 +12902,14 @@
    "slug": "attentiondeficithyperactivitydisorder",
    "name": "Attention Deficit Hyperactivity Disorder",
    "url": "https://medlineplus.gov/attentiondeficithyperactivitydisorder.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:attention-deficit-hyperactivity-disorder-medlineplus"
+   ],
    "manual_alias_records": [
     "med:adhd-diagnosis-management"
    ],
-   "title_candidates": [
-    "med:adhd-diagnosis-management"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -12868,8 +12932,10 @@
    "slug": "autoimmunediseases",
    "name": "Autoimmune Diseases",
    "url": "https://medlineplus.gov/autoimmunediseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:autoimmune-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12880,8 +12946,10 @@
    "slug": "autonomicnervoussystemdisorders",
    "name": "Autonomic Nervous System Disorders",
    "url": "https://medlineplus.gov/autonomicnervoussystemdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:autonomic-nervous-system-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12906,8 +12974,10 @@
    "slug": "backinjuries",
    "name": "Back Injuries",
    "url": "https://medlineplus.gov/backinjuries.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:back-injuries-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12932,8 +13002,10 @@
    "slug": "bacterialinfections",
    "name": "Bacterial Infections",
    "url": "https://medlineplus.gov/bacterialinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bacterial-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12944,8 +13016,10 @@
    "slug": "badbreath",
    "name": "Bad Breath",
    "url": "https://medlineplus.gov/badbreath.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bad-breath-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12956,8 +13030,10 @@
    "slug": "balanceproblems",
    "name": "Balance Problems",
    "url": "https://medlineplus.gov/balanceproblems.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:balance-problems-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12968,8 +13044,10 @@
    "slug": "barotrauma",
    "name": "Barotrauma",
    "url": "https://medlineplus.gov/barotrauma.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:barotrauma-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12980,8 +13058,10 @@
    "slug": "bedbugs",
    "name": "Bed Bugs",
    "url": "https://medlineplus.gov/bedbugs.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bedbugs-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12992,8 +13072,10 @@
    "slug": "behcetssyndrome",
    "name": "Behcet's Syndrome",
    "url": "https://medlineplus.gov/behcetssyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:behcets-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13004,8 +13086,10 @@
    "slug": "bellspalsy",
    "name": "Bell's Palsy",
    "url": "https://medlineplus.gov/bellspalsy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bells-palsy-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13016,8 +13100,10 @@
    "slug": "benefitsofexercise",
    "name": "Benefits of Exercise",
    "url": "https://medlineplus.gov/benefitsofexercise.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:benefits-of-exercise-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13042,8 +13128,10 @@
    "slug": "bereavement",
    "name": "Bereavement",
    "url": "https://medlineplus.gov/bereavement.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bereavement-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13068,13 +13156,12 @@
    "slug": "bileductdiseases",
    "name": "Bile Duct Diseases",
    "url": "https://medlineplus.gov/bileductdiseases.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:bile-duct-cancer-medlineplus",
-    "med:gallstones"
+   "covered": true,
+   "cited_by": [
+    "med:bile-duct-diseases-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -13083,8 +13170,10 @@
    "slug": "biodefenseandbioterrorism",
    "name": "Biodefense and Bioterrorism",
    "url": "https://medlineplus.gov/biodefenseandbioterrorism.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:biodefense-and-bioterrorism-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13095,8 +13184,10 @@
    "slug": "biopsy",
    "name": "Biopsy",
    "url": "https://medlineplus.gov/biopsy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:biopsy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13123,8 +13214,10 @@
    "slug": "birdflu",
    "name": "Bird Flu",
    "url": "https://medlineplus.gov/birdflu.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bird-flu-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13165,8 +13258,10 @@
    "slug": "birthmarks",
    "name": "Birthmarks",
    "url": "https://medlineplus.gov/birthmarks.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:birthmarks-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13245,8 +13340,10 @@
    "slug": "blisters",
    "name": "Blisters",
    "url": "https://medlineplus.gov/blisters.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:blisters-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13257,8 +13354,10 @@
    "slug": "blood",
    "name": "Blood",
    "url": "https://medlineplus.gov/blood.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:blood-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13269,8 +13368,10 @@
    "slug": "bloodclots",
    "name": "Blood Clots",
    "url": "https://medlineplus.gov/bloodclots.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:blood-clots-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13307,8 +13408,10 @@
    "slug": "bloodglucose",
    "name": "Blood Glucose",
    "url": "https://medlineplus.gov/bloodglucose.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:blood-glucose-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13707,8 +13810,10 @@
    "slug": "bvitamins",
    "name": "B Vitamins",
    "url": "https://medlineplus.gov/bvitamins.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:b-vitamins-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15445,6 +15550,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:autosomal-dominant-polycystic-kidney-disease-nhs",
+    "med:autosomal-recessive-polycystic-kidney-disease-nhs",
     "med:chronic-kidney-disease",
     "med:kidney-disease-who"
    ],
@@ -18371,7 +18478,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:autonomic-nervous-system-disorders-medlineplus"
+   ],
    "safety": "other",
    "body_system": "blood and immune system"
   },
@@ -19207,6 +19316,7 @@
     "med:blood-pressure-medicines",
     "med:high-blood-pressure-in-pregnancy",
     "med:hypertension-adult",
+    "med:low-blood-pressure-nhs",
     "med:pre-eclampsia"
    ],
    "safety": "other",

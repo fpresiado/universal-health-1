@@ -491,14 +491,64 @@
    "title": "Appendicitis"
   },
   {
+   "file": "research/records/heart-and-circulation/med-arrhythmia-medlineplus.json",
+   "record": "med:arrhythmia-medlineplus",
+   "title": "Arrhythmia (MedlinePlus)"
+  },
+  {
    "file": "research/records/environmental-occupational/med-arsenic-medlineplus-who.json",
    "record": "med:arsenic-medlineplus-who",
    "title": "Arsenic (MedlinePlus, WHO)"
   },
   {
+   "file": "research/records/heart-and-circulation/med-arteriovenous-malformations-medlineplus.json",
+   "record": "med:arteriovenous-malformations-medlineplus",
+   "title": "Arteriovenous malformations (MedlinePlus)"
+  },
+  {
+   "file": "research/records/rheumatology/med-arthritis-medlineplus-nhs.json",
+   "record": "med:arthritis-medlineplus-nhs",
+   "title": "Arthritis (MedlinePlus, NHS)"
+  },
+  {
+   "file": "research/records/rehabilitation/med-artificial-limbs-medlineplus.json",
+   "record": "med:artificial-limbs-medlineplus",
+   "title": "Artificial limbs (MedlinePlus)"
+  },
+  {
+   "file": "research/records/environmental-occupational/med-asbestos-medlineplus.json",
+   "record": "med:asbestos-medlineplus",
+   "title": "Asbestos (MedlinePlus)"
+  },
+  {
    "file": "research/records/environmental-occupational/med-asbestos-related-disease.json",
    "record": "med:asbestos-related-disease",
    "title": "Asbestos-related disease: occupational deaths and share of work-related cancer deaths (WHO)"
+  },
+  {
+   "file": "research/records/lungs-and-breathing/med-asbestosis-nhs.json",
+   "record": "med:asbestosis-nhs",
+   "title": "Asbestosis (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-aspergillosis-medlineplus-nhs.json",
+   "record": "med:aspergillosis-medlineplus-nhs",
+   "title": "Aspergillosis (MedlinePlus, NHS)"
+  },
+  {
+   "file": "research/records/social-care/med-assisted-living-medlineplus.json",
+   "record": "med:assisted-living-medlineplus",
+   "title": "Assisted living (MedlinePlus)"
+  },
+  {
+   "file": "research/records/womens-health/med-assisted-reproductive-technology-medlineplus.json",
+   "record": "med:assisted-reproductive-technology-medlineplus",
+   "title": "Assisted reproductive technology (MedlinePlus)"
+  },
+  {
+   "file": "research/records/rehabilitation/med-assistive-devices-medlineplus.json",
+   "record": "med:assistive-devices-medlineplus",
+   "title": "Assistive devices (MedlinePlus)"
   },
   {
    "file": "research/records/rehabilitation/med-assistive-technology-who.json",
@@ -516,6 +566,31 @@
    "title": "Asthma: definition, burden, causes and triggers, symptoms, diagnosis, treatment overview, emergency signs"
   },
   {
+   "file": "research/records/ophthalmology/med-astigmatism-nhs.json",
+   "record": "med:astigmatism-nhs",
+   "title": "Astigmatism (NHS)"
+  },
+  {
+   "file": "research/records/neurology/med-ataxia-nhs.json",
+   "record": "med:ataxia-nhs",
+   "title": "Ataxia (NHS)"
+  },
+  {
+   "file": "research/records/genetics/med-ataxia-telangiectasia-medlineplus.json",
+   "record": "med:ataxia-telangiectasia-medlineplus",
+   "title": "Ataxia telangiectasia (MedlinePlus)"
+  },
+  {
+   "file": "research/records/heart-and-circulation/med-atherosclerosis-medlineplus-nhs.json",
+   "record": "med:atherosclerosis-medlineplus-nhs",
+   "title": "Atherosclerosis (MedlinePlus, NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-athletes-foot-medlineplus-nhs.json",
+   "record": "med:athletes-foot-medlineplus-nhs",
+   "title": "Athlete's foot (MedlinePlus, NHS)"
+  },
+  {
    "file": "research/records/dermatology/med-atopic-eczema.json",
    "record": "med:atopic-eczema",
    "title": "Atopic eczema (atopic dermatitis): definition, symptoms, causes and triggers, self-care, treatment overview, when to seek help"
@@ -526,9 +601,19 @@
    "title": "Atrial fibrillation (AFib): definition, causes, risk factors, symptoms, tests, treatment overview, emergency signs"
   },
   {
+   "file": "research/records/mental-health/med-attention-deficit-hyperactivity-disorder-medlineplus.json",
+   "record": "med:attention-deficit-hyperactivity-disorder-medlineplus",
+   "title": "Attention deficit hyperactivity disorder (MedlinePlus)"
+  },
+  {
    "file": "research/records/adolescent-paediatric/med-adhd-diagnosis-management.json",
    "record": "med:adhd-diagnosis-management",
    "title": "Attention deficit hyperactivity disorder: diagnosis and management (NICE NG87)"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-auditory-processing-disorder-nhs.json",
+   "record": "med:auditory-processing-disorder-nhs",
+   "title": "Auditory processing disorder (NHS)"
   },
   {
    "file": "research/records/adolescent-paediatric/med-autism-children.json",
@@ -546,14 +631,104 @@
    "title": "Autism spectrum disorders (WHO fact sheet)"
   },
   {
+   "file": "research/records/immunology/med-autoimmune-diseases-medlineplus.json",
+   "record": "med:autoimmune-diseases-medlineplus",
+   "title": "Autoimmune diseases (MedlinePlus)"
+  },
+  {
+   "file": "research/records/neurology/med-autonomic-nervous-system-disorders-medlineplus.json",
+   "record": "med:autonomic-nervous-system-disorders-medlineplus",
+   "title": "Autonomic nervous system disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-autosomal-dominant-polycystic-kidney-disease-nhs.json",
+   "record": "med:autosomal-dominant-polycystic-kidney-disease-nhs",
+   "title": "Autosomal dominant polycystic kidney disease (NHS)"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-autosomal-recessive-polycystic-kidney-disease-nhs.json",
+   "record": "med:autosomal-recessive-polycystic-kidney-disease-nhs",
+   "title": "Autosomal recessive polycystic kidney disease (NHS)"
+  },
+  {
+   "file": "research/records/nutrition/med-b-vitamins-medlineplus.json",
+   "record": "med:b-vitamins-medlineplus",
+   "title": "B vitamins (MedlinePlus)"
+  },
+  {
    "file": "research/records/adolescent-paediatric/med-baby-health-checkup.json",
    "record": "med:baby-health-checkup",
    "title": "Baby health checkup"
   },
   {
+   "file": "research/records/injury-and-poisoning/med-back-injuries-medlineplus.json",
+   "record": "med:back-injuries-medlineplus",
+   "title": "Back injuries (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-bacterial-infections-medlineplus.json",
+   "record": "med:bacterial-infections-medlineplus",
+   "title": "Bacterial infections (MedlinePlus)"
+  },
+  {
    "file": "research/records/womens-health/med-bacterial-vaginosis-nhs-who.json",
    "record": "med:bacterial-vaginosis-nhs-who",
    "title": "Bacterial vaginosis (NHS, WHO)"
+  },
+  {
+   "file": "research/records/dental-oral-health/med-bad-breath-medlineplus.json",
+   "record": "med:bad-breath-medlineplus",
+   "title": "Bad breath (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-bakers-cyst-nhs.json",
+   "record": "med:bakers-cyst-nhs",
+   "title": "Baker's cyst (NHS)"
+  },
+  {
+   "file": "research/records/neurology/med-balance-problems-medlineplus.json",
+   "record": "med:balance-problems-medlineplus",
+   "title": "Balance problems (MedlinePlus)"
+  },
+  {
+   "file": "research/records/sexual-health/med-balanitis-nhs.json",
+   "record": "med:balanitis-nhs",
+   "title": "Balanitis (NHS)"
+  },
+  {
+   "file": "research/records/injury-and-poisoning/med-barotrauma-medlineplus.json",
+   "record": "med:barotrauma-medlineplus",
+   "title": "Barotrauma (MedlinePlus)"
+  },
+  {
+   "file": "research/records/womens-health/med-bartholins-cyst-nhs.json",
+   "record": "med:bartholins-cyst-nhs",
+   "title": "Bartholin's cyst (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-bedbugs-medlineplus-nhs.json",
+   "record": "med:bedbugs-medlineplus-nhs",
+   "title": "Bedbugs (MedlinePlus, NHS)"
+  },
+  {
+   "file": "research/records/immunology/med-behcets-disease-nhs.json",
+   "record": "med:behcets-disease-nhs",
+   "title": "Behcet's disease (NHS)"
+  },
+  {
+   "file": "research/records/immunology/med-behcets-syndrome-medlineplus.json",
+   "record": "med:behcets-syndrome-medlineplus",
+   "title": "Behcet's syndrome (MedlinePlus)"
+  },
+  {
+   "file": "research/records/neurology/med-bells-palsy-medlineplus-nhs.json",
+   "record": "med:bells-palsy-medlineplus-nhs",
+   "title": "Bell's palsy (MedlinePlus, NHS)"
+  },
+  {
+   "file": "research/records/lifestyle/med-benefits-of-exercise-medlineplus.json",
+   "record": "med:benefits-of-exercise-medlineplus",
+   "title": "Benefits of exercise (MedlinePlus)"
   },
   {
    "file": "research/records/mens-health/med-benign-prostatic-hyperplasia-alpha-blockers.json",
@@ -566,14 +741,34 @@
    "title": "Benign tumours (MedlinePlus)"
   },
   {
+   "file": "research/records/mental-health/med-bereavement-medlineplus.json",
+   "record": "med:bereavement-medlineplus",
+   "title": "Bereavement (MedlinePlus)"
+  },
+  {
    "file": "research/records/oncology/med-bile-duct-cancer-medlineplus.json",
    "record": "med:bile-duct-cancer-medlineplus",
    "title": "Bile duct cancer (MedlinePlus)"
   },
   {
+   "file": "research/records/gastroenterology/med-bile-duct-diseases-medlineplus.json",
+   "record": "med:bile-duct-diseases-medlineplus",
+   "title": "Bile duct diseases (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-biodefense-and-bioterrorism-medlineplus.json",
+   "record": "med:biodefense-and-bioterrorism-medlineplus",
+   "title": "Biodefense and bioterrorism (MedlinePlus)"
+  },
+  {
    "file": "research/records/environmental-occupational/med-biodiversity-who.json",
    "record": "med:biodiversity-who",
    "title": "Biodiversity (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/pathology/med-biopsy-medlineplus.json",
+   "record": "med:biopsy-medlineplus",
+   "title": "Biopsy (MedlinePlus)"
   },
   {
    "file": "research/records/mental-health/med-bipolar-disorder-medlineplus.json",
@@ -586,6 +781,16 @@
    "title": "Bipolar disorder: definition, mood symptoms, coexisting conditions and practical support (WHO, NHS, NICE CG185)"
   },
   {
+   "file": "research/records/infectious-disease/med-bird-flu-medlineplus.json",
+   "record": "med:bird-flu-medlineplus",
+   "title": "Bird flu (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-bird-flu-nhs.json",
+   "record": "med:bird-flu-nhs",
+   "title": "Bird flu (NHS)"
+  },
+  {
    "file": "research/records/congenital-genetic/med-birth-defects.json",
    "record": "med:birth-defects",
    "title": "Birth defects"
@@ -596,9 +801,24 @@
    "title": "Birth weight"
   },
   {
+   "file": "research/records/dermatology/med-birthmarks-medlineplus-nhs.json",
+   "record": "med:birthmarks-medlineplus-nhs",
+   "title": "Birthmarks (MedlinePlus, NHS)"
+  },
+  {
    "file": "research/records/oncology/med-bladder-cancer-medlineplus.json",
    "record": "med:bladder-cancer-medlineplus",
    "title": "Bladder cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-bladder-pain-syndrome-nhs.json",
+   "record": "med:bladder-pain-syndrome-nhs",
+   "title": "Bladder pain syndrome (NHS)"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-bladder-stones-nhs.json",
+   "record": "med:bladder-stones-nhs",
+   "title": "Bladder stones (NHS)"
   },
   {
    "file": "research/records/symptoms/med-bleeding.json",
@@ -611,9 +831,34 @@
    "title": "Bleeding disorders"
   },
   {
+   "file": "research/records/ophthalmology/med-blepharitis-nhs.json",
+   "record": "med:blepharitis-nhs",
+   "title": "Blepharitis (NHS)"
+  },
+  {
    "file": "research/records/vision/med-blindness-and-vision-impairment-who.json",
    "record": "med:blindness-and-vision-impairment-who",
    "title": "Blindness and vision impairment (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/dermatology/med-blisters-medlineplus-nhs.json",
+   "record": "med:blisters-medlineplus-nhs",
+   "title": "Blisters (MedlinePlus, NHS)"
+  },
+  {
+   "file": "research/records/haematology/med-blood-medlineplus.json",
+   "record": "med:blood-medlineplus",
+   "title": "Blood (MedlinePlus)"
+  },
+  {
+   "file": "research/records/haematology/med-blood-clots-medlineplus.json",
+   "record": "med:blood-clots-medlineplus",
+   "title": "Blood clots (MedlinePlus)"
+  },
+  {
+   "file": "research/records/endocrinology/med-blood-glucose-medlineplus.json",
+   "record": "med:blood-glucose-medlineplus",
+   "title": "Blood glucose (MedlinePlus)"
   },
   {
    "file": "research/records/cardiovascular/med-blood-pressure-medicines.json",
@@ -1661,6 +1906,11 @@
    "title": "Heart failure: definition, causes, risk factors, symptoms, diagnosis, treatment overview, emergency signs"
   },
   {
+   "file": "research/records/heart-and-circulation/med-heart-rhythm-problems-nhs.json",
+   "record": "med:heart-rhythm-problems-nhs",
+   "title": "Heart rhythm problems (arrhythmia) (NHS)"
+  },
+  {
    "file": "research/records/environmental-occupational/med-heat-and-health-who.json",
    "record": "med:heat-and-health-who",
    "title": "Heat and health (WHO fact sheet)"
@@ -2039,6 +2289,11 @@
    "file": "research/records/musculoskeletal/med-low-back-pain.json",
    "record": "med:low-back-pain",
    "title": "Low back pain: definition, burden, duration, symptoms, causes and risk, treatment overview, when to seek help"
+  },
+  {
+   "file": "research/records/cardiovascular/med-low-blood-pressure-nhs.json",
+   "record": "med:low-blood-pressure-nhs",
+   "title": "Low blood pressure (NHS)"
   },
   {
    "file": "research/records/mens-health/med-lower-urinary-tract-symptoms-men.json",
@@ -2886,6 +3141,11 @@
    "title": "Scabies (MedlinePlus, NHS, WHO fact sheet)"
   },
   {
+   "file": "research/records/infectious-disease/med-schistosomiasis-nhs.json",
+   "record": "med:schistosomiasis-nhs",
+   "title": "Schistosomiasis (NHS)"
+  },
+  {
    "file": "research/records/infectious-disease/med-schistosomiasis-who.json",
    "record": "med:schistosomiasis-who",
    "title": "Schistosomiasis (WHO fact sheet)"
@@ -3521,9 +3781,69 @@
    "shared_sources": []
   },
   {
+   "a": "med:arrhythmia-medlineplus",
+   "b": "med:heart-rhythm-problems-nhs",
+   "reason": "duplicate topic; both kept (X-78)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:arthritis-medlineplus-nhs",
+   "b": "med:rheumatoid-arthritis",
+   "reason": "related topic; cross-reference only (X-85)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:asbestos-medlineplus",
+   "b": "med:asbestosis-nhs",
+   "reason": "related topic; cross-reference only (X-80)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:assistive-devices-medlineplus",
+   "b": "med:assistive-technology-who",
+   "reason": "related topic; cross-reference only (X-86)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:ataxia-nhs",
+   "b": "med:ataxia-telangiectasia-medlineplus",
+   "reason": "related topic; cross-reference only (X-81)",
+   "shared_sources": []
+  },
+  {
    "a": "med:autism-spectrum-disorders-who",
    "b": "med:autism-spectrum-disorder-medlineplus",
    "reason": "duplicate topic; both kept (X-37)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:autosomal-dominant-polycystic-kidney-disease-nhs",
+   "b": "med:autosomal-recessive-polycystic-kidney-disease-nhs",
+   "reason": "related topic; cross-reference only (X-82)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:behcets-disease-nhs",
+   "b": "med:behcets-syndrome-medlineplus",
+   "reason": "duplicate topic; both kept (X-79)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:benefits-of-exercise-medlineplus",
+   "b": "med:exercise-for-children",
+   "reason": "related topic; cross-reference only (X-84)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:bird-flu-medlineplus",
+   "b": "med:bird-flu-nhs",
+   "reason": "duplicate topic; both kept (X-76)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:bladder-stones-nhs",
+   "b": "med:kidney-stones",
+   "reason": "related topic; cross-reference only (X-83)",
    "shared_sources": []
   },
   {
@@ -4076,6 +4396,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:schistosomiasis-nhs",
+   "b": "med:schistosomiasis-who",
+   "reason": "duplicate topic; both kept (X-77)",
+   "shared_sources": []
+  },
+  {
    "a": "med:sickle-cell-disease-medlineplus-nhs-who",
    "b": "med:sickle-cell-disease",
    "reason": "duplicate topic; both kept (X-59)",
@@ -4165,6 +4491,10 @@
    {
     "claim": "hl-c4-when-to-seek-help",
     "record": "med:hearing-loss"
+   },
+   {
+    "claim": "blepharitis-nhs-coverage",
+    "record": "med:blepharitis-nhs"
    },
    {
     "claim": "ks-c7-urgent-advice",
@@ -4323,6 +4653,10 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "bc-c4-emergency",
+    "record": "med:bakers-cyst-nhs"
+   },
+   {
     "claim": "lbp-c8-when-to-seek-help",
     "record": "med:low-back-pain"
    },
@@ -4415,6 +4749,10 @@
    {
     "claim": "tb-c9-emergency",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "bc-c4-emergency",
+    "record": "med:bakers-cyst-nhs"
    },
    {
     "claim": "lbp-c8-when-to-seek-help",
@@ -4563,6 +4901,10 @@
     "record": "med:aortic-aneurysm-medlineplus"
    },
    {
+    "claim": "heart-rhythm-problems-nhs-coverage",
+    "record": "med:heart-rhythm-problems-nhs"
+   },
+   {
     "claim": "ana-c2-adrenaline",
     "record": "med:anaphylaxis"
    },
@@ -4665,6 +5007,10 @@
     "record": "med:elder-abuse"
    },
    {
+    "claim": "ath-c7-nhs-urgent",
+    "record": "med:atherosclerosis-medlineplus-nhs"
+   },
+   {
     "claim": "flu-c6-risk-groups",
     "record": "med:influenza-seasonal"
    },
@@ -4715,6 +5061,10 @@
    {
     "claim": "hl-c4-when-to-seek-help",
     "record": "med:hearing-loss"
+   },
+   {
+    "claim": "blepharitis-nhs-coverage",
+    "record": "med:blepharitis-nhs"
    },
    {
     "claim": "ks-c7-urgent-advice",
@@ -4799,6 +5149,7 @@
    "med:hypertension-adult",
    "med:hypertension-who",
    "med:ischemic-stroke-medlineplus",
+   "med:low-blood-pressure-nhs",
    "med:pulmonary-embolism-medlineplus-nhs",
    "med:rheumatic-heart-disease-who",
    "med:statins",
@@ -4820,6 +5171,7 @@
    "med:thalassaemia"
   ],
   "dental-oral-health": [
+   "med:bad-breath-medlineplus",
    "med:child-dental-health",
    "med:dental-caries-silver-diamine-fluoride",
    "med:gum-disease",
@@ -4835,6 +5187,8 @@
    "med:acne",
    "med:actinic-keratoses-nhs",
    "med:atopic-eczema",
+   "med:birthmarks-medlineplus-nhs",
+   "med:blisters-medlineplus-nhs",
    "med:hives",
    "med:psoriasis",
    "med:ringworm-who",
@@ -4843,7 +5197,8 @@
    "med:tungiasis-who"
   ],
   "ear-nose-throat": [
-   "med:adenoids-medlineplus"
+   "med:adenoids-medlineplus",
+   "med:auditory-processing-disorder-nhs"
   ],
   "emergency-injury": [
    "med:acid-and-chemical-burns",
@@ -4900,7 +5255,8 @@
    "med:acromegaly-nhs",
    "med:addison-disease-medlineplus",
    "med:addisons-disease-nhs",
-   "med:adrenal-gland-disorders-medlineplus"
+   "med:adrenal-gland-disorders-medlineplus",
+   "med:blood-glucose-medlineplus"
   ],
   "environmental-health": [
    "med:air-pollution-medlineplus",
@@ -4909,6 +5265,7 @@
   "environmental-occupational": [
    "med:ambient-air-pollution-who",
    "med:arsenic-medlineplus-who",
+   "med:asbestos-medlineplus",
    "med:asbestos-related-disease",
    "med:biodiversity-who",
    "med:chemical-emergencies",
@@ -4950,7 +5307,8 @@
    "med:adhesions-medlineplus",
    "med:alcohol-related-liver-disease-nhs",
    "med:anal-disorders-medlineplus",
-   "med:anal-fistula-nhs"
+   "med:anal-fistula-nhs",
+   "med:bile-duct-diseases-medlineplus"
   ],
   "gastrointestinal": [
    "med:appendicitis",
@@ -4974,7 +5332,8 @@
    "med:albinism-nhs",
    "med:alpha-1-antitrypsin-deficiency-medlineplus",
    "med:androgen-insensitivity-syndrome-nhs",
-   "med:angelman-syndrome-nhs"
+   "med:angelman-syndrome-nhs",
+   "med:ataxia-telangiectasia-medlineplus"
   ],
   "geriatric": [
    "med:ageing-and-health",
@@ -4993,6 +5352,8 @@
    "med:antiphospholipid-syndrome-nhs",
    "med:aplastic-anaemia-medlineplus",
    "med:bleeding-disorders",
+   "med:blood-clots-medlineplus",
+   "med:blood-medlineplus",
    "med:blood-safety-and-availability-who",
    "med:chronic-lymphocytic-leukaemia-medlineplus",
    "med:chronic-lymphocytic-leukaemia",
@@ -5024,6 +5385,10 @@
    "med:angina-medlineplus-nhs",
    "med:angioplasty-medlineplus",
    "med:aortic-aneurysm-medlineplus",
+   "med:arrhythmia-medlineplus",
+   "med:arteriovenous-malformations-medlineplus",
+   "med:atherosclerosis-medlineplus-nhs",
+   "med:heart-rhythm-problems-nhs",
    "med:oedema-nhs"
   ],
   "immunisation": [
@@ -5038,6 +5403,11 @@
    "med:vaccine-preventable-diseases-overview",
    "med:vaccine-safety",
    "med:vaccines-overview"
+  ],
+  "immunology": [
+   "med:autoimmune-diseases-medlineplus",
+   "med:behcets-disease-nhs",
+   "med:behcets-syndrome-medlineplus"
   ],
   "immunology-allergy": [
    "med:allergic-rhinitis",
@@ -5056,6 +5426,13 @@
    "med:antibiotic-resistance",
    "med:antibiotics",
    "med:antimicrobial-resistance-who",
+   "med:aspergillosis-medlineplus-nhs",
+   "med:athletes-foot-medlineplus-nhs",
+   "med:bacterial-infections-medlineplus",
+   "med:bedbugs-medlineplus-nhs",
+   "med:biodefense-and-bioterrorism-medlineplus",
+   "med:bird-flu-medlineplus",
+   "med:bird-flu-nhs",
    "med:botulism-medlineplus-nhs-who",
    "med:brucellosis-nhs-who",
    "med:buruli-ulcer-who",
@@ -5129,6 +5506,7 @@
    "med:rsv-nhs",
    "med:rsv-who",
    "med:rubella-medlineplus-who",
+   "med:schistosomiasis-nhs",
    "med:schistosomiasis-who",
    "med:sepsis",
    "med:sexually-transmitted-infections",
@@ -5151,10 +5529,22 @@
    "med:zoonoses-who"
   ],
   "injury-and-poisoning": [
-   "med:ankle-injuries-medlineplus"
+   "med:ankle-injuries-medlineplus",
+   "med:back-injuries-medlineplus",
+   "med:barotrauma-medlineplus"
+  ],
+  "kidneys-and-urinary": [
+   "med:autosomal-dominant-polycystic-kidney-disease-nhs",
+   "med:autosomal-recessive-polycystic-kidney-disease-nhs",
+   "med:bladder-pain-syndrome-nhs",
+   "med:bladder-stones-nhs"
+  ],
+  "lifestyle": [
+   "med:benefits-of-exercise-medlineplus"
   ],
   "lungs-and-breathing": [
-   "med:acute-bronchitis-medlineplus"
+   "med:acute-bronchitis-medlineplus",
+   "med:asbestosis-nhs"
   ],
   "mens-health": [
    "med:benign-prostatic-hyperplasia-alpha-blockers",
@@ -5174,8 +5564,10 @@
    "med:antidepressants",
    "med:anxiety-disorders-who",
    "med:anxiety-medlineplus",
+   "med:attention-deficit-hyperactivity-disorder-medlineplus",
    "med:autism-spectrum-disorder-medlineplus",
    "med:autism-spectrum-disorders-who",
+   "med:bereavement-medlineplus",
    "med:bipolar-disorder-medlineplus",
    "med:bipolar-disorder",
    "med:child-behaviour-disorders",
@@ -5227,6 +5619,7 @@
    "med:amino-acid-metabolism-disorders-medlineplus"
   ],
   "musculoskeletal": [
+   "med:bakers-cyst-nhs",
    "med:fragility-fractures-who",
    "med:frozen-shoulder",
    "med:gout",
@@ -5253,10 +5646,15 @@
    "med:acute-flaccid-myelitis-medlineplus",
    "med:amyotrophic-lateral-sclerosis-medlineplus",
    "med:aphasia-medlineplus-nhs",
+   "med:ataxia-nhs",
+   "med:autonomic-nervous-system-disorders-medlineplus",
+   "med:balance-problems-medlineplus",
+   "med:bells-palsy-medlineplus-nhs",
    "med:brain-aneurysm-nhs"
   ],
   "nutrition": [
    "med:antioxidants-medlineplus",
+   "med:b-vitamins-medlineplus",
    "med:child-nutrition",
    "med:dehydration",
    "med:food-additives-who",
@@ -5343,6 +5741,8 @@
   ],
   "ophthalmology": [
    "med:amblyopia-medlineplus",
+   "med:astigmatism-nhs",
+   "med:blepharitis-nhs",
    "med:lazy-eye-nhs"
   ],
   "ophthalmology-ent": [
@@ -5362,6 +5762,9 @@
    "med:palliative-care-overview",
    "med:safe-opioid-use",
    "med:strong-opioids-palliative"
+  ],
+  "pathology": [
+   "med:biopsy-medlineplus"
   ],
   "perioperative-care": [
    "med:after-surgery-medlineplus",
@@ -5405,6 +5808,8 @@
    "med:social-determinants-health-who"
   ],
   "rehabilitation": [
+   "med:artificial-limbs-medlineplus",
+   "med:assistive-devices-medlineplus",
    "med:assistive-technology-who",
    "med:broken-hip",
    "med:cardiac-rehabilitation-heart-failure",
@@ -5476,7 +5881,14 @@
    "med:pulmonary-embolism"
   ],
   "rheumatology": [
-   "med:ankylosing-spondylitis-medlineplus-nhs"
+   "med:ankylosing-spondylitis-medlineplus-nhs",
+   "med:arthritis-medlineplus-nhs"
+  ],
+  "sexual-health": [
+   "med:balanitis-nhs"
+  ],
+  "social-care": [
+   "med:assisted-living-medlineplus"
   ],
   "substance-use": [
    "med:alcohol-medlineplus",
@@ -5523,7 +5935,9 @@
   ],
   "womens-health": [
    "med:adenomyosis-nhs",
+   "med:assisted-reproductive-technology-medlineplus",
    "med:bacterial-vaginosis-nhs-who",
+   "med:bartholins-cyst-nhs",
    "med:emergency-contraception",
    "med:endometriosis-medlineplus",
    "med:endometriosis-nhs-who",
@@ -5545,6 +5959,12 @@
    {
     "claim": "ab-c7-treat",
     "record": "med:acute-bronchitis-medlineplus"
+   }
+  ],
+  "adalimumab": [
+   {
+    "claim": "behcets-syndrome-medlineplus-coverage",
+    "record": "med:behcets-syndrome-medlineplus"
    }
   ],
   "adrenaline": [
@@ -5831,6 +6251,14 @@
    {
     "claim": "t2d-c7-medicine-overview",
     "record": "med:diabetes-type-2"
+   },
+   {
+    "claim": "bg-c2-insulin",
+    "record": "med:blood-glucose-medlineplus"
+   },
+   {
+    "claim": "bg-c3-diabetes",
+    "record": "med:blood-glucose-medlineplus"
    },
    {
     "claim": "ap-c1-pancreas",
@@ -6811,6 +7239,10 @@
     "record": "med:ringworm-who"
    },
    {
+    "claim": "apd-c4-gp",
+    "record": "med:auditory-processing-disorder-nhs"
+   },
+   {
     "claim": "ab2-c4-dog",
     "record": "med:animal-bites"
    },
@@ -6907,6 +7339,10 @@
     "record": "med:mercury-who"
    },
    {
+    "claim": "bd-c4-atresia",
+    "record": "med:bile-duct-diseases-medlineplus"
+   },
+   {
     "claim": "dia-c1-definition",
     "record": "med:diarrhoea"
    },
@@ -6993,6 +7429,10 @@
    {
     "claim": "ang-c6-parents",
     "record": "med:angelman-syndrome-nhs"
+   },
+   {
+    "claim": "at-c2-young",
+    "record": "med:ataxia-telangiectasia-medlineplus"
    },
    {
     "claim": "ag-c1-population-change",
@@ -7279,6 +7719,30 @@
     "record": "med:zika-virus-medlineplus-nhs-who"
    },
    {
+    "claim": "adpkd-c1-onset",
+    "record": "med:autosomal-dominant-polycystic-kidney-disease-nhs"
+   },
+   {
+    "claim": "adpkd-c5-inherit",
+    "record": "med:autosomal-dominant-polycystic-kidney-disease-nhs"
+   },
+   {
+    "claim": "arpkd-c1-onset",
+    "record": "med:autosomal-recessive-polycystic-kidney-disease-nhs"
+   },
+   {
+    "claim": "arpkd-c2-rare",
+    "record": "med:autosomal-recessive-polycystic-kidney-disease-nhs"
+   },
+   {
+    "claim": "arpkd-c3-cause",
+    "record": "med:autosomal-recessive-polycystic-kidney-disease-nhs"
+   },
+   {
+    "claim": "bs-c2-who",
+    "record": "med:bladder-stones-nhs"
+   },
+   {
     "claim": "adhd-adults-nhs-coverage",
     "record": "med:adhd-adults-nhs"
    },
@@ -7349,6 +7813,10 @@
    {
     "claim": "sa-c5-children",
     "record": "med:sleep-apnea-medlineplus"
+   },
+   {
+    "claim": "bc-c2-treat",
+    "record": "med:bakers-cyst-nhs"
    },
    {
     "claim": "low-g-not-covered-phase3",
@@ -7587,6 +8055,10 @@
     "record": "med:amblyopia-medlineplus"
    },
    {
+    "claim": "ast-c3-child",
+    "record": "med:astigmatism-nhs"
+   },
+   {
     "claim": "lazy-c2-check",
     "record": "med:lazy-eye-nhs"
    },
@@ -7777,6 +8249,10 @@
    {
     "claim": "pn-g2-no-routine-microbiology",
     "record": "med:pneumonia"
+   },
+   {
+    "claim": "art-c9-jia",
+    "record": "med:arthritis-medlineplus-nhs"
    },
    {
     "claim": "acu-g-not-covered-phase3",
@@ -8217,6 +8693,10 @@
     "record": "med:zika-virus-medlineplus-nhs-who"
    },
    {
+    "claim": "arpkd-c2-rare",
+    "record": "med:autosomal-recessive-polycystic-kidney-disease-nhs"
+   },
+   {
     "claim": "ep-c7-medicine-pregnancy",
     "record": "med:epilepsy"
    },
@@ -8267,6 +8747,10 @@
    {
     "claim": "hpc-c2-screen",
     "record": "med:hearing-problems-children"
+   },
+   {
+    "claim": "blep-c4-clean",
+    "record": "med:blepharitis-nhs"
    },
    {
     "claim": "bw-c1-def",
@@ -8599,6 +9083,14 @@
     "record": "med:syphilis-medlineplus-nhs-who"
    },
    {
+    "claim": "bps-c3-who",
+    "record": "med:bladder-pain-syndrome-nhs"
+   },
+   {
+    "claim": "bs-c2-who",
+    "record": "med:bladder-stones-nhs"
+   },
+   {
     "claim": "bph-c2-age",
     "record": "med:enlarged-prostate"
    },
@@ -8853,6 +9345,10 @@
     "record": "med:hypertension-adult"
    },
    {
+    "claim": "lbp-c4-causes",
+    "record": "med:low-blood-pressure-nhs"
+   },
+   {
     "claim": "pe-c5-age",
     "record": "med:pulmonary-embolism-medlineplus-nhs"
    },
@@ -8867,6 +9363,10 @@
    {
     "claim": "ae-c1-definition",
     "record": "med:atopic-eczema"
+   },
+   {
+    "claim": "bm-mp-c5-course",
+    "record": "med:birthmarks-medlineplus-nhs"
    },
    {
     "claim": "ps-c2-symptoms-and-sites",
@@ -9069,6 +9569,10 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "arpkd-c1-onset",
+    "record": "med:autosomal-recessive-polycystic-kidney-disease-nhs"
+   },
+   {
     "claim": "alc-c3-prevalence",
     "record": "med:alcohol-use-disorders"
    },
@@ -9169,6 +9673,10 @@
     "record": "med:parkinsons-disease"
    },
    {
+    "claim": "bal-c3-causes",
+    "record": "med:balance-problems-medlineplus"
+   },
+   {
     "claim": "deh-c2-risk",
     "record": "med:dehydration"
    },
@@ -9233,6 +9741,10 @@
     "record": "med:hearing-loss"
    },
    {
+    "claim": "asdev-c3-who",
+    "record": "med:assistive-devices-medlineplus"
+   },
+   {
     "claim": "bh-c5-cpg",
     "record": "med:broken-hip"
    },
@@ -9283,6 +9795,10 @@
    {
     "claim": "pn-c5-course-and-treatment-overview",
     "record": "med:pneumonia"
+   },
+   {
+    "claim": "art-c7-gout",
+    "record": "med:arthritis-medlineplus-nhs"
    },
    {
     "claim": "acu-g-not-covered-phase3",
@@ -9657,6 +10173,10 @@
    {
     "claim": "par-g-not-covered-phase3",
     "record": "med:parkinsons-disease"
+   },
+   {
+    "claim": "bp-mp-c2-risk",
+    "record": "med:bells-palsy-medlineplus-nhs"
    },
    {
     "claim": "pn-c2-needs",
@@ -10127,6 +10647,14 @@
     "record": "med:adenomyosis-nhs"
    },
    {
+    "claim": "art-c4-surrogate",
+    "record": "med:assisted-reproductive-technology-medlineplus"
+   },
+   {
+    "claim": "art-c5-multiple",
+    "record": "med:assisted-reproductive-technology-medlineplus"
+   },
+   {
     "claim": "bv-c4-pregnancy",
     "record": "med:bacterial-vaginosis-nhs-who"
    },
@@ -10351,6 +10879,14 @@
    {
     "claim": "tri-c3-pregnancy",
     "record": "med:trichomoniasis-medlineplus-nhs-who"
+   },
+   {
+    "claim": "bps-c3-who",
+    "record": "med:bladder-pain-syndrome-nhs"
+   },
+   {
+    "claim": "bs-c2-who",
+    "record": "med:bladder-stones-nhs"
    },
    {
     "claim": "adhd-c3-women",
@@ -10695,6 +11231,10 @@
    {
     "claim": "bv-c5-common",
     "record": "med:bacterial-vaginosis-nhs-who"
+   },
+   {
+    "claim": "bart-c1-age",
+    "record": "med:bartholins-cyst-nhs"
    },
    {
     "claim": "endo-c5-who-def",
@@ -11203,6 +11743,15 @@
    "title": "Ischemic stroke (MedlinePlus)"
   },
   {
+   "claims": 6,
+   "file": "research/records/cardiovascular/med-low-blood-pressure-nhs.json",
+   "folder": "cardiovascular",
+   "id": "med:low-blood-pressure-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Low blood pressure (NHS)"
+  },
+  {
    "claims": 9,
    "file": "research/records/cardiovascular/med-pulmonary-embolism-medlineplus-nhs.json",
    "folder": "cardiovascular",
@@ -11338,6 +11887,15 @@
    "title": "Thalassaemia: inherited haemoglobin conditions, severity and transfusion-related iron (NHS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/dental-oral-health/med-bad-breath-medlineplus.json",
+   "folder": "dental-oral-health",
+   "id": "med:bad-breath-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bad breath (MedlinePlus)"
+  },
+  {
    "claims": 4,
    "file": "research/records/dental-oral-health/med-child-dental-health.json",
    "folder": "dental-oral-health",
@@ -11455,6 +12013,24 @@
    "title": "Atopic eczema (atopic dermatitis): definition, symptoms, causes and triggers, self-care, treatment overview, when to seek help"
   },
   {
+   "claims": 9,
+   "file": "research/records/dermatology/med-birthmarks-medlineplus-nhs.json",
+   "folder": "dermatology",
+   "id": "med:birthmarks-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Birthmarks (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/dermatology/med-blisters-medlineplus-nhs.json",
+   "folder": "dermatology",
+   "id": "med:blisters-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Blisters (MedlinePlus, NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/dermatology/med-hives.json",
    "folder": "dermatology",
@@ -11516,6 +12092,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Adenoids (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/ear-nose-throat/med-auditory-processing-disorder-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:auditory-processing-disorder-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Auditory processing disorder (NHS)"
   },
   {
    "claims": 6,
@@ -11960,6 +12545,15 @@
   },
   {
    "claims": 6,
+   "file": "research/records/endocrinology/med-blood-glucose-medlineplus.json",
+   "folder": "endocrinology",
+   "id": "med:blood-glucose-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Blood glucose (MedlinePlus)"
+  },
+  {
+   "claims": 6,
    "file": "research/records/environmental-health/med-air-pollution-medlineplus.json",
    "folder": "environmental-health",
    "id": "med:air-pollution-medlineplus",
@@ -11993,6 +12587,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Arsenic (MedlinePlus, WHO)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/environmental-occupational/med-asbestos-medlineplus.json",
+   "folder": "environmental-occupational",
+   "id": "med:asbestos-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Asbestos (MedlinePlus)"
   },
   {
    "claims": 2,
@@ -12337,6 +12940,15 @@
    "title": "Anal fistula (NHS)"
   },
   {
+   "claims": 5,
+   "file": "research/records/gastroenterology/med-bile-duct-diseases-medlineplus.json",
+   "folder": "gastroenterology",
+   "id": "med:bile-duct-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bile duct diseases (MedlinePlus)"
+  },
+  {
    "claims": 7,
    "file": "research/records/gastrointestinal/med-appendicitis.json",
    "folder": "gastrointestinal",
@@ -12517,6 +13129,15 @@
    "title": "Angelman syndrome (NHS)"
   },
   {
+   "claims": 5,
+   "file": "research/records/genetics/med-ataxia-telangiectasia-medlineplus.json",
+   "folder": "genetics",
+   "id": "med:ataxia-telangiectasia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ataxia telangiectasia (MedlinePlus)"
+  },
+  {
    "claims": 7,
    "file": "research/records/geriatric/med-ageing-and-health.json",
    "folder": "geriatric",
@@ -12641,6 +13262,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Bleeding disorders"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/haematology/med-blood-clots-medlineplus.json",
+   "folder": "haematology",
+   "id": "med:blood-clots-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Blood clots (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/haematology/med-blood-medlineplus.json",
+   "folder": "haematology",
+   "id": "med:blood-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Blood (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -12868,6 +13507,42 @@
    "title": "Aortic aneurysm (MedlinePlus)"
   },
   {
+   "claims": 7,
+   "file": "research/records/heart-and-circulation/med-arrhythmia-medlineplus.json",
+   "folder": "heart-and-circulation",
+   "id": "med:arrhythmia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Arrhythmia (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/heart-and-circulation/med-arteriovenous-malformations-medlineplus.json",
+   "folder": "heart-and-circulation",
+   "id": "med:arteriovenous-malformations-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Arteriovenous malformations (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/heart-and-circulation/med-atherosclerosis-medlineplus-nhs.json",
+   "folder": "heart-and-circulation",
+   "id": "med:atherosclerosis-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Atherosclerosis (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/heart-and-circulation/med-heart-rhythm-problems-nhs.json",
+   "folder": "heart-and-circulation",
+   "id": "med:heart-rhythm-problems-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heart rhythm problems (arrhythmia) (NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/heart-and-circulation/med-oedema-nhs.json",
    "folder": "heart-and-circulation",
@@ -13040,6 +13715,33 @@
   },
   {
    "claims": 6,
+   "file": "research/records/immunology/med-autoimmune-diseases-medlineplus.json",
+   "folder": "immunology",
+   "id": "med:autoimmune-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Autoimmune diseases (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/immunology/med-behcets-disease-nhs.json",
+   "folder": "immunology",
+   "id": "med:behcets-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Behcet's disease (NHS)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/immunology/med-behcets-syndrome-medlineplus.json",
+   "folder": "immunology",
+   "id": "med:behcets-syndrome-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Behcet's syndrome (MedlinePlus)"
+  },
+  {
+   "claims": 6,
    "file": "research/records/infectious-disease/med-abscess-medlineplus.json",
    "folder": "infectious-disease",
    "id": "med:abscess-medlineplus",
@@ -13100,6 +13802,69 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Antimicrobial resistance (WHO fact sheet)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/infectious-disease/med-aspergillosis-medlineplus-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:aspergillosis-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Aspergillosis (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/infectious-disease/med-athletes-foot-medlineplus-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:athletes-foot-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Athlete's foot (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/infectious-disease/med-bacterial-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:bacterial-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bacterial infections (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/infectious-disease/med-bedbugs-medlineplus-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:bedbugs-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Bedbugs (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/infectious-disease/med-biodefense-and-bioterrorism-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:biodefense-and-bioterrorism-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Biodefense and bioterrorism (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/infectious-disease/med-bird-flu-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:bird-flu-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bird flu (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/infectious-disease/med-bird-flu-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:bird-flu-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bird flu (NHS)"
   },
   {
    "claims": 11,
@@ -13760,6 +14525,15 @@
   },
   {
    "claims": 7,
+   "file": "research/records/infectious-disease/med-schistosomiasis-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:schistosomiasis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Schistosomiasis (NHS)"
+  },
+  {
+   "claims": 7,
    "file": "research/records/infectious-disease/med-schistosomiasis-who.json",
    "folder": "infectious-disease",
    "id": "med:schistosomiasis-who",
@@ -13948,6 +14722,69 @@
    "title": "Ankle injuries and disorders (MedlinePlus)"
   },
   {
+   "claims": 6,
+   "file": "research/records/injury-and-poisoning/med-back-injuries-medlineplus.json",
+   "folder": "injury-and-poisoning",
+   "id": "med:back-injuries-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Back injuries (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/injury-and-poisoning/med-barotrauma-medlineplus.json",
+   "folder": "injury-and-poisoning",
+   "id": "med:barotrauma-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Barotrauma (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/kidneys-and-urinary/med-autosomal-dominant-polycystic-kidney-disease-nhs.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:autosomal-dominant-polycystic-kidney-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Autosomal dominant polycystic kidney disease (NHS)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/kidneys-and-urinary/med-autosomal-recessive-polycystic-kidney-disease-nhs.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:autosomal-recessive-polycystic-kidney-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Autosomal recessive polycystic kidney disease (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/kidneys-and-urinary/med-bladder-pain-syndrome-nhs.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:bladder-pain-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bladder pain syndrome (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/kidneys-and-urinary/med-bladder-stones-nhs.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:bladder-stones-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bladder stones (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/lifestyle/med-benefits-of-exercise-medlineplus.json",
+   "folder": "lifestyle",
+   "id": "med:benefits-of-exercise-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Benefits of exercise (MedlinePlus)"
+  },
+  {
    "claims": 8,
    "file": "research/records/lungs-and-breathing/med-acute-bronchitis-medlineplus.json",
    "folder": "lungs-and-breathing",
@@ -13955,6 +14792,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Acute bronchitis (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/lungs-and-breathing/med-asbestosis-nhs.json",
+   "folder": "lungs-and-breathing",
+   "id": "med:asbestosis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Asbestosis (NHS)"
   },
   {
    "claims": 4,
@@ -14092,6 +14938,15 @@
    "title": "Anxiety (MedlinePlus)"
   },
   {
+   "claims": 5,
+   "file": "research/records/mental-health/med-attention-deficit-hyperactivity-disorder-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:attention-deficit-hyperactivity-disorder-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Attention deficit hyperactivity disorder (MedlinePlus)"
+  },
+  {
    "claims": 6,
    "file": "research/records/mental-health/med-autism-spectrum-disorder-medlineplus.json",
    "folder": "mental-health",
@@ -14108,6 +14963,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Autism spectrum disorders (WHO fact sheet)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/mental-health/med-bereavement-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:bereavement-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bereavement (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -14533,6 +15397,15 @@
    "title": "Amino acid metabolism disorders (MedlinePlus)"
   },
   {
+   "claims": 6,
+   "file": "research/records/musculoskeletal/med-bakers-cyst-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:bakers-cyst-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Baker's cyst (NHS)"
+  },
+  {
    "claims": 7,
    "file": "research/records/musculoskeletal/med-fragility-fractures-who.json",
    "folder": "musculoskeletal",
@@ -14732,6 +15605,42 @@
   },
   {
    "claims": 7,
+   "file": "research/records/neurology/med-ataxia-nhs.json",
+   "folder": "neurology",
+   "id": "med:ataxia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ataxia (NHS)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/neurology/med-autonomic-nervous-system-disorders-medlineplus.json",
+   "folder": "neurology",
+   "id": "med:autonomic-nervous-system-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Autonomic nervous system disorders (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/neurology/med-balance-problems-medlineplus.json",
+   "folder": "neurology",
+   "id": "med:balance-problems-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Balance problems (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/neurology/med-bells-palsy-medlineplus-nhs.json",
+   "folder": "neurology",
+   "id": "med:bells-palsy-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Bell's palsy (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 7,
    "file": "research/records/neurology/med-brain-aneurysm-nhs.json",
    "folder": "neurology",
    "id": "med:brain-aneurysm-nhs",
@@ -14747,6 +15656,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Antioxidants (MedlinePlus)"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/nutrition/med-b-vitamins-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:b-vitamins-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "B vitamins (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -15559,6 +16477,24 @@
    "title": "Amblyopia (MedlinePlus)"
   },
   {
+   "claims": 5,
+   "file": "research/records/ophthalmology/med-astigmatism-nhs.json",
+   "folder": "ophthalmology",
+   "id": "med:astigmatism-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Astigmatism (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/ophthalmology/med-blepharitis-nhs.json",
+   "folder": "ophthalmology",
+   "id": "med:blepharitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Blepharitis (NHS)"
+  },
+  {
    "claims": 7,
    "file": "research/records/ophthalmology/med-lazy-eye-nhs.json",
    "folder": "ophthalmology",
@@ -15620,6 +16556,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Palliative care for adults: strong opioids for pain relief (NICE CG140)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/pathology/med-biopsy-medlineplus.json",
+   "folder": "pathology",
+   "id": "med:biopsy-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Biopsy (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -15935,6 +16880,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Social determinants of health (WHO fact sheet)"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/rehabilitation/med-artificial-limbs-medlineplus.json",
+   "folder": "rehabilitation",
+   "id": "med:artificial-limbs-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Artificial limbs (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/rehabilitation/med-assistive-devices-medlineplus.json",
+   "folder": "rehabilitation",
+   "id": "med:assistive-devices-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Assistive devices (MedlinePlus)"
   },
   {
    "claims": 6,
@@ -16513,6 +17476,33 @@
    "title": "Ankylosing spondylitis (MedlinePlus, NHS)"
   },
   {
+   "claims": 11,
+   "file": "research/records/rheumatology/med-arthritis-medlineplus-nhs.json",
+   "folder": "rheumatology",
+   "id": "med:arthritis-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Arthritis (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/sexual-health/med-balanitis-nhs.json",
+   "folder": "sexual-health",
+   "id": "med:balanitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Balanitis (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/social-care/med-assisted-living-medlineplus.json",
+   "folder": "social-care",
+   "id": "med:assisted-living-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Assisted living (MedlinePlus)"
+  },
+  {
    "claims": 6,
    "file": "research/records/substance-use/med-alcohol-medlineplus.json",
    "folder": "substance-use",
@@ -16801,6 +17791,15 @@
    "title": "Adenomyosis (NHS)"
   },
   {
+   "claims": 6,
+   "file": "research/records/womens-health/med-assisted-reproductive-technology-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:assisted-reproductive-technology-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Assisted reproductive technology (MedlinePlus)"
+  },
+  {
    "claims": 8,
    "file": "research/records/womens-health/med-bacterial-vaginosis-nhs-who.json",
    "folder": "womens-health",
@@ -16808,6 +17807,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Bacterial vaginosis (NHS, WHO)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/womens-health/med-bartholins-cyst-nhs.json",
+   "folder": "womens-health",
+   "id": "med:bartholins-cyst-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bartholin's cyst (NHS)"
   },
   {
    "claims": 6,
@@ -17035,6 +18043,10 @@
     "record": "med:anxiety-medlineplus"
    },
    {
+    "claim": "ber-c2-mental",
+    "record": "med:bereavement-medlineplus"
+   },
+   {
     "claim": "bp-c3-coexisting",
     "record": "med:bipolar-disorder"
    },
@@ -17217,6 +18229,10 @@
     "record": "med:bleeding-disorders"
    },
    {
+    "claim": "bc-c2-healing",
+    "record": "med:blood-clots-medlineplus"
+   },
+   {
     "claim": "an-mp-c2-burst",
     "record": "med:aneurysms-medlineplus"
    },
@@ -17343,6 +18359,18 @@
   ],
   "blisters": [
    {
+    "claim": "bli-mp-c1-what",
+    "record": "med:blisters-medlineplus-nhs"
+   },
+   {
+    "claim": "bli-mp-c2-friction",
+    "record": "med:blisters-medlineplus-nhs"
+   },
+   {
+    "claim": "bli-nhs-c6-blood",
+    "record": "med:blisters-medlineplus-nhs"
+   },
+   {
     "claim": "ibs-c6-mites",
     "record": "med:insect-bites-and-stings"
    },
@@ -17375,6 +18403,10 @@
    {
     "claim": "bot-c4-symptoms",
     "record": "med:botulism-medlineplus-nhs-who"
+   },
+   {
+    "claim": "bal-c1-symptoms",
+    "record": "med:balance-problems-medlineplus"
    },
    {
     "claim": "ca-c1-definition",
@@ -17413,6 +18445,10 @@
    {
     "claim": "pcc-c3-symptoms",
     "record": "med:post-covid-19-condition-who"
+   },
+   {
+    "claim": "bc-c4-emergency",
+    "record": "med:bakers-cyst-nhs"
    },
    {
     "claim": "copd-c8-emergency",
@@ -17463,6 +18499,10 @@
    {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "bc-c4-emergency",
+    "record": "med:bakers-cyst-nhs"
    },
    {
     "claim": "lbp-c8-when-to-seek-help",
@@ -17521,6 +18561,10 @@
    {
     "claim": "mig-c3-symptoms-phases",
     "record": "med:migraine"
+   },
+   {
+    "claim": "bal-c1-symptoms",
+    "record": "med:balance-problems-medlineplus"
    },
    {
     "claim": "deh-c4-urgent",
@@ -17853,6 +18897,10 @@
    {
     "claim": "mc-c4-urgent-advice",
     "record": "med:miscarriage"
+   },
+   {
+    "claim": "bart-c4-infected",
+    "record": "med:bartholins-cyst-nhs"
    }
   ],
   "dizziness": [
@@ -17873,12 +18921,20 @@
     "record": "med:aplastic-anaemia-medlineplus"
    },
    {
+    "claim": "baro-c4-symptoms",
+    "record": "med:barotrauma-medlineplus"
+   },
+   {
     "claim": "mig-c3-symptoms-phases",
     "record": "med:migraine"
    },
    {
     "claim": "ac-c2-symptoms",
     "record": "med:acoustic-neuroma-medlineplus"
+   },
+   {
+    "claim": "balance-problems-medlineplus-coverage",
+    "record": "med:balance-problems-medlineplus"
    },
    {
     "claim": "hl-c3-causes",
@@ -18009,6 +19065,10 @@
    {
     "claim": "vs-c1-side",
     "record": "med:vaccine-safety"
+   },
+   {
+    "claim": "bio-c3-concern",
+    "record": "med:biodefense-and-bioterrorism-medlineplus"
    },
    {
     "claim": "chik-c3-common",
@@ -18423,6 +19483,10 @@
     "record": "med:anal-disorders-medlineplus"
    },
    {
+    "claim": "af-mp-c2-symptoms",
+    "record": "med:athletes-foot-medlineplus-nhs"
+   },
+   {
     "claim": "onc-c2-symptoms",
     "record": "med:onchocerciasis-who"
    },
@@ -18553,6 +19617,14 @@
     "record": "med:insect-bites-and-stings"
    },
    {
+    "claim": "bc-c1-lump",
+    "record": "med:bakers-cyst-nhs"
+   },
+   {
+    "claim": "bc-c3-gp",
+    "record": "med:bakers-cyst-nhs"
+   },
+   {
     "claim": "lbp-c8-when-to-seek-help",
     "record": "med:low-back-pain"
    },
@@ -18587,6 +19659,14 @@
    {
     "claim": "wil-c4-symptoms",
     "record": "med:wilms-tumour-medlineplus"
+   },
+   {
+    "claim": "bart-c2-symptom",
+    "record": "med:bartholins-cyst-nhs"
+   },
+   {
+    "claim": "bart-c6-tests",
+    "record": "med:bartholins-cyst-nhs"
    }
   ],
   "nausea": [
@@ -18731,6 +19811,10 @@
     "record": "med:actinic-keratoses-nhs"
    },
    {
+    "claim": "bli-nhs-c5-dressing",
+    "record": "med:blisters-medlineplus-nhs"
+   },
+   {
     "claim": "ps-c7-when-to-seek-help",
     "record": "med:psoriasis"
    },
@@ -18791,6 +19875,10 @@
     "record": "med:anal-disorders-medlineplus"
    },
    {
+    "claim": "bd-c3-gallstones",
+    "record": "med:bile-duct-diseases-medlineplus"
+   },
+   {
     "claim": "app-c2-pain",
     "record": "med:appendicitis"
    },
@@ -18837,6 +19925,10 @@
    {
     "claim": "angp-c4-uses",
     "record": "med:angioplasty-medlineplus"
+   },
+   {
+    "claim": "beh-mp-c4-treat",
+    "record": "med:behcets-syndrome-medlineplus"
    },
    {
     "claim": "chik-c3-common",
@@ -18899,8 +19991,32 @@
     "record": "med:zika-virus-medlineplus-nhs-who"
    },
    {
+    "claim": "bi-c2-site",
+    "record": "med:back-injuries-medlineplus"
+   },
+   {
+    "claim": "bi-c3-types",
+    "record": "med:back-injuries-medlineplus"
+   },
+   {
+    "claim": "baro-c4-symptoms",
+    "record": "med:barotrauma-medlineplus"
+   },
+   {
+    "claim": "bps-c1-cure",
+    "record": "med:bladder-pain-syndrome-nhs"
+   },
+   {
+    "claim": "bs-c6-anaesthetic",
+    "record": "med:bladder-stones-nhs"
+   },
+   {
     "claim": "pro-pm-aua-part2",
     "record": "med:prostatitis"
+   },
+   {
+    "claim": "bc-c4-emergency",
+    "record": "med:bakers-cyst-nhs"
    },
    {
     "claim": "fro-c3-self-help",
@@ -19017,6 +20133,10 @@
    {
     "claim": "pd-c4-symptoms",
     "record": "med:parkinsons-disease"
+   },
+   {
+    "claim": "ans-c1-parts",
+    "record": "med:autonomic-nervous-system-disorders-medlineplus"
    },
    {
     "claim": "bd-c3-symptoms",
@@ -19223,6 +20343,10 @@
     "record": "med:ankylosing-spondylitis-medlineplus-nhs"
    },
    {
+    "claim": "art-c2-symptoms",
+    "record": "med:arthritis-medlineplus-nhs"
+   },
+   {
     "claim": "np-c1-def",
     "record": "med:non-drug-pain-management"
    },
@@ -19273,6 +20397,10 @@
    {
     "claim": "adeno-c4-advice",
     "record": "med:adenomyosis-nhs"
+   },
+   {
+    "claim": "bart-c4-infected",
+    "record": "med:bartholins-cyst-nhs"
    },
    {
     "claim": "endo-c4-cause",
@@ -19617,6 +20745,10 @@
    {
     "claim": "ms-c4-complications",
     "record": "med:measles"
+   },
+   {
+    "claim": "bc-c4-emergency",
+    "record": "med:bakers-cyst-nhs"
    },
    {
     "claim": "gout-c4-mp-arthritis",
@@ -20010,6 +21142,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:low-blood-pressure-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:pulmonary-embolism-medlineplus-nhs",
    "term": "MedlinePlus, NHS"
   },
@@ -20056,6 +21192,10 @@
   {
    "record": "med:thalassaemia",
    "term": "NHS"
+  },
+  {
+   "record": "med:bad-breath-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:dental-caries-silver-diamine-fluoride",
@@ -20106,6 +21246,14 @@
    "term": "atopic dermatitis"
   },
   {
+   "record": "med:birthmarks-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:blisters-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
    "record": "med:hives",
    "term": "urticaria"
   },
@@ -20136,6 +21284,10 @@
   {
    "record": "med:adenoids-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:auditory-processing-disorder-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:animal-and-human-bites",
@@ -20266,6 +21418,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:blood-glucose-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:air-pollution-medlineplus",
    "term": "MedlinePlus"
   },
@@ -20284,6 +21440,10 @@
   {
    "record": "med:arsenic-medlineplus-who",
    "term": "MedlinePlus, WHO"
+  },
+  {
+   "record": "med:asbestos-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:asbestos-related-disease",
@@ -20434,6 +21594,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:bile-duct-diseases-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:coeliac-disease",
    "term": "NHS, MedlinePlus"
   },
@@ -20502,6 +21666,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:ataxia-telangiectasia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:ageing-and-health",
    "term": "WHO global overview"
   },
@@ -20535,6 +21703,14 @@
   },
   {
    "record": "med:aplastic-anaemia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:blood-clots-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:blood-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -20618,6 +21794,26 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:arrhythmia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:arteriovenous-malformations-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:atherosclerosis-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:heart-rhythm-problems-nhs",
+   "term": "arrhythmia"
+  },
+  {
+   "record": "med:heart-rhythm-problems-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:oedema-nhs",
    "term": "swollen ankles, feet and legs"
   },
@@ -20686,6 +21882,18 @@
    "term": "corticosteroids"
   },
   {
+   "record": "med:autoimmune-diseases-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:behcets-disease-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:behcets-syndrome-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:abscess-medlineplus",
    "term": "MedlinePlus"
   },
@@ -20704,6 +21912,34 @@
   {
    "record": "med:antimicrobial-resistance-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:aspergillosis-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:athletes-foot-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:bacterial-infections-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:bedbugs-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:biodefense-and-bioterrorism-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:bird-flu-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:bird-flu-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:botulism-medlineplus-nhs-who",
@@ -20998,6 +22234,10 @@
    "term": "MedlinePlus, WHO fact sheet"
   },
   {
+   "record": "med:schistosomiasis-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:schistosomiasis-who",
    "term": "WHO fact sheet"
   },
@@ -21082,8 +22322,40 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:back-injuries-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:barotrauma-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:autosomal-dominant-polycystic-kidney-disease-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:autosomal-recessive-polycystic-kidney-disease-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:bladder-pain-syndrome-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:bladder-stones-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:benefits-of-exercise-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:acute-bronchitis-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:asbestosis-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:benign-prostatic-hyperplasia-alpha-blockers",
@@ -21146,12 +22418,20 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:attention-deficit-hyperactivity-disorder-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:autism-spectrum-disorder-medlineplus",
    "term": "MedlinePlus"
   },
   {
    "record": "med:autism-spectrum-disorders-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:bereavement-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:bipolar-disorder-medlineplus",
@@ -21306,6 +22586,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:bakers-cyst-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:fragility-fractures-who",
    "term": "WHO fact sheet"
   },
@@ -21362,11 +22646,31 @@
    "term": "MedlinePlus, NHS"
   },
   {
+   "record": "med:ataxia-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:autonomic-nervous-system-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:balance-problems-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:bells-palsy-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
    "record": "med:brain-aneurysm-nhs",
    "term": "NHS"
   },
   {
    "record": "med:antioxidants-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:b-vitamins-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -21670,6 +22974,14 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:astigmatism-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:blepharitis-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:lazy-eye-nhs",
    "term": "NHS"
   },
@@ -21692,6 +23004,10 @@
   {
    "record": "med:strong-opioids-palliative",
    "term": "NICE CG140"
+  },
+  {
+   "record": "med:biopsy-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:after-surgery-medlineplus",
@@ -21804,6 +23120,14 @@
   {
    "record": "med:social-determinants-health-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:artificial-limbs-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:assistive-devices-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:assistive-technology-who",
@@ -21970,6 +23294,18 @@
    "term": "MedlinePlus, NHS"
   },
   {
+   "record": "med:arthritis-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:balanitis-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:assisted-living-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:alcohol-medlineplus",
    "term": "MedlinePlus"
   },
@@ -22070,8 +23406,16 @@
    "term": "NHS"
   },
   {
+   "record": "med:assisted-reproductive-technology-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:bacterial-vaginosis-nhs-who",
    "term": "NHS, WHO"
+  },
+  {
+   "record": "med:bartholins-cyst-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:endometriosis-medlineplus",
@@ -22219,6 +23563,18 @@
     "record": "med:vulvar-cancer-medlineplus"
    },
    {
+    "claim": "bio-p-c1-path",
+    "record": "med:biopsy-medlineplus"
+   },
+   {
+    "claim": "bio-p-c2-cancer",
+    "record": "med:biopsy-medlineplus"
+   },
+   {
+    "claim": "bio-p-c4-needle",
+    "record": "med:biopsy-medlineplus"
+   },
+   {
     "claim": "pcs-c4-guideline",
     "record": "med:prostate-cancer-screening"
    },
@@ -22259,6 +23615,10 @@
    {
     "claim": "chik-c6-test",
     "record": "med:chikungunya-medlineplus"
+   },
+   {
+    "claim": "sch-nhs-c6-diag",
+    "record": "med:schistosomiasis-nhs"
    },
    {
     "claim": "tb-c6-diagnosis",
@@ -22303,6 +23663,10 @@
    {
     "claim": "ast-c7-diagnosis",
     "record": "med:asthma"
+   },
+   {
+    "claim": "bal-n-c4-tests",
+    "record": "med:balanitis-nhs"
    },
    {
     "claim": "men-c2-fsh",
@@ -22361,6 +23725,10 @@
    {
     "claim": "mig-c6-diagnosis",
     "record": "med:migraine"
+   },
+   {
+    "claim": "bal-c5-tests",
+    "record": "med:balance-problems-medlineplus"
    },
    {
     "claim": "bd-c4-tests",
@@ -22575,6 +23943,10 @@
     "record": "med:newborn-screening"
    },
    {
+    "claim": "bal-c5-tests",
+    "record": "med:balance-problems-medlineplus"
+   },
+   {
     "claim": "hl-c4-when-to-seek-help",
     "record": "med:hearing-loss"
    },
@@ -22597,6 +23969,10 @@
    {
     "claim": "hf-c5-diagnosis",
     "record": "med:heart-failure"
+   },
+   {
+    "claim": "bc-c5-tests",
+    "record": "med:bakers-cyst-nhs"
    },
    {
     "claim": "ep-c4-diagnosis",
@@ -22705,6 +24081,10 @@
    {
     "claim": "tb-c6-diagnosis",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "bc-c5-tests",
+    "record": "med:bakers-cyst-nhs"
    },
    {
     "claim": "bc-c5-diagnosis",
@@ -22881,6 +24261,10 @@
     "record": "med:antimicrobial-resistance-who"
    },
    {
+    "claim": "bacterial-infections-medlineplus-coverage",
+    "record": "med:bacterial-infections-medlineplus"
+   },
+   {
     "claim": "pg-c6-treatment",
     "record": "med:plague-who"
    },
@@ -22933,6 +24317,10 @@
     "record": "med:sore-throat-acute"
    },
    {
+    "claim": "blep-c5-cyst",
+    "record": "med:blepharitis-nhs"
+   },
+   {
     "claim": "uti-c5-recurrent-uti",
     "record": "med:urinary-tract-infection"
    },
@@ -22965,6 +24353,10 @@
    {
     "claim": "ae-c6-when-to-seek-help",
     "record": "med:atopic-eczema"
+   },
+   {
+    "claim": "bli-nhs-c8-gp",
+    "record": "med:blisters-medlineplus-nhs"
    },
    {
     "claim": "ah-c3-treat",
@@ -23137,9 +24529,17 @@
    {
     "claim": "pn-g1-referral-oral-medicines",
     "record": "med:pneumonia"
+   },
+   {
+    "claim": "bal-n-c5-treat",
+    "record": "med:balanitis-nhs"
    }
   ],
   "antiviral": [
+   {
+    "claim": "bf-c4-treat",
+    "record": "med:bird-flu-nhs"
+   },
    {
     "claim": "chik-c4-treatment",
     "record": "med:chikungunya-who"
@@ -23205,6 +24605,10 @@
    {
     "claim": "mm-c4-treatment",
     "record": "med:multiple-myeloma-medlineplus"
+   },
+   {
+    "claim": "asp-c5-immune",
+    "record": "med:aspergillosis-medlineplus-nhs"
    },
    {
     "claim": "lf-c4-countries",
@@ -23423,6 +24827,10 @@
     "record": "med:dementia"
    },
    {
+    "claim": "ber-c5-support",
+    "record": "med:bereavement-medlineplus"
+   },
+   {
     "claim": "oou-c2-moud",
     "record": "med:opioids-and-opioid-use-disorder"
    },
@@ -23517,6 +24925,10 @@
    {
     "claim": "b12-c5-mp-diet",
     "record": "med:vitamin-b12-folate-deficiency-anaemia"
+   },
+   {
+    "claim": "ex-c4-weight",
+    "record": "med:benefits-of-exercise-medlineplus"
    },
    {
     "claim": "gad-c7-self-care-and-cautions",
@@ -23649,8 +25061,24 @@
     "record": "med:angina-medlineplus-nhs"
    },
    {
+    "claim": "arr-c5-harmless",
+    "record": "med:arrhythmia-medlineplus"
+   },
+   {
     "claim": "anaphylaxis-medlineplus-nhs-coverage",
     "record": "med:anaphylaxis-medlineplus-nhs"
+   },
+   {
+    "claim": "ex-c4-weight",
+    "record": "med:benefits-of-exercise-medlineplus"
+   },
+   {
+    "claim": "ex-c5-heart",
+    "record": "med:benefits-of-exercise-medlineplus"
+   },
+   {
+    "claim": "benefits-of-exercise-medlineplus-coverage",
+    "record": "med:benefits-of-exercise-medlineplus"
    },
    {
     "claim": "adhd-c7-lifestyle",
@@ -23877,6 +25305,14 @@
     "record": "med:diabetes-type-2"
    },
    {
+    "claim": "bg-c2-insulin",
+    "record": "med:blood-glucose-medlineplus"
+   },
+   {
+    "claim": "bg-c3-diabetes",
+    "record": "med:blood-glucose-medlineplus"
+   },
+   {
     "claim": "ap-c1-pancreas",
     "record": "med:acute-pancreatitis-nhs"
    },
@@ -23921,6 +25357,10 @@
    {
     "claim": "gerd-c6-when-to-seek-help",
     "record": "med:gastro-oesophageal-reflux-disease"
+   },
+   {
+    "claim": "ath-c6-nhs-risk",
+    "record": "med:atherosclerosis-medlineplus-nhs"
    },
    {
     "claim": "ed-c2-lifestyle",
@@ -23977,12 +25417,32 @@
     "record": "med:suspected-sepsis"
    },
    {
+    "claim": "bld-c2-roles",
+    "record": "med:blood-medlineplus"
+   },
+   {
     "claim": "an-mp-c1-artery",
     "record": "med:aneurysms-medlineplus"
    },
    {
+    "claim": "avm-c3-flow",
+    "record": "med:arteriovenous-malformations-medlineplus"
+   },
+   {
+    "claim": "avm-c4-damage",
+    "record": "med:arteriovenous-malformations-medlineplus"
+   },
+   {
     "claim": "ana-c4-coverage",
     "record": "med:anaphylaxis"
+   },
+   {
+    "claim": "ex-c5-heart",
+    "record": "med:benefits-of-exercise-medlineplus"
+   },
+   {
+    "claim": "ata-c2-causes",
+    "record": "med:ataxia-nhs"
    },
    {
     "claim": "wp-c1-ignite",
@@ -24121,6 +25581,10 @@
     "record": "med:noma-who"
    },
    {
+    "claim": "bm-mp-c4-treat",
+    "record": "med:birthmarks-medlineplus-nhs"
+   },
+   {
     "claim": "burns-medlineplus-coverage",
     "record": "med:burns-medlineplus"
    },
@@ -24195,6 +25659,18 @@
    {
     "claim": "ech-c5-treatment",
     "record": "med:echinococcosis-who"
+   },
+   {
+    "claim": "bi-c4-treat",
+    "record": "med:back-injuries-medlineplus"
+   },
+   {
+    "claim": "bps-c6-surgery",
+    "record": "med:bladder-pain-syndrome-nhs"
+   },
+   {
+    "claim": "bs-c5-procedure",
+    "record": "med:bladder-stones-nhs"
    },
    {
     "claim": "lbp-c6-treatment-overview",
@@ -24437,6 +25913,10 @@
     "record": "med:glaucoma"
    },
    {
+    "claim": "ast-c4-treat",
+    "record": "med:astigmatism-nhs"
+   },
+   {
     "claim": "lazy-c6-surgery",
     "record": "med:lazy-eye-nhs"
    },
@@ -24545,6 +26025,10 @@
    {
     "claim": "hf-c6-treatment-overview",
     "record": "med:heart-failure"
+   },
+   {
+    "claim": "asp-c5-immune",
+    "record": "med:aspergillosis-medlineplus-nhs"
    },
    {
     "claim": "wnv-c4-person",

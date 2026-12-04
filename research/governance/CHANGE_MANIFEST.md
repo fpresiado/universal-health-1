@@ -155,3 +155,16 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 | tools/build_indexes.py | A | DUPLICATE_PAIRS X-67 to X-69; RELATED_PAIRS X-70 to X-75 | current |
 | research/index/*.md, research/index/index.json, research/index/coverage_map.json, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at 684 records, pinned to e26e5a3; 1013 uncovered rows; 68 manual aliases unchanged | current |
 | .futureai/work_queue.md | A | B-GAP block regenerated (150 open lines); B-DATE-001 to B-DATE-004 and B-61-LOG requests | current |
+
+## Integration of B-GAP batches 78 to 84 (agent A, 2026-12-04; HEAD d8c0d0d, 736 records)
+
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| research/sources/CITATION_VALIDATION.md | A | section 23: 60 URLs of batches 78 to 84, all HTTP 200 | current |
+| research/sources/ACCURACY_SAMPLES.md | A | section 10: 35 claims read for batches 78 to 84, all faithful | current |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | rows X-76 to X-86 (4 duplicate, 7 related; cross-reference only) | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 736 records (HIGH 595, LOW 141); no conflicting, unverified or not-retrieved claims in batches 78 to 84 | current |
+| tools/build_indexes.py | A | DUPLICATE_PAIRS X-76 to X-79; RELATED_PAIRS X-80 to X-86 | current |
+| research/index/*.md, research/index/index.json, research/index/coverage_map.json, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at 736 records, pinned to d8c0d0d; 962 uncovered rows; 68 manual aliases unchanged | current |
+| research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 209 of 640; WHO 242 of 244; MedlinePlus 347 of 1005) | current |
+| .futureai/work_queue.md | A | B-GAP block regenerated (150 open lines) | current |

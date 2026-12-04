@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (24 claims)
+## 111 (25 claims)
 - `med:heart-failure` / `hf-c7-emergency`
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:concussion-nhs` / `concussion-nhs-coverage`
@@ -21,6 +21,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c9-urgent-and-emergency`
 - `med:bowel-cancer` / `bo-c3-urgent-advice`
 - `med:hearing-loss` / `hl-c4-when-to-seek-help`
+- `med:blepharitis-nhs` / `blepharitis-nhs-coverage`
 - `med:kidney-stones` / `ks-c7-urgent-advice`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
 - `med:ectopic-pregnancy` / `ep-c6-advice`
@@ -37,7 +38,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
 
-## 999 (38 claims)
+## 999 (39 claims)
 - `med:allergies-nhs` / `all-c3-anaphylaxis`
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -63,6 +64,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sepsis` / `sep-c5-urgent`
 - `med:toxic-shock-syndrome` / `tss-c3-action`
 - `med:tuberculosis` / `tb-c9-emergency`
+- `med:bakers-cyst-nhs` / `bc-c4-emergency`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:epilepsy` / `ep-c8-emergency`
 - `med:guillain-barre-nhs` / `gbs2-c6-ae`
@@ -77,7 +79,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## a&e (20 claims)
+## a&e (21 claims)
 - `med:pulmonary-embolism-medlineplus-nhs` / `pe-c7-urgent`
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
 - `med:animal-and-human-bites` / `ah-c2-advice`
@@ -88,6 +90,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:toxic-shock-syndrome` / `tss-c3-action`
 - `med:tuberculosis` / `tb-c9-emergency`
+- `med:bakers-cyst-nhs` / `bc-c4-emergency`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:guillain-barre-nhs` / `gbs2-c6-ae`
 - `med:headache-disorders` / `hd-c5-when-to-seek`
@@ -99,7 +102,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (45 claims)
+## emergency (46 claims)
 - `med:febrile-seizures` / `fs-c3-hospital`
 - `med:heart-attack-medlineplus-nhs` / `ha-c5-def`
 - `med:hemorrhagic-stroke-medlineplus` / `hemorrhagic-stroke-medlineplus-coverage`
@@ -126,6 +129,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:elder-abuse` / `ea-c10-response`
 - `med:angioplasty-medlineplus` / `angp-c5-emergency`
 - `med:aortic-aneurysm-medlineplus` / `aoa-c6-emergency`
+- `med:heart-rhythm-problems-nhs` / `heart-rhythm-problems-nhs-coverage`
 - `med:anaphylaxis` / `ana-c2-adrenaline`
 - `med:zika-virus-medlineplus-nhs-who` / `zika-c12-phe`
 - `med:depression` / `dep-c9-crisis`
@@ -146,13 +150,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (26 claims)
+## urgent (28 claims)
 - `med:heart-failure` / `hf-c7-emergency`
 - `med:pulmonary-embolism-medlineplus-nhs` / `pe-c7-urgent`
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:concussion-nhs` / `co-c4-urgent`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:elder-abuse` / `ea-c11-urgent`
+- `med:atherosclerosis-medlineplus-nhs` / `ath-c7-nhs-urgent`
 - `med:influenza-seasonal` / `flu-c6-risk-groups`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:toxic-shock-syndrome` / `tss-c2-onset`
@@ -166,6 +171,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c9-urgent-and-emergency`
 - `med:prostate-cancer` / `pc-c2-symptoms`
 - `med:hearing-loss` / `hl-c4-when-to-seek-help`
+- `med:blepharitis-nhs` / `blepharitis-nhs-coverage`
 - `med:kidney-stones` / `ks-c7-urgent-advice`
 - `med:kidney-stones` / `ks-g1-urgent-low-dose-ct`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`

@@ -7,6 +7,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## acetaminophen (1 claims)
 - `med:acute-bronchitis-medlineplus` / `ab-c7-treat`
 
+## adalimumab (1 claims)
+- `med:behcets-syndrome-medlineplus` / `behcets-syndrome-medlineplus-coverage`
+
 ## adrenaline (6 claims)
 - `med:allergies-nhs` / `all-c4-autoinjector`
 - `med:allergies-nhs` / `allergies-nhs-coverage`
@@ -88,7 +91,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 
-## insulin (17 claims)
+## insulin (19 claims)
 - `med:diabetes-and-pregnancy` / `dp-c1-def`
 - `med:diabetes-and-pregnancy` / `dp-c2-gdm`
 - `med:diabetes-and-pregnancy` / `diabetes-and-pregnancy-coverage`
@@ -103,6 +106,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-1` / `t1d-c6-treatment-overview`
 - `med:diabetes-type-2` / `t2d-c1-definition`
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
+- `med:blood-glucose-medlineplus` / `bg-c2-insulin`
+- `med:blood-glucose-medlineplus` / `bg-c3-diabetes`
 - `med:acute-pancreatitis-nhs` / `ap-c1-pancreas`
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`

@@ -13,7 +13,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:a1c-medlineplus` / `a1c-c5-frequency`
 - `med:a1c-medlineplus` / `a1c-c6-goal`
 
-## biopsy (18 claims)
+## biopsy (21 claims)
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:bile-duct-cancer-medlineplus` / `bd-c4-tests`
 - `med:bowel-cancer` / `bo-c5c-us-diagnosis`
@@ -29,11 +29,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stomach-cancer-medlineplus` / `stc-c4-diagnose`
 - `med:thymus-cancer-medlineplus` / `thy-c4-diagnose`
 - `med:vulvar-cancer-medlineplus` / `vul-c5-diagnose`
+- `med:biopsy-medlineplus` / `bio-p-c1-path`
+- `med:biopsy-medlineplus` / `bio-p-c2-cancer`
+- `med:biopsy-medlineplus` / `bio-p-c4-needle`
 - `med:prostate-cancer-screening` / `pcs-c4-guideline`
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (19 claims)
+## blood test (21 claims)
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
 - `med:animal-and-human-bites` / `ah-c4-blood`
 - `med:diabetes-children-teens` / `dct-c4-a1c`
@@ -41,6 +44,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:adrenal-gland-disorders-medlineplus` / `agd-c5-newborn`
 - `med:brucellosis-nhs-who` / `bru-c3-dx`
 - `med:chikungunya-medlineplus` / `chik-c6-test`
+- `med:schistosomiasis-nhs` / `sch-nhs-c6-diag`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:rheumatoid-arthritis` / `ra-g1-rheumatoid-factor-test`
 - `med:prostate-cancer` / `pc-c4-psa-test-and-when-to-seek-help`
@@ -52,9 +56,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:jaundice-babies` / `jb-c4-test`
 - `med:pre-eclampsia` / `pe-c5-tests-and-diagnosis`
 - `med:asthma` / `ast-c7-diagnosis`
+- `med:balanitis-nhs` / `bal-n-c4-tests`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (21 claims)
+## blood tests (22 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
 - `med:diabetes-overview` / `dm-c7-testing`
@@ -68,6 +73,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:osteoarthritis` / `oa-c4-diagnosis`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:migraine` / `mig-c6-diagnosis`
+- `med:balance-problems-medlineplus` / `bal-c5-tests`
 - `med:bile-duct-cancer-medlineplus` / `bd-c4-tests`
 - `med:kidney-stones` / `ks-c3-diagnosis`
 - `med:haemolytic-disease-fetus-newborn` / `hdfn-c2-tests`
@@ -140,8 +146,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## hba1c (1 claims)
 - `med:diabetes-type-1` / `t1d-c6-treatment-overview`
 
-## hearing test (3 claims)
+## hearing test (4 claims)
 - `med:newborn-screening` / `ns-c1-tests`
+- `med:balance-problems-medlineplus` / `bal-c5-tests`
 - `med:hearing-loss` / `hl-c4-when-to-seek-help`
 - `med:hearing-problems-children` / `hearing-problems-children-coverage`
 
@@ -149,8 +156,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-cancer` / `bc-c4-prevention`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 
-## mri (11 claims)
+## mri (12 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
+- `med:bakers-cyst-nhs` / `bc-c5-tests`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:migraine` / `mig-c6-diagnosis`
 - `med:parkinsons-disease` / `pd-g2-no-structural-mri-diagnosis`
@@ -179,11 +187,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c6-diagnosis`
 - `med:copd` / `cp-g3-spirometry-chronic-bronchitis`
 
-## ultrasound (15 claims)
+## ultrasound (16 claims)
 - `med:gallstones` / `gs-nice-investigation`
 - `med:gallstones` / `gs-nice-mrcp-eus`
 - `med:deep-vein-thrombosis` / `dvt-c3-ultrasound`
 - `med:tuberculosis` / `tb-c6-diagnosis`
+- `med:bakers-cyst-nhs` / `bc-c5-tests`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
 - `med:abdominal-aortic-aneurysm` / `aaa-c2-test`

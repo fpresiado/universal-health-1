@@ -129,6 +129,10 @@ DUPLICATE_PAIRS = [
     ("med:acoustic-neuroma-medlineplus", "med:acoustic-neuroma-nhs", "X-65"),
     ("med:sickle-cell-disease-medlineplus-nhs-who", "med:sickle-cell-disease", "X-59"),
     ("med:lazy-eye-nhs", "med:amblyopia-medlineplus", "X-67"),
+    ("med:bird-flu-medlineplus", "med:bird-flu-nhs", "X-76"),
+    ("med:schistosomiasis-nhs", "med:schistosomiasis-who", "X-77"),
+    ("med:arrhythmia-medlineplus", "med:heart-rhythm-problems-nhs", "X-78"),
+    ("med:behcets-disease-nhs", "med:behcets-syndrome-medlineplus", "X-79"),
     ("med:alzheimers-disease", "med:alzheimers-disease-medlineplus", "X-68"),
     ("med:alcohol-use-disorders", "med:alcohol-use-disorder-medlineplus", "X-69"),
 ]
@@ -148,6 +152,13 @@ RELATED_PAIRS = [
     ("med:allergic-rhinitis", "med:allergic-rhinitis-nhs", "X-73"),
     ("med:brain-aneurysm-nhs", "med:aneurysms-medlineplus", "X-74"),
     ("med:animal-diseases-medlineplus", "med:zoonoses-who", "X-75"),
+    ("med:asbestos-medlineplus", "med:asbestosis-nhs", "X-80"),
+    ("med:ataxia-nhs", "med:ataxia-telangiectasia-medlineplus", "X-81"),
+    ("med:autosomal-dominant-polycystic-kidney-disease-nhs", "med:autosomal-recessive-polycystic-kidney-disease-nhs", "X-82"),
+    ("med:bladder-stones-nhs", "med:kidney-stones", "X-83"),
+    ("med:benefits-of-exercise-medlineplus", "med:exercise-for-children", "X-84"),
+    ("med:arthritis-medlineplus-nhs", "med:rheumatoid-arthritis", "X-85"),
+    ("med:assistive-devices-medlineplus", "med:assistive-technology-who", "X-86"),
 ]
 
 

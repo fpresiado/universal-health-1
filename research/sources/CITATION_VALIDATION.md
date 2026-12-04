@@ -1513,3 +1513,72 @@ Scope: 37 record files, 41 source URLs (25 MedlinePlus, 16 NHS), all unique. HTT
 | 77 | med:aplastic-anaemia-medlineplus | https://medlineplus.gov/aplasticanemia.html | 200 | 2023-11-28 (medlineplus 'Last updated') |
 
 Result: 41 of 41 HTTP 200; 0 dates NOT FOUND. Note: the records' `accessed` dates were not compared with the page dates in this run.
+
+## 23. Citation run for records added in B-GAP batches 78 to 84 (committed records at d8c0d0d, 736 files)
+
+Scope: 52 record files, 60 source URLs (35 MedlinePlus, 25 NHS), all unique. HTTP status of every URL on 2026-12-04: 60 of 60 returned 200 (curl, redirects followed). No source in these records carries a `published` field. The page date from tools/citation_dates.py is shown for information.
+
+| Batch | Record | Source URL | HTTP | Page date (method) |
+|---|---|---|---|---|
+| 78 | med:arrhythmia-medlineplus | https://medlineplus.gov/arrhythmia.html | 200 | 2025-06-19 (medlineplus 'Last updated') |
+| 78 | med:arteriovenous-malformations-medlineplus | https://medlineplus.gov/arteriovenousmalformations.html | 200 | 2023-12-29 (medlineplus 'Last updated') |
+| 78 | med:arthritis-medlineplus-nhs | https://medlineplus.gov/arthritis.html | 200 | 2025-03-03 (medlineplus 'Last updated') |
+| 78 | med:arthritis-medlineplus-nhs | https://www.nhs.uk/conditions/arthritis/ | 200 | 2026-11-05 (nhs JSON-LD dateModified) |
+| 78 | med:artificial-limbs-medlineplus | https://medlineplus.gov/artificiallimbs.html | 200 | 2025-09-23 (medlineplus 'Last updated') |
+| 78 | med:asbestos-medlineplus | https://medlineplus.gov/asbestos.html | 200 | 2024-09-27 (medlineplus 'Last updated') |
+| 78 | med:asbestosis-nhs | https://www.nhs.uk/conditions/asbestosis/ | 200 | 2025-04-22 (nhs JSON-LD dateModified) |
+| 78 | med:aspergillosis-medlineplus-nhs | https://medlineplus.gov/aspergillosis.html | 200 | 2024-10-12 (medlineplus 'Last updated') |
+| 78 | med:aspergillosis-medlineplus-nhs | https://www.nhs.uk/conditions/aspergillosis/ | 200 | 2024-04-26 (nhs JSON-LD dateModified) |
+| 78 | med:heart-rhythm-problems-nhs | https://www.nhs.uk/conditions/arrhythmia/ | 200 | 2026-09-08 (nhs JSON-LD dateModified) |
+| 79 | med:assisted-living-medlineplus | https://medlineplus.gov/assistedliving.html | 200 | 2023-04-07 (medlineplus 'Last updated') |
+| 79 | med:assisted-reproductive-technology-medlineplus | https://medlineplus.gov/assistedreproductivetechnology.html | 200 | 2023-04-07 (medlineplus 'Last updated') |
+| 79 | med:assistive-devices-medlineplus | https://medlineplus.gov/assistivedevices.html | 200 | 2024-12-05 (medlineplus 'Last updated') |
+| 79 | med:astigmatism-nhs | https://www.nhs.uk/conditions/astigmatism/ | 200 | 2024-10-22 (nhs JSON-LD dateModified) |
+| 79 | med:ataxia-nhs | https://www.nhs.uk/conditions/ataxia/ | 200 | 2024-11-27 (nhs JSON-LD dateModified) |
+| 79 | med:ataxia-telangiectasia-medlineplus | https://medlineplus.gov/ataxiatelangiectasia.html | 200 | 2024-08-23 (medlineplus 'Last updated') |
+| 79 | med:atherosclerosis-medlineplus-nhs | https://medlineplus.gov/atherosclerosis.html | 200 | 2025-11-23 (medlineplus 'Last updated') |
+| 79 | med:atherosclerosis-medlineplus-nhs | https://www.nhs.uk/conditions/atherosclerosis/ | 200 | 2026-07-31 (nhs JSON-LD dateModified) |
+| 79 | med:athletes-foot-medlineplus-nhs | https://medlineplus.gov/athletesfoot.html | 200 | 2024-10-12 (medlineplus 'Last updated') |
+| 79 | med:athletes-foot-medlineplus-nhs | https://www.nhs.uk/conditions/athletes-foot/ | 200 | 2024-05-08 (nhs JSON-LD dateModified) |
+| 80 | med:attention-deficit-hyperactivity-disorder-medlineplus | https://medlineplus.gov/attentiondeficithyperactivitydisorder.html | 200 | 2023-10-17 (medlineplus 'Last updated') |
+| 80 | med:auditory-processing-disorder-nhs | https://www.nhs.uk/conditions/auditory-processing-disorder/ | 200 | 2026-04-14 (nhs JSON-LD dateModified) |
+| 80 | med:autoimmune-diseases-medlineplus | https://medlineplus.gov/autoimmunediseases.html | 200 | 2024-01-26 (medlineplus 'Last updated') |
+| 80 | med:autonomic-nervous-system-disorders-medlineplus | https://medlineplus.gov/autonomicnervoussystemdisorders.html | 200 | 2024-08-23 (medlineplus 'Last updated') |
+| 80 | med:autosomal-dominant-polycystic-kidney-disease-nhs | https://www.nhs.uk/conditions/autosomal-dominant-polycystic-kidney-disease-adpkd/ | 200 | 2026-09-29 (nhs JSON-LD dateModified) |
+| 80 | med:autosomal-recessive-polycystic-kidney-disease-nhs | https://www.nhs.uk/conditions/autosomal-recessive-polycystic-kidney-disease-arpkd/ | 200 | 2026-08-13 (nhs JSON-LD dateModified) |
+| 80 | med:b-vitamins-medlineplus | https://medlineplus.gov/bvitamins.html | 200 | 2021-09-23 (medlineplus 'Last updated') |
+| 80 | med:bird-flu-nhs | https://www.nhs.uk/conditions/bird-flu/ | 200 | 2025-12-09 (nhs JSON-LD dateModified) |
+| 81 | med:back-injuries-medlineplus | https://medlineplus.gov/backinjuries.html | 200 | 2026-09-03 (medlineplus 'Last updated') |
+| 81 | med:bacterial-infections-medlineplus | https://medlineplus.gov/bacterialinfections.html | 200 | 2024-09-27 (medlineplus 'Last updated') |
+| 81 | med:bad-breath-medlineplus | https://medlineplus.gov/badbreath.html | 200 | 2025-12-22 (medlineplus 'Last updated') |
+| 81 | med:bakers-cyst-nhs | https://www.nhs.uk/conditions/bakers-cyst/ | 200 | 2026-11-26 (nhs JSON-LD dateModified) |
+| 81 | med:balance-problems-medlineplus | https://medlineplus.gov/balanceproblems.html | 200 | 2025-11-16 (medlineplus 'Last updated') |
+| 81 | med:balanitis-nhs | https://www.nhs.uk/conditions/balanitis/ | 200 | 2026-03-23 (nhs JSON-LD dateModified) |
+| 81 | med:barotrauma-medlineplus | https://medlineplus.gov/barotrauma.html | 200 | 2026-09-10 (medlineplus 'Last updated') |
+| 81 | med:bartholins-cyst-nhs | https://www.nhs.uk/conditions/bartholins-cyst/ | 200 | 2026-05-12 (nhs JSON-LD dateModified) |
+| 82 | med:bedbugs-medlineplus-nhs | https://medlineplus.gov/bedbugs.html | 200 | 2023-05-11 (medlineplus 'Last updated') |
+| 82 | med:bedbugs-medlineplus-nhs | https://www.nhs.uk/conditions/bedbugs/ | 200 | 2026-05-05 (nhs JSON-LD dateModified) |
+| 82 | med:behcets-disease-nhs | https://www.nhs.uk/conditions/behcets-disease/ | 200 | 2026-06-02 (nhs JSON-LD dateModified) |
+| 82 | med:behcets-syndrome-medlineplus | https://medlineplus.gov/behcetssyndrome.html | 200 | 2025-12-10 (medlineplus 'Last updated') |
+| 82 | med:bells-palsy-medlineplus-nhs | https://medlineplus.gov/bellspalsy.html | 200 | 2025-11-30 (medlineplus 'Last updated') |
+| 82 | med:bells-palsy-medlineplus-nhs | https://www.nhs.uk/conditions/bells-palsy/ | 200 | 2024-11-27 (nhs JSON-LD dateModified) |
+| 82 | med:benefits-of-exercise-medlineplus | https://medlineplus.gov/benefitsofexercise.html | 200 | 2025-09-15 (medlineplus 'Last updated') |
+| 82 | med:bereavement-medlineplus | https://medlineplus.gov/bereavement.html | 200 | 2026-10-09 (medlineplus 'Last updated') |
+| 82 | med:bile-duct-diseases-medlineplus | https://medlineplus.gov/bileductdiseases.html | 200 | 2025-08-23 (medlineplus 'Last updated') |
+| 82 | med:schistosomiasis-nhs | https://www.nhs.uk/conditions/schistosomiasis/ | 200 | 2025-07-22 (nhs JSON-LD dateModified) |
+| 83 | med:biodefense-and-bioterrorism-medlineplus | https://medlineplus.gov/biodefenseandbioterrorism.html | 200 | 2026-09-07 (medlineplus 'Last updated') |
+| 83 | med:biopsy-medlineplus | https://medlineplus.gov/biopsy.html | 200 | 2025-11-18 (medlineplus 'Last updated') |
+| 83 | med:bird-flu-medlineplus | https://medlineplus.gov/birdflu.html | 200 | 2024-09-11 (medlineplus 'Last updated') |
+| 83 | med:birthmarks-medlineplus-nhs | https://medlineplus.gov/birthmarks.html | 200 | 2024-10-09 (medlineplus 'Last updated') |
+| 83 | med:birthmarks-medlineplus-nhs | https://www.nhs.uk/conditions/birthmarks/ | 200 | 2026-08-03 (nhs JSON-LD dateModified) |
+| 83 | med:bladder-pain-syndrome-nhs | https://www.nhs.uk/conditions/bladder-pain-syndrome/ | 200 | 2026-11-30 (nhs JSON-LD dateModified) |
+| 83 | med:bladder-stones-nhs | https://www.nhs.uk/conditions/bladder-stones/ | 200 | 2026-03-20 (nhs JSON-LD dateModified) |
+| 84 | med:blepharitis-nhs | https://www.nhs.uk/conditions/blepharitis/ | 200 | 2025-06-23 (nhs JSON-LD dateModified) |
+| 84 | med:blisters-medlineplus-nhs | https://medlineplus.gov/blisters.html | 200 | 2025-03-17 (medlineplus 'Last updated') |
+| 84 | med:blisters-medlineplus-nhs | https://www.nhs.uk/conditions/blisters/ | 200 | 2025-06-19 (nhs JSON-LD dateModified) |
+| 84 | med:blood-clots-medlineplus | https://medlineplus.gov/bloodclots.html | 200 | 2023-12-29 (medlineplus 'Last updated') |
+| 84 | med:blood-glucose-medlineplus | https://medlineplus.gov/bloodglucose.html | 200 | 2024-03-06 (medlineplus 'Last updated') |
+| 84 | med:blood-medlineplus | https://medlineplus.gov/blood.html | 200 | 2023-05-11 (medlineplus 'Last updated') |
+| 84 | med:low-blood-pressure-nhs | https://www.nhs.uk/conditions/low-blood-pressure-hypotension/ | 200 | 2025-07-09 (nhs JSON-LD dateModified) |
+
+Result: 60 of 60 HTTP 200; 0 dates NOT FOUND. Records' accessed dates were not compared with page dates in this run.

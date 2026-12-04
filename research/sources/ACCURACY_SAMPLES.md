@@ -739,3 +739,47 @@ Sampling: five records per batch drawn at random (seed 73077), one claim per rec
 | 77 | med:aplastic-anaemia-medlineplus | apl-c1-def | MedlinePlus says aplastic anaemia is a rare but serious blood disorder in which the bone marrow does not make  | faithful |
 
 Result: 25 claims read, 25 faithful, 0 errors, 0 unsupported. Records: 37 committed in batches 73 to 77.
+
+## 10. B-GAP batches 78 to 84: five claims per batch read by agent A (HEAD d8c0d0d, 52 new records)
+
+Sampling: five records per batch drawn at random (seed 78084), one factual claim per record; coverage notes were excluded. Each claim was read against the cached page text (curl, 2026-12-04). Where the best-matching sentence was partial, the full page text was searched (for example balanitis examination, atherosclerosis plaque, gout, assisted living size, dysautonomia course, blood glucose definition); all were supported in full text.
+
+| Batch | Record | Claim id | Claim (short) | Verdict |
+|---|---|---|---|---|
+| 78 | med:asbestos-medlineplus | asb-c3-scar | MedlinePlus says if a person breathes in high levels of asbestos over a long period, the fibres can build up i | faithful |
+| 78 | med:asbestosis-nhs | asbs-c6-refer | NHS says a GP may refer a person to a specialist in lung diseases for more tests if they think the person migh | faithful |
+| 78 | med:artificial-limbs-medlineplus | prost-c3-function | MedlinePlus says some artificial limbs let people function nearly as well as before. | faithful |
+| 78 | med:heart-rhythm-problems-nhs | hrp-c1-gp | NHS says a heart rhythm problem might not be serious, but a person should see a GP if they think they are havi | faithful |
+| 78 | med:arthritis-medlineplus-nhs | art-c7-gout | NHS says gout often affects the big toe joint, which can be painful, swollen and hot, and the chance of gettin | faithful |
+| 79 | med:ataxia-telangiectasia-medlineplus | at-c4-treat | MedlinePlus says treatments include injections to strengthen the immune system, physical and speech therapy, a | faithful |
+| 79 | med:atherosclerosis-medlineplus-nhs | ath-c2-plaque | MedlinePlus says plaque is a sticky substance made up of cholesterol, fat, blood cells, calcium and other subs | faithful |
+| 79 | med:assistive-devices-medlineplus | asdev-c1-def | MedlinePlus says assistive devices are tools, products or equipment that can help a person perform tasks and a | faithful |
+| 79 | med:ataxia-nhs | ata-c6-life | NHS says life expectancy is generally shorter than normal for people with hereditary ataxia, although some peo | faithful |
+| 79 | med:assisted-living-medlineplus | al-c4-size | MedlinePlus says assisted living facilities vary in size, from as few as 25 residents to 120 residents or more | faithful |
+| 80 | med:autonomic-nervous-system-disorders-medlineplus | ans-c2-course | MedlinePlus says some types of autonomic nervous system disorder are temporary, but many worsen over time. | faithful |
+| 80 | med:attention-deficit-hyperactivity-disorder-medlineplus | adhd-c4-hyper | MedlinePlus says in the type with both hyperactivity and impulsivity, people feel a need to always be moving,  | faithful |
+| 80 | med:autosomal-recessive-polycystic-kidney-disease-nhs | arpkd-c4-kidney | NHS says ARPKD disrupts the development of the kidneys and liver, and over time the cysts cause the kidneys to | faithful |
+| 80 | med:bird-flu-nhs | bf-c2-global | NHS says bird flu is found throughout the world, including the UK, but most infections in humans have happened | faithful |
+| 80 | med:autoimmune-diseases-medlineplus | aid-c1-immune | MedlinePlus says the immune system protects the body from disease and infection by attacking germs such as vir | faithful |
+| 81 | med:bad-breath-medlineplus | bb-c5-medicine | MedlinePlus says some diseases and medicines can cause a specific breath odour. | faithful |
+| 81 | med:bartholins-cyst-nhs | bart-c1-age | NHS says Bartholin's cysts usually affect women aged between 20 and 50 years. | faithful |
+| 81 | med:balanitis-nhs | bal-n-c4-tests | NHS says a doctor or nurse will look at the penis and ask questions, and if symptoms are severe they may sugge | faithful |
+| 81 | med:back-injuries-medlineplus | bi-c5-prevent | MedlinePlus says some back injuries might be prevented by maintaining a healthy weight, lifting objects with t | faithful |
+| 81 | med:bakers-cyst-nhs | bc-c3-gp | NHS says any lump should be checked by a GP, and the lump may get better on its own or by treating the conditi | faithful |
+| 82 | med:bile-duct-diseases-medlineplus | bd-c1-function | MedlinePlus says when a person eats, the gallbladder pushes bile into tubes called bile ducts, and bile also h | faithful |
+| 82 | med:behcets-syndrome-medlineplus | beh-mp-c2-age | MedlinePlus says Behcet's syndrome mainly affects people in their 20s and 30s. | faithful |
+| 82 | med:schistosomiasis-nhs | sch-nhs-c4-timing | NHS says other symptoms can start at any time after infection, but usually happen 2 to 12 weeks later. | faithful |
+| 82 | med:behcets-disease-nhs | beh-nhs-c3-settle | NHS says over time some symptoms can settle down and become less troublesome, although they may never resolve  | faithful |
+| 82 | med:bereavement-medlineplus | ber-c4-duration | MedlinePlus says how long bereavement lasts can depend on how close the person was to the person who died, whe | faithful |
+| 83 | med:biopsy-medlineplus | bio-p-c1-path | MedlinePlus says a doctor called a pathologist looks at the cells or tissue removed in a biopsy under a micros | faithful |
+| 83 | med:bladder-pain-syndrome-nhs | bps-c1-cure | NHS says there is currently no cure for bladder pain syndrome (BPS), but treatments can help manage the sympto | faithful |
+| 83 | med:birthmarks-medlineplus-nhs | bm-nhs-c6-harmless | NHS says most birthmarks are harmless and disappear without treatment, but some may need to be treated. | faithful |
+| 83 | med:biodefense-and-bioterrorism-medlineplus | bio-c2-spread | MedlinePlus says biological agents spread through the air, water or food, and they do not cause illness for se | faithful |
+| 83 | med:bladder-stones-nhs | bs-c4-cause | NHS says a person will also need treatment for what is causing the bladder stones, to stop them coming back. | faithful |
+| 84 | med:blepharitis-nhs | blep-c1-serious | NHS says blepharitis is not usually serious and can often be treated by washing the eyelids every day. | faithful |
+| 84 | med:blood-clots-medlineplus | bc-c2-healing | MedlinePlus says the body forms a blood clot to stop bleeding after an injury, and usually breaks it down and  | faithful |
+| 84 | med:blood-medlineplus | bld-c3-marrow | MedlinePlus says bone marrow, the spongy material inside the bones, makes new blood cells, and blood cells con | faithful |
+| 84 | med:low-blood-pressure-nhs | lbp-c4-causes | NHS says low blood pressure can be because a person is fit and healthy, can be inherited from their parents, o | faithful |
+| 84 | med:blood-glucose-medlineplus | bg-c1-define | MedlinePlus says blood glucose, or blood sugar, is the main sugar found in the blood, and most food is broken  | faithful |
+
+Result: 35 claims read, 35 faithful, 0 errors, 0 unsupported.

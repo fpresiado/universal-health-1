@@ -41,7 +41,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:allergic-rhinitis-nhs`
 - `med:allergies-nhs`
 
-## cardiovascular (21)
+## cardiovascular (22)
 - `med:acute-coronary-syndromes`
 - `med:atrial-fibrillation`
 - `med:blood-pressure-medicines`
@@ -57,6 +57,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:hypertension-adult`
 - `med:hypertension-who`
 - `med:ischemic-stroke-medlineplus`
+- `med:low-blood-pressure-nhs`
 - `med:pulmonary-embolism-medlineplus-nhs`
 - `med:rheumatic-heart-disease-who`
 - `med:statins`
@@ -76,7 +77,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:hereditary-haemorrhagic-telangiectasia`
 - `med:thalassaemia`
 
-## dental-oral-health (9)
+## dental-oral-health (10)
+- `med:bad-breath-medlineplus`
 - `med:child-dental-health`
 - `med:dental-caries-silver-diamine-fluoride`
 - `med:gum-disease`
@@ -87,11 +89,13 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sealant-versus-fluoride-varnish`
 - `med:sugars-dental-caries-who`
 
-## dermatology (10)
+## dermatology (12)
 - `med:acanthosis-nigricans-nhs`
 - `med:acne`
 - `med:actinic-keratoses-nhs`
 - `med:atopic-eczema`
+- `med:birthmarks-medlineplus-nhs`
+- `med:blisters-medlineplus-nhs`
 - `med:hives`
 - `med:psoriasis`
 - `med:ringworm-who`
@@ -99,8 +103,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:scabies-medlineplus-nhs-who`
 - `med:tungiasis-who`
 
-## ear-nose-throat (1)
+## ear-nose-throat (2)
 - `med:adenoids-medlineplus`
+- `med:auditory-processing-disorder-nhs`
 
 ## emergency-injury (28)
 - `med:acid-and-chemical-burns`
@@ -152,20 +157,22 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:hypothyroidism`
 - `med:obesity-adults`
 
-## endocrinology (5)
+## endocrinology (6)
 - `med:a1c-medlineplus`
 - `med:acromegaly-nhs`
 - `med:addison-disease-medlineplus`
 - `med:addisons-disease-nhs`
 - `med:adrenal-gland-disorders-medlineplus`
+- `med:blood-glucose-medlineplus`
 
 ## environmental-health (2)
 - `med:air-pollution-medlineplus`
 - `med:wildfires-medlineplus-who`
 
-## environmental-occupational (31)
+## environmental-occupational (32)
 - `med:ambient-air-pollution-who`
 - `med:arsenic-medlineplus-who`
+- `med:asbestos-medlineplus`
 - `med:asbestos-related-disease`
 - `med:biodiversity-who`
 - `med:chemical-emergencies`
@@ -199,7 +206,7 @@ Folders are the classification used by the records. Each folder is listed with i
 ## epidemiology (1)
 - `med:top-10-causes-of-death-who`
 
-## gastroenterology (8)
+## gastroenterology (9)
 - `med:abdominal-pain-medlineplus`
 - `med:achalasia-nhs`
 - `med:acute-cholecystitis-nhs`
@@ -208,6 +215,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:alcohol-related-liver-disease-nhs`
 - `med:anal-disorders-medlineplus`
 - `med:anal-fistula-nhs`
+- `med:bile-duct-diseases-medlineplus`
 
 ## gastrointestinal (16)
 - `med:appendicitis`
@@ -227,11 +235,12 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:reflux-in-infants`
 - `med:salmonella-who`
 
-## genetics (4)
+## genetics (5)
 - `med:albinism-nhs`
 - `med:alpha-1-antitrypsin-deficiency-medlineplus`
 - `med:androgen-insensitivity-syndrome-nhs`
 - `med:angelman-syndrome-nhs`
+- `med:ataxia-telangiectasia-medlineplus`
 
 ## geriatric (10)
 - `med:ageing-and-health`
@@ -245,11 +254,13 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:lewy-body-dementia-medlineplus`
 - `med:vascular-dementia`
 
-## haematology (15)
+## haematology (17)
 - `med:amyloidosis-medlineplus-nhs`
 - `med:antiphospholipid-syndrome-nhs`
 - `med:aplastic-anaemia-medlineplus`
 - `med:bleeding-disorders`
+- `med:blood-clots-medlineplus`
+- `med:blood-medlineplus`
 - `med:blood-safety-and-availability-who`
 - `med:chronic-lymphocytic-leukaemia`
 - `med:chronic-lymphocytic-leukaemia-medlineplus`
@@ -276,11 +287,15 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:universal-health-coverage-who`
 - `med:urban-health-who`
 
-## heart-and-circulation (5)
+## heart-and-circulation (9)
 - `med:aneurysms-medlineplus`
 - `med:angina-medlineplus-nhs`
 - `med:angioplasty-medlineplus`
 - `med:aortic-aneurysm-medlineplus`
+- `med:arrhythmia-medlineplus`
+- `med:arteriovenous-malformations-medlineplus`
+- `med:atherosclerosis-medlineplus-nhs`
+- `med:heart-rhythm-problems-nhs`
 - `med:oedema-nhs`
 
 ## immunisation (11)
@@ -296,6 +311,11 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:vaccine-safety`
 - `med:vaccines-overview`
 
+## immunology (3)
+- `med:autoimmune-diseases-medlineplus`
+- `med:behcets-disease-nhs`
+- `med:behcets-syndrome-medlineplus`
+
 ## immunology-allergy (7)
 - `med:allergic-rhinitis`
 - `med:anaphylaxis`
@@ -305,7 +325,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:food-allergy`
 - `med:steroids`
 
-## infectious-disease (100)
+## infectious-disease (108)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -313,6 +333,13 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:antibiotic-resistance`
 - `med:antibiotics`
 - `med:antimicrobial-resistance-who`
+- `med:aspergillosis-medlineplus-nhs`
+- `med:athletes-foot-medlineplus-nhs`
+- `med:bacterial-infections-medlineplus`
+- `med:bedbugs-medlineplus-nhs`
+- `med:biodefense-and-bioterrorism-medlineplus`
+- `med:bird-flu-medlineplus`
+- `med:bird-flu-nhs`
 - `med:botulism-medlineplus-nhs-who`
 - `med:brucellosis-nhs-who`
 - `med:buruli-ulcer-who`
@@ -386,6 +413,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:rsv-nhs`
 - `med:rsv-who`
 - `med:rubella-medlineplus-who`
+- `med:schistosomiasis-nhs`
 - `med:schistosomiasis-who`
 - `med:sepsis`
 - `med:sexually-transmitted-infections`
@@ -407,11 +435,23 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:zika-virus-medlineplus-nhs-who`
 - `med:zoonoses-who`
 
-## injury-and-poisoning (1)
+## injury-and-poisoning (3)
 - `med:ankle-injuries-medlineplus`
+- `med:back-injuries-medlineplus`
+- `med:barotrauma-medlineplus`
 
-## lungs-and-breathing (1)
+## kidneys-and-urinary (4)
+- `med:autosomal-dominant-polycystic-kidney-disease-nhs`
+- `med:autosomal-recessive-polycystic-kidney-disease-nhs`
+- `med:bladder-pain-syndrome-nhs`
+- `med:bladder-stones-nhs`
+
+## lifestyle (1)
+- `med:benefits-of-exercise-medlineplus`
+
+## lungs-and-breathing (2)
 - `med:acute-bronchitis-medlineplus`
+- `med:asbestosis-nhs`
 
 ## mens-health (6)
 - `med:benign-prostatic-hyperplasia-alpha-blockers`
@@ -421,7 +461,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:lower-urinary-tract-symptoms-men`
 - `med:prostatitis`
 
-## mental-health (57)
+## mental-health (59)
 - `med:adhd-adults-nhs`
 - `med:adhd-children-nhs`
 - `med:adolescent-mental-health-who`
@@ -431,8 +471,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:antidepressants`
 - `med:anxiety-disorders-who`
 - `med:anxiety-medlineplus`
+- `med:attention-deficit-hyperactivity-disorder-medlineplus`
 - `med:autism-spectrum-disorder-medlineplus`
 - `med:autism-spectrum-disorders-who`
+- `med:bereavement-medlineplus`
 - `med:bipolar-disorder`
 - `med:bipolar-disorder-medlineplus`
 - `med:child-behaviour-disorders`
@@ -483,7 +525,8 @@ Folders are the classification used by the records. Each folder is listed with i
 ## metabolic (1)
 - `med:amino-acid-metabolism-disorders-medlineplus`
 
-## musculoskeletal (8)
+## musculoskeletal (9)
+- `med:bakers-cyst-nhs`
 - `med:fragility-fractures-who`
 - `med:frozen-shoulder`
 - `med:gout`
@@ -504,16 +547,21 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:seizures`
 - `med:subarachnoid-haemorrhage`
 
-## neurology (6)
+## neurology (10)
 - `med:acoustic-neuroma-medlineplus`
 - `med:acoustic-neuroma-nhs`
 - `med:acute-flaccid-myelitis-medlineplus`
 - `med:amyotrophic-lateral-sclerosis-medlineplus`
 - `med:aphasia-medlineplus-nhs`
+- `med:ataxia-nhs`
+- `med:autonomic-nervous-system-disorders-medlineplus`
+- `med:balance-problems-medlineplus`
+- `med:bells-palsy-medlineplus-nhs`
 - `med:brain-aneurysm-nhs`
 
-## nutrition (15)
+## nutrition (16)
 - `med:antioxidants-medlineplus`
+- `med:b-vitamins-medlineplus`
 - `med:child-nutrition`
 - `med:dehydration`
 - `med:food-additives-who`
@@ -598,8 +646,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:wilms-tumour-medlineplus`
 - `med:womb-cancer-nhs`
 
-## ophthalmology (2)
+## ophthalmology (4)
 - `med:amblyopia-medlineplus`
+- `med:astigmatism-nhs`
+- `med:blepharitis-nhs`
 - `med:lazy-eye-nhs`
 
 ## ophthalmology-ent (8)
@@ -619,6 +669,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:palliative-care-overview`
 - `med:safe-opioid-use`
 - `med:strong-opioids-palliative`
+
+## pathology (1)
+- `med:biopsy-medlineplus`
 
 ## perioperative-care (2)
 - `med:after-surgery-medlineplus`
@@ -661,7 +714,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:self-care-who`
 - `med:social-determinants-health-who`
 
-## rehabilitation (11)
+## rehabilitation (13)
+- `med:artificial-limbs-medlineplus`
+- `med:assistive-devices-medlineplus`
 - `med:assistive-technology-who`
 - `med:broken-hip`
 - `med:cardiac-rehabilitation-heart-failure`
@@ -732,8 +787,15 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:pneumonia`
 - `med:pulmonary-embolism`
 
-## rheumatology (1)
+## rheumatology (2)
 - `med:ankylosing-spondylitis-medlineplus-nhs`
+- `med:arthritis-medlineplus-nhs`
+
+## sexual-health (1)
+- `med:balanitis-nhs`
+
+## social-care (1)
+- `med:assisted-living-medlineplus`
 
 ## substance-use (3)
 - `med:alcohol-medlineplus`
@@ -778,9 +840,11 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:detached-retina`
 - `med:myopia-outdoor-time`
 
-## womens-health (16)
+## womens-health (18)
 - `med:adenomyosis-nhs`
+- `med:assisted-reproductive-technology-medlineplus`
 - `med:bacterial-vaginosis-nhs-who`
+- `med:bartholins-cyst-nhs`
 - `med:emergency-contraception`
 - `med:endometriosis`
 - `med:endometriosis-medlineplus`

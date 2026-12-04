@@ -9,6 +9,7 @@ Terms in parentheses in record titles (as the record writes them).
 - addendum July 2025 — `med:childhood-immunisation-schedules`
 - AFib — `med:atrial-fibrillation`
 - American trypanosomiasis — `med:chagas-disease-who`
+- arrhythmia — `med:heart-rhythm-problems-nhs`
 - atopic dermatitis — `med:atopic-eczema`
 - AUD — `med:alcohol-use-disorder-medlineplus`
 - AUD — `med:alcohol-use-disorder-treatment-medlineplus`
@@ -89,12 +90,39 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:anxiety-medlineplus`
 - MedlinePlus — `med:aortic-aneurysm-medlineplus`
 - MedlinePlus — `med:aplastic-anaemia-medlineplus`
+- MedlinePlus — `med:arrhythmia-medlineplus`
+- MedlinePlus — `med:arteriovenous-malformations-medlineplus`
+- MedlinePlus — `med:artificial-limbs-medlineplus`
+- MedlinePlus — `med:asbestos-medlineplus`
+- MedlinePlus — `med:assisted-living-medlineplus`
+- MedlinePlus — `med:assisted-reproductive-technology-medlineplus`
+- MedlinePlus — `med:assistive-devices-medlineplus`
 - MedlinePlus — `med:asthma-children-medlineplus`
+- MedlinePlus — `med:ataxia-telangiectasia-medlineplus`
+- MedlinePlus — `med:attention-deficit-hyperactivity-disorder-medlineplus`
 - MedlinePlus — `med:autism-spectrum-disorder-medlineplus`
+- MedlinePlus — `med:autoimmune-diseases-medlineplus`
+- MedlinePlus — `med:autonomic-nervous-system-disorders-medlineplus`
+- MedlinePlus — `med:b-vitamins-medlineplus`
+- MedlinePlus — `med:back-injuries-medlineplus`
+- MedlinePlus — `med:bacterial-infections-medlineplus`
+- MedlinePlus — `med:bad-breath-medlineplus`
+- MedlinePlus — `med:balance-problems-medlineplus`
+- MedlinePlus — `med:barotrauma-medlineplus`
+- MedlinePlus — `med:behcets-syndrome-medlineplus`
+- MedlinePlus — `med:benefits-of-exercise-medlineplus`
 - MedlinePlus — `med:benign-tumours-medlineplus`
+- MedlinePlus — `med:bereavement-medlineplus`
 - MedlinePlus — `med:bile-duct-cancer-medlineplus`
+- MedlinePlus — `med:bile-duct-diseases-medlineplus`
+- MedlinePlus — `med:biodefense-and-bioterrorism-medlineplus`
+- MedlinePlus — `med:biopsy-medlineplus`
 - MedlinePlus — `med:bipolar-disorder-medlineplus`
+- MedlinePlus — `med:bird-flu-medlineplus`
 - MedlinePlus — `med:bladder-cancer-medlineplus`
+- MedlinePlus — `med:blood-clots-medlineplus`
+- MedlinePlus — `med:blood-glucose-medlineplus`
+- MedlinePlus — `med:blood-medlineplus`
 - MedlinePlus — `med:bone-cancer-medlineplus`
 - MedlinePlus — `med:brain-tumors-medlineplus`
 - MedlinePlus — `med:burns-medlineplus`
@@ -190,6 +218,14 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus, NHS — `med:angina-medlineplus-nhs`
 - MedlinePlus, NHS — `med:ankylosing-spondylitis-medlineplus-nhs`
 - MedlinePlus, NHS — `med:aphasia-medlineplus-nhs`
+- MedlinePlus, NHS — `med:arthritis-medlineplus-nhs`
+- MedlinePlus, NHS — `med:aspergillosis-medlineplus-nhs`
+- MedlinePlus, NHS — `med:atherosclerosis-medlineplus-nhs`
+- MedlinePlus, NHS — `med:athletes-foot-medlineplus-nhs`
+- MedlinePlus, NHS — `med:bedbugs-medlineplus-nhs`
+- MedlinePlus, NHS — `med:bells-palsy-medlineplus-nhs`
+- MedlinePlus, NHS — `med:birthmarks-medlineplus-nhs`
+- MedlinePlus, NHS — `med:blisters-medlineplus-nhs`
 - MedlinePlus, NHS — `med:breastfeeding`
 - MedlinePlus, NHS — `med:heart-attack-medlineplus-nhs`
 - MedlinePlus, NHS — `med:medication-safety-overview`
@@ -235,6 +271,20 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:angioedema`
 - NHS — `med:animal-and-human-bites`
 - NHS — `med:antiphospholipid-syndrome-nhs`
+- NHS — `med:asbestosis-nhs`
+- NHS — `med:astigmatism-nhs`
+- NHS — `med:ataxia-nhs`
+- NHS — `med:auditory-processing-disorder-nhs`
+- NHS — `med:autosomal-dominant-polycystic-kidney-disease-nhs`
+- NHS — `med:autosomal-recessive-polycystic-kidney-disease-nhs`
+- NHS — `med:bakers-cyst-nhs`
+- NHS — `med:balanitis-nhs`
+- NHS — `med:bartholins-cyst-nhs`
+- NHS — `med:behcets-disease-nhs`
+- NHS — `med:bird-flu-nhs`
+- NHS — `med:bladder-pain-syndrome-nhs`
+- NHS — `med:bladder-stones-nhs`
+- NHS — `med:blepharitis-nhs`
 - NHS — `med:bowel-cancer-screening`
 - NHS — `med:brain-aneurysm-nhs`
 - NHS — `med:brain-tumours-nhs`
@@ -258,12 +308,14 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:guillain-barre-nhs`
 - NHS — `med:haemophilia`
 - NHS — `med:hantavirus-nhs`
+- NHS — `med:heart-rhythm-problems-nhs`
 - NHS — `med:herbal-medicines-safety`
 - NHS — `med:infertility`
 - NHS — `med:iron-deficiency-anaemia-adults`
 - NHS — `med:japanese-encephalitis-nhs`
 - NHS — `med:lazy-eye-nhs`
 - NHS — `med:listeriosis-nhs`
+- NHS — `med:low-blood-pressure-nhs`
 - NHS — `med:mouth-ulcers`
 - NHS — `med:nasopharyngeal-cancer-nhs`
 - NHS — `med:nephrotic-syndrome`
@@ -272,6 +324,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:oedema-nhs`
 - NHS — `med:prostatitis`
 - NHS — `med:rsv-nhs`
+- NHS — `med:schistosomiasis-nhs`
 - NHS — `med:sleep-apnoea-nhs`
 - NHS — `med:sleep-paralysis-nhs`
 - NHS — `med:tension-headaches`
