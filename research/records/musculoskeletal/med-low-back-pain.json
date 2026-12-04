@@ -157,6 +157,39 @@
       "jurisdiction": "Not applicable (coverage statement)",
       "evidence": "insufficient",
       "limitations": "Coverage statement. Sources checked: src-who-low-back-pain, src-nhs-back-pain, src-medlineplus-back-pain, src-who-musculoskeletal, src-nice-ng59. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    },
+    {
+      "id": "lbp-p3-geriatric",
+      "text": "The WHO low back pain fact sheet says the prevalence and disability impact of low back pain are greatest among older people aged 80 to 85 years.",
+      "source_ids": [
+        "src-who-low-back-pain"
+      ],
+      "population": "Older adults",
+      "jurisdiction": "International (WHO fact sheet)",
+      "evidence": "insufficient",
+      "limitations": "Not clinically reviewed. Stated on the cited page as read 2026-12-04 (paraphrased from the text read). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lbp-p3-contraindication",
+      "text": "NICE NG59 says to consider weak opioids for acute low back pain only if an NSAID is contraindicated, not tolerated or has been ineffective.",
+      "source_ids": [
+        "src-nice-ng59"
+      ],
+      "population": "Adults with acute low back pain",
+      "jurisdiction": "England, Wales and Northern Ireland (NICE guideline)",
+      "evidence": "insufficient",
+      "limitations": "Not clinically reviewed. Stated on the cited page as read 2026-12-04 (paraphrased from the text read). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "p3-not-covered-a6",
+      "text": "Not covered by the sources read for this record: drug interactions.",
+      "source_ids": [
+        "src-who-low-back-pain"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-who-low-back-pain, src-nhs-back-pain, src-medlineplus-back-pain, src-who-musculoskeletal, src-nice-ng59. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: coverage statement, not a source claim; no evidence grade applies. Evidence grade stated by the cited source: none. Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

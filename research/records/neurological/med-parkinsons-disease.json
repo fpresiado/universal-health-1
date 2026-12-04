@@ -162,6 +162,28 @@
       "jurisdiction": "Not applicable (coverage statement)",
       "evidence": "insufficient",
       "limitations": "Coverage statement. Sources checked: src-who-parkinson, src-nhs-parkinsons, src-medlineplus-parkinsons, src-nice-ng71. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    },
+    {
+      "id": "pd-p3-contraindication",
+      "text": "NICE NG71 points clinicians to MHRA guidance on warnings and contraindications for ergot-derived dopamine agonists.",
+      "source_ids": [
+        "src-nice-ng71"
+      ],
+      "population": "People with Parkinson's disease taking ergot-derived dopamine agonists",
+      "jurisdiction": "England, Wales and Northern Ireland (NICE guideline)",
+      "evidence": "insufficient",
+      "limitations": "Not clinically reviewed. Stated on the cited page as read 2026-12-04 (paraphrased from the text read). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pd-p3-interaction",
+      "text": "NICE NG71 says that when fludrocortisone is considered in place of midodrine, its safety profile, in particular its cardiac risk and potential interactions with other drugs, should be taken into account.",
+      "source_ids": [
+        "src-nice-ng71"
+      ],
+      "population": "People with Parkinson's disease and symptomatic orthostatic hypotension",
+      "jurisdiction": "England, Wales and Northern Ireland (NICE guideline)",
+      "evidence": "insufficient",
+      "limitations": "Not clinically reviewed. Stated on the cited page as read 2026-12-04 (paraphrased from the text read). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
