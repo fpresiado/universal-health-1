@@ -220,3 +220,17 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 | research/index/*.md, research/index/index.json, research/index/coverage_map.json, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at 1033 records, pinned to 32314cf; 674 uncovered rows; 68 manual aliases unchanged | current |
 | research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 350 of 640; WHO 242 of 244; MedlinePlus 526 of 1005) | current |
 | .futureai/work_queue.md | A | B-GAP block regenerated (150 open lines) | current |
+
+## Integration of B-GAP batches 129 to 135 (agent A, 2026-12-04; HEAD 78da82e, 1085 records)
+
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| research/sources/CITATION_VALIDATION.md | A | section 28: 53 URLs of batches 129 to 135, all HTTP 200, dates extracted per host; no source has a published field | current |
+| research/sources/ACCURACY_SAMPLES.md | A | section 15 (167 claims of batches 90 to 124 read manually, 0 mismatches; section 12 superseded); section 16 (3 batch 127 records); section 17 (35 claims of batches 129 to 135: 34 faithful, 1 scope mismatch B-ACC-001) | current |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | rows X-135 to X-159 (10 duplicate, 15 related; topic match only); batch paragraph; next number X-160 | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 1085 records (HIGH 836, LOW 249) | current |
+| tools/build_indexes.py | A | DUPLICATE_PAIRS X-135 to X-144; RELATED_PAIRS X-145 to X-159 | current |
+| research/index/*.md, research/index/index.json, research/index/coverage_map.json, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at 78da82e (1085 records; index check OK; validator 1085 inspected, exit 0) | current |
+| research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 363 of 640, 396 with aliases; WHO 242 of 244; MedlinePlus 566 of 1005, 574 with aliases) | current |
+| .futureai/work_queue.md | A | open requests block at the top of the B queue (B-DATE-001 to 003, B-61-LOG re-checked and still open; B-ACC-001 new); B-GAP block regenerated (150 open lines); integration entry | current |
+| .futureai/DECISIONS_AND_BLOCKED.md | A | D-053 | current |

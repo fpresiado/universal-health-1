@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1033 committed records at HEAD 32314cf)
+## 4. Record review priority (generated 2026-12-04 from the 1085 committed records at HEAD 78da82e)
 
-Priority counts: HIGH 800, MEDIUM 0, LOW 233 (1033 records). Base set (211 records, before B-GAP batch 1): HIGH 168, LOW 43. B-GAP batches 1 to 20 (131): HIGH 129, LOW 2. B-GAP batches 21 to 37 (110): HIGH 94, LOW 16. B-GAP batches 38 to 57 (114): HIGH 88, LOW 26. B-GAP batches 62 to 72 (81 records; batches 58 to 61 added aliases only): HIGH 65, LOW 16. B-GAP batches 73 to 77 (37 records): HIGH 22, LOW 15. B-GAP batches 78 to 84 (52 records): HIGH 29, LOW 23. B-GAP batches 78 to 84 (52 records): HIGH 29, LOW 23. B-GAP batches 85 to 89 (31 records): HIGH 23, LOW 8. B-GAP batches 90 to 124 (238 records): HIGH 157, LOW 81. B-GAP batches 125 and 126 (15 records): HIGH 14, LOW 1. B-GAP batches 127 and 128 (13 records): HIGH 11, LOW 2.
+Priority counts: HIGH 836, MEDIUM 0, LOW 249 (1085 records). Records committed before this pass (1033 at 32314cf): HIGH 800, LOW 233. B-GAP batches 129 to 135 (52 records, added since 32314cf): HIGH 36, LOW 16.
 
 HIGH = safety-priority record. The rule has three parts, any one of which is enough: (a) the record is in the safety folder list; (b) a claim's text matches the keyword list (medicine, dose, drug, overdose, poison, self-harm, pregnancy, breastfeeding, infant, child, newborn, paediatric, emergency, emergency numbers, interaction, contraindication, herbal, supplement, antibiotic, vaccine, cancer, tumour); (c) a claim carries dose text: a number followed by mg, mcg, µg, g, ml, mL, units, IU, mmol or %, or the words dose, dosage or dosing. Rule (c) was added in this pass, so every dose-bearing claim is HIGH; 180 records carry dose text. The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. Open items count conflicting, unverified and not-retrieved claim flags in each record. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). The Added column names the B-GAP batch that added the record (base set: -).
 
@@ -619,39 +619,74 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:head-and-neck-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
 | med:head-injuries-medlineplus | emergency-injury | HIGH | yes: folder; keywords: emergency | emergency medicine physician | none | - | B-GAP 38-57 |
 | med:head-injury | emergency-poisoning | HIGH | yes: folder; keywords: emergency | medical toxicologist or emergency physician | none | - | - |
+| med:head-lice-and-nits-nhs | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | - | B-GAP batch 129 |
 | med:headache-disorders | neurological | HIGH | yes: keywords: 999; dose text | neurologist | none | 1 | - |
 | med:health-care-waste-who | environmental-occupational | HIGH | yes: dose text | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
 | med:health-literacy-who | preventive-screening | HIGH | yes: keywords: child | public health clinician | none | 1 | B-GAP 38-57 |
 | med:healthy-diet-who | nutrition | HIGH | yes: keywords: child | dietitian or public health nutritionist | none | 1 | B-GAP 38-57 |
+| med:hearing-aids-medlineplus | ear-nose-throat | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP batch 129 |
+| med:hearing-disorders-and-deafness-medlineplus | ear-nose-throat | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP batch 129 |
 | med:hearing-loss | ophthalmology-ent | HIGH | yes: keywords: 111, antibiotic, child, contraindicat, medicine, pregnan | ophthalmologist or ENT surgeon | none | 1 | - |
 | med:hearing-problems-children | ophthalmology-ent | HIGH | yes: keywords: babies, child | ophthalmologist or ENT surgeon | none | - | B-GAP 1-20 |
 | med:heart-attack-medlineplus-nhs | cardiovascular | HIGH | yes: keywords: 911, emergency, medicine | cardiologist or GP | none | - | B-GAP 38-57 |
+| med:heart-diseases-medlineplus | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | B-GAP batch 130 |
 | med:heart-failure | cardiovascular | HIGH | yes: keywords: 999, contraindicat, drug, medicine, pregnan | cardiologist or GP | none | - | - |
 | med:heart-rhythm-problems-nhs | heart-and-circulation | HIGH | yes: keywords: emergency | GP or relevant specialist | none | - | - |
+| med:heart-surgery-medlineplus | cardiovascular | HIGH | yes: keywords: emergency | cardiologist or GP | none | - | B-GAP batch 130 |
+| med:heart-transplantation-medlineplus | cardiovascular | HIGH | yes: dose text | cardiologist or GP | none | - | B-GAP batch 130 |
+| med:heart-valve-disease-nhs | cardiovascular | HIGH | yes: keywords: emergency, medicine, pregnan | cardiologist or GP | none | - | B-GAP batch 130 |
+| med:heartburn-medlineplus | gastrointestinal | HIGH | yes: keywords: medicine, pregnan | gastroenterologist | none | - | B-GAP batch 130 |
 | med:heat-and-health-who | environmental-occupational | HIGH | yes: keywords: emergency; dose text | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
 | med:heat-exhaustion-and-heatstroke | emergency-injury | HIGH | yes: folder; keywords: emergency | emergency medicine physician | none | - | B-GAP 1-20 |
+| med:heat-illness-medlineplus | emergency-injury | HIGH | yes: folder; keywords: child, medicine | emergency medicine physician | none | - | B-GAP batch 130 |
+| med:heat-rash-prickly-heat-nhs | dermatology | HIGH | yes: keywords: child | dermatologist | none | - | B-GAP batch 131 |
+| med:helicobacter-pylori-infections-medlineplus | gastrointestinal | HIGH | yes: keywords: cancer | gastroenterologist | none | - | B-GAP batch 131 |
+| med:hemochromatosis-medlineplus | haematology | HIGH | yes: keywords: medicine | haematologist | none | - | B-GAP batch 131 |
 | med:hemorrhagic-stroke-medlineplus | cardiovascular | HIGH | yes: keywords: emergency | cardiologist or GP | none | - | B-GAP 38-57 |
+| med:hemorrhoids-medlineplus | gastrointestinal | HIGH | yes: keywords: supplement | gastroenterologist | none | - | B-GAP batch 131 |
+| med:henoch-schonlein-purpura-nhs | immunology | HIGH | yes: keywords: child | GP or relevant specialist | none | - | B-GAP batch 131 |
+| med:hepatitis | infectious-disease | HIGH | yes: keywords: 111, poison, vaccin | infectious diseases physician or GP | none | - | B-GAP batch 132 |
 | med:hepatitis-a-medlineplus | infectious-disease | HIGH | yes: keywords: child, vaccin | infectious diseases physician or GP | none | - | B-GAP 38-57 |
 | med:hepatitis-a-nhs-who | infectious-disease | HIGH | yes: keywords: vaccin; dose text | infectious diseases physician or GP | none | 1 | B-GAP 63 |
 | med:hepatitis-b | infectious-disease | HIGH | yes: keywords: child, vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:hepatitis-b-medlineplus | infectious-disease | HIGH | yes: keywords: child, vaccin | infectious diseases physician or GP | none | - | B-GAP batch 132 |
 | med:hepatitis-c | infectious-disease | HIGH | yes: keywords: drug; dose text | infectious diseases physician or GP | none | 1 | - |
+| med:hepatitis-c-medlineplus | infectious-disease | HIGH | yes: keywords: cancer, drug | infectious diseases physician or GP | none | - | B-GAP batch 132 |
 | med:hepatitis-d-who | infectious-disease | HIGH | yes: dose text | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:hepatitis-e-who | infectious-disease | HIGH | yes: keywords: vaccin; dose text | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:herbal-medicine | traditional | HIGH | yes: folder; keywords: dose, herbal, medicine; dose text | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | B-GAP 1-20 |
 | med:herbal-medicines-safety | traditional | HIGH | yes: folder; keywords: herbal, medicine | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | - |
 | med:hereditary-haemorrhagic-telangiectasia | congenital-genetic | HIGH | yes: folder; keywords: child | clinical geneticist or paediatrician | none | - | B-GAP 1-20 |
+| med:hereditary-spastic-paraplegia-nhs | neurological | HIGH | yes: dose text | neurologist | none | - | B-GAP batch 132 |
+| med:herniated-disk-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 132 |
+| med:heroin-medlineplus | substance-use | HIGH | yes: keywords: drug | GP or relevant specialist | none | - | B-GAP batch 133 |
 | med:herpes-simplex-eye-infections-nhs | ophthalmology | HIGH | yes: keywords: emergency | GP or relevant specialist | none | - | - |
+| med:herpes-simplex-medlineplus | infectious-disease | HIGH | yes: keywords: newborn | infectious diseases physician or GP | none | - | B-GAP batch 133 |
 | med:herpes-simplex-virus-who | infectious-disease | HIGH | yes: keywords: medicine; dose text | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
+| med:hiatus-hernia-nhs | gastrointestinal | HIGH | yes: keywords: medicine, pregnan | gastroenterologist | none | - | B-GAP batch 132 |
+| med:hidradenitis-suppurativa-nhs | dermatology | HIGH | yes: keywords: antibiotic | dermatologist | none | - | B-GAP batch 133 |
 | med:high-blood-pressure-in-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: medicine, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
+| med:high-blood-sugar-hyperglycaemia-nhs | endocrinology | HIGH | yes: keywords: emergency | GP or relevant specialist | none | - | B-GAP batch 133 |
 | med:high-cholesterol-children-teens | cardiovascular | HIGH | yes: keywords: child, medicine; dose text | cardiologist or GP | none | - | B-GAP 1-20 |
+| med:hip-injuries-and-disorders-medlineplus | musculoskeletal | HIGH | yes: keywords: babies, medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 134 |
+| med:hip-replacement-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 134 |
+| med:hirschsprungs-disease-nhs | gastrointestinal | HIGH | yes: keywords: babies, child | gastroenterologist | none | - | B-GAP batch 134 |
 | med:hiv | infectious-disease | HIGH | yes: dose text | infectious diseases physician or GP | none | 1 | - |
+| med:hiv-and-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic, medicine | infectious diseases physician or GP | none | - | B-GAP batch 134 |
 | med:hiv-and-pregnancy | infectious-disease | HIGH | yes: keywords: medicine, pregnan; dose text | infectious diseases physician or GP | none | - | B-GAP 1-20 |
 | med:hiv-drug-resistance | infectious-disease | HIGH | yes: keywords: drug; dose text | infectious diseases physician or GP | none | 1 | B-GAP 1-20 |
+| med:hiv-in-women-medlineplus | sexual-health | HIGH | yes: keywords: baby, medicine | GP or relevant specialist | none | - | B-GAP batch 134 |
 | med:hiv-medicines | infectious-disease | HIGH | yes: keywords: medicine | infectious diseases physician or GP | none | - | B-GAP 1-20 |
+| med:hiv-medlineplus | sexual-health | HIGH | yes: keywords: baby, medicine | GP or relevant specialist | none | - | B-GAP batch 134 |
+| med:hiv-prep-and-pep-medlineplus | sexual-health | HIGH | yes: keywords: baby, drug, medicine; dose text | GP or relevant specialist | none | - | B-GAP batch 134 |
 | med:hives | dermatology | HIGH | yes: keywords: drug | dermatologist | none | - | - |
 | med:hodgkin-lymphoma-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, child | oncologist | none | - | B-GAP 21-37 |
+| med:homelessness-and-health-medlineplus | social-care | HIGH | yes: keywords: child | GP or relevant specialist | none | - | B-GAP batch 135 |
+| med:hormones-medlineplus | endocrinology | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | B-GAP batch 135 |
 | med:hospice-care | palliative-care | HIGH | yes: folder; keywords: cancer | palliative care physician | none | - | - |
 | med:household-air-pollution | environmental-occupational | HIGH | yes: keywords: child | occupational physician or public health clinician | none | 1 | - |
+| med:how-to-lower-cholesterol-medlineplus | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | B-GAP batch 135 |
+| med:how-to-lower-cholesterol-with-diet-medlineplus | nutrition | HIGH | yes: keywords: medicine | dietitian or public health nutritionist | none | - | B-GAP batch 135 |
 | med:htlv-1-who | infectious-disease | HIGH | yes: keywords: breastfe, cancer, child; dose text | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:human-papillomavirus | immunisation | HIGH | yes: folder; keywords: cancer, vaccin | public health or immunisation clinician (paediatric) | none | 1 | - |
 | med:hypertension-adult | cardiovascular | HIGH | yes: keywords: contraindicat, drug, medicine, paediatric | cardiologist or GP | 2 conflicting | - | - |
@@ -912,6 +947,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:tuberculosis | infectious-disease | HIGH | yes: keywords: 999, antibiotic, child, contraindicat, drug, medicine, pregnan, vaccin | infectious diseases physician or GP | none | 1 | - |
 | med:tumours-and-pregnancy | oncology | HIGH | yes: folder; keywords: cancer, pregnan, tumour | oncologist | none | - | B-GAP 1-20 |
 | med:typhoid | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:umbilical-hernia-nhs | gastrointestinal | HIGH | yes: keywords: babies, child | gastroenterologist | none | - | B-GAP batch 132 |
 | med:uncommon-infant-and-newborn-problems | adolescent-paediatric | HIGH | yes: folder; keywords: baby | paediatrician | none | - | B-GAP 1-20 |
 | med:urban-health-who | health-systems | HIGH | yes: dose text | GP or relevant specialist | none | 1 | B-GAP 68 |
 | med:urinary-tract-infection | renal-urological | HIGH | yes: keywords: 111, antibiotic, child, contraindicat, pregnan; dose text | nephrologist or urologist | none | - | - |
@@ -1114,8 +1150,24 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:gum-disease | dental-oral-health | LOW | no | dentist | none | - | - |
 | med:hamstring-injury-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 128 |
 | med:hantavirus-nhs | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 38-57 |
+| med:hdl-good-cholesterol-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP batch 129 |
+| med:head-lice-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP batch 129 |
+| med:headache-medlineplus | symptoms | LOW | no | GP | none | - | B-GAP batch 129 |
+| med:heart-block-nhs | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP batch 129 |
+| med:heart-disease-in-women-medlineplus | womens-health | LOW | no | gynaecologist or GP | none | - | B-GAP batch 129 |
+| med:heart-health-tests-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP batch 130 |
+| med:heart-valve-diseases-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP batch 130 |
 | med:heavy-menstrual-bleeding | womens-health | LOW | no | gynaecologist or GP | none | - | - |
+| med:hemophilia-medlineplus | haematology | LOW | no | haematologist | none | - | B-GAP batch 131 |
+| med:hernia-medlineplus | gastrointestinal | LOW | no | gastroenterologist | none | - | B-GAP batch 132 |
+| med:herpetic-whitlow-nhs | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP batch 133 |
+| med:hiatal-hernia-medlineplus | gastrointestinal | LOW | no | gastroenterologist | none | - | B-GAP batch 133 |
+| med:hiccups-medlineplus | symptoms | LOW | no | GP | none | - | B-GAP batch 133 |
+| med:hidradenitis-suppurativa-medlineplus | dermatology | LOW | no | dermatologist | none | - | B-GAP batch 133 |
 | med:high-cholesterol-nhs | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
+| med:histoplasmosis-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP batch 134 |
+| med:hormone-therapy-for-menopause-medlineplus | womens-health | LOW | no | gynaecologist or GP | none | - | B-GAP batch 135 |
+| med:how-much-exercise-do-i-need-medlineplus | lifestyle | LOW | no | GP or relevant specialist | none | - | B-GAP batch 135 |
 | med:human-rights-who | preventive-screening | LOW | no | public health clinician | none | 1 | B-GAP 38-57 |
 | med:hyperthyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - | - |
 | med:hypothyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - | - |

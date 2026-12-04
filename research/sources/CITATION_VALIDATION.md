@@ -1640,3 +1640,63 @@ Records' accessed dates were not compared with page dates in this run.
 Scope: 13 record files, 13 source entries, all unique (MedlinePlus 7, NHS 6). HTTP status on 2026-12-04: 13 of 13 returned 200 (curl, redirects followed). No source carries a `published` field. 0 page dates NOT FOUND (tools/citation_dates.py).
 
 Records' accessed dates were not compared with page dates in this run.
+
+## 28. B-GAP batches 129 to 135: citation dates and HTTP status (HEAD 78da82e, 52 new records, 53 URLs)
+
+Method: tools/citation_dates.py (per-host extractor, as in D-046) on the cached pages; HTTP status by curl through the proxy. Hosts: MedlinePlus 40, NHS 13. All 53 URLs returned HTTP 200 and all 53 dates were extracted. None of these sources has a `published` field (the sources carry `accessed` and `locator`), so no record-versus-page date comparison applies in this section; the extracted dates are recorded for reference. No NICE source was added, so the B-DATE-004 rule was not triggered. Batches 129 to 133 URLs were fetched at 68d3847 and the cache was reused.
+
+| URL | HTTP | Extracted date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/hdlthegoodcholesterol.html | 200 (cached, fetched in pass 129-133) | 2026-08-03 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/heart-block/ | 200 (cached, fetched in pass 129-133) | 2026-04-08 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/heartdiseases.html | 200 (cached, fetched in pass 129-133) | 2025-03-20 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hearthealthtests.html | 200 (cached, fetched in pass 129-133) | 2024-06-25 | medlineplus 'Last updated' |
+| https://medlineplus.gov/heartsurgery.html | 200 (cached, fetched in pass 129-133) | 2024-05-20 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hearttransplantation.html | 200 (cached, fetched in pass 129-133) | 2025-03-20 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/heart-valve-disease/ | 200 (cached, fetched in pass 129-133) | 2026-09-08 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/heartvalvediseases.html | 200 (cached, fetched in pass 129-133) | 2025-03-06 | medlineplus 'Last updated' |
+| https://medlineplus.gov/howtolowercholesterol.html | 200 | 2025-05-05 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/heat-rash-prickly-heat/ | 200 (cached, fetched in pass 129-133) | 2025-10-21 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/hidradenitissuppurativa.html | 200 (cached, fetched in pass 129-133) | 2026-09-22 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/hidradenitis-suppurativa/ | 200 (cached, fetched in pass 129-133) | 2026-11-02 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/hearingaids.html | 200 (cached, fetched in pass 129-133) | 2024-03-15 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hearingdisordersanddeafness.html | 200 (cached, fetched in pass 129-133) | 2021-06-04 | medlineplus 'Last updated' |
+| https://medlineplus.gov/heatillness.html | 200 (cached, fetched in pass 129-133) | 2024-11-15 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/high-blood-sugar-hyperglycaemia/ | 200 (cached, fetched in pass 129-133) | 2026-11-30 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/hormones.html | 200 | 2025-06-28 | medlineplus 'Last updated' |
+| https://medlineplus.gov/heartburn.html | 200 (cached, fetched in pass 129-133) | 2024-09-17 | medlineplus 'Last updated' |
+| https://medlineplus.gov/helicobacterpyloriinfections.html | 200 (cached, fetched in pass 129-133) | 2025-08-24 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hemorrhoids.html | 200 (cached, fetched in pass 129-133) | 2023-11-13 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hernia.html | 200 (cached, fetched in pass 129-133) | 2026-09-20 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hiatalhernia.html | 200 (cached, fetched in pass 129-133) | 2025-11-17 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/hiatus-hernia/ | 200 (cached, fetched in pass 129-133) | 2025-05-22 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/hirschsprungs-disease/ | 200 | 2026-10-28 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/umbilical-hernia/ | 200 (cached, fetched in pass 129-133) | 2026-10-16 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/hemochromatosis.html | 200 (cached, fetched in pass 129-133) | 2024-12-05 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hemophilia.html | 200 (cached, fetched in pass 129-133) | 2023-12-22 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/henoch-schonlein-purpura-hsp/ | 200 (cached, fetched in pass 129-133) | 2026-09-09 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/head-lice-and-nits/ | 200 (cached, fetched in pass 129-133) | 2025-06-19 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/headlice.html | 200 (cached, fetched in pass 129-133) | 2025-12-04 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hepatitisb.html | 200 (cached, fetched in pass 129-133) | 2023-10-25 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hepatitisc.html | 200 (cached, fetched in pass 129-133) | 2024-05-31 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hepatitis.html | 200 (cached, fetched in pass 129-133) | 2023-10-20 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/hepatitis/ | 200 (cached, fetched in pass 129-133) | 2026-08-17 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/herpessimplex.html | 200 (cached, fetched in pass 129-133) | 2024-08-01 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/herpetic-whitlow/ | 200 (cached, fetched in pass 129-133) | 2026-04-13 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/histoplasmosis.html | 200 | 2023-11-13 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hivandinfections.html | 200 | 2024-06-01 | medlineplus 'Last updated' |
+| https://medlineplus.gov/howmuchexercisedoineed.html | 200 | 2025-09-15 | medlineplus 'Last updated' |
+| https://medlineplus.gov/herniateddisk.html | 200 (cached, fetched in pass 129-133) | 2025-12-17 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hipinjuriesanddisorders.html | 200 | 2025-06-25 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hipreplacement.html | 200 | 2025-06-25 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/hereditary-spastic-paraplegia/ | 200 (cached, fetched in pass 129-133) | 2026-11-30 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/howtolowercholesterolwithdiet.html | 200 | 2025-05-05 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hivinwomen.html | 200 | 2025-03-27 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hiv.html | 200 | 2025-03-26 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hivprepandpep.html | 200 | 2025-08-26 | medlineplus 'Last updated' |
+| https://medlineplus.gov/homelessnessandhealth.html | 200 | 2023-04-20 | medlineplus 'Last updated' |
+| https://medlineplus.gov/heroin.html | 200 (cached, fetched in pass 129-133) | 2025-05-30 | medlineplus 'Last updated' |
+| https://medlineplus.gov/headache.html | 200 (cached, fetched in pass 129-133) | 2025-11-19 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hiccups.html | 200 (cached, fetched in pass 129-133) | 2025-09-02 | medlineplus 'Last updated' |
+| https://medlineplus.gov/heartdiseaseinwomen.html | 200 (cached, fetched in pass 129-133) | 2024-03-27 | medlineplus 'Last updated' |
+| https://medlineplus.gov/hormonetherapyformenopause.html | 200 | 2026-07-24 | medlineplus 'Last updated' |

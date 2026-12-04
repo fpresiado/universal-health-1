@@ -149,10 +149,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## iron (16 claims)
+## iron (20 claims)
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:haemochromatosis-nhs` / `hae-n-iron`
 - `med:haemochromatosis-nhs` / `hae-n-late`
+- `med:hemochromatosis-medlineplus` / `hc-c1-toxic`
+- `med:hemochromatosis-medlineplus` / `hc-c2-absorb`
+- `med:hemochromatosis-medlineplus` / `hc-c3-store`
+- `med:hemochromatosis-medlineplus` / `hc-c7-treat`
 - `med:iron-deficiency-anaemia-adults` / `ida-c1-cause`
 - `med:iron-deficiency-anaemia-adults` / `ida-c2-symptoms`
 - `med:iron-deficiency-anaemia-adults` / `ida-c3-treatment`
@@ -188,8 +192,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
 - `med:diabetes-type-2` / `t2-g1-committee-glp1-add-on`
 
-## morphine (1 claims)
+## morphine (2 claims)
 - `med:strong-opioids-palliative` / `opi-c3-morphine`
+- `med:heroin-medlineplus` / `her-c2-source`
 
 ## nifedipine (1 claims)
 - `med:pre-eclampsia` / `pe-p3-pregnancy-contraindication`

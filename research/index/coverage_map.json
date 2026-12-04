@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "32314cf",
+ "generated_from_commit": "78da82e",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -4095,8 +4095,10 @@
    "slug": "head-lice-and-nits",
    "name": "Head lice and nits",
    "url": "https://www.nhs.uk/conditions/head-lice-and-nits/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:head-lice-and-nits-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4136,8 +4138,10 @@
    "slug": "heart-block",
    "name": "Heart block",
    "url": "https://www.nhs.uk/conditions/heart-block/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heart-block-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4162,15 +4166,12 @@
    "slug": "heart-valve-disease",
    "name": "Heart valve disease",
    "url": "https://www.nhs.uk/conditions/heart-valve-disease/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:congenital-heart-disease-nhs",
-    "med:coronary-heart-disease-nhs",
-    "med:diabetic-heart-disease-medlineplus",
-    "med:rheumatic-heart-disease-who"
+   "covered": true,
+   "cited_by": [
+    "med:heart-valve-disease-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -4207,8 +4208,10 @@
    "slug": "heat-rash-prickly-heat",
    "name": "Heat rash (prickly heat)",
    "url": "https://www.nhs.uk/conditions/heat-rash-prickly-heat/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heat-rash-prickly-heat-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4231,8 +4234,10 @@
    "slug": "henoch-schonlein-purpura-hsp",
    "name": "Henoch-Schönlein purpura (HSP)",
    "url": "https://www.nhs.uk/conditions/henoch-schonlein-purpura-hsp/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:henoch-schonlein-purpura-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4243,8 +4248,10 @@
    "slug": "hepatitis",
    "name": "Hepatitis",
    "url": "https://www.nhs.uk/conditions/hepatitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hepatitis"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4311,8 +4318,10 @@
    "slug": "hereditary-spastic-paraplegia",
    "name": "Hereditary spastic paraplegia",
    "url": "https://www.nhs.uk/conditions/hereditary-spastic-paraplegia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hereditary-spastic-paraplegia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4349,8 +4358,10 @@
    "slug": "herpetic-whitlow",
    "name": "Herpetic whitlow (whitlow finger)",
    "url": "https://www.nhs.uk/conditions/herpetic-whitlow/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:herpetic-whitlow-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4361,8 +4372,10 @@
    "slug": "hiatus-hernia",
    "name": "Hernia (hiatus), see Hiatus hernia",
    "url": "https://www.nhs.uk/conditions/hiatus-hernia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hiatus-hernia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4387,8 +4400,10 @@
    "slug": "hidradenitis-suppurativa",
    "name": "Hidradenitis suppurativa (HS)",
    "url": "https://www.nhs.uk/conditions/hidradenitis-suppurativa/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hidradenitis-suppurativa-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4413,8 +4428,10 @@
    "slug": "high-blood-sugar-hyperglycaemia",
    "name": "High blood sugar (hyperglycaemia)",
    "url": "https://www.nhs.uk/conditions/high-blood-sugar-hyperglycaemia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:high-blood-sugar-hyperglycaemia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4439,8 +4456,10 @@
    "slug": "hirschsprungs-disease",
    "name": "Hirschsprung's disease",
    "url": "https://www.nhs.uk/conditions/hirschsprungs-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hirschsprungs-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5272,7 +5291,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:high-blood-sugar-hyperglycaemia-nhs"
+   ],
    "safety": "other",
    "body_system": "blood and immune system"
   },
@@ -8382,8 +8403,10 @@
    "slug": "umbilical-hernia",
    "name": "Hernia (umbilical), see Umbilical hernia",
    "url": "https://www.nhs.uk/conditions/umbilical-hernia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:umbilical-hernia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12935,7 +12958,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -17524,7 +17548,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18094,7 +18119,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18130,8 +18156,10 @@
    "slug": "hdlthegoodcholesterol",
    "name": "HDL: The \"Good\" Cholesterol",
    "url": "https://medlineplus.gov/hdlthegoodcholesterol.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hdl-good-cholesterol-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18142,8 +18170,10 @@
    "slug": "headache",
    "name": "Headache",
    "url": "https://medlineplus.gov/headache.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:headache-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18182,8 +18212,10 @@
    "slug": "headlice",
    "name": "Head Lice",
    "url": "https://medlineplus.gov/headlice.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:head-lice-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18194,8 +18226,10 @@
    "slug": "hearingaids",
    "name": "Hearing Aids",
    "url": "https://medlineplus.gov/hearingaids.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hearing-aids-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18206,8 +18240,10 @@
    "slug": "hearingdisordersanddeafness",
    "name": "Hearing Disorders and Deafness",
    "url": "https://medlineplus.gov/hearingdisordersanddeafness.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hearing-disorders-and-deafness-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18246,8 +18282,10 @@
    "slug": "heartburn",
    "name": "Heartburn",
    "url": "https://medlineplus.gov/heartburn.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heartburn-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18258,15 +18296,12 @@
    "slug": "heartdiseaseinwomen",
    "name": "Heart Disease in Women",
    "url": "https://medlineplus.gov/heartdiseaseinwomen.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:congenital-heart-disease-nhs",
-    "med:coronary-heart-disease-nhs",
-    "med:diabetic-heart-disease-medlineplus",
-    "med:rheumatic-heart-disease-who"
+   "covered": true,
+   "cited_by": [
+    "med:heart-disease-in-women-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -18275,8 +18310,10 @@
    "slug": "heartdiseases",
    "name": "Heart Diseases",
    "url": "https://medlineplus.gov/heartdiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heart-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18301,8 +18338,10 @@
    "slug": "hearthealthtests",
    "name": "Heart Health Tests",
    "url": "https://medlineplus.gov/hearthealthtests.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heart-health-tests-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18313,8 +18352,10 @@
    "slug": "heartsurgery",
    "name": "Heart Surgery",
    "url": "https://medlineplus.gov/heartsurgery.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heart-surgery-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18325,8 +18366,10 @@
    "slug": "hearttransplantation",
    "name": "Heart Transplantation",
    "url": "https://medlineplus.gov/hearttransplantation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heart-transplantation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18337,8 +18380,10 @@
    "slug": "heartvalvediseases",
    "name": "Heart Valve Diseases",
    "url": "https://medlineplus.gov/heartvalvediseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heart-valve-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18349,8 +18394,10 @@
    "slug": "heatillness",
    "name": "Heat Illness",
    "url": "https://medlineplus.gov/heatillness.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heat-illness-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18369,7 +18416,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18379,8 +18427,10 @@
    "slug": "helicobacterpyloriinfections",
    "name": "Helicobacter pylori Infections",
    "url": "https://medlineplus.gov/helicobacterpyloriinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:helicobacter-pylori-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18391,8 +18441,10 @@
    "slug": "hemochromatosis",
    "name": "Hemochromatosis",
    "url": "https://medlineplus.gov/hemochromatosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hemochromatosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18403,8 +18455,10 @@
    "slug": "hemophilia",
    "name": "Hemophilia",
    "url": "https://medlineplus.gov/hemophilia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hemophilia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18443,8 +18497,10 @@
    "slug": "hemorrhoids",
    "name": "Hemorrhoids",
    "url": "https://medlineplus.gov/hemorrhoids.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hemorrhoids-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18455,8 +18511,10 @@
    "slug": "hepatitis",
    "name": "Hepatitis",
    "url": "https://medlineplus.gov/hepatitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hepatitis"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18481,8 +18539,10 @@
    "slug": "hepatitisb",
    "name": "Hepatitis B",
    "url": "https://medlineplus.gov/hepatitisb.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hepatitis-b-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18493,8 +18553,10 @@
    "slug": "hepatitisc",
    "name": "Hepatitis C",
    "url": "https://medlineplus.gov/hepatitisc.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hepatitis-c-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18519,8 +18581,10 @@
    "slug": "hernia",
    "name": "Hernia",
    "url": "https://medlineplus.gov/hernia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hernia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18531,8 +18595,10 @@
    "slug": "herniateddisk",
    "name": "Herniated Disk",
    "url": "https://medlineplus.gov/herniateddisk.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:herniated-disk-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18543,8 +18609,10 @@
    "slug": "heroin",
    "name": "Heroin",
    "url": "https://medlineplus.gov/heroin.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heroin-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18555,13 +18623,12 @@
    "slug": "herpessimplex",
    "name": "Herpes Simplex",
    "url": "https://medlineplus.gov/herpessimplex.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:herpes-simplex-eye-infections-nhs",
-    "med:herpes-simplex-virus-who"
+   "covered": true,
+   "cited_by": [
+    "med:herpes-simplex-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "infection"
   },
@@ -18570,8 +18637,10 @@
    "slug": "hiatalhernia",
    "name": "Hiatal Hernia",
    "url": "https://medlineplus.gov/hiatalhernia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hiatal-hernia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18582,8 +18651,10 @@
    "slug": "hiccups",
    "name": "Hiccups",
    "url": "https://medlineplus.gov/hiccups.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hiccups-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18594,8 +18665,10 @@
    "slug": "hidradenitissuppurativa",
    "name": "Hidradenitis Suppurativa",
    "url": "https://medlineplus.gov/hidradenitissuppurativa.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hidradenitis-suppurativa-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18648,16 +18721,12 @@
    "slug": "hipinjuriesanddisorders",
    "name": "Hip Injuries and Disorders",
    "url": "https://medlineplus.gov/hipinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus",
-    "med:chest-injuries-and-disorders-medlineplus",
-    "med:elbow-injuries-and-disorders-medlineplus",
-    "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -18666,8 +18735,10 @@
    "slug": "hipreplacement",
    "name": "Hip Replacement",
    "url": "https://medlineplus.gov/hipreplacement.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hip-replacement-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18678,8 +18749,10 @@
    "slug": "histoplasmosis",
    "name": "Histoplasmosis",
    "url": "https://medlineplus.gov/histoplasmosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:histoplasmosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18690,8 +18763,10 @@
    "slug": "hiv",
    "name": "HIV",
    "url": "https://medlineplus.gov/hiv.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hiv-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18702,8 +18777,10 @@
    "slug": "hivandinfections",
    "name": "HIV and Infections",
    "url": "https://medlineplus.gov/hivandinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hiv-and-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18742,8 +18819,10 @@
    "slug": "hivinwomen",
    "name": "HIV in Women",
    "url": "https://medlineplus.gov/hivinwomen.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hiv-in-women-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18768,8 +18847,10 @@
    "slug": "hivprepandpep",
    "name": "HIV: PrEP and PEP",
    "url": "https://medlineplus.gov/hivprepandpep.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hiv-prep-and-pep-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18806,8 +18887,10 @@
    "slug": "homelessnessandhealth",
    "name": "Homelessness and Health",
    "url": "https://medlineplus.gov/homelessnessandhealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:homelessness-and-health-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18818,8 +18901,10 @@
    "slug": "hormones",
    "name": "Hormones",
    "url": "https://medlineplus.gov/hormones.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hormones-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18830,8 +18915,10 @@
    "slug": "hormonetherapyformenopause",
    "name": "Hormone Therapy for Menopause",
    "url": "https://medlineplus.gov/hormonetherapyformenopause.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hormone-therapy-for-menopause-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18868,8 +18955,10 @@
    "slug": "howmuchexercisedoineed",
    "name": "How Much Exercise Do I Need?",
    "url": "https://medlineplus.gov/howmuchexercisedoineed.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:how-much-exercise-do-i-need-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18894,8 +18983,10 @@
    "slug": "howtolowercholesterol",
    "name": "How to Lower Cholesterol",
    "url": "https://medlineplus.gov/howtolowercholesterol.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:how-to-lower-cholesterol-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18906,8 +18997,10 @@
    "slug": "howtolowercholesterolwithdiet",
    "name": "How to Lower Cholesterol with Diet",
    "url": "https://medlineplus.gov/howtolowercholesterolwithdiet.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:how-to-lower-cholesterol-with-diet-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18937,6 +19030,8 @@
     "med:congenital-heart-disease-nhs",
     "med:coronary-heart-disease-nhs",
     "med:diabetic-heart-disease-medlineplus",
+    "med:heart-disease-in-women-medlineplus",
+    "med:heart-valve-disease-nhs",
     "med:rheumatic-heart-disease-who"
    ],
    "safety": "other",
@@ -19465,7 +19560,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -19635,7 +19731,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -19753,7 +19850,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -20892,7 +20990,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -21022,7 +21121,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -23284,7 +23384,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -23649,7 +23750,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -24449,7 +24551,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -25495,7 +25598,8 @@
     "med:chest-injuries-and-disorders-medlineplus",
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus"
+    "med:finger-injuries-and-disorders-medlineplus",
+    "med:hip-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"

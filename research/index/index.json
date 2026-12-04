@@ -3281,6 +3281,11 @@
    "title": "Hay fever (NHS)"
   },
   {
+   "file": "research/records/cardiovascular/med-hdl-good-cholesterol-medlineplus.json",
+   "record": "med:hdl-good-cholesterol-medlineplus",
+   "title": "HDL: the good cholesterol (MedlinePlus)"
+  },
+  {
    "file": "research/records/oncology/med-head-and-neck-cancer-medlineplus.json",
    "record": "med:head-and-neck-cancer-medlineplus",
    "title": "Head and neck cancer (MedlinePlus)"
@@ -3294,6 +3299,21 @@
    "file": "research/records/emergency-poisoning/med-head-injury.json",
    "record": "med:head-injury",
    "title": "Head injury: assessment and early management (NICE NG232)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-head-lice-medlineplus.json",
+   "record": "med:head-lice-medlineplus",
+   "title": "Head lice (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-head-lice-and-nits-nhs.json",
+   "record": "med:head-lice-and-nits-nhs",
+   "title": "Head lice and nits (NHS)"
+  },
+  {
+   "file": "research/records/symptoms/med-headache-medlineplus.json",
+   "record": "med:headache-medlineplus",
+   "title": "Headache (MedlinePlus)"
   },
   {
    "file": "research/records/neurological/med-headache-disorders.json",
@@ -3316,6 +3336,16 @@
    "title": "Healthy diet (WHO fact sheet)"
   },
   {
+   "file": "research/records/ear-nose-throat/med-hearing-aids-medlineplus.json",
+   "record": "med:hearing-aids-medlineplus",
+   "title": "Hearing aids (MedlinePlus)"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-hearing-disorders-and-deafness-medlineplus.json",
+   "record": "med:hearing-disorders-and-deafness-medlineplus",
+   "title": "Hearing disorders and deafness (MedlinePlus)"
+  },
+  {
    "file": "research/records/ophthalmology-ent/med-hearing-loss.json",
    "record": "med:hearing-loss",
    "title": "Hearing loss: definition and degrees, symptoms, causes, when to seek help, treatment and rehabilitation, prevention, global figures"
@@ -3336,14 +3366,59 @@
    "title": "Heart attack and acute coronary syndromes: definition, symptoms, prevention and first-line treatment (NICE NG185, WHO, NHS)"
   },
   {
+   "file": "research/records/cardiovascular/med-heart-block-nhs.json",
+   "record": "med:heart-block-nhs",
+   "title": "Heart block (NHS)"
+  },
+  {
+   "file": "research/records/womens-health/med-heart-disease-in-women-medlineplus.json",
+   "record": "med:heart-disease-in-women-medlineplus",
+   "title": "Heart disease in women (MedlinePlus)"
+  },
+  {
+   "file": "research/records/cardiovascular/med-heart-diseases-medlineplus.json",
+   "record": "med:heart-diseases-medlineplus",
+   "title": "Heart diseases (MedlinePlus)"
+  },
+  {
    "file": "research/records/cardiovascular/med-heart-failure.json",
    "record": "med:heart-failure",
    "title": "Heart failure: definition, causes, risk factors, symptoms, diagnosis, treatment overview, emergency signs"
   },
   {
+   "file": "research/records/cardiovascular/med-heart-health-tests-medlineplus.json",
+   "record": "med:heart-health-tests-medlineplus",
+   "title": "Heart health tests (MedlinePlus)"
+  },
+  {
    "file": "research/records/heart-and-circulation/med-heart-rhythm-problems-nhs.json",
    "record": "med:heart-rhythm-problems-nhs",
    "title": "Heart rhythm problems (arrhythmia) (NHS)"
+  },
+  {
+   "file": "research/records/cardiovascular/med-heart-surgery-medlineplus.json",
+   "record": "med:heart-surgery-medlineplus",
+   "title": "Heart surgery (MedlinePlus)"
+  },
+  {
+   "file": "research/records/cardiovascular/med-heart-transplantation-medlineplus.json",
+   "record": "med:heart-transplantation-medlineplus",
+   "title": "Heart transplantation (MedlinePlus)"
+  },
+  {
+   "file": "research/records/cardiovascular/med-heart-valve-disease-nhs.json",
+   "record": "med:heart-valve-disease-nhs",
+   "title": "Heart valve disease (NHS)"
+  },
+  {
+   "file": "research/records/cardiovascular/med-heart-valve-diseases-medlineplus.json",
+   "record": "med:heart-valve-diseases-medlineplus",
+   "title": "Heart valve diseases (MedlinePlus)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-heartburn-medlineplus.json",
+   "record": "med:heartburn-medlineplus",
+   "title": "Heartburn (MedlinePlus)"
   },
   {
    "file": "research/records/environmental-occupational/med-heat-and-health-who.json",
@@ -3356,14 +3431,54 @@
    "title": "Heat exhaustion and heatstroke"
   },
   {
+   "file": "research/records/emergency-injury/med-heat-illness-medlineplus.json",
+   "record": "med:heat-illness-medlineplus",
+   "title": "Heat illness (MedlinePlus)"
+  },
+  {
+   "file": "research/records/dermatology/med-heat-rash-prickly-heat-nhs.json",
+   "record": "med:heat-rash-prickly-heat-nhs",
+   "title": "Heat rash (prickly heat) (NHS)"
+  },
+  {
    "file": "research/records/womens-health/med-heavy-menstrual-bleeding.json",
    "record": "med:heavy-menstrual-bleeding",
    "title": "Heavy menstrual bleeding: assessment and management (NICE NG88)"
   },
   {
+   "file": "research/records/gastrointestinal/med-helicobacter-pylori-infections-medlineplus.json",
+   "record": "med:helicobacter-pylori-infections-medlineplus",
+   "title": "Helicobacter pylori infections (MedlinePlus)"
+  },
+  {
+   "file": "research/records/haematology/med-hemochromatosis-medlineplus.json",
+   "record": "med:hemochromatosis-medlineplus",
+   "title": "Hemochromatosis (MedlinePlus)"
+  },
+  {
+   "file": "research/records/haematology/med-hemophilia-medlineplus.json",
+   "record": "med:hemophilia-medlineplus",
+   "title": "Hemophilia (MedlinePlus)"
+  },
+  {
    "file": "research/records/cardiovascular/med-hemorrhagic-stroke-medlineplus.json",
    "record": "med:hemorrhagic-stroke-medlineplus",
    "title": "Hemorrhagic stroke (MedlinePlus)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-hemorrhoids-medlineplus.json",
+   "record": "med:hemorrhoids-medlineplus",
+   "title": "Hemorrhoids (MedlinePlus)"
+  },
+  {
+   "file": "research/records/immunology/med-henoch-schonlein-purpura-nhs.json",
+   "record": "med:henoch-schonlein-purpura-nhs",
+   "title": "Henoch-Schönlein purpura (HSP) (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-hepatitis.json",
+   "record": "med:hepatitis",
+   "title": "Hepatitis (MedlinePlus, NHS)"
   },
   {
    "file": "research/records/infectious-disease/med-hepatitis-a-medlineplus.json",
@@ -3376,9 +3491,19 @@
    "title": "Hepatitis A (NHS, WHO fact sheet)"
   },
   {
+   "file": "research/records/infectious-disease/med-hepatitis-b-medlineplus.json",
+   "record": "med:hepatitis-b-medlineplus",
+   "title": "Hepatitis B (MedlinePlus)"
+  },
+  {
    "file": "research/records/infectious-disease/med-hepatitis-b.json",
    "record": "med:hepatitis-b",
    "title": "Hepatitis B: global burden, transmission, vaccine prevention and UK infant vaccination (WHO, NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-hepatitis-c-medlineplus.json",
+   "record": "med:hepatitis-c-medlineplus",
+   "title": "Hepatitis C (MedlinePlus)"
   },
   {
    "file": "research/records/infectious-disease/med-hepatitis-c.json",
@@ -3411,6 +3536,31 @@
    "title": "Hereditary haemorrhagic telangiectasia"
   },
   {
+   "file": "research/records/neurological/med-hereditary-spastic-paraplegia-nhs.json",
+   "record": "med:hereditary-spastic-paraplegia-nhs",
+   "title": "Hereditary spastic paraplegia (NHS)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-hernia-medlineplus.json",
+   "record": "med:hernia-medlineplus",
+   "title": "Hernia (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-herniated-disk-medlineplus.json",
+   "record": "med:herniated-disk-medlineplus",
+   "title": "Herniated disk (MedlinePlus)"
+  },
+  {
+   "file": "research/records/substance-use/med-heroin-medlineplus.json",
+   "record": "med:heroin-medlineplus",
+   "title": "Heroin (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-herpes-simplex-medlineplus.json",
+   "record": "med:herpes-simplex-medlineplus",
+   "title": "Herpes simplex (MedlinePlus)"
+  },
+  {
    "file": "research/records/ophthalmology/med-herpes-simplex-eye-infections-nhs.json",
    "record": "med:herpes-simplex-eye-infections-nhs",
    "title": "Herpes simplex eye infections (NHS)"
@@ -3421,9 +3571,44 @@
    "title": "Herpes simplex virus (WHO fact sheet)"
   },
   {
+   "file": "research/records/infectious-disease/med-herpetic-whitlow-nhs.json",
+   "record": "med:herpetic-whitlow-nhs",
+   "title": "Herpetic whitlow (NHS)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-hiatal-hernia-medlineplus.json",
+   "record": "med:hiatal-hernia-medlineplus",
+   "title": "Hiatal hernia (MedlinePlus)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-hiatus-hernia-nhs.json",
+   "record": "med:hiatus-hernia-nhs",
+   "title": "Hiatus hernia (NHS)"
+  },
+  {
+   "file": "research/records/symptoms/med-hiccups-medlineplus.json",
+   "record": "med:hiccups-medlineplus",
+   "title": "Hiccups (MedlinePlus)"
+  },
+  {
+   "file": "research/records/dermatology/med-hidradenitis-suppurativa-nhs.json",
+   "record": "med:hidradenitis-suppurativa-nhs",
+   "title": "Hidradenitis suppurativa (HS) (NHS)"
+  },
+  {
+   "file": "research/records/dermatology/med-hidradenitis-suppurativa-medlineplus.json",
+   "record": "med:hidradenitis-suppurativa-medlineplus",
+   "title": "Hidradenitis suppurativa (MedlinePlus)"
+  },
+  {
    "file": "research/records/reproductive-maternal-neonatal/med-high-blood-pressure-in-pregnancy.json",
    "record": "med:high-blood-pressure-in-pregnancy",
    "title": "High blood pressure in pregnancy"
+  },
+  {
+   "file": "research/records/endocrinology/med-high-blood-sugar-hyperglycaemia-nhs.json",
+   "record": "med:high-blood-sugar-hyperglycaemia-nhs",
+   "title": "High blood sugar (hyperglycaemia) (NHS)"
   },
   {
    "file": "research/records/cardiovascular/med-high-cholesterol-nhs.json",
@@ -3436,9 +3621,39 @@
    "title": "High cholesterol in children and teens"
   },
   {
+   "file": "research/records/musculoskeletal/med-hip-injuries-and-disorders-medlineplus.json",
+   "record": "med:hip-injuries-and-disorders-medlineplus",
+   "title": "Hip injuries and disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-hip-replacement-medlineplus.json",
+   "record": "med:hip-replacement-medlineplus",
+   "title": "Hip replacement (MedlinePlus)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-hirschsprungs-disease-nhs.json",
+   "record": "med:hirschsprungs-disease-nhs",
+   "title": "Hirschsprung's disease (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-histoplasmosis-medlineplus.json",
+   "record": "med:histoplasmosis-medlineplus",
+   "title": "Histoplasmosis (MedlinePlus)"
+  },
+  {
+   "file": "research/records/sexual-health/med-hiv-medlineplus.json",
+   "record": "med:hiv-medlineplus",
+   "title": "HIV (MedlinePlus)"
+  },
+  {
    "file": "research/records/infectious-disease/med-hiv.json",
    "record": "med:hiv",
    "title": "HIV and AIDS: global burden, manageable chronic condition and UK treatment (WHO, NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-hiv-and-infections-medlineplus.json",
+   "record": "med:hiv-and-infections-medlineplus",
+   "title": "HIV and infections (MedlinePlus)"
   },
   {
    "file": "research/records/infectious-disease/med-hiv-and-pregnancy.json",
@@ -3451,9 +3666,19 @@
    "title": "HIV drug resistance (WHO)"
   },
   {
+   "file": "research/records/sexual-health/med-hiv-in-women-medlineplus.json",
+   "record": "med:hiv-in-women-medlineplus",
+   "title": "HIV in women (MedlinePlus)"
+  },
+  {
    "file": "research/records/infectious-disease/med-hiv-medicines.json",
    "record": "med:hiv-medicines",
    "title": "HIV medicines"
+  },
+  {
+   "file": "research/records/sexual-health/med-hiv-prep-and-pep-medlineplus.json",
+   "record": "med:hiv-prep-and-pep-medlineplus",
+   "title": "HIV: PrEP and PEP (MedlinePlus)"
   },
   {
    "file": "research/records/dermatology/med-hives.json",
@@ -3466,6 +3691,21 @@
    "title": "Hodgkin lymphoma (MedlinePlus)"
   },
   {
+   "file": "research/records/social-care/med-homelessness-and-health-medlineplus.json",
+   "record": "med:homelessness-and-health-medlineplus",
+   "title": "Homelessness and health (MedlinePlus)"
+  },
+  {
+   "file": "research/records/womens-health/med-hormone-therapy-for-menopause-medlineplus.json",
+   "record": "med:hormone-therapy-for-menopause-medlineplus",
+   "title": "Hormone therapy for menopause (MedlinePlus)"
+  },
+  {
+   "file": "research/records/endocrinology/med-hormones-medlineplus.json",
+   "record": "med:hormones-medlineplus",
+   "title": "Hormones (MedlinePlus)"
+  },
+  {
    "file": "research/records/palliative-care/med-hospice-care.json",
    "record": "med:hospice-care",
    "title": "Hospice care: end-of-life care team, support provided and expected prognosis (MedlinePlus)"
@@ -3476,9 +3716,24 @@
    "title": "Household air pollution: 2021 global deaths and child deaths from cooking fuels (WHO)"
   },
   {
+   "file": "research/records/lifestyle/med-how-much-exercise-do-i-need-medlineplus.json",
+   "record": "med:how-much-exercise-do-i-need-medlineplus",
+   "title": "How much exercise do I need? (MedlinePlus)"
+  },
+  {
    "file": "research/records/mental-health/med-improve-mental-health-medlineplus.json",
    "record": "med:improve-mental-health-medlineplus",
    "title": "How to improve mental health (MedlinePlus)"
+  },
+  {
+   "file": "research/records/cardiovascular/med-how-to-lower-cholesterol-medlineplus.json",
+   "record": "med:how-to-lower-cholesterol-medlineplus",
+   "title": "How to lower cholesterol (MedlinePlus)"
+  },
+  {
+   "file": "research/records/nutrition/med-how-to-lower-cholesterol-with-diet-medlineplus.json",
+   "record": "med:how-to-lower-cholesterol-with-diet-medlineplus",
+   "title": "How to lower cholesterol with diet (MedlinePlus)"
   },
   {
    "file": "research/records/immunisation/med-human-papillomavirus.json",
@@ -5011,6 +5266,11 @@
    "title": "Typhoid: annual burden, symptoms and conjugate vaccine age (WHO)"
   },
   {
+   "file": "research/records/gastrointestinal/med-umbilical-hernia-nhs.json",
+   "record": "med:umbilical-hernia-nhs",
+   "title": "Umbilical hernia (NHS)"
+  },
+  {
    "file": "research/records/adolescent-paediatric/med-uncommon-infant-and-newborn-problems.json",
    "record": "med:uncommon-infant-and-newborn-problems",
    "title": "Uncommon infant and newborn problems"
@@ -5883,6 +6143,18 @@
    "shared_sources": []
   },
   {
+   "a": "med:haemochromatosis-nhs",
+   "b": "med:hemochromatosis-medlineplus",
+   "reason": "duplicate topic; both kept (X-141)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:haemophilia",
+   "b": "med:hemophilia-medlineplus",
+   "reason": "duplicate topic; both kept (X-142)",
+   "shared_sources": []
+  },
+  {
    "a": "med:haemophilus-influenzae-type-b-hib-nhs",
    "b": "med:haemophilus-infections-medlineplus",
    "reason": "related topic; cross-reference only (X-132)",
@@ -5901,6 +6173,18 @@
    "shared_sources": []
   },
   {
+   "a": "med:hdl-good-cholesterol-medlineplus",
+   "b": "med:cholesterol-medlineplus",
+   "reason": "related topic; cross-reference only (X-159)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:head-lice-and-nits-nhs",
+   "b": "med:head-lice-medlineplus",
+   "reason": "duplicate topic; both kept (X-135)",
+   "shared_sources": []
+  },
+  {
    "a": "med:headache-disorders",
    "b": "med:migraine",
    "shared_sources": [
@@ -5916,9 +6200,63 @@
    ]
   },
   {
+   "a": "med:headache-medlineplus",
+   "b": "med:headache-disorders",
+   "reason": "related topic; cross-reference only (X-146)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hearing-aids-medlineplus",
+   "b": "med:hearing-disorders-and-deafness-medlineplus",
+   "reason": "related topic; cross-reference only (X-149)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:heart-disease-in-women-medlineplus",
+   "b": "med:heart-diseases-medlineplus",
+   "reason": "related topic; cross-reference only (X-147)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:heart-valve-disease-nhs",
+   "b": "med:heart-valve-diseases-medlineplus",
+   "reason": "duplicate topic; both kept (X-136)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:heartburn-medlineplus",
+   "b": "med:gastro-oesophageal-reflux-disease",
+   "reason": "related topic; cross-reference only (X-148)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hepatitis",
+   "b": "med:hepatitis-b-medlineplus",
+   "reason": "related topic; cross-reference only (X-150)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hepatitis",
+   "b": "med:hepatitis-c-medlineplus",
+   "reason": "related topic; cross-reference only (X-151)",
+   "shared_sources": []
+  },
+  {
    "a": "med:hepatitis-a-nhs-who",
    "b": "med:hepatitis-a-medlineplus",
    "reason": "duplicate topic; both kept (X-45)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hepatitis-b",
+   "b": "med:hepatitis-b-medlineplus",
+   "reason": "duplicate topic; both kept (X-138)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hepatitis-c",
+   "b": "med:hepatitis-c-medlineplus",
+   "reason": "duplicate topic; both kept (X-139)",
    "shared_sources": []
   },
   {
@@ -5940,6 +6278,72 @@
    "shared_sources": [
     "src-nhs-herbal-medicines"
    ]
+  },
+  {
+   "a": "med:hernia-medlineplus",
+   "b": "med:umbilical-hernia-nhs",
+   "reason": "related topic; cross-reference only (X-145)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:herpes-simplex-virus-who",
+   "b": "med:herpes-simplex-medlineplus",
+   "reason": "duplicate topic; both kept (X-144)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:herpetic-whitlow-nhs",
+   "b": "med:herpes-simplex-medlineplus",
+   "reason": "related topic; cross-reference only (X-152)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hiatal-hernia-medlineplus",
+   "b": "med:hiatus-hernia-nhs",
+   "reason": "duplicate topic; both kept (X-140)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hidradenitis-suppurativa-medlineplus",
+   "b": "med:hidradenitis-suppurativa-nhs",
+   "reason": "duplicate topic; both kept (X-137)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hip-replacement-medlineplus",
+   "b": "med:hip-injuries-and-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-158)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hiv-in-women-medlineplus",
+   "b": "med:hiv-medlineplus",
+   "reason": "related topic; cross-reference only (X-157)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hiv-medlineplus",
+   "b": "med:hiv-and-infections-medlineplus",
+   "reason": "related topic; cross-reference only (X-155)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hiv-prep-and-pep-medlineplus",
+   "b": "med:hiv-medlineplus",
+   "reason": "related topic; cross-reference only (X-156)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hormone-therapy-for-menopause-medlineplus",
+   "b": "med:menopause-medlineplus",
+   "reason": "related topic; cross-reference only (X-154)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:how-to-lower-cholesterol-medlineplus",
+   "b": "med:how-to-lower-cholesterol-with-diet-medlineplus",
+   "reason": "related topic; cross-reference only (X-153)",
+   "shared_sources": []
   },
   {
    "a": "med:hypertension-adult",
@@ -6109,6 +6513,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:piles-haemorrhoids-nhs",
+   "b": "med:hemorrhoids-medlineplus",
+   "reason": "duplicate topic; both kept (X-143)",
+   "shared_sources": []
+  },
+  {
    "a": "med:plague-who",
    "b": "med:plague-medlineplus",
    "reason": "duplicate topic; both kept (X-55)",
@@ -6264,6 +6674,10 @@
    {
     "claim": "dysentery-nhs-coverage",
     "record": "med:dysentery-nhs"
+   },
+   {
+    "claim": "hep-n-urgent",
+    "record": "med:hepatitis"
    },
    {
     "claim": "flu-c7-when-to-get-help",
@@ -6726,6 +7140,14 @@
     "record": "med:heart-attack-medlineplus-nhs"
    },
    {
+    "claim": "hs-c2-emerg",
+    "record": "med:heart-surgery-medlineplus"
+   },
+   {
+    "claim": "heart-valve-disease-nhs-coverage",
+    "record": "med:heart-valve-disease-nhs"
+   },
+   {
     "claim": "hemorrhagic-stroke-medlineplus-coverage",
     "record": "med:hemorrhagic-stroke-medlineplus"
    },
@@ -6796,6 +7218,10 @@
    {
     "claim": "ad-c6-id",
     "record": "med:addison-disease-medlineplus"
+   },
+   {
+    "claim": "high-blood-sugar-hyperglycaemia-nhs-coverage",
+    "record": "med:high-blood-sugar-hyperglycaemia-nhs"
    },
    {
     "claim": "wf-c7-respiratory",
@@ -7048,6 +7474,10 @@
     "record": "med:dysentery-nhs"
    },
    {
+    "claim": "hep-n-urgent",
+    "record": "med:hepatitis"
+   },
+   {
     "claim": "flu-c6-risk-groups",
     "record": "med:influenza-seasonal"
    },
@@ -7158,6 +7588,10 @@
    {
     "claim": "tar-n-serious",
     "record": "med:temporal-arteritis-nhs"
+   },
+   {
+    "claim": "headache-medlineplus-coverage",
+    "record": "med:headache-medlineplus"
    }
   ]
  },
@@ -7227,11 +7661,20 @@
    "med:endocarditis-medlineplus-nhs",
    "med:fainting-medlineplus",
    "med:gangrene",
+   "med:hdl-good-cholesterol-medlineplus",
    "med:heart-attack-medlineplus-nhs",
+   "med:heart-block-nhs",
+   "med:heart-diseases-medlineplus",
    "med:heart-failure",
+   "med:heart-health-tests-medlineplus",
+   "med:heart-surgery-medlineplus",
+   "med:heart-transplantation-medlineplus",
+   "med:heart-valve-disease-nhs",
+   "med:heart-valve-diseases-medlineplus",
    "med:hemorrhagic-stroke-medlineplus",
    "med:high-cholesterol-children-teens",
    "med:high-cholesterol-nhs",
+   "med:how-to-lower-cholesterol-medlineplus",
    "med:hypertension-adult",
    "med:hypertension-who",
    "med:ischemic-stroke-medlineplus",
@@ -7305,6 +7748,9 @@
    "med:fungal-nail-infection-nhs",
    "med:granuloma-annulare-nhs",
    "med:hair-loss-medlineplus",
+   "med:heat-rash-prickly-heat-nhs",
+   "med:hidradenitis-suppurativa-medlineplus",
+   "med:hidradenitis-suppurativa-nhs",
    "med:hives",
    "med:psoriasis",
    "med:ringworm-who",
@@ -7322,7 +7768,9 @@
    "med:ear-disorders-medlineplus",
    "med:ear-infections-medlineplus-nhs",
    "med:earwax-build-up-nhs",
-   "med:glue-ear-nhs"
+   "med:glue-ear-nhs",
+   "med:hearing-aids-medlineplus",
+   "med:hearing-disorders-and-deafness-medlineplus"
   ],
   "emergency-injury": [
    "med:acid-and-chemical-burns",
@@ -7352,6 +7800,7 @@
    "med:frostbite",
    "med:head-injuries-medlineplus",
    "med:heat-exhaustion-and-heatstroke",
+   "med:heat-illness-medlineplus",
    "med:hypothermia",
    "med:injuries-violence-who",
    "med:insect-bites-and-stings",
@@ -7405,7 +7854,9 @@
    "med:endocrine-diseases-medlineplus",
    "med:goitre-nhs",
    "med:growth-disorders-medlineplus",
-   "med:gynaecomastia-nhs"
+   "med:gynaecomastia-nhs",
+   "med:high-blood-sugar-hyperglycaemia-nhs",
+   "med:hormones-medlineplus"
   ],
   "environmental-health": [
    "med:air-pollution-medlineplus",
@@ -7492,13 +7943,21 @@
    "med:gastrointestinal-bleeding",
    "med:gilberts-syndrome-nhs",
    "med:gluten-sensitivity-medlineplus",
+   "med:heartburn-medlineplus",
+   "med:helicobacter-pylori-infections-medlineplus",
+   "med:hemorrhoids-medlineplus",
+   "med:hernia-medlineplus",
+   "med:hiatal-hernia-medlineplus",
+   "med:hiatus-hernia-nhs",
+   "med:hirschsprungs-disease-nhs",
    "med:irritable-bowel-syndrome",
    "med:mycotoxins-who",
    "med:natural-toxins-who",
    "med:piles-haemorrhoids-nhs",
    "med:reflux-in-children",
    "med:reflux-in-infants",
-   "med:salmonella-who"
+   "med:salmonella-who",
+   "med:umbilical-hernia-nhs"
   ],
   "genetics": [
    "med:albinism-nhs",
@@ -7546,6 +8005,8 @@
    "med:erythrocytosis-nhs",
    "med:g6pd-deficiency-medlineplus",
    "med:haemochromatosis-nhs",
+   "med:hemochromatosis-medlineplus",
+   "med:hemophilia-medlineplus",
    "med:iron-deficiency-anaemia-adults",
    "med:iron-deficiency-anaemia-children",
    "med:multiple-myeloma-medlineplus",
@@ -7598,7 +8059,8 @@
   "immunology": [
    "med:autoimmune-diseases-medlineplus",
    "med:behcets-disease-nhs",
-   "med:behcets-syndrome-medlineplus"
+   "med:behcets-syndrome-medlineplus",
+   "med:henoch-schonlein-purpura-nhs"
   ],
   "immunology-allergy": [
    "med:allergic-rhinitis",
@@ -7684,13 +8146,22 @@
    "med:hantavirus-infections-medlineplus",
    "med:hantavirus-nhs",
    "med:hantavirus-who",
+   "med:head-lice-and-nits-nhs",
+   "med:head-lice-medlineplus",
    "med:hepatitis-a-medlineplus",
    "med:hepatitis-a-nhs-who",
+   "med:hepatitis-b-medlineplus",
    "med:hepatitis-b",
+   "med:hepatitis-c-medlineplus",
    "med:hepatitis-c",
    "med:hepatitis-d-who",
    "med:hepatitis-e-who",
+   "med:hepatitis",
+   "med:herpes-simplex-medlineplus",
    "med:herpes-simplex-virus-who",
+   "med:herpetic-whitlow-nhs",
+   "med:histoplasmosis-medlineplus",
+   "med:hiv-and-infections-medlineplus",
    "med:hiv-and-pregnancy",
    "med:hiv-drug-resistance",
    "med:hiv-medicines",
@@ -7772,7 +8243,8 @@
   ],
   "lifestyle": [
    "med:benefits-of-exercise-medlineplus",
-   "med:exercise-and-physical-fitness-medlineplus"
+   "med:exercise-and-physical-fitness-medlineplus",
+   "med:how-much-exercise-do-i-need-medlineplus"
   ],
   "lungs-and-breathing": [
    "med:acute-bronchitis-medlineplus",
@@ -7900,6 +8372,9 @@
    "med:growing-pains-nhs",
    "med:guide-to-good-posture-medlineplus",
    "med:hamstring-injury-nhs",
+   "med:herniated-disk-medlineplus",
+   "med:hip-injuries-and-disorders-medlineplus",
+   "med:hip-replacement-medlineplus",
    "med:low-back-pain",
    "med:osteoarthritis-who",
    "med:osteoarthritis",
@@ -7935,6 +8410,7 @@
    "med:guillain-barre-nhs",
    "med:guillain-barre-syndrome-medlineplus",
    "med:headache-disorders",
+   "med:hereditary-spastic-paraplegia-nhs",
    "med:migraine",
    "med:multiple-sclerosis",
    "med:parkinsons-disease",
@@ -7971,6 +8447,7 @@
    "med:food-additives-who",
    "med:food-labeling-medlineplus",
    "med:healthy-diet-who",
+   "med:how-to-lower-cholesterol-with-diet-medlineplus",
    "med:infant-and-newborn-nutrition",
    "med:infant-young-child-feeding",
    "med:malnutrition",
@@ -8227,14 +8704,18 @@
    "med:ejaculation-problems-nhs",
    "med:genital-herpes",
    "med:genital-warts",
-   "med:gonorrhea-medlineplus"
+   "med:gonorrhea-medlineplus",
+   "med:hiv-in-women-medlineplus",
+   "med:hiv-medlineplus",
+   "med:hiv-prep-and-pep-medlineplus"
   ],
   "social-care": [
    "med:assisted-living-medlineplus",
    "med:caregiver-health-medlineplus",
    "med:caregivers-medlineplus",
    "med:disabilities-medlineplus",
-   "med:family-issues-medlineplus"
+   "med:family-issues-medlineplus",
+   "med:homelessness-and-health-medlineplus"
   ],
   "substance-use": [
    "med:alcohol-medlineplus",
@@ -8243,7 +8724,8 @@
    "med:cannabis-medlineplus",
    "med:cocaine-medlineplus",
    "med:dual-diagnosis-medlineplus",
-   "med:e-cigarettes-medlineplus"
+   "med:e-cigarettes-medlineplus",
+   "med:heroin-medlineplus"
   ],
   "symptoms": [
    "med:abdominal-pain-adults",
@@ -8254,6 +8736,8 @@
    "med:fatigue-medlineplus",
    "med:fever-adults",
    "med:fever-medlineplus",
+   "med:headache-medlineplus",
+   "med:hiccups-medlineplus",
    "med:non-drug-pain-management",
    "med:tension-headaches"
   ],
@@ -8304,7 +8788,9 @@
    "med:endometriosis-nhs-who",
    "med:endometriosis",
    "med:fibroids-nhs",
+   "med:heart-disease-in-women-medlineplus",
    "med:heavy-menstrual-bleeding",
+   "med:hormone-therapy-for-menopause-medlineplus",
    "med:infertility-medlineplus",
    "med:infertility-who",
    "med:infertility",
@@ -8779,6 +9265,22 @@
     "record": "med:haemochromatosis-nhs"
    },
    {
+    "claim": "hc-c1-toxic",
+    "record": "med:hemochromatosis-medlineplus"
+   },
+   {
+    "claim": "hc-c2-absorb",
+    "record": "med:hemochromatosis-medlineplus"
+   },
+   {
+    "claim": "hc-c3-store",
+    "record": "med:hemochromatosis-medlineplus"
+   },
+   {
+    "claim": "hc-c7-treat",
+    "record": "med:hemochromatosis-medlineplus"
+   },
+   {
     "claim": "ida-c1-cause",
     "record": "med:iron-deficiency-anaemia-adults"
    },
@@ -8883,6 +9385,10 @@
    {
     "claim": "opi-c3-morphine",
     "record": "med:strong-opioids-palliative"
+   },
+   {
+    "claim": "her-c2-source",
+    "record": "med:heroin-medlineplus"
    }
   ],
   "nifedipine": [
@@ -9489,6 +9995,18 @@
     "record": "med:pneumonia"
    },
    {
+    "claim": "hiw-c5-spread",
+    "record": "med:hiv-in-women-medlineplus"
+   },
+   {
+    "claim": "hiv-c5-blood",
+    "record": "med:hiv-medlineplus"
+   },
+   {
+    "claim": "prep-c5-preg",
+    "record": "med:hiv-prep-and-pep-medlineplus"
+   },
+   {
     "claim": "acu-g-not-covered-phase3",
     "record": "med:acupuncture-chronic-pain"
    },
@@ -9895,6 +10413,14 @@
     "record": "med:granuloma-annulare-nhs"
    },
    {
+    "claim": "hr-n-same",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
+    "claim": "heat-rash-prickly-heat-nhs-coverage",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
     "claim": "pso-g-not-covered-phase3",
     "record": "med:psoriasis"
    },
@@ -9957,6 +10483,10 @@
    {
     "claim": "dro-c3-children",
     "record": "med:drowning"
+   },
+   {
+    "claim": "hi2-risk",
+    "record": "med:heat-illness-medlineplus"
    },
    {
     "claim": "inj-c6-drowning",
@@ -10123,6 +10653,18 @@
     "record": "med:gastro-oesophageal-reflux-disease"
    },
    {
+    "claim": "hir-n-mainly",
+    "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
+    "claim": "hir-n-dx",
+    "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
+    "claim": "hir-n-biopsy",
+    "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
     "claim": "irr-g-not-covered-phase3",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -10133,6 +10675,14 @@
    {
     "claim": "sal-c5-burden",
     "record": "med:salmonella-who"
+   },
+   {
+    "claim": "uh-n-size",
+    "record": "med:umbilical-hernia-nhs"
+   },
+   {
+    "claim": "uh-n-go",
+    "record": "med:umbilical-hernia-nhs"
    },
    {
     "claim": "alb-c6-inherit",
@@ -10319,6 +10869,10 @@
     "record": "med:food-allergy"
    },
    {
+    "claim": "hsp-n-child",
+    "record": "med:henoch-schonlein-purpura-nhs"
+   },
+   {
     "claim": "adh-mp-c2-wash",
     "record": "med:animal-diseases-medlineplus"
    },
@@ -10391,8 +10945,16 @@
     "record": "med:haemophilus-influenzae-type-b-hib-nhs"
    },
    {
+    "claim": "hln-n-school",
+    "record": "med:head-lice-and-nits-nhs"
+   },
+   {
     "claim": "hav-c4-adults",
     "record": "med:hepatitis-a-medlineplus"
+   },
+   {
+    "claim": "hepb-c7-sym",
+    "record": "med:hepatitis-b-medlineplus"
    },
    {
     "claim": "hbv-c3-transmission",
@@ -11207,6 +11769,10 @@
     "record": "med:family-issues-medlineplus"
    },
    {
+    "claim": "hh-c5-children",
+    "record": "med:homelessness-and-health-medlineplus"
+   },
+   {
     "claim": "can-c7-pregnancy",
     "record": "med:cannabis-medlineplus"
    },
@@ -11657,6 +12223,10 @@
     "record": "med:food-safety-who"
    },
    {
+    "claim": "hir-n-mainly",
+    "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
     "claim": "ri-c1-def",
     "record": "med:reflux-in-infants"
    },
@@ -11671,6 +12241,14 @@
    {
     "claim": "reflux-in-infants-coverage",
     "record": "med:reflux-in-infants"
+   },
+   {
+    "claim": "uh-n-baby",
+    "record": "med:umbilical-hernia-nhs"
+   },
+   {
+    "claim": "uh-n-size",
+    "record": "med:umbilical-hernia-nhs"
    },
    {
     "claim": "ais-c3-discovery",
@@ -11783,6 +12361,14 @@
    {
     "claim": "hbv-c5-uk-vaccine",
     "record": "med:hepatitis-b"
+   },
+   {
+    "claim": "hep-n-b",
+    "record": "med:hepatitis"
+   },
+   {
+    "claim": "hs2-newborn",
+    "record": "med:herpes-simplex-medlineplus"
    },
    {
     "claim": "hiv-c1-transmit",
@@ -11931,6 +12517,10 @@
    {
     "claim": "ddh-c7-harness",
     "record": "med:developmental-dysplasia-of-the-hip-nhs"
+   },
+   {
+    "claim": "hip-c7-babies",
+    "record": "med:hip-injuries-and-disorders-medlineplus"
    },
    {
     "claim": "bmf-c6-uneven",
@@ -12309,6 +12899,18 @@
     "record": "med:gonorrhea-medlineplus"
    },
    {
+    "claim": "hiw-c5-spread",
+    "record": "med:hiv-in-women-medlineplus"
+   },
+   {
+    "claim": "hiv-c5-blood",
+    "record": "med:hiv-medlineplus"
+   },
+   {
+    "claim": "prep-c5-preg",
+    "record": "med:hiv-prep-and-pep-medlineplus"
+   },
+   {
     "claim": "bra-c6-breastfeed",
     "record": "med:breast-abscess-nhs"
    }
@@ -12343,6 +12945,10 @@
     "record": "med:hair-loss-medlineplus"
    },
    {
+    "claim": "hsn-n-sex",
+    "record": "med:hidradenitis-suppurativa-nhs"
+   },
+   {
     "claim": "ros-c2-nhs-who",
     "record": "med:rosacea"
    },
@@ -12375,6 +12981,10 @@
     "record": "med:gynaecomastia-nhs"
    },
    {
+    "claim": "hor-c3-sex",
+    "record": "med:hormones-medlineplus"
+   },
+   {
     "claim": "cpo-c2-common",
     "record": "med:colonic-polyps-medlineplus"
    },
@@ -12397,6 +13007,10 @@
    {
     "claim": "amy-c7-attr",
     "record": "med:amyloidosis-medlineplus-nhs"
+   },
+   {
+    "claim": "hem-c8-x",
+    "record": "med:hemophilia-medlineplus"
    },
    {
     "claim": "ida-pm-bsg-gi",
@@ -12571,6 +13185,14 @@
     "record": "med:ganglion-cyst-nhs"
    },
    {
+    "claim": "hr2-surg",
+    "record": "med:hip-replacement-medlineplus"
+   },
+   {
+    "claim": "hr2-disl",
+    "record": "med:hip-replacement-medlineplus"
+   },
+   {
     "claim": "oa-c5-risk-factors",
     "record": "med:osteoarthritis"
    },
@@ -12703,12 +13325,32 @@
     "record": "med:gonorrhea-medlineplus"
    },
    {
+    "claim": "hiv-in-women-medlineplus-coverage",
+    "record": "med:hiv-in-women-medlineplus"
+   },
+   {
     "claim": "aud-c6-binge",
     "record": "med:alcohol-use-disorder-medlineplus"
    },
    {
     "claim": "yv-c8-sex",
     "record": "med:youth-violence-who"
+   },
+   {
+    "claim": "hdw-c2-cad",
+    "record": "med:heart-disease-in-women-medlineplus"
+   },
+   {
+    "claim": "hdw-c5-dx",
+    "record": "med:heart-disease-in-women-medlineplus"
+   },
+   {
+    "claim": "hdw-c6-silent",
+    "record": "med:heart-disease-in-women-medlineplus"
+   },
+   {
+    "claim": "hdw-c7-sym",
+    "record": "med:heart-disease-in-women-medlineplus"
    },
    {
     "claim": "inf-c5-tests",
@@ -12805,6 +13447,18 @@
     "record": "med:psoriasis"
    },
    {
+    "claim": "ha-c2-damage",
+    "record": "med:hearing-aids-medlineplus"
+   },
+   {
+    "claim": "hdd-c2-causes",
+    "record": "med:hearing-disorders-and-deafness-medlineplus"
+   },
+   {
+    "claim": "hi2-risk",
+    "record": "med:heat-illness-medlineplus"
+   },
+   {
     "claim": "p3-not-covered-a6",
     "record": "med:diabetes-type-1"
    },
@@ -12859,6 +13513,10 @@
    {
     "claim": "p3-not-covered-a6",
     "record": "med:irritable-bowel-syndrome"
+   },
+   {
+    "claim": "uh-n-go",
+    "record": "med:umbilical-hernia-nhs"
    },
    {
     "claim": "cf-c7-outlook",
@@ -13375,6 +14033,10 @@
     "record": "med:heart-failure"
    },
    {
+    "claim": "hvd-n-preg",
+    "record": "med:heart-valve-disease-nhs"
+   },
+   {
     "claim": "hyp-g-not-covered-phase3",
     "record": "med:hypertension-adult"
    },
@@ -13507,6 +14169,10 @@
     "record": "med:diabetes-nhs"
    },
    {
+    "claim": "hor-c8-pregnancy",
+    "record": "med:hormones-medlineplus"
+   },
+   {
     "claim": "ew-c4-vulnerable",
     "record": "med:e-waste-who"
    },
@@ -13537,6 +14203,14 @@
    {
     "claim": "gas-g-not-covered-phase3",
     "record": "med:gastro-oesophageal-reflux-disease"
+   },
+   {
+    "claim": "hbn-c3-cause",
+    "record": "med:heartburn-medlineplus"
+   },
+   {
+    "claim": "hh-n-preg",
+    "record": "med:hiatus-hernia-nhs"
    },
    {
     "claim": "irr-g-not-covered-phase3",
@@ -14279,6 +14953,10 @@
     "record": "med:gonorrhea-medlineplus"
    },
    {
+    "claim": "prep-c5-preg",
+    "record": "med:hiv-prep-and-pep-medlineplus"
+   },
+   {
     "claim": "can-c7-pregnancy",
     "record": "med:cannabis-medlineplus"
    },
@@ -14409,6 +15087,10 @@
     "record": "med:hair-loss-medlineplus"
    },
    {
+    "claim": "hsn-n-sex",
+    "record": "med:hidradenitis-suppurativa-nhs"
+   },
+   {
     "claim": "ros-c2-nhs-who",
     "record": "med:rosacea"
    },
@@ -14435,6 +15117,10 @@
    {
     "claim": "cush-n-c4-women",
     "record": "med:cushings-syndrome-nhs"
+   },
+   {
+    "claim": "hor-c3-sex",
+    "record": "med:hormones-medlineplus"
    },
    {
     "claim": "ew-c4-vulnerable",
@@ -14973,6 +15659,10 @@
     "record": "med:gonorrhea-medlineplus"
    },
    {
+    "claim": "hiv-in-women-medlineplus-coverage",
+    "record": "med:hiv-in-women-medlineplus"
+   },
+   {
     "claim": "gi-c1-pregnancy-nausea",
     "record": "med:ginger"
    },
@@ -15089,6 +15779,30 @@
     "record": "med:fibroids-nhs"
    },
    {
+    "claim": "hdw-c2-cad",
+    "record": "med:heart-disease-in-women-medlineplus"
+   },
+   {
+    "claim": "hdw-c4-death",
+    "record": "med:heart-disease-in-women-medlineplus"
+   },
+   {
+    "claim": "hdw-c5-dx",
+    "record": "med:heart-disease-in-women-medlineplus"
+   },
+   {
+    "claim": "hdw-c6-silent",
+    "record": "med:heart-disease-in-women-medlineplus"
+   },
+   {
+    "claim": "hdw-c7-sym",
+    "record": "med:heart-disease-in-women-medlineplus"
+   },
+   {
+    "claim": "heart-disease-in-women-medlineplus-coverage",
+    "record": "med:heart-disease-in-women-medlineplus"
+   },
+   {
     "claim": "hmb-c1-hormones",
     "record": "med:heavy-menstrual-bleeding"
    },
@@ -15111,6 +15825,10 @@
    {
     "claim": "hmb-c7-ulipristal",
     "record": "med:heavy-menstrual-bleeding"
+   },
+   {
+    "claim": "hto-c1-def",
+    "record": "med:hormone-therapy-for-menopause-medlineplus"
    },
    {
     "claim": "if-c1-def",
@@ -15696,6 +16414,15 @@
    "title": "Gangrene (MedlinePlus, NHS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/cardiovascular/med-hdl-good-cholesterol-medlineplus.json",
+   "folder": "cardiovascular",
+   "id": "med:hdl-good-cholesterol-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "HDL: the good cholesterol (MedlinePlus)"
+  },
+  {
    "claims": 8,
    "file": "research/records/cardiovascular/med-heart-attack-medlineplus-nhs.json",
    "folder": "cardiovascular",
@@ -15705,6 +16432,24 @@
    "title": "Heart attack (MedlinePlus, NHS)"
   },
   {
+   "claims": 8,
+   "file": "research/records/cardiovascular/med-heart-block-nhs.json",
+   "folder": "cardiovascular",
+   "id": "med:heart-block-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heart block (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/cardiovascular/med-heart-diseases-medlineplus.json",
+   "folder": "cardiovascular",
+   "id": "med:heart-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heart diseases (MedlinePlus)"
+  },
+  {
    "claims": 12,
    "file": "research/records/cardiovascular/med-heart-failure.json",
    "folder": "cardiovascular",
@@ -15712,6 +16457,51 @@
    "proposed_folder": null,
    "sources": 3,
    "title": "Heart failure: definition, causes, risk factors, symptoms, diagnosis, treatment overview, emergency signs"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/cardiovascular/med-heart-health-tests-medlineplus.json",
+   "folder": "cardiovascular",
+   "id": "med:heart-health-tests-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heart health tests (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/cardiovascular/med-heart-surgery-medlineplus.json",
+   "folder": "cardiovascular",
+   "id": "med:heart-surgery-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heart surgery (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/cardiovascular/med-heart-transplantation-medlineplus.json",
+   "folder": "cardiovascular",
+   "id": "med:heart-transplantation-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heart transplantation (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/cardiovascular/med-heart-valve-disease-nhs.json",
+   "folder": "cardiovascular",
+   "id": "med:heart-valve-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heart valve disease (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/cardiovascular/med-heart-valve-diseases-medlineplus.json",
+   "folder": "cardiovascular",
+   "id": "med:heart-valve-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heart valve diseases (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -15739,6 +16529,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "High cholesterol (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/cardiovascular/med-how-to-lower-cholesterol-medlineplus.json",
+   "folder": "cardiovascular",
+   "id": "med:how-to-lower-cholesterol-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "How to lower cholesterol (MedlinePlus)"
   },
   {
    "claims": 14,
@@ -16326,6 +17125,33 @@
    "title": "Hair loss (MedlinePlus)"
   },
   {
+   "claims": 10,
+   "file": "research/records/dermatology/med-heat-rash-prickly-heat-nhs.json",
+   "folder": "dermatology",
+   "id": "med:heat-rash-prickly-heat-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heat rash (prickly heat) (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dermatology/med-hidradenitis-suppurativa-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:hidradenitis-suppurativa-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hidradenitis suppurativa (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/dermatology/med-hidradenitis-suppurativa-nhs.json",
+   "folder": "dermatology",
+   "id": "med:hidradenitis-suppurativa-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hidradenitis suppurativa (HS) (NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/dermatology/med-hives.json",
    "folder": "dermatology",
@@ -16468,6 +17294,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Glue ear (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/ear-nose-throat/med-hearing-aids-medlineplus.json",
+   "folder": "ear-nose-throat",
+   "id": "med:hearing-aids-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hearing aids (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/ear-nose-throat/med-hearing-disorders-and-deafness-medlineplus.json",
+   "folder": "ear-nose-throat",
+   "id": "med:hearing-disorders-and-deafness-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hearing disorders and deafness (MedlinePlus)"
   },
   {
    "claims": 6,
@@ -16711,6 +17555,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Heat exhaustion and heatstroke"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/emergency-injury/med-heat-illness-medlineplus.json",
+   "folder": "emergency-injury",
+   "id": "med:heat-illness-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heat illness (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -17143,6 +17996,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Gynaecomastia (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/endocrinology/med-high-blood-sugar-hyperglycaemia-nhs.json",
+   "folder": "endocrinology",
+   "id": "med:high-blood-sugar-hyperglycaemia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "High blood sugar (hyperglycaemia) (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/endocrinology/med-hormones-medlineplus.json",
+   "folder": "endocrinology",
+   "id": "med:hormones-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hormones (MedlinePlus)"
   },
   {
    "claims": 6,
@@ -17829,6 +18700,69 @@
    "title": "Gluten sensitivity (MedlinePlus)"
   },
   {
+   "claims": 7,
+   "file": "research/records/gastrointestinal/med-heartburn-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:heartburn-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heartburn (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/gastrointestinal/med-helicobacter-pylori-infections-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:helicobacter-pylori-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Helicobacter pylori infections (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/gastrointestinal/med-hemorrhoids-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:hemorrhoids-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hemorrhoids (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/gastrointestinal/med-hernia-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:hernia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hernia (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/gastrointestinal/med-hiatal-hernia-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:hiatal-hernia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hiatal hernia (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/gastrointestinal/med-hiatus-hernia-nhs.json",
+   "folder": "gastrointestinal",
+   "id": "med:hiatus-hernia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hiatus hernia (NHS)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/gastrointestinal/med-hirschsprungs-disease-nhs.json",
+   "folder": "gastrointestinal",
+   "id": "med:hirschsprungs-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hirschsprung's disease (NHS)"
+  },
+  {
    "claims": 11,
    "file": "research/records/gastrointestinal/med-irritable-bowel-syndrome.json",
    "folder": "gastrointestinal",
@@ -17890,6 +18824,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Salmonella (non-typhoidal) (WHO fact sheet)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/gastrointestinal/med-umbilical-hernia-nhs.json",
+   "folder": "gastrointestinal",
+   "id": "med:umbilical-hernia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Umbilical hernia (NHS)"
   },
   {
    "claims": 8,
@@ -18259,6 +19202,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Haemochromatosis (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/haematology/med-hemochromatosis-medlineplus.json",
+   "folder": "haematology",
+   "id": "med:hemochromatosis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hemochromatosis (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/haematology/med-hemophilia-medlineplus.json",
+   "folder": "haematology",
+   "id": "med:hemophilia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hemophilia (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -18709,6 +19670,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Behcet's syndrome (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/immunology/med-henoch-schonlein-purpura-nhs.json",
+   "folder": "immunology",
+   "id": "med:henoch-schonlein-purpura-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Henoch-Schönlein purpura (HSP) (NHS)"
   },
   {
    "claims": 6,
@@ -19377,6 +20347,24 @@
    "title": "Hantavirus (WHO fact sheet)"
   },
   {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-head-lice-and-nits-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:head-lice-and-nits-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Head lice and nits (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-head-lice-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:head-lice-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Head lice (MedlinePlus)"
+  },
+  {
    "claims": 9,
    "file": "research/records/infectious-disease/med-hepatitis-a-medlineplus.json",
    "folder": "infectious-disease",
@@ -19395,6 +20383,15 @@
    "title": "Hepatitis A (NHS, WHO fact sheet)"
   },
   {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-hepatitis-b-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:hepatitis-b-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hepatitis B (MedlinePlus)"
+  },
+  {
    "claims": 5,
    "file": "research/records/infectious-disease/med-hepatitis-b.json",
    "folder": "infectious-disease",
@@ -19402,6 +20399,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Hepatitis B: global burden, transmission, vaccine prevention and UK infant vaccination (WHO, NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-hepatitis-c-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:hepatitis-c-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hepatitis C (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -19431,6 +20437,24 @@
    "title": "Hepatitis E (WHO fact sheet)"
   },
   {
+   "claims": 14,
+   "file": "research/records/infectious-disease/med-hepatitis.json",
+   "folder": "infectious-disease",
+   "id": "med:hepatitis",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Hepatitis (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-herpes-simplex-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:herpes-simplex-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Herpes simplex (MedlinePlus)"
+  },
+  {
    "claims": 8,
    "file": "research/records/infectious-disease/med-herpes-simplex-virus-who.json",
    "folder": "infectious-disease",
@@ -19438,6 +20462,33 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Herpes simplex virus (WHO fact sheet)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/infectious-disease/med-herpetic-whitlow-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:herpetic-whitlow-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Herpetic whitlow (NHS)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/infectious-disease/med-histoplasmosis-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:histoplasmosis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Histoplasmosis (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/infectious-disease/med-hiv-and-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:hiv-and-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "HIV and infections (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -20122,6 +21173,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Exercise and physical fitness (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/lifestyle/med-how-much-exercise-do-i-need-medlineplus.json",
+   "folder": "lifestyle",
+   "id": "med:how-much-exercise-do-i-need-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "How much exercise do I need? (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -21177,6 +22237,33 @@
    "title": "Hamstring injury (NHS)"
   },
   {
+   "claims": 6,
+   "file": "research/records/musculoskeletal/med-herniated-disk-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:herniated-disk-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Herniated disk (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/musculoskeletal/med-hip-injuries-and-disorders-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:hip-injuries-and-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hip injuries and disorders (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-hip-replacement-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:hip-replacement-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hip replacement (MedlinePlus)"
+  },
+  {
    "claims": 16,
    "file": "research/records/musculoskeletal/med-low-back-pain.json",
    "folder": "musculoskeletal",
@@ -21474,6 +22561,15 @@
    "title": "Headache disorders: global burden, NICE CG150 referral and diary, when to seek help (WHO, NICE CG150, NHS)"
   },
   {
+   "claims": 8,
+   "file": "research/records/neurological/med-hereditary-spastic-paraplegia-nhs.json",
+   "folder": "neurological",
+   "id": "med:hereditary-spastic-paraplegia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hereditary spastic paraplegia (NHS)"
+  },
+  {
    "claims": 15,
    "file": "research/records/neurological/med-migraine.json",
    "folder": "neurological",
@@ -21760,6 +22856,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Healthy diet (WHO fact sheet)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/nutrition/med-how-to-lower-cholesterol-with-diet-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:how-to-lower-cholesterol-with-diet-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "How to lower cholesterol with diet (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -23824,6 +24929,33 @@
   },
   {
    "claims": 7,
+   "file": "research/records/sexual-health/med-hiv-in-women-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:hiv-in-women-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "HIV in women (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/sexual-health/med-hiv-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:hiv-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "HIV (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/sexual-health/med-hiv-prep-and-pep-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:hiv-prep-and-pep-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "HIV: PrEP and PEP (MedlinePlus)"
+  },
+  {
+   "claims": 7,
    "file": "research/records/social-care/med-assisted-living-medlineplus.json",
    "folder": "social-care",
    "id": "med:assisted-living-medlineplus",
@@ -23866,6 +24998,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Family issues (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/social-care/med-homelessness-and-health-medlineplus.json",
+   "folder": "social-care",
+   "id": "med:homelessness-and-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Homelessness and health (MedlinePlus)"
   },
   {
    "claims": 6,
@@ -23929,6 +25070,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "E-cigarettes (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/substance-use/med-heroin-medlineplus.json",
+   "folder": "substance-use",
+   "id": "med:heroin-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heroin (MedlinePlus)"
   },
   {
    "claims": 3,
@@ -24001,6 +25151,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Fever (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/symptoms/med-headache-medlineplus.json",
+   "folder": "symptoms",
+   "id": "med:headache-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Headache (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/symptoms/med-hiccups-medlineplus.json",
+   "folder": "symptoms",
+   "id": "med:hiccups-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hiccups (MedlinePlus)"
   },
   {
    "claims": 6,
@@ -24363,6 +25531,15 @@
    "title": "Fibroids (NHS)"
   },
   {
+   "claims": 9,
+   "file": "research/records/womens-health/med-heart-disease-in-women-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:heart-disease-in-women-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heart disease in women (MedlinePlus)"
+  },
+  {
    "claims": 8,
    "file": "research/records/womens-health/med-heavy-menstrual-bleeding.json",
    "folder": "womens-health",
@@ -24370,6 +25547,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Heavy menstrual bleeding: assessment and management (NICE NG88)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/womens-health/med-hormone-therapy-for-menopause-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:hormone-therapy-for-menopause-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hormone therapy for menopause (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -24672,6 +25858,10 @@
     "record": "med:copd"
    },
    {
+    "claim": "hea-c3-cause",
+    "record": "med:headache-medlineplus"
+   },
+   {
     "claim": "endo-c6-impact",
     "record": "med:endometriosis-nhs-who"
    }
@@ -24788,6 +25978,22 @@
    {
     "claim": "bc-c2-healing",
     "record": "med:blood-clots-medlineplus"
+   },
+   {
+    "claim": "hem-c1-def",
+    "record": "med:hemophilia-medlineplus"
+   },
+   {
+    "claim": "hem-c2-bleed",
+    "record": "med:hemophilia-medlineplus"
+   },
+   {
+    "claim": "hem-c3-factors",
+    "record": "med:hemophilia-medlineplus"
+   },
+   {
+    "claim": "hem-c5-severe",
+    "record": "med:hemophilia-medlineplus"
    },
    {
     "claim": "an-mp-c2-burst",
@@ -24992,6 +26198,10 @@
     "record": "med:chickenpox-medlineplus"
    },
    {
+    "claim": "hs2-blister",
+    "record": "med:herpes-simplex-medlineplus"
+   },
+   {
     "claim": "hsv-c1-def",
     "record": "med:herpes-simplex-virus-who"
    },
@@ -25122,12 +26332,24 @@
     "record": "med:chest-pain"
    },
    {
+    "claim": "hbn-c6-chest",
+    "record": "med:heartburn-medlineplus"
+   },
+   {
+    "claim": "hia-c7-dx",
+    "record": "med:hiatal-hernia-medlineplus"
+   },
+   {
     "claim": "angi-c4-chest",
     "record": "med:angina-medlineplus-nhs"
    },
    {
     "claim": "angp-c4-uses",
     "record": "med:angioplasty-medlineplus"
+   },
+   {
+    "claim": "hist-c8-sym",
+    "record": "med:histoplasmosis-medlineplus"
    },
    {
     "claim": "flu-c7-when-to-get-help",
@@ -25170,6 +26392,10 @@
    {
     "claim": "cvd-c5-warning-symptoms",
     "record": "med:cardiovascular-diseases-overview"
+   },
+   {
+    "claim": "hi2-stroke-sym",
+    "record": "med:heat-illness-medlineplus"
    },
    {
     "claim": "t1d-c7-ketoacidosis-emergency",
@@ -25270,6 +26496,10 @@
     "record": "med:gluten-sensitivity-medlineplus"
    },
    {
+    "claim": "hir-n-entero",
+    "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
     "claim": "ibs-c1-definition-symptoms",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -25308,6 +26538,10 @@
     "record": "med:gastro-oesophageal-reflux-disease"
    },
    {
+    "claim": "hia-c3-gerd",
+    "record": "med:hiatal-hernia-medlineplus"
+   },
+   {
     "claim": "tdp-c1-diseases",
     "record": "med:tetanus-diphtheria-pertussis-vaccines"
    },
@@ -25338,6 +26572,10 @@
    {
     "claim": "h1n1-c4-sym",
     "record": "med:h1n1-flu-swine-flu-medlineplus"
+   },
+   {
+    "claim": "hist-c8-sym",
+    "record": "med:histoplasmosis-medlineplus"
    },
    {
     "claim": "flu-c3-symptoms",
@@ -25634,6 +26872,10 @@
     "record": "med:giardia-infections-medlineplus"
    },
    {
+    "claim": "hep-n-sym",
+    "record": "med:hepatitis"
+   },
+   {
     "claim": "ms-c4-complications",
     "record": "med:measles"
    },
@@ -25766,6 +27008,10 @@
     "record": "med:concussion"
    },
    {
+    "claim": "hi2-stroke-sym",
+    "record": "med:heat-illness-medlineplus"
+   },
+   {
     "claim": "apl-c4-symptoms",
     "record": "med:aplastic-anaemia-medlineplus"
    },
@@ -25894,6 +27140,10 @@
     "record": "med:g6pd-deficiency-medlineplus"
    },
    {
+    "claim": "hc-c5-sym",
+    "record": "med:hemochromatosis-medlineplus"
+   },
+   {
     "claim": "vs-c1-side",
     "record": "med:vaccine-safety"
    },
@@ -25916,6 +27166,10 @@
    {
     "claim": "hv-c6-sym",
     "record": "med:hantavirus-infections-medlineplus"
+   },
+   {
+    "claim": "hist-c8-sym",
+    "record": "med:histoplasmosis-medlineplus"
    },
    {
     "claim": "pcc-c3-symptoms",
@@ -26172,6 +27426,10 @@
     "record": "med:hantavirus-who"
    },
    {
+    "claim": "hist-c8-sym",
+    "record": "med:histoplasmosis-medlineplus"
+   },
+   {
     "claim": "flu-c3-symptoms",
     "record": "med:influenza-seasonal"
    },
@@ -26406,6 +27664,10 @@
     "record": "med:h1n1-flu-swine-flu-medlineplus"
    },
    {
+    "claim": "hist-c8-sym",
+    "record": "med:histoplasmosis-medlineplus"
+   },
+   {
     "claim": "flu-c3-symptoms",
     "record": "med:influenza-seasonal"
    },
@@ -26526,6 +27788,22 @@
     "record": "med:pre-eclampsia"
    },
    {
+    "claim": "hea-c1-miss",
+    "record": "med:headache-medlineplus"
+   },
+   {
+    "claim": "hea-c2-tension",
+    "record": "med:headache-medlineplus"
+   },
+   {
+    "claim": "hea-c5-types",
+    "record": "med:headache-medlineplus"
+   },
+   {
+    "claim": "headache-medlineplus-coverage",
+    "record": "med:headache-medlineplus"
+   },
+   {
     "claim": "th-nice-diagnosis",
     "record": "med:tension-headaches"
    },
@@ -26574,6 +27852,10 @@
    {
     "claim": "cs-n-c7-start",
     "record": "med:cold-sores-medlineplus-nhs"
+   },
+   {
+    "claim": "hr-n-itch",
+    "record": "med:heat-rash-prickly-heat-nhs"
    },
    {
     "claim": "rw-c2-symptoms",
@@ -26638,6 +27920,10 @@
    {
     "claim": "gw-m-symp",
     "record": "med:genital-warts"
+   },
+   {
+    "claim": "her-c7-effects",
+    "record": "med:heroin-medlineplus"
    },
    {
     "claim": "bv-c3-symptoms",
@@ -26806,6 +28092,10 @@
     "record": "med:insect-bites-and-stings"
    },
    {
+    "claim": "uh-n-baby",
+    "record": "med:umbilical-hernia-nhs"
+   },
+   {
     "claim": "bc-c1-lump",
     "record": "med:bakers-cyst-nhs"
    },
@@ -26880,8 +28170,20 @@
     "record": "med:concussion"
    },
    {
+    "claim": "hi2-stroke-sym",
+    "record": "med:heat-illness-medlineplus"
+   },
+   {
     "claim": "cvs-c2-episodes",
     "record": "med:cyclical-vomiting-syndrome-nhs"
+   },
+   {
+    "claim": "hp-c6-other",
+    "record": "med:helicobacter-pylori-infections-medlineplus"
+   },
+   {
+    "claim": "hia-c3-gerd",
+    "record": "med:hiatal-hernia-medlineplus"
    },
    {
     "claim": "camp-c3-symptoms",
@@ -26950,6 +28252,10 @@
    {
     "claim": "can-c6-chs",
     "record": "med:cannabis-medlineplus"
+   },
+   {
+    "claim": "her-c7-effects",
+    "record": "med:heroin-medlineplus"
    },
    {
     "claim": "gi-c1-pregnancy-nausea",
@@ -27256,6 +28562,26 @@
     "record": "med:gluten-sensitivity-medlineplus"
    },
    {
+    "claim": "hbn-c6-chest",
+    "record": "med:heartburn-medlineplus"
+   },
+   {
+    "claim": "hp-c5-pain",
+    "record": "med:helicobacter-pylori-infections-medlineplus"
+   },
+   {
+    "claim": "hmr-c5-prolapse",
+    "record": "med:hemorrhoids-medlineplus"
+   },
+   {
+    "claim": "hern-m-untreat",
+    "record": "med:hernia-medlineplus"
+   },
+   {
+    "claim": "hia-c7-dx",
+    "record": "med:hiatal-hernia-medlineplus"
+   },
+   {
     "claim": "rc-c3-diagnosis",
     "record": "med:reflux-in-children"
    },
@@ -27270,6 +28596,10 @@
    {
     "claim": "fa-c4-what-to-do-after-a-fall",
     "record": "med:falls"
+   },
+   {
+    "claim": "hc-c5-sym",
+    "record": "med:hemochromatosis-medlineplus"
    },
    {
     "claim": "angi-c1-symptom",
@@ -27290,6 +28620,10 @@
    {
     "claim": "beh-mp-c4-treat",
     "record": "med:behcets-syndrome-medlineplus"
+   },
+   {
+    "claim": "hsp-n-joint",
+    "record": "med:henoch-schonlein-purpura-nhs"
    },
    {
     "claim": "bi-c4-symptoms",
@@ -27342,6 +28676,14 @@
    {
     "claim": "gastr-c9-symptoms",
     "record": "med:gastroenteritis-medlineplus"
+   },
+   {
+    "claim": "hep-n-sym",
+    "record": "med:hepatitis"
+   },
+   {
+    "claim": "hist-c8-sym",
+    "record": "med:histoplasmosis-medlineplus"
    },
    {
     "claim": "flu-c3-symptoms",
@@ -27546,6 +28888,30 @@
    {
     "claim": "ham-n-pain",
     "record": "med:hamstring-injury-nhs"
+   },
+   {
+    "claim": "hd3-age",
+    "record": "med:herniated-disk-medlineplus"
+   },
+   {
+    "claim": "hd3-treat",
+    "record": "med:herniated-disk-medlineplus"
+   },
+   {
+    "claim": "hip-c4-oa",
+    "record": "med:hip-injuries-and-disorders-medlineplus"
+   },
+   {
+    "claim": "hr2-oa",
+    "record": "med:hip-replacement-medlineplus"
+   },
+   {
+    "claim": "hr2-other",
+    "record": "med:hip-replacement-medlineplus"
+   },
+   {
+    "claim": "hr2-benefit",
+    "record": "med:hip-replacement-medlineplus"
    },
    {
     "claim": "lbp-c1-burden",
@@ -27968,6 +29334,10 @@
     "record": "med:chronic-pain-medlineplus"
    },
    {
+    "claim": "hea-c6-better",
+    "record": "med:headache-medlineplus"
+   },
+   {
     "claim": "np-c1-def",
     "record": "med:non-drug-pain-management"
    },
@@ -28036,6 +29406,10 @@
     "record": "med:endometriosis"
    },
    {
+    "claim": "hto-c5-sym",
+    "record": "med:hormone-therapy-for-menopause-medlineplus"
+   },
+   {
     "claim": "mh-c5-pain",
     "record": "med:menstrual-health-who"
    }
@@ -28088,6 +29462,42 @@
     "record": "med:fungal-nail-infection-nhs"
    },
    {
+    "claim": "hr-n-better",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
+    "claim": "hr-n-sym",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
+    "claim": "hr-n-dark",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
+    "claim": "hr-n-same",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
+    "claim": "hr-n-spread",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
+    "claim": "hr-n-size",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
+    "claim": "hr-n-cool",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
+    "claim": "hr-n-pharm",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
+    "claim": "heat-rash-prickly-heat-nhs-coverage",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
     "claim": "hives-c1-symptom",
     "record": "med:hives"
    },
@@ -28134,6 +29544,14 @@
    {
     "claim": "ang-c3-hives",
     "record": "med:angioedema"
+   },
+   {
+    "claim": "hsp-n-rash",
+    "record": "med:henoch-schonlein-purpura-nhs"
+   },
+   {
+    "claim": "hsp-n-site",
+    "record": "med:henoch-schonlein-purpura-nhs"
    },
    {
     "claim": "chk-c3-rash",
@@ -28416,6 +29834,10 @@
     "record": "med:erythema-nodosum-nhs"
    },
    {
+    "claim": "hr-n-sym",
+    "record": "med:heat-rash-prickly-heat-nhs"
+   },
+   {
     "claim": "hives-c4-mp-airway",
     "record": "med:hives"
    },
@@ -28460,6 +29882,10 @@
     "record": "med:irritable-bowel-syndrome"
    },
    {
+    "claim": "uh-n-baby",
+    "record": "med:umbilical-hernia-nhs"
+   },
+   {
     "claim": "oed-c1-def",
     "record": "med:oedema-nhs"
    },
@@ -28492,6 +29918,10 @@
     "record": "med:steroids"
    },
    {
+    "claim": "hsp-n-joint",
+    "record": "med:henoch-schonlein-purpura-nhs"
+   },
+   {
     "claim": "bi-c4-symptoms",
     "record": "med:bone-infections-medlineplus"
    },
@@ -28502,6 +29932,14 @@
    {
     "claim": "chik-c2-symptoms",
     "record": "med:chikungunya-who"
+   },
+   {
+    "claim": "hepb-c1-infl",
+    "record": "med:hepatitis-b-medlineplus"
+   },
+   {
+    "claim": "hep-m-infl",
+    "record": "med:hepatitis"
    },
    {
     "claim": "lf-c3-damage",
@@ -28542,6 +29980,10 @@
    {
     "claim": "gout-c4-mp-arthritis",
     "record": "med:gout"
+   },
+   {
+    "claim": "hr2-oa",
+    "record": "med:hip-replacement-medlineplus"
    },
    {
     "claim": "lbp-c8-when-to-seek-help",
@@ -28782,6 +30224,10 @@
     "record": "med:diarrhoea"
    },
    {
+    "claim": "hia-c3-gerd",
+    "record": "med:hiatal-hernia-medlineplus"
+   },
+   {
     "claim": "camp-c3-symptoms",
     "record": "med:campylobacter-infections-medlineplus"
    },
@@ -28874,6 +30320,10 @@
     "record": "med:cannabis-medlineplus"
    },
    {
+    "claim": "her-c7-effects",
+    "record": "med:heroin-medlineplus"
+   },
+   {
     "claim": "gi-c1-pregnancy-nausea",
     "record": "med:ginger"
    },
@@ -28902,6 +30352,14 @@
    {
     "claim": "ad-c4-symptoms",
     "record": "med:addison-disease-medlineplus"
+   },
+   {
+    "claim": "hp-c6-other",
+    "record": "med:helicobacter-pylori-infections-medlineplus"
+   },
+   {
+    "claim": "hc-c5-sym",
+    "record": "med:hemochromatosis-medlineplus"
    },
    {
     "claim": "crypto-c5-symptoms",
@@ -29135,8 +30593,40 @@
    "term": "MedlinePlus, NHS"
   },
   {
+   "record": "med:hdl-good-cholesterol-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:heart-attack-medlineplus-nhs",
    "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:heart-block-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:heart-diseases-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:heart-health-tests-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:heart-surgery-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:heart-transplantation-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:heart-valve-disease-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:heart-valve-diseases-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:hemorrhagic-stroke-medlineplus",
@@ -29145,6 +30635,10 @@
   {
    "record": "med:high-cholesterol-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:how-to-lower-cholesterol-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:hypertension-adult",
@@ -29399,6 +30893,26 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:heat-rash-prickly-heat-nhs",
+   "term": "prickly heat"
+  },
+  {
+   "record": "med:heat-rash-prickly-heat-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:hidradenitis-suppurativa-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hidradenitis-suppurativa-nhs",
+   "term": "HS"
+  },
+  {
+   "record": "med:hidradenitis-suppurativa-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:hives",
    "term": "urticaria"
   },
@@ -29465,6 +30979,14 @@
   {
    "record": "med:glue-ear-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:hearing-aids-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hearing-disorders-and-deafness-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:animal-and-human-bites",
@@ -29548,6 +31070,10 @@
   },
   {
    "record": "med:head-injuries-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:heat-illness-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -29697,6 +31223,18 @@
   {
    "record": "med:gynaecomastia-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:high-blood-sugar-hyperglycaemia-nhs",
+   "term": "hyperglycaemia"
+  },
+  {
+   "record": "med:high-blood-sugar-hyperglycaemia-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:hormones-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:air-pollution-medlineplus",
@@ -29995,6 +31533,34 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:heartburn-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:helicobacter-pylori-infections-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hemorrhoids-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hernia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hiatal-hernia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hiatus-hernia-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:hirschsprungs-disease-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:irritable-bowel-syndrome",
    "term": "IBS"
   },
@@ -30021,6 +31587,10 @@
   {
    "record": "med:salmonella-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:umbilical-hernia-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:albinism-nhs",
@@ -30173,6 +31743,14 @@
   {
    "record": "med:haemochromatosis-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:hemochromatosis-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hemophilia-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:iron-deficiency-anaemia-adults",
@@ -30345,6 +31923,14 @@
   {
    "record": "med:behcets-syndrome-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:henoch-schonlein-purpura-nhs",
+   "term": "HSP"
+  },
+  {
+   "record": "med:henoch-schonlein-purpura-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:abscess-medlineplus",
@@ -30655,6 +32241,14 @@
    "term": "WHO fact sheet"
   },
   {
+   "record": "med:head-lice-and-nits-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:head-lice-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:hepatitis-a-medlineplus",
    "term": "MedlinePlus"
   },
@@ -30663,8 +32257,16 @@
    "term": "NHS, WHO fact sheet"
   },
   {
+   "record": "med:hepatitis-b-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:hepatitis-b",
    "term": "WHO, NHS"
+  },
+  {
+   "record": "med:hepatitis-c-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:hepatitis-c",
@@ -30679,8 +32281,28 @@
    "term": "WHO fact sheet"
   },
   {
+   "record": "med:hepatitis",
+   "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:herpes-simplex-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:herpes-simplex-virus-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:herpetic-whitlow-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:histoplasmosis-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hiv-and-infections-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:hiv-drug-resistance",
@@ -30984,6 +32606,10 @@
   },
   {
    "record": "med:exercise-and-physical-fitness-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:how-much-exercise-do-i-need-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -31431,6 +33057,18 @@
    "term": "NHS"
   },
   {
+   "record": "med:herniated-disk-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hip-injuries-and-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hip-replacement-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:osteoarthritis-who",
    "term": "WHO fact sheet"
   },
@@ -31563,6 +33201,10 @@
    "term": "WHO, NICE CG150, NHS"
   },
   {
+   "record": "med:hereditary-spastic-paraplegia-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:multiple-sclerosis",
    "term": "WHO, NICE NG220, NHS"
   },
@@ -31665,6 +33307,10 @@
   {
    "record": "med:healthy-diet-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:how-to-lower-cholesterol-with-diet-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:infant-young-child-feeding",
@@ -32411,6 +34057,18 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:hiv-in-women-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hiv-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hiv-prep-and-pep-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:assisted-living-medlineplus",
    "term": "MedlinePlus"
   },
@@ -32428,6 +34086,10 @@
   },
   {
    "record": "med:family-issues-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:homelessness-and-health-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -32467,6 +34129,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:heroin-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:abdominal-pain-adults",
    "term": "stomach ache"
   },
@@ -32496,6 +34162,14 @@
   },
   {
    "record": "med:fever-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:headache-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hiccups-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -32619,8 +34293,16 @@
    "term": "NHS"
   },
   {
+   "record": "med:heart-disease-in-women-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:heavy-menstrual-bleeding",
    "term": "NICE NG88"
+  },
+  {
+   "record": "med:hormone-therapy-for-menopause-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:infertility-medlineplus",
@@ -32702,6 +34384,10 @@
    {
     "claim": "cir-m-c4-dx",
     "record": "med:cirrhosis-medlineplus-nhs"
+   },
+   {
+    "claim": "hir-n-biopsy",
+    "record": "med:hirschsprungs-disease-nhs"
    },
    {
     "claim": "tb-c6-diagnosis",
@@ -32940,6 +34626,10 @@
     "record": "med:heart-attack-medlineplus-nhs"
    },
    {
+    "claim": "hht-c2-blood",
+    "record": "med:heart-health-tests-medlineplus"
+   },
+   {
     "claim": "dm-c7-testing",
     "record": "med:diabetes-overview"
    },
@@ -33122,6 +34812,10 @@
     "record": "med:heart-failure"
    },
    {
+    "claim": "hia-c7-dx",
+    "record": "med:hiatal-hernia-medlineplus"
+   },
+   {
     "claim": "tb-c6-diagnosis",
     "record": "med:tuberculosis"
    },
@@ -33240,6 +34934,14 @@
     "record": "med:heart-attack-medlineplus-nhs"
    },
    {
+    "claim": "hb-n-dx",
+    "record": "med:heart-block-nhs"
+   },
+   {
+    "claim": "hb-n-portable",
+    "record": "med:heart-block-nhs"
+   },
+   {
     "claim": "hf-c5-diagnosis",
     "record": "med:heart-failure"
    },
@@ -33272,6 +34974,10 @@
     "record": "med:heart-attack-medlineplus-nhs"
    },
    {
+    "claim": "hb-n-dx",
+    "record": "med:heart-block-nhs"
+   },
+   {
     "claim": "hf-c5-diagnosis",
     "record": "med:heart-failure"
    },
@@ -33288,6 +34994,10 @@
    {
     "claim": "gib-c4-colonoscopy",
     "record": "med:gastrointestinal-bleeding"
+   },
+   {
+    "claim": "hia-c7-dx",
+    "record": "med:hiatal-hernia-medlineplus"
    },
    {
     "claim": "stc-c4-diagnose",
@@ -33586,6 +35296,18 @@
     "record": "med:heart-failure"
    },
    {
+    "claim": "hht-c6-cad",
+    "record": "med:heart-health-tests-medlineplus"
+   },
+   {
+    "claim": "hia-c7-dx",
+    "record": "med:hiatal-hernia-medlineplus"
+   },
+   {
+    "claim": "hir-n-xray",
+    "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
     "claim": "bi-c5-tests",
     "record": "med:bone-infections-medlineplus"
    },
@@ -33732,6 +35454,10 @@
     "record": "med:c-difficile-nhs"
    },
    {
+    "claim": "hiv2-treat",
+    "record": "med:hiv-and-infections-medlineplus"
+   },
+   {
     "claim": "pg-c6-treatment",
     "record": "med:plague-who"
    },
@@ -33836,6 +35562,10 @@
    {
     "claim": "en-c6-infection",
     "record": "med:erythema-nodosum-nhs"
+   },
+   {
+    "claim": "hsn-n-infect",
+    "record": "med:hidradenitis-suppurativa-nhs"
    },
    {
     "claim": "ei-m-treat",
@@ -34148,6 +35878,14 @@
     "record": "med:h1n1-flu-swine-flu-medlineplus"
    },
    {
+    "claim": "hw-n-antiviral",
+    "record": "med:herpetic-whitlow-nhs"
+   },
+   {
+    "claim": "hiv2-treat",
+    "record": "med:hiv-and-infections-medlineplus"
+   },
+   {
     "claim": "mvd-c5-vaccines",
     "record": "med:marburg-virus-disease-who"
    },
@@ -34173,6 +35911,14 @@
    }
   ],
   "catheter": [
+   {
+    "claim": "hht-c4-cath",
+    "record": "med:heart-health-tests-medlineplus"
+   },
+   {
+    "claim": "hht-c5-angio",
+    "record": "med:heart-health-tests-medlineplus"
+   },
    {
     "claim": "uti-c2-symptoms",
     "record": "med:urinary-tract-infection"
@@ -34228,6 +35974,10 @@
    {
     "claim": "asp-c5-immune",
     "record": "med:aspergillosis-medlineplus-nhs"
+   },
+   {
+    "claim": "hw-n-immune",
+    "record": "med:herpetic-whitlow-nhs"
    },
    {
     "claim": "lf-c4-countries",
@@ -34586,6 +36336,10 @@
     "record": "med:irritable-bowel-syndrome"
    },
    {
+    "claim": "hc-c7-treat",
+    "record": "med:hemochromatosis-medlineplus"
+   },
+   {
     "claim": "b12-c5-mp-diet",
     "record": "med:vitamin-b12-folate-deficiency-anaemia"
    },
@@ -34678,6 +36432,10 @@
     "record": "med:healthy-diet-who"
    },
    {
+    "claim": "how-to-lower-cholesterol-with-diet-medlineplus-coverage",
+    "record": "med:how-to-lower-cholesterol-with-diet-medlineplus"
+   },
+   {
     "claim": "obesity-in-children-coverage",
     "record": "med:obesity-in-children"
    },
@@ -34764,6 +36522,10 @@
     "record": "med:atrial-fibrillation"
    },
    {
+    "claim": "hvd-n-life",
+    "record": "med:heart-valve-disease-nhs"
+   },
+   {
     "claim": "hc-c4-medicine",
     "record": "med:high-cholesterol-children-teens"
    },
@@ -34844,6 +36606,26 @@
     "record": "med:exercise-and-physical-fitness-medlineplus"
    },
    {
+    "claim": "ex-c1-best",
+    "record": "med:how-much-exercise-do-i-need-medlineplus"
+   },
+   {
+    "claim": "ex-c2-chronic",
+    "record": "med:how-much-exercise-do-i-need-medlineplus"
+   },
+   {
+    "claim": "ex-c4-chunks",
+    "record": "med:how-much-exercise-do-i-need-medlineplus"
+   },
+   {
+    "claim": "ex-c5-small",
+    "record": "med:how-much-exercise-do-i-need-medlineplus"
+   },
+   {
+    "claim": "how-much-exercise-do-i-need-medlineplus-coverage",
+    "record": "med:how-much-exercise-do-i-need-medlineplus"
+   },
+   {
     "claim": "adhd-c7-lifestyle",
     "record": "med:adhd-children-nhs"
    },
@@ -34862,6 +36644,10 @@
    {
     "claim": "cs-c5-gp",
     "record": "med:compartment-syndrome-nhs"
+   },
+   {
+    "claim": "hr2-other",
+    "record": "med:hip-replacement-medlineplus"
    },
    {
     "claim": "lbp-c6-treatment-overview",
@@ -35206,6 +36992,10 @@
     "record": "med:coronary-heart-disease-nhs"
    },
    {
+    "claim": "hvd-n-life",
+    "record": "med:heart-valve-disease-nhs"
+   },
+   {
     "claim": "hc-c3-lifestyle",
     "record": "med:high-cholesterol-children-teens"
    },
@@ -35266,12 +37056,20 @@
     "record": "med:dash-eating-plan-medlineplus"
    },
    {
+    "claim": "ld-c4-main",
+    "record": "med:how-to-lower-cholesterol-with-diet-medlineplus"
+   },
+   {
     "claim": "ckd-c5-treatment-overview",
     "record": "med:chronic-kidney-disease"
    },
    {
     "claim": "ckd-c6-prevention-lifestyle",
     "record": "med:chronic-kidney-disease"
+   },
+   {
+    "claim": "hea-c6-better",
+    "record": "med:headache-medlineplus"
    },
    {
     "claim": "men-c8-refer",
@@ -35522,6 +37320,10 @@
   ],
   "supplement": [
    {
+    "claim": "hmr-c6-home",
+    "record": "med:hemorrhoids-medlineplus"
+   },
+   {
     "claim": "hm-c1-def",
     "record": "med:herbal-medicine"
    }
@@ -35566,6 +37368,34 @@
    {
     "claim": "hf-c6-treatment-overview",
     "record": "med:heart-failure"
+   },
+   {
+    "claim": "hs-c1-correct",
+    "record": "med:heart-surgery-medlineplus"
+   },
+   {
+    "claim": "hs-c2-emerg",
+    "record": "med:heart-surgery-medlineplus"
+   },
+   {
+    "claim": "hs-c3-major",
+    "record": "med:heart-surgery-medlineplus"
+   },
+   {
+    "claim": "heart-surgery-medlineplus-coverage",
+    "record": "med:heart-surgery-medlineplus"
+   },
+   {
+    "claim": "ht-c4-risks",
+    "record": "med:heart-transplantation-medlineplus"
+   },
+   {
+    "claim": "ht-c5-activity",
+    "record": "med:heart-transplantation-medlineplus"
+   },
+   {
+    "claim": "hvd-n-treat",
+    "record": "med:heart-valve-disease-nhs"
    },
    {
     "claim": "cleft-m-c5-surgery",
@@ -35616,6 +37446,14 @@
     "record": "med:ear-infections-medlineplus-nhs"
    },
    {
+    "claim": "hdd-c5-reverse",
+    "record": "med:hearing-disorders-and-deafness-medlineplus"
+   },
+   {
+    "claim": "hdd-c6-treat",
+    "record": "med:hearing-disorders-and-deafness-medlineplus"
+   },
+   {
     "claim": "burns-medlineplus-coverage",
     "record": "med:burns-medlineplus"
    },
@@ -35646,6 +37484,10 @@
    {
     "claim": "gyn-n-surg",
     "record": "med:gynaecomastia-nhs"
+   },
+   {
+    "claim": "hbs-n-test",
+    "record": "med:high-blood-sugar-hyperglycaemia-nhs"
    },
    {
     "claim": "adh-c4-surgery",
@@ -35704,8 +37546,40 @@
     "record": "med:gastro-oesophageal-reflux-disease"
    },
    {
+    "claim": "hbn-c5-treat",
+    "record": "med:heartburn-medlineplus"
+   },
+   {
+    "claim": "hemorrhoids-medlineplus-coverage",
+    "record": "med:hemorrhoids-medlineplus"
+   },
+   {
+    "claim": "hern-m-types",
+    "record": "med:hernia-medlineplus"
+   },
+   {
+    "claim": "hern-m-treat",
+    "record": "med:hernia-medlineplus"
+   },
+   {
+    "claim": "hh-n-gord",
+    "record": "med:hiatus-hernia-nhs"
+   },
+   {
+    "claim": "hir-n-picked",
+    "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
     "claim": "pil-n-surg",
     "record": "med:piles-haemorrhoids-nhs"
+   },
+   {
+    "claim": "uh-n-surg",
+    "record": "med:umbilical-hernia-nhs"
+   },
+   {
+    "claim": "uh-n-anaes",
+    "record": "med:umbilical-hernia-nhs"
    },
    {
     "claim": "btd-c1-need",
@@ -35714,6 +37588,10 @@
    {
     "claim": "btd-c5-schedule",
     "record": "med:blood-transfusion-and-donation-medlineplus"
+   },
+   {
+    "claim": "hem-c2-bleed",
+    "record": "med:hemophilia-medlineplus"
    },
    {
     "claim": "an-mp-c6-treat",
@@ -35806,6 +37684,26 @@
    {
     "claim": "ff-c7-surgery",
     "record": "med:flat-feet-nhs"
+   },
+   {
+    "claim": "hd3-treat",
+    "record": "med:herniated-disk-medlineplus"
+   },
+   {
+    "claim": "hip-c8-treat",
+    "record": "med:hip-injuries-and-disorders-medlineplus"
+   },
+   {
+    "claim": "hr2-other",
+    "record": "med:hip-replacement-medlineplus"
+   },
+   {
+    "claim": "hr2-disl",
+    "record": "med:hip-replacement-medlineplus"
+   },
+   {
+    "claim": "hr2-clots",
+    "record": "med:hip-replacement-medlineplus"
    },
    {
     "claim": "lbp-c6-treatment-overview",
@@ -36210,6 +38108,22 @@
     "record": "med:heart-failure"
    },
    {
+    "claim": "ht-c1-donor",
+    "record": "med:heart-transplantation-medlineplus"
+   },
+   {
+    "claim": "ht-c4-risks",
+    "record": "med:heart-transplantation-medlineplus"
+   },
+   {
+    "claim": "ht-c5-activity",
+    "record": "med:heart-transplantation-medlineplus"
+   },
+   {
+    "claim": "ht-c6-work",
+    "record": "med:heart-transplantation-medlineplus"
+   },
+   {
     "claim": "cir-m-c6-treat",
     "record": "med:cirrhosis-medlineplus-nhs"
    },
@@ -36530,6 +38444,10 @@
     "record": "med:hepatitis-a-nhs-who"
    },
    {
+    "claim": "hepb-c4-vacc",
+    "record": "med:hepatitis-b-medlineplus"
+   },
+   {
     "claim": "hbv-c5-uk-vaccine",
     "record": "med:hepatitis-b"
    },
@@ -36540,6 +38458,10 @@
    {
     "claim": "hepatitis-e-who-coverage",
     "record": "med:hepatitis-e-who"
+   },
+   {
+    "claim": "hep-n-b",
+    "record": "med:hepatitis"
    },
    {
     "claim": "flu-c9-transmission-and-prevention",

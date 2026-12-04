@@ -163,6 +163,16 @@ DUPLICATE_PAIRS = [
     ("med:fetal-alcohol-spectrum-disorder-nhs", "med:fetal-alcohol-spectrum-disorders-medlineplus", "X-118"),
     ("med:alzheimers-disease", "med:alzheimers-disease-medlineplus", "X-68"),
     ("med:alcohol-use-disorders", "med:alcohol-use-disorder-medlineplus", "X-69"),
+    ("med:head-lice-and-nits-nhs", "med:head-lice-medlineplus", "X-135"),
+    ("med:heart-valve-disease-nhs", "med:heart-valve-diseases-medlineplus", "X-136"),
+    ("med:hidradenitis-suppurativa-medlineplus", "med:hidradenitis-suppurativa-nhs", "X-137"),
+    ("med:hepatitis-b", "med:hepatitis-b-medlineplus", "X-138"),
+    ("med:hepatitis-c", "med:hepatitis-c-medlineplus", "X-139"),
+    ("med:hiatal-hernia-medlineplus", "med:hiatus-hernia-nhs", "X-140"),
+    ("med:haemochromatosis-nhs", "med:hemochromatosis-medlineplus", "X-141"),
+    ("med:haemophilia", "med:hemophilia-medlineplus", "X-142"),
+    ("med:piles-haemorrhoids-nhs", "med:hemorrhoids-medlineplus", "X-143"),
+    ("med:herpes-simplex-virus-who", "med:herpes-simplex-medlineplus", "X-144"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -207,6 +217,21 @@ RELATED_PAIRS = [
     ("med:early-or-premature-menopause-nhs", "med:menopause-medlineplus", "X-124"),
     ("med:dyslexia-in-adults-nhs", "med:dyslexia-children", "X-125"),
     ("med:fever-medlineplus", "med:fever-under-5s", "X-126"),
+    ("med:hernia-medlineplus", "med:umbilical-hernia-nhs", "X-145"),
+    ("med:headache-medlineplus", "med:headache-disorders", "X-146"),
+    ("med:heart-disease-in-women-medlineplus", "med:heart-diseases-medlineplus", "X-147"),
+    ("med:heartburn-medlineplus", "med:gastro-oesophageal-reflux-disease", "X-148"),
+    ("med:hearing-aids-medlineplus", "med:hearing-disorders-and-deafness-medlineplus", "X-149"),
+    ("med:hepatitis", "med:hepatitis-b-medlineplus", "X-150"),
+    ("med:hepatitis", "med:hepatitis-c-medlineplus", "X-151"),
+    ("med:herpetic-whitlow-nhs", "med:herpes-simplex-medlineplus", "X-152"),
+    ("med:how-to-lower-cholesterol-medlineplus", "med:how-to-lower-cholesterol-with-diet-medlineplus", "X-153"),
+    ("med:hormone-therapy-for-menopause-medlineplus", "med:menopause-medlineplus", "X-154"),
+    ("med:hiv-medlineplus", "med:hiv-and-infections-medlineplus", "X-155"),
+    ("med:hiv-prep-and-pep-medlineplus", "med:hiv-medlineplus", "X-156"),
+    ("med:hiv-in-women-medlineplus", "med:hiv-medlineplus", "X-157"),
+    ("med:hip-replacement-medlineplus", "med:hip-injuries-and-disorders-medlineplus", "X-158"),
+    ("med:hdl-good-cholesterol-medlineplus", "med:cholesterol-medlineplus", "X-159"),
 ]
 
 

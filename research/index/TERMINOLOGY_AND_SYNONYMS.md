@@ -59,7 +59,10 @@ Terms in parentheses in record titles (as the record writes them).
 - high blood pressure — `med:hypertension-adult`
 - high blood pressure in pregnancy — `med:pre-eclampsia`
 - HPV — `med:human-papillomavirus`
+- HS — `med:hidradenitis-suppurativa-nhs`
+- HSP — `med:henoch-schonlein-purpura-nhs`
 - HTLV-1 — `med:htlv-1-who`
+- hyperglycaemia — `med:high-blood-sugar-hyperglycaemia-nhs`
 - hypersomnia — `med:excessive-daytime-sleepiness-hypersomnia-nhs`
 - hypothyroidism — `med:hypothyroidism`
 - IBS — `med:irritable-bowel-syndrome`
@@ -316,12 +319,51 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:haemophilus-infections-medlineplus`
 - MedlinePlus — `med:hair-loss-medlineplus`
 - MedlinePlus — `med:hantavirus-infections-medlineplus`
+- MedlinePlus — `med:hdl-good-cholesterol-medlineplus`
 - MedlinePlus — `med:head-and-neck-cancer-medlineplus`
 - MedlinePlus — `med:head-injuries-medlineplus`
+- MedlinePlus — `med:head-lice-medlineplus`
+- MedlinePlus — `med:headache-medlineplus`
+- MedlinePlus — `med:hearing-aids-medlineplus`
+- MedlinePlus — `med:hearing-disorders-and-deafness-medlineplus`
+- MedlinePlus — `med:heart-disease-in-women-medlineplus`
+- MedlinePlus — `med:heart-diseases-medlineplus`
+- MedlinePlus — `med:heart-health-tests-medlineplus`
+- MedlinePlus — `med:heart-surgery-medlineplus`
+- MedlinePlus — `med:heart-transplantation-medlineplus`
+- MedlinePlus — `med:heart-valve-diseases-medlineplus`
+- MedlinePlus — `med:heartburn-medlineplus`
+- MedlinePlus — `med:heat-illness-medlineplus`
+- MedlinePlus — `med:helicobacter-pylori-infections-medlineplus`
+- MedlinePlus — `med:hemochromatosis-medlineplus`
+- MedlinePlus — `med:hemophilia-medlineplus`
 - MedlinePlus — `med:hemorrhagic-stroke-medlineplus`
+- MedlinePlus — `med:hemorrhoids-medlineplus`
 - MedlinePlus — `med:hepatitis-a-medlineplus`
+- MedlinePlus — `med:hepatitis-b-medlineplus`
+- MedlinePlus — `med:hepatitis-c-medlineplus`
+- MedlinePlus — `med:hernia-medlineplus`
+- MedlinePlus — `med:herniated-disk-medlineplus`
+- MedlinePlus — `med:heroin-medlineplus`
+- MedlinePlus — `med:herpes-simplex-medlineplus`
+- MedlinePlus — `med:hiatal-hernia-medlineplus`
+- MedlinePlus — `med:hiccups-medlineplus`
+- MedlinePlus — `med:hidradenitis-suppurativa-medlineplus`
+- MedlinePlus — `med:hip-injuries-and-disorders-medlineplus`
+- MedlinePlus — `med:hip-replacement-medlineplus`
+- MedlinePlus — `med:histoplasmosis-medlineplus`
+- MedlinePlus — `med:hiv-and-infections-medlineplus`
+- MedlinePlus — `med:hiv-in-women-medlineplus`
+- MedlinePlus — `med:hiv-medlineplus`
+- MedlinePlus — `med:hiv-prep-and-pep-medlineplus`
 - MedlinePlus — `med:hodgkin-lymphoma-medlineplus`
+- MedlinePlus — `med:homelessness-and-health-medlineplus`
+- MedlinePlus — `med:hormone-therapy-for-menopause-medlineplus`
+- MedlinePlus — `med:hormones-medlineplus`
 - MedlinePlus — `med:hospice-care`
+- MedlinePlus — `med:how-much-exercise-do-i-need-medlineplus`
+- MedlinePlus — `med:how-to-lower-cholesterol-medlineplus`
+- MedlinePlus — `med:how-to-lower-cholesterol-with-diet-medlineplus`
 - MedlinePlus — `med:improve-mental-health-medlineplus`
 - MedlinePlus — `med:infertility-medlineplus`
 - MedlinePlus — `med:intestinal-cancer-medlineplus`
@@ -422,6 +464,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus, NHS — `med:genital-herpes`
 - MedlinePlus, NHS — `med:genital-warts`
 - MedlinePlus, NHS — `med:heart-attack-medlineplus-nhs`
+- MedlinePlus, NHS — `med:hepatitis`
 - MedlinePlus, NHS — `med:medication-safety-overview`
 - MedlinePlus, NHS — `med:pulmonary-embolism-medlineplus-nhs`
 - MedlinePlus, NHS, WHO — `med:botulism-medlineplus-nhs-who`
@@ -611,10 +654,21 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:hamstring-injury-nhs`
 - NHS — `med:hantavirus-nhs`
 - NHS — `med:hay-fever-nhs`
+- NHS — `med:head-lice-and-nits-nhs`
+- NHS — `med:heart-block-nhs`
 - NHS — `med:heart-rhythm-problems-nhs`
+- NHS — `med:heart-valve-disease-nhs`
+- NHS — `med:heat-rash-prickly-heat-nhs`
+- NHS — `med:henoch-schonlein-purpura-nhs`
 - NHS — `med:herbal-medicines-safety`
+- NHS — `med:hereditary-spastic-paraplegia-nhs`
 - NHS — `med:herpes-simplex-eye-infections-nhs`
+- NHS — `med:herpetic-whitlow-nhs`
+- NHS — `med:hiatus-hernia-nhs`
+- NHS — `med:hidradenitis-suppurativa-nhs`
+- NHS — `med:high-blood-sugar-hyperglycaemia-nhs`
 - NHS — `med:high-cholesterol-nhs`
+- NHS — `med:hirschsprungs-disease-nhs`
 - NHS — `med:infertility`
 - NHS — `med:iron-deficiency-anaemia-adults`
 - NHS — `med:japanese-encephalitis-nhs`
@@ -640,6 +694,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:tension-headaches`
 - NHS — `med:thalassaemia`
 - NHS — `med:tight-foreskin-phimosis-nhs`
+- NHS — `med:umbilical-hernia-nhs`
 - NHS — `med:varicose-eczema-nhs`
 - NHS — `med:vascular-dementia`
 - NHS — `med:whooping-cough`
@@ -714,6 +769,7 @@ Terms in parentheses in record titles (as the record writes them).
 - PCOS, called PMOS by NHS — `med:polycystic-ovary-syndrome`
 - phimosis — `med:tight-foreskin-phimosis-nhs`
 - polio — `med:poliomyelitis`
+- prickly heat — `med:heat-rash-prickly-heat-nhs`
 - RSV — `med:rsv-nhs`
 - RSV — `med:rsv-who`
 - SIDS — `med:sudden-infant-death-syndrome`

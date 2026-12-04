@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (44 claims)
+## 111 (45 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -21,6 +21,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:falls` / `fa-c3-urgent-advice`
 - `med:cellulitis-nhs` / `cel-c2-urgent`
 - `med:dysentery-nhs` / `dysentery-nhs-coverage`
+- `med:hepatitis` / `hep-n-urgent`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c6-urgent`
@@ -139,9 +140,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (64 claims)
+## emergency (67 claims)
 - `med:febrile-seizures` / `fs-c3-hospital`
 - `med:heart-attack-medlineplus-nhs` / `ha-c5-def`
+- `med:heart-surgery-medlineplus` / `hs-c2-emerg`
+- `med:heart-valve-disease-nhs` / `heart-valve-disease-nhs-coverage`
 - `med:hemorrhagic-stroke-medlineplus` / `hemorrhagic-stroke-medlineplus-coverage`
 - `med:stroke-and-tia` / `sat-c5-rosier`
 - `med:erythema-multiforme-nhs` / `erythema-multiforme-nhs-coverage`
@@ -160,6 +163,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:head-injury` / `hi-c2-abc`
 - `med:head-injury` / `hi-c3-ct-assess`
 - `med:addison-disease-medlineplus` / `ad-c6-id`
+- `med:high-blood-sugar-hyperglycaemia-nhs` / `high-blood-sugar-hyperglycaemia-nhs-coverage`
 - `med:wildfires-medlineplus-who` / `wf-c7-respiratory`
 - `med:chemical-emergencies` / `che-c4-protect`
 - `med:heat-and-health-who` / `hh-c1-heatstroke`
@@ -205,7 +209,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (46 claims)
+## urgent (48 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -224,6 +228,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atherosclerosis-medlineplus-nhs` / `ath-c7-nhs-urgent`
 - `med:cellulitis-nhs` / `cel-c2-urgent`
 - `med:dysentery-nhs` / `dysentery-nhs-coverage`
+- `med:hepatitis` / `hep-n-urgent`
 - `med:influenza-seasonal` / `flu-c6-risk-groups`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:toxic-shock-syndrome` / `tss-c2-onset`
@@ -252,4 +257,5 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia` / `pn-c4-warning-signs`
 - `med:granulomatosis-with-polyangiitis-nhs` / `granulomatosis-with-polyangiitis-nhs-coverage`
 - `med:temporal-arteritis-nhs` / `tar-n-serious`
+- `med:headache-medlineplus` / `headache-medlineplus-coverage`
 

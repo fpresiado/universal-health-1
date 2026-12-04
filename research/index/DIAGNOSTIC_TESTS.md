@@ -13,10 +13,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:a1c-medlineplus` / `a1c-c5-frequency`
 - `med:a1c-medlineplus` / `a1c-c6-goal`
 
-## biopsy (25 claims)
+## biopsy (26 claims)
 - `med:epidermolysis-bullosa-nhs` / `eb-c5-biopsy`
 - `med:erythema-nodosum-nhs` / `en-c7-biopsy`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c4-dx`
+- `med:hirschsprungs-disease-nhs` / `hir-n-biopsy`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `cmt-m-c4-diag`
 - `med:bile-duct-cancer-medlineplus` / `bd-c4-tests`
@@ -76,9 +77,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:balanitis-nhs` / `bal-n-c4-tests`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (34 claims)
+## blood tests (35 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
+- `med:heart-health-tests-medlineplus` / `hht-c2-blood`
 - `med:diabetes-overview` / `dm-c7-testing`
 - `med:diabetes-type-1` / `t1d-c5-diagnosis`
 - `med:diabetes-type-2` / `t2d-c5-diagnosis`
@@ -126,9 +128,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cervical-screening` / `cs-c1-purpose`
 - `med:cervical-screening` / `cs-c2-invitation`
 
-## chest x-ray (4 claims)
+## chest x-ray (5 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
+- `med:hiatal-hernia-medlineplus` / `hia-c7-dx`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:copd` / `copd-c6-diagnosis`
 
@@ -162,10 +165,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## cystoscopy (1 claims)
 - `med:lower-urinary-tract-symptoms-men` / `luts-c1-tests`
 
-## ecg (5 claims)
+## ecg (7 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:brugada-syndrome-nhs` / `brg-c2-symptoms`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
+- `med:heart-block-nhs` / `hb-n-dx`
+- `med:heart-block-nhs` / `hb-n-portable`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:epilepsy` / `ep-c4-diagnosis`
 
@@ -173,16 +178,18 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 
-## electrocardiogram (5 claims)
+## electrocardiogram (6 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:brugada-syndrome-nhs` / `brg-c2-symptoms`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
+- `med:heart-block-nhs` / `hb-n-dx`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:epilepsy` / `ep-c4-diagnosis`
 
-## endoscopy (3 claims)
+## endoscopy (4 claims)
 - `med:gastrointestinal-bleeding` / `gib-c3-endoscopy`
 - `med:gastrointestinal-bleeding` / `gib-c4-colonoscopy`
+- `med:hiatal-hernia-medlineplus` / `hia-c7-dx`
 - `med:stomach-cancer-medlineplus` / `stc-c4-diagnose`
 
 ## eye test (2 claims)
@@ -272,9 +279,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 
-## x-ray (13 claims)
+## x-ray (16 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
+- `med:heart-health-tests-medlineplus` / `hht-c6-cad`
+- `med:hiatal-hernia-medlineplus` / `hia-c7-dx`
+- `med:hirschsprungs-disease-nhs` / `hir-n-xray`
 - `med:bone-infections-medlineplus` / `bi-c5-tests`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:bone-cyst-nhs` / `bcy-c2-found`
