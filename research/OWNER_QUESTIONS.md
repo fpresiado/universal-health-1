@@ -48,3 +48,59 @@ Each question names the decision, the evidence, and what is blocked until it is 
 ## 9. Network access
 
 - ICD-11 (icd.who.int) does not resolve in this session. Allow it so the coverage checklist can be measured against the fetched classification.
+
+## 10. Safety-concern reporting route
+
+- Question: where should a user report a safety concern about the content (wrong dose, wrong age, unsafe instruction)? The proposed README (research/README_PROPOSED.md) states that the route is not yet defined.
+- Evidence: README_PROPOSED.md; no contact or channel exists in any branch.
+- Recommendation (not a decision): name one channel and one reviewer before any public release. Do not reuse an existing hotline as the channel.
+- Blocked until answered: the README text and any public release.
+
+## 11. Schema gaps for the Future branch
+
+- Question: the schema on future/medical-governance has no "draft_unreviewed" status and no AI-assisted label field, and the validator refuses advanced statuses. Add these, or confirm the title and limitations convention?
+- Evidence: MIGRATION_COORDINATION.md M-1 to M-4; agent B TIER_MAPPING.md (evidence enum for owner tiers 3 and 5, item B-6).
+- Blocked until answered: any draft record under research/records/.
+
+## 12. Kit licence
+
+- Question: is there a licence for /home/user/kit-5.3? There is no LICENSE file; the licence is UNKNOWN.
+- Evidence: research/governance/KIT_EVALUATION.md.
+- Blocked until answered: copying any kit file into the repository.
+
+## 13. Validator version pin
+
+- Question: the validator requirements pin jsonschema 4.25.1; the scratch run used 4.26.0. Which version is the reference?
+- Evidence: research/CHECKPOINT_LATEST.md (validator section); UNRESOLVED_REGISTER UR-11.
+- Blocked until answered: a validator result that other people can reproduce.
+
+## 14. Safety holds for the proposed candidates
+
+- Question: confirm the do-not-use holds for S-1 to S-4 (already asked in DECISIONS [!] items) and decide whether the 15 proposed candidates in SAFETY_AUDIT.md section 2 are opened as holds or as review items.
+- Evidence: research/safety/SAFETY_AUDIT.md sections 1 and 2; CRQ-001 to CRQ-047.
+- Recommendation (not a decision): hold the CRITICAL items (S-1 to S-4, and proposed S-20) pending qualified review; route the rest.
+- Blocked until answered: any change to the text of the affected files (none is made by agent A).
+
+## 15. Source for each numeric table
+
+- Question: name one primary source for each numeric table that appears in more than one language: feeding volumes (de, fil, ko and ja tables differ), room temperature band (en 20-22 C; de, fil, ko and ja winter 18-20 C), EPDS cut-off (ja 9; others 10), and the ORS minimum age.
+- Evidence: CORRECTION_NOTES.md XC-03, XC-04, XC-05; CRQ-016, CRQ-022, CRQ-039, CRQ-040.
+- Blocked until answered: any translation edit. Source retrieval is blocked (item 9).
+
+## 16. Poison-centre coverage by country
+
+- Question: which countries does each translation cover? The German file gives one Berlin number labelled nationwide; the Korean header gives 1588-1500; the Filipino and Japanese files give no poison number; the English file gives a US number only.
+- Evidence: CRQ-035; SAFETY_AUDIT S-28.
+- Blocked until answered: the emergency sections of each translation.
+
+## Status of items 1 to 9 (agent A, Phase 1 close)
+
+- 1 (kit edition): open. No change.
+- 2 (schema adoption): open. Blocked; no record written.
+- 3 (merge or keep): open. No migration action.
+- 4 (README claims): open. Replacement text in README_PROPOSED.md; main README not edited.
+- 5 (GuardianNest licence): open.
+- 6 (Oracle+REM header): open. No RAG or FM call made; LOCAL_ONLY.
+- 7 (safety items for a qualified reviewer): open. Now extended by items 14 to 16 and by CRQ-022 to CRQ-047.
+- 8 (research branch name): open. Assumption A1 in state.json.
+- 9 (network access): open. Blocked host list in research/sources/SOURCE_REGISTER.md and research/batches/B_SOURCE_ACCESS.md.

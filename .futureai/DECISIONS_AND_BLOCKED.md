@@ -31,3 +31,14 @@ Format. `D-###` = decision taken by the worker, with the reason. `- [!]` = not t
 - [!] README claims in main README.md ("peer-reviewed at consultant level", "medically verified"). Worker wrote research/README_PROPOSED.md but did not edit main. recommendation: owner or Future approves the replacement text and merges it.
 - [!] GuardianNest licence and provenance for womens-health and pediatric-health content. recommendation: owner supplies licence or permission in writing.
 - [!] Validator dependency pin: requirements pin jsonschema[format]==4.25.1; 4.26.0 is installed in this session. recommendation: Future confirms the pin or updates it; the worker used the installed version and recorded it.
+
+## Decisions from the Phase 1 line-by-line read (agent A, 2026-12-04)
+
+- D-010 | Method: each structure-scan file read in full in chunks, with findings recorded per file in research/audit/PHASE1_STRUCTURE_SCAN_READ.md. Growth tables and milestone tables checked by script for structure only. Reason: no source retrieved, so no cell value can be verified; structure is the only check available.
+- D-011 | Proposed safety rows S-18 to S-33 (S-30 unused) are proposals for owner numbering, not decisions. Reason: avoid renumbering S-1 to S-17 and keep the register stable until the owner decides.
+- D-012 | No existing content file edited, including translations and womens-health files with internal contradictions. Contradictions recorded in research/governance/CORRECTION_NOTES.md. Reason: the brief preserves existing research, and there is no source to correct against.
+- D-013 | Cross-language values that disagree (feeding volumes, room temperature, EPDS cut-off, ORS age, baby-blues prevalence) are recorded as contradictions and not resolved in favour of any language. Reason: no source; choosing a value would be a medical decision.
+- D-014 | COVERAGE_CHECKLIST section D uses counts only. No coverage percentage. Reason: measured completeness stays UNAVAILABLE (no classification fetched).
+- D-015 | Shared work_queue.md: agent A commits only A lines (committed version built from HEAD plus A edits); agent B's uncommitted lines stay in the working tree. Reason: git rules in the coordinator brief (stage owned files only).
+- [!] D-016 | Owner decisions needed from the read: ORS identity and minimum age (CRQ-022); incline sleep advice (CRQ-023); rectal cotton-bud procedure (CRQ-025); infant rescue wording (CRQ-028); lay CPR coverage (CRQ-029); poison-centre scope (CRQ-035); perinatal crisis wording (CRQ-036). | recommendation: hold the CRITICAL and HIGH items pending qualified review; owner to name a reviewer.
+

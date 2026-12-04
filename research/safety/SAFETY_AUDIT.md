@@ -34,5 +34,33 @@ Each attempt is recorded with its exact result. No attempt is retried more than 
 ## Summary counts
 
 - Items: 17 (CRITICAL 4, HIGH 9, MEDIUM 4)
+- Additional proposed candidates from the Phase 1 line read: 15 (S-18 to S-29, S-31 to S-33; CRITICAL 1 proposed, HIGH 11, MEDIUM 3). Not yet numbered by the owner.
 - Source status: 17 UNVERIFIED; 0 verified; 0 corrected with a source
 - Clinical correction approved: 0 (no reviewer assigned)
+
+## 2. Additions from the Phase 1 line-by-line read (proposed; owner to confirm numbering)
+
+Source: research/audit/PHASE1_STRUCTURE_SCAN_READ.md sections 10-18. Every row is UNVERIFIED (no source retrieved). Rows are candidates for the register; the numbering S-18 onward is a proposal, not a decision. CRQ links point to research/governance/CLINICAL_REVIEW_QUEUE.md.
+
+| ID | Severity | File (section of read) | What the text says | Internal or cross-file evidence | Source status | Recommendation | CRQ |
+|---|---|---|---|---|---|---|---|
+| S-18 | HIGH | pediatric-health translations de L546, ko L524 (reflux) | Raise the head of the cot and put a support under the bed legs for infant reflux | en L217 flat, level surface; ja L57 and L299 flat for sleep | UNVERIFIED | Route; remove incline wording pending source | CRQ-023 |
+| S-19 | HIGH | translations fil L398, ja L574 (constipation) | Oiled cotton-bud rectal stimulation for infant constipation (ja: 1-2 cm insertion) | not in en or de | UNVERIFIED | Remove or route to clinical review | CRQ-025 |
+| S-20 | CRITICAL (proposed) | translations ko L168, ja L270, de L94 vs L165 | Sports drink (Pocari Sweat) named as ORS for infants; ja says sports drinks unsuitable in the same paragraph; ORS age absent in de L94 and ja L270, 6 months in de L165, fil L195, ko L168 | within-file conflict in ja and de | UNVERIFIED | Hold the ORS text until the product and age are sourced | CRQ-022 |
+| S-21 | HIGH | translations de L576, ko L554 (choking) | "Heimlich" or "abdominal push" wording applied to infants | en L36-41 back blows and chest thrusts for infants | UNVERIFIED | Correct wording against source | CRQ-028 |
+| S-22 | HIGH | translations de L192, fil L222, ko L193 (sleep, unresponsive infant) | CPR "if trained" only; no lay instruction | en CPR entries (child-safety L303-L311) not translated | UNVERIFIED | Owner decision on coverage; route | CRQ-029 |
+| S-23 | MEDIUM | translations fil L279, ko L250 (two-month vaccines) | Hepatitis B listed twice (fil); DTaP listed twice (ko) at the same visit | ja L389-L393 has neither duplicate; S-4 and S-17 are the same class | UNVERIFIED | Route to immunisation review | CRQ-030 |
+| S-24 | MEDIUM | translations ja L469 vs de L296, fil L328, ko L299 (EPDS) | EPDS cut-off 9 in ja, 10 elsewhere | en mental-health L54: 10 possible, 13 likely | UNVERIFIED | Confirm one cut-off from the instrument | CRQ-031 |
+| S-25 | HIGH | translations fil L175 vs L180 (croup) | Stridor at rest: pediatrician or urgent care (L175) and ER (L180) | same entry | UNVERIFIED | One triage destination | CRQ-032 |
+| S-26 | HIGH | translations fil L193 vs L201; ko L166 vs L174 (dehydration) | No urine for 8 hours: emergency and "see doctor" in the same entry | ja L276 emergency at 8 hours | UNVERIFIED | One urgency rule | CRQ-033 |
+| S-27 | HIGH | pediatric-health child-safety-reference L30, L40, L130-L132, L180, L240, L291, L305, L315, L320 | Thresholds and sequences listed in section 14 of the read | L305 vs L315 vs L40 CPR sequence; L239 vs L240 carrier sleep; L130 fall height | UNVERIFIED | Each threshold to a source; route | CRQ-034 |
+| S-28 | HIGH | translations de L9, L586; ko header 1588-1500; en limited to US number; fil and ja none | Poison-centre numbers with a Berlin number labelled nationwide; coverage differs by language | AT and CH not covered | UNVERIFIED | Owner decision on scope; verify numbers | CRQ-035 |
+| S-29 | HIGH | womens-health womens-mental-health L49, L67, L135, L145, L212, L214 | No crisis pathway for suicidal ideation in perinatal depression; BMI 13-14 admission threshold; paroxetine first trimester; PMDD luteal dosing; fluoxetine 60 mg | urogynecology and menopause files for related claims | UNVERIFIED | Route to perinatal psychiatry review; owner decision on crisis wording | CRQ-036 |
+| S-31 | MEDIUM | pediatric-health translations de L548 (reflux) | Ranitidine listed as an infant reflux option | market status not checked | UNVERIFIED | Check the drug record before any reuse | CRQ-045 |
+| S-32 | HIGH | womens-health urogynecology L100, L163, L307-L318 (drug claims) | Duloxetine licensing and regulatory claims; botulinum doses; antibiotic prophylaxis doses and 6-12 month nitrofurantoin duration | S-12 class | UNVERIFIED | Dose hold; verify against labels | CRQ-026, CRQ-027 |
+| S-33 | HIGH | pediatric-health child-safety-reference L291 and L320 (911 and AED age) | Seizure over 5 minutes and first-ever seizure as 911 criteria; AED pads under 8 years | fil and de seizure rule over 5 minutes (consistent) | UNVERIFIED | Route with S-27 | CRQ-034 |
+
+Notes on this section:
+- S-30 is not used: its content was merged into S-20 and S-28, and the number is left unused so the register does not renumber.
+- No row here is a medical conclusion. "HIGH" and "CRITICAL" describe the consequence if the text is wrong, pending source review; they are proposals for the owner.
+- Existing rows S-1 to S-17 are unchanged. S-16 and S-5 extend to four translations (see the audit read, sections 15-18 and CRQ-039 and CRQ-040).

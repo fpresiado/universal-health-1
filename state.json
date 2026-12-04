@@ -4,34 +4,103 @@
   "data_mode": "LOCAL_ONLY",
   "data_mode_basis": "no owner declaration; kit rule for undeclared mode; lead decision 2026-12-03",
   "research_branch": "ccr-8ffb3a5e-1spkyk",
-  "kit": { "path": "/home/user/kit-5.3", "branch": "personal", "head": "07d7f13", "installed_in_project": false },
+  "kit": {
+    "path": "/home/user/kit-5.3",
+    "branch": "personal",
+    "head": "07d7f13",
+    "installed_in_project": false
+  },
   "current_phase": "Phase 1 - audit and coverage checklist",
   "phase_1_status": {
-    "branches_fetched_by_name": ["future/medical-governance", "womens-health", "pediatric-health"],
+    "branches_fetched_by_name": [
+      "future/medical-governance",
+      "womens-health",
+      "pediatric-health"
+    ],
     "files_inventoried": 66,
-    "files_by_branch": { "womens-health": 17, "pediatric-health": 39, "future/medical-governance": 10 },
+    "files_by_branch": {
+      "womens-health": 17,
+      "pediatric-health": 39,
+      "future/medical-governance": 10
+    },
     "index_or_stub_readmes": 11,
-    "scope_of_reading": "content files read in full, except the four large pediatric translations and the large womens-health disease files, which were read by structure and by dose, threshold and timing line scans (stated per file in PHASE1_INVENTORY.md)",
+    "scope_of_reading": "all 18 structure-scan files read line by line (prose in full; numeric tables checked by script for structure only); the other 48 files read earlier as stated in PHASE1_INVENTORY.md",
     "deleted_files": 0,
     "condition_records_written": 0,
-    "schema_adopted": false
+    "schema_adopted": false,
+    "structure_scan_files_read_line_by_line": "18 of 18 (see research/audit/PHASE1_STRUCTURE_SCAN_READ.md)"
   },
   "coverage": {
-    "classification_fetch": { "icd11": "FAILED - getaddrinfo ENOTFOUND icd.who.int", "checklist_basis": "owner brief Phase 2 list plus PROPOSED-UNSOURCED items" },
+    "classification_fetch": {
+      "icd11": "FAILED - getaddrinfo ENOTFOUND icd.who.int",
+      "checklist_basis": "owner brief Phase 2 list plus PROPOSED-UNSOURCED items"
+    },
     "measured_completeness": "UNAVAILABLE - no recognised classification fetched"
   },
   "assumptions": [
-    { "id": "A1", "text": "the ccr research branch is the research branch named in the brief", "scope": "git target for commits", "status": "open", "expires": "2026-12-10", "verify_test": "owner confirms branch name", "told_isko": "pending - in OWNER_QUESTIONS.md" }
+    {
+      "id": "A1",
+      "text": "the ccr research branch is the research branch named in the brief",
+      "scope": "git target for commits",
+      "status": "open",
+      "expires": "2026-12-10",
+      "verify_test": "owner confirms branch name",
+      "told_isko": "pending - in OWNER_QUESTIONS.md"
+    }
   ],
   "blockers": [
-    { "id": "B1", "item": "Z: backup", "status": "BLOCKED(Z: unreachable)" },
-    { "id": "B2", "item": "PowerShell deploy script", "status": "N/A (PowerShell absent)" },
-    { "id": "B3", "item": "ICD-11 fetch", "status": "BLOCKED(icd.who.int not resolvable in session network)" },
-    { "id": "B4", "item": "kit-sync.js push and backup", "status": "replaced by plain git push (lead decision); backup to Z: BLOCKED" }
+    {
+      "id": "B1",
+      "item": "Z: backup",
+      "status": "BLOCKED(Z: unreachable)"
+    },
+    {
+      "id": "B2",
+      "item": "PowerShell deploy script",
+      "status": "N/A (PowerShell absent)"
+    },
+    {
+      "id": "B3",
+      "item": "ICD-11 fetch",
+      "status": "BLOCKED(icd.who.int not resolvable in session network)"
+    },
+    {
+      "id": "B4",
+      "item": "kit-sync.js push and backup",
+      "status": "replaced by plain git push (lead decision); backup to Z: BLOCKED"
+    }
   ],
-  "agents": { "A": "governance, safety, sources, checklist, indexes", "B": "condition and traditional-medicine records under research/records/; batch logs research/batches/B_*.md" },
-  "phase_6_status": { "safety_items": 17, "source_status_verified": 0, "source_status_unverified": 17, "clinical_reviewers_assigned": 0 },
-  "source_register": { "entries": 25, "retrieved": 0 },
-  "last_commit": "7cc3dca1ae57e303a51334d8054f34575bb23ac1 (Checkpoint 1; origin read back equal before this batch). Agent A batch commit: recorded in research/CHECKPOINT_LATEST.md.",
-  "next_action": "agent A: finish line-by-line read of 18 structure-scan files, correction notes, integrate agent B output; owner decisions in .futureai/DECISIONS_AND_BLOCKED.md [!] items"
+  "agents": {
+    "A": "governance, safety, sources, checklist, indexes",
+    "B": "condition and traditional-medicine records under research/records/; batch logs research/batches/B_*.md"
+  },
+  "phase_6_status": {
+    "safety_items": 17,
+    "proposed_candidates": 15,
+    "source_status_verified": 0,
+    "source_status_unverified": 17,
+    "clinical_reviewers_assigned": 0
+  },
+  "source_register": {
+    "entries": 25,
+    "retrieved": 0,
+    "validated_citations": 0
+  },
+  "last_commit": "see research/CHECKPOINT_LATEST.md and the push receipt in the phase report (no hash is written here before the commit exists)",
+  "next_action": "agent A: phase-end report to lead. Owner items: .futureai/DECISIONS_AND_BLOCKED.md [!] items and research/OWNER_QUESTIONS.md items 10-16. Source retrieval remains BLOCKED (hosts in research/sources/SOURCE_REGISTER.md).",
+  "clinical_review_queue": {
+    "entries": 47,
+    "reviewers_assigned": 0
+  },
+  "contradictions": {
+    "within_file": 35,
+    "cross_file": 17,
+    "correction_made": 0,
+    "file": "research/governance/CORRECTION_NOTES.md"
+  },
+  "agent_b": {
+    "records_written": 0,
+    "traditional_tier_mapping": "written",
+    "batch_0_blocked_hosts": 11
+  }
 }

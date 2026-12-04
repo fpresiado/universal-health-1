@@ -79,3 +79,28 @@ Replace with the fetched list from icd.who.int when reachable. Mapping is coarse
 2. Owner decides the schema (OWNER_QUESTIONS.md item 2) before any record is written.
 3. Owner decides whether pediatric-health and womens-health are merged or kept (item 3).
 4. Measured completeness stays UNAVAILABLE until a denominator (fetched classification) and a per-item record ID exist.
+
+## D. Counts at this checkpoint (agent A, Phase 1 close; integrates agent B output)
+
+Counts are real counts from the files on this branch. None of them is a coverage percentage: measured completeness stays UNAVAILABLE (section C, item 1).
+
+| Item | Count | Where |
+|---|---|---|
+| Structure-scan files read line by line | 18 of 18 (womens-health 11, pediatric 3, translations 4) | research/audit/PHASE1_STRUCTURE_SCAN_READ.md, sections 1-18 |
+| Mechanical checks run | 12 growth tables (sequence, order, monotonicity); 3 milestone tables (89, 70, 35 rows; domain match) | sections 12-13 |
+| Safety register rows | 17 (S-1 to S-17) plus 15 proposed candidates (S-18 to S-29, S-31 to S-33; S-30 unused) | research/safety/SAFETY_AUDIT.md |
+| Clinical review queue | 47 entries (CRQ-001 to CRQ-047); reviewers assigned 0 | research/governance/CLINICAL_REVIEW_QUEUE.md |
+| Internal and cross-file contradictions recorded | 35 within-file (IC-01 to IC-35); 17 cross-file (XC-01 to XC-17) | research/governance/CORRECTION_NOTES.md |
+| Source register | 25 entries; retrieved 0; citations validated 0 | research/sources/SOURCE_REGISTER.md |
+| Unresolved register | UR-01 to UR-23 | research/governance/UNRESOLVED_REGISTER.md |
+| Agent B condition records | 0 (batch 0 blocked; 11 hosts unreachable) | research/batches/B_SOURCE_ACCESS.md; research/batches/B_CHECKPOINT.md |
+| Agent B traditional-medicine tier mapping | written (TIER_MAPPING.md); no records | research/records/traditional/TIER_MAPPING.md |
+| Validator on records | "Records inspected: 0"; vacuous pass, labelled | research/CHECKPOINT_LATEST.md |
+
+Translation entry sets (not a coverage measure): each of the four translations has 25 entry headings, but the sets differ. ja and fil cover the same 25 topics. de has no colic or international-postpartum entry and adds reflux and foreign-body entries. ko has no cry-cough, postpartum-mood or international-postpartum entry and adds reflux, foreign-body and sleep-training entries. The translations are not mirrors of each other or of the English file (MIGRATION_COORDINATION M-10).
+
+Effect on the checklist categories in section A:
+- A7 (neonatal and paediatric): the read confirms the translation coverage differences above; no new category added.
+- A17 (emergency medicine) and A18 (pharmacology and toxicology): the read shows poison-centre coverage differs by country (CRQ-035) and red-flag wording conflicts in the same file (CRQ-032 to CRQ-034).
+- A15 (mental and behavioural health): the read shows a perinatal crisis-pathway gap (CRQ-036) and screening cut-off conflicts (CRQ-031).
+- No category changed status to PRESENT. Status changes need a classification fetch (section C, item 1).

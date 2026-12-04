@@ -16,11 +16,17 @@ No change has been made to main, future/medical-governance, womens-health or ped
 | research/governance/MIGRATION_COORDINATION.md | A | created | Items for Future; no migration | current |
 | research/README_PROPOSED.md | A | created | Replacement README text; main not edited | current |
 | research/governance/CHANGE_MANIFEST.md | A | created | This file | current |
-| research/COVERAGE_CHECKLIST.md | A | updated (planned) | Real counts; B output | pending |
-| research/OWNER_QUESTIONS.md | A | updated (planned) | New items; answered items | pending |
-| research/audit/PHASE1_STRUCTURE_SCAN_READ.md | A | created (planned) | Line-by-line read of 18 files | pending |
-| state.json | A | updated (planned) | Phase status, last commit | pending |
-| research/CHECKPOINT_LATEST.md | A | created (planned) | Checkpoint | pending |
+| research/COVERAGE_CHECKLIST.md | A | updated | Section D counts; B output | current |
+| research/OWNER_QUESTIONS.md | A | updated | Items 10-16 added; status of 1-9 | current |
+| research/audit/PHASE1_STRUCTURE_SCAN_READ.md | A | created | Line-by-line read of 18 files (sections 1-18) | current |
+| state.json | A | updated | Phase status, counts, last commit | current |
+| research/CHECKPOINT_LATEST.md | A | updated | Checkpoint with counts and commit reference | current (see file) |
+
+| research/governance/CORRECTION_NOTES.md | A | created | IC-01 to IC-35 and XC-01 to XC-17: contradictions, no correction made | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | updated | CRQ-022 to CRQ-047 added | current |
+| research/safety/SAFETY_AUDIT.md | A | updated | Section 2: proposed S-18 to S-33 (S-30 unused) | current |
+| research/governance/UNRESOLVED_REGISTER.md | A | updated | UR-18 closed; UR-19 to UR-23 added | current |
+| research/INDEX.md | A | created (phase 7 index) | Index of research files and owners | current |
 
 ## Validation
 

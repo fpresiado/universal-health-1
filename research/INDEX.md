@@ -1,0 +1,59 @@
+# Research index (Phase 7 index, agent A, branch ccr-8ffb3a5e-1spkyk)
+
+Written at Phase 1 close. Counts are real counts. Nothing here is a clinical approval. Nothing here is a coverage percentage (measured completeness is UNAVAILABLE; see research/COVERAGE_CHECKLIST.md section C).
+
+## Start here
+
+| File | Owner | What it holds |
+|---|---|---|
+| CHECKPOINT_LATEST.md | A | Counts, blockers, next steps |
+| OWNER_QUESTIONS.md | A | Questions for the owner (items 1-16) |
+| COVERAGE_CHECKLIST.md | A | Categories (owner brief and proposed ICD-11 chapters); section D counts |
+| README_PROPOSED.md | A | Replacement README text. Main README not edited |
+
+## Audit
+
+| File | Owner | What it holds |
+|---|---|---|
+| audit/PHASE1_INVENTORY.md | A | 66-file inventory and checks A, B, C |
+| audit/PHASE1_FINDINGS.md | A | Phase 1 findings |
+| audit/PHASE1_STRUCTURE_SCAN_READ.md | A | Line-by-line read of the 18 structure-scan files (sections 1-18) |
+
+## Safety
+
+| File | Owner | What it holds |
+|---|---|---|
+| safety/SAFETY_AUDIT.md | A | S-1 to S-17 (sections 1); proposed S-18 to S-33 (section 2) |
+
+## Sources
+
+| File | Owner | What it holds |
+|---|---|---|
+| sources/SOURCE_REGISTER.md | A | 25 source entries, all NOT RETRIEVED; access attempts with exact errors |
+
+## Governance
+
+| File | Owner | What it holds |
+|---|---|---|
+| governance/CLINICAL_REVIEW_QUEUE.md | A | CRQ-001 to CRQ-047; reviewers 0 |
+| governance/CORRECTION_NOTES.md | A | Internal and cross-file contradictions (IC-01 to IC-35, XC-01 to XC-17); no correction made |
+| governance/UNRESOLVED_REGISTER.md | A | UR-01 to UR-23 |
+| governance/KIT_EVALUATION.md | A | Kit evaluation; licence UNKNOWN |
+| governance/MIGRATION_COORDINATION.md | A | Items for Future (M-1 to M-11); no migration action |
+| governance/CHANGE_MANIFEST.md | A | Files this branch created or changed |
+
+## Records (agent B)
+
+| Path | Owner | State |
+|---|---|---|
+| records/traditional/TIER_MAPPING.md | B | Written. No records |
+| records/<system>/ | B | No records written (batch 0 blocked: 11 hosts unreachable) |
+| batches/B_CHECKPOINT.md, batches/B_SOURCE_ACCESS.md | B | Batch log and host access log |
+
+## Control files
+
+| File | Owner | What it holds |
+|---|---|---|
+| ../state.json | A | Phase status, counts, blockers |
+| ../.futureai/work_queue.md | A and B | Queue: [ ] open, [x] with proof, [!] owner or blocked |
+| ../.futureai/DECISIONS_AND_BLOCKED.md | A | Decisions and [!] owner items |

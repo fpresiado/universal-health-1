@@ -21,4 +21,9 @@ Each item has an owner or blocker. Items are not closed without proof. "Owner" m
 | UR-15 | Oracle+REM RAG header in ja translation (no RAG use confirmed) | owner | owner | open | OWNER_QUESTIONS 6 |
 | UR-16 | Phone numbers in postpartum and EPDS files not checked | source | BLOCKED(no source host reachable) | open | SOURCE_REGISTER SR-25 |
 | UR-17 | Japanese immunisation schedule not checked | source | BLOCKED(no source host reachable); owner | open | SAFETY_AUDIT S-17 |
-| UR-18 | Structure-scan files: line-by-line read | agent A | worker (in progress) | open | research/audit/PHASE1_INVENTORY.md; work_queue A-1.2 |
+| UR-18 | Structure-scan files: line-by-line read | agent A | closed by agent A (18 of 18 read) | closed; findings in PHASE1_STRUCTURE_SCAN_READ.md sections 10-18 | research/audit/PHASE1_STRUCTURE_SCAN_READ.md; work_queue A-1.2 |
+| UR-19 | Proposed safety candidates S-18 to S-33 need owner numbering and holds | owner | owner and qualified reviewer | open | SAFETY_AUDIT.md section 2; OWNER_QUESTIONS 14 |
+| UR-20 | Internal contradictions (IC-01 to IC-35, XC-01 to XC-17) need source resolution | reviewer | qualified reviewer, with retrieved source | open; no correction made | research/governance/CORRECTION_NOTES.md |
+| UR-21 | Feeding-volume tables differ (ja vs de, fil, ko); room temperature bands differ (en vs others) | reviewer | qualified reviewer, one source | open | CRQ-016, CRQ-039, CRQ-040 |
+| UR-22 | Poison-centre numbers and country scope | owner | owner, and a reviewer for the numbers | open | CRQ-035; OWNER_QUESTIONS 16 |
+| UR-23 | Perinatal crisis wording; suicidal ideation pathway absent in the mental-health file | owner | owner and perinatal psychiatry reviewer | open | CRQ-036; OWNER_QUESTIONS 10 |
