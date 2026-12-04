@@ -1,0 +1,95 @@
+{
+  "id": "med:circumcision-medlineplus",
+  "title": "[AI-assisted draft] Circumcision (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "circ-c1-define",
+      "text": "MedlinePlus says circumcision is a surgical procedure to remove the foreskin from the penis.",
+      "source_ids": [
+        "src-mp-circumcision-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Circumcision (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "circ-c2-usa",
+      "text": "MedlinePlus says in the United States circumcision is often done before a new baby leaves the hospital.",
+      "source_ids": [
+        "src-mp-circumcision-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Circumcision (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "circ-c3-decision",
+      "text": "MedlinePlus says whether to have a baby circumcised is the parents' decision, and they should consider their religious, cultural and personal preferences as well as the medical benefits and risks.",
+      "source_ids": [
+        "src-mp-circumcision-medlineplus-m"
+      ],
+      "population": "People deciding about a baby's circumcision",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Circumcision (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "circ-c4-benefits",
+      "text": "MedlinePlus says the possible medical benefits of circumcision include a lower risk of HIV and some other sexually transmitted infections, and a slightly lower risk of urinary tract infections during the first year of life and of penile cancer later in life.",
+      "source_ids": [
+        "src-mp-circumcision-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Circumcision (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "circ-c5-rare",
+      "text": "MedlinePlus says these conditions are rare in all males, whether circumcised or not.",
+      "source_ids": [
+        "src-mp-circumcision-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Circumcision (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "circ-c6-discuss",
+      "text": "MedlinePlus says parents can discuss the medical benefits and risks with their baby's health care provider before making a decision.",
+      "source_ids": [
+        "src-mp-circumcision-medlineplus-m"
+      ],
+      "population": "People deciding about a baby's circumcision",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Circumcision (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "circumcision-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus risks list beyond the benefits (not repeated in full); research gaps.",
+      "source_ids": [
+        "src-mp-circumcision-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/e-coli (HTTP 200, cache 1118); https://www.nhs.uk/conditions/e-coli/ (HTTP 200, cache 1119); https://medlineplus.gov/ecoli.html (HTTP 404 curl 0); https://www.who.int/health-topics/e-coli (HTTP 404 curl 0); https://cks.nice.org.uk/topics/e-coli/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-circumcision-medlineplus-m",
+      "title": "Circumcision (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/circumcision.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1534).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

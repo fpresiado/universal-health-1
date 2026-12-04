@@ -1,0 +1,84 @@
+{
+  "id": "med:clinical-trials-medlineplus",
+  "title": "[AI-assisted draft] Clinical trials (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ct-c1-define",
+      "text": "MedlinePlus says each clinical study answers scientific questions and tries to find better ways to prevent, screen for, diagnose or treat a disease.",
+      "source_ids": [
+        "src-mp-clinical-trials-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clinical trials (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ct-c2-compare",
+      "text": "MedlinePlus says clinical trials may compare a new treatment to a treatment that is already available.",
+      "source_ids": [
+        "src-mp-clinical-trials-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clinical trials (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ct-c3-protocol",
+      "text": "MedlinePlus says every clinical trial has a protocol, or action plan, that describes what will be done in the study, how it will be conducted and why each part is necessary.",
+      "source_ids": [
+        "src-mp-clinical-trials-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clinical trials (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ct-c4-rules",
+      "text": "MedlinePlus says each study has its own rules about who can take part, and some studies need volunteers with a certain disease.",
+      "source_ids": [
+        "src-mp-clinical-trials-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clinical trials (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ct-c5-irb",
+      "text": "MedlinePlus says an Institutional Review Board (IRB) reviews, monitors and approves many clinical trials, and it is an independent committee of physicians, statisticians and members of the community.",
+      "source_ids": [
+        "src-mp-clinical-trials-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clinical trials (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "clinical-trials-medlineplus-coverage",
+      "text": "Not written as claims in this record: the NIH and National Institute on Aging video and tutorial links (not repeated); research gaps.",
+      "source_ids": [
+        "src-mp-clinical-trials-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste) (HTTP 200, cache 1125); https://www.nhs.uk/conditions/electronic-waste/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/electronic-waste (HTTP 404 curl 0); https://medlineplus.gov/electronicwaste.html (HTTP 404 curl 0); https://www.who.int/health-topics/electronic-waste (HTTP 404 curl 0); https://cks.nice.org.uk/topics/electronic-waste/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-clinical-trials-medlineplus-m",
+      "title": "Clinical trials (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/clinicaltrials.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1541).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

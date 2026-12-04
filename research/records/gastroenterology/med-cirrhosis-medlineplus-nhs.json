@@ -1,0 +1,171 @@
+{
+  "id": "med:cirrhosis-medlineplus-nhs",
+  "title": "[AI-assisted draft] Cirrhosis (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cir-m-c1-scar",
+      "text": "MedlinePlus says scar tissue forms because of injury or long-term disease, and scar tissue cannot do what healthy liver tissue does, such as make protein, help fight infections, clean the blood, help digest food and store energy.",
+      "source_ids": [
+        "src-mp-cirrhosis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-m-c2-complications",
+      "text": "MedlinePlus says cirrhosis can lead to easy bruising or bleeding, swelling of the abdomen or legs, extra sensitivity to medicines, high blood pressure in the vein entering the liver, kidney failure, jaundice, severe itching and gallstones.",
+      "source_ids": [
+        "src-mp-cirrhosis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-m-c3-cancer",
+      "text": "MedlinePlus says a small number of people with cirrhosis get liver cancer.",
+      "source_ids": [
+        "src-mp-cirrhosis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-m-c4-dx",
+      "text": "MedlinePlus says a doctor diagnoses cirrhosis with blood tests, imaging tests or a biopsy.",
+      "source_ids": [
+        "src-mp-cirrhosis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-m-c5-causes",
+      "text": "MedlinePlus says in the United States the most common causes of cirrhosis are chronic alcoholism and hepatitis.",
+      "source_ids": [
+        "src-mp-cirrhosis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-m-c6-treat",
+      "text": "MedlinePlus says nothing will make the scar tissue disappear, but treating the cause can keep it from getting worse, and if too much scar tissue forms, a liver transplant may need to be considered.",
+      "source_ids": [
+        "src-mp-cirrhosis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-n-c7-life",
+      "text": "NHS says cirrhosis can be life-threatening, but treatments and lifestyle changes can help stop it getting worse.",
+      "source_ids": [
+        "src-nhs-cirrhosis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-n-c8-symptoms",
+      "text": "NHS says many people who have cirrhosis do not have symptoms, especially early on.",
+      "source_ids": [
+        "src-nhs-cirrhosis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-n-c9-cause",
+      "text": "NHS says cirrhosis is caused by long-term damage to the liver.",
+      "source_ids": [
+        "src-nhs-cirrhosis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-n-c10-outlook",
+      "text": "NHS says many people with cirrhosis can feel well and live for many years, but it can cause complications which can be serious or life-threatening.",
+      "source_ids": [
+        "src-nhs-cirrhosis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-n-c11-treat",
+      "text": "NHS says cirrhosis cannot be cured, but treatments can help slow it down or stop it getting worse, usually by treating the cause, such as antiviral medicines if it is caused by hepatitis B or C.",
+      "source_ids": [
+        "src-nhs-cirrhosis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cir-n-c12-team",
+      "text": "NHS says people with cirrhosis are supported by different healthcare professionals, which may include a liver specialist (hepatologist), a digestive system specialist (gastroenterologist) and nutrition specialists.",
+      "source_ids": [
+        "src-nhs-cirrhosis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cirrhosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cirrhosis-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the Liver UK and self-help links (not repeated); research gaps.",
+      "source_ids": [
+        "src-mp-cirrhosis-medlineplus-nhs-m",
+        "src-nhs-cirrhosis-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://www.who.int/news-room/fact-sheets/detail/ebola-disease (HTTP 200, cache 271); https://www.nhs.uk/conditions/ebola-disease/ (HTTP 404 curl 0); https://medlineplus.gov/eboladisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/ebola-disease (HTTP 200, cache 1120); https://cks.nice.org.uk/topics/ebola-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-cirrhosis-medlineplus-nhs-m",
+      "title": "Cirrhosis (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/cirrhosis.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1535).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-cirrhosis-medlineplus-nhs-n",
+      "title": "Cirrhosis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cirrhosis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1536).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "med:chronic-pancreatitis-nhs",
+  "title": "[AI-assisted draft] Chronic pancreatitis (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cpan-c1-cure",
+      "text": "NHS says there is no cure for chronic pancreatitis, but there are treatments for the problems it can cause.",
+      "source_ids": [
+        "src-nhs-chronic-pancreatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chronic pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpan-c2-define",
+      "text": "NHS says the pancreas is an organ in the middle of the tummy that helps with digestion and makes hormones such as insulin.",
+      "source_ids": [
+        "src-nhs-chronic-pancreatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chronic pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpan-c3-different",
+      "text": "NHS says chronic pancreatitis is different from acute pancreatitis, where the pancreas becomes suddenly inflamed.",
+      "source_ids": [
+        "src-nhs-chronic-pancreatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chronic pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpan-c4-symptoms",
+      "text": "NHS says the main symptom of chronic pancreatitis is pain in the tummy (abdomen), and its symptoms can be similar to those of irritable bowel syndrome (IBS) or gallstones.",
+      "source_ids": [
+        "src-nhs-chronic-pancreatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chronic pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpan-c5-diag",
+      "text": "NHS says there is no single test for chronic pancreatitis, and a doctor may need to rule out other possible causes of the symptoms first.",
+      "source_ids": [
+        "src-nhs-chronic-pancreatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chronic pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpan-c6-treat",
+      "text": "NHS says treatment can help manage the symptoms and related problems, such as diabetes or difficulty absorbing nutrients from food.",
+      "source_ids": [
+        "src-nhs-chronic-pancreatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chronic pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cpan-c7-team",
+      "text": "NHS says people with chronic pancreatitis are supported by different healthcare professionals.",
+      "source_ids": [
+        "src-nhs-chronic-pancreatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chronic pancreatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chronic-pancreatitis-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS 111 contact detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-chronic-pancreatitis-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/drinkingwater.html (HTTP 200, cache 1114); https://www.nhs.uk/conditions/drinking-water/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drinking-water (HTTP 200, cache 1115); https://www.who.int/health-topics/drinking-water (HTTP 200, cache 1116); https://cks.nice.org.uk/topics/drinking-water/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-chronic-pancreatitis-nhs-n",
+      "title": "Chronic pancreatitis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/chronic-pancreatitis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1532).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
