@@ -1,0 +1,63 @@
+{
+  "id": "med:nutrition-support-adults",
+  "title": "[AI-assisted draft] Nutrition support for adults: refeeding risk and starting doses (NICE CG32)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "nut-c1-skilled",
+      "text": "The guideline says people at high risk of developing refeeding problems should be cared for by appropriately skilled and trained healthcare professionals with expert knowledge of nutritional requirements and nutrition support.",
+      "source_ids": [
+        "src-nice-cg32"
+      ],
+      "population": "Adults at high risk of refeeding problems",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nut-c2-start-dose",
+      "text": "For people at high risk of refeeding problems, the guideline says the prescription should consider starting nutrition support at a maximum of 10 kcal/kg/day, increasing levels slowly to meet or exceed full needs by 4 to 7 days.",
+      "source_ids": [
+        "src-nice-cg32"
+      ],
+      "population": "Adults at high risk of refeeding problems",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. The dose is quoted from the guideline's text; it is not a recommendation for a particular patient. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nut-c3-extreme",
+      "text": "The guideline says that, in extreme cases (for example BMI less than 14 or negligible intake for more than 15 days), only 5 kcal/kg/day should be used, with continuous cardiac rhythm monitoring for those people and anyone who develops a cardiac arrhythmia.",
+      "source_ids": [
+        "src-nice-cg32"
+      ],
+      "population": "Adults at high risk of refeeding problems in extreme cases",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. The example thresholds are quoted from the guideline text read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nut-c4-coverage",
+      "text": "Choice of enteral or parenteral product, and the monitoring of nutrition support beyond the sentences above, are not covered by the sentences read for this record.",
+      "source_ids": [
+        "src-nice-cg32"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. The page shows the last update as 4 August 2017. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-cg32",
+      "title": "Nutrition support for adults: oral nutrition support, enteral tube feeding and parenteral nutrition (NICE clinical guideline CG32)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg32/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2006-02-22",
+      "locator": "NICE CG32 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

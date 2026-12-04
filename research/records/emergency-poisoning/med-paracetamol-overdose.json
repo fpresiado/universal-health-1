@@ -1,0 +1,62 @@
+{
+  "id": "med:paracetamol-overdose",
+  "title": "[AI-assisted draft] Paracetamol (acetaminophen) overdose: interventions (Cochrane review)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "para-c1-background",
+      "text": "The review says paracetamol is commonly taken in overdose, either deliberately or unintentionally, and that paracetamol toxicity is a common cause of acute liver injury in high-income countries.",
+      "source_ids": [
+        "src-pubmed-29473717"
+      ],
+      "population": "People who take paracetamol in overdose",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. Background statement as worded in the abstract read; no GRADE label. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "para-c2-acetylcysteine",
+      "text": "The review states that current management of paracetamol poisoning uses intravenous or oral acetylcysteine, based mainly on observational studies, which suggest a decrease in morbidity and mortality.",
+      "source_ids": [
+        "src-pubmed-29473717"
+      ],
+      "population": "People with paracetamol poisoning",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The review says the observational evidence is the basis for current management; no GRADE label is given. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "para-c3-rct",
+      "text": "The review says further randomised trials comparing different treatments are needed to determine which regimen gives the best efficacy with the fewest adverse effects.",
+      "source_ids": [
+        "src-pubmed-29473717"
+      ],
+      "population": "People with paracetamol poisoning",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. Research need as stated by the review. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "para-c4-coverage",
+      "text": "Specific decontamination, antidote dosing and liver-failure treatment are not covered by the abstract text read.",
+      "source_ids": [
+        "src-pubmed-29473717"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract text read does not give these details. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-29473717",
+      "title": "Interventions for paracetamol (acetaminophen) overdose.",
+      "issuer": "The Cochrane database of systematic reviews (PubMed PMID 29473717)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29473717/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 29473717). The PubMed page was not fetched. Full text not read. Year 2018. Abstract text read (the review's background and conclusions). Full review not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

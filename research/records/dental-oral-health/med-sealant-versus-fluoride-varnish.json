@@ -1,0 +1,62 @@
+{
+  "id": "med:sealant-versus-fluoride-varnish",
+  "title": "[AI-assisted draft] Pit and fissure sealants versus fluoride varnish for caries prevention in school children (systematic review)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sv-c1-no-difference",
+      "text": "The meta-analysis of four randomised trials (1,249 children) found no significant difference between pit and fissure sealants and fluoride varnish for caries increment of first permanent molars at two years' follow-up.",
+      "source_ids": [
+        "src-pubmed-36263239"
+      ],
+      "population": "Schoolchildren with first permanent molars",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. No GRADE label is given in the text read for this comparison; the enum value is the fallback. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sv-c2-dmfs",
+      "text": "The abstract reports no statistical difference between fluoride varnish and sealants in lowering DMFS increment.",
+      "source_ids": [
+        "src-pubmed-36263239"
+      ],
+      "population": "Schoolchildren",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The DMFS measure is as named in the abstract. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sv-c3-cost",
+      "text": "The review's conclusion emphasises fluoride varnish because it is more affordable and easier to apply; this is the review's own statement and is not a cost analysis in the text read.",
+      "source_ids": [
+        "src-pubmed-36263239"
+      ],
+      "population": "Schoolchildren",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The cost statement is the authors' wording; no cost data are reported in the text read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sv-c4-coverage",
+      "text": "Outcomes beyond two years and in adults are not covered by the abstract text read.",
+      "source_ids": [
+        "src-pubmed-36263239"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract text read states the 24-month follow-up of the included trials. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-36263239",
+      "title": "Pit and Fissure Sealant versus Fluoride Varnish for the Prevention of Dental Caries in School Children: A Systematic Review and Meta-Analysis.",
+      "issuer": "International journal of clinical practice (PubMed PMID 36263239)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36263239/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 36263239). The PubMed page was not fetched. Full text not read. Year 2022. Abstract text read (four randomised trials, 1249 children, 24-month follow-up).",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

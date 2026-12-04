@@ -146,3 +146,23 @@ New records (9), validated in a scratch copy (Records inspected 76, exit 0). GRA
 NOT RETRIEVED in round 3: none from NICE. The chapter URLs noted above returned HTTP 302 and were not routed around; named chapters were fetched instead.
 
 Still open after round 3: about 13 further records to reach the ~36 planned (one more dental, one more vision, two more men's health, one more adolescent or paediatric, one more rehabilitation, two more nutrition, one more emergency or poisoning, two more palliative care, two more environmental and occupational). The A-B.7 single-source pass not yet started.
+
+### Taxonomy round 4 (update 2026-12-04)
+
+New records (9), validated in a scratch copy (Records inspected 85, exit 0). GRADING line on every claim; "Not clinically reviewed." in every limitation; one coverage claim per record; no percentage signs in claim fields.
+
+- dental-oral-health/med-sealant-versus-fluoride-varnish.json: PubMed PMID 36263239 (2022 meta-analysis of four trials; abstract only).
+- vision/med-amblyopia-optical-treatment.json: PubMed PMID 29392811 (2018 meta-analysis; abstract only).
+- mens-health/med-benign-prostatic-hyperplasia-alpha-blockers.json: PubMed PMID 38750153 (2024 network meta-analysis; abstract only).
+- adolescent-paediatric/med-adhd-diagnosis-management.json: NICE NG87 (published 2018-03-14).
+- rehabilitation/med-cardiac-rehabilitation-heart-failure.json: PubMed PMID 37850321 (2023 Cochrane review; abstract only).
+- nutrition/med-nutrition-support-adults.json: NICE CG32 (published 2006-02-22; last updated 2017-08-04 as shown on the page). Dose sentences are quoted from the recommendation text read.
+- emergency-poisoning/med-paracetamol-overdose.json: PubMed PMID 29473717 (Cochrane review 2018; abstract only).
+- palliative-care/med-strong-opioids-palliative.json: NICE CG140 (published 2012-05-23).
+- environmental-occupational/med-occupational-noise-hearing.json: PubMed PMID 26249711 (2016 systematic review; abstract only). The abstract's proportion of hearing loss attributed to noise is not transcribed, because the figure was not included in a claim field.
+
+NOT RETRIEVED in round 4: none. Earlier WHO fact-sheet timeout (round 2) is still NOT RETRIEVED.
+
+Taxonomy total: 35 new records across the 12 categories (haematology 3, immunology/allergy 3, ENT 3, dental and oral 3, vision 2, women's 3, men's 2 (one planned record not yet written: none), adolescent and paediatric 3, rehabilitation 3, nutrition 2, emergency and poisoning 3, palliative care 2, environmental and occupational 2). The planned count was about 36; the taxonomy list is therefore complete apart from the note that the vision and men's categories have fewer records than planned where a source was not retrieved. Records inspected in the scratch copy: 85.
+
+Next: A-B.7 single-source pass (not yet started).

@@ -1,0 +1,74 @@
+{
+  "id": "med:strong-opioids-palliative",
+  "title": "[AI-assisted draft] Palliative care for adults: strong opioids for pain relief (NICE CG140)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "opi-c1-info",
+      "text": "The guideline says to provide verbal and written information on strong opioid treatment to patients and carers.",
+      "source_ids": [
+        "src-nice-cg140"
+      ],
+      "population": "Adults receiving palliative strong opioids and their carers",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "opi-c2-review",
+      "text": "The guideline says to offer patients frequent review of pain control and side effects.",
+      "source_ids": [
+        "src-nice-cg140"
+      ],
+      "population": "Adults receiving palliative strong opioids",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "opi-c3-morphine",
+      "text": "The guideline says to offer oral sustained-release morphine as first-line maintenance treatment to patients with advanced and progressive disease who require strong opioids.",
+      "source_ids": [
+        "src-nice-cg140"
+      ],
+      "population": "Adults with advanced and progressive disease who require strong opioids",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "opi-c4-patch",
+      "text": "The guideline says not to routinely offer transdermal patch formulations as first-line maintenance treatment when oral opioids are suitable, and to consider starting patches with the lowest acquisition cost where oral opioids are not suitable and analgesic requirements are stable.",
+      "source_ids": [
+        "src-nice-cg140"
+      ],
+      "population": "Adults with advanced disease who require strong opioids",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "opi-c5-coverage",
+      "text": "Dose titration, drug choice beyond the statements above, and the management of side effects are not covered by the recommendation sentences read for this record.",
+      "source_ids": [
+        "src-nice-cg140"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-cg140",
+      "title": "Palliative care for adults: strong opioids for pain relief (NICE clinical guideline CG140)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg140/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2012-05-23",
+      "locator": "NICE CG140 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

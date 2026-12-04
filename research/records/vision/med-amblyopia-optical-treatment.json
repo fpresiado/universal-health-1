@@ -1,0 +1,62 @@
+{
+  "id": "med:amblyopia-optical-treatment",
+  "title": "[AI-assisted draft] Amblyopia: optical treatment alone (systematic review and meta-analysis)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "amb-c1-optical",
+      "text": "The review states that amblyopia can often be treated by optical treatment alone, and that effect sizes across the included studies were moderate to large.",
+      "source_ids": [
+        "src-pubmed-29392811"
+      ],
+      "population": "Children with amblyopia (strabismic, refractive and combined)",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The review's own wording; the heterogeneity is high (stated as significant in the abstract) and no GRADE label is given. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "amb-c2-age-duration",
+      "text": "Meta-regression in the review found that effect sizes decreased with age and increased with treatment duration, and that better initial acuity was associated with higher effect sizes.",
+      "source_ids": [
+        "src-pubmed-29392811"
+      ],
+      "population": "Children with amblyopia",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. Meta-regression result as stated in the abstract read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "amb-c3-conclusion",
+      "text": "The review's conclusion is that optical treatment should be considered before other treatment in people with refractive error.",
+      "source_ids": [
+        "src-pubmed-29392811"
+      ],
+      "population": "People with refractive amblyopia",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. This is the review's conclusion; no grade is stated in the text read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "amb-c4-coverage",
+      "text": "Adverse effects and long-term outcomes of occlusion treatment are not covered by the abstract text read.",
+      "source_ids": [
+        "src-pubmed-29392811"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract text read does not give these outcomes. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-29392811",
+      "title": "Optical treatment of amblyopia: a systematic review and meta-analysis.",
+      "issuer": "Clinical & experimental optometry (PubMed PMID 29392811)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29392811/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 29392811). The PubMed page was not fetched. Full text not read. Year 2018. Abstract text read (29 papers met the criteria; 20 gave data for meta-analysis).",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

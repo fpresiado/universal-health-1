@@ -1,0 +1,62 @@
+{
+  "id": "med:cardiac-rehabilitation-heart-failure",
+  "title": "[AI-assisted draft] Exercise-based cardiac rehabilitation for adults with heart failure (Cochrane review 2023)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ecr-c1-hrqol",
+      "text": "The review reports an important improvement in health-related quality of life, measured by the Minnesota Living with Heart Failure Questionnaire, with exercise-based cardiac rehabilitation compared with no exercise.",
+      "source_ids": [
+        "src-pubmed-37850321"
+      ],
+      "population": "Adults with heart failure",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The review describes this as an important improvement; no GRADE label is given in the text read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ecr-c2-settings",
+      "text": "The abstract reports improvements in outcomes across centre-based, home-based (including digitally supported) and hybrid delivery modes.",
+      "source_ids": [
+        "src-pubmed-37850321"
+      ],
+      "population": "Adults with heart failure",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The review's wording is reproduced. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ecr-c3-long-term",
+      "text": "The abstract reports a similar pattern of results in the long term for mortality, all-cause hospitalisation and the questionnaire score.",
+      "source_ids": [
+        "src-pubmed-37850321"
+      ],
+      "population": "Adults with heart failure",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The review's estimates and confidence intervals are not transcribed here; no GRADE label is given in the text read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ecr-c4-coverage",
+      "text": "Adverse events and the cost of different delivery modes are not covered by the abstract text read.",
+      "source_ids": [
+        "src-pubmed-37850321"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract text read does not give these outcomes. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-37850321",
+      "title": "Exercise-based cardiac rehabilitation for adults with heart failure - 2023 Cochrane systematic review and meta-analysis.",
+      "issuer": "European journal of heart failure (PubMed PMID 37850321)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37850321/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 37850321). The PubMed page was not fetched. Full text not read. Year 2023. Abstract text read (randomised trials with at least 6 months follow-up).",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

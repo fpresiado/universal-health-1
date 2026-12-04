@@ -1,0 +1,62 @@
+{
+  "id": "med:benign-prostatic-hyperplasia-alpha-blockers",
+  "title": "[AI-assisted draft] Benign prostatic hyperplasia: alpha-blockers (network meta-analysis)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bph-c1-ipss",
+      "text": "The network meta-analysis reports that tamsulosin 0.4 mg, naftopidil 50 mg and silodosin 8 mg improved the international prostate symptom score (IPSS) compared with placebo.",
+      "source_ids": [
+        "src-pubmed-38750153"
+      ],
+      "population": "Men with benign prostatic hyperplasia",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The network comparison is as stated in the abstract read; no GRADE label is given. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bph-c2-ranking",
+      "text": "By the review's probability ranking, tamsulosin 0.4 mg had the highest probability of ranking first for IPSS, post-void residual volume and maximum flow rate, and doxazosin 8 mg for quality of life.",
+      "source_ids": [
+        "src-pubmed-38750153"
+      ],
+      "population": "Men with benign prostatic hyperplasia",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. A probability ranking is not an effect size; the review notes that larger long-term studies are needed. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bph-c3-safety",
+      "text": "The review reports 297 adverse events across the alpha-blockers and notes a notable number of treatment-emergent adverse events with silodosin.",
+      "source_ids": [
+        "src-pubmed-38750153"
+      ],
+      "population": "Men with benign prostatic hyperplasia",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. Counts as stated in the abstract; denominators are not given in the text read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bph-c4-coverage",
+      "text": "Long-term outcomes and the effects of each alpha-blocker on quality of life and residual volume are not covered beyond the abstract statements.",
+      "source_ids": [
+        "src-pubmed-38750153"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "International (systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract says larger, long-term studies are needed to refine these estimates. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-38750153",
+      "title": "Comparative efficacy and safety of alpha-blockers as monotherapy for benign prostatic hyperplasia: a systematic review and network meta-analysis.",
+      "issuer": "Scientific reports (PubMed PMID 38750153)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38750153/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 38750153). The PubMed page was not fetched. Full text not read. Year 2024. Abstract text read (search to August 2023; randomised trials only).",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "med:occupational-noise-hearing",
+  "title": "[AI-assisted draft] Occupational noise exposure and hearing loss (systematic review)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "noise-c1-share",
+      "text": "The review says occupational noise exposure causes a share of hearing loss among workers, which is lowest in industrialised countries, where incidence is falling, and highest in developing countries.",
+      "source_ids": [
+        "src-pubmed-26249711"
+      ],
+      "population": "Workers exposed to occupational noise",
+      "jurisdiction": "International (systematic review of 187 articles)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The review's wording is reproduced; the proportion stated in the abstract is not transcribed here, so no figure is given. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "noise-c2-factors",
+      "text": "The review notes that heredity, sex, socioeconomic position, ethnicity, smoking, high blood pressure, diabetes, vibration and chemical substances may also affect hearing.",
+      "source_ids": [
+        "src-pubmed-26249711"
+      ],
+      "population": "Workers exposed to occupational noise",
+      "jurisdiction": "International (systematic review of 187 articles)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The review lists these as possible contributors; no GRADE label is given. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "noise-c3-coverage",
+      "text": "Exposure limits, control measures and hearing-protection effectiveness are not covered by the abstract text read.",
+      "source_ids": [
+        "src-pubmed-26249711"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "International (systematic review of 187 articles)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract text read does not give these topics. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-26249711",
+      "title": "Occupational noise exposure and hearing: a systematic review.",
+      "issuer": "International archives of occupational and environmental health (PubMed PMID 26249711)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26249711/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 26249711). The PubMed page was not fetched. Full text not read. Year 2016. Abstract text read (187 articles analysed after screening).",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}
