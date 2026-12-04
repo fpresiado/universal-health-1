@@ -29,6 +29,9 @@
     { "id": "B3", "item": "ICD-11 fetch", "status": "BLOCKED(icd.who.int not resolvable in session network)" },
     { "id": "B4", "item": "kit-sync.js push and backup", "status": "replaced by plain git push (lead decision); backup to Z: BLOCKED" }
   ],
-  "last_commit": "004b4cc7599042e8d9033054c6166f0ab03c77bf (pushed to origin/ccr-8ffb3a5e-1spkyk; read back equal)",
-  "next_action": "owner answers OWNER_QUESTIONS.md; then Phase 2 may start. No condition records until the schema decision is made."
+  "agents": { "A": "governance, safety, sources, checklist, indexes", "B": "condition and traditional-medicine records under research/records/; batch logs research/batches/B_*.md" },
+  "phase_6_status": { "safety_items": 17, "source_status_verified": 0, "source_status_unverified": 17, "clinical_reviewers_assigned": 0 },
+  "source_register": { "entries": 25, "retrieved": 0 },
+  "last_commit": "7cc3dca1ae57e303a51334d8054f34575bb23ac1 (Checkpoint 1; origin read back equal before this batch). Agent A batch commit: recorded in research/CHECKPOINT_LATEST.md.",
+  "next_action": "agent A: finish line-by-line read of 18 structure-scan files, correction notes, integrate agent B output; owner decisions in .futureai/DECISIONS_AND_BLOCKED.md [!] items"
 }
