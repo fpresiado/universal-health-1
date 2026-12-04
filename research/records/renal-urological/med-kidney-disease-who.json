@@ -1,0 +1,106 @@
+{
+  "id": "med:kidney-disease-who",
+  "title": "[AI-assisted draft] Kidney disease (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "kd-c1-def",
+      "text": "WHO says kidney disease occurs when the kidneys can no longer remove waste and excess fluid from the bloodstream normally.",
+      "source_ids": [
+        "src-who-kidney-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Kidney disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/kidney-disease (HTTP 200, cache 259); https://www.nhs.uk/conditions/kidney-disease/ (HTTP 200, cache 86); https://medlineplus.gov/kidneydisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/kidney-disease (HTTP 200, cache 1178); https://cks.nice.org.uk/topics/kidney-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "kd-c2-ckd",
+      "text": "WHO says an estimated 674 million people have chronic kidney disease worldwide, and most of them live in low- and middle-income countries.",
+      "source_ids": [
+        "src-who-kidney-disease-who-w"
+      ],
+      "population": "People with chronic kidney disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Kidney disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/kidney-disease (HTTP 200, cache 259); https://www.nhs.uk/conditions/kidney-disease/ (HTTP 200, cache 86); https://medlineplus.gov/kidneydisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/kidney-disease (HTTP 200, cache 1178); https://cks.nice.org.uk/topics/kidney-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "kd-c3-aki",
+      "text": "WHO says acute kidney injury has an abrupt onset and is often reversible with timely intervention, while chronic kidney disease progresses gradually and is frequently irreversible.",
+      "source_ids": [
+        "src-who-kidney-disease-who-w"
+      ],
+      "population": "People with kidney disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Kidney disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/kidney-disease (HTTP 200, cache 259); https://www.nhs.uk/conditions/kidney-disease/ (HTTP 200, cache 86); https://medlineplus.gov/kidneydisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/kidney-disease (HTTP 200, cache 1178); https://cks.nice.org.uk/topics/kidney-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "kd-c4-symptoms",
+      "text": "WHO says kidney disease is often asymptomatic until late stages, which is why regular testing is important for people at risk.",
+      "source_ids": [
+        "src-who-kidney-disease-who-w"
+      ],
+      "population": "People at risk of kidney disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Kidney disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/kidney-disease (HTTP 200, cache 259); https://www.nhs.uk/conditions/kidney-disease/ (HTTP 200, cache 86); https://medlineplus.gov/kidneydisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/kidney-disease (HTTP 200, cache 1178); https://cks.nice.org.uk/topics/kidney-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "kd-c5-tests",
+      "text": "WHO says simple blood (serum creatinine) and urine (albuminuria) tests used in primary health care can detect chronic kidney disease.",
+      "source_ids": [
+        "src-who-kidney-disease-who-w"
+      ],
+      "population": "People at risk of kidney disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Kidney disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/kidney-disease (HTTP 200, cache 259); https://www.nhs.uk/conditions/kidney-disease/ (HTTP 200, cache 86); https://medlineplus.gov/kidneydisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/kidney-disease (HTTP 200, cache 1178); https://cks.nice.org.uk/topics/kidney-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "kd-c6-failure",
+      "text": "WHO says people with kidney failure typically require dialysis or kidney transplantation to survive.",
+      "source_ids": [
+        "src-who-kidney-disease-who-w"
+      ],
+      "population": "People with kidney failure",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Kidney disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/kidney-disease (HTTP 200, cache 259); https://www.nhs.uk/conditions/kidney-disease/ (HTTP 200, cache 86); https://medlineplus.gov/kidneydisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/kidney-disease (HTTP 200, cache 1178); https://cks.nice.org.uk/topics/kidney-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "kd-c7-burden",
+      "text": "WHO says the burden of kidney disease is rising in parallel with diabetes, hypertension and population ageing.",
+      "source_ids": [
+        "src-who-kidney-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Kidney disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/kidney-disease (HTTP 200, cache 259); https://www.nhs.uk/conditions/kidney-disease/ (HTTP 200, cache 86); https://medlineplus.gov/kidneydisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/kidney-disease (HTTP 200, cache 1178); https://cks.nice.org.uk/topics/kidney-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "kidney-disease-who-coverage",
+      "text": "Not written as claims in this record: the NHS kidney page (read, not used, because it is not the listed index); the WHO health-topic page (read, not used); treatment details; research gaps.",
+      "source_ids": [
+        "src-who-kidney-disease-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/kidney-disease (HTTP 200, cache 259); https://www.nhs.uk/conditions/kidney-disease/ (HTTP 200, cache 86); https://medlineplus.gov/kidneydisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/kidney-disease (HTTP 200, cache 1178); https://cks.nice.org.uk/topics/kidney-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-kidney-disease-who-w",
+      "title": "Kidney disease (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/kidney-disease",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 259).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Kidney disease (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

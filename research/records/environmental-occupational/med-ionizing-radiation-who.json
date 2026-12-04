@@ -1,0 +1,95 @@
+{
+  "id": "med:ionizing-radiation-who",
+  "title": "[AI-assisted draft] Ionizing radiation (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ir-c1-sources",
+      "text": "WHO says people are exposed to natural sources of ionizing radiation, such as in soil, water and vegetation, as well as to human-made sources.",
+      "source_ids": [
+        "src-who-ionizing-radiation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ionizing radiation and health effects (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ir-c2-acute",
+      "text": "WHO says acute health effects such as skin burns or acute radiation syndrome can occur when doses of radiation exceed very high levels.",
+      "source_ids": [
+        "src-who-ionizing-radiation-who-w"
+      ],
+      "population": "People exposed to high doses",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ionizing radiation and health effects (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ir-c3-longterm",
+      "text": "WHO says low doses of ionizing radiation can increase the risk of longer-term effects such as cancer.",
+      "source_ids": [
+        "src-who-ionizing-radiation-who-w"
+      ],
+      "population": "People exposed to low doses",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ionizing radiation and health effects (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ir-c4-def",
+      "text": "WHO says ionizing radiation is a type of energy released by atoms that travels in the form of electromagnetic waves (gamma or X-rays) or particles.",
+      "source_ids": [
+        "src-who-ionizing-radiation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ionizing radiation and health effects (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ir-c5-halflife",
+      "text": "WHO says the half-life is the time required for the activity of a radionuclide to decrease by decay to half of its initial value.",
+      "source_ids": [
+        "src-who-ionizing-radiation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ionizing radiation and health effects (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ir-c6-units",
+      "text": "WHO says the activity of a radionuclide, used as a measure of the amount present, is expressed in becquerels (Bq).",
+      "source_ids": [
+        "src-who-ionizing-radiation-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ionizing radiation and health effects (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ionizing-radiation-who-coverage",
+      "text": "Not written as claims in this record: dose limits and protection standards; medical uses in detail; the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-ionizing-radiation-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-ionizing-radiation-who-w",
+      "title": "Ionizing radiation and health effects (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1174).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Ionizing radiation and health effects (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
