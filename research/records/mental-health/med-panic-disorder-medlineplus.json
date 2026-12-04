@@ -1,0 +1,84 @@
+{
+  "id": "med:panic-disorder-medlineplus",
+  "title": "[AI-assisted draft] Panic disorder (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pd-c1-def",
+      "text": "MedlinePlus says panic disorder is a type of anxiety disorder that causes repeated panic attacks, which are sudden periods of intense fear, discomfort or a sense of losing control.",
+      "source_ids": [
+        "src-mp-panic-disorder-medlineplus-m"
+      ],
+      "population": "People with panic disorder",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Panic Disorder (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/panicdisorder.html (HTTP 200, cache 1030); https://www.nhs.uk/conditions/panic-disorder/ (HTTP 200, cache 1031); https://www.who.int/news-room/fact-sheets/detail/panic-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/panic-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/panic-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pd-c2-danger",
+      "text": "MedlinePlus says panic attacks happen even though there is no real danger.",
+      "source_ids": [
+        "src-mp-panic-disorder-medlineplus-m"
+      ],
+      "population": "People with panic attacks",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Panic Disorder (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/panicdisorder.html (HTTP 200, cache 1030); https://www.nhs.uk/conditions/panic-disorder/ (HTTP 200, cache 1031); https://www.who.int/news-room/fact-sheets/detail/panic-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/panic-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/panic-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pd-c3-symptoms",
+      "text": "MedlinePlus says during a panic attack a person may have a rapid or pounding heartbeat and feel like they are having a heart attack.",
+      "source_ids": [
+        "src-mp-panic-disorder-medlineplus-m"
+      ],
+      "population": "People with panic attacks",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Panic Disorder (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/panicdisorder.html (HTTP 200, cache 1030); https://www.nhs.uk/conditions/panic-disorder/ (HTTP 200, cache 1031); https://www.who.int/news-room/fact-sheets/detail/panic-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/panic-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/panic-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pd-c4-one-two",
+      "text": "MedlinePlus says many people have only one or two panic attacks in their lifetime and get better without treatment.",
+      "source_ids": [
+        "src-mp-panic-disorder-medlineplus-m"
+      ],
+      "population": "People who have panic attacks",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; the page does not give a proportion. Not clinically reviewed. Single source (Panic Disorder (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/panicdisorder.html (HTTP 200, cache 1030); https://www.nhs.uk/conditions/panic-disorder/ (HTTP 200, cache 1031); https://www.who.int/news-room/fact-sheets/detail/panic-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/panic-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/panic-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pd-c5-frequency",
+      "text": "MedlinePlus says panic attacks can happen as often as several times a day or as rarely as a few times a year.",
+      "source_ids": [
+        "src-mp-panic-disorder-medlineplus-m"
+      ],
+      "population": "People with panic attacks",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Panic Disorder (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/panicdisorder.html (HTTP 200, cache 1030); https://www.nhs.uk/conditions/panic-disorder/ (HTTP 200, cache 1031); https://www.who.int/news-room/fact-sheets/detail/panic-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/panic-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/panic-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "panic-disorder-medlineplus-coverage",
+      "text": "Not written as claims in this record: treatment; avoidance behaviour (not stated on the MedlinePlus page); the NHS panic disorder page (not a listed index for this item) is not used; research gaps. Overlaps the generalised anxiety disorder and anxiety records on the topic; all are kept.",
+      "source_ids": [
+        "src-mp-panic-disorder-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/panicdisorder.html (HTTP 200, cache 1030); https://www.nhs.uk/conditions/panic-disorder/ (HTTP 200, cache 1031); https://www.who.int/news-room/fact-sheets/detail/panic-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/panic-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/panic-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-panic-disorder-medlineplus-m",
+      "title": "Panic Disorder (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/panicdisorder.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1030).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
