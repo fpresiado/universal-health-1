@@ -702,3 +702,20 @@ Note: https://www.who.int/initiatives/who-global-centre-for-traditional-medicine
 | https://www.nice.org.uk/guidance/ng126/chapter/recommendations | 200, redirects to recommendations-for-research | not used | Not the miscarriage recommendations. |
 
 Not checked by this retrieval: the other chapters of NG126 (ectopic pregnancy), and the NICE page licence (NICE UK open content licence, as in LICENCE_REGISTER.md). The record text is for agent B (B-NG126).
+
+## 11. Re-read of the S-1 to S-4 authoritative pages (2026-12-04, integration pass)
+
+| URL | HTTP | Bytes | Page date | Used in |
+|---|---|---|---|---|
+| https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Infant-Constipation.aspx | 200 | 91705 | Updated 5/12/2022 | S-1 |
+| https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/bottle-feeding/bottle-feeding-challenges/constipation-and-bottle-feeding/ | 200 | 50639 | not visible | S-1 |
+| https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html | 200 | 54939 | not visible | S-1 |
+| https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx | 200 | 108169 | Updated 12/2/2022 | S-2 |
+| https://www.nhs.uk/medicines/ibuprofen-for-children/ | 200 | 50791 | Page last reviewed: 21 August 2026 | S-3 |
+| https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/Fever-and-Your-Baby.aspx | 200 | 107276 | Updated 9/23/2025 | S-3 |
+| https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html | 200 | 108237 | Published August 14, 2024; Updated July 2, 2025 | S-4 |
+| https://www.nhs.uk/conditions/vaccinations/ | 200 | 50207 | not visible | S-4 |
+| https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/index.html | 200 | 100725 | 2026年5月18日更新 (update line) | S-4 |
+| https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children | 200 | 39363 | not visible | S-3 (teething; not re-checked for the ibuprofen age) |
+
+Not re-read in this pass: the US OTC label (DailyMed), which section 3 of SAFETY_AUDIT records for S-3. The MHLW index page does not state RSV in English; the maternal RSV range (28 to 36 weeks) is on the page as 妊娠28週から36週.

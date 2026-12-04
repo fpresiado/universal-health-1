@@ -120,3 +120,22 @@ Status key: CONSISTENT = the retrieved allowed-host page states the same; CONFLI
 | S-17 | MHLW routine vaccine page (S-17 row above, 2026年5月18日 update): from 2 months: rotavirus; 5-in-1 (diphtheria, tetanus, pertussis, polio, Hib); child pneumococcal; hepatitis B. The valency of the pneumococcal vaccine (PCV13 or PCV15) is not stated on the page. | PARTIAL (2-month set CONSISTENT; valency not on page) | Queue CRQ-017. |
 
 Final counts for S-1 to S-17: CONSISTENT 2 (S-10, S-15); CONFLICT 6 (S-1, S-3, S-4, S-7, S-8, S-9); NOT SUPPORTED 2 (S-2, S-6); PARTIAL 7 (S-5, S-11, S-12, S-13, S-14, S-16, S-17); NOT RESOLVED 0; BLOCKED 0. No item is closed as clinically verified. The section 3 counts are superseded.
+
+## 5. Re-read of the authoritative pages, 2026-12-04 (integration pass, agent A)
+
+Each page was fetched again on 2026-12-04 (HTTP 200, record in research/sources/CITATION_VALIDATION.md section 11). The statements below were checked against the retrieved text. Nothing recorded in sections 3 and 4 changed. One source was added: the NHS vaccinations page, which section 4 said had not been reached for S-4.
+
+| S-ID | Page (URL) | HTTP | Page date | Statement checked | Result vs section 4 |
+|---|---|---|---|---|---|
+| S-1 | AAP, Infant constipation (healthychildren.org ... Infant-Constipation.aspx) | 200 | "Updated 5/12/2022" | "Once your baby is at least a month old ... a little apple or pear juice"; "fruit juice is not recommended for babies under a year of age" | Unchanged: CONFLICT (AAP internal; CRQ-001). |
+| S-1 | NHS, constipation and bottle feeding | 200 | none visible in the text read | Fibre (apples, pears, prunes) once on solids; no juice rule | Unchanged. |
+| S-1 | CDC, foods and drinks to avoid or limit | 200 | none visible in the text read | "Children younger than 24 months should not have added sugars" | Unchanged. |
+| S-2 | AAP, coughs and colds: medicines or home remedies | 200 | "Updated 12/2/2022" (US format, 2 December 2022) | Mentholated rub "for children 2 years and older"; eucalyptus not mentioned | Unchanged: NOT SUPPORTED (CRQ-002). |
+| S-3 | NHS, ibuprofen for children | 200 | "Page last reviewed: 21 August 2026" | "Most children over 3 months old can take ibuprofen"; babies 3 to 6 months "if they weigh over 5kg"; "do not give this medicine for more than 24 hours" | Unchanged: CONFLICT with the English file (6 months) and the de file (3 months, no weight condition). CRQ-003. |
+| S-3 | AAP, fever and your baby | 200 | "Updated 9/23/2025" | No ibuprofen age in the text | Unchanged (no AAP age found). |
+| S-3 | US OTC label (DailyMed) | not re-read in this pass | not checked | "under 2 years: ask a doctor" (recorded in section 3) | Not re-read; section 3 value kept, marked not re-checked. |
+| S-4 | CDC, child and adolescent immunisation schedule by age | 200 | "Published: August 14, 2024; Updated: July 2, 2025" | RSV monoclonal antibody (nirsevimab) at birth; HPV; MenACWY (from 2 months, CRM); Tdap (7 years and older); MenB | Unchanged: CONFLICT with the file (omits HPV, MenACWY, Tdap, infant RSV). |
+| S-4 | NHS, vaccinations (index) | 200 | none visible in the text read | HPV vaccine "for all children aged 12 to 13 years"; MenACWY "for all teenagers"; MenB "for children"; "Td/IPV vaccine (3-in-1 teenage booster)" | New: a second national authority (NHS) lists HPV, MenACWY, MenB and the teenage booster, which the file omits. The English file's infant RSV point is not on the NHS index page (RSV on that page is for older adults and pregnancy). Status: CONFLICT (strengthened). CRQ-004. |
+| S-4 | MHLW, routine vaccines (index, 2026年5月18日更新) | 200 | 18 May 2026 (update line on the page) | "妊娠28週から36週" (maternal RSV, 28 to 36 weeks); HPVワクチン (12歳～); DTワクチン (11歳～) | Unchanged: CONFLICT (file vs MHLW). |
+
+Result: the four S-items keep their statuses (S-1 CONFLICT, S-2 NOT SUPPORTED, S-3 CONFLICT, S-4 CONFLICT). The S-4 row now cites three authorities (CDC, NHS, MHLW) that all list vaccines the file omits. Safety holds on S-1 to S-4 remain in force (D-022). No clinical decision is made here: a reviewer must confirm the jurisdiction and the current schedule (CRQ-001 to CRQ-004).
