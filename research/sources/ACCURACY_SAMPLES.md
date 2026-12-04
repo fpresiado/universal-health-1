@@ -132,8 +132,8 @@ Checks per claim: (a) every number in the claim text was looked for in the cited
 
 Results of the automatic check:
 - Numbers: 85 claims, 0 numbers missing from the cited pages.
-- Word overlap at or above 0.60: 79 claims.
-- Word overlap below 0.60: 6 claims (cou-c2-gp 0.50, st-c4-coverage 0.50, amb-c4-coverage 0.29, men-c5-rash 0.67, str-c5-coverage 0.77 is not in this group, hmb-c4-lng-ius 0.73 is not in this group; see below). The six read by hand: men-c5-rash, cou-c2-gp, st-c4-coverage, amb-c4-coverage, str-c5-coverage, hmb-c4-lng-ius. Low overlap came from short claims and from coverage statements; the sentences were read.
+- Word overlap at or above 0.60: 82 claims.
+- Word overlap below 0.60: 3 claims (cou-c2-gp 0.50, st-c4-coverage 0.50, amb-c4-coverage 0.29). Also read by hand, as the next-lowest claims: men-c5-rash (0.67), hmb-c4-lng-ius (0.73), str-c5-coverage (0.77). Six claims were read by hand in total. The low overlap came from short claims and from coverage statements; the sentences were read.
 
 Hand reads (page text read for each):
 - men-c5-rash (NHS meningitis, JSON-LD text): "spots or a rash that does not fade when pressed with a glass". Consistent.
@@ -143,7 +143,7 @@ Hand reads (page text read for each):
 - amb-c4-coverage (PMID 29392811 abstract): the abstract does not describe adverse effects or long-term outcomes of occlusion. Consistent as a coverage statement.
 - st-c4-coverage (NICE NG84 recommendations): the claim says antibiotic choice, duration and back-up prescribing are "not covered by the sentences read for this record". The page does cover antibiotic choice (1.3 Choice of antibiotic, tables 1 and 2). The claim is accurate about what the record read, but it reads as a gap in the guideline. Finding for agent B: transcribe NG84 1.3 or restate the claim as "not transcribed in this record". Not an error in the medical text.
 
-Result: 0 confirmed claim errors in the 85 sampled claims. One wording finding for agent B (st-c4-coverage, A-B.9 style). Limits: the automatic check tests word presence, not meaning; 79 claims were checked by that test and not read in full, so this is a sample result, not verification of the 114 records. Sample claims all carry evidence "insufficient"; no claim was graded from the page.
+Result: 0 confirmed claim errors in the 85 sampled claims (6 read by hand). One wording finding for agent B (st-c4-coverage, A-B.9 style). Limits: the automatic check tests word presence, not meaning; 82 claims were checked by that test and not all read in full, so this is a sample result, not verification of the 114 records. Sample claims all carry evidence "insufficient"; no claim was graded from the page.
 
 Generated table:
 
