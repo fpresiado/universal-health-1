@@ -315,6 +315,12 @@ RELATED_PAIRS = [
     ("med:movement-disorders-medlineplus", "med:dystonia-medlineplus", "X-240"),
     ("med:motor-vehicle-safety-medlineplus", "med:road-traffic-injuries", "X-241"),
     ("med:mri-scans-medlineplus", "med:ct-scans-medlineplus", "X-242"),
+    ("med:children-new-threats-who", "med:children-under-five-mortality-who", "X-243"),
+    ("med:nose-injuries-medlineplus", "med:broken-nose-nhs", "X-244"),
+    ("med:nosebleed-nhs", "med:nose-injuries-medlineplus", "X-245"),
+    ("med:ozone-medlineplus", "med:air-pollution-medlineplus", "X-246"),
+    ("med:pacemakers-icd-medlineplus", "med:heart-rhythm-problems-nhs", "X-247"),
+    ("med:nuclear-scans-medlineplus", "med:diagnostic-imaging-medlineplus", "X-248"),
 ]
 
 

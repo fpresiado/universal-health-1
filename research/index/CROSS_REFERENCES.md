@@ -56,6 +56,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:chikungunya-who` ↔ `med:chikungunya-medlineplus` — duplicate topic; both kept (X-38)
 - `med:child-mortality-under-5` ↔ `med:children-under-five-mortality-who` — duplicate topic; both kept (X-30)
 - `med:childhood-immunisation-schedules` ↔ `med:vaccine-preventable-diseases-overview` — shared source ids: src-nhs-vaccinations
+- `med:children-new-threats-who` ↔ `med:children-under-five-mortality-who` — related topic; cross-reference only (X-243)
 - `med:chlamydia-who` ↔ `med:chlamydia-nhs` — duplicate topic; both kept (X-39)
 - `med:cholera-medlineplus` ↔ `med:cholera` — duplicate topic; both kept (X-105)
 - `med:chronic-kidney-disease` ↔ `med:kidney-disease-who` — related topic; cross-reference only (X-34)
@@ -258,7 +259,12 @@ Two records are listed as related when they cite at least one source in common.
 - `med:mpox-nhs-who` ↔ `med:mpox-medlineplus` — duplicate topic; both kept (X-53)
 - `med:mri-scans-medlineplus` ↔ `med:ct-scans-medlineplus` — related topic; cross-reference only (X-242)
 - `med:neglected-tropical-diseases` ↔ `med:rabies` — shared source ids: src-who-rabies
+- `med:nose-injuries-medlineplus` ↔ `med:broken-nose-nhs` — related topic; cross-reference only (X-244)
+- `med:nosebleed-nhs` ↔ `med:nose-injuries-medlineplus` — related topic; cross-reference only (X-245)
+- `med:nuclear-scans-medlineplus` ↔ `med:diagnostic-imaging-medlineplus` — related topic; cross-reference only (X-248)
 - `med:obsessive-compulsive-disorder-medlineplus` ↔ `med:obsessive-compulsive-disorder` — duplicate topic; both kept (X-19)
+- `med:ozone-medlineplus` ↔ `med:air-pollution-medlineplus` — related topic; cross-reference only (X-246)
+- `med:pacemakers-icd-medlineplus` ↔ `med:heart-rhythm-problems-nhs` — related topic; cross-reference only (X-247)
 - `med:patient-safety-who` ↔ `med:patient-safety-medlineplus` — duplicate topic; both kept (X-54)
 - `med:piles-haemorrhoids-nhs` ↔ `med:hemorrhoids-medlineplus` — duplicate topic; both kept (X-143)
 - `med:plague-who` ↔ `med:plague-medlineplus` — duplicate topic; both kept (X-55)

@@ -239,7 +239,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (65 claims)
+## urgent (66 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -250,6 +250,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labyrinthitis-nhs` / `lab-n-urgent`
 - `med:mastoiditis-nhs` / `most-n-urgent`
 - `med:mastoiditis-nhs` / `mastoiditis-nhs-coverage`
+- `med:nosebleed-nhs` / `nosebleed-nhs-coverage`
 - `med:concussion-nhs` / `co-c4-urgent`
 - `med:eye-injuries-nhs` / `ei-n-gp`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`

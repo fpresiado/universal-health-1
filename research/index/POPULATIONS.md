@@ -26,7 +26,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:violence-against-women-who` / `vaw-c7-discrimination`
 - `med:menstrual-health-who` / `mh-c2-number`
 
-## breastfeeding (87 claims)
+## breastfeeding (88 claims)
 - `med:atrial-fibrillation` / `atr-g-not-covered-phase3`
 - `med:heart-failure` / `hea-g-not-covered-phase3`
 - `med:hypertension-adult` / `hyp-g-not-covered-phase3`
@@ -79,6 +79,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:glaucoma` / `gla-g-not-covered-phase3`
 - `med:hearing-loss` / `hea-g-not-covered-phase3`
 - `med:mri-scans-medlineplus` / `mri-m-tell`
+- `med:nuclear-scans-medlineplus` / `ns-preg`
 - `med:botox-medlineplus` / `bx-c5-pregnant`
 - `med:chronic-kidney-disease` / `chr-g-not-covered-phase3`
 - `med:kidney-stones` / `kid-g-not-covered-phase3`
@@ -115,7 +116,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 - `med:menstruation-medlineplus` / `menst-m-change`
 
-## children (501 claims)
+## children (504 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -126,6 +127,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:child-development` / `cdev-c3-puberty`
 - `med:child-mortality-under-5` / `cm-c1-deaths`
 - `med:child-mortality-under-5` / `cm-c2-neonatal`
+- `med:children-new-threats-who` / `who-fcs`
+- `med:children-new-threats-who` / `who-proj`
 - `med:children-under-five-mortality-who` / `cr-c3-ssa`
 - `med:childrens-health` / `ch-c1-basics`
 - `med:childrens-health` / `ch-c2-checkups`
@@ -231,6 +234,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastoiditis-nhs` / `most-n-child`
 - `med:mastoiditis-nhs` / `most-n-urgent`
 - `med:motion-sickness-medlineplus-nhs` / `mot-m-def`
+- `med:nosebleed-nhs` / `nb-n-common`
 - `med:animal-bites` / `ab2-c4-dog`
 - `med:burns` / `bur-c2-children`
 - `med:child-safety` / `cs-c1-seat`
@@ -618,13 +622,15 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fibroids-nhs` / `fib2-children`
 - `med:labial-fusion-nhs` / `lf-n-gp`
 
-## infants and babies (297 claims)
+## infants and babies (299 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
 - `med:bronchiolitis-children` / `bro-c1-definition`
 - `med:bronchiolitis-children` / `bro-c3-oxygen-saturation`
 - `med:bronchiolitis-children` / `bro-c4-respiratory-failure`
+- `med:children-new-threats-who` / `who-care`
+- `med:children-new-threats-who` / `children-new-threats-who-coverage`
 - `med:colic-nhs` / `col-c2-criteria`
 - `med:colic-nhs` / `col-c3-timing`
 - `med:colic-nhs` / `col-c4-other`
@@ -1249,7 +1255,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-medlineplus` / `inf-c2-age35`
 - `med:menopause-who` / `mw-c2-age`
 
-## pregnancy (285 claims)
+## pregnancy (286 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1395,6 +1401,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hearing-loss` / `hea-g-not-covered-phase3`
 - `med:ct-scans-medlineplus` / `ct-c8-pregnant`
 - `med:mri-scans-medlineplus` / `mri-m-tell`
+- `med:nuclear-scans-medlineplus` / `ns-preg`
 - `med:botox-medlineplus` / `bx-c5-pregnant`
 - `med:medicines-safety-and-use` / `mu-c3-risks`
 - `med:chronic-kidney-disease` / `chr-g-not-covered-phase3`

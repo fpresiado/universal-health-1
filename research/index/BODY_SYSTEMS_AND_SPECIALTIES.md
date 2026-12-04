@@ -4,7 +4,7 @@
 
 Folders are the classification used by the records. Each folder is listed with its records.
 
-## adolescent-paediatric (35)
+## adolescent-paediatric (36)
 - `med:adhd-diagnosis-management`
 - `med:adolescent-young-adult-health-who`
 - `med:autism-children`
@@ -12,6 +12,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:bronchiolitis-children`
 - `med:child-development`
 - `med:child-mortality-under-5`
+- `med:children-new-threats-who`
 - `med:children-under-five-mortality-who`
 - `med:childrens-health`
 - `med:colic-nhs`
@@ -187,7 +188,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
-## ear-nose-throat (17)
+## ear-nose-throat (19)
 - `med:adenoids-medlineplus`
 - `med:auditory-processing-disorder-nhs`
 - `med:broken-nose-nhs`
@@ -205,6 +206,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastoiditis-nhs`
 - `med:menieres-disease-medlineplus`
 - `med:motion-sickness-medlineplus-nhs`
+- `med:nose-injuries-medlineplus`
+- `med:nosebleed-nhs`
 
 ## emergency-injury (45)
 - `med:acid-and-chemical-burns`
@@ -303,11 +306,12 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:islet-cell-transplantation-medlineplus`
 - `med:low-blood-sugar-hypoglycaemia-nhs`
 
-## environmental-health (5)
+## environmental-health (6)
 - `med:air-pollution-medlineplus`
 - `med:electromagnetic-fields-medlineplus`
 - `med:indoor-air-pollution-medlineplus`
 - `med:molds-medlineplus`
+- `med:ozone-medlineplus`
 - `med:wildfires-medlineplus-who`
 
 ## environmental-occupational (32)
@@ -498,7 +502,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:universal-health-coverage-who`
 - `med:urban-health-who`
 
-## heart-and-circulation (13)
+## heart-and-circulation (14)
 - `med:aneurysms-medlineplus`
 - `med:angina-medlineplus-nhs`
 - `med:angioplasty-medlineplus`
@@ -512,6 +516,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:long-qt-syndrome-nhs`
 - `med:low-blood-pressure-medlineplus`
 - `med:oedema-nhs`
+- `med:pacemakers-icd-medlineplus`
 
 ## immunisation (12)
 - `med:childhood-immunisation-schedules`
@@ -1112,12 +1117,13 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:safe-opioid-use`
 - `med:strong-opioids-palliative`
 
-## pathology (5)
+## pathology (6)
 - `med:biopsy-medlineplus`
 - `med:ct-scans-medlineplus`
 - `med:diagnostic-imaging-medlineplus`
 - `med:laboratory-tests-medlineplus`
 - `med:mri-scans-medlineplus`
+- `med:nuclear-scans-medlineplus`
 
 ## perioperative-care (2)
 - `med:after-surgery-medlineplus`

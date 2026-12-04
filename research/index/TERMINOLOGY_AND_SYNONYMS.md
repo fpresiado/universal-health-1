@@ -475,9 +475,13 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:mri-scans-medlineplus`
 - MedlinePlus — `med:multiple-myeloma-medlineplus`
 - MedlinePlus — `med:nasal-cancer-medlineplus`
+- MedlinePlus — `med:nose-injuries-medlineplus`
+- MedlinePlus — `med:nuclear-scans-medlineplus`
 - MedlinePlus — `med:obsessive-compulsive-disorder-medlineplus`
 - MedlinePlus — `med:older-adult-mental-health-medlineplus`
 - MedlinePlus — `med:oral-cancer-medlineplus`
+- MedlinePlus — `med:ozone-medlineplus`
+- MedlinePlus — `med:pacemakers-icd-medlineplus`
 - MedlinePlus — `med:panic-disorder-medlineplus`
 - MedlinePlus — `med:patient-safety-medlineplus`
 - MedlinePlus — `med:personality-disorders-medlineplus`
@@ -840,6 +844,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:nephrotic-syndrome`
 - NHS — `med:nhs-health-check`
 - NHS — `med:non-cancerous-brain-tumours-nhs`
+- NHS — `med:nosebleed-nhs`
 - NHS — `med:oedema-nhs`
 - NHS — `med:oral-thrush-nhs`
 - NHS — `med:piles-haemorrhoids-nhs`
@@ -957,6 +962,7 @@ Terms in parentheses in record titles (as the record writes them).
 - WHO — `med:asbestos-related-disease`
 - WHO — `med:assistive-technology-who`
 - WHO — `med:child-mortality-under-5`
+- WHO — `med:children-new-threats-who`
 - WHO — `med:congenital-anomalies`
 - WHO — `med:diarrhoea`
 - WHO — `med:drowning`

@@ -315,7 +315,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`
 
-## warfarin (5 claims)
+## warfarin (6 claims)
+- `med:nosebleed-nhs` / `nb-n-causes`
 - `med:antiphospholipid-syndrome-nhs` / `aps-c4-treat`
 - `med:antiphospholipid-syndrome-nhs` / `aps-c5-life`
 - `med:antiphospholipid-syndrome-nhs` / `antiphospholipid-syndrome-nhs-coverage`

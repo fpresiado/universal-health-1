@@ -91,3 +91,16 @@ Method as section 28. Batches 152 to 156 were fetched at pins 4a25a8c and 7eaf2c
 | https://www.nhs.uk/conditions/motor-neurone-disease/ | 200 | 2025-11-12 | nhs JSON-LD dateModified |
 | https://medlineplus.gov/movementdisorders.html | 200 | 2024-02-09 | medlineplus 'Last updated' |
 | https://medlineplus.gov/mriscans.html | 200 | 2026-06-01 | medlineplus 'Last updated' |
+
+## 34. B-GAP batch 162: citation dates and HTTP status (pin d41ce99, 6 new records, 6 URLs; 72 unique URLs across batches 152 to 162)
+
+Method as section 28. The six URLs of batch 162 were fetched at d41ce99 and all returned HTTP 200. All dates were extracted. The records carry no published field, so no published-date comparison applies.
+
+| URL | HTTP | Extracted date | Method |
+|---|---|---|---|
+| https://www.who.int/news-room/fact-sheets/detail/children-new-threats-to-health | 200 | 2026-05-01 | who JSON-LD datePublished |
+| https://medlineplus.gov/noseinjuriesanddisorders.html | 200 | 2023-03-23 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/nosebleed/ | 200 | 2026-03-05 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/ozone.html | 200 | 2026-05-24 | medlineplus 'Last updated' |
+| https://medlineplus.gov/pacemakersandimplantabledefibrillators.html | 200 | 2025-08-12 | medlineplus 'Last updated' |
+| https://medlineplus.gov/nuclearscans.html | 200 | 2026-07-02 | medlineplus 'Last updated' |

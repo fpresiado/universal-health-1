@@ -1496,6 +1496,11 @@
    "title": "Children: improving survival and well-being (WHO fact sheet)"
   },
   {
+   "file": "research/records/adolescent-paediatric/med-children-new-threats-who.json",
+   "record": "med:children-new-threats-who",
+   "title": "Children: new threats to health (WHO)"
+  },
+  {
    "file": "research/records/infectious-disease/med-chlamydia-nhs.json",
    "record": "med:chlamydia-nhs",
    "title": "Chlamydia (NHS)"
@@ -5106,6 +5111,21 @@
    "title": "Noncommunicable diseases (WHO fact sheet)"
   },
   {
+   "file": "research/records/ear-nose-throat/med-nose-injuries-medlineplus.json",
+   "record": "med:nose-injuries-medlineplus",
+   "title": "Nose Injuries and Disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-nosebleed-nhs.json",
+   "record": "med:nosebleed-nhs",
+   "title": "Nosebleed (NHS)"
+  },
+  {
+   "file": "research/records/pathology/med-nuclear-scans-medlineplus.json",
+   "record": "med:nuclear-scans-medlineplus",
+   "title": "Nuclear Scans (MedlinePlus)"
+  },
+  {
    "file": "research/records/preventive-screening/med-nursing-midwifery-who.json",
    "record": "med:nursing-midwifery-who",
    "title": "Nursing and midwifery (WHO fact sheet)"
@@ -5239,6 +5259,16 @@
    "file": "research/records/nutrition/med-obesity-children-young-people.json",
    "record": "med:obesity-children-young-people",
    "title": "Overweight and obesity in children and young people: behavioural interventions (NICE NG246)"
+  },
+  {
+   "file": "research/records/environmental-health/med-ozone-medlineplus.json",
+   "record": "med:ozone-medlineplus",
+   "title": "Ozone (MedlinePlus)"
+  },
+  {
+   "file": "research/records/heart-and-circulation/med-pacemakers-icd-medlineplus.json",
+   "record": "med:pacemakers-icd-medlineplus",
+   "title": "Pacemakers and Implantable Defibrillators (MedlinePlus)"
   },
   {
    "file": "research/records/palliative-care/med-strong-opioids-palliative.json",
@@ -6538,6 +6568,12 @@
    ]
   },
   {
+   "a": "med:children-new-threats-who",
+   "b": "med:children-under-five-mortality-who",
+   "reason": "related topic; cross-reference only (X-243)",
+   "shared_sources": []
+  },
+  {
    "a": "med:chlamydia-who",
    "b": "med:chlamydia-nhs",
    "reason": "duplicate topic; both kept (X-39)",
@@ -7783,9 +7819,39 @@
    ]
   },
   {
+   "a": "med:nose-injuries-medlineplus",
+   "b": "med:broken-nose-nhs",
+   "reason": "related topic; cross-reference only (X-244)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:nosebleed-nhs",
+   "b": "med:nose-injuries-medlineplus",
+   "reason": "related topic; cross-reference only (X-245)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:nuclear-scans-medlineplus",
+   "b": "med:diagnostic-imaging-medlineplus",
+   "reason": "related topic; cross-reference only (X-248)",
+   "shared_sources": []
+  },
+  {
    "a": "med:obsessive-compulsive-disorder-medlineplus",
    "b": "med:obsessive-compulsive-disorder",
    "reason": "duplicate topic; both kept (X-19)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:ozone-medlineplus",
+   "b": "med:air-pollution-medlineplus",
+   "reason": "related topic; cross-reference only (X-246)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pacemakers-icd-medlineplus",
+   "b": "med:heart-rhythm-problems-nhs",
+   "reason": "related topic; cross-reference only (X-247)",
    "shared_sources": []
   },
   {
@@ -8850,6 +8916,10 @@
     "record": "med:mastoiditis-nhs"
    },
    {
+    "claim": "nosebleed-nhs-coverage",
+    "record": "med:nosebleed-nhs"
+   },
+   {
     "claim": "co-c4-urgent",
     "record": "med:concussion-nhs"
    },
@@ -9080,6 +9150,7 @@
    "med:bronchiolitis-children",
    "med:child-development",
    "med:child-mortality-under-5",
+   "med:children-new-threats-who",
    "med:children-under-five-mortality-who",
    "med:childrens-health",
    "med:colic-nhs",
@@ -9272,7 +9343,9 @@
    "med:laryngitis-nhs",
    "med:mastoiditis-nhs",
    "med:menieres-disease-medlineplus",
-   "med:motion-sickness-medlineplus-nhs"
+   "med:motion-sickness-medlineplus-nhs",
+   "med:nose-injuries-medlineplus",
+   "med:nosebleed-nhs"
   ],
   "emergency-injury": [
    "med:acid-and-chemical-burns",
@@ -9376,6 +9449,7 @@
    "med:electromagnetic-fields-medlineplus",
    "med:indoor-air-pollution-medlineplus",
    "med:molds-medlineplus",
+   "med:ozone-medlineplus",
    "med:wildfires-medlineplus-who"
   ],
   "environmental-occupational": [
@@ -9579,7 +9653,8 @@
    "med:lipoedema-nhs",
    "med:long-qt-syndrome-nhs",
    "med:low-blood-pressure-medlineplus",
-   "med:oedema-nhs"
+   "med:oedema-nhs",
+   "med:pacemakers-icd-medlineplus"
   ],
   "immunisation": [
    "med:childhood-immunisation-schedules",
@@ -10185,7 +10260,8 @@
    "med:ct-scans-medlineplus",
    "med:diagnostic-imaging-medlineplus",
    "med:laboratory-tests-medlineplus",
-   "med:mri-scans-medlineplus"
+   "med:mri-scans-medlineplus",
+   "med:nuclear-scans-medlineplus"
   ],
   "perioperative-care": [
    "med:after-surgery-medlineplus",
@@ -11419,6 +11495,10 @@
   ],
   "warfarin": [
    {
+    "claim": "nb-n-causes",
+    "record": "med:nosebleed-nhs"
+   },
+   {
     "claim": "aps-c4-treat",
     "record": "med:antiphospholipid-syndrome-nhs"
    },
@@ -11755,6 +11835,10 @@
     "record": "med:mri-scans-medlineplus"
    },
    {
+    "claim": "ns-preg",
+    "record": "med:nuclear-scans-medlineplus"
+   },
+   {
     "claim": "bx-c5-pregnant",
     "record": "med:botox-medlineplus"
    },
@@ -11935,6 +12019,14 @@
    {
     "claim": "cm-c2-neonatal",
     "record": "med:child-mortality-under-5"
+   },
+   {
+    "claim": "who-fcs",
+    "record": "med:children-new-threats-who"
+   },
+   {
+    "claim": "who-proj",
+    "record": "med:children-new-threats-who"
    },
    {
     "claim": "cr-c3-ssa",
@@ -12355,6 +12447,10 @@
    {
     "claim": "mot-m-def",
     "record": "med:motion-sickness-medlineplus-nhs"
+   },
+   {
+    "claim": "nb-n-common",
+    "record": "med:nosebleed-nhs"
    },
    {
     "claim": "ab2-c4-dog",
@@ -13925,6 +14021,14 @@
    {
     "claim": "bro-c4-respiratory-failure",
     "record": "med:bronchiolitis-children"
+   },
+   {
+    "claim": "who-care",
+    "record": "med:children-new-threats-who"
+   },
+   {
+    "claim": "children-new-threats-who-coverage",
+    "record": "med:children-new-threats-who"
    },
    {
     "claim": "col-c2-criteria",
@@ -16989,6 +17093,10 @@
     "record": "med:mri-scans-medlineplus"
    },
    {
+    "claim": "ns-preg",
+    "record": "med:nuclear-scans-medlineplus"
+   },
+   {
     "claim": "bx-c5-pregnant",
     "record": "med:botox-medlineplus"
    },
@@ -18531,6 +18639,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Child mortality under 5 years: global deaths and neonatal share (WHO)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/adolescent-paediatric/med-children-new-threats-who.json",
+   "folder": "adolescent-paediatric",
+   "id": "med:children-new-threats-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Children: new threats to health (WHO)"
   },
   {
    "claims": 7,
@@ -20144,6 +20261,24 @@
    "title": "Motion sickness (MedlinePlus, NHS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/ear-nose-throat/med-nose-injuries-medlineplus.json",
+   "folder": "ear-nose-throat",
+   "id": "med:nose-injuries-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Nose Injuries and Disorders (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/ear-nose-throat/med-nosebleed-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:nosebleed-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Nosebleed (NHS)"
+  },
+  {
    "claims": 6,
    "file": "research/records/emergency-injury/med-acid-and-chemical-burns.json",
    "folder": "emergency-injury",
@@ -20979,6 +21114,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Molds (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/environmental-health/med-ozone-medlineplus.json",
+   "folder": "environmental-health",
+   "id": "med:ozone-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ozone (MedlinePlus)"
   },
   {
    "claims": 12,
@@ -22635,6 +22779,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Oedema (swollen ankles, feet and legs) (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/heart-and-circulation/med-pacemakers-icd-medlineplus.json",
+   "folder": "heart-and-circulation",
+   "id": "med:pacemakers-icd-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pacemakers and Implantable Defibrillators (MedlinePlus)"
   },
   {
    "claims": 3,
@@ -27731,6 +27884,15 @@
    "title": "MRI Scans (MedlinePlus)"
   },
   {
+   "claims": 10,
+   "file": "research/records/pathology/med-nuclear-scans-medlineplus.json",
+   "folder": "pathology",
+   "id": "med:nuclear-scans-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Nuclear Scans (MedlinePlus)"
+  },
+  {
    "claims": 5,
    "file": "research/records/perioperative-care/med-after-surgery-medlineplus.json",
    "folder": "perioperative-care",
@@ -29946,6 +30108,10 @@
     "record": "med:cholesteatoma-nhs"
    },
    {
+    "claim": "nb-n-pack",
+    "record": "med:nosebleed-nhs"
+   },
+   {
     "claim": "cut-c1-home",
     "record": "med:cuts-and-grazes-nhs"
    },
@@ -30903,6 +31069,10 @@
    }
   ],
   "diarrhoea": [
+   {
+    "claim": "who-causes",
+    "record": "med:children-new-threats-who"
+   },
    {
     "claim": "fn-n-se",
     "record": "med:fungal-nail-infection-nhs"
@@ -35645,6 +35815,10 @@
    "term": "WHO"
   },
   {
+   "record": "med:children-new-threats-who",
+   "term": "WHO"
+  },
+  {
    "record": "med:children-under-five-mortality-who",
    "term": "WHO fact sheet"
   },
@@ -36293,6 +36467,14 @@
    "term": "MedlinePlus, NHS"
   },
   {
+   "record": "med:nose-injuries-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:nosebleed-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:animal-and-human-bites",
    "term": "NHS"
   },
@@ -36602,6 +36784,10 @@
   },
   {
    "record": "med:molds-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:ozone-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -37303,6 +37489,10 @@
   {
    "record": "med:oedema-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:pacemakers-icd-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:childhood-immunisation-schedules",
@@ -39474,6 +39664,10 @@
   },
   {
    "record": "med:mri-scans-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:nuclear-scans-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -44200,6 +44394,10 @@
    {
     "claim": "angioplasty-medlineplus-coverage",
     "record": "med:angioplasty-medlineplus"
+   },
+   {
+    "claim": "pm-surg",
+    "record": "med:pacemakers-icd-medlineplus"
    },
    {
     "claim": "act-c5-treat",

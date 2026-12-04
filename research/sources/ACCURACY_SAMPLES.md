@@ -88,3 +88,17 @@ B_RECHECK_B90_143 flagged two batch 143 claims and corrected their wording in th
 | med-dystonia-medlineplus | dys-c6-other | MedlinePlus says others have dystonia because of another disease. | "Some people inherit dystonia. Others have it because of another disease." (medlineplus.gov/dystonia.html) | faithful after correction (previous wording "some people have dystonia because of another disease" was not on the page) |
 
 Result: 2 claims re-read, 2 faithful after B's correction, 0 mismatches. Mismatches reported to B: none.
+
+## 24. B-GAP batch 162: five claims read manually by agent A (pin d41ce99, 6 new records)
+
+Sampling: five of six new records drawn with a fixed seed (162), one factual claim per record, coverage notes excluded at selection. pacemakers-icd-medlineplus was not sampled. Each claim was read against the full cached page text.
+
+| Batch | Record | Claim id | Claim (short) | Page sentence (full cached page text) | Verdict |
+|---|---|---|---|---|---|
+| 162 | children-new-threats-who | who-neo-causes | WHO says prematurity, intrapartum events, lower respiratory infections (pneumonia) and sepsis were the most common causes of neonatal death, accounting for almost 8 in 10 neonatal deaths. | "Prematurity, intrapartum events (birth asphyxia/trauma), lower respiratory infections (pneumonia) and sepsis were the most common causes of mortality among neonates – accounting for almost 8 in 10 neonatal deaths." | faithful |
+| 162 | nose-injuries-medlineplus | nose-m-body | MedlinePlus says when there is a problem with the nose, the whole body can suffer. | "When there is a problem with your nose, your whole body can suffer." | faithful |
+| 162 | ozone-medlineplus | oz-m-form | MedlinePlus says ozone forms when pollutants from cars, factories and other sources react chemically with sunlight. | "It forms when pollutants from cars, factories, and other sources react chemically with sunlight." | faithful |
+| 162 | nuclear-scans-medlineplus | ns-def | MedlinePlus says a nuclear scan is a medical imaging test that uses a small amount of radioactive material, called a radiotracer. | "A nuclear scan is a type of medical imaging test that uses a small amount of radioactive material, called a radiotracer." | faithful |
+| 162 | nosebleed-nhs | nb-n-cause | NHS says the inside of the nose is easy to damage, and that is when nosebleeds happen. | "Causes of a nosebleed: The inside of the nose is easy to damage and that's when nosebleeds happen." | faithful |
+
+Result: 5 claims read manually, 5 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none.

@@ -68,7 +68,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:headache-medlineplus` / `hea-c3-cause`
 - `med:endometriosis-nhs-who` / `endo-c6-impact`
 
-## bleeding (78 claims)
+## bleeding (79 claims)
 - `med:atrial-fibrillation` / `af-g1-doac-anticoagulation`
 - `med:hemorrhagic-stroke-medlineplus` / `hs-c3-def`
 - `med:hemorrhagic-stroke-medlineplus` / `hs-c4-pressure`
@@ -78,6 +78,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:oral-health-who` / `oh2-c6-periodontal`
 - `med:moles-medlineplus-nhs` / `mole-n-gp`
 - `med:cholesteatoma-nhs` / `chs-c7-packing`
+- `med:nosebleed-nhs` / `nb-n-pack`
 - `med:cuts-and-grazes-nhs` / `cut-c1-home`
 - `med:shock` / `shk-c2-hypovolaemic`
 - `med:head-injury` / `hi-c4-coverage`
@@ -330,7 +331,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:malabsorption-syndromes-medlineplus` / `mal-m-symp`
 - `med:malaria-medlineplus` / `mal-m-symp`
 
-## diarrhoea (61 claims)
+## diarrhoea (62 claims)
+- `med:children-new-threats-who` / `who-causes`
 - `med:fungal-nail-infection-nhs` / `fn-n-se`
 - `med:shock` / `shk-c2-hypovolaemic`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`

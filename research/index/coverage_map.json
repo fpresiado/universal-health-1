@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "d5cddb0",
+ "generated_from_commit": "8beae4f",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -6286,8 +6286,10 @@
    "slug": "nosebleed",
    "name": "Nosebleed",
    "url": "https://www.nhs.uk/conditions/nosebleed/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:nosebleed-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9449,12 +9451,12 @@
    "slug": "children-new-threats-to-health",
    "name": "Children: new threats to health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/children-new-threats-to-health",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:childrens-health"
+   "covered": true,
+   "cited_by": [
+    "med:children-new-threats-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "not classified by keyword rules"
   },
@@ -13102,7 +13104,8 @@
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus"
+    "med:leg-injuries-and-disorders-medlineplus",
+    "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -17702,7 +17705,8 @@
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus"
+    "med:leg-injuries-and-disorders-medlineplus",
+    "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18276,7 +18280,8 @@
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus"
+    "med:leg-injuries-and-disorders-medlineplus",
+    "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18578,7 +18583,8 @@
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus"
+    "med:leg-injuries-and-disorders-medlineplus",
+    "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -21300,7 +21306,8 @@
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus"
+    "med:leg-injuries-and-disorders-medlineplus",
+    "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -21422,20 +21429,12 @@
    "slug": "noseinjuriesanddisorders",
    "name": "Nose Injuries and Disorders",
    "url": "https://medlineplus.gov/noseinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus",
-    "med:chest-injuries-and-disorders-medlineplus",
-    "med:elbow-injuries-and-disorders-medlineplus",
-    "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus",
-    "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:nose-injuries-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -21444,8 +21443,10 @@
    "slug": "nuclearscans",
    "name": "Nuclear Scans",
    "url": "https://medlineplus.gov/nuclearscans.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:nuclear-scans-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21863,8 +21864,10 @@
    "slug": "ozone",
    "name": "Ozone",
    "url": "https://medlineplus.gov/ozone.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ozone-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21875,8 +21878,10 @@
    "slug": "pacemakersandimplantabledefibrillators",
    "name": "Pacemakers and Implantable Defibrillators",
    "url": "https://medlineplus.gov/pacemakersandimplantabledefibrillators.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pacemakers-icd-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23704,7 +23709,8 @@
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus"
+    "med:leg-injuries-and-disorders-medlineplus",
+    "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -24073,7 +24079,8 @@
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus"
+    "med:leg-injuries-and-disorders-medlineplus",
+    "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -24878,7 +24885,8 @@
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus"
+    "med:leg-injuries-and-disorders-medlineplus",
+    "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -25930,7 +25938,8 @@
     "med:hip-injuries-and-disorders-medlineplus",
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus"
+    "med:leg-injuries-and-disorders-medlineplus",
+    "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"

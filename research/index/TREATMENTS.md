@@ -641,7 +641,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (246 claims)
+## surgery (247 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -725,6 +725,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hemophilia-medlineplus` / `hem-c2-bleed`
 - `med:aneurysms-medlineplus` / `an-mp-c6-treat`
 - `med:angioplasty-medlineplus` / `angioplasty-medlineplus-coverage`
+- `med:pacemakers-icd-medlineplus` / `pm-surg`
 - `med:actinomycosis-nhs` / `act-c5-treat`
 - `med:bone-infections-medlineplus` / `bi-c6-treat`
 - `med:botulism-medlineplus-nhs-who` / `botulism-medlineplus-nhs-who-coverage`
