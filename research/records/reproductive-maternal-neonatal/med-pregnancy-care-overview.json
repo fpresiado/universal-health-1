@@ -1,0 +1,60 @@
+{
+  "id": "med:pregnancy-care-overview",
+  "title": "[AI-assisted draft] Pregnancy care overview: NHS guide topics and CDC Healthy Pregnancy sections",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "preg-c1-nhs-scope",
+      "text": "The NHS pregnancy guide says it covers trying for a baby, pregnancy, labour and birth.",
+      "source_ids": [
+        "src-nhs-pregnancy"
+      ],
+      "population": "People planning or having a pregnancy, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the guide index; index-level claim only. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'pregnancy care' returned NG126, NG201, CG192, NG3; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/pregnancy/index.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "preg-c2-nhs-topics",
+      "text": "The NHS guide lists topics including planning a pregnancy, looking after yourself and your baby while pregnant, and mental health, depression and anxiety in pregnancy.",
+      "source_ids": [
+        "src-nhs-pregnancy"
+      ],
+      "population": "People who are pregnant, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the index; the page's advice under each topic is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'pregnancy care' returned NG126, NG201, CG192, NG3; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/pregnancy/index.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "preg-c3-cdc-sections",
+      "text": "The CDC Healthy Pregnancy page lists the sections Planning for Pregnancy, During Pregnancy, After the Baby Arrives, and Avoiding Pregnancy.",
+      "source_ids": [
+        "src-cdc-pregnancy"
+      ],
+      "population": "People planning or having a pregnancy, as described on the page",
+      "jurisdiction": "US (CDC topic page)",
+      "evidence": "insufficient",
+      "limitations": "Index-level claim read from the navigation text of the topic page; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'pregnancy care' returned NG126, NG201, CG192, NG3; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/pregnancy/index.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: CDC topic page (US federal agency page; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-pregnancy",
+      "title": "Pregnancy (NHS guide)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/pregnancy/",
+      "accessed": "2026-12-04",
+      "locator": "Guide index read 2026-12-04: includes all you need to know about trying for a baby, pregnancy, labour and birth; topics include planning a pregnancy, looking after yourself and your baby while pregnant, and mental health, depression and anxiety in pregnancy.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-cdc-pregnancy",
+      "title": "Healthy Pregnancy (CDC)",
+      "issuer": "Centers for Disease Control and Prevention (cdc.gov)",
+      "url": "https://www.cdc.gov/pregnancy/index.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic page read 2026-12-04: the page lists the sections Planning for Pregnancy, During Pregnancy, After the Baby Arrives, and Avoiding Pregnancy.",
+      "license": "CDC reuse terms NOT VERIFIED: the CDC policies page read 2026-12-04 (https://www.cdc.gov/other/policies.html) has no reuse statement, and https://www.cdc.gov/other/copyright.html returned HTTP 404. Treat as non-commercial pending owner decision. Attribution: \"Source: Centers for Disease Control and Prevention, accessed 2026-12-04.\""
+    }
+  ]
+}

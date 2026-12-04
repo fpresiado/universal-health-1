@@ -1,0 +1,82 @@
+{
+  "id": "med:infant-safe-sleep",
+  "title": "[AI-assisted draft] Infant safe sleep and SIDS: AAP and NHS statements (CDC pages returned HTTP 404)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sids-c1-cause",
+      "text": "The AAP page says no one knows exactly what causes SIDS, so there is no guaranteed way to prevent it.",
+      "source_ids": [
+        "src-aap-infant-sleep"
+      ],
+      "population": "Babies, as described on the page",
+      "jurisdiction": "US (AAP, HealthyChildren.org)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the sleep page; CDC SIDS and safe-sleep URLs (https://www.cdc.gov/sids/index.html, https://www.cdc.gov/safe-sleep/index.html) returned HTTP 404, so CDC could not be compared. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: AAP parent-information page (US professional society; secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sids-c2-environment",
+      "text": "The AAP page says creating a safe sleep environment can help reduce a baby's risk of SIDS.",
+      "source_ids": [
+        "src-aap-infant-sleep"
+      ],
+      "population": "Babies, as described on the page",
+      "jurisdiction": "US (AAP, HealthyChildren.org)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the sleep page; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: AAP parent-information page (US professional society; secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sids-c3-definition",
+      "text": "The NHS page defines SIDS as the sudden and unexplained death of an apparently healthy baby aged up to 12 months old.",
+      "source_ids": [
+        "src-nhs-sids"
+      ],
+      "population": "Babies up to 12 months, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition sentence read from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sids-c4-risk",
+      "text": "The NHS page says certain things can increase the risk of SIDS, including exposing a baby to cigarette smoke and sleeping with a baby on a sofa or chair.",
+      "source_ids": [
+        "src-nhs-sids"
+      ],
+      "population": "Babies, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the page's full list of risk factors is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sids-c5-preterm",
+      "text": "The NHS page says babies born before 37 weeks, or with a low birth weight (less than 2.5 kg), are more at risk of SIDS.",
+      "source_ids": [
+        "src-nhs-sids"
+      ],
+      "population": "Babies born early or with low birth weight, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the page gives the thresholds as stated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-aap-infant-sleep",
+      "title": "Sleep (HealthyChildren.org, American Academy of Pediatrics)",
+      "issuer": "American Academy of Pediatrics (HealthyChildren.org)",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/default.aspx",
+      "accessed": "2026-12-04",
+      "locator": "Sleep page read 2026-12-04, Safety and Prevention section: no one knows exactly what causes SIDS, so there is no guaranteed way to prevent it; creating a safe sleep environment can help reduce a baby's risk of SIDS; a safe sleep environment lowers the risk of all sleep-related infant deaths.",
+      "license": "AAP reuse terms NOT VERIFIED: the AAP homepage read 2026-12-04 (https://www.healthychildren.org/English/Pages/default.aspx) links to a Terms of Use page and shows a copyright notice (\"All rights reserved\"); the guessed URL https://www.healthychildren.org/English/Pages/Terms-of-Use.aspx returned HTTP 404 and the linked page was not located. Treat as non-commercial pending owner decision. Attribution: \"Source: American Academy of Pediatrics, HealthyChildren.org, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-sids",
+      "title": "Sudden infant death syndrome (SIDS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/sudden-infant-death-syndrome-sids/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: SIDS is the sudden and unexplained death of an apparently healthy baby aged up to 12 months; it is rare; exposure to cigarette smoke and sleeping on a sofa or chair can increase risk; babies born before 37 weeks or under 2.5 kg are more at risk; most likely in the first 6 months.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
