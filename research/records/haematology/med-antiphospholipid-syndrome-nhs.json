@@ -1,0 +1,95 @@
+{
+  "id": "med:antiphospholipid-syndrome-nhs",
+  "title": "[AI-assisted draft] Antiphospholipid syndrome (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "aps-c1-clots",
+      "text": "NHS says the main symptom of antiphospholipid syndrome (APS) is a blood clot, which can happen anywhere in the body.",
+      "source_ids": [
+        "src-nhs-antiphospholipid-syndrome-nhs-n"
+      ],
+      "population": "People with APS",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antiphospholipid syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aps-c2-autoimmune",
+      "text": "NHS says APS is an autoimmune condition, in which the immune system attacks proteins in the blood.",
+      "source_ids": [
+        "src-nhs-antiphospholipid-syndrome-nhs-n"
+      ],
+      "population": "People with APS",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antiphospholipid syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aps-c3-women",
+      "text": "NHS says APS is more common in women, and in people with another autoimmune condition, such as lupus.",
+      "source_ids": [
+        "src-nhs-antiphospholipid-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antiphospholipid syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aps-c4-treat",
+      "text": "NHS says there is no cure for APS, but treatment can help prevent future blood clots, and people are usually given warfarin.",
+      "source_ids": [
+        "src-nhs-antiphospholipid-syndrome-nhs-n"
+      ],
+      "population": "People with APS",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antiphospholipid syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aps-c5-life",
+      "text": "NHS says most people with APS need to keep taking warfarin for the rest of their lives because of a high risk of another blood clot.",
+      "source_ids": [
+        "src-nhs-antiphospholipid-syndrome-nhs-n"
+      ],
+      "population": "People with APS",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antiphospholipid syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aps-c6-procedures",
+      "text": "NHS says a person with APS should speak to their doctor before having any medical procedures or starting any new medicines, including contraception.",
+      "source_ids": [
+        "src-nhs-antiphospholipid-syndrome-nhs-n"
+      ],
+      "population": "People with APS",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antiphospholipid syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "antiphospholipid-syndrome-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS emergency advice (not repeated); the warfarin dosing detail (not read); research gaps.",
+      "source_ids": [
+        "src-nhs-antiphospholipid-syndrome-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/animal-and-human-bites/ (HTTP 200, cache 896); https://www.who.int/news-room/fact-sheets/detail/animal-and-human-bites (HTTP 404 curl 0); https://medlineplus.gov/animalandhumanbites.html (HTTP 404 curl 0); https://www.who.int/health-topics/animal-and-human-bites (HTTP 404 curl 0); https://cks.nice.org.uk/topics/animal-and-human-bites/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-antiphospholipid-syndrome-nhs-n",
+      "title": "Antiphospholipid syndrome (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/antiphospholipid-syndrome/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1367).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

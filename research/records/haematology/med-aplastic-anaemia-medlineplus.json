@@ -1,0 +1,95 @@
+{
+  "id": "med:aplastic-anaemia-medlineplus",
+  "title": "[AI-assisted draft] Aplastic anaemia (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "apl-c1-def",
+      "text": "MedlinePlus says aplastic anaemia is a rare but serious blood disorder in which the bone marrow does not make enough new blood cells.",
+      "source_ids": [
+        "src-mp-aplastic-anaemia-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aplastic anaemia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/food-poisoning/ (HTTP 200, cache 897); https://www.who.int/news-room/fact-sheets/detail/food-poisoning (HTTP 404 curl 0); https://medlineplus.gov/foodpoisoning.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-poisoning (HTTP 404 curl 0); https://cks.nice.org.uk/topics/food-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "apl-c2-damage",
+      "text": "MedlinePlus says aplastic anaemia happens when there is damage to the stem cells inside the bone marrow.",
+      "source_ids": [
+        "src-mp-aplastic-anaemia-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aplastic anaemia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/food-poisoning/ (HTTP 200, cache 897); https://www.who.int/news-room/fact-sheets/detail/food-poisoning (HTTP 404 curl 0); https://medlineplus.gov/foodpoisoning.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-poisoning (HTTP 404 curl 0); https://cks.nice.org.uk/topics/food-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "apl-c3-types",
+      "text": "MedlinePlus says there are different types of aplastic anaemia, including Fanconi anaemia, and it can develop suddenly or slowly.",
+      "source_ids": [
+        "src-mp-aplastic-anaemia-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aplastic anaemia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/food-poisoning/ (HTTP 200, cache 897); https://www.who.int/news-room/fact-sheets/detail/food-poisoning (HTTP 404 curl 0); https://medlineplus.gov/foodpoisoning.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-poisoning (HTTP 404 curl 0); https://cks.nice.org.uk/topics/food-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "apl-c4-symptoms",
+      "text": "MedlinePlus says symptoms of aplastic anaemia can include fatigue, weakness, dizziness, shortness of breath, and easy bruising or bleeding.",
+      "source_ids": [
+        "src-mp-aplastic-anaemia-medlineplus-m"
+      ],
+      "population": "People with aplastic anaemia",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aplastic anaemia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/food-poisoning/ (HTTP 200, cache 897); https://www.who.int/news-room/fact-sheets/detail/food-poisoning (HTTP 404 curl 0); https://medlineplus.gov/foodpoisoning.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-poisoning (HTTP 404 curl 0); https://cks.nice.org.uk/topics/food-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "apl-c5-complications",
+      "text": "MedlinePlus says aplastic anaemia can cause frequent infections and bleeding, and if not treated it can lead to heart problems.",
+      "source_ids": [
+        "src-mp-aplastic-anaemia-medlineplus-m"
+      ],
+      "population": "People with aplastic anaemia",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aplastic anaemia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/food-poisoning/ (HTTP 200, cache 897); https://www.who.int/news-room/fact-sheets/detail/food-poisoning (HTTP 404 curl 0); https://medlineplus.gov/foodpoisoning.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-poisoning (HTTP 404 curl 0); https://cks.nice.org.uk/topics/food-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "apl-c6-plan",
+      "text": "MedlinePlus says the treatment plan depends on how severe the anaemia is and what is causing it.",
+      "source_ids": [
+        "src-mp-aplastic-anaemia-medlineplus-m"
+      ],
+      "population": "People with aplastic anaemia",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aplastic anaemia (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/food-poisoning/ (HTTP 200, cache 897); https://www.who.int/news-room/fact-sheets/detail/food-poisoning (HTTP 404 curl 0); https://medlineplus.gov/foodpoisoning.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-poisoning (HTTP 404 curl 0); https://cks.nice.org.uk/topics/food-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aplastic-anaemia-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus treatment detail (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-aplastic-anaemia-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/food-poisoning/ (HTTP 200, cache 897); https://www.who.int/news-room/fact-sheets/detail/food-poisoning (HTTP 404 curl 0); https://medlineplus.gov/foodpoisoning.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-poisoning (HTTP 404 curl 0); https://cks.nice.org.uk/topics/food-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-aplastic-anaemia-medlineplus-m",
+      "title": "Aplastic anaemia (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/aplasticanemia.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1371).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

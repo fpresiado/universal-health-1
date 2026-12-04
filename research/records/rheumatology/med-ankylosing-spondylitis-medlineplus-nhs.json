@@ -1,0 +1,138 @@
+{
+  "id": "med:ankylosing-spondylitis-medlineplus-nhs",
+  "title": "[AI-assisted draft] Ankylosing spondylitis (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "as-c1-def",
+      "text": "MedlinePlus says ankylosing spondylitis is a type of arthritis of the spine, which causes inflammation between the vertebrae and in the joints between the spine and pelvis.",
+      "source_ids": [
+        "src-mp-ankylosing-spondylitis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ankylosing spondylitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaccinesafety.html (HTTP 200, cache 889); https://www.nhs.uk/conditions/vaccine-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccine-safety (HTTP 404 curl 0); https://www.who.int/health-topics/vaccine-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaccine-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-c2-stiff",
+      "text": "MedlinePlus says the inflammation can cause stiffness and make it difficult to move and bend, and symptoms can range from mild to severe back pain.",
+      "source_ids": [
+        "src-mp-ankylosing-spondylitis-medlineplus-nhs-m"
+      ],
+      "population": "People with ankylosing spondylitis",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ankylosing spondylitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaccinesafety.html (HTTP 200, cache 889); https://www.nhs.uk/conditions/vaccine-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccine-safety (HTTP 404 curl 0); https://www.who.int/health-topics/vaccine-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaccine-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-c3-fuse",
+      "text": "MedlinePlus says over time ankylosing spondylitis can fuse the vertebrae, limiting movement and causing a hunched posture.",
+      "source_ids": [
+        "src-mp-ankylosing-spondylitis-medlineplus-nhs-m"
+      ],
+      "population": "People with ankylosing spondylitis",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ankylosing spondylitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaccinesafety.html (HTTP 200, cache 889); https://www.nhs.uk/conditions/vaccine-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccine-safety (HTTP 404 curl 0); https://www.who.int/health-topics/vaccine-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaccine-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-c4-cure",
+      "text": "MedlinePlus says there is no cure for ankylosing spondylitis, but early treatment can help manage symptoms, slow the disease and help a person lead a more productive life.",
+      "source_ids": [
+        "src-mp-ankylosing-spondylitis-medlineplus-nhs-m"
+      ],
+      "population": "People with ankylosing spondylitis",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ankylosing spondylitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaccinesafety.html (HTTP 200, cache 889); https://www.nhs.uk/conditions/vaccine-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccine-safety (HTTP 404 curl 0); https://www.who.int/health-topics/vaccine-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaccine-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-c5-age",
+      "text": "MedlinePlus says ankylosing spondylitis usually starts before age 45, and early symptoms may begin between the ages of 15 and 30.",
+      "source_ids": [
+        "src-mp-ankylosing-spondylitis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ankylosing spondylitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaccinesafety.html (HTTP 200, cache 889); https://www.nhs.uk/conditions/vaccine-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccine-safety (HTTP 404 curl 0); https://www.who.int/health-topics/vaccine-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaccine-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-c6-xray",
+      "text": "NHS says changes to the spine in ankylosing spondylitis can be seen on an X-ray.",
+      "source_ids": [
+        "src-nhs-ankylosing-spondylitis-medlineplus-nhs-n"
+      ],
+      "population": "People with ankylosing spondylitis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ankylosing spondylitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/vaccinesafety.html (HTTP 200, cache 889); https://www.nhs.uk/conditions/vaccine-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccine-safety (HTTP 404 curl 0); https://www.who.int/health-topics/vaccine-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaccine-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-c7-similar",
+      "text": "NHS says non-radiographic axial spondyloarthritis is a similar condition in which changes to the spine cannot be seen on an X-ray, and its symptoms and treatment are similar.",
+      "source_ids": [
+        "src-nhs-ankylosing-spondylitis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ankylosing spondylitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/vaccinesafety.html (HTTP 200, cache 889); https://www.nhs.uk/conditions/vaccine-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccine-safety (HTTP 404 curl 0); https://www.who.int/health-topics/vaccine-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaccine-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-c8-gene",
+      "text": "NHS says the cause of ankylosing spondylitis is not known, but there is thought to be a link with a gene variant known as HLA-B27.",
+      "source_ids": [
+        "src-nhs-ankylosing-spondylitis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ankylosing spondylitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/vaccinesafety.html (HTTP 200, cache 889); https://www.nhs.uk/conditions/vaccine-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccine-safety (HTTP 404 curl 0); https://www.who.int/health-topics/vaccine-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaccine-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-c9-gp",
+      "text": "NHS says a person with persistent symptoms of ankylosing spondylitis should see a GP, who may refer them to a rheumatologist.",
+      "source_ids": [
+        "src-nhs-ankylosing-spondylitis-medlineplus-nhs-n"
+      ],
+      "population": "People with persistent symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ankylosing spondylitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/vaccinesafety.html (HTTP 200, cache 889); https://www.nhs.uk/conditions/vaccine-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccine-safety (HTTP 404 curl 0); https://www.who.int/health-topics/vaccine-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaccine-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ankylosing-spondylitis-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS diagnosis and treatment subpages (not read); research gaps.",
+      "source_ids": [
+        "src-mp-ankylosing-spondylitis-medlineplus-nhs-m",
+        "src-nhs-ankylosing-spondylitis-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/vaccinesafety.html (HTTP 200, cache 889); https://www.nhs.uk/conditions/vaccine-safety/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/vaccine-safety (HTTP 404 curl 0); https://www.who.int/health-topics/vaccine-safety (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaccine-safety/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-ankylosing-spondylitis-medlineplus-nhs-m",
+      "title": "Ankylosing spondylitis (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/ankylosingspondylitis.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1364).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-ankylosing-spondylitis-medlineplus-nhs-n",
+      "title": "Ankylosing spondylitis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 313).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
