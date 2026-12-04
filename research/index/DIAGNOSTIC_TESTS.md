@@ -40,7 +40,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (33 claims)
+## blood test (34 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -59,6 +59,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:brucellosis-nhs-who` / `bru-c3-dx`
 - `med:chikungunya-medlineplus` / `chik-c6-test`
 - `med:cytomegalovirus-infections-medlineplus` / `cmvm-c7-test`
+- `med:glandular-fever-nhs` / `gf-n-ebv`
 - `med:schistosomiasis-nhs` / `sch-nhs-c6-diag`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:rheumatoid-arthritis` / `ra-g1-rheumatoid-factor-test`
@@ -75,7 +76,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:balanitis-nhs` / `bal-n-c4-tests`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (31 claims)
+## blood tests (34 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
 - `med:diabetes-overview` / `dm-c7-testing`
@@ -86,6 +87,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acute-pancreatitis-nhs` / `ap-c3-diagnosis`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c4-dx`
 - `med:crohns-disease-medlineplus-nhs` / `crohn-n-c12-dx`
+- `med:gilberts-syndrome-nhs` / `gil-n-dx`
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
 - `med:dementia` / `dm-c5-diagnosis`
 - `med:bleeding-disorders` / `bd-c3-tests`
@@ -105,6 +107,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 - `med:pre-eclampsia` / `pe-c5-tests-and-diagnosis`
 - `med:copd` / `copd-c6-diagnosis`
+- `med:granulomatosis-with-polyangiitis-medlineplus` / `gpa-m-dx`
+- `med:temporal-arteritis-nhs` / `tar-n-tests`
 - `med:infertility-medlineplus` / `inf-c5-tests`
 - `med:vaginal-bleeding` / `vb-c3-tests`
 

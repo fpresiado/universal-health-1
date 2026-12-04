@@ -203,7 +203,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (16 claims)
+## paracetamol (17 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:broken-nose-nhs` / `bn-c3-painkiller`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
@@ -213,6 +213,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chikungunya-who` / `chik-c4-treatment`
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
+- `med:growing-pains-nhs` / `gp-n-para`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
@@ -224,8 +225,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## paroxetine (1 claims)
 - `med:ejaculation-problems-nhs` / `ejac-c5-ssri`
 
-## prednisolone (1 claims)
+## prednisolone (2 claims)
 - `med:cushings-syndrome-nhs` / `cush-n-c1-steroid`
+- `med:temporal-arteritis-nhs` / `tar-n-steroid`
 
 ## salbutamol (1 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`

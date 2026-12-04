@@ -51,6 +51,7 @@ Terms in parentheses in record titles (as the record writes them).
 - GERD, heartburn and acid reflux — `med:gastro-oesophageal-reflux-disease`
 - German measles — `med:rubella-nhs`
 - global burden — `med:pneumonia`
+- GPA — `med:granulomatosis-with-polyangiitis-nhs`
 - Guinea-worm disease — `med:dracunculiasis-who`
 - herpes zoster — `med:shingles-who`
 - high blood pressure — `med:hypertension-adult`
@@ -301,6 +302,11 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:genetic-testing-medlineplus`
 - MedlinePlus — `med:germs-and-hygiene-medlineplus`
 - MedlinePlus — `med:giant-cell-arteritis-medlineplus`
+- MedlinePlus — `med:giardia-infections-medlineplus`
+- MedlinePlus — `med:global-health-medlineplus`
+- MedlinePlus — `med:gluten-sensitivity-medlineplus`
+- MedlinePlus — `med:gonorrhea-medlineplus`
+- MedlinePlus — `med:granulomatosis-with-polyangiitis-medlineplus`
 - MedlinePlus — `med:head-and-neck-cancer-medlineplus`
 - MedlinePlus — `med:head-injuries-medlineplus`
 - MedlinePlus — `med:hemorrhagic-stroke-medlineplus`
@@ -578,7 +584,16 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:ganglion-cyst-nhs`
 - NHS — `med:gastritis-nhs`
 - NHS — `med:gender-dysphoria-and-incongruence-nhs`
+- NHS — `med:giardiasis-nhs`
+- NHS — `med:gilberts-syndrome-nhs`
+- NHS — `med:glandular-fever-nhs`
 - NHS — `med:glomerulonephritis`
+- NHS — `med:glue-ear-nhs`
+- NHS — `med:goitre-nhs`
+- NHS — `med:granuloma-annulare-nhs`
+- NHS — `med:granulomatosis-with-polyangiitis-nhs`
+- NHS — `med:group-b-strep-nhs`
+- NHS — `med:growing-pains-nhs`
 - NHS — `med:guillain-barre-nhs`
 - NHS — `med:haemophilia`
 - NHS — `med:hantavirus-nhs`
@@ -606,6 +621,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:schistosomiasis-nhs`
 - NHS — `med:sleep-apnoea-nhs`
 - NHS — `med:sleep-paralysis-nhs`
+- NHS — `med:temporal-arteritis-nhs`
 - NHS — `med:tension-headaches`
 - NHS — `med:thalassaemia`
 - NHS — `med:tight-foreskin-phimosis-nhs`

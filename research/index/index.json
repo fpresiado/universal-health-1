@@ -3081,6 +3081,21 @@
    "title": "Giant cell arteritis (MedlinePlus)"
   },
   {
+   "file": "research/records/infectious-disease/med-giardia-infections-medlineplus.json",
+   "record": "med:giardia-infections-medlineplus",
+   "title": "Giardia infections (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-giardiasis-nhs.json",
+   "record": "med:giardiasis-nhs",
+   "title": "Giardiasis (NHS)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-gilberts-syndrome-nhs.json",
+   "record": "med:gilberts-syndrome-nhs",
+   "title": "Gilbert's syndrome (NHS)"
+  },
+  {
    "file": "research/records/traditional/med-ginger.json",
    "record": "med:ginger",
    "title": "Ginger: nausea in pregnancy, chemotherapy-induced nausea and vomiting, and safety segments"
@@ -3091,14 +3106,44 @@
    "title": "Ginkgo biloba: dementia prevention trial evidence, safety segments and unsupported claims"
   },
   {
+   "file": "research/records/infectious-disease/med-glandular-fever-nhs.json",
+   "record": "med:glandular-fever-nhs",
+   "title": "Glandular fever (NHS)"
+  },
+  {
    "file": "research/records/ophthalmology-ent/med-glaucoma.json",
    "record": "med:glaucoma",
    "title": "Glaucoma: definition, symptoms and urgent advice, causes and risk groups, diagnosis and eye tests, treatment overview, prevention"
   },
   {
+   "file": "research/records/health-systems/med-global-health-medlineplus.json",
+   "record": "med:global-health-medlineplus",
+   "title": "Global health (MedlinePlus)"
+  },
+  {
    "file": "research/records/renal-urological/med-glomerulonephritis.json",
    "record": "med:glomerulonephritis",
    "title": "Glomerulonephritis: glomerular filter damage, immune cause, mild course and long-term kidney risk (NHS)"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-glue-ear-nhs.json",
+   "record": "med:glue-ear-nhs",
+   "title": "Glue ear (NHS)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-gluten-sensitivity-medlineplus.json",
+   "record": "med:gluten-sensitivity-medlineplus",
+   "title": "Gluten sensitivity (MedlinePlus)"
+  },
+  {
+   "file": "research/records/endocrinology/med-goitre-nhs.json",
+   "record": "med:goitre-nhs",
+   "title": "Goitre (NHS)"
+  },
+  {
+   "file": "research/records/sexual-health/med-gonorrhea-medlineplus.json",
+   "record": "med:gonorrhea-medlineplus",
+   "title": "Gonorrhea (MedlinePlus)"
   },
   {
    "file": "research/records/infectious-disease/med-gonorrhoea-who.json",
@@ -3111,9 +3156,34 @@
    "title": "Gout: sudden joint pain, untreated damage, arthritis type and uric acid build-up (NHS, MedlinePlus)"
   },
   {
+   "file": "research/records/dermatology/med-granuloma-annulare-nhs.json",
+   "record": "med:granuloma-annulare-nhs",
+   "title": "Granuloma annulare (NHS)"
+  },
+  {
+   "file": "research/records/rheumatology/med-granulomatosis-with-polyangiitis-nhs.json",
+   "record": "med:granulomatosis-with-polyangiitis-nhs",
+   "title": "Granulomatosis with polyangiitis (GPA) (NHS)"
+  },
+  {
+   "file": "research/records/rheumatology/med-granulomatosis-with-polyangiitis-medlineplus.json",
+   "record": "med:granulomatosis-with-polyangiitis-medlineplus",
+   "title": "Granulomatosis with polyangiitis (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-group-b-strep-nhs.json",
+   "record": "med:group-b-strep-nhs",
+   "title": "Group B strep (NHS)"
+  },
+  {
    "file": "research/records/reproductive-maternal-neonatal/med-group-b-streptococcus-who.json",
    "record": "med:group-b-streptococcus-who",
    "title": "Group B Streptococcus (GBS) (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-growing-pains-nhs.json",
+   "record": "med:growing-pains-nhs",
+   "title": "Growing pains (NHS)"
   },
   {
    "file": "research/records/neurological/med-guillain-barre-nhs.json",
@@ -4736,6 +4806,11 @@
    "title": "Teenage pregnancy"
   },
   {
+   "file": "research/records/rheumatology/med-temporal-arteritis-nhs.json",
+   "record": "med:temporal-arteritis-nhs",
+   "title": "Temporal arteritis (NHS)"
+  },
+  {
    "file": "research/records/symptoms/med-tension-headaches.json",
    "record": "med:tension-headaches",
    "title": "Tension headaches: commonness, self-care with painkillers, GP referral and duration (NHS)"
@@ -5664,6 +5739,12 @@
    ]
   },
   {
+   "a": "med:giardia-infections-medlineplus",
+   "b": "med:giardiasis-nhs",
+   "reason": "duplicate topic; both kept (X-127)",
+   "shared_sources": []
+  },
+  {
    "a": "med:ginger",
    "b": "med:ginkgo-biloba",
    "shared_sources": [
@@ -5711,6 +5792,18 @@
    "shared_sources": [
     "src-nhs-herbal-medicines"
    ]
+  },
+  {
+   "a": "med:granulomatosis-with-polyangiitis-medlineplus",
+   "b": "med:granulomatosis-with-polyangiitis-nhs",
+   "reason": "duplicate topic; both kept (X-130)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:group-b-strep-nhs",
+   "b": "med:group-b-streptococcus-who",
+   "reason": "duplicate topic; both kept (X-128)",
+   "shared_sources": []
   },
   {
    "a": "med:hantavirus-who",
@@ -6009,6 +6102,12 @@
    "b": "med:stroke-rehabilitation-medlineplus",
    "reason": "duplicate topic; both kept (X-28)",
    "shared_sources": []
+  },
+  {
+   "a": "med:temporal-arteritis-nhs",
+   "b": "med:giant-cell-arteritis-medlineplus",
+   "reason": "duplicate topic; both kept (X-129)",
+   "shared_sources": []
   }
  ],
  "emergency_signs": {
@@ -6184,6 +6283,10 @@
    {
     "claim": "pn-c4-warning-signs",
     "record": "med:pneumonia"
+   },
+   {
+    "claim": "tar-n-serious",
+    "record": "med:temporal-arteritis-nhs"
    }
   ],
   "911": [
@@ -6820,6 +6923,10 @@
     "record": "med:diabetic-ketoacidosis-nhs"
    },
    {
+    "claim": "goitre-nhs-coverage",
+    "record": "med:goitre-nhs"
+   },
+   {
     "claim": "bin-c3-urgent",
     "record": "med:bowel-incontinence-nhs"
    },
@@ -6946,6 +7053,14 @@
    {
     "claim": "pn-c4-warning-signs",
     "record": "med:pneumonia"
+   },
+   {
+    "claim": "granulomatosis-with-polyangiitis-nhs-coverage",
+    "record": "med:granulomatosis-with-polyangiitis-nhs"
+   },
+   {
+    "claim": "tar-n-serious",
+    "record": "med:temporal-arteritis-nhs"
    }
   ]
  },
@@ -7090,6 +7205,7 @@
    "med:erythema-multiforme-nhs",
    "med:erythema-nodosum-nhs",
    "med:fungal-nail-infection-nhs",
+   "med:granuloma-annulare-nhs",
    "med:hives",
    "med:psoriasis",
    "med:ringworm-who",
@@ -7106,7 +7222,8 @@
    "med:cholesteatoma-nhs",
    "med:ear-disorders-medlineplus",
    "med:ear-infections-medlineplus-nhs",
-   "med:earwax-build-up-nhs"
+   "med:earwax-build-up-nhs",
+   "med:glue-ear-nhs"
   ],
   "emergency-injury": [
    "med:acid-and-chemical-burns",
@@ -7186,7 +7303,8 @@
    "med:diabetes-type-2-medlineplus",
    "med:diabetic-foot-medlineplus",
    "med:diabetic-ketoacidosis-nhs",
-   "med:endocrine-diseases-medlineplus"
+   "med:endocrine-diseases-medlineplus",
+   "med:goitre-nhs"
   ],
   "environmental-health": [
    "med:air-pollution-medlineplus",
@@ -7271,6 +7389,8 @@
    "med:gastritis-nhs",
    "med:gastro-oesophageal-reflux-disease",
    "med:gastrointestinal-bleeding",
+   "med:gilberts-syndrome-nhs",
+   "med:gluten-sensitivity-medlineplus",
    "med:irritable-bowel-syndrome",
    "med:mycotoxins-who",
    "med:natural-toxins-who",
@@ -7343,6 +7463,7 @@
   "health-systems": [
    "med:clinical-trials-medlineplus",
    "med:evaluating-health-information-medlineplus",
+   "med:global-health-medlineplus",
    "med:universal-health-coverage-who",
    "med:urban-health-who"
   ],
@@ -7448,7 +7569,11 @@
    "med:fungal-infections-medlineplus",
    "med:gastroenteritis-medlineplus",
    "med:germs-and-hygiene-medlineplus",
+   "med:giardia-infections-medlineplus",
+   "med:giardiasis-nhs",
+   "med:glandular-fever-nhs",
    "med:gonorrhoea-who",
+   "med:group-b-strep-nhs",
    "med:haemorrhagic-fevers",
    "med:hantavirus-nhs",
    "med:hantavirus-who",
@@ -7665,6 +7790,7 @@
    "med:frozen-shoulder",
    "med:ganglion-cyst-nhs",
    "med:gout",
+   "med:growing-pains-nhs",
    "med:low-back-pain",
    "med:osteoarthritis-who",
    "med:osteoarthritis",
@@ -7980,14 +8106,18 @@
   "rheumatology": [
    "med:ankylosing-spondylitis-medlineplus-nhs",
    "med:arthritis-medlineplus-nhs",
-   "med:giant-cell-arteritis-medlineplus"
+   "med:giant-cell-arteritis-medlineplus",
+   "med:granulomatosis-with-polyangiitis-medlineplus",
+   "med:granulomatosis-with-polyangiitis-nhs",
+   "med:temporal-arteritis-nhs"
   ],
   "sexual-health": [
    "med:balanitis-nhs",
    "med:chlamydia-infections-medlineplus",
    "med:ejaculation-problems-nhs",
    "med:genital-herpes",
-   "med:genital-warts"
+   "med:genital-warts",
+   "med:gonorrhea-medlineplus"
   ],
   "social-care": [
    "med:assisted-living-medlineplus",
@@ -8713,6 +8843,10 @@
     "record": "med:carpal-tunnel-syndrome-medlineplus-nhs"
    },
    {
+    "claim": "gp-n-para",
+    "record": "med:growing-pains-nhs"
+   },
+   {
     "claim": "lbp-c6-treatment-overview",
     "record": "med:low-back-pain"
    },
@@ -8751,6 +8885,10 @@
    {
     "claim": "cush-n-c1-steroid",
     "record": "med:cushings-syndrome-nhs"
+   },
+   {
+    "claim": "tar-n-steroid",
+    "record": "med:temporal-arteritis-nhs"
    }
   ],
   "salbutamol": [
@@ -9635,6 +9773,10 @@
     "record": "med:epidermolysis-bullosa-nhs"
    },
    {
+    "claim": "ga-n-who",
+    "record": "med:granuloma-annulare-nhs"
+   },
+   {
     "claim": "pso-g-not-covered-phase3",
     "record": "med:psoriasis"
    },
@@ -9653,6 +9795,18 @@
    {
     "claim": "ei-m-tubes",
     "record": "med:ear-infections-medlineplus-nhs"
+   },
+   {
+    "claim": "ge-n-child",
+    "record": "med:glue-ear-nhs"
+   },
+   {
+    "claim": "ge-n-refer",
+    "record": "med:glue-ear-nhs"
+   },
+   {
+    "claim": "ge-n-monitor",
+    "record": "med:glue-ear-nhs"
    },
    {
     "claim": "ab2-c4-dog",
@@ -10067,6 +10221,10 @@
     "record": "med:e-coli-infections-medlineplus"
    },
    {
+    "claim": "gia-c2-risk",
+    "record": "med:giardia-infections-medlineplus"
+   },
+   {
     "claim": "hav-c4-adults",
     "record": "med:hepatitis-a-medlineplus"
    },
@@ -10341,6 +10499,14 @@
    {
     "claim": "ff-c3-arch",
     "record": "med:flat-feet-nhs"
+   },
+   {
+    "claim": "gp-n-active",
+    "record": "med:growing-pains-nhs"
+   },
+   {
+    "claim": "gp-n-hyper",
+    "record": "med:growing-pains-nhs"
    },
    {
     "claim": "low-g-not-covered-phase3",
@@ -11425,6 +11591,22 @@
     "record": "med:flu-medlineplus"
    },
    {
+    "claim": "gbs-n-why",
+    "record": "med:group-b-strep-nhs"
+   },
+   {
+    "claim": "gbs-n-baby",
+    "record": "med:group-b-strep-nhs"
+   },
+   {
+    "claim": "gbs-n-abx",
+    "record": "med:group-b-strep-nhs"
+   },
+   {
+    "claim": "gbs-n-late",
+    "record": "med:group-b-strep-nhs"
+   },
+   {
     "claim": "hbv-c5-uk-vaccine",
     "record": "med:hepatitis-b"
    },
@@ -11949,6 +12131,10 @@
     "record": "med:genital-warts"
    },
    {
+    "claim": "gon-m-spread",
+    "record": "med:gonorrhea-medlineplus"
+   },
+   {
     "claim": "bra-c6-breastfeed",
     "record": "med:breast-abscess-nhs"
    }
@@ -12011,6 +12197,10 @@
     "record": "med:colonic-polyps-medlineplus"
    },
    {
+    "claim": "gil-n-men",
+    "record": "med:gilberts-syndrome-nhs"
+   },
+   {
     "claim": "ibs-c2-who-is-affected",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -12035,6 +12225,10 @@
     "record": "med:child-maltreatment-who"
    },
    {
+    "claim": "gl-c5-refugee",
+    "record": "med:global-health-medlineplus"
+   },
+   {
     "claim": "hpv-c3-burden",
     "record": "med:human-papillomavirus"
    },
@@ -12053,6 +12247,10 @@
    {
     "claim": "gonorrhoea-who-coverage",
     "record": "med:gonorrhoea-who"
+   },
+   {
+    "claim": "gbs-n-common",
+    "record": "med:group-b-strep-nhs"
    },
    {
     "claim": "htlv-c5-women",
@@ -12319,6 +12517,10 @@
     "record": "med:ejaculation-problems-nhs"
    },
    {
+    "claim": "gon-m-men",
+    "record": "med:gonorrhea-medlineplus"
+   },
+   {
     "claim": "aud-c6-binge",
     "record": "med:alcohol-use-disorder-medlineplus"
    },
@@ -12407,6 +12609,10 @@
    {
     "claim": "bm-mp-c5-course",
     "record": "med:birthmarks-medlineplus-nhs"
+   },
+   {
+    "claim": "ga-n-who",
+    "record": "med:granuloma-annulare-nhs"
    },
    {
     "claim": "ps-c2-symptoms-and-sites",
@@ -13215,6 +13421,10 @@
     "record": "med:dengue-medlineplus"
    },
    {
+    "claim": "gbs-n-preg",
+    "record": "med:group-b-strep-nhs"
+   },
+   {
     "claim": "hiv-c1-transmit",
     "record": "med:hiv-and-pregnancy"
    },
@@ -13875,6 +14085,14 @@
     "record": "med:pneumonia"
    },
    {
+    "claim": "gon-m-spread",
+    "record": "med:gonorrhea-medlineplus"
+   },
+   {
+    "claim": "gon-m-pid",
+    "record": "med:gonorrhea-medlineplus"
+   },
+   {
     "claim": "can-c7-pregnancy",
     "record": "med:cannabis-medlineplus"
    },
@@ -14135,6 +14353,10 @@
    {
     "claim": "gon-c5-women",
     "record": "med:gonorrhoea-who"
+   },
+   {
+    "claim": "gbs-n-common",
+    "record": "med:group-b-strep-nhs"
    },
    {
     "claim": "hiv-c1-transmit",
@@ -14551,6 +14773,14 @@
    {
     "claim": "gw-m-birth",
     "record": "med:genital-warts"
+   },
+   {
+    "claim": "gon-m-spread",
+    "record": "med:gonorrhea-medlineplus"
+   },
+   {
+    "claim": "gon-m-women",
+    "record": "med:gonorrhea-medlineplus"
    },
    {
     "claim": "gi-c1-pregnancy-nausea",
@@ -15879,6 +16109,15 @@
    "title": "Fungal nail infection (NHS)"
   },
   {
+   "claims": 10,
+   "file": "research/records/dermatology/med-granuloma-annulare-nhs.json",
+   "folder": "dermatology",
+   "id": "med:granuloma-annulare-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Granuloma annulare (NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/dermatology/med-hives.json",
    "folder": "dermatology",
@@ -16012,6 +16251,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Earwax build-up (NHS)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/ear-nose-throat/med-glue-ear-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:glue-ear-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Glue ear (NHS)"
   },
   {
    "claims": 6,
@@ -16660,6 +16908,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Endocrine diseases (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/endocrinology/med-goitre-nhs.json",
+   "folder": "endocrinology",
+   "id": "med:goitre-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Goitre (NHS)"
   },
   {
    "claims": 6,
@@ -17328,6 +17585,24 @@
    "title": "Gastrointestinal bleeding"
   },
   {
+   "claims": 8,
+   "file": "research/records/gastrointestinal/med-gilberts-syndrome-nhs.json",
+   "folder": "gastrointestinal",
+   "id": "med:gilberts-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Gilbert's syndrome (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/gastrointestinal/med-gluten-sensitivity-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:gluten-sensitivity-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Gluten sensitivity (MedlinePlus)"
+  },
+  {
    "claims": 11,
    "file": "research/records/gastrointestinal/med-irritable-bowel-syndrome.json",
    "folder": "gastrointestinal",
@@ -17884,6 +18159,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Evaluating health information (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/health-systems/med-global-health-medlineplus.json",
+   "folder": "health-systems",
+   "id": "med:global-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Global health (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -18741,6 +19025,33 @@
    "title": "Germs and hygiene (MedlinePlus)"
   },
   {
+   "claims": 9,
+   "file": "research/records/infectious-disease/med-giardia-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:giardia-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Giardia infections (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/infectious-disease/med-giardiasis-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:giardiasis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Giardiasis (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/infectious-disease/med-glandular-fever-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:glandular-fever-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Glandular fever (NHS)"
+  },
+  {
    "claims": 8,
    "file": "research/records/infectious-disease/med-gonorrhoea-who.json",
    "folder": "infectious-disease",
@@ -18748,6 +19059,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Gonorrhoea (WHO fact sheet)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/infectious-disease/med-group-b-strep-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:group-b-strep-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Group B strep (NHS)"
   },
   {
    "claims": 5,
@@ -20548,6 +20868,15 @@
    "proposed_folder": null,
    "sources": 3,
    "title": "Gout: sudden joint pain, untreated damage, arthritis type and uric acid build-up (NHS, MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/musculoskeletal/med-growing-pains-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:growing-pains-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Growing pains (NHS)"
   },
   {
    "claims": 16,
@@ -23106,6 +23435,33 @@
    "title": "Giant cell arteritis (MedlinePlus)"
   },
   {
+   "claims": 7,
+   "file": "research/records/rheumatology/med-granulomatosis-with-polyangiitis-medlineplus.json",
+   "folder": "rheumatology",
+   "id": "med:granulomatosis-with-polyangiitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Granulomatosis with polyangiitis (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/rheumatology/med-granulomatosis-with-polyangiitis-nhs.json",
+   "folder": "rheumatology",
+   "id": "med:granulomatosis-with-polyangiitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Granulomatosis with polyangiitis (GPA) (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/rheumatology/med-temporal-arteritis-nhs.json",
+   "folder": "rheumatology",
+   "id": "med:temporal-arteritis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Temporal arteritis (NHS)"
+  },
+  {
    "claims": 6,
    "file": "research/records/sexual-health/med-balanitis-nhs.json",
    "folder": "sexual-health",
@@ -23149,6 +23505,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Genital warts (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/sexual-health/med-gonorrhea-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:gonorrhea-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Gonorrhea (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -24206,6 +24571,10 @@
     "record": "med:genital-warts"
    },
    {
+    "claim": "gon-m-women",
+    "record": "med:gonorrhea-medlineplus"
+   },
+   {
     "claim": "ble-c1-types",
     "record": "med:bleeding"
    },
@@ -24590,6 +24959,10 @@
     "record": "med:constipation-nhs"
    },
    {
+    "claim": "gs-c8-digest",
+    "record": "med:gluten-sensitivity-medlineplus"
+   },
+   {
     "claim": "ibs-c1-definition-symptoms",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -24858,6 +25231,10 @@
     "record": "med:food-safety-who"
    },
    {
+    "claim": "gs-c8-digest",
+    "record": "med:gluten-sensitivity-medlineplus"
+   },
+   {
     "claim": "ibs-c1-definition-symptoms",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -24940,6 +25317,10 @@
    {
     "claim": "gastr-c9-symptoms",
     "record": "med:gastroenteritis-medlineplus"
+   },
+   {
+    "claim": "gia-c3-diarrhoea",
+    "record": "med:giardia-infections-medlineplus"
    },
    {
     "claim": "ms-c4-complications",
@@ -25042,6 +25423,14 @@
    {
     "claim": "mc-c4-urgent-advice",
     "record": "med:miscarriage"
+   },
+   {
+    "claim": "gon-m-men",
+    "record": "med:gonorrhea-medlineplus"
+   },
+   {
+    "claim": "gon-m-women",
+    "record": "med:gonorrhea-medlineplus"
    },
    {
     "claim": "bart-c4-infected",
@@ -25176,6 +25565,10 @@
    {
     "claim": "ad-c4-symptoms",
     "record": "med:addison-disease-medlineplus"
+   },
+   {
+    "claim": "gs-c4-diff",
+    "record": "med:gluten-sensitivity-medlineplus"
    },
    {
     "claim": "apl-c4-symptoms",
@@ -25374,6 +25767,34 @@
    {
     "claim": "gastr-c9-symptoms",
     "record": "med:gastroenteritis-medlineplus"
+   },
+   {
+    "claim": "gf-n-better",
+    "record": "med:glandular-fever-nhs"
+   },
+   {
+    "claim": "gf-n-age",
+    "record": "med:glandular-fever-nhs"
+   },
+   {
+    "claim": "gf-n-home",
+    "record": "med:glandular-fever-nhs"
+   },
+   {
+    "claim": "gf-n-ebv",
+    "record": "med:glandular-fever-nhs"
+   },
+   {
+    "claim": "gf-n-abx",
+    "record": "med:glandular-fever-nhs"
+   },
+   {
+    "claim": "gf-n-complic",
+    "record": "med:glandular-fever-nhs"
+   },
+   {
+    "claim": "glandular-fever-nhs-coverage",
+    "record": "med:glandular-fever-nhs"
    },
    {
     "claim": "hf-c1-viruses",
@@ -25890,6 +26311,38 @@
     "record": "med:cirrhosis-medlineplus-nhs"
    },
    {
+    "claim": "gil-n-sym",
+    "record": "med:gilberts-syndrome-nhs"
+   },
+   {
+    "claim": "gil-n-sym",
+    "record": "med:gilberts-syndrome-nhs"
+   },
+   {
+    "claim": "gil-n-brown",
+    "record": "med:gilberts-syndrome-nhs"
+   },
+   {
+    "claim": "gil-n-brown",
+    "record": "med:gilberts-syndrome-nhs"
+   },
+   {
+    "claim": "gil-n-other",
+    "record": "med:gilberts-syndrome-nhs"
+   },
+   {
+    "claim": "gil-n-other",
+    "record": "med:gilberts-syndrome-nhs"
+   },
+   {
+    "claim": "gilberts-syndrome-nhs-coverage",
+    "record": "med:gilberts-syndrome-nhs"
+   },
+   {
+    "claim": "gilberts-syndrome-nhs-coverage",
+    "record": "med:gilberts-syndrome-nhs"
+   },
+   {
     "claim": "g6-c6-sym",
     "record": "med:g6pd-deficiency-medlineplus"
    },
@@ -26086,6 +26539,10 @@
    {
     "claim": "gastr-c9-symptoms",
     "record": "med:gastroenteritis-medlineplus"
+   },
+   {
+    "claim": "gia-c3-diarrhoea",
+    "record": "med:giardia-infections-medlineplus"
    },
    {
     "claim": "men-c5-symptoms",
@@ -26304,6 +26761,10 @@
     "record": "med:ear-infections-medlineplus-nhs"
    },
    {
+    "claim": "ge-n-sym",
+    "record": "med:glue-ear-nhs"
+   },
+   {
     "claim": "eyin-c5-chem",
     "record": "med:eye-injuries-medlineplus"
    },
@@ -26422,6 +26883,10 @@
    {
     "claim": "gast-n-symp",
     "record": "med:gastritis-nhs"
+   },
+   {
+    "claim": "gs-c4-diff",
+    "record": "med:gluten-sensitivity-medlineplus"
    },
    {
     "claim": "rc-c3-diagnosis",
@@ -26702,6 +27167,10 @@
    {
     "claim": "gout-c4-mp-arthritis",
     "record": "med:gout"
+   },
+   {
+    "claim": "gp-n-para",
+    "record": "med:growing-pains-nhs"
    },
    {
     "claim": "lbp-c1-burden",
@@ -27070,6 +27539,26 @@
    {
     "claim": "gca-c6-pmr-sym",
     "record": "med:giant-cell-arteritis-medlineplus"
+   },
+   {
+    "claim": "gpa-m-sym",
+    "record": "med:granulomatosis-with-polyangiitis-medlineplus"
+   },
+   {
+    "claim": "gpan-n-gen",
+    "record": "med:granulomatosis-with-polyangiitis-nhs"
+   },
+   {
+    "claim": "tar-n-pmr",
+    "record": "med:temporal-arteritis-nhs"
+   },
+   {
+    "claim": "gon-m-men",
+    "record": "med:gonorrhea-medlineplus"
+   },
+   {
+    "claim": "gon-m-women",
+    "record": "med:gonorrhea-medlineplus"
    },
    {
     "claim": "can-c6-chs",
@@ -27560,6 +28049,14 @@
     "record": "med:diabetes-complications-medlineplus"
    },
    {
+    "claim": "goi-n-sym",
+    "record": "med:goitre-nhs"
+   },
+   {
+    "claim": "goi-n-site",
+    "record": "med:goitre-nhs"
+   },
+   {
     "claim": "pod-c1-def",
     "record": "med:podoconiosis-who"
    },
@@ -27838,6 +28335,10 @@
     "record": "med:pneumonia"
    },
    {
+    "claim": "gpa-m-sym",
+    "record": "med:granulomatosis-with-polyangiitis-medlineplus"
+   },
+   {
     "claim": "fat2-define",
     "record": "med:fatigue-medlineplus"
    }
@@ -28024,6 +28525,10 @@
     "record": "med:cryptosporidiosis-medlineplus"
    },
    {
+    "claim": "gia-c4-weight",
+    "record": "med:giardia-infections-medlineplus"
+   },
+   {
     "claim": "leish-c2-visceral",
     "record": "med:leishmaniasis-medlineplus"
    },
@@ -28074,6 +28579,10 @@
    {
     "claim": "stc-c3-advanced",
     "record": "med:stomach-cancer-medlineplus"
+   },
+   {
+    "claim": "gpan-n-gen",
+    "record": "med:granulomatosis-with-polyangiitis-nhs"
    }
   ]
  },
@@ -28495,6 +29004,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:granuloma-annulare-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:hives",
    "term": "urticaria"
   },
@@ -28556,6 +29069,10 @@
   },
   {
    "record": "med:earwax-build-up-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:glue-ear-nhs",
    "term": "NHS"
   },
   {
@@ -28777,6 +29294,10 @@
   {
    "record": "med:endocrine-diseases-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:goitre-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:air-pollution-medlineplus",
@@ -29067,6 +29588,14 @@
    "term": "GERD, heartburn and acid reflux"
   },
   {
+   "record": "med:gilberts-syndrome-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:gluten-sensitivity-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:irritable-bowel-syndrome",
    "term": "IBS"
   },
@@ -29268,6 +29797,10 @@
   },
   {
    "record": "med:evaluating-health-information-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:global-health-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -29659,8 +30192,24 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:giardia-infections-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:giardiasis-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:glandular-fever-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:gonorrhoea-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:group-b-strep-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:hantavirus-nhs",
@@ -30433,6 +30982,10 @@
   {
    "record": "med:gout",
    "term": "NHS, MedlinePlus"
+  },
+  {
+   "record": "med:growing-pains-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:osteoarthritis-who",
@@ -31371,6 +31924,22 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:granulomatosis-with-polyangiitis-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:granulomatosis-with-polyangiitis-nhs",
+   "term": "GPA"
+  },
+  {
+   "record": "med:granulomatosis-with-polyangiitis-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:temporal-arteritis-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:balanitis-nhs",
    "term": "NHS"
   },
@@ -31389,6 +31958,10 @@
   {
    "record": "med:genital-warts",
    "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:gonorrhea-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:assisted-living-medlineplus",
@@ -31846,6 +32419,10 @@
     "record": "med:cytomegalovirus-infections-medlineplus"
    },
    {
+    "claim": "gf-n-ebv",
+    "record": "med:glandular-fever-nhs"
+   },
+   {
     "claim": "sch-nhs-c6-diag",
     "record": "med:schistosomiasis-nhs"
    },
@@ -31948,6 +32525,10 @@
     "record": "med:crohns-disease-medlineplus-nhs"
    },
    {
+    "claim": "gil-n-dx",
+    "record": "med:gilberts-syndrome-nhs"
+   },
+   {
     "claim": "ibs-c3-diagnosis",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -32022,6 +32603,14 @@
    {
     "claim": "copd-c6-diagnosis",
     "record": "med:copd"
+   },
+   {
+    "claim": "gpa-m-dx",
+    "record": "med:granulomatosis-with-polyangiitis-medlineplus"
+   },
+   {
+    "claim": "tar-n-tests",
+    "record": "med:temporal-arteritis-nhs"
    },
    {
     "claim": "inf-c5-tests",
@@ -32830,6 +33419,10 @@
     "record": "med:gastro-oesophageal-reflux-disease"
    },
    {
+    "claim": "gl-c4-resist",
+    "record": "med:global-health-medlineplus"
+   },
+   {
     "claim": "act-c1-serious",
     "record": "med:actinomycosis-nhs"
    },
@@ -32934,8 +33527,20 @@
     "record": "med:fungal-infections-medlineplus"
    },
    {
+    "claim": "gard-n-followup",
+    "record": "med:giardiasis-nhs"
+   },
+   {
+    "claim": "gf-n-abx",
+    "record": "med:glandular-fever-nhs"
+   },
+   {
     "claim": "gon-c3-cure",
     "record": "med:gonorrhoea-who"
+   },
+   {
+    "claim": "gbs-n-abx",
+    "record": "med:group-b-strep-nhs"
    },
    {
     "claim": "flu-c8-antibiotics-and-children",
@@ -34550,6 +35155,10 @@
    {
     "claim": "ads-c5-extra",
     "record": "med:addisons-disease-nhs"
+   },
+   {
+    "claim": "goi-n-surg",
+    "record": "med:goitre-nhs"
    },
    {
     "claim": "adh-c4-surgery",

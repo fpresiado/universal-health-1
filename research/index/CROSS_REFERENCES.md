@@ -106,6 +106,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:food-safety-who` ↔ `med:food-safety-medlineplus` — duplicate topic; both kept (X-43)
 - `med:fractures-medlineplus` ↔ `med:fragility-fractures-who` — related topic; cross-reference only (X-123)
 - `med:generalised-anxiety-disorder` ↔ `med:mental-disorders-overview` — shared source ids: src-who-mental-disorders
+- `med:giardia-infections-medlineplus` ↔ `med:giardiasis-nhs` — duplicate topic; both kept (X-127)
 - `med:ginger` ↔ `med:ginkgo-biloba` — shared source ids: src-nhs-herbal-medicines
 - `med:ginger` ↔ `med:herbal-medicines-safety` — shared source ids: src-nhs-herbal-medicines
 - `med:ginger` ↔ `med:kava` — shared source ids: src-nhs-herbal-medicines
@@ -113,6 +114,8 @@ Two records are listed as related when they cite at least one source in common.
 - `med:ginkgo-biloba` ↔ `med:herbal-medicines-safety` — shared source ids: src-nhs-herbal-medicines
 - `med:ginkgo-biloba` ↔ `med:kava` — shared source ids: src-nhs-herbal-medicines
 - `med:ginkgo-biloba` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:granulomatosis-with-polyangiitis-medlineplus` ↔ `med:granulomatosis-with-polyangiitis-nhs` — duplicate topic; both kept (X-130)
+- `med:group-b-strep-nhs` ↔ `med:group-b-streptococcus-who` — duplicate topic; both kept (X-128)
 - `med:hantavirus-who` ↔ `med:hantavirus-nhs` — duplicate topic; both kept (X-44)
 - `med:headache-disorders` ↔ `med:migraine` — shared source ids: src-nice-cg150, src-who-headache
 - `med:headache-disorders` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
@@ -161,3 +164,4 @@ Two records are listed as related when they cite at least one source in common.
 - `med:spinal-cord-injury-who` ↔ `med:spinal-cord-injury` — duplicate topic; both kept (X-61)
 - `med:statins` ↔ `med:cholesterol-medicines` — duplicate topic; both kept (X-14)
 - `med:stroke-rehabilitation` ↔ `med:stroke-rehabilitation-medlineplus` — duplicate topic; both kept (X-28)
+- `med:temporal-arteritis-nhs` ↔ `med:giant-cell-arteritis-medlineplus` — duplicate topic; both kept (X-129)

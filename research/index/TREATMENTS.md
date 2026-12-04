@@ -52,7 +52,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:group-b-streptococcus-who` / `group-b-streptococcus-who-coverage`
 - `med:bronchiectasis` / `bro-nice-scope`
 
-## antibiotics (69 claims)
+## antibiotics (73 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mouth-ulcers` / `mou-pm-first-aid`
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
@@ -66,6 +66,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diarrhoea` / `dia-c3-causes`
 - `med:gastritis-nhs` / `gast-n-treat`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c5-medicines-overview`
+- `med:global-health-medlineplus` / `gl-c4-resist`
 - `med:actinomycosis-nhs` / `act-c1-serious`
 - `med:actinomycosis-nhs` / `act-c5-treat`
 - `med:anthrax-medlineplus` / `anth-c5-treat`
@@ -92,7 +93,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dysentery-nhs` / `dysen-c4-antibiotics`
 - `med:foodborne-illness-medlineplus` / `fbi-c8-treat`
 - `med:fungal-infections-medlineplus` / `fun-c5-risk`
+- `med:giardiasis-nhs` / `gard-n-followup`
+- `med:glandular-fever-nhs` / `gf-n-abx`
 - `med:gonorrhoea-who` / `gon-c3-cure`
+- `med:group-b-strep-nhs` / `gbs-n-abx`
 - `med:influenza-seasonal` / `flu-c8-antibiotics-and-children`
 - `med:leishmaniasis-medlineplus` / `leish-c6-treatment`
 - `med:plague-medlineplus` / `pl-c3-uncommon`
@@ -500,7 +504,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## supplement (1 claims)
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (163 claims)
+## surgery (164 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -528,6 +532,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:obesity-adults` / `obA-c3-surgery-threshold`
 - `med:obesity-adults` / `obA-c4-ethnicity`
 - `med:addisons-disease-nhs` / `ads-c5-extra`
+- `med:goitre-nhs` / `goi-n-surg`
 - `med:adhesions-medlineplus` / `adh-c4-surgery`
 - `med:adhesions-medlineplus` / `adh-c5-obstruction`
 - `med:anal-fistula-nhs` / `afi-c6-hospital`

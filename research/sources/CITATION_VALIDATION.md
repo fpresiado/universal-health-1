@@ -1628,3 +1628,9 @@ Result: all source entries HTTP 200; 0 dates NOT FOUND. Records' accessed dates 
 Scope: 238 record files, 261 source entries, 261 unique URLs (152 MedlinePlus, 109 NHS). HTTP status on 2026-12-04: 261 of 261 returned 200 (curl, redirects followed). No source carries a `published` field. Page dates from tools/citation_dates.py are for information; 0 dates NOT FOUND.
 
 Per-batch detail for 238 records is in the scratchpad table (not committed). Records' accessed dates were not compared with page dates in this run.
+
+## 26. Citation run for records added in B-GAP batches 125 and 126 (committed records at 2e81650, 1020 files)
+
+Scope: 15 record files, 15 source entries, all unique (MedlinePlus 5, NHS 10). HTTP status on 2026-12-04: 15 of 15 returned 200 (curl, redirects followed). No source carries a `published` field. 0 page dates NOT FOUND (tools/citation_dates.py).
+
+Records' accessed dates were not compared with page dates in this run.

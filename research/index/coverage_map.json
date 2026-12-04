@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "1d8b6ec",
+ "generated_from_commit": "2e81650",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -3775,8 +3775,10 @@
    "slug": "giardiasis",
    "name": "Giardia, see Giardiasis",
    "url": "https://www.nhs.uk/conditions/giardiasis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:giardiasis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3787,8 +3789,10 @@
    "slug": "gilberts-syndrome",
    "name": "Gilbert's syndrome",
    "url": "https://www.nhs.uk/conditions/gilberts-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gilberts-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3799,8 +3803,10 @@
    "slug": "glandular-fever",
    "name": "Glandular fever",
    "url": "https://www.nhs.uk/conditions/glandular-fever/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:glandular-fever-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3839,8 +3845,10 @@
    "slug": "glue-ear",
    "name": "Glue ear",
    "url": "https://www.nhs.uk/conditions/glue-ear/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:glue-ear-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3851,8 +3859,10 @@
    "slug": "goitre",
    "name": "Goitre",
    "url": "https://www.nhs.uk/conditions/goitre/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:goitre-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3889,8 +3899,10 @@
    "slug": "granuloma-annulare",
    "name": "Granuloma annulare",
    "url": "https://www.nhs.uk/conditions/granuloma-annulare/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:granuloma-annulare-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3901,8 +3913,10 @@
    "slug": "granulomatosis-with-polyangiitis",
    "name": "Granulomatosis with polyangiitis (GPA)",
    "url": "https://www.nhs.uk/conditions/granulomatosis-with-polyangiitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:granulomatosis-with-polyangiitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3913,8 +3927,10 @@
    "slug": "group-b-strep",
    "name": "Group B strep",
    "url": "https://www.nhs.uk/conditions/group-b-strep/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:group-b-strep-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3925,8 +3941,10 @@
    "slug": "growing-pains",
    "name": "Growing pains",
    "url": "https://www.nhs.uk/conditions/growing-pains/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:growing-pains-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7914,12 +7932,12 @@
    "slug": "temporal-arteritis",
    "name": "Giant cell arteritis, see Temporal arteritis",
    "url": "https://www.nhs.uk/conditions/temporal-arteritis/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:giant-cell-arteritis-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:temporal-arteritis-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -17847,8 +17865,10 @@
    "slug": "giardiainfections",
    "name": "Giardia Infections",
    "url": "https://medlineplus.gov/giardiainfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:giardia-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17873,12 +17893,12 @@
    "slug": "globalhealth",
    "name": "Global Health",
    "url": "https://medlineplus.gov/globalhealth.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ageing-and-health"
+   "covered": true,
+   "cited_by": [
+    "med:global-health-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -17887,8 +17907,10 @@
    "slug": "glutensensitivity",
    "name": "Gluten Sensitivity",
    "url": "https://medlineplus.gov/glutensensitivity.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gluten-sensitivity-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17899,8 +17921,10 @@
    "slug": "gonorrhea",
    "name": "Gonorrhea",
    "url": "https://medlineplus.gov/gonorrhea.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gonorrhea-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17925,8 +17949,10 @@
    "slug": "granulomatosiswithpolyangiitis",
    "name": "Granulomatosis with Polyangiitis",
    "url": "https://medlineplus.gov/granulomatosiswithpolyangiitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:granulomatosis-with-polyangiitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

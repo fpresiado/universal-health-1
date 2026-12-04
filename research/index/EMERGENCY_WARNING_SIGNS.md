@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (43 claims)
+## 111 (44 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -48,6 +48,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:croup` / `cr-c4-nhs`
 - `med:pneumonia` / `pn-c4-warning-signs`
+- `med:temporal-arteritis-nhs` / `tar-n-serious`
 
 ## 911 (6 claims)
 - `med:heart-attack-medlineplus-nhs` / `ha-c3-911`
@@ -202,7 +203,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (43 claims)
+## urgent (46 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -214,6 +215,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-nhs` / `diabetes-nhs-coverage`
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-life`
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-treat`
+- `med:goitre-nhs` / `goitre-nhs-coverage`
 - `med:bowel-incontinence-nhs` / `bin-c3-urgent`
 - `med:bowel-polyps-nhs` / `bowel-polyps-nhs-coverage`
 - `med:elder-abuse` / `ea-c11-urgent`
@@ -246,4 +248,6 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c3-urgent-advice`
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
+- `med:granulomatosis-with-polyangiitis-nhs` / `granulomatosis-with-polyangiitis-nhs-coverage`
+- `med:temporal-arteritis-nhs` / `tar-n-serious`
 

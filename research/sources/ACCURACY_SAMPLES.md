@@ -1001,3 +1001,22 @@ Sampling: five records per batch drawn at random (seed 124), one factual claim p
 | 124 | med:germs-and-hygiene-medlineplus | gh2-wash | MedlinePlus says when washing the hands, a person should scrub them for at least 20 seconds. | word overlap 1.00, not read | not verified manually |
 
 Result: 175 claims sampled over 35 batches; 8 read manually, 8 faithful, 0 errors; 167 scored by word overlap only, not verified manually.
+
+## 13. B-GAP batches 125 and 126: five claims per batch read manually by agent A (HEAD 2e81650, 15 new records)
+
+Sampling: five records per batch drawn at random (seed 126), one factual claim per record; coverage notes excluded. Every claim was read against the cached page text (the batch 125 claims partly with full-text search). Batch 126 has 7 records, so 5 were sampled.
+
+| Batch | Record | Claim id | Claim (short) | Verdict |
+|---|---|---|---|---|
+| 125 | med:glue-ear-nhs | ge-n-child | NHS says glue ear is much more common in children, but adults with glue ear have the same symptoms. | faithful |
+| 125 | med:giardia-infections-medlineplus | gia-c8-water | MedlinePlus says people should not drink water that may be contaminated, and should peel or wash fresh fruit a | faithful |
+| 125 | med:glandular-fever-nhs | gf-n-complic | NHS says most people with glandular fever get better with no problems. | faithful |
+| 125 | med:global-health-medlineplus | gl-c2-spread | MedlinePlus says infectious diseases that start in one part of the world can quickly reach another part of the | faithful |
+| 125 | med:gilberts-syndrome-nhs | gil-n-brown | NHS says the yellowing of the skin may be less noticeable in people with brown or black skin, but jaundice may | faithful |
+| 126 | med:granulomatosis-with-polyangiitis-nhs | gpan-n-gen | NHS says general symptoms of GPA can include a high temperature, night sweats, feeling weak and tired, joint p | faithful |
+| 126 | med:goitre-nhs | goi-n-treat | NHS says most goitres are small and do not cause any problems. | faithful |
+| 126 | med:growing-pains-nhs | gp-n-para | NHS says the pain can be treated with painkillers such as paracetamol. | faithful |
+| 126 | med:granuloma-annulare-nhs | ga-n-grow | NHS says the patches are usually raised and grow slowly to around 2.5 to 5cm, and may eventually become flatte | faithful |
+| 126 | med:group-b-strep-nhs | gbs-n-test | NHS says group B strep is not routinely tested for, and routine testing is not currently recommended. | faithful |
+
+Result: 10 claims read, 10 faithful, 0 errors, 0 unsupported. This pass closes the D-050 manual-read gap for batches 125 and 126 only.
