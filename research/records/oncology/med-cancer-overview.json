@@ -6,38 +6,46 @@
     {
       "id": "cn-c1-definition",
       "text": "The WHO fact sheet says cancer is a generic term for a large group of diseases that can affect any part of the body, also called malignant tumours or neoplasms. It says one defining feature is the rapid creation of abnormal cells that grow beyond their usual boundaries, invade adjoining parts of the body and spread to other organs, a process called metastasis, and that widespread metastases are the primary cause of death from cancer.",
-      "source_ids": ["src-who-cancer"],
+      "source_ids": [
+        "src-who-cancer"
+      ],
       "population": "All ages",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Definition from a WHO fact sheet with no evidence grade. Not clinically reviewed."
+      "limitations": "Definition from a WHO fact sheet with no evidence grade. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "cn-c2-global-burden",
       "text": "The WHO fact sheet, dated 3 July 2026, says cancer is a leading cause of death worldwide, accounting for nearly 10 million deaths in 2024. It says the most common cancers are lung, breast, colon and rectum, and prostate cancers, and that cervical cancer is the most common cancer among women in 26 countries. It says that cancer is also a leading cause of death for children and adolescents.",
-      "source_ids": ["src-who-cancer"],
+      "source_ids": [
+        "src-who-cancer"
+      ],
       "population": "Global; all ages",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Burden figures recorded as the WHO fact sheet states them. Percentage figures on the page are not recorded. Not clinically reviewed."
+      "limitations": "Burden figures recorded as the WHO fact sheet states them. Percentage figures on the page are not recorded. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "cn-c3-causes-and-risk-factors",
       "text": "The WHO fact sheet says cancer develops when normal cells are transformed into tumour cells in a multi-stage process, and that this results from the interaction between a person's genetic factors and external agents: physical carcinogens (such as ultraviolet and ionizing radiation), chemical carcinogens (such as asbestos, tobacco smoke components, alcohol, aflatoxin and arsenic) and biological carcinogens (such as certain viruses, bacteria or parasites). The page says the incidence of cancer rises dramatically with age. It lists tobacco use, alcohol consumption, unhealthy diet, physical inactivity and air pollution as risk factors for cancer and other noncommunicable diseases.",
-      "source_ids": ["src-who-cancer"],
+      "source_ids": [
+        "src-who-cancer"
+      ],
       "population": "All ages",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Causes and risk factors from a WHO fact sheet with no evidence grade and no risk ratios. Percentage figures on the page on infection-attributable cases are not recorded. Not clinically reviewed."
+      "limitations": "Causes and risk factors from a WHO fact sheet with no evidence grade and no risk ratios. Percentage figures on the page on infection-attributable cases are not recorded. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "cn-c4-early-detection",
       "text": "The WHO fact sheet's key facts say many cancers can be cured if detected early and treated effectively.",
-      "source_ids": ["src-who-cancer"],
+      "source_ids": [
+        "src-who-cancer"
+      ],
       "population": "All ages",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "General statement from the WHO key facts that does not name a cancer type. Cancer-specific claims are in the individual records. Not clinically reviewed."
+      "limitations": "General statement from the WHO key facts that does not name a cancer type. Cancer-specific claims are in the individual records. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

@@ -6,74 +6,91 @@
     {
       "id": "gad-c1-definition",
       "text": "The NHS page says the main symptom of generalised anxiety disorder (GAD) is feelings of stress or worry that affect daily life and are difficult to control. WHO states that anxiety disorders are characterized by excessive fear and worry and related behavioural disturbances, and that symptoms are severe enough to cause significant distress or significant impairment in functioning.",
-      "source_ids": ["src-nhs-gad", "src-who-mental-disorders"],
+      "source_ids": [
+        "src-nhs-gad",
+        "src-who-mental-disorders"
+      ],
       "population": "Adults on the NHS page; all ages for the WHO definition of anxiety disorders",
       "jurisdiction": "UK (NHS England) and global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Definition from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definition from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gad-c2-burden",
       "text": "The WHO fact sheet states that in 2023, 470 million people were living with an anxiety disorder, including 146 million children and adolescents, and that anxiety and depressive disorders are the most common mental disorders.",
-      "source_ids": ["src-who-mental-disorders"],
+      "source_ids": [
+        "src-who-mental-disorders"
+      ],
       "population": "All ages, global, including children and adolescents",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures are for anxiety disorders as a group, not GAD alone. Figures as stated on the WHO fact sheet dated 11 September 2026. Not checked against the underlying data, which were not read. Not clinically reviewed."
+      "limitations": "Figures are for anxiety disorders as a group, not GAD alone. Figures as stated on the WHO fact sheet dated 11 September 2026. Not checked against the underlying data, which were not read. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gad-c3-symptoms",
       "text": "The NHS page lists symptoms including difficulty sleeping, feeling restless or irritable, difficulty concentrating, getting tired, feeling tense, stomach problems, a more noticeable or unusual heartbeat (palpitations), feeling dizzy, and low mood or depression.",
-      "source_ids": ["src-nhs-gad"],
+      "source_ids": [
+        "src-nhs-gad"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Symptom list from a patient-information page with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom list from a patient-information page with no evidence grade. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gad-c4-diagnosis",
       "text": "The NHS page says a GP asks questions about worries and physical symptoms, and that GAD may be considered if the person often worries about a wide range of things, feels anxiety that affects daily life, finds it hard to control their feelings, and has felt anxious a lot of the time for at least 6 months.",
-      "source_ids": ["src-nhs-gad"],
+      "source_ids": [
+        "src-nhs-gad"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Diagnostic description from a UK patient-information page with no evidence grade. The six-month criterion is recorded as the page states it and is not checked against the diagnostic classification, which was not read. Not clinically reviewed."
+      "limitations": "Diagnostic description from a UK patient-information page with no evidence grade. The six-month criterion is recorded as the page states it and is not checked against the diagnostic classification, which was not read. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gad-c5-related-disorders",
       "text": "The NHS page names other types of anxiety disorder, including panic disorder (sudden attacks of anxiety and panic) and specific phobias (an overwhelming fear of something specific), and says it is common to have more than one anxiety disorder at the same time.",
-      "source_ids": ["src-nhs-gad"],
+      "source_ids": [
+        "src-nhs-gad"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Descriptions from a patient-information page with no evidence grade and no co-occurrence figures. Not clinically reviewed."
+      "limitations": "Descriptions from a patient-information page with no evidence grade and no co-occurrence figures. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gad-c6-treatment-overview",
       "text": "The NHS page says the main treatments are talking therapies (usually cognitive behavioural therapy, CBT, with the support of a therapist, either alone or in a group) and medicines for anxiety, usually a type of antidepressant called an SSRI. A GP will usually advise trying talking therapies before prescribing medicine or referring the person to a specialist. The page says treatment can take time to work.",
-      "source_ids": ["src-nhs-gad"],
+      "source_ids": [
+        "src-nhs-gad"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. The SSRI class is named; no medicine names, doses or durations are recorded (medication dosing is a clinical review item). Not clinically reviewed."
+      "limitations": "Treatment overview only. The SSRI class is named; no medicine names, doses or durations are recorded (medication dosing is a clinical review item). Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gad-c7-self-care-and-cautions",
       "text": "The NHS page suggests regular exercise, a healthy diet with regular meals, calming breathing exercises, relaxation, enough sleep, and talking to someone. It advises against using alcohol, cigarettes, gambling or drugs to relieve anxiety, and advises not to drink lots of coffee, tea, cola or energy drinks, which contain caffeine that can disrupt sleep.",
-      "source_ids": ["src-nhs-gad"],
+      "source_ids": [
+        "src-nhs-gad"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Self-care advice from a patient-information page with no evidence grade and no effect sizes. Not clinically reviewed."
+      "limitations": "Self-care advice from a patient-information page with no evidence grade and no effect sizes. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gad-c8-support",
       "text": "The NHS page says a person can contact Samaritans by calling 116 123 if they need someone to talk to, and names the charities Mind, Rethink Mental Illness and Anxiety UK as national and local sources of information and support for anyone affected by GAD.",
-      "source_ids": ["src-nhs-gad"],
+      "source_ids": [
+        "src-nhs-gad"
+      ],
       "population": "Adults in the UK",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK support contacts as listed on the NHS page. Numbers are recorded as the page states them and were not separately verified with the service. No US or other-country contacts are recorded. Not clinically reviewed."
+      "limitations": "UK support contacts as listed on the NHS page. Numbers are recorded as the page states them and were not separately verified with the service. No US or other-country contacts are recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

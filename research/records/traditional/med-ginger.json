@@ -6,29 +6,38 @@
     {
       "id": "gi-c1-pregnancy-nausea",
       "text": "A systematic review and meta-analysis of 12 randomised trials (1,278 pregnant women) reports that oral ginger significantly improved nausea compared with placebo. It reports that ginger did not significantly reduce the number of vomiting episodes compared with placebo, although there was a trend towards improvement.",
-      "source_ids": ["src-pubmed-24642205", "src-nhs-herbal-medicines"],
+      "source_ids": [
+        "src-pubmed-24642205",
+        "src-nhs-herbal-medicines"
+      ],
       "population": "Pregnant women with nausea and vomiting of pregnancy",
       "jurisdiction": "International (published research; no national authority)",
       "evidence": "insufficient",
-      "limitations": "TIER 2: moderate or limited evidence. The abstract gives no evidence grade, so the enum value is insufficient. The vomiting outcome was not significant. TOXICITY: see gi-c2. CONTRAINDICATIONS: NHS herbal medicines page (general, not ginger-specific): herbal medicines should not be taken if pregnant or breastfeeding. This general NHS advice is recorded side by side with the ginger-specific trial evidence in gi-c2; it is not treated as a conflict between ginger sources. INTERACTIONS: NHS herbal medicines page (general, not ginger-specific), as listed in the general statement; UNVERIFIED for ginger-specific interactions. Not clinically reviewed."
+      "limitations": "TIER 2: moderate or limited evidence. The abstract gives no evidence grade, so the enum value is insufficient. The vomiting outcome was not significant. TOXICITY: see gi-c2. CONTRAINDICATIONS: NHS herbal medicines page (general, not ginger-specific): herbal medicines should not be taken if pregnant or breastfeeding. This general NHS advice is recorded side by side with the ginger-specific trial evidence in gi-c2; it is not treated as a conflict between ginger sources. INTERACTIONS: NHS herbal medicines page (general, not ginger-specific), as listed in the general statement; UNVERIFIED for ginger-specific interactions. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); systematic review or meta-analysis (abstract read; certainty rating not in the abstract). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. The design is higher than a patient-information page, but no certainty rating appears in the abstract, so no grade is taken from the design. Not independently graded."
     },
     {
       "id": "gi-c2-pregnancy-safety-outcomes",
       "text": "In the same review of 12 randomised trials, ginger did not pose a statistically significant risk of spontaneous abortion compared with placebo or with vitamin B6, and did not pose a significant risk of heartburn or drowsiness compared with placebo. The confidence interval for the spontaneous abortion comparison is wide and includes a large possible increase in risk.",
-      "source_ids": ["src-pubmed-24642205", "src-nhs-herbal-medicines"],
+      "source_ids": [
+        "src-pubmed-24642205",
+        "src-nhs-herbal-medicines"
+      ],
       "population": "Pregnant women taking ginger for nausea and vomiting of pregnancy",
       "jurisdiction": "International (published research; no national authority)",
       "evidence": "insufficient",
-      "limitations": "TIER 3: preliminary research. The number of events is small and the confidence interval is wide, so 'not statistically significant' is not evidence of no risk. The enum value is insufficient because the work does not reach a conclusion. TOXICITY: source-backed (24642205): no statistically significant difference in spontaneous abortion versus placebo or vitamin B6, and none in heartburn or drowsiness versus placebo; the abstract's confidence interval is wide, as stated. CONTRAINDICATIONS: NHS herbal medicines page (general): not to take herbal medicines if pregnant or breastfeeding; not ginger-specific. INTERACTIONS: UNVERIFIED (no ginger-specific interaction source retrieved). Not clinically reviewed."
+      "limitations": "TIER 3: preliminary research. The number of events is small and the confidence interval is wide, so 'not statistically significant' is not evidence of no risk. The enum value is insufficient because the work does not reach a conclusion. TOXICITY: source-backed (24642205): no statistically significant difference in spontaneous abortion versus placebo or vitamin B6, and none in heartburn or drowsiness versus placebo; the abstract's confidence interval is wide, as stated. CONTRAINDICATIONS: NHS herbal medicines page (general): not to take herbal medicines if pregnant or breastfeeding; not ginger-specific. INTERACTIONS: UNVERIFIED (no ginger-specific interaction source retrieved). Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); systematic review or meta-analysis (abstract read; certainty rating not in the abstract). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. The design is higher than a patient-information page, but no certainty rating appears in the abstract, so no grade is taken from the design. Not independently graded."
     },
     {
       "id": "gi-c3-chemotherapy-nausea-subgroup",
       "text": "In a systematic review of 23 randomised trials of ginger supplementation for chemotherapy-induced nausea and vomiting, the incidence of acute and delayed nausea and vomiting did not differ significantly between ginger and control groups overall. In one subgroup of people who took not more than 1 g of ginger per day for more than four days, acute vomiting was less frequent than in the control group.",
-      "source_ids": ["src-pubmed-36501010", "src-nhs-herbal-medicines"],
+      "source_ids": [
+        "src-pubmed-36501010",
+        "src-nhs-herbal-medicines"
+      ],
       "population": "Adults receiving chemotherapy",
       "jurisdiction": "International (published research; no national authority)",
       "evidence": "insufficient",
-      "limitations": "TIER 3: preliminary research. The reduction is from one subgroup; the overall outcomes did not differ significantly, so no conclusion is drawn. The enum value is insufficient. TOXICITY: UNVERIFIED (no ginger-specific toxicity source retrieved for this claim). CONTRAINDICATIONS: NHS herbal medicines page (general, not ginger-specific): see gi-c1. INTERACTIONS: UNVERIFIED (no ginger-specific interaction source retrieved). Not clinically reviewed."
+      "limitations": "TIER 3: preliminary research. The reduction is from one subgroup; the overall outcomes did not differ significantly, so no conclusion is drawn. The enum value is insufficient. TOXICITY: UNVERIFIED (no ginger-specific toxicity source retrieved for this claim). CONTRAINDICATIONS: NHS herbal medicines page (general, not ginger-specific): see gi-c1. INTERACTIONS: UNVERIFIED (no ginger-specific interaction source retrieved). Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); systematic review or meta-analysis (abstract read; certainty rating not in the abstract). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. The design is higher than a patient-information page, but no certainty rating appears in the abstract, so no grade is taken from the design. Not independently graded."
     }
   ],
   "sources": [

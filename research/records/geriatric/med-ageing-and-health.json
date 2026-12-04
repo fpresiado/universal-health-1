@@ -6,38 +6,46 @@
     {
       "id": "ag-c1-population-change",
       "text": "The WHO fact sheet says people worldwide are living longer, that every country is experiencing growth in both the size and the proportion of older people, and that the pace of population ageing is much faster than in the past. It says that in 2020 the number of people aged 60 years and older outnumbered children younger than 5 years, and that the world's population of people aged 60 and older is 1 billion in 2020, will double to 2.1 billion by 2050, and that the number aged 80 or older is expected to reach 426 million by 2050.",
-      "source_ids": ["src-who-ageing"],
+      "source_ids": [
+        "src-who-ageing"
+      ],
       "population": "Older people and children under 5 (for the comparison)",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Population projections from a WHO fact sheet with no evidence grade; the figures are WHO estimates. Percentage figures on the page are not recorded. Not clinically reviewed."
+      "limitations": "Population projections from a WHO fact sheet with no evidence grade; the figures are WHO estimates. Percentage figures on the page are not recorded. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ag-c2-low-and-middle-income-shift",
       "text": "The WHO fact sheet says population ageing started in high-income countries but that low- and middle-income countries are now experiencing the greatest change, and that by 2050 two-thirds of the world's population over 60 years will live in low- and middle-income countries.",
-      "source_ids": ["src-who-ageing"],
+      "source_ids": [
+        "src-who-ageing"
+      ],
       "population": "Older people",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Projection from a WHO fact sheet with no evidence grade. Other percentage figures on the page are not recorded. Not clinically reviewed."
+      "limitations": "Projection from a WHO fact sheet with no evidence grade. Other percentage figures on the page are not recorded. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ag-c3-common-conditions-and-geriatric-syndromes",
       "text": "The WHO fact sheet says common conditions in older age include hearing loss, cataracts and refractive errors, back and neck pain and osteoarthritis, chronic obstructive pulmonary disease, diabetes, depression and dementia, and that as people age they are more likely to experience several conditions at the same time. It says older age is also characterised by complex health states commonly called geriatric syndromes, which are often the consequence of several underlying factors, including frailty, urinary incontinence, falls, delirium and pressure ulcers.",
-      "source_ids": ["src-who-ageing"],
+      "source_ids": [
+        "src-who-ageing"
+      ],
       "population": "Older people",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Condition and syndrome lists from a WHO fact sheet with no evidence grade. The page's own list is recorded; no prevalence figures are recorded. Not clinically reviewed."
+      "limitations": "Condition and syndrome lists from a WHO fact sheet with no evidence grade. The page's own list is recorded; no prevalence figures are recorded. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ag-c4-ageing-biology-and-healthy-ageing",
       "text": "The WHO fact sheet says that at the biological level ageing results from the accumulation of molecular and cellular damage over time, which gradually reduces physical and mental capacity and increases the risk of disease, and that these changes are neither linear nor consistent and are only loosely associated with a person's age in years. It says a longer life brings opportunities for older people, their families and societies, and that the extent of these opportunities depends heavily on health. It says evidence suggests the proportion of life in good health has remained broadly constant, which the page says implies that the additional years are spent in poor health.",
-      "source_ids": ["src-who-ageing"],
+      "source_ids": [
+        "src-who-ageing"
+      ],
       "population": "Older people",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Explanation and interpretation from a WHO fact sheet with no evidence grade. The 'implies poor health' inference is the page's own and is flagged for clinical review. Not clinically reviewed."
+      "limitations": "Explanation and interpretation from a WHO fact sheet with no evidence grade. The 'implies poor health' inference is the page's own and is flagged for clinical review. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

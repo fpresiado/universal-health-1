@@ -6,83 +6,115 @@
     {
       "id": "pd-c1-definition",
       "text": "WHO describes Parkinson disease as a brain condition that causes problems with movement, mental health, sleep, pain and other health issues; it gets worse over time and has no cure, although therapies and medicines can reduce symptoms. MedlinePlus describes Parkinson's disease as a movement disorder that happens when nerve cells in the brain do not produce enough of the chemical dopamine. The NHS page says it is a condition in which parts of the brain become progressively damaged over many years, caused by a loss of nerve cells in a part of the brain called the substantia nigra, which reduces dopamine.",
-      "source_ids": ["src-who-parkinson", "src-medlineplus-parkinsons", "src-nhs-parkinsons"],
+      "source_ids": [
+        "src-who-parkinson",
+        "src-medlineplus-parkinsons",
+        "src-nhs-parkinsons"
+      ],
       "population": "Adults; usually older people, but younger people can be affected",
       "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Definitions from three pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definitions from three pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pd-c2-burden",
-      "text": "The WHO fact sheet states that the prevalence of Parkinson disease has doubled in the past 25 years, that global estimates in 2019 showed over 8.5 million people with PD, that PD resulted in 5.8 million disability-adjusted life years (DALYs) in 2019 (an increase of 81% since 2000), and that it caused 329 000 deaths in 2019 (an increase of over 100% since 2000).",
-      "source_ids": ["src-who-parkinson"],
+      "text": "The WHO fact sheet states that the prevalence of Parkinson disease has doubled in the past 25 years, that global estimates in 2019 showed over 8.5 million people with PD, that PD resulted in 5.8 million disability-adjusted life years (DALYs) in 2019 (an increase since 2000; the page's figure is not recorded), and that it caused 329 000 deaths in 2019 (an increase since 2000; the page's figure is not recorded).",
+      "source_ids": [
+        "src-who-parkinson"
+      ],
       "population": "All ages, global; the figures are for 2019",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures as stated on the WHO fact sheet dated 9 August 2023. The 2019 estimates are the latest the page gives; no later figure was read. Not checked against the underlying data. Not clinically reviewed."
+      "limitations": "Figures as stated on the WHO fact sheet dated 9 August 2023. The 2019 estimates are the latest the page gives; no later figure was read. Not checked against the underlying data. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pd-c3-onset-and-sex",
       "text": "The NHS page says most people with Parkinson's start to develop symptoms when they are over 50, although some first have symptoms before 40, and that men are slightly more likely to get the disease than women. MedlinePlus says PD usually begins around age 60 but can start earlier, and is more common in men than in women. WHO says the disease usually occurs in older people, younger people can also be affected, and men are affected more often than women.",
-      "source_ids": ["src-nhs-parkinsons", "src-medlineplus-parkinsons", "src-who-parkinson"],
+      "source_ids": [
+        "src-nhs-parkinsons",
+        "src-medlineplus-parkinsons",
+        "src-who-parkinson"
+      ],
       "population": "Adults; the age figures differ between pages and are recorded as each page states them",
       "jurisdiction": "UK (NHS England), US (MedlinePlus, NLM), Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Onset descriptions from three pages with no evidence grade. The pages give different typical ages (over 50, around 60) and are recorded as stated, not reconciled. Not clinically reviewed."
+      "limitations": "Onset descriptions from three pages with no evidence grade. The pages give different typical ages (over 50, around 60) and are recorded as stated, not reconciled. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pd-c4-symptoms",
       "text": "The NHS page says the main symptoms are an involuntary shaking of parts of the body (tremor), slow movement, and stiff and inflexible muscles, and lists other symptoms including depression and anxiety, balance problems that may increase the chance of a fall, loss of sense of smell, insomnia, and memory problems. WHO lists motor symptoms of slow movement, tremor, involuntary movement, rigidity, trouble walking and imbalance, and non-motor symptoms of cognitive impairment, mental health disorders, dementia, sleep disorders, pain and sensory disturbances. MedlinePlus says symptoms begin gradually, often on one side of the body and later affecting both sides, and include trembling of the hands, arms, legs, jaw and face, stiffness, slowness of movement, and poor balance and coordination; as symptoms worsen, people may have trouble walking, talking or doing simple tasks.",
-      "source_ids": ["src-nhs-parkinsons", "src-who-parkinson", "src-medlineplus-parkinsons"],
+      "source_ids": [
+        "src-nhs-parkinsons",
+        "src-who-parkinson",
+        "src-medlineplus-parkinsons"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England), Global (WHO), US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Symptom lists from three pages with no evidence grade. WHO notes that other movement disorders (for example multiple system atrophy, progressive supranuclear palsy, chorea, ataxia and dystonia) can have similar symptoms; these are not recorded in detail. Not clinically reviewed."
+      "limitations": "Symptom lists from three pages with no evidence grade. WHO notes that other movement disorders (for example multiple system atrophy, progressive supranuclear palsy, chorea, ataxia and dystonia) can have similar symptoms; these are not recorded in detail. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pd-c5-diagnosis",
       "text": "WHO states that PD is a clinical diagnosis that can be made by neurologists and by trained non-specialist health workers. MedlinePlus says there is no specific test for PD, so diagnosis uses a medical history and a neurological examination. The NHS page says a person who is concerned about symptoms should see a GP, who will ask about the problems and may refer them to a specialist for further tests.",
-      "source_ids": ["src-who-parkinson", "src-medlineplus-parkinsons", "src-nhs-parkinsons"],
+      "source_ids": [
+        "src-who-parkinson",
+        "src-medlineplus-parkinsons",
+        "src-nhs-parkinsons"
+      ],
       "population": "Adults",
       "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Diagnostic descriptions from three pages with no evidence grade and no diagnostic criteria recorded. Not clinically reviewed."
+      "limitations": "Diagnostic descriptions from three pages with no evidence grade and no diagnostic criteria recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pd-c6-causes-risk",
       "text": "WHO states that the cause of PD is unknown, that people with a family history have a higher risk, and that exposure to air pollution, pesticides and solvents may increase risk. MedlinePlus says PD is sometimes genetic but most cases do not seem to run in families, and that exposure to chemicals in the environment might play a role. The NHS page says it is not clear exactly what causes the loss of nerve cells, and that most experts think a combination of genetic and environmental factors is responsible.",
-      "source_ids": ["src-who-parkinson", "src-medlineplus-parkinsons", "src-nhs-parkinsons"],
+      "source_ids": [
+        "src-who-parkinson",
+        "src-medlineplus-parkinsons",
+        "src-nhs-parkinsons"
+      ],
       "population": "Adults",
       "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Risk statements from three pages with no evidence grade and no risk ratios. Not clinically reviewed."
+      "limitations": "Risk statements from three pages with no evidence grade and no risk ratios. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pd-c7-treatment-overview",
       "text": "WHO states that there is no cure for PD, that therapies including medicines, surgery and rehabilitation can reduce symptoms, and that levodopa/carbidopa, which increases dopamine in the brain, is the most common medication; doctors may use other medicines such as anticholinergics to reduce involuntary muscle movement. WHO also says deep brain stimulation and other therapies can help tremors and reduce the need for medicines, and that rehabilitation such as physiotherapy, strength training, gait and balance training and hydrotherapy can improve functioning and quality of life. The NHS page lists supportive treatments such as physiotherapy and occupational therapy, medication, and in some cases brain surgery, and says many people do not need treatment in the early stages because symptoms are usually mild. MedlinePlus says a variety of medicines sometimes help symptoms dramatically, and that surgery and deep brain stimulation can help severe cases.",
-      "source_ids": ["src-who-parkinson", "src-nhs-parkinsons", "src-medlineplus-parkinsons"],
+      "source_ids": [
+        "src-who-parkinson",
+        "src-nhs-parkinsons",
+        "src-medlineplus-parkinsons"
+      ],
       "population": "Adults",
       "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. Levodopa/carbidopa and anticholinergics are named as classes or examples; no doses, durations or side-effect details are recorded. Medicine and surgery choices are clinical review items. Not clinically reviewed."
+      "limitations": "Treatment overview only. Levodopa/carbidopa and anticholinergics are named as classes or examples; no doses, durations or side-effect details are recorded. Medicine and surgery choices are clinical review items. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pd-c8-outlook",
       "text": "The NHS page says the symptoms can get worse over time and everyday activities can become difficult without help; many people respond well to treatment and have only mild to moderate disability, while a minority may become more severely disabled. It says PD does not directly cause death but can make people more vulnerable to serious infections, and that with advances in treatment most people with Parkinson's now have a normal or near-normal life expectancy. WHO states that disability and death due to PD are rapidly increasing globally.",
-      "source_ids": ["src-nhs-parkinsons", "src-who-parkinson"],
+      "source_ids": [
+        "src-nhs-parkinsons",
+        "src-who-parkinson"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "The NHS and WHO outlook statements use different frames (UK individual outlook; global burden) and are recorded as each page states them. No life-expectancy figure is recorded. Not clinically reviewed."
+      "limitations": "The NHS and WHO outlook statements use different frames (UK individual outlook; global burden) and are recorded as each page states them. No life-expectancy figure is recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pd-c9-support",
       "text": "The NHS page names Parkinson's UK as the main Parkinson's support and research charity in the UK, and gives its free helpline as 0808 800 0303 (Monday to Friday, 9am to 6pm, and 10am to 2pm on Saturdays). WHO notes that informal carers, usually family members and friends, can spend many hours a day caring and may need support from health, social, financial and legal systems.",
-      "source_ids": ["src-nhs-parkinsons", "src-who-parkinson"],
+      "source_ids": [
+        "src-nhs-parkinsons",
+        "src-who-parkinson"
+      ],
       "population": "People with PD and their carers",
       "jurisdiction": "UK (NHS England and Parkinson's UK helpline); Global (WHO) for the carers statement",
       "evidence": "insufficient",
-      "limitations": "The UK helpline number and opening hours are recorded as the NHS page states them and were not separately verified with the charity. No US or other-country support contacts were read. Not clinically reviewed."
+      "limitations": "The UK helpline number and opening hours are recorded as the NHS page states them and were not separately verified with the charity. No US or other-country support contacts were read. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

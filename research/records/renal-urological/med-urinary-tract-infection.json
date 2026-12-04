@@ -6,47 +6,60 @@
     {
       "id": "uti-c1-definition-and-who",
       "text": "MedlinePlus says urinary tract infections (UTIs) are the second most common type of infection in the body, and that people of any age or sex can get them, but that about four times as many women as men get UTIs. It says a person is at higher risk if they have diabetes, need a tube to drain the bladder, or have a spinal cord injury. The NHS page describes UTI symptoms that can include pain or burning when peeing, needing to pee more often (including at night), needing to pee suddenly or urgently, cloudy urine, and blood in the urine.",
-      "source_ids": ["src-medlineplus-urinary-tract-infections", "src-nhs-urinary-tract-infections"],
+      "source_ids": [
+        "src-medlineplus-urinary-tract-infections",
+        "src-nhs-urinary-tract-infections"
+      ],
       "population": "All ages and sexes; the sex statement is MedlinePlus's",
       "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Definition and burden statements from two pages with no evidence grade and no incidence figures. Not clinically reviewed."
+      "limitations": "Definition and burden statements from two pages with no evidence grade and no incidence figures. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "uti-c2-symptoms",
       "text": "The NHS page lists UTI symptoms as pain or burning when peeing, needing to pee more often (including during the night), needing to pee suddenly or urgently, cloudy urine, blood in the urine, lower tummy pain or pain in the back just under the ribs, a high temperature or feeling hot or cold and shivery, a temperature below 36C, and feeling tired or weak; urine may also be dark or smell, and if that is the only symptom it may be because the person has not been drinking enough water. It says children with UTIs may have a high temperature, appear generally unwell, be irritable, not feed, eat or drink properly, wet the bed, or be sick, and that older frail people or people with a catheter may show changes in behaviour, confusion, worse leaking of urine, or new shivering. MedlinePlus lists pain or burning when urinating, fever, tiredness or shakiness, an urge to urinate often, pressure in the lower belly, urine that smells bad or looks cloudy or reddish, and pain in the back or side below the ribs.",
-      "source_ids": ["src-nhs-urinary-tract-infections", "src-medlineplus-urinary-tract-infections"],
+      "source_ids": [
+        "src-nhs-urinary-tract-infections",
+        "src-medlineplus-urinary-tract-infections"
+      ],
       "population": "All ages; the NHS page gives separate notes for children and older or frail people",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Symptom lists from two pages with no evidence grade. The NHS temperature threshold (below 36C) is recorded as the page states it. Not clinically reviewed."
+      "limitations": "Symptom lists from two pages with no evidence grade. The NHS temperature threshold (below 36C) is recorded as the page states it. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "uti-c3-diagnosis-and-treatment",
       "text": "The NHS page says a GP may do a urine test, although this is not always needed, and may offer self-care advice and recommend a painkiller, give a prescription for a short course of antibiotics, or ask the person to wait 48 hours before getting antibiotics in case symptoms go away on their own. It says it is important to take all the prescribed medicine even if the person starts to feel better. It says a pharmacist can give the same medicines as a GP for a UTI to a woman or girl aged 16 to 64 who is not pregnant or breastfeeding. MedlinePlus says a doctor can tell whether a person has a UTI with a urine test, and that treatment is with antibiotics.",
-      "source_ids": ["src-nhs-urinary-tract-infections", "src-medlineplus-urinary-tract-infections"],
+      "source_ids": [
+        "src-nhs-urinary-tract-infections",
+        "src-medlineplus-urinary-tract-infections"
+      ],
       "population": "All ages; the pharmacist statement applies to women and girls aged 16 to 64 who are not pregnant or breastfeeding",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Diagnosis and treatment overview. No antibiotic names, doses or durations are recorded (the NHS page does not give them in the text read). Antibiotic choice and the 48-hour waiting approach are clinical review items. Not clinically reviewed."
+      "limitations": "Diagnosis and treatment overview. No antibiotic names, doses or durations are recorded (the NHS page does not give them in the text read). Antibiotic choice and the 48-hour waiting approach are clinical review items. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "uti-c4-when-to-seek-help",
       "text": "The NHS page says to ask for an urgent GP appointment or call NHS 111 if a person thinks they may have a UTI and is aged 65 or older, if a child is aged 15 or younger, if they have a very high or low temperature or feel hot or cold or shivery, if they are a man (or are trans or non-binary and were assigned male at birth), have diabetes, have symptoms that get worse quickly or do not improve within 48 hours of starting treatment, keep getting UTIs (2 within 6 months or 3 within 12 months), use a catheter, are pregnant, have pain in the lower tummy or in the back just under the ribs, have blood in the urine (which may look bright pink, red or dark brown), or have a weakened immune system. It says some of these symptoms could be a kidney infection, which can be serious and can cause sepsis if not treated. It says to call 999 or go to A&E if the person is confused, drowsy or has difficulty speaking.",
-      "source_ids": ["src-nhs-urinary-tract-infections"],
+      "source_ids": [
+        "src-nhs-urinary-tract-infections"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK urgent-advice wording, including the 48-hour, age and recurrence thresholds, recorded as the NHS page states them and flagged for clinical review; not a clinical instruction. No US or WHO wording was read. Not clinically reviewed."
+      "limitations": "UK urgent-advice wording, including the 48-hour, age and recurrence thresholds, recorded as the NHS page states them and flagged for clinical review; not a clinical instruction. No US or WHO wording was read. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "uti-c5-recurrent-uti",
       "text": "The NHS page says a person whose UTI comes back after treatment, or who has 2 UTIs in 6 months (or 3 within 12 months), needs to see a GP, who may prescribe a different antibiotic or a low-dose antibiotic for recurrent UTIs.",
-      "source_ids": ["src-nhs-urinary-tract-infections"],
+      "source_ids": [
+        "src-nhs-urinary-tract-infections"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Recurrence threshold recorded as the NHS page states it and flagged for clinical review. No antibiotic names, doses or durations are recorded. Not clinically reviewed."
+      "limitations": "Recurrence threshold recorded as the NHS page states it and flagged for clinical review. No antibiotic names, doses or durations are recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

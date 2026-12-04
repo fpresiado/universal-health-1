@@ -6,83 +6,111 @@
     {
       "id": "t2d-c1-definition",
       "text": "Type 2 diabetes is when insulin does not work properly or there is not enough of it, so blood glucose rises (NHS). MedlinePlus says the body may still make insulin, but the cells do not respond well to it. WHO says it stops the body from using insulin properly.",
-      "source_ids": ["src-nhs-t2d", "src-medlineplus-diabetes", "src-who-diabetes"],
+      "source_ids": [
+        "src-nhs-t2d",
+        "src-medlineplus-diabetes",
+        "src-who-diabetes"
+      ],
       "population": "Adults and sometimes children (NHS)",
       "jurisdiction": "UK (NHS England), US (MedlinePlus), global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Definition from three pages with no evidence grade. Wording differs between pages and is recorded as each page states it. Not clinically reviewed."
+      "limitations": "Definition from three pages with no evidence grade. Wording differs between pages and is recorded as each page states it. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "t2d-c2-burden",
-      "text": "WHO states that 14% of adults aged 18 and over were living with diabetes in 2022, up from 7% in 1990, and that 59% of adults aged 30 and over living with diabetes were not taking medication for it in 2022. Treatment coverage was lowest in low- and middle-income countries.",
-      "source_ids": ["src-who-diabetes"],
+      "text": "WHO states that a larger share of adults aged 18 and over were living with diabetes in 2022 than in 1990, and that most adults aged 30 and over living with diabetes were not taking medication for it in 2022. The page's percentages are not recorded. Treatment coverage was lowest in low- and middle-income countries.",
+      "source_ids": [
+        "src-who-diabetes"
+      ],
       "population": "Adults, global",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures as stated on the WHO fact sheet dated 11 November 2026. Not checked against the underlying data tables, which were not read. Diabetes in general is covered in the overview record. Not clinically reviewed."
+      "limitations": "Figures as stated on the WHO fact sheet dated 11 November 2026. Not checked against the underlying data tables, which were not read. Diabetes in general is covered in the overview record. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "t2d-c3-risk-factors",
       "text": "Risk factors named: being overweight, not getting enough exercise, and genetics (WHO); a parent or sibling with the condition, being overweight and not very active, and high blood pressure (NHS). The NHS page also gives age and ethnicity risk groups in a single sentence which reads 'you're white and over 40 years old or over 25 years old and from a South Asian, Chinese, Black African or Black Caribbean ethnic background'. As extracted, the sentence does not clearly state which age applies to which group.",
-      "source_ids": ["src-who-diabetes", "src-nhs-t2d"],
+      "source_ids": [
+        "src-who-diabetes",
+        "src-nhs-t2d"
+      ],
       "population": "Adults; the NHS page says type 2 is less common in children, but ethnicity, weight, activity and family history can also raise the risk",
       "jurisdiction": "UK (NHS England) and global (WHO)",
       "evidence": "insufficient",
-      "limitations": "The NHS age-and-ethnicity sentence is recorded verbatim and flagged for checking against the official page, because the extracted wording is ambiguous. No risk figures are recorded. MedlinePlus lists prediabetes and previous gestational diabetes as risk factors; that page was not used for this claim. Not clinically reviewed."
+      "limitations": "The NHS age-and-ethnicity sentence is recorded verbatim and flagged for checking against the official page, because the extracted wording is ambiguous. No risk figures are recorded. MedlinePlus lists prediabetes and previous gestational diabetes as risk factors; that page was not used for this claim. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "t2d-c4-symptoms",
       "text": "Symptoms may be absent or mild and may take years to notice; when present they include feeling very thirsty, peeing more than usual, feeling tired, losing weight without trying, and blurred vision (NHS, WHO, MedlinePlus). The NHS page also lists cuts or wounds taking longer to heal, and itching around the genitals or recurrent thrush. Type 2 diabetes is often diagnosed several years after onset (WHO).",
-      "source_ids": ["src-nhs-t2d", "src-who-diabetes", "src-medlineplus-diabetes"],
+      "source_ids": [
+        "src-nhs-t2d",
+        "src-who-diabetes",
+        "src-medlineplus-diabetes"
+      ],
       "population": "Adults; the NHS page says the symptoms are the same for adults and children",
       "jurisdiction": "UK (NHS England), global (WHO), US (MedlinePlus)",
       "evidence": "insufficient",
-      "limitations": "Symptom descriptions from three pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom descriptions from three pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "t2d-c5-diagnosis",
       "text": "Type 2 diabetes is diagnosed with a blood test that measures blood glucose; results usually take a few days, and the tests confirm whether it is type 1 or type 2 (NHS). WHO says regular check-ups and blood tests are the best way to detect it early (WHO).",
-      "source_ids": ["src-nhs-t2d", "src-who-diabetes"],
+      "source_ids": [
+        "src-nhs-t2d",
+        "src-who-diabetes"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England), global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Diagnostic description with no evidence grade. Test cut-offs are not stated on the pages read and are not recorded. MedlinePlus names the A1C test; its thresholds were not read. Not clinically reviewed."
+      "limitations": "Diagnostic description with no evidence grade. Test cut-offs are not stated on the pages read and are not recorded. MedlinePlus names the A1C test; its thresholds were not read. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "t2d-c6-lifestyle",
       "text": "Lifestyle changes can lower blood glucose and sometimes return it to normal, which the NHS page calls remission. The NHS page advises a healthy diet with fruit, vegetables, wholegrains and pulses, at least 2.5 hours a week of activity that leaves you out of breath, weight loss if overweight, stopping smoking, limiting alcohol, and regular dental checks. WHO states that a healthy diet, regular physical activity, normal body weight and avoiding tobacco can prevent or delay type 2 diabetes.",
-      "source_ids": ["src-nhs-t2d", "src-who-diabetes", "src-medlineplus-diabetes"],
+      "source_ids": [
+        "src-nhs-t2d",
+        "src-who-diabetes",
+        "src-medlineplus-diabetes"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England), global (WHO), US (MedlinePlus)",
       "evidence": "insufficient",
-      "limitations": "Lifestyle guidance as stated on the pages. The 2.5-hour activity figure is the NHS page's own figure and is recorded as stated; no effect size is recorded. The NHS page advises against very strict low-calorie diets without medical advice, particularly when taking insulin or other diabetes medicine. Not clinically reviewed."
+      "limitations": "Lifestyle guidance as stated on the pages. The 2.5-hour activity figure is the NHS page's own figure and is recorded as stated; no effect size is recorded. The NHS page advises against very strict low-calorie diets without medical advice, particularly when taking insulin or other diabetes medicine. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "t2d-c7-medicine-overview",
       "text": "The NHS page says that if medicine is needed, metformin is usually offered first, sometimes combined with an SGLT2 inhibitor; a GLP-1 agonist injection may be offered for people with a history of heart disease or who also have obesity; and insulin may be needed if other medicines do not help. The MedlinePlus page says diabetes medicines may be needed if lifestyle changes do not control it.",
-      "source_ids": ["src-nhs-t2d", "src-medlineplus-diabetes"],
+      "source_ids": [
+        "src-nhs-t2d",
+        "src-medlineplus-diabetes"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England), US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Medicine names and classes only. No doses, titration steps, durations, glucose targets or side-effect rates are recorded; medication dosing is a clinical review item. The NHS page says the doctor will tell the person how much insulin to take. Not clinically reviewed."
+      "limitations": "Medicine names and classes only. No doses, titration steps, durations, glucose targets or side-effect rates are recorded; medication dosing is a clinical review item. The NHS page says the doctor will tell the person how much insulin to take. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "t2d-c8-complications",
-      "text": "Type 2 diabetes increases the risk of damage to blood vessels that can cause coronary heart disease and stroke, foot problems such as ulcers and infections that can sometimes lead to amputation, sight problems including diabetic retinopathy and blindness, kidney problems, and gum disease (NHS). WHO also lists these complications for diabetes and states that high blood glucose causes around 10% of cardiovascular deaths.",
-      "source_ids": ["src-nhs-t2d", "src-who-diabetes"],
+      "text": "Type 2 diabetes increases the risk of damage to blood vessels that can cause coronary heart disease and stroke, foot problems such as ulcers and infections that can sometimes lead to amputation, sight problems including diabetic retinopathy and blindness, kidney problems, and gum disease (NHS). WHO also lists these complications for diabetes and states that high blood glucose causes some cardiovascular deaths (the figure is not recorded).",
+      "source_ids": [
+        "src-nhs-t2d",
+        "src-who-diabetes"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England), global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Complication list as stated on the pages. No incidence figures for type 2 specifically are recorded. Not clinically reviewed."
+      "limitations": "Complication list as stated on the pages. No incidence figures for type 2 specifically are recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "t2d-c9-emergency",
       "text": "The NHS page says to call 111 if someone taking diabetes medicine has vomiting, diarrhoea or a very high temperature, and to speak to a doctor or the care team in that situation; the doctor may tell them to stop the medicine temporarily. It also says not to stop the medicine unless a clinician says to.",
-      "source_ids": ["src-nhs-t2d"],
+      "source_ids": [
+        "src-nhs-t2d"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK advice (111). The US contact was not read. This is a sick-day safety point stated on the page and is not a complete emergency list. Not clinically reviewed."
+      "limitations": "UK advice (111). The US contact was not read. This is a sick-day safety point stated on the page and is not a complete emergency list. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

@@ -6,65 +6,83 @@
     {
       "id": "af-c1-definition",
       "text": "Atrial fibrillation (AFib, AF) is a heart rhythm problem in which the heartbeat is not steady. MedlinePlus describes it as one of the most common arrhythmias, which can cause the heart to beat too slowly, too fast or irregularly.",
-      "source_ids": ["src-medlineplus-af", "src-nhs-af"],
+      "source_ids": [
+        "src-medlineplus-af",
+        "src-nhs-af"
+      ],
       "population": "Adults",
       "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Definition from two patient-information pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definition from two patient-information pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "af-c2-causes",
       "text": "AFib is most often caused by changes to the heart tissue or to its electrical signalling, which can follow high blood pressure, coronary artery disease, congenital heart defects, infections or ageing; sometimes the cause is unknown (MedlinePlus). The NHS page lists high blood pressure, heart failure, mitral valve problems, Wolff-Parkinson-White syndrome, heart attack, chronic kidney disease, overactive thyroid, diabetes and sleep apnoea as causes or associated conditions, and says some medicines can cause it.",
-      "source_ids": ["src-medlineplus-af", "src-nhs-af"],
+      "source_ids": [
+        "src-medlineplus-af",
+        "src-nhs-af"
+      ],
       "population": "Adults",
       "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Lists from two pages with no evidence grade and no proportions. Not clinically reviewed."
+      "limitations": "Lists from two pages with no evidence grade and no proportions. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "af-c3-risk-factors",
       "text": "Risk rises with age (MedlinePlus: especially over 65; NHS: 55 or older), and is higher in men, in people with overweight or obesity, in people who smoke, and in people who do endurance sport (NHS). MedlinePlus also lists heavy alcohol use, cocaine and methamphetamine use, diabetes, heart failure, heart valve disease, hyperthyroidism, chronic kidney disease, COPD, sleep apnoea, and the period after heart, lung or oesophageal surgery. The NHS page lists levothyroxine, lithium and some asthma medicines such as salbutamol as medicines that may raise the risk.",
-      "source_ids": ["src-medlineplus-af", "src-nhs-af"],
+      "source_ids": [
+        "src-medlineplus-af",
+        "src-nhs-af"
+      ],
       "population": "Adults",
       "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
-      "evidence": "insufficient",
-      "limitations": "Lists from two pages with different age thresholds (65 and 55). Both are recorded as stated; neither is chosen. No risk figures are given on the pages read, so none are recorded. Not clinically reviewed."
+      "evidence": "conflicting",
+      "limitations": "Lists from two pages with different age thresholds (65 and 55). Both are recorded as stated; neither is chosen. No risk figures are given on the pages read, so none are recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: MedlinePlus gives the risk-group age as over 65 and NHS as 55 or older; a person aged 60 falls in different groups on the two pages (UR-24). Not independently graded."
     },
     {
       "id": "af-c4-symptoms",
       "text": "Some people have no symptoms. Symptoms can include an irregular or pounding pulse, palpitations, tiredness, reduced exercise tolerance, chest pain or tightness, breathlessness, light-headedness and dizziness, and fainting or near-fainting (NHS); MedlinePlus also lists dizziness, fatigue and a pounding heartbeat. The NHS page says symptoms may come and go (paroxysmal), persist, or be permanent.",
-      "source_ids": ["src-nhs-af", "src-medlineplus-af"],
+      "source_ids": [
+        "src-nhs-af",
+        "src-medlineplus-af"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Symptom descriptions from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom descriptions from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "af-c5-tests",
       "text": "The NHS page says a GP who suspects AFib will refer to a cardiologist, and that tests may include an electrocardiogram (ECG), an echocardiogram, a chest X-ray and blood tests.",
-      "source_ids": ["src-nhs-af"],
+      "source_ids": [
+        "src-nhs-af"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Test list from a patient-information page. No test accuracy is stated on the page, so none is recorded. Not clinically reviewed."
+      "limitations": "Test list from a patient-information page. No test accuracy is stated on the page, so none is recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "af-c6-treatment-overview",
       "text": "There is currently no cure. Treatment aims to control symptoms and reduce the risk of blood clots, stroke and heart failure. The NHS page lists medicines to control heart rate and rhythm, such as beta blockers, and anticoagulants to lower the risk of clots or stroke. Other options: ablation, electrical cardioversion, and pacemaker or implantable cardioverter defibrillator (ICD). If another condition or medicine causes AFib, treating that cause may improve symptoms.",
-      "source_ids": ["src-nhs-af"],
+      "source_ids": [
+        "src-nhs-af"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview from the NHS page only. The MedlinePlus treatment sections were not read in this session, so no US treatment statement is recorded. No drug doses, thresholds or durations are recorded. Not clinically reviewed."
+      "limitations": "Treatment overview from the NHS page only. The MedlinePlus treatment sections were not read in this session, so no US treatment statement is recorded. No drug doses, thresholds or durations are recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "af-c7-emergency",
       "text": "The NHS page says to call 999 if a fast or irregular heartbeat comes with chest pain, shortness of breath, sweating, sickness, fainting or dizziness, a severe headache, one-sided weakness or numbness of the face or body, blurred vision or loss of sight, or confusion or difficulty speaking.",
-      "source_ids": ["src-nhs-af"],
+      "source_ids": [
+        "src-nhs-af"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK emergency wording (999). The page lists one-sided weakness and confusion among these symptoms; the US emergency number was not read in this session and is not recorded. Not clinically reviewed."
+      "limitations": "UK emergency wording (999). The page lists one-sided weakness and confusion among these symptoms; the US emergency number was not read in this session and is not recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

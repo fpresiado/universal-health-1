@@ -6,65 +6,80 @@
     {
       "id": "dm-c1-definition",
       "text": "Diabetes is a chronic disease that occurs when the pancreas does not produce enough insulin or when the body cannot use the insulin it makes effectively. Insulin is the hormone that regulates blood glucose. Raised blood glucose over time damages many body systems, especially nerves and blood vessels (WHO).",
-      "source_ids": ["src-who-diabetes"],
+      "source_ids": [
+        "src-who-diabetes"
+      ],
       "population": "All ages, global",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Definition from a WHO fact sheet with no evidence grade. Not clinically reviewed."
+      "limitations": "Definition from a WHO fact sheet with no evidence grade. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dm-c2-types",
       "text": "MedlinePlus describes three main types: type 1, where the body makes little or no insulin because the immune system destroys the insulin-producing cells; type 2, the most common form, where the body may still make insulin but the cells respond poorly to it; and gestational diabetes, which develops during pregnancy when the body cannot make the extra insulin needed.",
-      "source_ids": ["src-medlineplus-diabetes"],
+      "source_ids": [
+        "src-medlineplus-diabetes"
+      ],
       "population": "All ages; gestational diabetes applies to pregnancy",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Classification from a patient-information page with no evidence grade. Detailed type 1 and type 2 content is in med:diabetes-type-1 and med:diabetes-type-2. Gestational diabetes is not otherwise covered in this batch. Not clinically reviewed."
+      "limitations": "Classification from a patient-information page with no evidence grade. Detailed type 1 and type 2 content is in med:diabetes-type-1 and med:diabetes-type-2. Gestational diabetes is not otherwise covered in this batch. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dm-c3-gestational-screening",
       "text": "MedlinePlus states that gestational diabetes often has no symptoms, and that a pregnant person is usually screened for it between 24 and 28 weeks of pregnancy. It usually goes away after giving birth, but the person has a higher future risk of type 2 diabetes.",
-      "source_ids": ["src-medlineplus-diabetes"],
+      "source_ids": [
+        "src-medlineplus-diabetes"
+      ],
       "population": "Pregnant people",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Statement from a US patient-information page with no evidence grade. The screening window is recorded as the page states it and is not checked against the US guideline it may cite. Not clinically reviewed."
+      "limitations": "Statement from a US patient-information page with no evidence grade. The screening window is recorded as the page states it and is not checked against the US guideline it may cite. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dm-c4-burden",
-      "text": "The WHO fact sheet states that the number of people living with diabetes rose from 200 million in 1990 to 830 million in 2022. In 2023 diabetes was the direct cause of 2.0 million deaths, with a further 390 000 deaths from kidney disease caused by diabetes, and about 10% of cardiovascular deaths were caused by high blood glucose. It also states that 44% of deaths due to diabetes occurred before age 70.",
-      "source_ids": ["src-who-diabetes"],
+      "text": "The WHO fact sheet states that the number of people living with diabetes rose from 200 million in 1990 to 830 million in 2022. In 2023 diabetes was the direct cause of 2.0 million deaths, with a further 390 000 deaths from kidney disease caused by diabetes, and high blood glucose was a cause of some cardiovascular deaths (the page's figure is not recorded). It also gives a share of deaths due to diabetes that occurred before age 70; the figure is not recorded here.",
+      "source_ids": [
+        "src-who-diabetes"
+      ],
       "population": "All ages, global",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures as stated on the WHO fact sheet dated 11 November 2026. Not checked against the underlying data tables, which were not read. Not clinically reviewed."
+      "limitations": "Figures as stated on the WHO fact sheet dated 11 November 2026. Not checked against the underlying data tables, which were not read. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dm-c5-prevention",
       "text": "WHO states that a healthy diet, regular physical activity, maintaining a normal body weight and avoiding tobacco can prevent or delay the onset of type 2 diabetes, and that type 2 diabetes is often preventable. MedlinePlus states that type 1 diabetes cannot be prevented.",
-      "source_ids": ["src-who-diabetes", "src-medlineplus-diabetes"],
+      "source_ids": [
+        "src-who-diabetes",
+        "src-medlineplus-diabetes"
+      ],
       "population": "All ages",
       "jurisdiction": "Global (WHO) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Prevention statements from two pages with no effect sizes. The WHO page says the cause and prevention of type 1 are not known, while MedlinePlus says it cannot be prevented; see med:diabetes-type-1 for that difference. Not clinically reviewed."
+      "limitations": "Prevention statements from two pages with no effect sizes. The WHO page says the cause and prevention of type 1 are not known, while MedlinePlus says it cannot be prevented; see med:diabetes-type-1 for that difference. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dm-c6-complications",
       "text": "WHO states that diabetes causes blindness, kidney failure, heart attacks, stroke and lower limb amputation; people with diabetes have a higher risk of these and of heart problems. Many people with diabetes develop foot problems from nerve damage and poor blood flow, which can lead to foot ulcers and amputation.",
-      "source_ids": ["src-who-diabetes"],
+      "source_ids": [
+        "src-who-diabetes"
+      ],
       "population": "All ages",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Complication list from a WHO fact sheet with no evidence grade and no incidence figures. Not clinically reviewed."
+      "limitations": "Complication list from a WHO fact sheet with no evidence grade and no incidence figures. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dm-c7-testing",
       "text": "MedlinePlus says a health care provider diagnoses diabetes with one or more glucose blood tests, including the A1C test.",
-      "source_ids": ["src-medlineplus-diabetes"],
+      "source_ids": [
+        "src-medlineplus-diabetes"
+      ],
       "population": "All ages",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Statement that names tests only. Test thresholds were not read and are not recorded. Not clinically reviewed."
+      "limitations": "Statement that names tests only. Test thresholds were not read and are not recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

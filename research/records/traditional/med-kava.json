@@ -6,20 +6,26 @@
     {
       "id": "kv-c1-hepatotoxicity",
       "text": "Kava (Piper methysticum) can cause liver injury (hepatotoxicity). A clinical review of 14 patients with liver disease described worldwide found causality for kava, with or without other drugs and supplements, to be highly probable in 1, probable in 4 and possible in 9. Risk factors in most of the 14 patients included overdose, prolonged treatment and comedication with synthetic drugs and supplements. The review suggests poor quality of the kava raw material as an additional cause, because liver injury occurred with aqueous, ethanolic and acetonic extracts. A 2021 systematic review and meta-analysis of herb-induced liver injury lists kava kava among the herbal supplements most commonly reported with that injury. The review also reports that Germany issued a regulatory ban in 2002 on ethanolic and acetonic kava extracts after reports linking liver disease with kava use.",
-      "source_ids": ["src-pubmed-20720265", "src-pubmed-34307603", "src-nhs-herbal-medicines"],
+      "source_ids": [
+        "src-pubmed-20720265",
+        "src-pubmed-34307603",
+        "src-nhs-herbal-medicines"
+      ],
       "population": "Adults using kava, including people taking kava with other medicines or supplements",
       "jurisdiction": "International (published reviews). The 2002 German ban is reported by the review; no German authority page was retrieved.",
       "evidence": "known_harm",
-      "limitations": "TIER 6: known harmful practice. The harm and its sources are stated in the claim text. In the same abstracts, kava is listed as an anxiolytic herb sold in Western countries; no efficacy trial for anxiety was retrieved, so the claim that kava reduces anxiety is TIER 5: unsupported claim, not endorsed. TOXICITY: source-backed (20720265, 34307603) as stated in the claim. CONTRAINDICATIONS: NHS herbal medicines page (general, not kava-specific): herbal medicines should not be taken with kidney or liver problems, or if pregnant or breastfeeding, and are not recommended for children. INTERACTIONS: source-backed in part (20720265): comedication with synthetic drugs and supplements, including herbal ones, was a risk factor. NHS herbal medicines page (general): statins, antidepressants, metformin, ramipril, warfarin and combined hormonal contraception do not mix well with herbal medicines. Not clinically reviewed."
+      "limitations": "TIER 6: known harmful practice. The harm and its sources are stated in the claim text. In the same abstracts, kava is listed as an anxiolytic herb sold in Western countries; no efficacy trial for anxiety was retrieved, so the claim that kava reduces anxiety is TIER 5: unsupported claim, not endorsed. TOXICITY: source-backed (20720265, 34307603) as stated in the claim. CONTRAINDICATIONS: NHS herbal medicines page (general, not kava-specific): herbal medicines should not be taken with kidney or liver problems, or if pregnant or breastfeeding, and are not recommended for children. INTERACTIONS: source-backed in part (20720265): comedication with synthetic drugs and supplements, including herbal ones, was a risk factor. NHS herbal medicines page (general): statins, antidepressants, metformin, ramipril, warfarin and combined hormonal contraception do not mix well with herbal medicines. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); narrative or clinical review (abstract read; no grade); systematic review or meta-analysis (abstract read; certainty rating not in the abstract). Evidence grade stated by the cited source: none in the text read. Enum value 'known_harm' records a harm documented in the source; it is not a grade of benefit. Not independently graded."
     },
     {
       "id": "kv-c2-traditional-use",
       "text": "The kava hepatotoxicity review states that kava rhizome is used for traditional aqueous extracts in the South Pacific Islands.",
-      "source_ids": ["src-pubmed-20720265"],
+      "source_ids": [
+        "src-pubmed-20720265"
+      ],
       "population": "Not applicable (traditional use statement)",
       "jurisdiction": "International (published research; the traditional use is described by the authors, not by a national authority)",
       "evidence": "traditional_only",
-      "limitations": "TIER 4: historical or traditional use. This records a statement of traditional use from the abstract. It is not evidence of effect, and it does not reduce the harm recorded in kv-c1. TOXICITY: see kv-c1. CONTRAINDICATIONS: see kv-c1. INTERACTIONS: see kv-c1. Not clinically reviewed."
+      "limitations": "TIER 4: historical or traditional use. This records a statement of traditional use from the abstract. It is not evidence of effect, and it does not reduce the harm recorded in kv-c1. TOXICITY: see kv-c1. CONTRAINDICATIONS: see kv-c1. INTERACTIONS: see kv-c1. Not clinically reviewed. GRADING: source type: narrative or clinical review (abstract read; no grade). Evidence grade stated by the cited source: none in the text read. Enum value 'traditional_only' records traditional use stated in the source; it is not evidence of efficacy. Not independently graded."
     }
   ],
   "sources": [

@@ -6,65 +6,83 @@
     {
       "id": "bo-c1-definition",
       "text": "MedlinePlus says colorectal cancer is cancer that develops in the tissues of the colon or rectum, which are parts of the large intestine. Cancer that begins in the colon is called colon cancer, cancer that begins in the rectum is called rectal cancer, and either may be called colorectal cancer. MedlinePlus says colorectal cancer may not cause symptoms, especially at first.",
-      "source_ids": ["src-medlineplus-colorectal-cancer"],
+      "source_ids": [
+        "src-medlineplus-colorectal-cancer"
+      ],
       "population": "All ages",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Definition from a US patient-information page with no evidence grade. The NHS bowel cancer text read did not give a definition, so NHS is not cited for it. Not clinically reviewed."
+      "limitations": "Definition from a US patient-information page with no evidence grade. The NHS bowel cancer text read did not give a definition, so NHS is not cited for it. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "bo-c2-symptoms",
       "text": "The NHS page says symptoms of bowel cancer include changes in poo (softer poo, or diarrhoea or constipation that is not usual), needing to poo more or less often than usual, blood in the poo (which may look red or black), bleeding from the bottom, often feeling the need to poo, tummy pain, a lump in the tummy, bloating, weight loss without trying, and feeling very tired or short of breath, which can be signs of anaemia caused by bowel cancer. MedlinePlus lists a change in bowel habits lasting more than a few days, diarrhoea, constipation, a feeling that the bowel does not empty completely, stool that is narrower or a different shape than usual, blood in the stool (bright red or very dark), frequent gas pains, bloating, fullness or cramps, weight loss for no known reason, and fatigue.",
-      "source_ids": ["src-nhs-bowel-cancer", "src-medlineplus-colorectal-cancer"],
+      "source_ids": [
+        "src-nhs-bowel-cancer",
+        "src-medlineplus-colorectal-cancer"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Symptom lists from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom lists from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "bo-c3-urgent-advice",
       "text": "The NHS page says a person with any symptoms of bowel cancer should get them checked. It lists calling 111 (or getting help from 111 online) for black or dark red poo and for bloody diarrhoea, and going to A&E for bleeding that will not stop from the bottom, a lot of blood, or large blood clots when pooing. It says not to drive to A&E, and to ask someone to drive or call 999 for an ambulance.",
-      "source_ids": ["src-nhs-bowel-cancer"],
+      "source_ids": [
+        "src-nhs-bowel-cancer"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK urgent advice recorded as the NHS page lists it and flagged for clinical review. The structured-data text did not carry the list headings, so the triggers are recorded without heading attribution. Not clinically reviewed."
+      "limitations": "UK urgent advice recorded as the NHS page lists it and flagged for clinical review. The structured-data text did not carry the list headings, so the triggers are recorded without heading attribution. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "bo-c4-causes-and-risk-factors",
       "text": "The NHS page says it is not always known what causes bowel cancer; it can be caused by genetic changes, lifestyle and environmental factors, and certain health conditions. It lists being over 50, smoking, being overweight, having a close relative with bowel cancer, having inflammatory bowel disease (Crohn's disease or ulcerative colitis), having bowel polyps, and having Lynch syndrome or familial adenomatous polyposis (FAP) as making bowel cancer more likely. MedlinePlus says the genetic changes that lead to colorectal cancer usually happen during life and that the exact cause is often unknown, and lists older age, a personal or family history, a history of adenomas (polyps that look abnormal under a microscope or are 1 centimeter or larger), a genetic syndrome such as FAP or Lynch syndrome, ulcerative colitis or Crohn disease for 8 years or more, three or more alcoholic drinks per day, smoking, being Black (MedlinePlus says Black people have an increased risk of colorectal cancer and of death from it), and obesity.",
-      "source_ids": ["src-nhs-bowel-cancer", "src-medlineplus-colorectal-cancer"],
+      "source_ids": [
+        "src-nhs-bowel-cancer",
+        "src-medlineplus-colorectal-cancer"
+      ],
       "population": "All ages; risk lists as each page gives them",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Risk-factor lists from two pages with no evidence grade and no risk ratios. The thresholds (over 50, 8 years, three drinks a day, 1 centimeter) are as each page states them and are flagged for clinical review. Not clinically reviewed."
+      "limitations": "Risk-factor lists from two pages with no evidence grade and no risk ratios. The thresholds (over 50, 8 years, three drinks a day, 1 centimeter) are as each page states them and are flagged for clinical review. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "bo-c5-screening-and-diagnosis",
       "text": "MedlinePlus says screening tests look for signs of disease before symptoms appear and can help find cancer early. It says most experts recommend starting screening at 45 and continuing until at least age 75, that people over 75 or at high risk should discuss the timing and test type with their provider, and that the tests include stool tests and procedures such as colonoscopy and flexible sigmoidoscopy. For diagnosis, MedlinePlus lists a physical exam, a digital rectal exam, the screening tests and a biopsy, and other blood and tissue tests. The NHS page says that if a GP refers a person to a specialist, the main test is a colonoscopy, in which a thin, flexible tube with a camera is used to look inside the bowel; it may be uncomfortable but should not be painful, a sedative and painkillers are offered, and a small sample of the bowel lining may be taken as a biopsy.",
-      "source_ids": ["src-medlineplus-colorectal-cancer", "src-nhs-bowel-cancer"],
+      "source_ids": [
+        "src-medlineplus-colorectal-cancer",
+        "src-nhs-bowel-cancer"
+      ],
       "population": "Adults; screening ages as the MedlinePlus page states them",
       "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Screening age and interval statements from a US page, recorded as stated and flagged for clinical review. The NHS national screening programme was not read and is not cited. Not clinically reviewed."
+      "limitations": "Screening age and interval statements from a US page, recorded as stated and flagged for clinical review. The NHS national screening programme was not read and is not cited. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "bo-c6-treatment-overview",
       "text": "The NHS page says the treatment for bowel cancer depends on the size of the cancer, whether it is in the colon, the rectum or both, whether it has spread to other parts of the body, whether it has certain genetic changes, and the person's age and general health. It says a person may be offered a combination of surgery, chemotherapy, radiotherapy and targeted medicines, and the NHS summary also lists immunotherapy as a treatment option. MedlinePlus says treatment options depend on age, general health, how serious the cancer is and which type of cancer it is.",
-      "source_ids": ["src-nhs-bowel-cancer", "src-medlineplus-colorectal-cancer"],
+      "source_ids": [
+        "src-nhs-bowel-cancer",
+        "src-medlineplus-colorectal-cancer"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. The MedlinePlus treatment section was not read in full, so nothing is recorded from it beyond the general options statement. No drug names, doses or outcome figures are recorded. Not clinically reviewed."
+      "limitations": "Treatment overview only. The MedlinePlus treatment section was not read in full, so nothing is recorded from it beyond the general options statement. No drug names, doses or outcome figures are recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "bo-c7-prevention",
       "text": "The NHS page says a person cannot always prevent bowel cancer, but can lower their chance by eating a healthy diet with at least 5 portions of fruit and vegetables a day, staying active and exercising regularly, losing weight if overweight, quitting smoking, drinking less alcohol, and eating less red and processed meat.",
-      "source_ids": ["src-nhs-bowel-cancer"],
+      "source_ids": [
+        "src-nhs-bowel-cancer"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Prevention advice from a patient-information page with no evidence grade. The 5-portion figure is recorded as the NHS page states it and is flagged for clinical review. Not clinically reviewed."
+      "limitations": "Prevention advice from a patient-information page with no evidence grade. The 5-portion figure is recorded as the NHS page states it and is flagged for clinical review. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

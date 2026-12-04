@@ -6,56 +6,74 @@
     {
       "id": "pc-c1-definition",
       "text": "MedlinePlus says prostate cancer begins in the cells of the prostate, a gland in the male reproductive system that lies just below the bladder and makes fluid that is part of semen. It says prostate cancer is one of the most common cancers, that it often grows very slowly and may not cause serious problems if it does not spread, and that it can sometimes grow quickly and spread, which is serious. The NHS page says anyone with a prostate can get prostate cancer and that the risk increases with age, mostly affecting men over 50.",
-      "source_ids": ["src-nhs-prostate-cancer", "src-medlineplus-prostate-cancer"],
+      "source_ids": [
+        "src-nhs-prostate-cancer",
+        "src-medlineplus-prostate-cancer"
+      ],
       "population": "People with a prostate; mostly men over 50 (NHS wording)",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pc-c2-symptoms",
       "text": "The NHS page says prostate cancer may not have symptoms at first, and that symptoms may appear later, such as problems with peeing (difficulty starting, straining, a weak flow, a stop-start stream, needing to pee urgently or often, feeling the bladder is not emptied, and needing to pee at night), erectile dysfunction, blood in the urine or semen, and lower back pain or weight loss without trying, which may be signs of advanced prostate cancer. MedlinePlus lists a weak, hard-to-start or stop-start urine stream, sudden urgent need to urinate, frequent urination especially at night, pain or burning when urinating, blood in the urine or semen, lower back, hip or pelvic pain that does not go away, and painful ejaculation. MedlinePlus says many of these symptoms may come from other common prostate problems that are not cancer, such as an enlarged prostate.",
-      "source_ids": ["src-nhs-prostate-cancer", "src-medlineplus-prostate-cancer"],
+      "source_ids": [
+        "src-nhs-prostate-cancer",
+        "src-medlineplus-prostate-cancer"
+      ],
       "population": "Men and people with a prostate",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Symptom lists from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom lists from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pc-c3-risk-factors",
       "text": "The NHS page lists being over 50, being from a Black African or African Caribbean background, having a family history of prostate cancer, and having a close relative who has had pancreatic, breast or ovarian cancer, particularly at a young age, as making prostate cancer more likely, because it is sometimes caused by the same inherited genes. MedlinePlus lists older age (it says prostate cancer is rare under age 50), a parent, sibling or child who has or has had prostate cancer, and race, saying African Americans are more likely to get prostate cancer, to get it at a younger age, to have more serious prostate cancer and to die from it.",
-      "source_ids": ["src-nhs-prostate-cancer", "src-medlineplus-prostate-cancer"],
+      "source_ids": [
+        "src-nhs-prostate-cancer",
+        "src-medlineplus-prostate-cancer"
+      ],
       "population": "Men and people with a prostate",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Risk-factor lists from two pages with no evidence grade and no risk ratios. The age threshold (over 50) is as the NHS page states it and is flagged for clinical review. Not clinically reviewed."
+      "limitations": "Risk-factor lists from two pages with no evidence grade and no risk ratios. The age threshold (over 50) is as the NHS page states it and is flagged for clinical review. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pc-c4-psa-test-and-when-to-seek-help",
       "text": "The NHS page says a person should speak to a GP if they have trouble peeing or other symptoms of prostate cancer, if they are over 40 and genetic tests have shown a faulty version of the BRCA2 gene, or if they are worried about their risk even without symptoms. It says a person can ask their GP about a PSA blood test, which shows whether there are problems with the prostate even without symptoms, and that the GP will consider the cancer risk to decide whether the test is right for them. MedlinePlus says a high PSA blood level may be a sign of prostate cancer but that many other things can also cause a high PSA level.",
-      "source_ids": ["src-nhs-prostate-cancer", "src-medlineplus-prostate-cancer"],
+      "source_ids": [
+        "src-nhs-prostate-cancer",
+        "src-medlineplus-prostate-cancer"
+      ],
       "population": "Men and people with a prostate",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "PSA testing is described as each page states it. No decision threshold, benefit or harm figure is recorded. The PSA decision is a clinical review item. Not clinically reviewed."
+      "limitations": "PSA testing is described as each page states it. No decision threshold, benefit or harm figure is recorded. The PSA decision is a clinical review item. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pc-c5-diagnosis",
       "text": "The NHS page says that if a person is referred to a specialist because they might have prostate cancer, they will have an MRI scan for a clearer view of the prostate, and that a biopsy (a small needle put into the prostate to take a tissue sample) may be suggested if more information is needed; a biopsy and scans such as MRI can confirm whether there is prostate cancer and what stage it is at. MedlinePlus lists a digital rectal exam, a PSA blood test, and imaging tests using ultrasound or MRI, and says that if these suggest prostate cancer the next step is usually a prostate biopsy, which is the only way to diagnose prostate cancer, using a hollow needle to remove prostate tissue that is examined under a microscope.",
-      "source_ids": ["src-nhs-prostate-cancer", "src-medlineplus-prostate-cancer"],
+      "source_ids": [
+        "src-nhs-prostate-cancer",
+        "src-medlineplus-prostate-cancer"
+      ],
       "population": "Men and people with a prostate",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Diagnostic descriptions from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Diagnostic descriptions from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pc-c6-treatment-overview",
       "text": "The NHS page says prostate cancer does not always need treatment: if it has not spread, the care team may suggest monitoring to see whether it is growing, and the treatments are surgery, radiotherapy and hormone therapy, with chemotherapy if the cancer has spread. MedlinePlus says options depend on age, general health and how serious the cancer is. It describes observation, mostly for older men whose cancer is unlikely to grow quickly and who have no symptoms or have other medical conditions (watchful waiting, with treatment only for symptoms, or active surveillance, with regular tests and treatment if the cancer starts to grow), surgery to remove the prostate if the cancer has not spread outside it, radiation therapy, hormone therapy (medicines, or surgery to remove the testicles), chemotherapy, and targeted therapy.",
-      "source_ids": ["src-nhs-prostate-cancer", "src-medlineplus-prostate-cancer"],
+      "source_ids": [
+        "src-nhs-prostate-cancer",
+        "src-medlineplus-prostate-cancer"
+      ],
       "population": "Men and people with a prostate",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. No drug names, doses, surveillance intervals or outcome figures are recorded. Not clinically reviewed."
+      "limitations": "Treatment overview only. No drug names, doses, surveillance intervals or outcome figures are recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

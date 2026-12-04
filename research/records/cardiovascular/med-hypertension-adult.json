@@ -6,65 +6,82 @@
     {
       "id": "htn-c1-no-symptoms",
       "text": "High blood pressure usually has no symptoms, so the only way to know is to have blood pressure measured.",
-      "source_ids": ["src-medlineplus-hbp", "src-nhs-hbp"],
+      "source_ids": [
+        "src-medlineplus-hbp",
+        "src-nhs-hbp"
+      ],
       "population": "General adult population, as described on both pages",
       "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England); both pages state the same point",
       "evidence": "insufficient",
-      "limitations": "Descriptive statement from two patient-information pages. Neither page gives an evidence grade, so no evidence grade is assigned here. Not clinically reviewed."
+      "limitations": "Descriptive statement from two patient-information pages. Neither page gives an evidence grade, so no evidence grade is assigned here. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "htn-c2-us-categories",
       "text": "MedlinePlus classifies blood pressure as: normal, below 120 systolic and below 80 diastolic; elevated, 120-129 systolic and below 80 diastolic; stage 1, 130-139 systolic or 80-89 diastolic; stage 2, 140 systolic or higher or 90 diastolic or higher.",
-      "source_ids": ["src-medlineplus-hbp"],
+      "source_ids": [
+        "src-medlineplus-hbp"
+      ],
       "population": "Adults; the page says children and teens are compared with age, height and sex norms",
       "jurisdiction": "US (MedlinePlus page, NLM)",
       "evidence": "conflicting",
-      "limitations": "CONFLICT: the NHS page gives different thresholds for diagnosis (see htn-c3-uk-thresholds). Both are recorded; neither is chosen as the applicable standard. Not clinically reviewed."
+      "limitations": "CONFLICT: the NHS page gives different thresholds for diagnosis (see htn-c3-uk-thresholds). Both are recorded; neither is chosen as the applicable standard. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
     },
     {
       "id": "htn-c3-uk-thresholds",
       "text": "The NHS page states that a person is usually considered to have high blood pressure if the reading is 140/90 or higher when checked by a healthcare professional, or 135/85 or higher when checked at home.",
-      "source_ids": ["src-nhs-hbp"],
+      "source_ids": [
+        "src-nhs-hbp"
+      ],
       "population": "Adults, as described on the page",
       "jurisdiction": "UK (NHS England)",
       "evidence": "conflicting",
-      "limitations": "CONFLICT: differs from the MedlinePlus categories (htn-c2-us-categories) for the same condition. Both are recorded; neither is chosen. Not clinically reviewed."
+      "limitations": "CONFLICT: differs from the MedlinePlus categories (htn-c2-us-categories) for the same condition. Both are recorded; neither is chosen. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
     },
     {
       "id": "htn-c4-hypertensive-crisis",
       "text": "MedlinePlus lists a hypertensive crisis (dangerously high blood pressure) as a reading higher than 180 systolic and higher than 120 diastolic, and states that medical care should be sought right away.",
-      "source_ids": ["src-medlineplus-hbp"],
+      "source_ids": [
+        "src-medlineplus-hbp"
+      ],
       "population": "Adults, as described on the page",
       "jurisdiction": "US (MedlinePlus page, NLM)",
       "evidence": "insufficient",
-      "limitations": "Descriptive threshold from a patient-information page with no evidence grade. The NHS page in this session gave no crisis threshold, so no comparison is possible. Not clinically reviewed."
+      "limitations": "Descriptive threshold from a patient-information page with no evidence grade. The NHS page in this session gave no crisis threshold, so no comparison is possible. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "htn-c5-types",
       "text": "There are two main types of high blood pressure: primary (essential), the most common, which develops over time with age; and secondary, caused by another medical condition or by certain medicines, which usually improves when the cause is treated or the medicine stopped.",
-      "source_ids": ["src-medlineplus-hbp"],
+      "source_ids": [
+        "src-medlineplus-hbp"
+      ],
       "population": "Adults",
       "jurisdiction": "US (MedlinePlus page, NLM)",
       "evidence": "insufficient",
-      "limitations": "Classification statement from a patient-information page with no evidence grade. Not clinically reviewed."
+      "limitations": "Classification statement from a patient-information page with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "htn-c6-risks",
       "text": "Persistently high blood pressure can lead to heart attack, stroke, heart failure and kidney failure (MedlinePlus). The NHS page also names heart disease, kidney disease and vascular dementia as risks.",
-      "source_ids": ["src-medlineplus-hbp", "src-nhs-hbp"],
+      "source_ids": [
+        "src-medlineplus-hbp",
+        "src-nhs-hbp"
+      ],
       "population": "Adults",
       "jurisdiction": "US (MedlinePlus) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Descriptive list of complications from two patient-information pages. Neither page gives an evidence grade or a risk figure, so no incidence or risk number is recorded. Not clinically reviewed."
+      "limitations": "Descriptive list of complications from two patient-information pages. Neither page gives an evidence grade or a risk figure, so no incidence or risk number is recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "htn-c7-treatment-overview",
       "text": "Treatment combines heart-healthy lifestyle changes with medicines when lifestyle changes alone do not control the blood pressure; some people need more than one type of medicine. The NHS page states that most blood pressure medicines are taken once a day as tablets.",
-      "source_ids": ["src-medlineplus-hbp", "src-nhs-hbp"],
+      "source_ids": [
+        "src-medlineplus-hbp",
+        "src-nhs-hbp"
+      ],
       "population": "Adults",
       "jurisdiction": "US (MedlinePlus) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. No drug names, doses or thresholds for starting medicine are recorded, because none were stated in a form this record can cite. Medicine choice depends on the page's stated factors (blood pressure level, age, ethnicity), and this record does not rank them. Not clinically reviewed."
+      "limitations": "Treatment overview only. No drug names, doses or thresholds for starting medicine are recorded, because none were stated in a form this record can cite. Medicine choice depends on the page's stated factors (blood pressure level, age, ethnicity), and this record does not rank them. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

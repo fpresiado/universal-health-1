@@ -6,83 +6,108 @@
     {
       "id": "dep-c1-definition",
       "text": "Depressive disorder (depression) is a common mental disorder involving a depressed mood or loss of pleasure or interest in activities for long periods; it is different from regular mood changes and feelings about everyday life (WHO). MedlinePlus describes depression as a serious mood disorder that can affect how a person thinks, feels and carries out everyday life. The NHS page says depression symptoms range from mild to severe.",
-      "source_ids": ["src-who-depression", "src-medlineplus-depression", "src-nhs-depression"],
+      "source_ids": [
+        "src-who-depression",
+        "src-medlineplus-depression",
+        "src-nhs-depression"
+      ],
       "population": "All ages",
       "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Definition from three pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definition from three pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dep-c2-burden",
-      "text": "The WHO fact sheet states that in 2023 an estimated 4% of the population experienced depression, including 5.2% of adults (4.1% of men and 6.2% of women), and that about 322 million people in the world have depression. It states that depression is about 1.5 times more common among women than among men, and that more than 10% of pregnant women and women who have just given birth experience depression. It states that in high-income countries only about one third of people with depression receive mental health treatment.",
-      "source_ids": ["src-who-depression"],
+      "text": "The WHO fact sheet states that in 2023 an estimated share of the population experienced depression, with the page's sex and age breakdowns not recorded here, and that about 322 million people in the world have depression. It states that depression is about 1.5 times more common among women than among men, and gives a share of pregnant women and women who have just given birth who experience depression; the figure is not recorded here. It states that in high-income countries only about one third of people with depression receive mental health treatment.",
+      "source_ids": [
+        "src-who-depression"
+      ],
       "population": "All ages; the sex and pregnancy figures apply to adults and to women",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures as stated on the WHO fact sheet dated 11 September 2026. Not checked against the underlying data tables, which were not read. Not clinically reviewed."
+      "limitations": "Figures as stated on the WHO fact sheet dated 11 September 2026. Not checked against the underlying data tables, which were not read. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dep-c3-suicide-burden",
       "text": "The WHO fact sheet states that in 2021 an estimated 727 000 people lost their lives to suicide, that suicide is the third leading cause of death in 15 to 29-year-olds, and that depression can lead to suicide.",
-      "source_ids": ["src-who-depression"],
+      "source_ids": [
+        "src-who-depression"
+      ],
       "population": "All ages, global; the third-leading-cause figure applies to 15 to 29-year-olds",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures as stated on the WHO fact sheet. The 2021 figure is the year the page gives; no more recent figure was read. Not clinically reviewed."
+      "limitations": "Figures as stated on the WHO fact sheet. The 2021 figure is the year the page gives; no more recent figure was read. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dep-c4-symptoms",
       "text": "A depressive episode involves a depressed mood (feeling sad, irritable or empty) and loss of pleasure or interest, lasting most of the day, nearly every day, for at least two weeks. Other symptoms can include poor concentration, excessive guilt or low self-worth, hopelessness about the future, thoughts of dying or suicide, disrupted sleep, changes in appetite or weight, and tiredness or low energy (WHO). MedlinePlus lists similar symptoms, including aches and pains, headaches, digestive problems, and increasing use of alcohol or drugs. MedlinePlus notes that symptoms may be different in older adults.",
-      "source_ids": ["src-who-depression", "src-medlineplus-depression"],
+      "source_ids": [
+        "src-who-depression",
+        "src-medlineplus-depression"
+      ],
       "population": "All ages; the MedlinePlus page describes a different presentation in older adults",
       "jurisdiction": "Global (WHO) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Symptom descriptions from two pages with no evidence grade. The NHS page says a low mood may improve after a short period of time, rather than being a sign of depression; that statement is not part of this claim's text. Not clinically reviewed."
+      "limitations": "Symptom descriptions from two pages with no evidence grade. The NHS page says a low mood may improve after a short period of time, rather than being a sign of depression; that statement is not part of this claim's text. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dep-c5-diagnosis",
       "text": "MedlinePlus says diagnosis includes a medical history and a physical exam, and that medical tests may be done to rule out other medical conditions. It states that symptoms must occur most of the day, nearly every day, for at least two weeks, and that one of the symptoms must be a depressed mood or loss of interest. It notes that certain medicines and medical conditions (such as viruses or thyroid disorders) may cause symptoms like depression.",
-      "source_ids": ["src-medlineplus-depression"],
+      "source_ids": [
+        "src-medlineplus-depression"
+      ],
       "population": "All ages",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Diagnostic description from a US patient-information page with no evidence grade. Diagnostic criteria are described in the page's own words and are not checked against the classification document. Not clinically reviewed."
+      "limitations": "Diagnostic description from a US patient-information page with no evidence grade. Diagnostic criteria are described in the page's own words and are not checked against the classification document. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dep-c6-causes-risk",
       "text": "WHO states that depression results from a complex interaction of social, psychological and biological factors, and that people who have lived through abuse, severe losses or other stressful events are more likely to develop it. The NHS page lists life-changing events such as bereavement, losing a job or giving birth as possible triggers, and says that people with a family history of depression are more likely to experience it, but that a person can also become depressed for no obvious reason.",
-      "source_ids": ["src-who-depression", "src-nhs-depression"],
+      "source_ids": [
+        "src-who-depression",
+        "src-nhs-depression"
+      ],
       "population": "All ages",
       "jurisdiction": "Global (WHO) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Risk factors as stated on two pages with no evidence grade and no risk ratios. Not clinically reviewed."
+      "limitations": "Risk factors as stated on two pages with no evidence grade and no risk ratios. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dep-c7-treatment-overview",
       "text": "WHO states that psychological treatments are the first treatments for depression and can be combined with antidepressant medicines in moderate and severe depression; antidepressant medicines are not needed for mild depression. Talk therapy can happen in person or online. The NHS page says that if a person has mild depression, the doctor may suggest 'watchful waiting', with lifestyle measures such as exercise and guided self-help, and that talking therapies such as cognitive behavioural therapy (CBT) may also be used; for moderate to severe depression, a combination of talking therapy and antidepressants is often recommended. MedlinePlus lists medicines and psychotherapy (talk therapy) as the main treatments and says depression may need long-term treatment.",
-      "source_ids": ["src-who-depression", "src-nhs-depression", "src-medlineplus-depression"],
+      "source_ids": [
+        "src-who-depression",
+        "src-nhs-depression",
+        "src-medlineplus-depression"
+      ],
       "population": "Adults; the NHS and WHO pages both address the severity-based approach",
       "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview from three pages with no evidence grade. The WHO page names fluoxetine as an SSRI example; it is recorded as a name only, with no dose or duration. Medicine dosing is a clinical review item. Not clinically reviewed."
+      "limitations": "Treatment overview from three pages with no evidence grade. The WHO page names fluoxetine as an SSRI example; it is recorded as a name only, with no dose or duration. Medicine dosing is a clinical review item. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dep-c8-medicine-cautions",
       "text": "MedlinePlus says antidepressant medicines may help control symptoms, that a person may need to try several medicines to find the one that works best, that medicine may take time to work and can have side effects, and that a person should not stop taking medicine without first talking with their provider.",
-      "source_ids": ["src-medlineplus-depression"],
+      "source_ids": [
+        "src-medlineplus-depression"
+      ],
       "population": "Adults",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Cautions from a US patient-information page with no evidence grade. No side-effect rates are recorded. Not clinically reviewed."
+      "limitations": "Cautions from a US patient-information page with no evidence grade. No side-effect rates are recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "dep-c9-crisis",
       "text": "WHO states that depression can lead to suicide, and both WHO and MedlinePlus list thoughts of dying or suicide among depression symptoms. MedlinePlus says that a person who has thoughts of hurting themselves or attempting suicide should get help right away, and dial 911 if it is an emergency.",
-      "source_ids": ["src-who-depression", "src-medlineplus-depression"],
+      "source_ids": [
+        "src-who-depression",
+        "src-medlineplus-depression"
+      ],
       "population": "All ages",
       "jurisdiction": "Global (WHO) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Safety statement with no evidence grade. The 911 instruction is US wording from MedlinePlus. No UK or WHO helpline number was read for this record, so none is recorded; local crisis numbers must be checked per jurisdiction before being added. Not clinically reviewed."
+      "limitations": "Safety statement with no evidence grade. The 911 instruction is US wording from MedlinePlus. No UK or WHO helpline number was read for this record, so none is recorded; local crisis numbers must be checked per jurisdiction before being added. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

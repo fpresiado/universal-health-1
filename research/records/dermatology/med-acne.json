@@ -6,47 +6,58 @@
     {
       "id": "ac-c1-definition",
       "text": "The NHS page describes acne as a common skin condition causing spots that can range from mild to severe, usually affecting the face, chest and back. MedlinePlus describes acne as a common skin disease that causes pimples, which form when hair follicles under the skin clog up, most often on the face, neck, back, chest and shoulders. MedlinePlus says anyone can get acne, it is common in teenagers and young adults, it is not serious, but it can cause scars.",
-      "source_ids": ["src-nhs-acne", "src-medlineplus-acne"],
+      "source_ids": [
+        "src-nhs-acne",
+        "src-medlineplus-acne"
+      ],
       "population": "All ages; common in teenagers and young adults (MedlinePlus)",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ac-c2-symptoms-and-types",
       "text": "The NHS page says acne can range from mild, with a few spots, to severe, with deep painful lumps under the skin. Symptoms can include oily or greasy skin, spots, large sometimes painful lumps under the skin, changes to skin colour and texture or scars from spots, and skin that may feel hot or painful to touch. The NHS page says acne can affect mental health, causing anxiety, depression and low self-esteem. It lists the types of spot as whiteheads (small bumps the same colour as the skin), blackheads (black or brown spots, usually flat), papules (raised bumps, pink or red on white skin), pustules (raised bumps filled with pus), and nodules and cysts (larger lumps under the skin that may be painful). It says acne can leave scars such as ice-pick or boxcar scars.",
-      "source_ids": ["src-nhs-acne"],
+      "source_ids": [
+        "src-nhs-acne"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Symptom and type descriptions from a patient-information page with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom and type descriptions from a patient-information page with no evidence grade. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ac-c3-causes-and-myths",
       "text": "MedlinePlus says no one knows exactly what causes acne, and that hormone changes, such as those during the teenage years and pregnancy, probably play a role. It says chocolate and greasy foods are often blamed, but there is little evidence that foods have much effect on acne in most people; that dirty skin does not cause acne, because blackheads and pimples are not caused by dirt; and that stress does not cause acne but can make it worse.",
-      "source_ids": ["src-medlineplus-acne"],
+      "source_ids": [
+        "src-medlineplus-acne"
+      ],
       "population": "All ages",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Causes and myths from a US patient-information page with no evidence grade. The NHS cause description was not read, so only MedlinePlus is cited here. Not clinically reviewed."
+      "limitations": "Causes and myths from a US patient-information page with no evidence grade. The NHS cause description was not read, so only MedlinePlus is cited here. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ac-c4-self-care",
       "text": "The NHS page advises washing the skin twice a day with a gentle cleanser, removing make-up at the end of the day, using non-comedogenic skin and make-up products (which will not clog pores), and wearing loose, breathable clothing if acne is on the body, especially when exercising or sweating. It advises not to pick or squeeze spots, because this can cause scars, and not to scrub the skin. It suggests treatments applied to the skin such as salicylic acid or benzoyl peroxide, with advice from a pharmacist. A pharmacist may recommend supplements in tablet form such as zinc, niacinamide and vitamin A.",
-      "source_ids": ["src-nhs-acne"],
+      "source_ids": [
+        "src-nhs-acne"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Self-care advice from a patient-information page with no evidence grade. The named oral supplements (zinc, niacinamide, vitamin A) are recorded as the page names them, with no doses, and are flagged for clinical review. Not clinically reviewed."
+      "limitations": "Self-care advice from a patient-information page with no evidence grade. The named oral supplements (zinc, niacinamide, vitamin A) are recorded as the page names them, with no doses, and are flagged for clinical review. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ac-c5-when-to-seek-help",
       "text": "The NHS page says a person may need to see a GP for acne, who can offer treatment and advice. It says to see a GP if the acne has not got better after treating it at home, if there are lots of spots or the spots are deep, painful or causing scars, if there are signs of a skin infection (such as hot, swollen and red skin), or if acne is affecting mental health. It says a GP may offer treatments that need a prescription or refer to a skin specialist (dermatologist).",
-      "source_ids": ["src-nhs-acne"],
+      "source_ids": [
+        "src-nhs-acne"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Care-seeking advice recorded as the NHS page states it. The page gives non-urgent advice only. Not clinically reviewed."
+      "limitations": "Care-seeking advice recorded as the NHS page states it. The page gives non-urgent advice only. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

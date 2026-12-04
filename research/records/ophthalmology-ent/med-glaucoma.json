@@ -6,65 +6,85 @@
     {
       "id": "gl-c1-definition",
       "text": "The NHS page describes glaucoma as an eye condition in which the main nerve connecting the eye to the brain becomes damaged. It is most common in adults aged 50 and over and can cause vision loss if not diagnosed and treated early. MedlinePlus describes glaucoma as a group of diseases that can damage the optic nerve of one or both eyes and says the most common type is open-angle glaucoma, with angle-closure and congenital glaucoma less common.",
-      "source_ids": ["src-nhs-glaucoma", "src-medlineplus-glaucoma"],
+      "source_ids": [
+        "src-nhs-glaucoma",
+        "src-medlineplus-glaucoma"
+      ],
       "population": "Adults; the NHS page says it is most common in adults aged 50 and over",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gl-c2-symptoms",
       "text": "The NHS page says glaucoma does not usually have symptoms, develops slowly over many years and is usually picked up during routine eye tests. It usually affects both eyes, sometimes worse in one. Sometimes glaucoma develops suddenly and can cause intense eye pain, a red eye, tenderness around the eyes, rainbow-coloured circles around bright lights, blurred vision, nausea and sickness, and headache. MedlinePlus says glaucoma may cause no symptoms at first, and that without treatment peripheral (side) vision is lost slowly, sometimes described as tunnel vision, and that straight-ahead vision can eventually be lost.",
-      "source_ids": ["src-nhs-glaucoma", "src-medlineplus-glaucoma"],
+      "source_ids": [
+        "src-nhs-glaucoma",
+        "src-medlineplus-glaucoma"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Symptom descriptions from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom descriptions from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gl-c3-urgent-advice",
       "text": "The NHS page says a person should see a GP or optician if they have any concerns about their vision, and should call 999 or go to A&E if they develop symptoms of glaucoma suddenly, because this is a medical emergency that may need immediate treatment. It says not to drive to A&E. MedlinePlus says sudden symptoms of intense eye pain, blurry vision, red eyes or nausea may be symptoms of angle-closure glaucoma, and that the person should go to an eye care provider or an emergency room right away.",
-      "source_ids": ["src-nhs-glaucoma", "src-medlineplus-glaucoma"],
+      "source_ids": [
+        "src-nhs-glaucoma",
+        "src-medlineplus-glaucoma"
+      ],
       "population": "All ages (adults in practice)",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Emergency wording recorded as the two pages state it and flagged for clinical review. This is not a clinical instruction. Not clinically reviewed."
+      "limitations": "Emergency wording recorded as the two pages state it and flagged for clinical review. This is not a clinical instruction. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gl-c4-causes-and-risk-groups",
       "text": "The NHS page says glaucoma is usually caused by a build-up of pressure in the eye when its fluid cannot drain as it should, which damages the optic nerve; it notes that the pressure can sometimes be in the normal range and damage still occurs, and that it is not always known why. It lists higher risk for people over 50, those with a brother, sister or parent with glaucoma, people from a Black African, Caribbean or Asian background, and people with other conditions such as short-sightedness, long-sightedness or diabetes. It describes primary glaucoma (the most common type, developing slowly), secondary glaucoma (usually caused by another condition or eye injury) and childhood glaucoma (rare). MedlinePlus says experts are not sure what causes glaucoma, that the most common types happen when fluid pressure inside the eye slowly rises and damages the optic nerve, and that some people develop glaucoma with normal eye pressure. MedlinePlus lists higher risk for Black or African American people over 40, people over 60 (especially Hispanic or Latino), people with a family history, and people with high blood pressure or diabetes.",
-      "source_ids": ["src-nhs-glaucoma", "src-medlineplus-glaucoma"],
+      "source_ids": [
+        "src-nhs-glaucoma",
+        "src-medlineplus-glaucoma"
+      ],
       "population": "Adults; higher-risk groups as each page names them",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Risk groups recorded as each page names them; the two lists differ in scope and are not reconciled. No risk ratios recorded. Not clinically reviewed."
+      "limitations": "Risk groups recorded as each page names them; the two lists differ in scope and are not reconciled. No risk ratios recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gl-c5-diagnosis-and-eye-tests",
       "text": "The NHS page says glaucoma is usually found during a routine eye test, that a person told they have glaucoma should be referred to an ophthalmologist for further tests, and that everyone should have eye tests at least every 2 years, with more frequent tests advised for people at higher risk. It says some people can have free NHS sight tests. MedlinePlus says a comprehensive eye exam can show whether a person has glaucoma and includes a dilated eye exam, visual field testing and tonometry, which measures the pressure inside the eye. It says people at higher risk should have comprehensive eye exams every one to two years, and that people at higher risk because of diabetes or high blood pressure should have a dilated eye exam at least once a year.",
-      "source_ids": ["src-nhs-glaucoma", "src-medlineplus-glaucoma"],
+      "source_ids": [
+        "src-nhs-glaucoma",
+        "src-medlineplus-glaucoma"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Testing intervals are recorded as each page states them and are flagged for clinical review. Not clinically reviewed."
+      "limitations": "Testing intervals are recorded as each page states them and are flagged for clinical review. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gl-c6-treatment-overview",
       "text": "The NHS page says there is currently no cure for glaucoma, but treatments can slow the damage and help stop vision getting worse, and that the treatment depends on how sight is affected and the type of glaucoma. The main treatments listed are eye drops to reduce fluid in the eye and help it drain, laser treatment, and surgery (several types). It says follow-up appointments are important. MedlinePlus says early treatment helps protect the eyes, that there is no cure but glaucoma can usually be controlled, that prescription eye drops are the most common treatment, and that oral medicines, laser treatment or surgery may also be used, sometimes in combination.",
-      "source_ids": ["src-nhs-glaucoma", "src-medlineplus-glaucoma"],
+      "source_ids": [
+        "src-nhs-glaucoma",
+        "src-medlineplus-glaucoma"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. No drug names, doses or laser or surgical parameters are recorded. Not clinically reviewed."
+      "limitations": "Treatment overview only. No drug names, doses or laser or surgical parameters are recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "gl-c7-prevention",
       "text": "MedlinePlus says there is no way to prevent glaucoma, that eye exams can find glaucoma or other eye problems before they affect vision, and that a person who has glaucoma should continue with treatment to stop their vision getting worse.",
-      "source_ids": ["src-medlineplus-glaucoma"],
+      "source_ids": [
+        "src-medlineplus-glaucoma"
+      ],
       "population": "All ages",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Prevention statement from a US patient-information page with no evidence grade. The NHS page was not read for prevention. Not clinically reviewed."
+      "limitations": "Prevention statement from a US patient-information page with no evidence grade. The NHS page was not read for prevention. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

@@ -6,65 +6,84 @@
     {
       "id": "oa-c1-definition",
       "text": "The NHS page says osteoarthritis is a condition that causes joints to become painful and stiff, and that it is the most common type of arthritis in the UK. MedlinePlus says osteoarthritis (OA) is a type of arthritis that affects only the joints, usually of the hands, knees, hips, neck and lower back, and is the most common type of arthritis. MedlinePlus describes cartilage on the ends of the bones breaking down and becoming rough, sometimes with bone spurs.",
-      "source_ids": ["src-nhs-osteoarthritis", "src-medlineplus-osteoarthritis"],
+      "source_ids": [
+        "src-nhs-osteoarthritis",
+        "src-medlineplus-osteoarthritis"
+      ],
       "population": "Adults; the risk rises with age",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Definitions from two patient-information pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definitions from two patient-information pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "oa-c2-burden",
       "text": "The WHO musculoskeletal conditions fact sheet lists osteoarthritis among the contributors to the overall burden of musculoskeletal conditions, with 528 million people and 19 million years lived with disability (YLDs) as stated on the page.",
-      "source_ids": ["src-who-musculoskeletal"],
+      "source_ids": [
+        "src-who-musculoskeletal"
+      ],
       "population": "All ages, global",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures as stated on the WHO page. The year of the estimate was not identified in the text read and is not recorded; the page date recorded in the source entry is the first date string found in the page text and must be checked. Not checked against the underlying data. Not clinically reviewed."
+      "limitations": "Figures as stated on the WHO page. The year of the estimate was not identified in the text read and is not recorded; the page date recorded in the source entry is the first date string found in the page text and must be checked. Not checked against the underlying data. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "oa-c3-symptoms",
       "text": "The NHS page says the main symptoms are joint pain and stiffness and problems moving the joint, with some people also having swelling, tenderness, and a grating or crackling sound when moving the joint. Symptoms can be mild and come and go, or be more continuous and severe. The NHS page says osteoarthritis most often causes problems in the knees, hips and small joints of the hands. MedlinePlus lists pain when moving that often gets better with rest, stiffness especially for the first 30 minutes after getting up, swollen joints after heavy use, less movement than normal, and a joint that feels loose or unstable, and says not everyone has pain.",
-      "source_ids": ["src-nhs-osteoarthritis", "src-medlineplus-osteoarthritis"],
+      "source_ids": [
+        "src-nhs-osteoarthritis",
+        "src-medlineplus-osteoarthritis"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Symptom descriptions from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom descriptions from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "oa-c4-diagnosis",
       "text": "The NHS page says a GP asks about symptoms and examines the joints, and may suspect osteoarthritis in a person aged 45 or older whose joint pain gets worse with use and whose morning stiffness is absent or lasts less than 30 minutes. It says X-rays or blood tests are not usually necessary but may be used to rule out other causes. MedlinePlus says there is no specific test for osteoarthritis; the provider asks about symptoms and medical history, does a physical exam, may use X-rays or other imaging, and may order lab tests to make sure another problem is not causing the symptoms.",
-      "source_ids": ["src-nhs-osteoarthritis", "src-medlineplus-osteoarthritis"],
+      "source_ids": [
+        "src-nhs-osteoarthritis",
+        "src-medlineplus-osteoarthritis"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Diagnostic descriptions from two pages with no evidence grade. The NHS age and stiffness criteria are recorded as the page states them and are not checked against a classification document. Not clinically reviewed."
+      "limitations": "Diagnostic descriptions from two pages with no evidence grade. The NHS age and stiffness criteria are recorded as the page states them and are not checked against a classification document. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "oa-c5-risk-factors",
       "text": "The NHS page lists joint injury, other conditions (secondary arthritis, for example after rheumatoid arthritis or gout), age, family history, obesity and being a woman as things that may increase the risk. MedlinePlus lists ageing, being overweight, a past injury or surgery on a joint, overusing a joint in sports or activity, a joint that does not line up correctly, and a family history; it says that after age 50 the condition is more common in women than in men.",
-      "source_ids": ["src-nhs-osteoarthritis", "src-medlineplus-osteoarthritis"],
+      "source_ids": [
+        "src-nhs-osteoarthritis",
+        "src-medlineplus-osteoarthritis"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Risk-factor lists from two pages with no evidence grade and no risk ratios. Not clinically reviewed."
+      "limitations": "Risk-factor lists from two pages with no evidence grade and no risk ratios. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "oa-c6-course-and-treatment",
       "text": "The NHS page says osteoarthritis is a long-term condition that cannot be cured, but that it does not necessarily get worse over time and can sometimes gradually improve. For mild symptoms it lists regular exercise, losing weight if overweight, suitable footwear and devices to reduce strain on the joints. For more severe symptoms it lists painkillers and a structured exercise plan with a physiotherapist, and says that in a small number of cases where other treatments have not helped or the damage is severe, surgery may repair, strengthen or replace a joint. MedlinePlus says there is no cure for osteoarthritis, that it usually gets worse slowly, and that a lot can be done to manage the symptoms.",
-      "source_ids": ["src-nhs-osteoarthritis", "src-medlineplus-osteoarthritis"],
+      "source_ids": [
+        "src-nhs-osteoarthritis",
+        "src-medlineplus-osteoarthritis"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. The two pages differ on whether the condition gets worse over time (NHS: does not necessarily; MedlinePlus: usually gets worse slowly); both are recorded as stated and are not reconciled. No painkiller names, doses or durations are recorded; medicine use is a clinical review item. Not clinically reviewed."
+      "limitations": "Treatment overview only. The two pages differ on whether the condition gets worse over time (NHS: does not necessarily; MedlinePlus: usually gets worse slowly); both are recorded as stated and are not reconciled. No painkiller names, doses or durations are recorded; medicine use is a clinical review item. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "oa-c7-prevention",
       "text": "The NHS page says osteoarthritis cannot be fully prevented, but the risk may be reduced by avoiding injury and living a healthy lifestyle. It says that exercise or a job that puts frequent strain on the joints can increase the risk, and recommends at least 150 minutes of moderate aerobic activity (such as cycling or fast walking) every week, plus strength exercises on 2 or more days each week that work the major muscle groups, and maintaining good posture.",
-      "source_ids": ["src-nhs-osteoarthritis"],
+      "source_ids": [
+        "src-nhs-osteoarthritis"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "General activity recommendation from a patient-information page with no evidence grade; it is not a personalised exercise prescription. Not clinically reviewed."
+      "limitations": "General activity recommendation from a patient-information page with no evidence grade; it is not a personalised exercise prescription. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

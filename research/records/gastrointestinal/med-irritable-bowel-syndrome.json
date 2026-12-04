@@ -6,56 +6,72 @@
     {
       "id": "ibs-c1-definition-symptoms",
       "text": "MedlinePlus describes irritable bowel syndrome (IBS) as a problem that affects the large intestine, causing abdominal cramping, bloating and a change in bowel habits; some people have constipation, some diarrhoea, and others go back and forth between the two, and it does not harm the intestines. The NHS page says the symptoms of IBS include bloating, stomach cramps and diarrhoea, which often come and go and are usually worse after eating.",
-      "source_ids": ["src-medlineplus-irritable-bowel-syndrome", "src-nhs-irritable-bowel-syndrome"],
+      "source_ids": [
+        "src-medlineplus-irritable-bowel-syndrome",
+        "src-nhs-irritable-bowel-syndrome"
+      ],
       "population": "Adults",
       "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Symptom descriptions from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom descriptions from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ibs-c2-who-is-affected",
       "text": "MedlinePlus states that IBS is common, affects about twice as many women as men, and is most often found in people younger than 45 years.",
-      "source_ids": ["src-medlineplus-irritable-bowel-syndrome"],
+      "source_ids": [
+        "src-medlineplus-irritable-bowel-syndrome"
+      ],
       "population": "All ages; the age and sex statements are as stated on the page",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Statement from a US patient-information page with no evidence grade and no prevalence figures. Not clinically reviewed."
+      "limitations": "Statement from a US patient-information page with no evidence grade and no prevalence figures. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ibs-c3-diagnosis",
       "text": "The NHS page says a GP who thinks a person may have IBS will ask about their symptoms, including whether they come and go, how often they occur, when they occur (for example after eating certain foods) and how long they have had them, and may feel the tummy for lumps or swelling. MedlinePlus says there is no specific test for IBS; a doctor may run tests such as stool sampling, blood tests and x-rays, and may do a sigmoidoscopy or colonoscopy, to be sure other diseases are not present.",
-      "source_ids": ["src-nhs-irritable-bowel-syndrome", "src-medlineplus-irritable-bowel-syndrome"],
+      "source_ids": [
+        "src-nhs-irritable-bowel-syndrome",
+        "src-medlineplus-irritable-bowel-syndrome"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Diagnostic descriptions from two pages with no evidence grade and no diagnostic criteria recorded. Not clinically reviewed."
+      "limitations": "Diagnostic descriptions from two pages with no evidence grade and no diagnostic criteria recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ibs-c4-cause",
       "text": "MedlinePlus states that no one knows the exact cause of IBS, and that there is no specific test for it.",
-      "source_ids": ["src-medlineplus-irritable-bowel-syndrome"],
+      "source_ids": [
+        "src-medlineplus-irritable-bowel-syndrome"
+      ],
       "population": "Adults",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Statement from a US patient-information page with no evidence grade. Not clinically reviewed."
+      "limitations": "Statement from a US patient-information page with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ibs-c5-diet-and-lifestyle",
       "text": "The NHS page recommends eating a healthy, balanced diet, keeping a diary of food and symptoms to avoid triggers, drinking at least 8 to 10 drinks of fluid (around 1.5 litres) a day such as water or non-caffeinated drinks, finding ways to relax, getting plenty of exercise, and trying probiotics for a month, which may help symptoms caused by changes in gut bacteria. It advises against delaying or skipping meals, eating quickly, eating lots of fatty, spicy or processed foods, more than 3 portions of fresh fruit a day (a portion is 80 g), more than 3 cups of tea, coffee or other caffeinated drinks a day, and lots of alcohol or fizzy drinks. It says a GP may refer a person to an NHS dietitian, who may recommend a low FODMAP diet that avoids foods the gut has trouble breaking down, such as some fruit and vegetables, milk and wheat products. MedlinePlus says most people diagnosed with IBS can control symptoms with diet, stress management, probiotics and medicine.",
-      "source_ids": ["src-nhs-irritable-bowel-syndrome", "src-medlineplus-irritable-bowel-syndrome"],
+      "source_ids": [
+        "src-nhs-irritable-bowel-syndrome",
+        "src-medlineplus-irritable-bowel-syndrome"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Self-care and diet advice from two pages with no evidence grade and no effect sizes. The probiotic duration and fluid and fruit amounts are recorded as the NHS page states them; they are clinical review items and are not a personal prescription. Not clinically reviewed."
+      "limitations": "Self-care and diet advice from two pages with no evidence grade and no effect sizes. The probiotic duration and fluid and fruit amounts are recorded as the NHS page states them; they are clinical review items and are not a personal prescription. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ibs-c6-medicine-overview",
       "text": "The NHS page says there is no single diet or medicine that works for everyone with IBS, and that a GP may refer a person to an NHS dietitian if general changes to diet and lifestyle have not helped. MedlinePlus says medicine is one of the options used, alongside diet, stress management and probiotics, to control symptoms in people diagnosed with IBS.",
-      "source_ids": ["src-nhs-irritable-bowel-syndrome", "src-medlineplus-irritable-bowel-syndrome"],
+      "source_ids": [
+        "src-nhs-irritable-bowel-syndrome",
+        "src-medlineplus-irritable-bowel-syndrome"
+      ],
       "population": "Adults",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Overview only. No medicine names, doses or durations are recorded; medicine choice is a clinical review item. The MedlinePlus treatment section was not read in full. Not clinically reviewed."
+      "limitations": "Overview only. No medicine names, doses or durations are recorded; medicine choice is a clinical review item. The MedlinePlus treatment section was not read in full. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

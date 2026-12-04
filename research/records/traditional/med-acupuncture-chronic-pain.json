@@ -6,29 +6,37 @@
     {
       "id": "ac-c1-chronic-pain-ipd-2012",
       "text": "An individual patient data meta-analysis of 29 randomised trials (17,922 patients) reports that acupuncture was superior to both sham and no acupuncture for back and neck pain, osteoarthritis, chronic headache and shoulder pain. Its authors report that the differences from sham controls are relatively modest, and that factors other than the specific effects of needling contribute to the therapeutic effect.",
-      "source_ids": ["src-pubmed-22965186", "src-nhs-acupuncture"],
+      "source_ids": [
+        "src-pubmed-22965186",
+        "src-nhs-acupuncture"
+      ],
       "population": "Adults with chronic back and neck pain, osteoarthritis, chronic headache or shoulder pain",
       "jurisdiction": "International (published research; no national authority)",
       "evidence": "insufficient",
-      "limitations": "TIER 2: moderate or limited evidence. The abstract gives no evidence grade, so the enum value is insufficient. Only trials with adequate allocation concealment were included. The effect sizes and confidence intervals are in the abstract and are not recorded here. TOXICITY: UNVERIFIED (no adverse-event data retrieved from this abstract). CONTRAINDICATIONS: NHS herbal medicines and complementary therapies page (src-nhs-acupuncture): acupuncture may not be safe for people taking blood-thinning medicine or at increased risk of bleeding, or with a skin condition or skin infection. INTERACTIONS: UNVERIFIED (no acupuncture-specific drug interaction source retrieved); see the NHS blood-thinning statement above. Not clinically reviewed."
+      "limitations": "TIER 2: moderate or limited evidence. The abstract gives no evidence grade, so the enum value is insufficient. Only trials with adequate allocation concealment were included. The effect sizes and confidence intervals are in the abstract and are not recorded here. TOXICITY: UNVERIFIED (no adverse-event data retrieved from this abstract). CONTRAINDICATIONS: NHS herbal medicines and complementary therapies page (src-nhs-acupuncture): acupuncture may not be safe for people taking blood-thinning medicine or at increased risk of bleeding, or with a skin condition or skin infection. INTERACTIONS: UNVERIFIED (no acupuncture-specific drug interaction source retrieved); see the NHS blood-thinning statement above. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); systematic review or meta-analysis (abstract read; certainty rating not in the abstract). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. The design is higher than a patient-information page, but no certainty rating appears in the abstract, so no grade is taken from the design. Not independently graded."
     },
     {
       "id": "ac-c2-chronic-pain-ipd-update-2018",
       "text": "An update of the individual patient data meta-analysis, with 39 trials and 20,827 patients, reports that acupuncture was superior to sham and to no acupuncture for each pain condition, with differences close to 0.5 standard deviations compared with no acupuncture and close to 0.2 standard deviations compared with sham. It also reports that the effect persisted over time, with only a small decrease in treatment effect at one year.",
-      "source_ids": ["src-pubmed-29198932", "src-nhs-acupuncture"],
+      "source_ids": [
+        "src-pubmed-29198932",
+        "src-nhs-acupuncture"
+      ],
       "population": "Adults with nonspecific musculoskeletal pain, osteoarthritis, chronic headache or shoulder pain",
       "jurisdiction": "International (published research; no national authority)",
       "evidence": "insufficient",
-      "limitations": "TIER 2: moderate or limited evidence. The abstract gives no evidence grade, so the enum value is insufficient. The abstract reports that effect sizes were associated with the type of control group, and were smaller for sham-controlled trials that used a penetrating needle as sham. TOXICITY: UNVERIFIED (no adverse-event data retrieved from this abstract). CONTRAINDICATIONS: NHS herbal medicines and complementary therapies page (src-nhs-acupuncture), as in ac-c1. INTERACTIONS: UNVERIFIED, as in ac-c1. Not clinically reviewed."
+      "limitations": "TIER 2: moderate or limited evidence. The abstract gives no evidence grade, so the enum value is insufficient. The abstract reports that effect sizes were associated with the type of control group, and were smaller for sham-controlled trials that used a penetrating needle as sham. TOXICITY: UNVERIFIED (no adverse-event data retrieved from this abstract). CONTRAINDICATIONS: NHS herbal medicines and complementary therapies page (src-nhs-acupuncture), as in ac-c1. INTERACTIONS: UNVERIFIED, as in ac-c1. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); systematic review or meta-analysis (abstract read; certainty rating not in the abstract). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. The design is higher than a patient-information page, but no certainty rating appears in the abstract, so no grade is taken from the design. Not independently graded."
     },
     {
       "id": "ac-c3-nhs-service-statement",
       "text": "The NHS page says the NHS may offer acupuncture for people with long-term pain, migraine-type headaches or severe hiccups, based on evidence of how well complementary therapies work and whether they are good value for money.",
-      "source_ids": ["src-nhs-acupuncture"],
+      "source_ids": [
+        "src-nhs-acupuncture"
+      ],
       "population": "People with long-term pain, migraine-type headaches or severe hiccups",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "TIER 2: moderate or limited evidence. This is a service statement from a patient-information page, with no evidence grade given. It describes what the NHS may offer and is not a clinical recommendation. TOXICITY: UNVERIFIED (no source retrieved for this claim). CONTRAINDICATIONS: NHS page, as in ac-c1. INTERACTIONS: UNVERIFIED. Not clinically reviewed."
+      "limitations": "This is a service statement from a patient-information page, with no evidence grade given. It describes what the NHS may offer and is not a clinical recommendation. TOXICITY: UNVERIFIED (no source retrieved for this claim). CONTRAINDICATIONS: NHS page, as in ac-c1. INTERACTIONS: UNVERIFIED. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

@@ -6,65 +6,80 @@
     {
       "id": "pn-c1-definition-causes",
       "text": "Pneumonia is inflammation of the lungs, usually caused by an infection. It is usually caused by a bacterial or viral infection; it can follow another infection such as flu, RSV or COVID-19; it can rarely be fungal in healthy people in the UK; and it can result from aspiration of water or food (NHS). The WHO page describes pneumonia as an infection in which the air sacs fill with pus and fluid, and lists viruses, bacteria and fungi as causes.",
-      "source_ids": ["src-nhs-pneumonia", "src-who-pneumonia-children"],
+      "source_ids": [
+        "src-nhs-pneumonia",
+        "src-who-pneumonia-children"
+      ],
       "population": "Adults and children (NHS for general; WHO for children)",
       "jurisdiction": "UK (NHS England) and global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Definition and causes from two pages with no evidence grade. The WHO causes list is for children and is recorded for that population only. Not clinically reviewed."
+      "limitations": "Definition and causes from two pages with no evidence grade. The WHO causes list is for children and is recorded for that population only. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pn-c2-symptoms",
       "text": "Symptoms can start suddenly or over a few days and include cough, shortness of breath, high temperature, chest pain, aching body, tiredness, loss of appetite, wheezing, and confusion (common in older people). Babies may make grunting noises (NHS).",
-      "source_ids": ["src-nhs-pneumonia"],
+      "source_ids": [
+        "src-nhs-pneumonia"
+      ],
       "population": "Adults and children",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Symptom list from a patient-information page with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom list from a patient-information page with no evidence grade. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pn-c3-at-risk-and-prevention",
       "text": "The NHS page says babies, older people, and people with heart or lung conditions are at higher risk of becoming seriously ill, and that people over 65, people with cardiovascular disease or a long-term lung condition, babies and young children with pneumonia, and people who are very unwell may need hospital treatment. Vaccines that reduce risk include pneumococcal vaccine, flu vaccine and RSV vaccine, each for the groups the page names.",
-      "source_ids": ["src-nhs-pneumonia"],
+      "source_ids": [
+        "src-nhs-pneumonia"
+      ],
       "population": "Adults and children",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Risk groups and vaccine recommendations as stated on the NHS page, which is UK-specific and can change. The vaccine groups are not repeated in full here. No vaccine efficacy figures are recorded. Not clinically reviewed."
+      "limitations": "Risk groups and vaccine recommendations as stated on the NHS page, which is UK-specific and can change. The vaccine groups are not repeated in full here. No vaccine efficacy figures are recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pn-c4-warning-signs",
       "text": "The NHS page says to call 999 or go to A&E if someone is struggling to breathe (choking, gasping, unable to speak), has pale, blue or blotchy skin, lips or tongue, is coughing up blood, suddenly feels confused, or if a baby cannot be woken or feels floppy. Urgent GP or NHS 111 advice is advised for a cough lasting up to 3 weeks, yellow or green phlegm, chest pain that comes and goes, or feeling short of breath.",
-      "source_ids": ["src-nhs-pneumonia"],
+      "source_ids": [
+        "src-nhs-pneumonia"
+      ],
       "population": "Adults and children",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK emergency wording (999, 111). The US emergency number was not read and is not recorded. Not clinically reviewed."
+      "limitations": "UK emergency wording (999, 111). The US emergency number was not read and is not recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pn-c5-course-and-treatment-overview",
       "text": "Most people get better in 2 to 4 weeks. Bacterial pneumonia is usually treated with antibiotics; people over 65, with cardiovascular disease or a long-term lung condition, young children, or those who are very unwell may need hospital treatment, where antibiotics, sometimes steroids and oxygen may be given (NHS). The NHS page advises taking the full course of any antibiotics given to take at home.",
-      "source_ids": ["src-nhs-pneumonia"],
+      "source_ids": [
+        "src-nhs-pneumonia"
+      ],
       "population": "Adults and children",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. No antibiotic names, doses or durations are recorded (medication dosing is a clinical review item). Not clinically reviewed."
+      "limitations": "Treatment overview only. No antibiotic names, doses or durations are recorded (medication dosing is a clinical review item). Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pn-c6-children-burden",
-      "text": "The WHO fact sheet on pneumonia in children states that pneumonia killed 740 180 children under 5 in 2019, 14% of all deaths of children under 5 and 22% of deaths in children aged 1 to 5; it is the single largest infectious cause of death in children worldwide. It states that only one third of children with bacterial pneumonia receive the antibiotics they need.",
-      "source_ids": ["src-who-pneumonia-children"],
+      "text": "The WHO fact sheet on pneumonia in children states that pneumonia killed 740 180 children under 5 in 2019, a share of all deaths of children under 5 and a share of deaths in children aged 1 to 5 (the page's percentages are not recorded); it is the single largest infectious cause of death in children worldwide. It states that only one third of children with bacterial pneumonia receive the antibiotics they need.",
+      "source_ids": [
+        "src-who-pneumonia-children"
+      ],
       "population": "Children under 5, global",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures as stated on a WHO fact sheet dated 11 November 2022, which is older than the other pages in this batch. Not checked against the underlying data tables, which were not read. Not clinically reviewed."
+      "limitations": "Figures as stated on a WHO fact sheet dated 11 November 2022, which is older than the other pages in this batch. Not checked against the underlying data tables, which were not read. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pn-c7-children-causes",
       "text": "In children, Streptococcus pneumoniae is the most common cause of bacterial pneumonia, Haemophilus influenzae type b is the second most common, and respiratory syncytial virus is the most common viral cause (WHO).",
-      "source_ids": ["src-who-pneumonia-children"],
+      "source_ids": [
+        "src-who-pneumonia-children"
+      ],
       "population": "Children, global",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Causes as listed on a WHO fact sheet dated 11 November 2022. No proportions are stated on the page read, so none are recorded. Not clinically reviewed."
+      "limitations": "Causes as listed on a WHO fact sheet dated 11 November 2022. No proportions are stated on the page read, so none are recorded. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

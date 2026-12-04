@@ -6,56 +6,68 @@
     {
       "id": "pb-c1-definition",
       "text": "The WHO fact sheet defines preterm as babies born alive before 37 weeks of pregnancy are completed. It gives sub-categories by gestational age: extremely preterm (less than 28 weeks), very preterm (28 to less than 32 weeks), and moderate to late preterm (32 to 37 weeks). It says babies may be born preterm because of spontaneous preterm labour, or because a medical indication leads to planned early induction of labour or caesarean birth.",
-      "source_ids": ["src-who-preterm-birth"],
+      "source_ids": [
+        "src-who-preterm-birth"
+      ],
       "population": "Newborns and pregnant people",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Definition from a WHO fact sheet with no evidence grade. The page is dated 10 May 2023, which is older than the other fact sheets in this batch; it is flagged for checking. Not clinically reviewed."
+      "limitations": "Definition from a WHO fact sheet with no evidence grade. The page is dated 10 May 2023, which is older than the other fact sheets in this batch; it is flagged for checking. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pb-c2-burden",
       "text": "The WHO fact sheet says an estimated 13.4 million babies were born preterm in 2020, and that about 900 000 children died in 2019 from complications of preterm birth. It says preterm birth complications are the leading cause of death among children under 5 years of age, that many survivors face a lifetime of disability including learning disabilities and visual and hearing problems, and that in low-income settings about half of babies born at or below 32 weeks die because of lack of feasible care. It says that in high-income countries almost all these babies survive.",
-      "source_ids": ["src-who-preterm-birth"],
+      "source_ids": [
+        "src-who-preterm-birth"
+      ],
       "population": "Newborns and children under 5 years",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Count and survival figures recorded as the WHO fact sheet states them, for the years the page names (2019 and 2020). Not percentages. Flagged as WHO estimates, not observed counts. Not clinically reviewed."
+      "limitations": "Count and survival figures recorded as the WHO fact sheet states them, for the years the page names (2019 and 2020). Not percentages. Flagged as WHO estimates, not observed counts. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pb-c3-causes",
       "text": "The WHO fact sheet says most preterm births happen spontaneously, while some are due to medical reasons such as infections or other pregnancy complications that require early induction of labour or caesarean birth. It says causes include multiple pregnancies, infections and chronic conditions such as diabetes and high blood pressure, that often no cause is identified, and that there could be a genetic influence. It says more research is needed to determine the causes and mechanisms of preterm birth.",
-      "source_ids": ["src-who-preterm-birth"],
+      "source_ids": [
+        "src-who-preterm-birth"
+      ],
       "population": "Pregnant people",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Causes described as the WHO fact sheet describes them, with no evidence grade and no risk ratios. Not clinically reviewed."
+      "limitations": "Causes described as the WHO fact sheet describes them, with no evidence grade and no risk ratios. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pb-c4-antenatal-care-and-treatment",
       "text": "The WHO fact sheet says preventing deaths and complications from preterm birth starts with a healthy pregnancy, and that WHO antenatal care guidelines include counselling on healthy diet, optimal nutrition, and tobacco and substance use; early ultrasound to help determine gestational age and detect multiple pregnancies; and a minimum of 8 contacts with health professionals throughout pregnancy, starting before 12 weeks, to identify and manage risk factors such as infections. It says that if a woman has preterm labour or is at risk of preterm childbirth, treatments are available, including antenatal steroids, tocolytic treatments to delay labour, and antibiotics for preterm prelabour rupture of membranes (PPROM).",
-      "source_ids": ["src-who-preterm-birth"],
+      "source_ids": [
+        "src-who-preterm-birth"
+      ],
       "population": "Pregnant people",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Guideline content as the WHO fact sheet describes it. The 8-contact figure and gestational-age thresholds are flagged for clinical review. No drug names or doses are recorded. Not clinically reviewed."
+      "limitations": "Guideline content as the WHO fact sheet describes it. The 8-contact figure and gestational-age thresholds are flagged for clinical review. No drug names or doses are recorded. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pb-c5-newborn-care",
       "text": "The WHO fact sheet says WHO published new recommendations in 2022 on the care of the preterm infant. It says these reflect new evidence that simple interventions, including kangaroo mother care immediately after birth, early initiation of breastfeeding, continuous positive airway pressure (CPAP), and medicines such as caffeine for breathing problems, can substantially reduce mortality in preterm and low birthweight babies. It says mothers and newborns should remain together from birth and not be separated unless the baby is critically ill.",
-      "source_ids": ["src-who-preterm-birth"],
+      "source_ids": [
+        "src-who-preterm-birth"
+      ],
       "population": "Newborns (preterm and low birthweight)",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Newborn-care recommendations as the WHO fact sheet describes them. The 'substantially reduce mortality' wording is the page's own and is recorded without a figure; the evidence grade is not stated on the page. Not clinically reviewed."
+      "limitations": "Newborn-care recommendations as the WHO fact sheet describes them. The 'substantially reduce mortality' wording is the page's own and is recorded without a figure; the evidence grade is not stated on the page. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pb-c6-survival-by-setting",
       "text": "The WHO fact sheet says there is a dramatic difference in survival of premature babies depending on where they are born, and gives as an example that extremely preterm babies in low-income countries have much lower survival than those in high-income settings. It says the majority of preterm births occur in southern Asia and sub-Saharan Africa.",
-      "source_ids": ["src-who-preterm-birth"],
+      "source_ids": [
+        "src-who-preterm-birth"
+      ],
       "population": "Newborns (extremely preterm)",
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
-      "limitations": "Percentage figures on the page are not recorded (no bare percentages); the example is recorded qualitatively. Not clinically reviewed."
+      "limitations": "Percentage figures on the page are not recorded (no bare percentages); the example is recorded qualitatively. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

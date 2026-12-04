@@ -6,65 +6,83 @@
     {
       "id": "ks-c1-definition",
       "text": "MedlinePlus describes a kidney stone as a solid piece of material that forms in the kidney from substances in the urine, which can be as small as a grain of sand or as large as a pearl. It says most kidney stones pass out of the body without help from a doctor, but a stone can get stuck in the urinary tract, block the flow of urine and cause great pain. The NHS page says kidney stones are hard lumps that form in the kidneys, that small stones may not cause symptoms, and that larger stones can be very painful.",
-      "source_ids": ["src-medlineplus-kidney-stones", "src-nhs-kidney-stones"],
+      "source_ids": [
+        "src-medlineplus-kidney-stones",
+        "src-nhs-kidney-stones"
+      ],
       "population": "All ages",
       "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ks-c2-symptoms",
       "text": "The NHS page says kidney stone pain usually starts in the side of the tummy (abdomen) or lower back, may spread to the groin, testicles or the area around the opening of the vagina, and may come and go. Other symptoms can include a high temperature or feeling hot, cold or shivery, feeling sick or being sick, needing to pee often, and cloudy urine. MedlinePlus lists signs that a stone may need a doctor's help as extreme pain in the back or side that will not go away, blood in the urine, fever and chills, vomiting, urine that smells bad or looks cloudy, and a burning feeling when urinating.",
-      "source_ids": ["src-nhs-kidney-stones", "src-medlineplus-kidney-stones"],
+      "source_ids": [
+        "src-nhs-kidney-stones",
+        "src-medlineplus-kidney-stones"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Symptom descriptions from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom descriptions from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ks-c3-diagnosis",
       "text": "The NHS page says a doctor can usually diagnose kidney stones from symptoms, may ask about other conditions, medicines, diet and family history of stones, and sometimes needs urine or blood tests; for severe pain, a CT scan (for adults) or an ultrasound scan (for pregnant people and for children under 16) may be used. MedlinePlus says a doctor diagnoses a kidney stone with urine, blood and imaging tests.",
-      "source_ids": ["src-nhs-kidney-stones", "src-medlineplus-kidney-stones"],
+      "source_ids": [
+        "src-nhs-kidney-stones",
+        "src-medlineplus-kidney-stones"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Diagnostic descriptions from two pages with no evidence grade. Imaging choice by age and pregnancy is recorded as the NHS page states it; it is a clinical review item. Not clinically reviewed."
+      "limitations": "Diagnostic descriptions from two pages with no evidence grade. Imaging choice by age and pregnancy is recorded as the NHS page states it; it is a clinical review item. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ks-c4-causes-and-recurrence",
       "text": "The NHS page says kidney stones are usually caused by a build-up of chemicals found in the urine, and that the risk is higher if a person does not drink enough water, has a medical condition that increases certain chemicals in the body (such as metabolic syndrome), or takes certain medicines including aspirin, antacids, diuretics and antibiotics. It says stones can come back, and that the risk of recurrence is higher with a high-protein, low-fibre diet, being inactive or bed-bound, often having kidney or urine infections, having a close family member with stones, or having had stones before.",
-      "source_ids": ["src-nhs-kidney-stones"],
+      "source_ids": [
+        "src-nhs-kidney-stones"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Risk factors from a UK patient-information page with no evidence grade and no risk ratios. Not clinically reviewed."
+      "limitations": "Risk factors from a UK patient-information page with no evidence grade and no risk ratios. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ks-c5-treatment-overview",
       "text": "The NHS page says most kidney stones can be treated at home with medicine, although they can still be painful and may take a few weeks to pass; a person is advised to drink lots of water and may be offered painkillers, anti-sickness medicines and medicines to help stones come out. The NHS page says a person may be asked to collect a stone when it passes so that it can be examined. It says larger stones may need a procedure or surgery in hospital, such as shock waves from outside the body to break the stone up, or a long thin tube passed up the urethra or through a small cut in the back under general anaesthetic. MedlinePlus says a stone that will not pass on its own may need treatment with shock waves, a scope inserted through the urethra, or surgery.",
-      "source_ids": ["src-nhs-kidney-stones", "src-medlineplus-kidney-stones"],
+      "source_ids": [
+        "src-nhs-kidney-stones",
+        "src-medlineplus-kidney-stones"
+      ],
       "population": "Adults and children",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. Medicine classes are named (painkillers, anti-sickness medicines, medicines to help stones pass); no medicine names, doses or durations are recorded. Procedure choice is a clinical review item. Not clinically reviewed."
+      "limitations": "Treatment overview only. Medicine classes are named (painkillers, anti-sickness medicines, medicines to help stones pass); no medicine names, doses or durations are recorded. Procedure choice is a clinical review item. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ks-c6-prevention",
       "text": "The NHS page advises adults to drink 2.5 to 3 litres of water each day and children 1 to 2 litres each day, to add fresh lemon juice to water, to avoid lots of fizzy, caffeinated or alcoholic drinks, to make sure enough calcium is in the diet, and to check urine colour (dark urine means the person needs to drink more). It advises adults to have less than 6 g of salt a day, and children under 11 to have less depending on their age.",
-      "source_ids": ["src-nhs-kidney-stones"],
+      "source_ids": [
+        "src-nhs-kidney-stones"
+      ],
       "population": "Adults and children",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Prevention advice with numbers recorded as the NHS page states them (water volumes, salt limit). These are page recommendations with no evidence grade and are flagged for clinical review; they are not a personal prescription. Not clinically reviewed."
+      "limitations": "Prevention advice with numbers recorded as the NHS page states them (water volumes, salt limit). These are page recommendations with no evidence grade and are flagged for clinical review; they are not a personal prescription. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ks-c7-urgent-advice",
       "text": "The NHS page says to ask for an urgent GP appointment or call NHS 111 if a person thinks they have kidney stones and has severe pain, or has a high temperature or feels hot, cold or shivery. The page's heading for this section is 'Get urgent medical help if you have kidney stones that are causing symptoms.'",
-      "source_ids": ["src-nhs-kidney-stones"],
+      "source_ids": [
+        "src-nhs-kidney-stones"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK urgent-advice wording recorded as the NHS page states it. No US or WHO wording was read. Not clinically reviewed."
+      "limitations": "UK urgent-advice wording recorded as the NHS page states it. No US or WHO wording was read. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

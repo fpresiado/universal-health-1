@@ -6,83 +6,107 @@
     {
       "id": "tb-c1-definition-transmission",
       "text": "Tuberculosis (TB) is an infectious disease caused by bacteria that most often affects the lungs. It spreads through the air when people with active TB cough, sneeze or spit (WHO). The NHS page says that TB can be treated with antibiotics but can be serious if not treated, and that it can also affect other parts of the body.",
-      "source_ids": ["src-who-tb", "src-nhs-tb"],
+      "source_ids": [
+        "src-who-tb",
+        "src-nhs-tb"
+      ],
       "population": "All ages",
       "jurisdiction": "Global (WHO) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Definition from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definition from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "tb-c2-burden",
       "text": "The WHO fact sheet states that 1.13 million people died from TB in 2025, including 137 000 people with HIV. It is the world's leading cause of death from a single infectious agent. In 2025, an estimated 10.6 million people fell ill with TB, and only about two in five people with drug-resistant TB accessed treatment. The page says TB is preventable and curable.",
-      "source_ids": ["src-who-tb"],
+      "source_ids": [
+        "src-who-tb"
+      ],
       "population": "All ages, global",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures as stated on the WHO fact sheet dated 12 November 2026. Not checked against the underlying data tables, which were not read. Not clinically reviewed."
+      "limitations": "Figures as stated on the WHO fact sheet dated 12 November 2026. Not checked against the underlying data tables, which were not read. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "tb-c3-latent-vs-active",
-      "text": "About a quarter of the global population is estimated to have TB bacteria in the body (WHO). People with TB infection (latent TB) usually do not feel sick and are not contagious; about 5-10% of people infected will eventually develop TB disease (WHO). The NHS page says latent TB cannot be spread to others but can become active in future, and that active TB is when a person has TB with symptoms.",
-      "source_ids": ["src-who-tb", "src-nhs-tb"],
+      "text": "About a quarter of the global population is estimated to have TB bacteria in the body (WHO). People with TB infection (latent TB) usually do not feel sick and are not contagious; a minority of people infected will eventually develop TB disease (WHO); the page's figure is not recorded. The NHS page says latent TB cannot be spread to others but can become active in future, and that active TB is when a person has TB with symptoms.",
+      "source_ids": [
+        "src-who-tb",
+        "src-nhs-tb"
+      ],
       "population": "All ages; babies and children are at higher risk of developing disease if infected (WHO)",
       "jurisdiction": "Global (WHO) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Proportions as stated on the WHO page. They are not checked against the underlying studies, which were not read. Not clinically reviewed."
+      "limitations": "Proportions as stated on the WHO page. They are not checked against the underlying studies, which were not read. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "tb-c4-symptoms",
       "text": "Common TB disease symptoms include a prolonged cough (sometimes with blood), chest pain, weakness, fatigue, weight loss, fever and night sweats (WHO). The NHS page lists cough lasting more than 3 weeks, tiredness, high temperature or night sweats, loss of appetite, and weight loss; it says children may have difficulty gaining weight or growing. When TB has spread beyond the lungs, the NHS page lists swollen glands, joint or bone pain, tummy or pelvic pain, constipation, dark urine, headache, vomiting, confusion or irritability, and rash. WHO notes that TB can affect the kidneys, brain, spine and skin.",
-      "source_ids": ["src-who-tb", "src-nhs-tb"],
+      "source_ids": [
+        "src-who-tb",
+        "src-nhs-tb"
+      ],
       "population": "All ages",
       "jurisdiction": "Global (WHO) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Symptom lists from two pages with no evidence grade. WHO notes that some people with TB disease have no symptoms but can still spread it. Not clinically reviewed."
+      "limitations": "Symptom lists from two pages with no evidence grade. WHO notes that some people with TB disease have no symptoms but can still spread it. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "tb-c5-risk-factors",
       "text": "WHO lists diabetes, a weakened immune system (for example from HIV), undernutrition, tobacco use and harmful alcohol use as conditions that raise the risk of TB disease. The NHS page adds living with or spending much time with someone who has active TB, having been born in or lived in an area where TB is more common, treatment with chemotherapy or certain biologic medicines, being under 5, homelessness, living in prison or a detention centre, regular smoking, drinking or drug use, and a previously untreated TB episode.",
-      "source_ids": ["src-who-tb", "src-nhs-tb"],
+      "source_ids": [
+        "src-who-tb",
+        "src-nhs-tb"
+      ],
       "population": "All ages; the NHS page lists under-5s as a group at higher risk",
       "jurisdiction": "Global (WHO) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Risk-factor lists from two pages with no evidence grade and no risk ratios. Not clinically reviewed."
+      "limitations": "Risk-factor lists from two pages with no evidence grade and no risk ratios. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "tb-c6-diagnosis",
       "text": "Active TB is investigated with imaging of the affected area (for example chest X-ray, ultrasound or CT scan), sampling of coughed-up mucus, and a biopsy where needed (NHS). People with no symptoms but a close contact may have a Mantoux skin test or a blood test (NHS).",
-      "source_ids": ["src-nhs-tb"],
+      "source_ids": [
+        "src-nhs-tb"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Test list from a patient-information page. No test accuracy or cut-offs are stated on the page read, so none are recorded. Not clinically reviewed."
+      "limitations": "Test list from a patient-information page. No test accuracy or cut-offs are stated on the page read, so none are recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "tb-c7-treatment-overview",
       "text": "TB disease is usually treated with antibiotics and can be fatal without treatment (WHO). The NHS page says the main treatment is a prolonged course of antibiotics, and that steroid medicine may be added if TB has spread to the brain, spinal cord or the area around the heart. The NHS page says treatment must be completed even if the person feels better, because stopping early may let TB return. Latent TB is also treated with antibiotics.",
-      "source_ids": ["src-who-tb", "src-nhs-tb"],
+      "source_ids": [
+        "src-who-tb",
+        "src-nhs-tb"
+      ],
       "population": "All ages",
       "jurisdiction": "Global (WHO) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. Antibiotic names, doses and minimum durations are NOT recorded: the NHS page states them, but they are medication items for clinical review. Drug-resistant TB regimens are not covered. Not clinically reviewed."
+      "limitations": "Treatment overview only. Antibiotic names, doses and minimum durations are NOT recorded: the NHS page states them, but they are medication items for clinical review. Drug-resistant TB regimens are not covered. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "tb-c8-prevention-vaccine",
       "text": "The BCG vaccine is given to babies or small children in certain countries and, according to WHO, prevents deaths from TB and protects children from serious forms of TB. The NHS page says BCG is recommended in the UK for some people at higher risk, including babies living in areas where TB is more common. WHO also recommends screening for people at higher risk, such as people with HIV or household or workplace contacts, and TB preventive treatment, which should be completed in full.",
-      "source_ids": ["src-who-tb", "src-nhs-tb"],
+      "source_ids": [
+        "src-who-tb",
+        "src-nhs-tb"
+      ],
       "population": "Babies and children; people at higher risk",
       "jurisdiction": "Global (WHO) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Vaccine and screening statements as stated. No vaccine efficacy figures are recorded. The BCG eligibility list on the NHS page is not reproduced in full. Not clinically reviewed."
+      "limitations": "Vaccine and screening statements as stated. No vaccine efficacy figures are recorded. The BCG eligibility list on the NHS page is not reproduced in full. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "tb-c9-emergency",
       "text": "The NHS page says to call 999 or go to A&E for a stiff neck with severe headache, pain on looking at bright lights, a seizure or fit, sudden confusion or change in behaviour, or weakness or loss of movement in part of the body, because these may be signs that TB has spread to the brain (meningitis). It advises urgent GP or NHS 111 contact for coughing up blood or mucus with blood.",
-      "source_ids": ["src-nhs-tb"],
+      "source_ids": [
+        "src-nhs-tb"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK emergency wording (999, 111). The US contact was not read and is not recorded. Not clinically reviewed."
+      "limitations": "UK emergency wording (999, 111). The US contact was not read and is not recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

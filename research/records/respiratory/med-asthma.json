@@ -6,74 +6,99 @@
     {
       "id": "ast-c1-definition",
       "text": "Asthma is a chronic lung disease in which the airways become inflamed and narrowed, causing wheezing, coughing and chest tightness; the WHO fact sheet describes inflammation and narrowing of the small airways, with symptoms that can come and go.",
-      "source_ids": ["src-medlineplus-asthma", "src-who-asthma"],
+      "source_ids": [
+        "src-medlineplus-asthma",
+        "src-who-asthma"
+      ],
       "population": "All ages",
       "jurisdiction": "US (MedlinePlus, NLM) and global (WHO); the two pages describe the same condition in slightly different words",
       "evidence": "insufficient",
-      "limitations": "Definition from two pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definition from two pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ast-c2-burden",
       "text": "The WHO fact sheet states that asthma affected an estimated 363 million people in 2023 and caused 442 000 deaths, that it is the most common chronic disease among children, and that most asthma-related deaths occur in low- and lower-middle-income countries.",
-      "source_ids": ["src-who-asthma"],
+      "source_ids": [
+        "src-who-asthma"
+      ],
       "population": "All ages, global",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures as stated on the WHO fact sheet dated 28 April 2026. Not checked against the underlying WHO data tables, which were not read. Not clinically reviewed."
+      "limitations": "Figures as stated on the WHO fact sheet dated 28 April 2026. Not checked against the underlying WHO data tables, which were not read. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ast-c3-causes-risk",
       "text": "The exact cause is unknown; genetics and environment likely play a role (MedlinePlus). Risk is raised by a family history of asthma, other allergic conditions such as eczema and rhinitis, early-life events such as low birth weight, prematurity, tobacco smoke and viral infections, and exposure to air pollution, house dust mites, moulds and occupational irritants (WHO). Overweight and obesity are also linked (WHO). MedlinePlus states that Black and African American people and Puerto Rican people are at higher risk than people of other races or ethnicities.",
-      "source_ids": ["src-medlineplus-asthma", "src-who-asthma"],
+      "source_ids": [
+        "src-medlineplus-asthma",
+        "src-who-asthma"
+      ],
       "population": "All ages",
       "jurisdiction": "US (MedlinePlus) and global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Lists from two pages with no evidence grade and no risk figures. The WHO page says a single direct cause is often difficult to find. Race and ethnicity statements are recorded as the MedlinePlus page states them; no interpretation is added. Not clinically reviewed."
+      "limitations": "Lists from two pages with no evidence grade and no risk figures. The WHO page says a single direct cause is often difficult to find. Race and ethnicity statements are recorded as the MedlinePlus page states them; no interpretation is added. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ast-c4-triggers",
       "text": "Triggers named on the pages include exercise, cold air, cold or weather changes, air pollution, smoke, fumes, strong smells such as soaps and perfume, pollen, dust, mould and animal fur or feathers (NHS and WHO).",
-      "source_ids": ["src-nhs-asthma", "src-who-asthma"],
+      "source_ids": [
+        "src-nhs-asthma",
+        "src-who-asthma"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England) and global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Trigger list from two pages with no evidence grade and no ranking. Not clinically reviewed."
+      "limitations": "Trigger list from two pages with no evidence grade and no ranking. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ast-c5-symptoms",
       "text": "Symptoms include cough (often worse at night), wheezing, shortness of breath and chest tightness. They can be mild or severe and usually come and go. Symptoms are often worse at night or early in the morning (NHS) or during exercise (WHO). MedlinePlus describes wheezing as a whistling sound on breathing out.",
-      "source_ids": ["src-nhs-asthma", "src-who-asthma", "src-medlineplus-asthma"],
+      "source_ids": [
+        "src-nhs-asthma",
+        "src-who-asthma",
+        "src-medlineplus-asthma"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England), global (WHO) and US (MedlinePlus)",
       "evidence": "insufficient",
-      "limitations": "Symptom descriptions from three pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Symptom descriptions from three pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ast-c6-attack-emergency",
       "text": "An asthma attack is a flare in which symptoms get much worse and may be life-threatening (NHS, MedlinePlus). The NHS page says to call 999 if an attack gets worse at any time, does not improve after using the reliever inhaler up to the maximum stated on the page, or if there is no inhaler, and to not drive oneself to A&E. The WHO fact sheet says severe asthma may need emergency care or hospital admission.",
-      "source_ids": ["src-nhs-asthma", "src-medlineplus-asthma", "src-who-asthma"],
+      "source_ids": [
+        "src-nhs-asthma",
+        "src-medlineplus-asthma",
+        "src-who-asthma"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus) and global (WHO)",
       "evidence": "insufficient",
-      "limitations": "The NHS page gives reliever-inhaler puff counts for attacks. Those numbers are NOT copied into this record: they are medication doses and belong in the clinical review queue. The UK emergency number (999) is recorded as the page states it; the US emergency number was not read. Not clinically reviewed."
+      "limitations": "The NHS page gives reliever-inhaler puff counts for attacks. Those numbers are NOT copied into this record: they are medication doses and belong in the clinical review queue. The UK emergency number (999) is recorded as the page states it; the US emergency number was not read. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ast-c7-diagnosis",
       "text": "Diagnosis is by asking about symptoms and listening to the chest, a simple breathing test, sometimes a blood test, and sometimes a home peak flow meter used for a few weeks (NHS). The NHS page notes that diagnosis can take time because symptoms vary, and that a trial of asthma medicine may be offered.",
-      "source_ids": ["src-nhs-asthma"],
+      "source_ids": [
+        "src-nhs-asthma"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Diagnostic description from a patient-information page with no evidence grade. Test accuracy is not stated on the page, so none is recorded. MedlinePlus diagnosis sections were not read in this session. Not clinically reviewed."
+      "limitations": "Diagnostic description from a patient-information page with no evidence grade. Test accuracy is not stated on the page, so none is recorded. MedlinePlus diagnosis sections were not read in this session. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "ast-c8-treatment-overview",
       "text": "Asthma cannot be cured, but it can be controlled. Inhaled medicines are the main treatment (WHO, NHS). The NHS page describes reliever inhalers used when symptoms occur, daily preventer inhalers, combined maintenance-and-reliever inhalers, and an asthma action plan with yearly check-ups. If inhalers are not enough, tablets such as montelukast may be offered, and biological injections for severe asthma. MedlinePlus lists short-term relief medicines and daily control medicines.",
-      "source_ids": ["src-nhs-asthma", "src-who-asthma", "src-medlineplus-asthma"],
+      "source_ids": [
+        "src-nhs-asthma",
+        "src-who-asthma",
+        "src-medlineplus-asthma"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England), global (WHO) and US (MedlinePlus)",
       "evidence": "insufficient",
-      "limitations": "Treatment overview only. No drug doses, puff counts, durations or step thresholds are recorded (medication dosing is a clinical review item). Inhaler technique and disposal are not recorded. The MedlinePlus page also describes bronchial thermoplasty for some adults with uncontrolled asthma; this is recorded as an option named on that page only. Not clinically reviewed."
+      "limitations": "Treatment overview only. No drug doses, puff counts, durations or step thresholds are recorded (medication dosing is a clinical review item). Inhaler technique and disposal are not recorded. The MedlinePlus page also describes bronchial thermoplasty for some adults with uncontrolled asthma; this is recorded as an option named on that page only. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

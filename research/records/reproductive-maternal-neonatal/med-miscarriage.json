@@ -6,65 +6,83 @@
     {
       "id": "mc-c1-definition-nhs",
       "text": "The NHS page says a miscarriage is the loss of a pregnancy before 24 weeks, and that a person should get medical help if they think they are having one.",
-      "source_ids": ["src-nhs-miscarriage"],
+      "source_ids": [
+        "src-nhs-miscarriage"
+      ],
       "population": "Pregnant people",
       "jurisdiction": "UK (NHS England)",
       "evidence": "conflicting",
-      "limitations": "Conflicts with the MedlinePlus gestational cut-off (next claim): 24 weeks here, the 20th week there. Recorded as each authority states it and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed."
+      "limitations": "Conflicts with the MedlinePlus gestational cut-off (next claim): 24 weeks here, the 20th week there. Recorded as each authority states it and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
     },
     {
       "id": "mc-c2-definition-medlineplus",
       "text": "MedlinePlus says a miscarriage is an unexpected loss of pregnancy before the 20th week, and that most miscarriages happen very early, often before a woman knows she is pregnant.",
-      "source_ids": ["src-medlineplus-miscarriage"],
+      "source_ids": [
+        "src-medlineplus-miscarriage"
+      ],
       "population": "Pregnant people",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "conflicting",
-      "limitations": "Conflicts with the NHS gestational cut-off (previous claim): the 20th week here, 24 weeks there. Recorded as the page states it and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed."
+      "limitations": "Conflicts with the NHS gestational cut-off (previous claim): the 20th week here, 24 weeks there. Recorded as the page states it and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
     },
     {
       "id": "mc-c3-symptoms",
       "text": "The NHS page says the main symptom is usually vaginal bleeding before 24 weeks, which can be spotting, light bleeding or heavy bleeding that soaks through a pad. Other symptoms include pain and cramping in the lower tummy, pink, grey or white lumps coming from the vagina, and fluid suddenly coming out of the vagina. Sometimes there are no symptoms and the miscarriage is found at a pregnancy scan, which the NHS calls a missed miscarriage. MedlinePlus lists vaginal spotting or bleeding with or without pain, dark-coloured vaginal discharge, a gush of fluid or tissue from the vagina, and cramping or pain in the abdomen or lower back. MedlinePlus says some women have spotting in early pregnancy and do not miscarry, and that any bleeding should be reported to a provider right away.",
-      "source_ids": ["src-nhs-miscarriage", "src-medlineplus-miscarriage"],
+      "source_ids": [
+        "src-nhs-miscarriage",
+        "src-medlineplus-miscarriage"
+      ],
       "population": "Pregnant people",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Symptom lists from two pages with no evidence grade. The gestational cut-off in each page is recorded in the conflicting claims above. Not clinically reviewed."
+      "limitations": "Symptom lists from two pages with no evidence grade. The gestational cut-off in each page is recorded in the conflicting claims above. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mc-c4-urgent-advice",
       "text": "The NHS page says a pregnant person with light vaginal bleeding or spotting (with no pain or only mild tummy pain that does not stop daily tasks), or with unusual vaginal discharge or fluid leaking from the vagina, should get urgent medical help by calling their maternity unit, an early pregnancy unit if under 20 weeks, or NHS 111. It says a pregnant person with vaginal bleeding and severe tummy pain, shoulder pain, feeling sick, faint, dizzy or losing consciousness, or heavy bleeding that soaks a pad soon after it is put on, should call 999 because these can be signs of needing immediate treatment. It says that vaginal bleeding and tummy pain in pregnancy can have other causes and are not always serious.",
-      "source_ids": ["src-nhs-miscarriage"],
+      "source_ids": [
+        "src-nhs-miscarriage"
+      ],
       "population": "Pregnant people",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK urgent and emergency advice recorded as the NHS page lists it and flagged for clinical review. This is not a clinical instruction. Not clinically reviewed."
+      "limitations": "UK urgent and emergency advice recorded as the NHS page lists it and flagged for clinical review. This is not a clinical instruction. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mc-c5-causes-and-risk-factors",
       "text": "The NHS page says it is not always known what causes a miscarriage, but that it is often because of a problem with the way the pregnancy develops. It lists being aged 35 or over, a Black African or Black Caribbean background, the baby's father being aged 45 or over, polyendocrine metabolic ovarian syndrome (PMOS), diabetes, a blood clotting condition, a thyroid condition such as underactive thyroid, a problem with the womb, low levels of progesterone, vitamin D deficiency, smoking, drinking a lot of caffeine, drinking alcohol, living with obesity or being underweight, and exposure to harmful chemicals or high levels of air pollution as things that may increase the chance. MedlinePlus says most miscarriages happen because the fetus does not develop properly, often because of a genetic problem such as an extra or missing chromosome, and that in many cases the cause is unknown. It lists problems with the uterus or cervix, chronic diseases including polycystic ovary syndrome, pregnancy after 35, smoking, drug or alcohol use, uncontrolled diabetes and severe malnutrition as possible factors.",
-      "source_ids": ["src-nhs-miscarriage", "src-medlineplus-miscarriage"],
+      "source_ids": [
+        "src-nhs-miscarriage",
+        "src-medlineplus-miscarriage"
+      ],
       "population": "Pregnant people",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Causes and risk factors from two pages with no evidence grade and no risk ratios. The lists differ in scope and are recorded side by side, not reconciled. Not clinically reviewed."
+      "limitations": "Causes and risk factors from two pages with no evidence grade and no risk ratios. The lists differ in scope and are recorded side by side, not reconciled. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mc-c6-diagnosis-and-treatment-options",
       "text": "The NHS page says that if doctors think a person might be having a miscarriage they will ask about the pregnancy and health, and may offer blood or urine tests and an internal (transvaginal) ultrasound scan. It says a miscarriage cannot be stopped once it has started. For a miscarriage before 14 weeks, the options may include no treatment while waiting for symptoms to pass (usually about 2 weeks, but it can take longer), medicine to help pass the pregnancy, or a procedure in which a thin tube is inserted through the vagina to remove the pregnancy by gentle suction under anaesthetic. For a miscarriage between 14 and 23 weeks, the care team discusses options, and labour may be started if it does not begin on its own. The NHS page says an anti-D injection may be offered if the person was at least 12 weeks pregnant and is RhD-negative, to help prevent haemolytic disease of the fetus and newborn in future pregnancies. MedlinePlus lists a pelvic exam, blood tests and an ultrasound, and says treatment depends on when the miscarriage occurs: early miscarriage may need no treatment, a Rh shot may be needed at 12 or more weeks, and tissue left in the uterus may be allowed to pass, treated with medicines, or removed by dilatation and curettage (D&C) or vacuum aspiration.",
-      "source_ids": ["src-nhs-miscarriage", "src-medlineplus-miscarriage"],
+      "source_ids": [
+        "src-nhs-miscarriage",
+        "src-medlineplus-miscarriage"
+      ],
       "population": "Pregnant people",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Diagnosis and treatment options from two pages with no evidence grade. The 14-week and 12-week thresholds are as each page states them and are flagged for clinical review. No doses are recorded. Not clinically reviewed."
+      "limitations": "Diagnosis and treatment options from two pages with no evidence grade. The 14-week and 12-week thresholds are as each page states them and are flagged for clinical review. No doses are recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mc-c7-recovery-recurrence-and-prevention",
       "text": "The NHS page says a person may feel physically better after a few days or weeks, though it can take longer, that tummy pain may last a few days, and that vaginal bleeding or spotting may last up to 2 weeks. It advises resting if needed, taking paracetamol for pain, and not having sex until the symptoms have gone because of the risk of infection. It says a person can try to get pregnant again when they feel ready, that a period may take up to 8 weeks to return, and that a person who has had 3 or more miscarriages (recurrent miscarriage) should talk to their GP, who will usually refer them for tests. It says most women who have had a miscarriage go on to have a successful pregnancy. MedlinePlus says a miscarriage often cannot be prevented, that people should take good care of themselves and start prenatal care early, and that counselling may help with grief.",
-      "source_ids": ["src-nhs-miscarriage", "src-medlineplus-miscarriage"],
+      "source_ids": [
+        "src-nhs-miscarriage",
+        "src-medlineplus-miscarriage"
+      ],
       "population": "People who have had a miscarriage",
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Recovery and recurrence statements from two pages with no evidence grade. The 3-miscarriage threshold and the 2-week and 8-week times are as the NHS page states them and are flagged for clinical review. Not clinically reviewed."
+      "limitations": "Recovery and recurrence statements from two pages with no evidence grade. The 3-miscarriage threshold and the 2-week and 8-week times are as the NHS page states them and are flagged for clinical review. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [

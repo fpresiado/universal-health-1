@@ -6,83 +6,111 @@
     {
       "id": "mig-c1-definition",
       "text": "WHO describes migraine as a primary headache disorder that is recurring and often life-long, usually episodic, lasts 4 to 72 hours, and is accompanied by nausea, vomiting and/or sensitivity to light and sound; it is sometimes preceded by an aura of reversible visual, sensory or other symptoms. MedlinePlus describes migraines as a recurring type of headache causing moderate to severe throbbing pain, often on one side of the head, with other symptoms such as nausea and light or sound sensitivity. The NHS page describes migraine as a condition causing symptoms such as a severe headache, feeling sick and sensitivity to light, which can be managed with treatment.",
-      "source_ids": ["src-who-headache", "src-medlineplus-migraine", "src-nhs-migraine"],
+      "source_ids": [
+        "src-who-headache",
+        "src-medlineplus-migraine",
+        "src-nhs-migraine"
+      ],
       "population": "All ages; migraine most often begins at puberty",
       "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Definitions from three pages with no evidence grade. Not clinically reviewed."
+      "limitations": "Definitions from three pages with no evidence grade. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mig-c2-burden",
-      "text": "The WHO fact sheet states that headache disorders affected about 40% of the population, or 3.1 billion people, in 2021, and are more common in females than males. It states that migraine was the third highest cause of disability-adjusted life years (DALYs) worldwide, after stroke and neonatal encephalopathy, according to the Global Health Estimates 2021, and that only a minority of people with headache disorders are appropriately diagnosed and treated. It states that migraine most often begins at puberty and generally affects people aged 35 to 45, and is more common in women.",
-      "source_ids": ["src-who-headache"],
+      "text": "The WHO fact sheet states that headache disorders affected a large share of the population, or 3.1 billion people, in 2021 (the page's percentage is not recorded), and are more common in females than males. It states that migraine was the third highest cause of disability-adjusted life years (DALYs) worldwide, after stroke and neonatal encephalopathy, according to the Global Health Estimates 2021, and that only a minority of people with headache disorders are appropriately diagnosed and treated. It states that migraine most often begins at puberty and generally affects people aged 35 to 45, and is more common in women.",
+      "source_ids": [
+        "src-who-headache"
+      ],
       "population": "All ages; the age and sex figures apply to migraine",
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Figures as stated on the WHO fact sheet dated 24 October 2025. Not checked against the underlying data, which were not read. Not clinically reviewed."
+      "limitations": "Figures as stated on the WHO fact sheet dated 24 October 2025. Not checked against the underlying data, which were not read. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mig-c3-symptoms-phases",
       "text": "The NHS page lists the main symptoms of a migraine attack as a throbbing headache (often on one side, and worse when moving), feeling or being sick, and sensitivity to light and sounds; early symptoms can include tiredness and yawning, food cravings or thirst, mood changes, a stiff neck and passing more urine. The NHS page says aura, if it occurs, can include problems with sight (zigzag lines or flashing lights), numbness or tingling, dizziness and difficulty speaking, and that aura should not last longer than 1 hour. It says attacks usually last between 4 hours and 3 days. MedlinePlus describes four phases: prodrome (up to 24 hours before), aura, headache, and postdrome (exhaustion, weakness and confusion, which can last up to a day). WHO says attacks typically include a headache that is of moderate or severe intensity, one-sided or behind the eye, pulsating, aggravated by routine physical activity, and lasts hours to 2 to 3 days.",
-      "source_ids": ["src-nhs-migraine", "src-medlineplus-migraine", "src-who-headache"],
+      "source_ids": [
+        "src-nhs-migraine",
+        "src-medlineplus-migraine",
+        "src-who-headache"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England), US (MedlinePlus, NLM), Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Symptom and phase descriptions from three pages with no evidence grade. The durations are typical ranges as stated and are not individual predictions. Not clinically reviewed."
+      "limitations": "Symptom and phase descriptions from three pages with no evidence grade. The durations are typical ranges as stated and are not individual predictions. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mig-c4-causes-triggers",
       "text": "WHO states that the exact cause of migraine is unknown but is thought to result from the release of pain-producing inflammatory substances around the nerves and blood vessels of the head, and that it can be triggered by alcohol, sleep disruption and certain foods. MedlinePlus says researchers believe migraine has a genetic cause, and lists triggers including stress, anxiety, hormonal changes in women, bright or flashing lights, loud noises, strong smells, medicines, too much or too little sleep, weather or environment changes, overexertion, tobacco, caffeine or caffeine withdrawal, skipped meals, and medication overuse. The NHS page lists too much caffeine and not enough regular exercise among common triggers, and suggests keeping a migraine diary to identify triggers.",
-      "source_ids": ["src-who-headache", "src-medlineplus-migraine", "src-nhs-migraine"],
+      "source_ids": [
+        "src-who-headache",
+        "src-medlineplus-migraine",
+        "src-nhs-migraine"
+      ],
       "population": "All ages",
       "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Trigger lists from three pages with no evidence grade and no trigger frequencies. Some pages say triggers vary from person to person; this is recorded as given. Not clinically reviewed."
+      "limitations": "Trigger lists from three pages with no evidence grade and no trigger frequencies. Some pages say triggers vary from person to person; this is recorded as given. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mig-c5-women-and-course",
-      "text": "MedlinePlus states that women are three times more likely than men to get migraines, and that about 12% of Americans get migraines. The NHS page says migraine attacks just before or during a period (menstrual migraines) are often longer and more severe, that migraine often gets better after the menopause and sometimes improves in pregnancy, and that most people find their attacks gradually improve with age.",
-      "source_ids": ["src-medlineplus-migraine", "src-nhs-migraine"],
+      "text": "MedlinePlus states that women are three times more likely than men to get migraines, and gives a share of Americans who get migraines (the figure is not recorded). The NHS page says migraine attacks just before or during a period (menstrual migraines) are often longer and more severe, that migraine often gets better after the menopause and sometimes improves in pregnancy, and that most people find their attacks gradually improve with age.",
+      "source_ids": [
+        "src-medlineplus-migraine",
+        "src-nhs-migraine"
+      ],
       "population": "Women; people who may be pregnant or going through the menopause; all ages for the general course",
       "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Figures and course descriptions from two pages with no evidence grade. The 12% figure is a US figure from MedlinePlus and is not generalised. Not clinically reviewed."
+      "limitations": "Figures and course descriptions from two pages with no evidence grade. The MedlinePlus share for Americans is a US figure, is not recorded as a number, and is not generalised. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mig-c6-diagnosis",
       "text": "MedlinePlus says the health care provider takes a medical history, asks about symptoms, and does a physical and neurological exam. Because other conditions can cause the same symptoms, blood tests, an MRI or CT scan, or other tests may be done.",
-      "source_ids": ["src-medlineplus-migraine"],
+      "source_ids": [
+        "src-medlineplus-migraine"
+      ],
       "population": "All ages",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "insufficient",
-      "limitations": "Diagnostic description from a US patient-information page with no evidence grade and no diagnostic criteria recorded. The NHS diagnostic section was not read in full. Not clinically reviewed."
+      "limitations": "Diagnostic description from a US patient-information page with no evidence grade and no diagnostic criteria recorded. The NHS diagnostic section was not read in full. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mig-c7-treatment-symptoms",
       "text": "The NHS page lists treatments for attack symptoms as painkillers such as ibuprofen and paracetamol, triptans and gepants, and medicines to stop sickness or vomiting, and advises taking painkillers as soon as the headache starts. It advises trying not to take painkillers for more than 2 days a week, as this can cause more headaches and make migraine harder to treat. MedlinePlus lists triptan drugs, ergotamine drugs and pain relievers, and says the sooner the medicine is taken the more effective it is. WHO says analgesics need to be taken at the first sign of symptoms (such as visual aura), and names the main classes as analgesics, anti-emetics, specific anti-migraine medicines and prophylactic medicines.",
-      "source_ids": ["src-nhs-migraine", "src-medlineplus-migraine", "src-who-headache"],
+      "source_ids": [
+        "src-nhs-migraine",
+        "src-medlineplus-migraine",
+        "src-who-headache"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England), US (MedlinePlus, NLM), Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Medicine classes and example names only (ibuprofen, paracetamol, triptans, gepants, ergotamine). No doses, durations, contraindications or interaction details are recorded; medicine use is a clinical review item. The painkiller-days advice is recorded as the NHS page gives it. Not clinically reviewed."
+      "limitations": "Medicine classes and example names only (ibuprofen, paracetamol, triptans, gepants, ergotamine). No doses, durations, contraindications or interaction details are recorded; medicine use is a clinical review item. The painkiller-days advice is recorded as the NHS page gives it. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mig-c8-prevention-self-care",
       "text": "The NHS page lists medicines that can help prevent attacks, such as beta blockers, antidepressants and medicines for epilepsy, and also lists acupuncture, relaxation techniques, cognitive behavioural therapy (CBT) and vitamin B2. The NHS page advises self-care such as sleeping or lying down in a darkened room during an attack, avoiding known triggers, staying hydrated, limiting caffeine and alcohol, eating at regular times, regular exercise, enough sleep and managing stress. WHO says restricting or eliminating alcohol, regular sleep and exercise schedules, healthy diets, staying hydrated and using a headache calendar are often all that is needed for relief, and that headache disorders are often under-treated.",
-      "source_ids": ["src-nhs-migraine", "src-who-headache"],
+      "source_ids": [
+        "src-nhs-migraine",
+        "src-who-headache"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England), Global (WHO)",
       "evidence": "insufficient",
-      "limitations": "Preventive and self-care options from two pages with no evidence grade. Acupuncture and vitamin B2 are listed by the NHS page without any evidence grade and are not endorsed here; no doses or session numbers are recorded. Not clinically reviewed."
+      "limitations": "Preventive and self-care options from two pages with no evidence grade. Acupuncture and vitamin B2 are listed by the NHS page without any evidence grade and are not endorsed here; no doses or session numbers are recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mig-c9-urgent-and-emergency",
       "text": "The NHS page says to ask for an urgent GP appointment or call NHS 111 if a migraine attack has lasted longer than 72 hours, if aura symptoms last longer than 1 hour at a time, or if the person is pregnant or has just had a baby. It says to call 999 for a sudden, extremely painful headache, problems speaking or remembering things, loss of vision or blurred or double vision, feeling drowsy or confused, a seizure or fit, a very high temperature with meningitis symptoms, weakness or inability to move one side of the body or face, or a recent head injury, and not to drive to A&E.",
-      "source_ids": ["src-nhs-migraine"],
+      "source_ids": [
+        "src-nhs-migraine"
+      ],
       "population": "All ages",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK emergency wording recorded as the NHS page states it. The 72-hour and 1-hour thresholds are flagged for clinical review and are not a clinical instruction. The US and WHO emergency wording was not read for this record. Not clinically reviewed."
+      "limitations": "UK emergency wording recorded as the NHS page states it. The 72-hour and 1-hour thresholds are flagged for clinical review and are not a clinical instruction. The US and WHO emergency wording was not read for this record. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
