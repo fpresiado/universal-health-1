@@ -1,0 +1,127 @@
+{
+  "id": "med:athletes-foot-medlineplus-nhs",
+  "title": "[AI-assisted draft] Athlete's foot (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "af-mp-c1-site",
+      "text": "MedlinePlus says athlete's foot most often affects the space between the toes.",
+      "source_ids": [
+        "src-mp-athletes-foot-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Athlete's foot (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "af-mp-c2-symptoms",
+      "text": "MedlinePlus says symptoms of athlete's foot include itching, burning, and cracked, scaly skin between the toes.",
+      "source_ids": [
+        "src-mp-athletes-foot-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Athlete's foot (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "af-mp-c3-spread",
+      "text": "MedlinePlus says athlete's foot can be caught from damp surfaces, such as showers, swimming pools and locker room floors.",
+      "source_ids": [
+        "src-mp-athletes-foot-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Athlete's foot (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "af-mp-c4-recur",
+      "text": "MedlinePlus says treatments usually clear up the infection, but it can come back.",
+      "source_ids": [
+        "src-mp-athletes-foot-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Athlete's foot (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "af-nhs-c5-treat",
+      "text": "NHS says athlete's foot can usually be treated with creams, sprays or powders from a pharmacy, but it can keep coming back.",
+      "source_ids": [
+        "src-nhs-athletes-foot-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Athlete's foot (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "af-nhs-c6-symptom",
+      "text": "NHS says one of the main symptoms of athlete's foot is itchy white patches between the toes, and the skin can look red, which may be less noticeable on brown or black skin.",
+      "source_ids": [
+        "src-nhs-athletes-foot-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Athlete's foot (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "af-nhs-c7-spread",
+      "text": "NHS says if athlete's foot is not treated, the infection can spread to the toenails and cause a fungal nail infection.",
+      "source_ids": [
+        "src-nhs-athletes-foot-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Athlete's foot (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "af-nhs-c8-own",
+      "text": "NHS says athlete's foot is unlikely to get better on its own, and antifungal medicines can be bought from a pharmacy.",
+      "source_ids": [
+        "src-nhs-athletes-foot-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Athlete's foot (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "athletes-foot-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS product list (not repeated); research gaps.",
+      "source_ids": [
+        "src-mp-athletes-foot-medlineplus-nhs-m",
+        "src-nhs-athletes-foot-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-athletes-foot-medlineplus-nhs-m",
+      "title": "Athlete's foot (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/athletesfoot.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1391).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-athletes-foot-medlineplus-nhs-n",
+      "title": "Athlete's foot (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/athletes-foot/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1392).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

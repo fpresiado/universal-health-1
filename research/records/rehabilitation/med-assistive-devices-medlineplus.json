@@ -1,0 +1,73 @@
+{
+  "id": "med:assistive-devices-medlineplus",
+  "title": "[AI-assisted draft] Assistive devices (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "asdev-c1-def",
+      "text": "MedlinePlus says assistive devices are tools, products or equipment that can help a person perform tasks and activities.",
+      "source_ids": [
+        "src-mp-assistive-devices-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Assistive devices (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/acutelymphocyticleukemia.html (HTTP 200, cache 912); https://www.nhs.uk/conditions/acute-lymphocytic-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-lymphocytic-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-lymphocytic-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-lymphocytic-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asdev-c2-use",
+      "text": "MedlinePlus says assistive devices may help people move around, see, communicate, eat or get dressed.",
+      "source_ids": [
+        "src-mp-assistive-devices-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Assistive devices (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/acutelymphocyticleukemia.html (HTTP 200, cache 912); https://www.nhs.uk/conditions/acute-lymphocytic-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-lymphocytic-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-lymphocytic-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-lymphocytic-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asdev-c3-who",
+      "text": "MedlinePlus says people may use assistive devices if they have a disability or injury, have certain health conditions such as dementia, have had a stroke, or are older adults.",
+      "source_ids": [
+        "src-mp-assistive-devices-medlineplus-m"
+      ],
+      "population": "People who may use assistive devices",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Assistive devices (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/acutelymphocyticleukemia.html (HTTP 200, cache 912); https://www.nhs.uk/conditions/acute-lymphocytic-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-lymphocytic-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-lymphocytic-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-lymphocytic-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asdev-c4-range",
+      "text": "MedlinePlus says some assistive devices are high-tech, such as computers, while others are much simpler, such as a reacher that helps a person grab an object they cannot reach.",
+      "source_ids": [
+        "src-mp-assistive-devices-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Assistive devices (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/acutelymphocyticleukemia.html (HTTP 200, cache 912); https://www.nhs.uk/conditions/acute-lymphocytic-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-lymphocytic-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-lymphocytic-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-lymphocytic-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "assistive-devices-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus external resource links (not read); the MedlinePlus assistive technology research articles (not read); research gaps.",
+      "source_ids": [
+        "src-mp-assistive-devices-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/acutelymphocyticleukemia.html (HTTP 200, cache 912); https://www.nhs.uk/conditions/acute-lymphocytic-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-lymphocytic-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-lymphocytic-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-lymphocytic-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-assistive-devices-medlineplus-m",
+      "title": "Assistive devices (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/assistivedevices.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1385).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

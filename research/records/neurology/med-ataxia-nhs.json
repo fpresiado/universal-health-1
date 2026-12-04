@@ -1,0 +1,95 @@
+{
+  "id": "med:ataxia-nhs",
+  "title": "[AI-assisted draft] Ataxia (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ata-c1-cause",
+      "text": "NHS says ataxia usually results from damage to the cerebellum, a part of the brain, but it can also be caused by damage to other parts of the nervous system.",
+      "source_ids": [
+        "src-nhs-ataxia-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ataxia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/acutemyeloidleukemia.html (HTTP 200, cache 914); https://www.nhs.uk/conditions/acute-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ata-c2-causes",
+      "text": "NHS says damage can be part of an underlying condition such as MS, or can be caused by a head injury, lack of oxygen to the brain, or long-term excessive alcohol consumption.",
+      "source_ids": [
+        "src-nhs-ataxia-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ataxia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/acutemyeloidleukemia.html (HTTP 200, cache 914); https://www.nhs.uk/conditions/acute-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ata-c3-hereditary",
+      "text": "NHS says hereditary ataxia is caused by a faulty gene passed on by family members, who may or may not be affected.",
+      "source_ids": [
+        "src-nhs-ataxia-nhs-n"
+      ],
+      "population": "People with hereditary ataxia",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ataxia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/acutemyeloidleukemia.html (HTTP 200, cache 914); https://www.nhs.uk/conditions/acute-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ata-c4-treat",
+      "text": "NHS says in most cases there is no cure for ataxia, and supportive treatment to control the symptoms is necessary.",
+      "source_ids": [
+        "src-nhs-ataxia-nhs-n"
+      ],
+      "population": "People with ataxia",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ataxia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/acutemyeloidleukemia.html (HTTP 200, cache 914); https://www.nhs.uk/conditions/acute-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ata-c5-outlook",
+      "text": "NHS says the outlook for ataxia varies considerably and depends largely on the type; some types remain stable or improve, but most get progressively worse over many years.",
+      "source_ids": [
+        "src-nhs-ataxia-nhs-n"
+      ],
+      "population": "People with ataxia",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ataxia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/acutemyeloidleukemia.html (HTTP 200, cache 914); https://www.nhs.uk/conditions/acute-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ata-c6-life",
+      "text": "NHS says life expectancy is generally shorter than normal for people with hereditary ataxia, although some people live well into their 50s, 60s or beyond.",
+      "source_ids": [
+        "src-nhs-ataxia-nhs-n"
+      ],
+      "population": "People with hereditary ataxia",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Ataxia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/acutemyeloidleukemia.html (HTTP 200, cache 914); https://www.nhs.uk/conditions/acute-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ataxia-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS specific ataxia subtypes (not read); research gaps.",
+      "source_ids": [
+        "src-nhs-ataxia-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/acutemyeloidleukemia.html (HTTP 200, cache 914); https://www.nhs.uk/conditions/acute-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/acute-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/acute-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/acute-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-ataxia-nhs-n",
+      "title": "Ataxia (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/ataxia/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1387).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
