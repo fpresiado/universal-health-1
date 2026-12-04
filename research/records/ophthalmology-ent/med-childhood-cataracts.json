@@ -1,0 +1,73 @@
+{
+  "id": "med:childhood-cataracts",
+  "title": "[AI-assisted draft] Childhood cataracts",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cc-c1-cause",
+      "text": "NHS says a child can be born with cataracts (congenital cataracts) or develop them when older, and that cataracts affect the child's vision and usually need treatment.",
+      "source_ids": [
+        "src-nhs-childhood-cataracts"
+      ],
+      "population": "Children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Childhood cataracts (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c2-diagnosis",
+      "text": "NHS says an eye doctor checks for childhood cataracts using eye drops to widen the pupils and a light, and that congenital cataracts are also checked for at the newborn physical examination.",
+      "source_ids": [
+        "src-nhs-childhood-cataracts"
+      ],
+      "population": "Children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; the drops are not named. Not clinically reviewed. Single source (Childhood cataracts (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c3-surgery",
+      "text": "NHS says the main treatment for childhood cataracts is an operation to remove the cloudy lens, done under general anaesthetic and usually taking around an hour.",
+      "source_ids": [
+        "src-nhs-childhood-cataracts"
+      ],
+      "population": "Children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Childhood cataracts (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c4-both",
+      "text": "NHS says that if a child has a cataract in both eyes, they may have 2 separate operations to give them time to recover.",
+      "source_ids": [
+        "src-nhs-childhood-cataracts"
+      ],
+      "population": "Children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Childhood cataracts (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "childhood-cataracts-coverage",
+      "text": "Not written as claims in this record: lens implant choice and timing; outcomes of surgery; glasses or contact-lens prescriptions; research gaps.",
+      "source_ids": [
+        "src-nhs-childhood-cataracts"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-childhood-cataracts",
+      "title": "Childhood cataracts (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/childhood-cataracts/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. The MedlinePlus, WHO and NICE CKS addresses in the gap queue returned HTTP 404 or were refused by the proxy and are not used. Page read 2026-12-04 (cache 786).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
