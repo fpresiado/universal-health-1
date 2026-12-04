@@ -542,3 +542,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B109: rows 407-414 processed: 8 written
 - B_GAP_B110: rows 415-422 processed: 8 written (row 420 partial: MedlinePlus left open)
 - B_GAP_B111: rows 423-430 processed: 7 written, row 425 left open (thin page)
+- B_GAP_B112: rows 431-438 processed: 6 written, rows 434 and 436 left open (thin pages)
