@@ -1,0 +1,64 @@
+{
+  "id": "med:curcumin-turmeric",
+  "title": "[AI-assisted draft] Turmeric and curcumin: knee osteoarthritis evidence, traditional use and safety segments",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "tc-c1-knee-oa-umbrella-review",
+      "text": "An umbrella meta-analysis of 11 meta-analyses of randomised trials reports that curcumin supplementation significantly reduced pain scores, improved function and stiffness scores, and shortened medication use in people with osteoarthritis, and that its authors consider the results to strongly support curcuminoid supplementation for these outcomes.",
+      "source_ids": ["src-pubmed-38576215", "src-nhs-herbal-medicines"],
+      "population": "Adults with osteoarthritis (the review's stated focus is knee osteoarthritis)",
+      "jurisdiction": "International (published research; no national authority)",
+      "evidence": "insufficient",
+      "limitations": "TIER 2: moderate or limited evidence. The abstract gives no evidence grade, so the enum value is insufficient and not moderate or low. The abstract notes that some meta-analyses on this question give controversial results. TOXICITY: UNVERIFIED (no source retrieved for curcumin toxicity in this claim). CONTRAINDICATIONS: NHS herbal medicines page (src-nhs-herbal-medicines), general statement for herbal medicines, not turmeric-specific: herbal medicines are not recommended for children, and should not be taken if pregnant or breastfeeding, or with kidney or liver problems. INTERACTIONS: NHS herbal medicines page (general, not turmeric-specific): statins, antidepressants, metformin, ramipril, warfarin and combined hormonal contraception are listed as medicines that do not mix well with herbal medicines. Not clinically reviewed."
+    },
+    {
+      "id": "tc-c2-knee-oa-network-meta-analysis",
+      "text": "A Bayesian network meta-analysis of 23 studies (2,175 people with knee osteoarthritis) reports that, compared with placebo, curcumin significantly reduced visual analogue scale pain scores and total WOMAC scores and reduced the use of rescue medication. It also reports that curcumin was associated with fewer adverse reactions than NSAIDs.",
+      "source_ids": ["src-pubmed-38036015", "src-nhs-herbal-medicines"],
+      "population": "Adults with knee osteoarthritis",
+      "jurisdiction": "International (published research; no national authority)",
+      "evidence": "insufficient",
+      "limitations": "TIER 2: moderate or limited evidence. The abstract gives no evidence grade, so the enum value is insufficient. The effect sizes and confidence intervals are in the abstract and are not recorded here. TOXICITY: source-backed in part: the abstract reports fewer adverse reactions for curcumin than for NSAIDs. This is a comparison only; no full safety profile was retrieved. CONTRAINDICATIONS: NHS herbal medicines page (general, not turmeric-specific), as in tc-c1. INTERACTIONS: NHS herbal medicines page (general, not turmeric-specific), as in tc-c1. Not clinically reviewed."
+    },
+    {
+      "id": "tc-c3-traditional-use",
+      "text": "The network meta-analysis abstract states that curcumin, a polyphenolic compound extracted from turmeric (Curcuma longa), is widely used in traditional Chinese medicine to treat osteoarthritis and rheumatoid arthritis.",
+      "source_ids": ["src-pubmed-38036015"],
+      "population": "Not applicable (traditional use statement)",
+      "jurisdiction": "International (published research; the traditional use is described by the authors, not by a national authority)",
+      "evidence": "traditional_only",
+      "limitations": "TIER 4: historical or traditional use. This records a statement of traditional use from the abstract. It is not evidence of effect. TOXICITY: UNVERIFIED (no source retrieved). CONTRAINDICATIONS: UNVERIFIED (no curcumin-specific source retrieved; the NHS herbal medicines page is general and not turmeric-specific). INTERACTIONS: UNVERIFIED (no curcumin-specific source retrieved). Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-38576215",
+      "title": "The efficacy of curcumin in relieving osteoarthritis: A meta-analysis of meta-analyses",
+      "issuer": "Phytotherapy research : PTR (PubMed PMID 38576215)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38576215/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 38576215; year 2024). The PubMed page at this URL was not fetched. Full text not read.",
+      "license": "UNVERIFIED: reuse terms not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-pubmed-38036015",
+      "title": "Efficacy and safety of curcumin therapy for knee osteoarthritis: A Bayesian network meta-analysis",
+      "issuer": "Journal of ethnopharmacology (PubMed PMID 38036015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38036015/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 38036015; year 2024). The PubMed page at this URL was not fetched. Full text not read.",
+      "license": "UNVERIFIED: reuse terms not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-herbal-medicines",
+      "title": "Herbal medicines and complementary therapies",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/",
+      "accessed": "2026-12-04",
+      "published": "2026-08-11",
+      "locator": "Main text read (rendered). Page states 'Page last reviewed: 1 May 2026'; dateModified 2026-08-11. Used only for general statements about herbal medicines, which the page does not make specific to any herb.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}

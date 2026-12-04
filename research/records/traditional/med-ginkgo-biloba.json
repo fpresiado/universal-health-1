@@ -1,0 +1,55 @@
+{
+  "id": "med:ginkgo-biloba",
+  "title": "[AI-assisted draft] Ginkgo biloba: dementia prevention trial evidence, safety segments and unsupported claims",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "gk-c1-dementia-prevention-rct",
+      "text": "A randomised, double-blind, placebo-controlled trial of 3,069 community volunteers aged 75 or older, with normal cognition or mild cognitive impairment, found no difference between ginkgo biloba extract and placebo in the incidence of all-cause dementia (hazard ratio 1.12, reported confidence interval 0.94 to 1.33) or Alzheimer disease (hazard ratio 1.16, reported confidence interval 0.97 to 1.39). Ginkgo also had no effect on progression to dementia in people with mild cognitive impairment.",
+      "source_ids": ["src-pubmed-19017911", "src-nhs-herbal-medicines"],
+      "population": "Community volunteers aged 75 years or older with normal cognition or mild cognitive impairment",
+      "jurisdiction": "International (published research; the trial was run at five US academic medical centres, not by a US authority)",
+      "evidence": "insufficient",
+      "limitations": "TIER 2: moderate or limited evidence. The abstract gives no evidence grade, so the enum value is insufficient. TIER 5: unsupported claim, not endorsed: that ginkgo prevents dementia or Alzheimer disease; the retrieved trial and review did not find this. TOXICITY: source-backed (19017911): the abstract reports that adverse effect profiles were similar for ginkgo and placebo; the trial's dose was a 120 mg extract taken twice daily. CONTRAINDICATIONS: UNVERIFIED (no ginkgo-specific source retrieved). The NHS herbal medicines page is general, not ginkgo-specific: herbal medicines should not be taken if pregnant or breastfeeding, or with kidney or liver problems. INTERACTIONS: UNVERIFIED (no ginkgo-specific interaction source retrieved). Not clinically reviewed."
+    },
+    {
+      "id": "gk-c2-dementia-prevention-meta-analysis",
+      "text": "A systematic review and meta-analysis of two randomised double-blind trials (5,889 participants) found no significant difference in dementia rate between ginkgo biloba and placebo, and no statistically significant difference in the rate of serious adverse effects. The review states that there is no convincing evidence that ginkgo in late life prevents dementia, and that using it for this indication is not suggested at present.",
+      "source_ids": ["src-pubmed-26058281", "src-nhs-herbal-medicines"],
+      "population": "Older adults without dementia",
+      "jurisdiction": "International (published research; no national authority)",
+      "evidence": "insufficient",
+      "limitations": "TIER 2: moderate or limited evidence. The review includes only two trials, and the abstract gives no evidence grade, so the enum value is insufficient. The 'not significant' results are not evidence of no effect. TOXICITY: source-backed (26058281): no statistically significant difference in serious adverse effects between ginkgo and placebo, in the two included trials. CONTRAINDICATIONS: UNVERIFIED (no ginkgo-specific source retrieved); the NHS herbal medicines page is general, as in gk-c1. INTERACTIONS: UNVERIFIED (no ginkgo-specific interaction source retrieved). Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-19017911",
+      "title": "Ginkgo biloba for prevention of dementia: a randomized controlled trial",
+      "issuer": "JAMA (PubMed PMID 19017911)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19017911/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 19017911; year 2008). The PubMed page at this URL was not fetched. Full text not read. The abstract's concluding sentence is truncated in the saved text and was not used.",
+      "license": "UNVERIFIED: reuse terms not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-pubmed-26058281",
+      "title": "Ginkgo biloba for prevention of dementia: a systematic review and meta-analysis",
+      "issuer": "Journal of the Medical Association of Thailand (PubMed PMID 26058281)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26058281/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 26058281; year 2015). The PubMed page at this URL was not fetched. Full text not read.",
+      "license": "UNVERIFIED: reuse terms not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-herbal-medicines",
+      "title": "Herbal medicines and complementary therapies",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/",
+      "accessed": "2026-12-04",
+      "published": "2026-08-11",
+      "locator": "Main text read (rendered). Page states 'Page last reviewed: 1 May 2026'; dateModified 2026-08-11. Used only for general statements about herbal medicines; the page does not name ginkgo.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}

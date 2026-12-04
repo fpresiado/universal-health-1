@@ -1,0 +1,91 @@
+{
+  "id": "med:st-johns-wort",
+  "title": "[AI-assisted draft] St John's wort: depression evidence, traditional use, documented drug interactions and safety segments",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sj-c1-depression-evidence",
+      "text": "St John's wort (Hypericum perforatum) extracts give inconsistent results for depression. A 2005 meta-analysis of 37 randomised trials found that several recent placebo-controlled trials in major depression suggest minimal beneficial effects over placebo, while other trials suggest effects similar to standard antidepressants. Its authors describe the current evidence as inconsistent and confusing.",
+      "source_ids": ["src-pubmed-15684231", "src-pubmed-15846605", "src-nhs-herbal-medicines"],
+      "population": "Adults with depressive disorders, with separate attention to major depression",
+      "jurisdiction": "International (published research; no national authority)",
+      "evidence": "conflicting",
+      "limitations": "TIER 2: moderate or limited evidence. The conservative tier is taken from the meta-analysis's own statement of minimal effect over placebo in major depression. CONFLICT: the meta-analysis reports trials that disagree (minimal effect over placebo in major depression versus effects similar to standard antidepressants); the Cochrane review (PMID 15846605) abstract reports marked heterogeneity among placebo-controlled trials, but its results paragraph is truncated in the saved text and was not used. TOXICITY: see sj-c3. CONTRAINDICATIONS: NHS herbal medicines page (general, not St John's wort-specific): herbal medicines are not recommended for children, and should not be taken if pregnant or breastfeeding, or with kidney or liver problems. INTERACTIONS: see sj-c3. Not clinically reviewed."
+    },
+    {
+      "id": "sj-c2-traditional-use",
+      "text": "The Cochrane review abstract states that extracts of Hypericum perforatum (popularly called St John's wort) have been used in folk medicine for a long time for a range of indications, including depressive disorders.",
+      "source_ids": ["src-pubmed-15846605"],
+      "population": "Not applicable (traditional use statement)",
+      "jurisdiction": "International (published research; the traditional use is described by the authors, not by a national authority)",
+      "evidence": "traditional_only",
+      "limitations": "TIER 4: historical or traditional use. This records a statement of traditional use from the abstract. It is not evidence of effect. TOXICITY: UNVERIFIED (no source retrieved for this claim). CONTRAINDICATIONS: NHS herbal medicines page (general, not St John's wort-specific), see sj-c1. INTERACTIONS: see sj-c3. Not clinically reviewed."
+    },
+    {
+      "id": "sj-c3-documented-drug-interactions",
+      "text": "St John's wort has documented clinically significant interactions with prescribed medicines. Reviews report reduced concentration or effect of warfarin, phenprocoumon, cyclosporin, HIV protease inhibitors, theophylline, digoxin and oral contraceptives, and say the interactions are probably due to induction of cytochrome P450 enzymes and P-glycoprotein. A 2020 review also lists tacrolimus, indinavir, alprazolam and simvastatin. In two heart transplant patients a pharmacokinetic interaction with cyclosporine caused acute rejection. Combination with SSRIs or triptans is associated with an increased risk of adverse reactions.",
+      "source_ids": ["src-pubmed-12392581", "src-pubmed-31742659", "src-nhs-herbal-medicines"],
+      "population": "People taking the listed prescribed medicines, including transplant recipients and people taking SSRIs or triptans",
+      "jurisdiction": "International (published research); the 2002 review reports actions taken in Sweden and the UK, which are not authority pages",
+      "evidence": "known_harm",
+      "limitations": "TIER 6: known harmful practice. The harm and its sources are stated in the claim text. TOXICITY: source-backed: acute rejection in two heart transplant patients after cyclosporine co-treatment (31742659); increased risk of adverse reactions with SSRIs and triptans (12392581). CONTRAINDICATIONS: NHS herbal medicines page (general, not St John's wort-specific): not to take herbal medicines with kidney or liver problems, or if pregnant or breastfeeding. INTERACTIONS: source-backed (12392581, 31742659) as stated in the claim; NHS herbal medicines page (general): statins, antidepressants, metformin, ramipril, warfarin and combined hormonal contraception do not mix well with herbal medicines, and the page advises checking with a pharmacist before taking an herbal medicine with other medicines. NHS also advises not to stop any prescribed medicine without talking to a doctor first. Not clinically reviewed."
+    },
+    {
+      "id": "sj-c4-mechanism-and-variability",
+      "text": "The interactions are attributed to induction of CYP3A4, CYP2C9, CYP1A2 and P-glycoprotein by constituents of St John's wort (12392581). The degree of CYP3A4 induction correlates significantly with the hyperforin content of the preparation (31742659), and the degree of induction is unpredictable because the quality and quantity of active constituents vary between preparations (12392581).",
+      "source_ids": ["src-pubmed-12392581", "src-pubmed-31742659"],
+      "population": "Not applicable (mechanism and preparation variability)",
+      "jurisdiction": "International (published research; no national authority)",
+      "evidence": "insufficient",
+      "limitations": "TIER 3: preliminary research. The mechanism statements come from the reviews' interpretation of interaction reports and pharmacokinetic data. The enum value is insufficient because no conclusion on dosing or preparation is drawn. TOXICITY: see sj-c3. CONTRAINDICATIONS: UNVERIFIED (no source retrieved for this claim). INTERACTIONS: see sj-c3. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-15846605",
+      "title": "St John's wort for depression",
+      "issuer": "The Cochrane database of systematic reviews (PubMed PMID 15846605)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15846605/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 15846605; year 2005). Methods and the start of the results are read; the placebo-comparison results are truncated in the saved text and were not used. The PubMed page at this URL was not fetched. Full text not read.",
+      "license": "UNVERIFIED: reuse terms not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-pubmed-15684231",
+      "title": "St John's wort for depression: meta-analysis of randomised controlled trials",
+      "issuer": "The British journal of psychiatry (PubMed PMID 15684231)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15684231/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 15684231; year 2005). The PubMed page at this URL was not fetched. Full text not read.",
+      "license": "UNVERIFIED: reuse terms not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-pubmed-12392581",
+      "title": "St John's wort (Hypericum perforatum): drug interactions and clinical outcomes",
+      "issuer": "British journal of clinical pharmacology (PubMed PMID 12392581)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12392581/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 12392581; year 2002). The PubMed page at this URL was not fetched. Full text not read.",
+      "license": "UNVERIFIED: reuse terms not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-pubmed-31742659",
+      "title": "Clinical relevance of St. John's wort drug interactions revisited",
+      "issuer": "British journal of pharmacology (PubMed PMID 31742659)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31742659/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 31742659; year 2020). The PubMed page at this URL was not fetched. Full text not read.",
+      "license": "UNVERIFIED: reuse terms not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-herbal-medicines",
+      "title": "Herbal medicines and complementary therapies",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/",
+      "accessed": "2026-12-04",
+      "published": "2026-08-11",
+      "locator": "Main text read (rendered). Page states 'Page last reviewed: 1 May 2026'; dateModified 2026-08-11. Used only for general statements about herbal medicines, which the page does not make specific to any herb.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
