@@ -11,6 +11,11 @@
    "title": "Abdominal pain (stomach ache) in adults: causes, duration and when to see a GP (NHS)"
   },
   {
+   "file": "research/records/reproductive-maternal-neonatal/med-abortion.json",
+   "record": "med:abortion",
+   "title": "Abortion (MedlinePlus, WHO)"
+  },
+  {
    "file": "research/records/emergency-injury/med-acid-and-chemical-burns.json",
    "record": "med:acid-and-chemical-burns",
    "title": "Acid and chemical burns"
@@ -31,6 +36,16 @@
    "title": "Acute kidney injury: definition, causes, urine output and medicine advice (NICE NG148, NHS)"
   },
   {
+   "file": "research/records/oncology/med-acute-lymphocytic-leukaemia-medlineplus.json",
+   "record": "med:acute-lymphocytic-leukaemia-medlineplus",
+   "title": "Acute lymphocytic leukaemia (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-acute-myeloid-leukaemia-medlineplus.json",
+   "record": "med:acute-myeloid-leukaemia-medlineplus",
+   "title": "Acute myeloid leukaemia (MedlinePlus)"
+  },
+  {
    "file": "research/records/ophthalmology-ent/med-otitis-media-acute.json",
    "record": "med:otitis-media-acute",
    "title": "Acute otitis media in children: antibiotics (Cochrane review)"
@@ -46,9 +61,24 @@
    "title": "Acute sore throat: antibiotic decisions (NICE NG84)"
   },
   {
+   "file": "research/records/mental-health/med-adhd-adults-nhs.json",
+   "record": "med:adhd-adults-nhs",
+   "title": "ADHD in adults (NHS)"
+  },
+  {
+   "file": "research/records/adolescent-paediatric/med-adolescent-young-adult-health-who.json",
+   "record": "med:adolescent-young-adult-health-who",
+   "title": "Adolescent and young adult health (WHO fact sheet)"
+  },
+  {
    "file": "research/records/reproductive-maternal-neonatal/med-adolescent-pregnancy.json",
    "record": "med:adolescent-pregnancy",
    "title": "Adolescent pregnancy (WHO)"
+  },
+  {
+   "file": "research/records/oncology/med-adrenal-gland-cancer-medlineplus.json",
+   "record": "med:adrenal-gland-cancer-medlineplus",
+   "title": "Adrenal gland cancer (MedlinePlus)"
   },
   {
    "file": "research/records/palliative-care/med-advance-directives.json",
@@ -106,6 +136,11 @@
    "title": "Anabolic steroids (MedlinePlus)"
   },
   {
+   "file": "research/records/oncology/med-anal-cancer-medlineplus.json",
+   "record": "med:anal-cancer-medlineplus",
+   "title": "Anal cancer (MedlinePlus)"
+  },
+  {
    "file": "research/records/immunology-allergy/med-anaphylaxis.json",
    "record": "med:anaphylaxis",
    "title": "Anaphylaxis: diagnosis, management and prevention (systematic review)"
@@ -146,14 +181,39 @@
    "title": "Antidepressants"
   },
   {
+   "file": "research/records/infectious-disease/med-antimicrobial-resistance-who.json",
+   "record": "med:antimicrobial-resistance-who",
+   "title": "Antimicrobial resistance (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/mental-health/med-anxiety-medlineplus.json",
+   "record": "med:anxiety-medlineplus",
+   "title": "Anxiety (MedlinePlus)"
+  },
+  {
+   "file": "research/records/mental-health/med-anxiety-disorders-who.json",
+   "record": "med:anxiety-disorders-who",
+   "title": "Anxiety disorders (WHO fact sheet)"
+  },
+  {
    "file": "research/records/gastrointestinal/med-appendicitis.json",
    "record": "med:appendicitis",
    "title": "Appendicitis"
   },
   {
+   "file": "research/records/environmental-occupational/med-arsenic-medlineplus-who.json",
+   "record": "med:arsenic-medlineplus-who",
+   "title": "Arsenic (MedlinePlus, WHO)"
+  },
+  {
    "file": "research/records/environmental-occupational/med-asbestos-related-disease.json",
    "record": "med:asbestos-related-disease",
    "title": "Asbestos-related disease: occupational deaths and share of work-related cancer deaths (WHO)"
+  },
+  {
+   "file": "research/records/rehabilitation/med-assistive-technology-who.json",
+   "record": "med:assistive-technology-who",
+   "title": "Assistive technology (WHO)"
   },
   {
    "file": "research/records/respiratory/med-asthma.json",
@@ -181,14 +241,44 @@
    "title": "Autism in under 19s: recognition, referral and diagnosis (NICE CG128)"
   },
   {
+   "file": "research/records/mental-health/med-autism-spectrum-disorder-medlineplus.json",
+   "record": "med:autism-spectrum-disorder-medlineplus",
+   "title": "Autism spectrum disorder (MedlinePlus)"
+  },
+  {
    "file": "research/records/adolescent-paediatric/med-baby-health-checkup.json",
    "record": "med:baby-health-checkup",
    "title": "Baby health checkup"
   },
   {
+   "file": "research/records/womens-health/med-bacterial-vaginosis-nhs-who.json",
+   "record": "med:bacterial-vaginosis-nhs-who",
+   "title": "Bacterial vaginosis (NHS, WHO)"
+  },
+  {
    "file": "research/records/mens-health/med-benign-prostatic-hyperplasia-alpha-blockers.json",
    "record": "med:benign-prostatic-hyperplasia-alpha-blockers",
    "title": "Benign prostatic hyperplasia: alpha-blockers (network meta-analysis)"
+  },
+  {
+   "file": "research/records/oncology/med-benign-tumours-medlineplus.json",
+   "record": "med:benign-tumours-medlineplus",
+   "title": "Benign tumours (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-bile-duct-cancer-medlineplus.json",
+   "record": "med:bile-duct-cancer-medlineplus",
+   "title": "Bile duct cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/environmental-occupational/med-biodiversity-who.json",
+   "record": "med:biodiversity-who",
+   "title": "Biodiversity (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/mental-health/med-bipolar-disorder-medlineplus.json",
+   "record": "med:bipolar-disorder-medlineplus",
+   "title": "Bipolar disorder (MedlinePlus)"
   },
   {
    "file": "research/records/mental-health/med-bipolar-disorder.json",
@@ -206,6 +296,11 @@
    "title": "Birth weight"
   },
   {
+   "file": "research/records/oncology/med-bladder-cancer-medlineplus.json",
+   "record": "med:bladder-cancer-medlineplus",
+   "title": "Bladder cancer (MedlinePlus)"
+  },
+  {
    "file": "research/records/symptoms/med-bleeding.json",
    "record": "med:bleeding",
    "title": "Bleeding"
@@ -216,9 +311,29 @@
    "title": "Bleeding disorders"
   },
   {
+   "file": "research/records/vision/med-blindness-and-vision-impairment-who.json",
+   "record": "med:blindness-and-vision-impairment-who",
+   "title": "Blindness and vision impairment (WHO fact sheet)"
+  },
+  {
    "file": "research/records/cardiovascular/med-blood-pressure-medicines.json",
    "record": "med:blood-pressure-medicines",
    "title": "Blood pressure medicines"
+  },
+  {
+   "file": "research/records/haematology/med-blood-safety-and-availability-who.json",
+   "record": "med:blood-safety-and-availability-who",
+   "title": "Blood safety and availability (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/oncology/med-bone-cancer-medlineplus.json",
+   "record": "med:bone-cancer-medlineplus",
+   "title": "Bone cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-botulism-medlineplus-nhs-who.json",
+   "record": "med:botulism-medlineplus-nhs-who",
+   "title": "Botulism (MedlinePlus, NHS, WHO)"
   },
   {
    "file": "research/records/oncology/med-bowel-cancer.json",
@@ -229,6 +344,21 @@
    "file": "research/records/preventive-screening/med-bowel-cancer-screening.json",
    "record": "med:bowel-cancer-screening",
    "title": "Bowel cancer screening: home test and age range (NHS)"
+  },
+  {
+   "file": "research/records/oncology/med-brain-tumors-medlineplus.json",
+   "record": "med:brain-tumors-medlineplus",
+   "title": "Brain tumors (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-brain-tumours-nhs.json",
+   "record": "med:brain-tumours-nhs",
+   "title": "Brain tumours (NHS)"
+  },
+  {
+   "file": "research/records/oncology/med-breast-cancer-who-factsheet.json",
+   "record": "med:breast-cancer-who-factsheet",
+   "title": "Breast cancer (WHO fact sheet)"
   },
   {
    "file": "research/records/oncology/med-breast-cancer.json",
@@ -256,6 +386,11 @@
    "title": "Bronchiolitis in babies and children: symptoms, oxygen measurement and when to suspect respiratory failure (NICE NG9, NHS)"
   },
   {
+   "file": "research/records/infectious-disease/med-brucellosis-nhs-who.json",
+   "record": "med:brucellosis-nhs-who",
+   "title": "Brucellosis (NHS, WHO)"
+  },
+  {
    "file": "research/records/emergency-injury/med-burns.json",
    "record": "med:burns",
    "title": "Burns and scalds: global deaths, children at risk, care and when treatment is needed (WHO, NHS)"
@@ -266,14 +401,44 @@
    "title": "Caesarean delivery (C-section)"
   },
   {
+   "file": "research/records/infectious-disease/med-campylobacter-who.json",
+   "record": "med:campylobacter-who",
+   "title": "Campylobacter (WHO fact sheet)"
+  },
+  {
    "file": "research/records/oncology/med-cancer-overview.json",
    "record": "med:cancer-overview",
    "title": "Cancer (general overview): definition and spread, global burden, causes and risk factors, early detection"
   },
   {
+   "file": "research/records/oncology/med-cancer-medlineplus-who-topic.json",
+   "record": "med:cancer-medlineplus-who-topic",
+   "title": "Cancer (MedlinePlus and WHO health topic)"
+  },
+  {
+   "file": "research/records/oncology/med-cancer-alternative-therapies-medlineplus.json",
+   "record": "med:cancer-alternative-therapies-medlineplus",
+   "title": "Cancer alternative therapies (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-cancer-chemotherapy-medlineplus.json",
+   "record": "med:cancer-chemotherapy-medlineplus",
+   "title": "Cancer chemotherapy (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-cancer-immunotherapy-medlineplus.json",
+   "record": "med:cancer-immunotherapy-medlineplus",
+   "title": "Cancer immunotherapy (MedlinePlus)"
+  },
+  {
    "file": "research/records/emergency-poisoning/med-carbon-monoxide-poisoning.json",
    "record": "med:carbon-monoxide-poisoning",
    "title": "Carbon monoxide poisoning: source, detection and appliance risk (NHS, MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-carcinoid-tumours-medlineplus.json",
+   "record": "med:carcinoid-tumours-medlineplus",
+   "title": "Carcinoid tumours (MedlinePlus)"
   },
   {
    "file": "research/records/cardiovascular/med-cvd-prevention-risk-assessment.json",
@@ -294,6 +459,11 @@
    "file": "research/records/ophthalmology-ent/med-cataract.json",
    "record": "med:cataract",
    "title": "Cataract: definition, symptoms, causes and risk factors, diagnosis, treatment overview, outlook and driving, prevention"
+  },
+  {
+   "file": "research/records/preventive-screening/med-cervical-cancer-screening-medlineplus.json",
+   "record": "med:cervical-cancer-screening-medlineplus",
+   "title": "Cervical cancer screening (MedlinePlus)"
   },
   {
    "file": "research/records/oncology/med-cervical-cancer.json",
@@ -431,9 +601,19 @@
    "title": "Chronic kidney disease (CKD): definition, symptoms and detection, causes, tests and staging, treatment overview, prevention"
   },
   {
+   "file": "research/records/haematology/med-chronic-lymphocytic-leukaemia-medlineplus.json",
+   "record": "med:chronic-lymphocytic-leukaemia-medlineplus",
+   "title": "Chronic lymphocytic leukaemia (MedlinePlus)"
+  },
+  {
    "file": "research/records/haematology/med-chronic-lymphocytic-leukaemia.json",
    "record": "med:chronic-lymphocytic-leukaemia",
    "title": "Chronic lymphocytic leukaemia: definition and affected tissues (NHS)"
+  },
+  {
+   "file": "research/records/haematology/med-chronic-myeloid-leukaemia-medlineplus.json",
+   "record": "med:chronic-myeloid-leukaemia-medlineplus",
+   "title": "Chronic myeloid leukaemia (MedlinePlus)"
   },
   {
    "file": "research/records/respiratory/med-copd.json",
@@ -461,6 +641,11 @@
    "title": "Cold and cough medicines"
   },
   {
+   "file": "research/records/oncology/med-colorectal-cancer-who-factsheet.json",
+   "record": "med:colorectal-cancer-who-factsheet",
+   "title": "Colorectal cancer (WHO fact sheet)"
+  },
+  {
    "file": "research/records/adolescent-paediatric/med-common-infant-and-newborn-problems.json",
    "record": "med:common-infant-and-newborn-problems",
    "title": "Common infant and newborn problems"
@@ -474,6 +659,11 @@
    "file": "research/records/traditional/med-complementary-and-integrative-medicine.json",
    "record": "med:complementary-and-integrative-medicine",
    "title": "Complementary and integrative medicine"
+  },
+  {
+   "file": "research/records/mental-health/med-compulsive-gambling-medlineplus.json",
+   "record": "med:compulsive-gambling-medlineplus",
+   "title": "Compulsive gambling (MedlinePlus)"
   },
   {
    "file": "research/records/emergency-injury/med-concussion.json",
@@ -616,12 +806,12 @@
    "title": "Drug allergy: diagnosis and management (NICE CG183)"
   },
   {
-   "file": "research/records/traditional/med-drug-reactions.json",
+   "file": "research/records/pharmacology-toxicology/med-drug-reactions.json",
    "record": "med:drug-reactions",
    "title": "Drug reactions"
   },
   {
-   "file": "research/records/traditional/med-drug-safety.json",
+   "file": "research/records/pharmacology-toxicology/med-drug-safety.json",
    "record": "med:drug-safety",
    "title": "Drug safety"
   },
@@ -644,6 +834,11 @@
    "file": "research/records/adolescent-paediatric/med-dyslexia-children.json",
    "record": "med:dyslexia-children",
    "title": "Dyslexia in children"
+  },
+  {
+   "file": "research/records/mental-health/med-eating-disorders-medlineplus.json",
+   "record": "med:eating-disorders-medlineplus",
+   "title": "Eating disorders (MedlinePlus)"
   },
   {
    "file": "research/records/mental-health/med-eating-disorders.json",
@@ -696,7 +891,12 @@
    "title": "Erectile dysfunction: prevalence, lifestyle, definition and links to health problems (NHS, MedlinePlus)"
   },
   {
-   "file": "research/records/traditional/med-essential-medicines.json",
+   "file": "research/records/oncology/med-esophageal-cancer-medlineplus.json",
+   "record": "med:esophageal-cancer-medlineplus",
+   "title": "Esophageal cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/pharmacology-toxicology/med-essential-medicines.json",
    "record": "med:essential-medicines",
    "title": "Essential medicines (WHO)"
   },
@@ -709,6 +909,11 @@
    "file": "research/records/rehabilitation/med-cardiac-rehabilitation-heart-failure.json",
    "record": "med:cardiac-rehabilitation-heart-failure",
    "title": "Exercise-based cardiac rehabilitation for adults with heart failure (Cochrane review 2023)"
+  },
+  {
+   "file": "research/records/oncology/med-eye-cancer-medlineplus-nhs.json",
+   "record": "med:eye-cancer-medlineplus-nhs",
+   "title": "Eye cancer (MedlinePlus and NHS)"
   },
   {
    "file": "research/records/symptoms/med-fainting.json",
@@ -746,6 +951,11 @@
    "title": "Food allergy: definition, symptoms, severity and difference from food intolerance (NHS, MedlinePlus)"
   },
   {
+   "file": "research/records/gastrointestinal/med-food-poisoning.json",
+   "record": "med:food-poisoning",
+   "title": "Food poisoning (NHS)"
+  },
+  {
    "file": "research/records/geriatric/med-frontotemporal-dementia.json",
    "record": "med:frontotemporal-dementia",
    "title": "Frontotemporal dementia"
@@ -756,9 +966,19 @@
    "title": "Frozen shoulder: pain and stiffness over months, exercise and painkiller treatment (NHS)"
   },
   {
+   "file": "research/records/oncology/med-gallbladder-cancer-medlineplus.json",
+   "record": "med:gallbladder-cancer-medlineplus",
+   "title": "Gallbladder cancer (MedlinePlus)"
+  },
+  {
    "file": "research/records/gastrointestinal/med-gallstones.json",
    "record": "med:gallstones",
    "title": "Gallstones: definition, common silent course, bile duct blockage and surgery (NHS, MedlinePlus)"
+  },
+  {
+   "file": "research/records/mental-health/med-gambling-who.json",
+   "record": "med:gambling-who",
+   "title": "Gambling (WHO fact sheet)"
   },
   {
    "file": "research/records/gastrointestinal/med-gastro-oesophageal-reflux-disease.json",
@@ -824,6 +1044,11 @@
    "file": "research/records/infectious-disease/med-haemorrhagic-fevers.json",
    "record": "med:haemorrhagic-fevers",
    "title": "Haemorrhagic fevers"
+  },
+  {
+   "file": "research/records/oncology/med-head-and-neck-cancer-medlineplus.json",
+   "record": "med:head-and-neck-cancer-medlineplus",
+   "title": "Head and neck cancer (MedlinePlus)"
   },
   {
    "file": "research/records/emergency-poisoning/med-head-injury.json",
@@ -926,6 +1151,11 @@
    "title": "Hives (urticaria): itchy rash, usual course, allergic triggers and rare airway swelling (NHS, MedlinePlus)"
   },
   {
+   "file": "research/records/oncology/med-hodgkin-lymphoma-medlineplus.json",
+   "record": "med:hodgkin-lymphoma-medlineplus",
+   "title": "Hodgkin lymphoma (MedlinePlus)"
+  },
+  {
    "file": "research/records/palliative-care/med-hospice-care.json",
    "record": "med:hospice-care",
    "title": "Hospice care: end-of-life care team, support provided and expected prognosis (MedlinePlus)"
@@ -934,6 +1164,11 @@
    "file": "research/records/environmental-occupational/med-household-air-pollution.json",
    "record": "med:household-air-pollution",
    "title": "Household air pollution: 2021 global deaths and child deaths from cooking fuels (WHO)"
+  },
+  {
+   "file": "research/records/mental-health/med-improve-mental-health-medlineplus.json",
+   "record": "med:improve-mental-health-medlineplus",
+   "title": "How to improve mental health (MedlinePlus)"
   },
   {
    "file": "research/records/immunisation/med-human-papillomavirus.json",
@@ -991,6 +1226,16 @@
    "title": "Infertility: natural conception odds and when couples should seek help (NHS)"
   },
   {
+   "file": "research/records/emergency-injury/med-insect-bites-and-stings.json",
+   "record": "med:insect-bites-and-stings",
+   "title": "Insect bites and stings"
+  },
+  {
+   "file": "research/records/oncology/med-intestinal-cancer-medlineplus.json",
+   "record": "med:intestinal-cancer-medlineplus",
+   "title": "Intestinal cancer (MedlinePlus)"
+  },
+  {
    "file": "research/records/harmful-practices/med-intimate-partner-violence.json",
    "record": "med:intimate-partner-violence",
    "title": "Intimate partner violence"
@@ -1016,9 +1261,19 @@
    "title": "Jaundice in babies"
   },
   {
+   "file": "research/records/oncology/med-kaposi-sarcoma-medlineplus.json",
+   "record": "med:kaposi-sarcoma-medlineplus",
+   "title": "Kaposi sarcoma (MedlinePlus)"
+  },
+  {
    "file": "research/records/traditional/med-kava.json",
    "record": "med:kava",
    "title": "Kava: documented liver harm, traditional use and safety segments"
+  },
+  {
+   "file": "research/records/oncology/med-kidney-cancer-medlineplus.json",
+   "record": "med:kidney-cancer-medlineplus",
+   "title": "Kidney cancer (MedlinePlus)"
   },
   {
    "file": "research/records/renal-urological/med-kidney-stones.json",
@@ -1031,6 +1286,31 @@
    "title": "Lead poisoning: global deaths, body systems and children at risk (WHO)"
   },
   {
+   "file": "research/records/environmental-occupational/med-lead-poisoning-medlineplus.json",
+   "record": "med:lead-poisoning-medlineplus",
+   "title": "Lead poisoning: MedlinePlus and WHO health topic"
+  },
+  {
+   "file": "research/records/oncology/med-leukaemia-medlineplus.json",
+   "record": "med:leukaemia-medlineplus",
+   "title": "Leukaemia (MedlinePlus)"
+  },
+  {
+   "file": "research/records/geriatric/med-lewy-body-dementia-medlineplus.json",
+   "record": "med:lewy-body-dementia-medlineplus",
+   "title": "Lewy body dementia (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-liver-cancer-medlineplus.json",
+   "record": "med:liver-cancer-medlineplus",
+   "title": "Liver cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-living-with-cancer-medlineplus.json",
+   "record": "med:living-with-cancer-medlineplus",
+   "title": "Living with cancer (MedlinePlus)"
+  },
+  {
    "file": "research/records/musculoskeletal/med-low-back-pain.json",
    "record": "med:low-back-pain",
    "title": "Low back pain: definition, burden, duration, symptoms, causes and risk, treatment overview, when to seek help"
@@ -1039,6 +1319,11 @@
    "file": "research/records/mens-health/med-lower-urinary-tract-symptoms-men.json",
    "record": "med:lower-urinary-tract-symptoms-men",
    "title": "Lower urinary tract symptoms in men: assessment and management (NICE CG97)"
+  },
+  {
+   "file": "research/records/oncology/med-lung-cancer-medlineplus.json",
+   "record": "med:lung-cancer-medlineplus",
+   "title": "Lung cancer (MedlinePlus)"
   },
   {
    "file": "research/records/oncology/med-lung-cancer.json",
@@ -1051,9 +1336,19 @@
    "title": "Lyme disease: tick transmission, early rash and tick removal (NICE NG95, NHS)"
   },
   {
+   "file": "research/records/oncology/med-lymphoma-medlineplus.json",
+   "record": "med:lymphoma-medlineplus",
+   "title": "Lymphoma (MedlinePlus)"
+  },
+  {
    "file": "research/records/infectious-disease/med-malaria.json",
    "record": "med:malaria",
    "title": "Malaria: global burden, transmission and UK travel advice (WHO, NHS)"
+  },
+  {
+   "file": "research/records/oncology/med-male-breast-cancer-medlineplus.json",
+   "record": "med:male-breast-cancer-medlineplus",
+   "title": "Male breast cancer (MedlinePlus)"
   },
   {
    "file": "research/records/nutrition/med-malnutrition.json",
@@ -1071,7 +1366,7 @@
    "title": "Measles: definition, transmission, symptoms and rash timing, complications, who is at risk, vaccination burden"
   },
   {
-   "file": "research/records/traditional/med-medication-errors.json",
+   "file": "research/records/pharmacology-toxicology/med-medication-errors.json",
    "record": "med:medication-errors",
    "title": "Medication errors"
   },
@@ -1086,9 +1381,14 @@
    "title": "Medicines and children"
   },
   {
-   "file": "research/records/traditional/med-medicines-safety-and-use.json",
+   "file": "research/records/pharmacology-toxicology/med-medicines-safety-and-use.json",
    "record": "med:medicines-safety-and-use",
    "title": "Medicines: safety and use"
+  },
+  {
+   "file": "research/records/oncology/med-melanoma-medlineplus.json",
+   "record": "med:melanoma-medlineplus",
+   "title": "Melanoma (MedlinePlus)"
   },
   {
    "file": "research/records/oncology/med-melanoma-skin-cancer.json",
@@ -1106,14 +1406,44 @@
    "title": "Menopause: diagnosis and management (NICE NG23)"
   },
   {
+   "file": "research/records/mental-health/med-mental-disorders-medlineplus.json",
+   "record": "med:mental-disorders-medlineplus",
+   "title": "Mental disorders (MedlinePlus)"
+  },
+  {
    "file": "research/records/mental-health/med-mental-disorders-overview.json",
    "record": "med:mental-disorders-overview",
    "title": "Mental disorders, global overview: definition, burden, access to care, classification basis"
   },
   {
+   "file": "research/records/mental-health/med-mental-health-medlineplus-who.json",
+   "record": "med:mental-health-medlineplus-who",
+   "title": "Mental health (MedlinePlus and WHO fact sheet)"
+  },
+  {
+   "file": "research/records/mental-health/med-mental-health-at-work-who.json",
+   "record": "med:mental-health-at-work-who",
+   "title": "Mental health at work (WHO fact sheet)"
+  },
+  {
    "file": "research/records/mental-health/med-mental-health-in-emergencies.json",
    "record": "med:mental-health-in-emergencies",
    "title": "Mental health in emergencies"
+  },
+  {
+   "file": "research/records/mental-health/med-adolescent-mental-health-who.json",
+   "record": "med:adolescent-mental-health-who",
+   "title": "Mental health of adolescents (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/mental-health/med-older-adults-mental-health-who.json",
+   "record": "med:older-adults-mental-health-who",
+   "title": "Mental health of older adults (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/oncology/med-mesothelioma-medlineplus.json",
+   "record": "med:mesothelioma-medlineplus",
+   "title": "Mesothelioma (MedlinePlus)"
   },
   {
    "file": "research/records/neurological/med-migraine.json",
@@ -1131,6 +1461,11 @@
    "title": "Molar pregnancy"
   },
   {
+   "file": "research/records/emergency-injury/med-mosquito-bites.json",
+   "record": "med:mosquito-bites",
+   "title": "Mosquito bites"
+  },
+  {
    "file": "research/records/dental-oral-health/med-mouth-ulcers.json",
    "record": "med:mouth-ulcers",
    "title": "Mouth ulcers: usual course, when to see a dentist or GP and irritant avoidance (NHS)"
@@ -1141,6 +1476,11 @@
    "title": "Multi-drug resistant gonorrhoea (WHO)"
   },
   {
+   "file": "research/records/haematology/med-multiple-myeloma-medlineplus.json",
+   "record": "med:multiple-myeloma-medlineplus",
+   "title": "Multiple myeloma (MedlinePlus)"
+  },
+  {
    "file": "research/records/neurological/med-multiple-sclerosis.json",
    "record": "med:multiple-sclerosis",
    "title": "Multiple sclerosis: global count, sex and age pattern, information and disease-modifying therapy scope (WHO, NICE NG220, NHS)"
@@ -1149,6 +1489,16 @@
    "file": "research/records/vision/med-myopia-outdoor-time.json",
    "record": "med:myopia-outdoor-time",
    "title": "Myopia in children: increasing time outdoors (Cochrane review)"
+  },
+  {
+   "file": "research/records/oncology/med-nasal-cancer-medlineplus.json",
+   "record": "med:nasal-cancer-medlineplus",
+   "title": "Nasal cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-nasopharyngeal-cancer-nhs.json",
+   "record": "med:nasopharyngeal-cancer-nhs",
+   "title": "Nasopharyngeal cancer (NHS)"
   },
   {
    "file": "research/records/infectious-disease/med-neglected-tropical-diseases.json",
@@ -1191,6 +1541,11 @@
    "title": "NHS Health Check: purpose and age range (NHS)"
   },
   {
+   "file": "research/records/oncology/med-non-cancerous-brain-tumours-nhs.json",
+   "record": "med:non-cancerous-brain-tumours-nhs",
+   "title": "Non-cancerous (benign) brain tumours (NHS)"
+  },
+  {
    "file": "research/records/symptoms/med-non-drug-pain-management.json",
    "record": "med:non-drug-pain-management",
    "title": "Non-drug pain management"
@@ -1211,6 +1566,11 @@
    "title": "Obesity in children"
   },
   {
+   "file": "research/records/mental-health/med-obsessive-compulsive-disorder-medlineplus.json",
+   "record": "med:obsessive-compulsive-disorder-medlineplus",
+   "title": "Obsessive-compulsive disorder (MedlinePlus)"
+  },
+  {
    "file": "research/records/mental-health/med-obsessive-compulsive-disorder.json",
    "record": "med:obsessive-compulsive-disorder",
    "title": "Obsessive-compulsive disorder: definition, obsessions and psychological treatment (NHS, NICE CG31)"
@@ -1219,6 +1579,11 @@
    "file": "research/records/environmental-occupational/med-occupational-noise-hearing.json",
    "record": "med:occupational-noise-hearing",
    "title": "Occupational noise exposure and hearing loss (systematic review)"
+  },
+  {
+   "file": "research/records/mental-health/med-older-adult-mental-health-medlineplus.json",
+   "record": "med:older-adult-mental-health-medlineplus",
+   "title": "Older adult mental health (MedlinePlus)"
   },
   {
    "file": "research/records/adolescent-paediatric/med-older-children-young-adolescent-mortality.json",
@@ -1241,6 +1606,11 @@
    "title": "Opioids and opioid use disorder"
   },
   {
+   "file": "research/records/oncology/med-oral-cancer-medlineplus.json",
+   "record": "med:oral-cancer-medlineplus",
+   "title": "Oral cancer (MedlinePlus)"
+  },
+  {
    "file": "research/records/dental-oral-health/med-oral-health-local-approaches.json",
    "record": "med:oral-health-local-approaches",
    "title": "Oral health: local approaches for high-risk groups (NICE PH55)"
@@ -1261,7 +1631,7 @@
    "title": "Ovarian cancer: symptoms, late diagnosis, types and related cancers (NHS, CDC, MedlinePlus)"
   },
   {
-   "file": "research/records/traditional/med-over-the-counter-medicines.json",
+   "file": "research/records/pharmacology-toxicology/med-over-the-counter-medicines.json",
    "record": "med:over-the-counter-medicines",
    "title": "Over-the-counter medicines"
   },
@@ -1286,6 +1656,11 @@
    "title": "Pancreatic cancer: definition, late symptoms and treatment types (NHS, MedlinePlus)"
   },
   {
+   "file": "research/records/mental-health/med-panic-disorder-medlineplus.json",
+   "record": "med:panic-disorder-medlineplus",
+   "title": "Panic disorder (MedlinePlus)"
+  },
+  {
    "file": "research/records/emergency-poisoning/med-paracetamol-overdose.json",
    "record": "med:paracetamol-overdose",
    "title": "Paracetamol (acetaminophen) overdose: interventions (Cochrane review)"
@@ -1296,14 +1671,34 @@
    "title": "Parkinson's disease: definition, burden, onset and sex, symptoms, diagnosis, causes and risk, treatment overview, outlook, support"
   },
   {
+   "file": "research/records/mental-health/med-personality-disorders-medlineplus.json",
+   "record": "med:personality-disorders-medlineplus",
+   "title": "Personality disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/mental-health/med-phobias-medlineplus.json",
+   "record": "med:phobias-medlineplus",
+   "title": "Phobias (MedlinePlus)"
+  },
+  {
    "file": "research/records/dental-oral-health/med-sealant-versus-fluoride-varnish.json",
    "record": "med:sealant-versus-fluoride-varnish",
    "title": "Pit and fissure sealants versus fluoride varnish for caries prevention in school children (systematic review)"
   },
   {
+   "file": "research/records/oncology/med-pituitary-tumours-medlineplus.json",
+   "record": "med:pituitary-tumours-medlineplus",
+   "title": "Pituitary tumours (MedlinePlus)"
+  },
+  {
    "file": "research/records/respiratory/med-pneumonia.json",
    "record": "med:pneumonia",
    "title": "Pneumonia: definition, causes, symptoms, warning signs, treatment overview, children (global burden)"
+  },
+  {
+   "file": "research/records/emergency-injury/med-poison-ivy-oak-sumac.json",
+   "record": "med:poison-ivy-oak-sumac",
+   "title": "Poison ivy, oak and sumac"
   },
   {
    "file": "research/records/immunisation/med-poliomyelitis.json",
@@ -1316,6 +1711,11 @@
    "title": "Polycystic ovary syndrome (PCOS, called PMOS by NHS): definition, prevalence and effect on fertility (WHO, NHS)"
   },
   {
+   "file": "research/records/mental-health/med-post-traumatic-stress-disorder-medlineplus.json",
+   "record": "med:post-traumatic-stress-disorder-medlineplus",
+   "title": "Post-traumatic stress disorder (MedlinePlus)"
+  },
+  {
    "file": "research/records/mental-health/med-ptsd.json",
    "record": "med:ptsd",
    "title": "Post-traumatic stress disorder: definition, symptoms, prevalence and service transitions (NHS, WHO, NICE NG116)"
@@ -1324,6 +1724,11 @@
    "file": "research/records/reproductive-maternal-neonatal/med-postnatal-care.json",
    "record": "med:postnatal-care",
    "title": "Postnatal care: first midwife visit, meconium advice and postnatal mental health (NICE NG194)"
+  },
+  {
+   "file": "research/records/reproductive-maternal-neonatal/med-postpartum-depression-medlineplus.json",
+   "record": "med:postpartum-depression-medlineplus",
+   "title": "Postpartum depression (MedlinePlus)"
   },
   {
    "file": "research/records/reproductive-maternal-neonatal/med-pre-eclampsia.json",
@@ -1391,6 +1796,11 @@
    "title": "Prostate cancer screening"
   },
   {
+   "file": "research/records/preventive-screening/med-prostate-cancer-screening-medlineplus.json",
+   "record": "med:prostate-cancer-screening-medlineplus",
+   "title": "Prostate cancer screening (MedlinePlus)"
+  },
+  {
    "file": "research/records/oncology/med-prostate-cancer.json",
    "record": "med:prostate-cancer",
    "title": "Prostate cancer: definition, symptoms, risk factors, PSA test and when to seek help, diagnosis, treatment overview"
@@ -1404,6 +1814,11 @@
    "file": "research/records/dermatology/med-psoriasis.json",
    "record": "med:psoriasis",
    "title": "Psoriasis: definition, symptoms and sites, causes and triggers, diagnosis, treatment overview, self-care and pregnancy, when to seek help"
+  },
+  {
+   "file": "research/records/mental-health/med-psychotic-disorders-medlineplus.json",
+   "record": "med:psychotic-disorders-medlineplus",
+   "title": "Psychotic disorders (MedlinePlus)"
   },
   {
    "file": "research/records/respiratory/med-pulmonary-embolism.json",
@@ -1436,6 +1851,11 @@
    "title": "Reflux in infants"
   },
   {
+   "file": "research/records/mental-health/med-refugee-migrant-mental-health-who.json",
+   "record": "med:refugee-migrant-mental-health-who",
+   "title": "Refugee and migrant mental health (WHO fact sheet)"
+  },
+  {
    "file": "research/records/oncology/med-retinoblastoma.json",
    "record": "med:retinoblastoma",
    "title": "Retinoblastoma (eye cancer in children)"
@@ -1461,9 +1881,24 @@
    "title": "Safe opioid use"
   },
   {
+   "file": "research/records/oncology/med-salivary-gland-cancer-medlineplus.json",
+   "record": "med:salivary-gland-cancer-medlineplus",
+   "title": "Salivary gland cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/mental-health/med-schizophrenia-medlineplus.json",
+   "record": "med:schizophrenia-medlineplus",
+   "title": "Schizophrenia (MedlinePlus)"
+  },
+  {
    "file": "research/records/mental-health/med-schizophrenia.json",
    "record": "med:schizophrenia",
    "title": "Schizophrenia: disability, symptoms, lifestyle, smoking and metabolic care (WHO, NHS, NICE CG178)"
+  },
+  {
+   "file": "research/records/emergency-injury/med-sea-creature-stings.json",
+   "record": "med:sea-creature-stings",
+   "title": "Sea creature stings (jellyfish and others)"
   },
   {
    "file": "research/records/infectious-disease/med-influenza-seasonal.json",
@@ -1474,6 +1909,11 @@
    "file": "research/records/neurological/med-seizures.json",
    "record": "med:seizures",
    "title": "Seizures"
+  },
+  {
+   "file": "research/records/mental-health/med-self-harm-medlineplus.json",
+   "record": "med:self-harm-medlineplus",
+   "title": "Self-harm (MedlinePlus)"
   },
   {
    "file": "research/records/infectious-disease/med-sepsis.json",
@@ -1496,14 +1936,54 @@
    "title": "Sickle cell disease: newer therapies (systematic review)"
   },
   {
+   "file": "research/records/oncology/med-skin-cancer-medlineplus.json",
+   "record": "med:skin-cancer-medlineplus",
+   "title": "Skin cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/mental-health/med-sleep-apnea-medlineplus.json",
+   "record": "med:sleep-apnea-medlineplus",
+   "title": "Sleep apnea (MedlinePlus)"
+  },
+  {
+   "file": "research/records/mental-health/med-sleep-apnoea-nhs.json",
+   "record": "med:sleep-apnoea-nhs",
+   "title": "Sleep apnoea (NHS)"
+  },
+  {
+   "file": "research/records/mental-health/med-sleep-disorders-medlineplus.json",
+   "record": "med:sleep-disorders-medlineplus",
+   "title": "Sleep disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/mental-health/med-sleep-paralysis-nhs.json",
+   "record": "med:sleep-paralysis-nhs",
+   "title": "Sleep paralysis (NHS)"
+  },
+  {
+   "file": "research/records/emergency-injury/med-snake-bites.json",
+   "record": "med:snake-bites",
+   "title": "Snake bites (UK)"
+  },
+  {
    "file": "research/records/emergency-injury/med-snakebite-envenoming.json",
    "record": "med:snakebite-envenoming",
    "title": "Snakebite envenoming: annual bites, envenomings and permanent disability (WHO)"
   },
   {
+   "file": "research/records/oncology/med-soft-tissue-sarcoma-medlineplus.json",
+   "record": "med:soft-tissue-sarcoma-medlineplus",
+   "title": "Soft tissue sarcoma (MedlinePlus)"
+  },
+  {
    "file": "research/records/adolescent-paediatric/med-speech-and-language-problems-children.json",
    "record": "med:speech-and-language-problems-children",
    "title": "Speech and language problems in children"
+  },
+  {
+   "file": "research/records/emergency-injury/med-spider-bites.json",
+   "record": "med:spider-bites",
+   "title": "Spider bites"
   },
   {
    "file": "research/records/rehabilitation/med-spinal-cord-injury.json",
@@ -1524,6 +2004,11 @@
    "file": "research/records/immunology-allergy/med-steroids.json",
    "record": "med:steroids",
    "title": "Steroids (corticosteroids)"
+  },
+  {
+   "file": "research/records/oncology/med-stomach-cancer-medlineplus.json",
+   "record": "med:stomach-cancer-medlineplus",
+   "title": "Stomach cancer (MedlinePlus)"
   },
   {
    "file": "research/records/cardiovascular/med-stroke-and-tia.json",
@@ -1551,6 +2036,11 @@
    "title": "Sudden infant death syndrome (SIDS)"
   },
   {
+   "file": "research/records/mental-health/med-suicide-medlineplus.json",
+   "record": "med:suicide-medlineplus",
+   "title": "Suicide (MedlinePlus)"
+  },
+  {
    "file": "research/records/mental-health/med-suicide-prevention-overview.json",
    "record": "med:suicide-prevention-overview",
    "title": "Suicide and self-harm: global burden, prevention strategies and self-harm assessment (WHO, NICE NG105 and NG225, NHS)"
@@ -1561,6 +2051,16 @@
    "title": "Suspected sepsis in people aged 16 or over (NICE NG253)"
   },
   {
+   "file": "research/records/mental-health/med-teen-depression-medlineplus.json",
+   "record": "med:teen-depression-medlineplus",
+   "title": "Teen depression (MedlinePlus)"
+  },
+  {
+   "file": "research/records/mental-health/med-teen-mental-health-medlineplus.json",
+   "record": "med:teen-mental-health-medlineplus",
+   "title": "Teen mental health (MedlinePlus)"
+  },
+  {
    "file": "research/records/reproductive-maternal-neonatal/med-teenage-pregnancy.json",
    "record": "med:teenage-pregnancy",
    "title": "Teenage pregnancy"
@@ -1569,6 +2069,11 @@
    "file": "research/records/symptoms/med-tension-headaches.json",
    "record": "med:tension-headaches",
    "title": "Tension headaches: commonness, self-care with painkillers, GP referral and duration (NHS)"
+  },
+  {
+   "file": "research/records/oncology/med-testicular-cancer-medlineplus.json",
+   "record": "med:testicular-cancer-medlineplus",
+   "title": "Testicular cancer (MedlinePlus)"
   },
   {
    "file": "research/records/immunisation/med-tetanus-diphtheria-pertussis-vaccines.json",
@@ -1584,6 +2089,26 @@
    "file": "research/records/congenital-genetic/med-thalassaemia.json",
    "record": "med:thalassaemia",
    "title": "Thalassaemia: inherited haemoglobin conditions, severity and transfusion-related iron (NHS)"
+  },
+  {
+   "file": "research/records/oncology/med-throat-cancer-medlineplus.json",
+   "record": "med:throat-cancer-medlineplus",
+   "title": "Throat cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-thymus-cancer-medlineplus.json",
+   "record": "med:thymus-cancer-medlineplus",
+   "title": "Thymus cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-thyroid-cancer-medlineplus.json",
+   "record": "med:thyroid-cancer-medlineplus",
+   "title": "Thyroid cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/emergency-injury/med-tick-bites.json",
+   "record": "med:tick-bites",
+   "title": "Tick bites"
   },
   {
    "file": "research/records/mental-health/med-tobacco-use.json",
@@ -1661,6 +2186,11 @@
    "title": "Urinary tract infection (UTI): definition and burden, symptoms in adults, children and older people, diagnosis and treatment overview, recurrence, when to seek help"
   },
   {
+   "file": "research/records/oncology/med-uterine-cancer-medlineplus.json",
+   "record": "med:uterine-cancer-medlineplus",
+   "title": "Uterine cancer (MedlinePlus)"
+  },
+  {
    "file": "research/records/immunisation/med-vaccine-safety.json",
    "record": "med:vaccine-safety",
    "title": "Vaccine safety"
@@ -1681,6 +2211,11 @@
    "title": "Vaginal bleeding"
   },
   {
+   "file": "research/records/oncology/med-vaginal-cancer-medlineplus-nhs.json",
+   "record": "med:vaginal-cancer-medlineplus-nhs",
+   "title": "Vaginal cancer (MedlinePlus and NHS)"
+  },
+  {
    "file": "research/records/geriatric/med-vascular-dementia.json",
    "record": "med:vascular-dementia",
    "title": "Vascular dementia: definition, cause and early treatment (NHS)"
@@ -1696,6 +2231,11 @@
    "title": "Vitamin B12 or folate deficiency anaemia: definition, effects and diet-related causes (NHS, WHO, MedlinePlus)"
   },
   {
+   "file": "research/records/oncology/med-vulvar-cancer-medlineplus.json",
+   "record": "med:vulvar-cancer-medlineplus",
+   "title": "Vulvar cancer (MedlinePlus)"
+  },
+  {
    "file": "research/records/traditional/med-who-global-traditional-medicine-centre.json",
    "record": "med:who-global-traditional-medicine-centre",
    "title": "WHO Global Traditional Medicine Centre: remit, named practices and Indigenous knowledge framework (WHO)"
@@ -1706,9 +2246,19 @@
    "title": "Whooping cough: definition, spread and vaccination groups (NHS)"
   },
   {
+   "file": "research/records/oncology/med-wilms-tumour-medlineplus.json",
+   "record": "med:wilms-tumour-medlineplus",
+   "title": "Wilms tumour (MedlinePlus)"
+  },
+  {
    "file": "research/records/emergency-injury/med-winter-weather-emergencies.json",
    "record": "med:winter-weather-emergencies",
    "title": "Winter weather emergencies"
+  },
+  {
+   "file": "research/records/oncology/med-womb-cancer-nhs.json",
+   "record": "med:womb-cancer-nhs",
+   "title": "Womb cancer (NHS)"
   }
  ],
  "cross_references": [
@@ -2139,6 +2689,14 @@
     "record": "med:hypothermia"
    },
    {
+    "claim": "scs-c4-ambulance",
+    "record": "med:sea-creature-stings"
+   },
+   {
+    "claim": "sb-c2-999",
+    "record": "med:snake-bites"
+   },
+   {
     "claim": "t1d-c7-ketoacidosis-emergency",
     "record": "med:diabetes-type-1"
    },
@@ -2149,6 +2707,10 @@
    {
     "claim": "dia-c7-when-to-seek-help",
     "record": "med:diarrhoea"
+   },
+   {
+    "claim": "fp-c4-help",
+    "record": "med:food-poisoning"
    },
    {
     "claim": "fa-c3-urgent-advice",
@@ -2191,6 +2753,10 @@
     "record": "med:bowel-cancer"
    },
    {
+    "claim": "nbt-c4-999",
+    "record": "med:non-cancerous-brain-tumours-nhs"
+   },
+   {
     "claim": "gl-c3-urgent-advice",
     "record": "med:glaucoma"
    },
@@ -2223,6 +2789,10 @@
    {
     "claim": "ah-c2-advice",
     "record": "med:animal-and-human-bites"
+   },
+   {
+    "claim": "sb-c2-999",
+    "record": "med:snake-bites"
    },
    {
     "claim": "t1d-c7-ketoacidosis-emergency",
@@ -2501,6 +3071,7 @@
  "folders": {
   "adolescent-paediatric": [
    "med:adhd-diagnosis-management",
+   "med:adolescent-young-adult-health-who",
    "med:autism-children",
    "med:baby-health-checkup",
    "med:bronchiolitis-children",
@@ -2580,9 +3151,16 @@
    "med:emergency-medical-services",
    "med:heat-exhaustion-and-heatstroke",
    "med:hypothermia",
+   "med:insect-bites-and-stings",
+   "med:mosquito-bites",
+   "med:poison-ivy-oak-sumac",
    "med:road-traffic-injuries",
+   "med:sea-creature-stings",
    "med:shock",
+   "med:snake-bites",
    "med:snakebite-envenoming",
+   "med:spider-bites",
+   "med:tick-bites",
    "med:winter-weather-emergencies"
   ],
   "emergency-poisoning": [
@@ -2606,9 +3184,12 @@
    "med:obesity-adults"
   ],
   "environmental-occupational": [
+   "med:arsenic-medlineplus-who",
    "med:asbestos-related-disease",
+   "med:biodiversity-who",
    "med:chemical-emergencies",
    "med:household-air-pollution",
+   "med:lead-poisoning-medlineplus",
    "med:lead-poisoning",
    "med:occupational-noise-hearing",
    "med:outdoor-air-quality",
@@ -2618,6 +3199,7 @@
    "med:appendicitis",
    "med:coeliac-disease",
    "med:diarrhoea",
+   "med:food-poisoning",
    "med:gallstones",
    "med:gastro-oesophageal-reflux-disease",
    "med:gastrointestinal-bleeding",
@@ -2631,14 +3213,19 @@
    "med:dementia",
    "med:falls",
    "med:frontotemporal-dementia",
+   "med:lewy-body-dementia-medlineplus",
    "med:vascular-dementia"
   ],
   "haematology": [
    "med:bleeding-disorders",
+   "med:blood-safety-and-availability-who",
+   "med:chronic-lymphocytic-leukaemia-medlineplus",
    "med:chronic-lymphocytic-leukaemia",
+   "med:chronic-myeloid-leukaemia-medlineplus",
    "med:deep-vein-thrombosis",
    "med:iron-deficiency-anaemia-adults",
    "med:iron-deficiency-anaemia-children",
+   "med:multiple-myeloma-medlineplus",
    "med:sickle-cell-disease",
    "med:vitamin-b12-folate-deficiency-anaemia"
   ],
@@ -2675,6 +3262,10 @@
   "infectious-disease": [
    "med:antibiotic-resistance",
    "med:antibiotics",
+   "med:antimicrobial-resistance-who",
+   "med:botulism-medlineplus-nhs-who",
+   "med:brucellosis-nhs-who",
+   "med:campylobacter-who",
    "med:cholera",
    "med:covid-19",
    "med:crimean-congo-haemorrhagic-fever",
@@ -2712,28 +3303,59 @@
    "med:prostatitis"
   ],
   "mental-health": [
+   "med:adhd-adults-nhs",
+   "med:adolescent-mental-health-who",
    "med:alcohol-use-disorders",
    "med:anabolic-steroid-misuse",
    "med:anabolic-steroids",
    "med:antidepressants",
+   "med:anxiety-disorders-who",
+   "med:anxiety-medlineplus",
+   "med:autism-spectrum-disorder-medlineplus",
+   "med:bipolar-disorder-medlineplus",
    "med:bipolar-disorder",
    "med:child-behaviour-disorders",
    "med:child-mental-health",
    "med:club-drugs",
+   "med:compulsive-gambling-medlineplus",
    "med:depression",
    "med:drug-use-and-addiction-overview",
    "med:drug-use-and-addiction",
+   "med:eating-disorders-medlineplus",
    "med:eating-disorders",
+   "med:gambling-who",
    "med:generalised-anxiety-disorder",
+   "med:improve-mental-health-medlineplus",
+   "med:mental-disorders-medlineplus",
    "med:mental-disorders-overview",
+   "med:mental-health-at-work-who",
    "med:mental-health-in-emergencies",
+   "med:mental-health-medlineplus-who",
+   "med:obsessive-compulsive-disorder-medlineplus",
    "med:obsessive-compulsive-disorder",
+   "med:older-adult-mental-health-medlineplus",
+   "med:older-adults-mental-health-who",
    "med:opioid-use-disorder-treatment",
    "med:opioids-and-opioid-use-disorder",
+   "med:panic-disorder-medlineplus",
+   "med:personality-disorders-medlineplus",
+   "med:phobias-medlineplus",
+   "med:post-traumatic-stress-disorder-medlineplus",
    "med:prescription-drug-misuse",
+   "med:psychotic-disorders-medlineplus",
    "med:ptsd",
+   "med:refugee-migrant-mental-health-who",
+   "med:schizophrenia-medlineplus",
    "med:schizophrenia",
+   "med:self-harm-medlineplus",
+   "med:sleep-apnea-medlineplus",
+   "med:sleep-apnoea-nhs",
+   "med:sleep-disorders-medlineplus",
+   "med:sleep-paralysis-nhs",
+   "med:suicide-medlineplus",
    "med:suicide-prevention-overview",
+   "med:teen-depression-medlineplus",
+   "med:teen-mental-health-medlineplus",
    "med:tobacco-use"
   ],
   "musculoskeletal": [
@@ -2767,20 +3389,71 @@
    "med:toddler-nutrition"
   ],
   "oncology": [
+   "med:acute-lymphocytic-leukaemia-medlineplus",
+   "med:acute-myeloid-leukaemia-medlineplus",
+   "med:adrenal-gland-cancer-medlineplus",
+   "med:anal-cancer-medlineplus",
+   "med:benign-tumours-medlineplus",
+   "med:bile-duct-cancer-medlineplus",
+   "med:bladder-cancer-medlineplus",
+   "med:bone-cancer-medlineplus",
    "med:bowel-cancer",
+   "med:brain-tumors-medlineplus",
+   "med:brain-tumours-nhs",
+   "med:breast-cancer-who-factsheet",
    "med:breast-cancer",
+   "med:cancer-alternative-therapies-medlineplus",
+   "med:cancer-chemotherapy-medlineplus",
+   "med:cancer-immunotherapy-medlineplus",
+   "med:cancer-medlineplus-who-topic",
    "med:cancer-overview",
+   "med:carcinoid-tumours-medlineplus",
    "med:cervical-cancer",
    "med:childhood-brain-tumours",
    "med:childhood-cancer",
    "med:childhood-leukaemia",
+   "med:colorectal-cancer-who-factsheet",
+   "med:esophageal-cancer-medlineplus",
+   "med:eye-cancer-medlineplus-nhs",
+   "med:gallbladder-cancer-medlineplus",
+   "med:head-and-neck-cancer-medlineplus",
+   "med:hodgkin-lymphoma-medlineplus",
+   "med:intestinal-cancer-medlineplus",
+   "med:kaposi-sarcoma-medlineplus",
+   "med:kidney-cancer-medlineplus",
+   "med:leukaemia-medlineplus",
+   "med:liver-cancer-medlineplus",
+   "med:living-with-cancer-medlineplus",
+   "med:lung-cancer-medlineplus",
    "med:lung-cancer",
+   "med:lymphoma-medlineplus",
+   "med:male-breast-cancer-medlineplus",
+   "med:melanoma-medlineplus",
    "med:melanoma-skin-cancer",
+   "med:mesothelioma-medlineplus",
+   "med:nasal-cancer-medlineplus",
+   "med:nasopharyngeal-cancer-nhs",
+   "med:non-cancerous-brain-tumours-nhs",
+   "med:oral-cancer-medlineplus",
    "med:ovarian-cancer",
    "med:pancreatic-cancer",
+   "med:pituitary-tumours-medlineplus",
    "med:prostate-cancer",
    "med:retinoblastoma",
-   "med:tumours-and-pregnancy"
+   "med:salivary-gland-cancer-medlineplus",
+   "med:skin-cancer-medlineplus",
+   "med:soft-tissue-sarcoma-medlineplus",
+   "med:stomach-cancer-medlineplus",
+   "med:testicular-cancer-medlineplus",
+   "med:throat-cancer-medlineplus",
+   "med:thymus-cancer-medlineplus",
+   "med:thyroid-cancer-medlineplus",
+   "med:tumours-and-pregnancy",
+   "med:uterine-cancer-medlineplus",
+   "med:vaginal-cancer-medlineplus-nhs",
+   "med:vulvar-cancer-medlineplus",
+   "med:wilms-tumour-medlineplus",
+   "med:womb-cancer-nhs"
   ],
   "ophthalmology-ent": [
    "med:cataract",
@@ -2800,14 +3473,25 @@
    "med:safe-opioid-use",
    "med:strong-opioids-palliative"
   ],
+  "pharmacology-toxicology": [
+   "med:drug-reactions",
+   "med:drug-safety",
+   "med:essential-medicines",
+   "med:medication-errors",
+   "med:medicines-safety-and-use",
+   "med:over-the-counter-medicines"
+  ],
   "preventive-screening": [
    "med:abdominal-aortic-aneurysm",
    "med:bowel-cancer-screening",
+   "med:cervical-cancer-screening-medlineplus",
    "med:cervical-screening",
    "med:nhs-health-check",
+   "med:prostate-cancer-screening-medlineplus",
    "med:prostate-cancer-screening"
   ],
   "rehabilitation": [
+   "med:assistive-technology-who",
    "med:broken-hip",
    "med:cardiac-rehabilitation-heart-failure",
    "med:chronic-pain",
@@ -2823,6 +3507,7 @@
    "med:urinary-tract-infection"
   ],
   "reproductive-maternal-neonatal": [
+   "med:abortion",
    "med:adolescent-pregnancy",
    "med:antenatal-care",
    "med:birth-weight",
@@ -2841,6 +3526,7 @@
    "med:molar-pregnancy",
    "med:newborn-respiratory-distress-syndrome",
    "med:postnatal-care",
+   "med:postpartum-depression-medlineplus",
    "med:pre-eclampsia-who-fact-sheet",
    "med:pre-eclampsia",
    "med:pregnancy-and-medicines",
@@ -2876,17 +3562,11 @@
    "med:complementary-and-alternative-medicine",
    "med:complementary-and-integrative-medicine",
    "med:curcumin-turmeric",
-   "med:drug-reactions",
-   "med:drug-safety",
-   "med:essential-medicines",
    "med:ginger",
    "med:ginkgo-biloba",
    "med:herbal-medicine",
    "med:herbal-medicines-safety",
    "med:kava",
-   "med:medication-errors",
-   "med:medicines-safety-and-use",
-   "med:over-the-counter-medicines",
    "med:st-johns-wort",
    "med:traditional-medicine-who-overview",
    "med:who-global-traditional-medicine-centre"
@@ -2894,11 +3574,13 @@
   "vision": [
    "med:age-related-macular-degeneration",
    "med:amblyopia-optical-treatment",
+   "med:blindness-and-vision-impairment-who",
    "med:childhood-myopia-control",
    "med:detached-retina",
    "med:myopia-outdoor-time"
   ],
   "womens-health": [
+   "med:bacterial-vaginosis-nhs-who",
    "med:emergency-contraception",
    "med:endometriosis",
    "med:heavy-menstrual-bleeding",
@@ -3445,12 +4127,52 @@
  "populations": {
   "adolescents": [
    {
+    "claim": "ay-c4-births",
+    "record": "med:adolescent-young-adult-health-who"
+   },
+   {
+    "claim": "adolescent-young-adult-health-who-coverage",
+    "record": "med:adolescent-young-adult-health-who"
+   },
+   {
     "claim": "hc-c1-risk",
     "record": "med:high-cholesterol-children-teens"
    },
    {
     "claim": "hc-c2-symptoms",
     "record": "med:high-cholesterol-children-teens"
+   },
+   {
+    "claim": "adhd-adults-nhs-coverage",
+    "record": "med:adhd-adults-nhs"
+   },
+   {
+    "claim": "am-c3-consequences",
+    "record": "med:adolescent-mental-health-who"
+   },
+   {
+    "claim": "am-c6-recognition",
+    "record": "med:adolescent-mental-health-who"
+   },
+   {
+    "claim": "autism-spectrum-disorder-medlineplus-coverage",
+    "record": "med:autism-spectrum-disorder-medlineplus"
+   },
+   {
+    "claim": "imh-c3-stages",
+    "record": "med:improve-mental-health-medlineplus"
+   },
+   {
+    "claim": "ocd-c3-age",
+    "record": "med:obsessive-compulsive-disorder-medlineplus"
+   },
+   {
+    "claim": "td-c2-more",
+    "record": "med:teen-depression-medlineplus"
+   },
+   {
+    "claim": "hl-c4-ebv",
+    "record": "med:hodgkin-lymphoma-medlineplus"
    },
    {
     "claim": "ap-c2-rate",
@@ -4061,6 +4783,10 @@
     "record": "med:drowning"
    },
    {
+    "claim": "tb-c5-prevention",
+    "record": "med:tick-bites"
+   },
+   {
     "claim": "dct-c2-t2",
     "record": "med:diabetes-children-teens"
    },
@@ -4079,6 +4805,14 @@
    {
     "claim": "hap-c2-children",
     "record": "med:household-air-pollution"
+   },
+   {
+    "claim": "lp-c3-children",
+    "record": "med:lead-poisoning-medlineplus"
+   },
+   {
+    "claim": "lp-c5-children",
+    "record": "med:lead-poisoning-medlineplus"
    },
    {
     "claim": "lead-c2-groups",
@@ -4113,6 +4847,10 @@
     "record": "med:diarrhoea"
    },
    {
+    "claim": "food-poisoning-coverage",
+    "record": "med:food-poisoning"
+   },
+   {
     "claim": "gas-g-not-covered-phase3",
     "record": "med:gastro-oesophageal-reflux-disease"
    },
@@ -4135,6 +4873,10 @@
    {
     "claim": "dem-g-not-covered-phase3",
     "record": "med:dementia"
+   },
+   {
+    "claim": "cml-c5-inherit",
+    "record": "med:chronic-myeloid-leukaemia-medlineplus"
    },
    {
     "claim": "ida-c1-pooled",
@@ -4237,6 +4979,14 @@
     "record": "med:antibiotics"
    },
    {
+    "claim": "camp-c3-mild",
+    "record": "med:campylobacter-who"
+   },
+   {
+    "claim": "camp-c6-children",
+    "record": "med:campylobacter-who"
+   },
+   {
     "claim": "hbv-c3-transmission",
     "record": "med:hepatitis-b"
    },
@@ -4321,6 +5071,22 @@
     "record": "med:whooping-cough"
    },
    {
+    "claim": "adhd-adults-nhs-coverage",
+    "record": "med:adhd-adults-nhs"
+   },
+   {
+    "claim": "asd-c4-checkup",
+    "record": "med:autism-spectrum-disorder-medlineplus"
+   },
+   {
+    "claim": "asd-c5-evaluation",
+    "record": "med:autism-spectrum-disorder-medlineplus"
+   },
+   {
+    "claim": "autism-spectrum-disorder-medlineplus-coverage",
+    "record": "med:autism-spectrum-disorder-medlineplus"
+   },
+   {
     "claim": "cbd-c1-pattern",
     "record": "med:child-behaviour-disorders"
    },
@@ -4355,6 +5121,14 @@
    {
     "claim": "men-g-not-covered-phase3",
     "record": "med:mental-disorders-overview"
+   },
+   {
+    "claim": "phobias-medlineplus-coverage",
+    "record": "med:phobias-medlineplus"
+   },
+   {
+    "claim": "sa-c5-children",
+    "record": "med:sleep-apnea-medlineplus"
    },
    {
     "claim": "low-g-not-covered-phase3",
@@ -4433,6 +5207,14 @@
     "record": "med:obesity-in-children"
    },
    {
+    "claim": "all-c2-children",
+    "record": "med:acute-lymphocytic-leukaemia-medlineplus"
+   },
+   {
+    "claim": "bo-c1-types",
+    "record": "med:bone-cancer-medlineplus"
+   },
+   {
     "claim": "bow-g-not-covered-phase3",
     "record": "med:bowel-cancer"
    },
@@ -4469,8 +5251,20 @@
     "record": "med:childhood-leukaemia"
    },
    {
+    "claim": "eye-c3-children",
+    "record": "med:eye-cancer-medlineplus-nhs"
+   },
+   {
+    "claim": "hl-c4-ebv",
+    "record": "med:hodgkin-lymphoma-medlineplus"
+   },
+   {
     "claim": "mel-c4-childhood-sun",
     "record": "med:melanoma-skin-cancer"
+   },
+   {
+    "claim": "nbt-c3-age",
+    "record": "med:non-cancerous-brain-tumours-nhs"
    },
    {
     "claim": "pc-c3-risk-factors",
@@ -4483,6 +5277,14 @@
    {
     "claim": "rb-c1-def",
     "record": "med:retinoblastoma"
+   },
+   {
+    "claim": "wil-c1-age",
+    "record": "med:wilms-tumour-medlineplus"
+   },
+   {
+    "claim": "wil-c3-screening",
+    "record": "med:wilms-tumour-medlineplus"
    },
    {
     "claim": "cat-g-not-covered-phase3",
@@ -4551,6 +5353,14 @@
    {
     "claim": "so-c6-child",
     "record": "med:safe-opioid-use"
+   },
+   {
+    "claim": "em-c2-list",
+    "record": "med:essential-medicines"
+   },
+   {
+    "claim": "over-the-counter-medicines-coverage",
+    "record": "med:over-the-counter-medicines"
    },
    {
     "claim": "aki-c4-acei-arb-illness",
@@ -4685,10 +5495,6 @@
     "record": "med:curcumin-turmeric"
    },
    {
-    "claim": "em-c2-list",
-    "record": "med:essential-medicines"
-   },
-   {
     "claim": "gin-g-not-covered-phase3",
     "record": "med:ginger"
    },
@@ -4703,10 +5509,6 @@
    {
     "claim": "kav-g-not-covered-phase3",
     "record": "med:kava"
-   },
-   {
-    "claim": "over-the-counter-medicines-coverage",
-    "record": "med:over-the-counter-medicines"
    },
    {
     "claim": "st-g-not-covered-phase3",
@@ -4979,6 +5781,10 @@
     "record": "med:food-allergy"
    },
    {
+    "claim": "bot-c3-infant",
+    "record": "med:botulism-medlineplus-nhs-who"
+   },
+   {
     "claim": "hbv-c5-uk-vaccine",
     "record": "med:hepatitis-b"
    },
@@ -5207,6 +6013,18 @@
     "record": "med:postnatal-care"
    },
    {
+    "claim": "pp-c1-blues",
+    "record": "med:postpartum-depression-medlineplus"
+   },
+   {
+    "claim": "pp-c2-blues-time",
+    "record": "med:postpartum-depression-medlineplus"
+   },
+   {
+    "claim": "pp-c5-care",
+    "record": "med:postpartum-depression-medlineplus"
+   },
+   {
     "claim": "pe-c5-tests-and-diagnosis",
     "record": "med:pre-eclampsia"
    },
@@ -5313,6 +6131,10 @@
     "record": "med:rosacea"
    },
    {
+    "claim": "scs-c3-welts",
+    "record": "med:sea-creature-stings"
+   },
+   {
     "claim": "dt1-p3-contraindication",
     "record": "med:diabetes-type-1"
    },
@@ -5389,6 +6211,10 @@
     "record": "med:prostatitis"
    },
    {
+    "claim": "adhd-c3-women",
+    "record": "med:adhd-adults-nhs"
+   },
+   {
     "claim": "asm-c1-def",
     "record": "med:anabolic-steroid-misuse"
    },
@@ -5401,8 +6227,20 @@
     "record": "med:anabolic-steroids"
    },
    {
+    "claim": "anx-c4-women",
+    "record": "med:anxiety-disorders-who"
+   },
+   {
     "claim": "dep-c2-burden",
     "record": "med:depression"
+   },
+   {
+    "claim": "sch-c4-sex",
+    "record": "med:schizophrenia-medlineplus"
+   },
+   {
+    "claim": "sa-c4-risk",
+    "record": "med:sleep-apnea-medlineplus"
    },
    {
     "claim": "oa-c5-risk-factors",
@@ -5429,8 +6267,56 @@
     "record": "med:parkinsons-disease"
    },
    {
+    "claim": "bl-c3-risk",
+    "record": "med:bladder-cancer-medlineplus"
+   },
+   {
+    "claim": "bc-c2-men",
+    "record": "med:breast-cancer-who-factsheet"
+   },
+   {
     "claim": "bc-c1-definition",
     "record": "med:breast-cancer"
+   },
+   {
+    "claim": "ca-c6-common",
+    "record": "med:cancer-medlineplus-who-topic"
+   },
+   {
+    "claim": "lu-c1-def",
+    "record": "med:lung-cancer-medlineplus"
+   },
+   {
+    "claim": "lu-c3-smoking",
+    "record": "med:lung-cancer-medlineplus"
+   },
+   {
+    "claim": "mbc-c1-age",
+    "record": "med:male-breast-cancer-medlineplus"
+   },
+   {
+    "claim": "mbc-c2-lumps",
+    "record": "med:male-breast-cancer-medlineplus"
+   },
+   {
+    "claim": "mbc-c3-mastectomy",
+    "record": "med:male-breast-cancer-medlineplus"
+   },
+   {
+    "claim": "mbc-c4-other",
+    "record": "med:male-breast-cancer-medlineplus"
+   },
+   {
+    "claim": "male-breast-cancer-medlineplus-coverage",
+    "record": "med:male-breast-cancer-medlineplus"
+   },
+   {
+    "claim": "nc-c2-risk",
+    "record": "med:nasal-cancer-medlineplus"
+   },
+   {
+    "claim": "npc-c2-sex",
+    "record": "med:nasopharyngeal-cancer-nhs"
    },
    {
     "claim": "pc-c1-definition",
@@ -5439,6 +6325,10 @@
    {
     "claim": "pc-c6-treatment-overview",
     "record": "med:prostate-cancer"
+   },
+   {
+    "claim": "tc-c2-age",
+    "record": "med:testicular-cancer-medlineplus"
    },
    {
     "claim": "pcs-c3-discuss",
@@ -5515,6 +6405,10 @@
     "record": "med:diabetes-type-1"
    },
    {
+    "claim": "lp-c1-sources",
+    "record": "med:lead-poisoning-medlineplus"
+   },
+   {
     "claim": "dia-c7-when-to-seek-help",
     "record": "med:diarrhoea"
    },
@@ -5575,6 +6469,18 @@
     "record": "med:frontotemporal-dementia"
    },
    {
+    "claim": "lbd-c1-def",
+    "record": "med:lewy-body-dementia-medlineplus"
+   },
+   {
+    "claim": "lewy-body-dementia-medlineplus-coverage",
+    "record": "med:lewy-body-dementia-medlineplus"
+   },
+   {
+    "claim": "mm-c2-causes",
+    "record": "med:multiple-myeloma-medlineplus"
+   },
+   {
     "claim": "ca-c4-signs",
     "record": "med:child-abuse"
    },
@@ -5611,6 +6517,10 @@
     "record": "med:elder-abuse"
    },
    {
+    "claim": "camp-c3-mild",
+    "record": "med:campylobacter-who"
+   },
+   {
     "claim": "flu-c5-complications",
     "record": "med:influenza-seasonal"
    },
@@ -5639,8 +6549,40 @@
     "record": "med:generalised-anxiety-disorder"
    },
    {
+    "claim": "imh-c3-stages",
+    "record": "med:improve-mental-health-medlineplus"
+   },
+   {
     "claim": "p3-not-covered-a6",
     "record": "med:mental-disorders-overview"
+   },
+   {
+    "claim": "mh-c2-stages",
+    "record": "med:mental-health-medlineplus-who"
+   },
+   {
+    "claim": "oam-c3-risk",
+    "record": "med:older-adult-mental-health-medlineplus"
+   },
+   {
+    "claim": "oam-c4-satisfied",
+    "record": "med:older-adult-mental-health-medlineplus"
+   },
+   {
+    "claim": "older-adult-mental-health-medlineplus-coverage",
+    "record": "med:older-adult-mental-health-medlineplus"
+   },
+   {
+    "claim": "ol-c2-eighty",
+    "record": "med:older-adults-mental-health-who"
+   },
+   {
+    "claim": "ol-c4-abuse",
+    "record": "med:older-adults-mental-health-who"
+   },
+   {
+    "claim": "ol-c6-contribution",
+    "record": "med:older-adults-mental-health-who"
    },
    {
     "claim": "lbp-p3-geriatric",
@@ -5679,6 +6621,10 @@
     "record": "med:dehydration"
    },
    {
+    "claim": "bl-c3-risk",
+    "record": "med:bladder-cancer-medlineplus"
+   },
+   {
     "claim": "bo-c4-causes-and-risk-factors",
     "record": "med:bowel-cancer"
    },
@@ -5691,12 +6637,28 @@
     "record": "med:cancer-overview"
    },
    {
+    "claim": "hl-c2-age",
+    "record": "med:hodgkin-lymphoma-medlineplus"
+   },
+   {
+    "claim": "nbt-c3-age",
+    "record": "med:non-cancerous-brain-tumours-nhs"
+   },
+   {
     "claim": "pc-c3-risk-factors",
     "record": "med:prostate-cancer"
    },
    {
     "claim": "pc-c6-treatment-overview",
     "record": "med:prostate-cancer"
+   },
+   {
+    "claim": "stc-c1-age",
+    "record": "med:stomach-cancer-medlineplus"
+   },
+   {
+    "claim": "vag-c2-risk",
+    "record": "med:vaginal-cancer-medlineplus-nhs"
    },
    {
     "claim": "ca-c1-definition",
@@ -5793,6 +6755,10 @@
   ],
   "pregnancy": [
    {
+    "claim": "adolescent-young-adult-health-who-coverage",
+    "record": "med:adolescent-young-adult-health-who"
+   },
+   {
     "claim": "ism-c10-smoke",
     "record": "med:infant-safe-sleep"
    },
@@ -5887,6 +6853,10 @@
    {
     "claim": "dia-g-not-covered-phase3",
     "record": "med:diabetes-type-2"
+   },
+   {
+    "claim": "lp-c6-pregnancy",
+    "record": "med:lead-poisoning-medlineplus"
    },
    {
     "claim": "dia-g-not-covered-phase3",
@@ -5989,6 +6959,10 @@
     "record": "med:mental-disorders-overview"
    },
    {
+    "claim": "obsessive-compulsive-disorder-medlineplus-coverage",
+    "record": "med:obsessive-compulsive-disorder-medlineplus"
+   },
+   {
     "claim": "tob-c3-pregnancy",
     "record": "med:tobacco-use"
    },
@@ -6089,6 +7063,10 @@
     "record": "med:hearing-loss"
    },
    {
+    "claim": "mu-c3-risks",
+    "record": "med:medicines-safety-and-use"
+   },
+   {
     "claim": "chr-g-not-covered-phase3",
     "record": "med:chronic-kidney-disease"
    },
@@ -6119,6 +7097,14 @@
    {
     "claim": "uri-g-not-covered-phase3",
     "record": "med:urinary-tract-infection"
+   },
+   {
+    "claim": "ab-c1-def",
+    "record": "med:abortion"
+   },
+   {
+    "claim": "ab-c3-safe",
+    "record": "med:abortion"
    },
    {
     "claim": "ap-c1-scope",
@@ -6445,12 +7431,16 @@
     "record": "med:kava"
    },
    {
-    "claim": "mu-c3-risks",
-    "record": "med:medicines-safety-and-use"
-   },
-   {
     "claim": "p3-not-covered-a6",
     "record": "med:st-johns-wort"
+   },
+   {
+    "claim": "bv-c4-pregnancy",
+    "record": "med:bacterial-vaginosis-nhs-who"
+   },
+   {
+    "claim": "bv-c6-hiv",
+    "record": "med:bacterial-vaginosis-nhs-who"
    },
    {
     "claim": "ec-c1-effect",
@@ -6487,12 +7477,20 @@
     "record": "med:rosacea"
    },
    {
+    "claim": "mb-c2-bite",
+    "record": "med:mosquito-bites"
+   },
+   {
     "claim": "dp-c3-screen",
     "record": "med:diabetes-and-pregnancy"
    },
    {
     "claim": "hyper-c2-who-affected",
     "record": "med:hyperthyroidism"
+   },
+   {
+    "claim": "lp-c6-pregnancy",
+    "record": "med:lead-poisoning-medlineplus"
    },
    {
     "claim": "lead-c2-groups",
@@ -6547,8 +7545,20 @@
     "record": "med:influenza-seasonal"
    },
    {
+    "claim": "adhd-c3-women",
+    "record": "med:adhd-adults-nhs"
+   },
+   {
+    "claim": "anx-c4-women",
+    "record": "med:anxiety-disorders-who"
+   },
+   {
     "claim": "dep-c2-burden",
     "record": "med:depression"
+   },
+   {
+    "claim": "sch-c4-sex",
+    "record": "med:schizophrenia-medlineplus"
    },
    {
     "claim": "lbp-c1-burden",
@@ -6607,6 +7617,14 @@
     "record": "med:pregnancy-and-nutrition"
    },
    {
+    "claim": "bc-c1-burden",
+    "record": "med:breast-cancer-who-factsheet"
+   },
+   {
+    "claim": "bc-c3-risk",
+    "record": "med:breast-cancer-who-factsheet"
+   },
+   {
     "claim": "bc-c1-definition",
     "record": "med:breast-cancer"
    },
@@ -6623,6 +7641,10 @@
     "record": "med:breast-cancer"
    },
    {
+    "claim": "ca-c6-common",
+    "record": "med:cancer-medlineplus-who-topic"
+   },
+   {
     "claim": "cn-c2-global-burden",
     "record": "med:cancer-overview"
    },
@@ -6633,6 +7655,30 @@
    {
     "claim": "cc-c5-referral",
     "record": "med:cervical-cancer"
+   },
+   {
+    "claim": "gb-c5-women",
+    "record": "med:gallbladder-cancer-medlineplus"
+   },
+   {
+    "claim": "lu-c1-def",
+    "record": "med:lung-cancer-medlineplus"
+   },
+   {
+    "claim": "lu-c3-smoking",
+    "record": "med:lung-cancer-medlineplus"
+   },
+   {
+    "claim": "npc-c2-sex",
+    "record": "med:nasopharyngeal-cancer-nhs"
+   },
+   {
+    "claim": "vul-c1-def",
+    "record": "med:vulvar-cancer-medlineplus"
+   },
+   {
+    "claim": "wc-c1-age",
+    "record": "med:womb-cancer-nhs"
    },
    {
     "claim": "ca-c3-causes-and-risk-factors",
@@ -6779,6 +7825,10 @@
     "record": "med:ginger"
    },
    {
+    "claim": "bv-c5-common",
+    "record": "med:bacterial-vaginosis-nhs-who"
+   },
+   {
     "claim": "endo-c2-ultrasound",
     "record": "med:endometriosis"
    },
@@ -6841,6 +7891,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Attention deficit hyperactivity disorder: diagnosis and management (NICE NG87)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/adolescent-paediatric/med-adolescent-young-adult-health-who.json",
+   "folder": "adolescent-paediatric",
+   "id": "med:adolescent-young-adult-health-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Adolescent and young adult health (WHO fact sheet)"
   },
   {
    "claims": 5,
@@ -7464,6 +8523,33 @@
    "title": "Hypothermia"
   },
   {
+   "claims": 7,
+   "file": "research/records/emergency-injury/med-insect-bites-and-stings.json",
+   "folder": "emergency-injury",
+   "id": "med:insect-bites-and-stings",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Insect bites and stings"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/emergency-injury/med-mosquito-bites.json",
+   "folder": "emergency-injury",
+   "id": "med:mosquito-bites",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mosquito bites"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/emergency-injury/med-poison-ivy-oak-sumac.json",
+   "folder": "emergency-injury",
+   "id": "med:poison-ivy-oak-sumac",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Poison ivy, oak and sumac"
+  },
+  {
    "claims": 3,
    "file": "research/records/emergency-injury/med-road-traffic-injuries.json",
    "folder": "emergency-injury",
@@ -7471,6 +8557,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Road traffic injuries: annual deaths, vulnerable road users and the 2030 target (WHO)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/emergency-injury/med-sea-creature-stings.json",
+   "folder": "emergency-injury",
+   "id": "med:sea-creature-stings",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sea creature stings (jellyfish and others)"
   },
   {
    "claims": 5,
@@ -7482,6 +8577,15 @@
    "title": "Shock"
   },
   {
+   "claims": 6,
+   "file": "research/records/emergency-injury/med-snake-bites.json",
+   "folder": "emergency-injury",
+   "id": "med:snake-bites",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Snake bites (UK)"
+  },
+  {
    "claims": 2,
    "file": "research/records/emergency-injury/med-snakebite-envenoming.json",
    "folder": "emergency-injury",
@@ -7489,6 +8593,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Snakebite envenoming: annual bites, envenomings and permanent disability (WHO)"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/emergency-injury/med-spider-bites.json",
+   "folder": "emergency-injury",
+   "id": "med:spider-bites",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Spider bites"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/emergency-injury/med-tick-bites.json",
+   "folder": "emergency-injury",
+   "id": "med:tick-bites",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tick bites"
   },
   {
    "claims": 4,
@@ -7644,6 +8766,15 @@
    "title": "Obesity in adults: prevalence and burden (WHO), bariatric surgery thresholds and ethnicity (NICE NG246)"
   },
   {
+   "claims": 7,
+   "file": "research/records/environmental-occupational/med-arsenic-medlineplus-who.json",
+   "folder": "environmental-occupational",
+   "id": "med:arsenic-medlineplus-who",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Arsenic (MedlinePlus, WHO)"
+  },
+  {
    "claims": 2,
    "file": "research/records/environmental-occupational/med-asbestos-related-disease.json",
    "folder": "environmental-occupational",
@@ -7651,6 +8782,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Asbestos-related disease: occupational deaths and share of work-related cancer deaths (WHO)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/environmental-occupational/med-biodiversity-who.json",
+   "folder": "environmental-occupational",
+   "id": "med:biodiversity-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Biodiversity (WHO fact sheet)"
   },
   {
    "claims": 5,
@@ -7669,6 +8809,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Household air pollution: 2021 global deaths and child deaths from cooking fuels (WHO)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/environmental-occupational/med-lead-poisoning-medlineplus.json",
+   "folder": "environmental-occupational",
+   "id": "med:lead-poisoning-medlineplus",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Lead poisoning: MedlinePlus and WHO health topic"
   },
   {
    "claims": 3,
@@ -7732,6 +8881,15 @@
    "proposed_folder": null,
    "sources": 4,
    "title": "Diarrhoea: definition, burden in children (WHO), causes, dehydration, prevention, treatment overview, when to seek help"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/gastrointestinal/med-food-poisoning.json",
+   "folder": "gastrointestinal",
+   "id": "med:food-poisoning",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Food poisoning (NHS)"
   },
   {
    "claims": 7,
@@ -7833,6 +8991,15 @@
    "title": "Frontotemporal dementia"
   },
   {
+   "claims": 7,
+   "file": "research/records/geriatric/med-lewy-body-dementia-medlineplus.json",
+   "folder": "geriatric",
+   "id": "med:lewy-body-dementia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Lewy body dementia (MedlinePlus)"
+  },
+  {
    "claims": 3,
    "file": "research/records/geriatric/med-vascular-dementia.json",
    "folder": "geriatric",
@@ -7851,6 +9018,24 @@
    "title": "Bleeding disorders"
   },
   {
+   "claims": 7,
+   "file": "research/records/haematology/med-blood-safety-and-availability-who.json",
+   "folder": "haematology",
+   "id": "med:blood-safety-and-availability-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Blood safety and availability (WHO fact sheet)"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/haematology/med-chronic-lymphocytic-leukaemia-medlineplus.json",
+   "folder": "haematology",
+   "id": "med:chronic-lymphocytic-leukaemia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Chronic lymphocytic leukaemia (MedlinePlus)"
+  },
+  {
    "claims": 2,
    "file": "research/records/haematology/med-chronic-lymphocytic-leukaemia.json",
    "folder": "haematology",
@@ -7858,6 +9043,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Chronic lymphocytic leukaemia: definition and affected tissues (NHS)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/haematology/med-chronic-myeloid-leukaemia-medlineplus.json",
+   "folder": "haematology",
+   "id": "med:chronic-myeloid-leukaemia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Chronic myeloid leukaemia (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -7885,6 +9079,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Iron deficiency anaemia in children and adolescents: dose and duration of iron supplementation"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/haematology/med-multiple-myeloma-medlineplus.json",
+   "folder": "haematology",
+   "id": "med:multiple-myeloma-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Multiple myeloma (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -8137,6 +9340,42 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Antibiotics"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/infectious-disease/med-antimicrobial-resistance-who.json",
+   "folder": "infectious-disease",
+   "id": "med:antimicrobial-resistance-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Antimicrobial resistance (WHO fact sheet)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/infectious-disease/med-botulism-medlineplus-nhs-who.json",
+   "folder": "infectious-disease",
+   "id": "med:botulism-medlineplus-nhs-who",
+   "proposed_folder": null,
+   "sources": 3,
+   "title": "Botulism (MedlinePlus, NHS, WHO)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/infectious-disease/med-brucellosis-nhs-who.json",
+   "folder": "infectious-disease",
+   "id": "med:brucellosis-nhs-who",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Brucellosis (NHS, WHO)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-campylobacter-who.json",
+   "folder": "infectious-disease",
+   "id": "med:campylobacter-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Campylobacter (WHO fact sheet)"
   },
   {
    "claims": 4,
@@ -8436,6 +9675,24 @@
    "title": "Prostatitis: inflammation of the prostate, urgency and antibiotic response (NHS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/mental-health/med-adhd-adults-nhs.json",
+   "folder": "mental-health",
+   "id": "med:adhd-adults-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "ADHD in adults (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/mental-health/med-adolescent-mental-health-who.json",
+   "folder": "mental-health",
+   "id": "med:adolescent-mental-health-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mental health of adolescents (WHO fact sheet)"
+  },
+  {
    "claims": 4,
    "file": "research/records/mental-health/med-alcohol-use-disorders.json",
    "folder": "mental-health",
@@ -8470,6 +9727,42 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Antidepressants"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/mental-health/med-anxiety-disorders-who.json",
+   "folder": "mental-health",
+   "id": "med:anxiety-disorders-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Anxiety disorders (WHO fact sheet)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/mental-health/med-anxiety-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:anxiety-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Anxiety (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/mental-health/med-autism-spectrum-disorder-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:autism-spectrum-disorder-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Autism spectrum disorder (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/mental-health/med-bipolar-disorder-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:bipolar-disorder-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bipolar disorder (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -8508,6 +9801,15 @@
    "title": "Club drugs"
   },
   {
+   "claims": 3,
+   "file": "research/records/mental-health/med-compulsive-gambling-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:compulsive-gambling-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Compulsive gambling (MedlinePlus)"
+  },
+  {
    "claims": 14,
    "file": "research/records/mental-health/med-depression.json",
    "folder": "mental-health",
@@ -8535,6 +9837,15 @@
    "title": "Drug use, substance use disorders and addiction: definitions and linked topics (MedlinePlus)"
   },
   {
+   "claims": 6,
+   "file": "research/records/mental-health/med-eating-disorders-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:eating-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Eating disorders (MedlinePlus)"
+  },
+  {
    "claims": 4,
    "file": "research/records/mental-health/med-eating-disorders.json",
    "folder": "mental-health",
@@ -8542,6 +9853,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Eating disorders: definition, who is affected, recovery and assessment (NHS, NICE NG69)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/mental-health/med-gambling-who.json",
+   "folder": "mental-health",
+   "id": "med:gambling-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Gambling (WHO fact sheet)"
   },
   {
    "claims": 14,
@@ -8553,6 +9873,24 @@
    "title": "Generalised anxiety disorder (GAD): definition, symptoms, diagnosis, related anxiety disorders, treatment overview, self-care"
   },
   {
+   "claims": 7,
+   "file": "research/records/mental-health/med-improve-mental-health-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:improve-mental-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "How to improve mental health (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/mental-health/med-mental-disorders-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:mental-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mental disorders (MedlinePlus)"
+  },
+  {
    "claims": 6,
    "file": "research/records/mental-health/med-mental-disorders-overview.json",
    "folder": "mental-health",
@@ -8560,6 +9898,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Mental disorders, global overview: definition, burden, access to care, classification basis"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/mental-health/med-mental-health-at-work-who.json",
+   "folder": "mental-health",
+   "id": "med:mental-health-at-work-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mental health at work (WHO fact sheet)"
   },
   {
    "claims": 6,
@@ -8571,6 +9918,24 @@
    "title": "Mental health in emergencies"
   },
   {
+   "claims": 8,
+   "file": "research/records/mental-health/med-mental-health-medlineplus-who.json",
+   "folder": "mental-health",
+   "id": "med:mental-health-medlineplus-who",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Mental health (MedlinePlus and WHO fact sheet)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/mental-health/med-obsessive-compulsive-disorder-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:obsessive-compulsive-disorder-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Obsessive-compulsive disorder (MedlinePlus)"
+  },
+  {
    "claims": 4,
    "file": "research/records/mental-health/med-obsessive-compulsive-disorder.json",
    "folder": "mental-health",
@@ -8578,6 +9943,24 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Obsessive-compulsive disorder: definition, obsessions and psychological treatment (NHS, NICE CG31)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/mental-health/med-older-adult-mental-health-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:older-adult-mental-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Older adult mental health (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/mental-health/med-older-adults-mental-health-who.json",
+   "folder": "mental-health",
+   "id": "med:older-adults-mental-health-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mental health of older adults (WHO fact sheet)"
   },
   {
    "claims": 5,
@@ -8598,6 +9981,42 @@
    "title": "Opioids and opioid use disorder"
   },
   {
+   "claims": 6,
+   "file": "research/records/mental-health/med-panic-disorder-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:panic-disorder-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Panic disorder (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/mental-health/med-personality-disorders-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:personality-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Personality disorders (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/mental-health/med-phobias-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:phobias-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Phobias (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/mental-health/med-post-traumatic-stress-disorder-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:post-traumatic-stress-disorder-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Post-traumatic stress disorder (MedlinePlus)"
+  },
+  {
    "claims": 3,
    "file": "research/records/mental-health/med-prescription-drug-misuse.json",
    "folder": "mental-health",
@@ -8605,6 +10024,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Prescription drug misuse"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/mental-health/med-psychotic-disorders-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:psychotic-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Psychotic disorders (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -8616,6 +10044,24 @@
    "title": "Post-traumatic stress disorder: definition, symptoms, prevalence and service transitions (NHS, WHO, NICE NG116)"
   },
   {
+   "claims": 7,
+   "file": "research/records/mental-health/med-refugee-migrant-mental-health-who.json",
+   "folder": "mental-health",
+   "id": "med:refugee-migrant-mental-health-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Refugee and migrant mental health (WHO fact sheet)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/mental-health/med-schizophrenia-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:schizophrenia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Schizophrenia (MedlinePlus)"
+  },
+  {
    "claims": 5,
    "file": "research/records/mental-health/med-schizophrenia.json",
    "folder": "mental-health",
@@ -8625,6 +10071,60 @@
    "title": "Schizophrenia: disability, symptoms, lifestyle, smoking and metabolic care (WHO, NHS, NICE CG178)"
   },
   {
+   "claims": 6,
+   "file": "research/records/mental-health/med-self-harm-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:self-harm-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Self-harm (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/mental-health/med-sleep-apnea-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:sleep-apnea-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sleep apnea (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/mental-health/med-sleep-apnoea-nhs.json",
+   "folder": "mental-health",
+   "id": "med:sleep-apnoea-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sleep apnoea (NHS)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/mental-health/med-sleep-disorders-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:sleep-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sleep disorders (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/mental-health/med-sleep-paralysis-nhs.json",
+   "folder": "mental-health",
+   "id": "med:sleep-paralysis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sleep paralysis (NHS)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/mental-health/med-suicide-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:suicide-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Suicide (MedlinePlus)"
+  },
+  {
    "claims": 4,
    "file": "research/records/mental-health/med-suicide-prevention-overview.json",
    "folder": "mental-health",
@@ -8632,6 +10132,24 @@
    "proposed_folder": null,
    "sources": 4,
    "title": "Suicide and self-harm: global burden, prevention strategies and self-harm assessment (WHO, NICE NG105 and NG225, NHS)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/mental-health/med-teen-depression-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:teen-depression-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Teen depression (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/mental-health/med-teen-mental-health-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:teen-mental-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Teen mental health (MedlinePlus)"
   },
   {
    "claims": 3,
@@ -8859,6 +10377,78 @@
    "title": "Toddler nutrition"
   },
   {
+   "claims": 7,
+   "file": "research/records/oncology/med-acute-lymphocytic-leukaemia-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:acute-lymphocytic-leukaemia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Acute lymphocytic leukaemia (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-acute-myeloid-leukaemia-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:acute-myeloid-leukaemia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Acute myeloid leukaemia (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-adrenal-gland-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:adrenal-gland-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Adrenal gland cancer (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-anal-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:anal-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Anal cancer (MedlinePlus)"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/oncology/med-benign-tumours-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:benign-tumours-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Benign tumours (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-bile-duct-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:bile-duct-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bile duct cancer (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-bladder-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:bladder-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bladder cancer (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-bone-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:bone-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bone cancer (MedlinePlus)"
+  },
+  {
    "claims": 16,
    "file": "research/records/oncology/med-bowel-cancer.json",
    "folder": "oncology",
@@ -8866,6 +10456,33 @@
    "proposed_folder": null,
    "sources": 4,
    "title": "Bowel cancer (colorectal cancer): definition, symptoms and urgent advice, causes and risk factors, screening and diagnosis, treatment overview, prevention"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-brain-tumors-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:brain-tumors-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Brain tumors (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-brain-tumours-nhs.json",
+   "folder": "oncology",
+   "id": "med:brain-tumours-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Brain tumours (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/oncology/med-breast-cancer-who-factsheet.json",
+   "folder": "oncology",
+   "id": "med:breast-cancer-who-factsheet",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Breast cancer (WHO fact sheet)"
   },
   {
    "claims": 12,
@@ -8877,6 +10494,42 @@
    "title": "Breast cancer: definition and types, symptoms, risk factors, prevention, diagnosis, treatment overview"
   },
   {
+   "claims": 5,
+   "file": "research/records/oncology/med-cancer-alternative-therapies-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:cancer-alternative-therapies-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Cancer alternative therapies (MedlinePlus)"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/oncology/med-cancer-chemotherapy-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:cancer-chemotherapy-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Cancer chemotherapy (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-cancer-immunotherapy-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:cancer-immunotherapy-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Cancer immunotherapy (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-cancer-medlineplus-who-topic.json",
+   "folder": "oncology",
+   "id": "med:cancer-medlineplus-who-topic",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Cancer (MedlinePlus and WHO health topic)"
+  },
+  {
    "claims": 7,
    "file": "research/records/oncology/med-cancer-overview.json",
    "folder": "oncology",
@@ -8884,6 +10537,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Cancer (general overview): definition and spread, global burden, causes and risk factors, early detection"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-carcinoid-tumours-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:carcinoid-tumours-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Carcinoid tumours (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -8922,6 +10584,123 @@
    "title": "Childhood leukaemia"
   },
   {
+   "claims": 7,
+   "file": "research/records/oncology/med-colorectal-cancer-who-factsheet.json",
+   "folder": "oncology",
+   "id": "med:colorectal-cancer-who-factsheet",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Colorectal cancer (WHO fact sheet)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-esophageal-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:esophageal-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Esophageal cancer (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-eye-cancer-medlineplus-nhs.json",
+   "folder": "oncology",
+   "id": "med:eye-cancer-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Eye cancer (MedlinePlus and NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-gallbladder-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:gallbladder-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Gallbladder cancer (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-head-and-neck-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:head-and-neck-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Head and neck cancer (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-hodgkin-lymphoma-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:hodgkin-lymphoma-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hodgkin lymphoma (MedlinePlus)"
+  },
+  {
+   "claims": 3,
+   "file": "research/records/oncology/med-intestinal-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:intestinal-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Intestinal cancer (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-kaposi-sarcoma-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:kaposi-sarcoma-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Kaposi sarcoma (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-kidney-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:kidney-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Kidney cancer (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-leukaemia-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:leukaemia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Leukaemia (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-liver-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:liver-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Liver cancer (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-living-with-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:living-with-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Living with cancer (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-lung-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:lung-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Lung cancer (MedlinePlus)"
+  },
+  {
    "claims": 5,
    "file": "research/records/oncology/med-lung-cancer.json",
    "folder": "oncology",
@@ -8931,6 +10710,33 @@
    "title": "Lung cancer: global burden, smoking, screening and treatment overview (WHO, NHS, NICE NG122)"
   },
   {
+   "claims": 7,
+   "file": "research/records/oncology/med-lymphoma-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:lymphoma-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Lymphoma (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-male-breast-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:male-breast-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Male breast cancer (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-melanoma-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:melanoma-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Melanoma (MedlinePlus)"
+  },
+  {
    "claims": 6,
    "file": "research/records/oncology/med-melanoma-skin-cancer.json",
    "folder": "oncology",
@@ -8938,6 +10744,51 @@
    "proposed_folder": null,
    "sources": 3,
    "title": "Melanoma (skin cancer): ultraviolet cause, global skin cancer burden, dermoscopy and support (NICE NG14, WHO, NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-mesothelioma-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:mesothelioma-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mesothelioma (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-nasal-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:nasal-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Nasal cancer (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-nasopharyngeal-cancer-nhs.json",
+   "folder": "oncology",
+   "id": "med:nasopharyngeal-cancer-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Nasopharyngeal cancer (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-non-cancerous-brain-tumours-nhs.json",
+   "folder": "oncology",
+   "id": "med:non-cancerous-brain-tumours-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Non-cancerous (benign) brain tumours (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-oral-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:oral-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Oral cancer (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -8958,6 +10809,15 @@
    "title": "Pancreatic cancer: definition, late symptoms and treatment types (NHS, MedlinePlus)"
   },
   {
+   "claims": 6,
+   "file": "research/records/oncology/med-pituitary-tumours-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:pituitary-tumours-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pituitary tumours (MedlinePlus)"
+  },
+  {
    "claims": 11,
    "file": "research/records/oncology/med-prostate-cancer.json",
    "folder": "oncology",
@@ -8976,6 +10836,78 @@
    "title": "Retinoblastoma (eye cancer in children)"
   },
   {
+   "claims": 3,
+   "file": "research/records/oncology/med-salivary-gland-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:salivary-gland-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Salivary gland cancer (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-skin-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:skin-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Skin cancer (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/oncology/med-soft-tissue-sarcoma-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:soft-tissue-sarcoma-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Soft tissue sarcoma (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-stomach-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:stomach-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Stomach cancer (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-testicular-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:testicular-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Testicular cancer (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-throat-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:throat-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Throat cancer (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/oncology/med-thymus-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:thymus-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Thymus cancer (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-thyroid-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:thyroid-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Thyroid cancer (MedlinePlus)"
+  },
+  {
    "claims": 5,
    "file": "research/records/oncology/med-tumours-and-pregnancy.json",
    "folder": "oncology",
@@ -8983,6 +10915,51 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Tumours and pregnancy"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-uterine-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:uterine-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Uterine cancer (MedlinePlus)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/oncology/med-vaginal-cancer-medlineplus-nhs.json",
+   "folder": "oncology",
+   "id": "med:vaginal-cancer-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Vaginal cancer (MedlinePlus and NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-vulvar-cancer-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:vulvar-cancer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vulvar cancer (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/oncology/med-wilms-tumour-medlineplus.json",
+   "folder": "oncology",
+   "id": "med:wilms-tumour-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Wilms tumour (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-womb-cancer-nhs.json",
+   "folder": "oncology",
+   "id": "med:womb-cancer-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Womb cancer (NHS)"
   },
   {
    "claims": 12,
@@ -9112,6 +11089,60 @@
   },
   {
    "claims": 5,
+   "file": "research/records/pharmacology-toxicology/med-drug-reactions.json",
+   "folder": "pharmacology-toxicology",
+   "id": "med:drug-reactions",
+   "proposed_folder": "pharmacology-toxicology",
+   "sources": 1,
+   "title": "Drug reactions"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/pharmacology-toxicology/med-drug-safety.json",
+   "folder": "pharmacology-toxicology",
+   "id": "med:drug-safety",
+   "proposed_folder": "pharmacology-toxicology",
+   "sources": 1,
+   "title": "Drug safety"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/pharmacology-toxicology/med-essential-medicines.json",
+   "folder": "pharmacology-toxicology",
+   "id": "med:essential-medicines",
+   "proposed_folder": "pharmacology-toxicology",
+   "sources": 2,
+   "title": "Essential medicines (WHO)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/pharmacology-toxicology/med-medication-errors.json",
+   "folder": "pharmacology-toxicology",
+   "id": "med:medication-errors",
+   "proposed_folder": "pharmacology-toxicology",
+   "sources": 1,
+   "title": "Medication errors"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/pharmacology-toxicology/med-medicines-safety-and-use.json",
+   "folder": "pharmacology-toxicology",
+   "id": "med:medicines-safety-and-use",
+   "proposed_folder": "pharmacology-toxicology",
+   "sources": 1,
+   "title": "Medicines: safety and use"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/pharmacology-toxicology/med-over-the-counter-medicines.json",
+   "folder": "pharmacology-toxicology",
+   "id": "med:over-the-counter-medicines",
+   "proposed_folder": "pharmacology-toxicology",
+   "sources": 1,
+   "title": "Over-the-counter medicines"
+  },
+  {
+   "claims": 5,
    "file": "research/records/preventive-screening/med-abdominal-aortic-aneurysm.json",
    "folder": "preventive-screening",
    "id": "med:abdominal-aortic-aneurysm",
@@ -9127,6 +11158,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Bowel cancer screening: home test and age range (NHS)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/preventive-screening/med-cervical-cancer-screening-medlineplus.json",
+   "folder": "preventive-screening",
+   "id": "med:cervical-cancer-screening-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Cervical cancer screening (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -9147,6 +11187,15 @@
    "title": "NHS Health Check: purpose and age range (NHS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/preventive-screening/med-prostate-cancer-screening-medlineplus.json",
+   "folder": "preventive-screening",
+   "id": "med:prostate-cancer-screening-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Prostate cancer screening (MedlinePlus)"
+  },
+  {
    "claims": 4,
    "file": "research/records/preventive-screening/med-prostate-cancer-screening.json",
    "folder": "preventive-screening",
@@ -9154,6 +11203,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Prostate cancer screening"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/rehabilitation/med-assistive-technology-who.json",
+   "folder": "rehabilitation",
+   "id": "med:assistive-technology-who",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Assistive technology (WHO)"
   },
   {
    "claims": 5,
@@ -9253,6 +11311,15 @@
    "proposed_folder": null,
    "sources": 3,
    "title": "Urinary tract infection (UTI): definition and burden, symptoms in adults, children and older people, diagnosis and treatment overview, recurrence, when to seek help"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/reproductive-maternal-neonatal/med-abortion.json",
+   "folder": "reproductive-maternal-neonatal",
+   "id": "med:abortion",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Abortion (MedlinePlus, WHO)"
   },
   {
    "claims": 5,
@@ -9415,6 +11482,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Postnatal care: first midwife visit, meconium advice and postnatal mental health (NICE NG194)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/reproductive-maternal-neonatal/med-postpartum-depression-medlineplus.json",
+   "folder": "reproductive-maternal-neonatal",
+   "id": "med:postpartum-depression-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Postpartum depression (MedlinePlus)"
   },
   {
    "claims": 6,
@@ -9679,33 +11755,6 @@
   },
   {
    "claims": 5,
-   "file": "research/records/traditional/med-drug-reactions.json",
-   "folder": "traditional",
-   "id": "med:drug-reactions",
-   "proposed_folder": "pharmacology-toxicology",
-   "sources": 1,
-   "title": "Drug reactions"
-  },
-  {
-   "claims": 5,
-   "file": "research/records/traditional/med-drug-safety.json",
-   "folder": "traditional",
-   "id": "med:drug-safety",
-   "proposed_folder": "pharmacology-toxicology",
-   "sources": 1,
-   "title": "Drug safety"
-  },
-  {
-   "claims": 6,
-   "file": "research/records/traditional/med-essential-medicines.json",
-   "folder": "traditional",
-   "id": "med:essential-medicines",
-   "proposed_folder": "pharmacology-toxicology",
-   "sources": 2,
-   "title": "Essential medicines (WHO)"
-  },
-  {
-   "claims": 5,
    "file": "research/records/traditional/med-ginger.json",
    "folder": "traditional",
    "id": "med:ginger",
@@ -9748,33 +11797,6 @@
    "proposed_folder": null,
    "sources": 3,
    "title": "Kava: documented liver harm, traditional use and safety segments"
-  },
-  {
-   "claims": 5,
-   "file": "research/records/traditional/med-medication-errors.json",
-   "folder": "traditional",
-   "id": "med:medication-errors",
-   "proposed_folder": "pharmacology-toxicology",
-   "sources": 1,
-   "title": "Medication errors"
-  },
-  {
-   "claims": 4,
-   "file": "research/records/traditional/med-medicines-safety-and-use.json",
-   "folder": "traditional",
-   "id": "med:medicines-safety-and-use",
-   "proposed_folder": "pharmacology-toxicology",
-   "sources": 1,
-   "title": "Medicines: safety and use"
-  },
-  {
-   "claims": 4,
-   "file": "research/records/traditional/med-over-the-counter-medicines.json",
-   "folder": "traditional",
-   "id": "med:over-the-counter-medicines",
-   "proposed_folder": "pharmacology-toxicology",
-   "sources": 1,
-   "title": "Over-the-counter medicines"
   },
   {
    "claims": 6,
@@ -9822,6 +11844,15 @@
    "title": "Amblyopia: optical treatment alone (systematic review and meta-analysis)"
   },
   {
+   "claims": 8,
+   "file": "research/records/vision/med-blindness-and-vision-impairment-who.json",
+   "folder": "vision",
+   "id": "med:blindness-and-vision-impairment-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Blindness and vision impairment (WHO fact sheet)"
+  },
+  {
    "claims": 4,
    "file": "research/records/vision/med-childhood-myopia-control.json",
    "folder": "vision",
@@ -9847,6 +11878,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Myopia in children: increasing time outdoors (Cochrane review)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/womens-health/med-bacterial-vaginosis-nhs-who.json",
+   "folder": "womens-health",
+   "id": "med:bacterial-vaginosis-nhs-who",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Bacterial vaginosis (NHS, WHO)"
   },
   {
    "claims": 6,
@@ -9935,6 +11975,70 @@
     "record": "med:vitamin-b12-folate-deficiency-anaemia"
    },
    {
+    "claim": "adhd-c5-other",
+    "record": "med:adhd-adults-nhs"
+   },
+   {
+    "claim": "am-c1-prevalence",
+    "record": "med:adolescent-mental-health-who"
+   },
+   {
+    "claim": "anx-c1-def",
+    "record": "med:anxiety-disorders-who"
+   },
+   {
+    "claim": "anx-c2-global",
+    "record": "med:anxiety-disorders-who"
+   },
+   {
+    "claim": "anx-c3-common",
+    "record": "med:anxiety-disorders-who"
+   },
+   {
+    "claim": "anx-c4-women",
+    "record": "med:anxiety-disorders-who"
+   },
+   {
+    "claim": "anx-c5-treatment",
+    "record": "med:anxiety-disorders-who"
+   },
+   {
+    "claim": "anx-c6-onset",
+    "record": "med:anxiety-disorders-who"
+   },
+   {
+    "claim": "anx-c7-impact",
+    "record": "med:anxiety-disorders-who"
+   },
+   {
+    "claim": "anxiety-disorders-who-coverage",
+    "record": "med:anxiety-disorders-who"
+   },
+   {
+    "claim": "an-c1-def",
+    "record": "med:anxiety-medlineplus"
+   },
+   {
+    "claim": "an-c2-disorder",
+    "record": "med:anxiety-medlineplus"
+   },
+   {
+    "claim": "an-c3-interfere",
+    "record": "med:anxiety-medlineplus"
+   },
+   {
+    "claim": "an-c4-types",
+    "record": "med:anxiety-medlineplus"
+   },
+   {
+    "claim": "an-c6-temporary",
+    "record": "med:anxiety-medlineplus"
+   },
+   {
+    "claim": "anxiety-medlineplus-coverage",
+    "record": "med:anxiety-medlineplus"
+   },
+   {
     "claim": "bp-c3-coexisting",
     "record": "med:bipolar-disorder"
    },
@@ -9975,6 +12079,10 @@
     "record": "med:mental-disorders-overview"
    },
    {
+    "claim": "mhw-c4-cost",
+    "record": "med:mental-health-at-work-who"
+   },
+   {
     "claim": "mhe-c1-prevalence",
     "record": "med:mental-health-in-emergencies"
    },
@@ -9983,12 +12091,32 @@
     "record": "med:obsessive-compulsive-disorder"
    },
    {
+    "claim": "ol-c5-70",
+    "record": "med:older-adults-mental-health-who"
+   },
+   {
+    "claim": "pd-c1-def",
+    "record": "med:panic-disorder-medlineplus"
+   },
+   {
+    "claim": "panic-disorder-medlineplus-coverage",
+    "record": "med:panic-disorder-medlineplus"
+   },
+   {
+    "claim": "ref-c2-risk",
+    "record": "med:refugee-migrant-mental-health-who"
+   },
+   {
     "claim": "mig-c4-causes-triggers",
     "record": "med:migraine"
    },
    {
     "claim": "pd-c4-symptoms",
     "record": "med:parkinsons-disease"
+   },
+   {
+    "claim": "liv-c4-support",
+    "record": "med:living-with-cancer-medlineplus"
    },
    {
     "claim": "preg-c2-nhs-topics",
@@ -10057,12 +12185,28 @@
     "record": "med:subarachnoid-haemorrhage"
    },
    {
+    "claim": "all-c4-symptoms",
+    "record": "med:acute-lymphocytic-leukaemia-medlineplus"
+   },
+   {
+    "claim": "aml-c3-crowd",
+    "record": "med:acute-myeloid-leukaemia-medlineplus"
+   },
+   {
     "claim": "bo-c2-symptoms",
     "record": "med:bowel-cancer"
    },
    {
     "claim": "bo-c3-urgent-advice",
     "record": "med:bowel-cancer"
+   },
+   {
+    "claim": "lk-c6-symptoms",
+    "record": "med:leukaemia-medlineplus"
+   },
+   {
+    "claim": "ut-c4-symptoms",
+    "record": "med:uterine-cancer-medlineplus"
    },
    {
     "claim": "caesarean-delivery-coverage",
@@ -10137,6 +12281,12 @@
     "record": "med:vaginal-bleeding"
    }
   ],
+  "blisters": [
+   {
+    "claim": "ibs-c6-mites",
+    "record": "med:insect-bites-and-stings"
+   }
+  ],
   "blurred vision": [
    {
     "claim": "af-c7-emergency",
@@ -10149,6 +12299,10 @@
    {
     "claim": "t2d-c4-symptoms",
     "record": "med:diabetes-type-2"
+   },
+   {
+    "claim": "bot-c4-symptoms",
+    "record": "med:botulism-medlineplus-nhs-who"
    },
    {
     "claim": "ca-c1-definition",
@@ -10231,6 +12385,10 @@
     "record": "med:low-back-pain"
    },
    {
+    "claim": "thy-c3-symptoms",
+    "record": "med:thymus-cancer-medlineplus"
+   },
+   {
     "claim": "pn-c2-symptoms",
     "record": "med:pneumonia"
    },
@@ -10309,6 +12467,10 @@
    {
     "claim": "bo-c2-symptoms",
     "record": "med:bowel-cancer"
+   },
+   {
+    "claim": "cr-c3-symptoms",
+    "record": "med:colorectal-cancer-who-factsheet"
    }
   ],
   "cough": [
@@ -10355,6 +12517,14 @@
    {
     "claim": "wc-c2-vaccination",
     "record": "med:whooping-cough"
+   },
+   {
+    "claim": "eso-c2-symptoms",
+    "record": "med:esophageal-cancer-medlineplus"
+   },
+   {
+    "claim": "thy-c3-symptoms",
+    "record": "med:thymus-cancer-medlineplus"
    },
    {
     "claim": "ast-c5-symptoms",
@@ -10495,6 +12665,14 @@
     "record": "med:bowel-cancer"
    },
    {
+    "claim": "car-c3-syndrome",
+    "record": "med:carcinoid-tumours-medlineplus"
+   },
+   {
+    "claim": "cr-c3-symptoms",
+    "record": "med:colorectal-cancer-who-factsheet"
+   },
+   {
     "claim": "om-c4-adverse",
     "record": "med:otitis-media-acute"
    },
@@ -10623,6 +12801,10 @@
     "record": "med:bowel-cancer"
    },
    {
+    "claim": "cr-c3-symptoms",
+    "record": "med:colorectal-cancer-who-factsheet"
+   },
+   {
     "claim": "pan-c3-symptoms",
     "record": "med:pancreatic-cancer"
    },
@@ -10655,6 +12837,10 @@
    {
     "claim": "ae-c3-causes-and-triggers",
     "record": "med:atopic-eczema"
+   },
+   {
+    "claim": "tb-c4-symptoms",
+    "record": "med:tick-bites"
    },
    {
     "claim": "vs-c1-side",
@@ -10695,6 +12881,26 @@
    {
     "claim": "deh-c3-causes",
     "record": "med:dehydration"
+   },
+   {
+    "claim": "all-c4-symptoms",
+    "record": "med:acute-lymphocytic-leukaemia-medlineplus"
+   },
+   {
+    "claim": "bd-c3-symptoms",
+    "record": "med:bile-duct-cancer-medlineplus"
+   },
+   {
+    "claim": "gb-c3-symptoms",
+    "record": "med:gallbladder-cancer-medlineplus"
+   },
+   {
+    "claim": "lk-c6-symptoms",
+    "record": "med:leukaemia-medlineplus"
+   },
+   {
+    "claim": "wil-c4-symptoms",
+    "record": "med:wilms-tumour-medlineplus"
    },
    {
     "claim": "hl-c3-causes",
@@ -10807,6 +13013,14 @@
     "record": "med:migraine"
    },
    {
+    "claim": "bnh-c6-gp",
+    "record": "med:brain-tumours-nhs"
+   },
+   {
+    "claim": "nbt-c4-999",
+    "record": "med:non-cancerous-brain-tumours-nhs"
+   },
+   {
     "claim": "gl-c2-symptoms",
     "record": "med:glaucoma"
    },
@@ -10857,12 +13071,20 @@
   ],
   "itching": [
    {
+    "claim": "ibs-c3-symptoms",
+    "record": "med:insect-bites-and-stings"
+   },
+   {
     "claim": "t2d-c4-symptoms",
     "record": "med:diabetes-type-2"
    },
    {
     "claim": "hl-c3-causes",
     "record": "med:hearing-loss"
+   },
+   {
+    "claim": "bv-c3-symptoms",
+    "record": "med:bacterial-vaginosis-nhs-who"
    }
   ],
   "jaundice": [
@@ -10889,6 +13111,30 @@
    {
     "claim": "nj-c3-cause",
     "record": "med:neonatal-jaundice"
+   },
+   {
+    "claim": "bd-c3-symptoms",
+    "record": "med:bile-duct-cancer-medlineplus"
+   },
+   {
+    "claim": "bd-c3-symptoms",
+    "record": "med:bile-duct-cancer-medlineplus"
+   },
+   {
+    "claim": "gb-c3-symptoms",
+    "record": "med:gallbladder-cancer-medlineplus"
+   },
+   {
+    "claim": "gb-c3-symptoms",
+    "record": "med:gallbladder-cancer-medlineplus"
+   },
+   {
+    "claim": "stc-c3-advanced",
+    "record": "med:stomach-cancer-medlineplus"
+   },
+   {
+    "claim": "stc-c3-advanced",
+    "record": "med:stomach-cancer-medlineplus"
    },
    {
     "claim": "bw-c4-risk",
@@ -10951,6 +13197,10 @@
   ],
   "lump": [
    {
+    "claim": "ibs-c3-symptoms",
+    "record": "med:insect-bites-and-stings"
+   },
+   {
     "claim": "lbp-c8-when-to-seek-help",
     "record": "med:low-back-pain"
    },
@@ -10959,12 +13209,32 @@
     "record": "med:bowel-cancer"
    },
    {
+    "claim": "bc-c5-lump",
+    "record": "med:breast-cancer-who-factsheet"
+   },
+   {
     "claim": "bc-c2-symptoms",
     "record": "med:breast-cancer"
    },
    {
     "claim": "bc-c7-when-to-seek-help",
     "record": "med:breast-cancer"
+   },
+   {
+    "claim": "eye-c5-melanoma",
+    "record": "med:eye-cancer-medlineplus-nhs"
+   },
+   {
+    "claim": "sts-c3-lump",
+    "record": "med:soft-tissue-sarcoma-medlineplus"
+   },
+   {
+    "claim": "thyc-c4-signs",
+    "record": "med:thyroid-cancer-medlineplus"
+   },
+   {
+    "claim": "wil-c4-symptoms",
+    "record": "med:wilms-tumour-medlineplus"
    }
   ],
   "nausea": [
@@ -10987,6 +13257,14 @@
    {
     "claim": "mig-c1-definition",
     "record": "med:migraine"
+   },
+   {
+    "claim": "gb-c3-symptoms",
+    "record": "med:gallbladder-cancer-medlineplus"
+   },
+   {
+    "claim": "pt-c4-symptoms",
+    "record": "med:pituitary-tumours-medlineplus"
    },
    {
     "claim": "gl-c2-symptoms",
@@ -11073,8 +13351,24 @@
     "record": "med:psoriasis"
    },
    {
+    "claim": "ibs-c3-symptoms",
+    "record": "med:insect-bites-and-stings"
+   },
+   {
+    "claim": "scs-c2-symptoms",
+    "record": "med:sea-creature-stings"
+   },
+   {
+    "claim": "spb-c3-reaction",
+    "record": "med:spider-bites"
+   },
+   {
     "claim": "t1d-c7-ketoacidosis-emergency",
     "record": "med:diabetes-type-1"
+   },
+   {
+    "claim": "lp-c2-body",
+    "record": "med:lead-poisoning-medlineplus"
    },
    {
     "claim": "app-c2-pain",
@@ -11245,6 +13539,18 @@
     "record": "med:parkinsons-disease"
    },
    {
+    "claim": "bd-c3-symptoms",
+    "record": "med:bile-duct-cancer-medlineplus"
+   },
+   {
+    "claim": "bl-c2-symptoms",
+    "record": "med:bladder-cancer-medlineplus"
+   },
+   {
+    "claim": "bo-c3-pain",
+    "record": "med:bone-cancer-medlineplus"
+   },
+   {
     "claim": "bo-c2-symptoms",
     "record": "med:bowel-cancer"
    },
@@ -11257,12 +13563,40 @@
     "record": "med:breast-cancer"
    },
    {
+    "claim": "chemo-c2-uses",
+    "record": "med:cancer-chemotherapy-medlineplus"
+   },
+   {
+    "claim": "cr-c3-symptoms",
+    "record": "med:colorectal-cancer-who-factsheet"
+   },
+   {
+    "claim": "gb-c3-symptoms",
+    "record": "med:gallbladder-cancer-medlineplus"
+   },
+   {
+    "claim": "kc-c2-risk",
+    "record": "med:kidney-cancer-medlineplus"
+   },
+   {
     "claim": "pan-c3-symptoms",
     "record": "med:pancreatic-cancer"
    },
    {
     "claim": "pc-c2-symptoms",
     "record": "med:prostate-cancer"
+   },
+   {
+    "claim": "sts-c4-spread",
+    "record": "med:soft-tissue-sarcoma-medlineplus"
+   },
+   {
+    "claim": "thy-c3-symptoms",
+    "record": "med:thymus-cancer-medlineplus"
+   },
+   {
+    "claim": "thyc-c4-signs",
+    "record": "med:thyroid-cancer-medlineplus"
    },
    {
     "claim": "gl-c2-symptoms",
@@ -11481,6 +13815,30 @@
     "record": "med:hives"
    },
    {
+    "claim": "pi-c2-rash",
+    "record": "med:poison-ivy-oak-sumac"
+   },
+   {
+    "claim": "pi-c4-avoid",
+    "record": "med:poison-ivy-oak-sumac"
+   },
+   {
+    "claim": "pi-c5-pharmacist",
+    "record": "med:poison-ivy-oak-sumac"
+   },
+   {
+    "claim": "poison-ivy-oak-sumac-coverage",
+    "record": "med:poison-ivy-oak-sumac"
+   },
+   {
+    "claim": "scs-c2-symptoms",
+    "record": "med:sea-creature-stings"
+   },
+   {
+    "claim": "tb-c4-symptoms",
+    "record": "med:tick-bites"
+   },
+   {
     "claim": "ang-c3-hives",
     "record": "med:angioedema"
    },
@@ -11561,6 +13919,10 @@
    {
     "claim": "sz-c5-coverage",
     "record": "med:seizures"
+   },
+   {
+    "claim": "nbt-c4-999",
+    "record": "med:non-cancerous-brain-tumours-nhs"
    }
   ],
   "shortness of breath": [
@@ -11571,6 +13933,10 @@
    {
     "claim": "thal-c3-complications",
     "record": "med:thalassaemia"
+   },
+   {
+    "claim": "ph-c5-symptoms",
+    "record": "med:phobias-medlineplus"
    },
    {
     "claim": "ckd-c2-symptoms-and-detection",
@@ -11629,6 +13995,10 @@
     "record": "med:psoriasis"
    },
    {
+    "claim": "spb-c3-reaction",
+    "record": "med:spider-bites"
+   },
+   {
     "claim": "ibs-c3-diagnosis",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -11679,6 +14049,10 @@
    {
     "claim": "bc-c7-when-to-seek-help",
     "record": "med:breast-cancer"
+   },
+   {
+    "claim": "sts-c3-lump",
+    "record": "med:soft-tissue-sarcoma-medlineplus"
    },
    {
     "claim": "aki-c2-causes",
@@ -11737,6 +14111,10 @@
    {
     "claim": "mig-c3-symptoms-phases",
     "record": "med:migraine"
+   },
+   {
+    "claim": "all-c4-symptoms",
+    "record": "med:acute-lymphocytic-leukaemia-medlineplus"
    },
    {
     "claim": "hl-c2-symptoms",
@@ -11819,6 +14197,18 @@
     "record": "med:infant-and-newborn-nutrition"
    },
    {
+    "claim": "gb-c3-symptoms",
+    "record": "med:gallbladder-cancer-medlineplus"
+   },
+   {
+    "claim": "pt-c4-symptoms",
+    "record": "med:pituitary-tumours-medlineplus"
+   },
+   {
+    "claim": "stc-c3-advanced",
+    "record": "med:stomach-cancer-medlineplus"
+   },
+   {
     "claim": "om-c4-adverse",
     "record": "med:otitis-media-acute"
    },
@@ -11873,12 +14263,28 @@
     "record": "med:bowel-cancer"
    },
    {
+    "claim": "cr-c3-symptoms",
+    "record": "med:colorectal-cancer-who-factsheet"
+   },
+   {
+    "claim": "eso-c2-symptoms",
+    "record": "med:esophageal-cancer-medlineplus"
+   },
+   {
+    "claim": "lk-c6-symptoms",
+    "record": "med:leukaemia-medlineplus"
+   },
+   {
     "claim": "pan-c3-symptoms",
     "record": "med:pancreatic-cancer"
    },
    {
     "claim": "pc-c2-symptoms",
     "record": "med:prostate-cancer"
+   },
+   {
+    "claim": "stc-c3-advanced",
+    "record": "med:stomach-cancer-medlineplus"
    }
   ]
  },
@@ -11886,6 +14292,10 @@
   {
    "record": "med:adhd-diagnosis-management",
    "term": "NICE NG87"
+  },
+  {
+   "record": "med:adolescent-young-adult-health-who",
+   "term": "WHO fact sheet"
   },
   {
    "record": "med:autism-children",
@@ -12032,6 +14442,14 @@
    "term": "WHO"
   },
   {
+   "record": "med:sea-creature-stings",
+   "term": "jellyfish and others"
+  },
+  {
+   "record": "med:snake-bites",
+   "term": "UK"
+  },
+  {
    "record": "med:snakebite-envenoming",
    "term": "WHO"
   },
@@ -12088,8 +14506,16 @@
    "term": "NICE NG246"
   },
   {
+   "record": "med:arsenic-medlineplus-who",
+   "term": "MedlinePlus, WHO"
+  },
+  {
    "record": "med:asbestos-related-disease",
    "term": "WHO"
+  },
+  {
+   "record": "med:biodiversity-who",
+   "term": "WHO fact sheet"
   },
   {
    "record": "med:household-air-pollution",
@@ -12116,6 +14542,10 @@
    "term": "WHO"
   },
   {
+   "record": "med:food-poisoning",
+   "term": "NHS"
+  },
+  {
    "record": "med:gallstones",
    "term": "NHS, MedlinePlus"
   },
@@ -12132,12 +14562,28 @@
    "term": "WHO global overview"
   },
   {
+   "record": "med:lewy-body-dementia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:vascular-dementia",
    "term": "NHS"
   },
   {
+   "record": "med:blood-safety-and-availability-who",
+   "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:chronic-lymphocytic-leukaemia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:chronic-lymphocytic-leukaemia",
    "term": "NHS"
+  },
+  {
+   "record": "med:chronic-myeloid-leukaemia-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:deep-vein-thrombosis",
@@ -12150,6 +14596,10 @@
   {
    "record": "med:iron-deficiency-anaemia-adults",
    "term": "NHS"
+  },
+  {
+   "record": "med:multiple-myeloma-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:sickle-cell-disease",
@@ -12218,6 +14668,22 @@
   {
    "record": "med:steroids",
    "term": "corticosteroids"
+  },
+  {
+   "record": "med:antimicrobial-resistance-who",
+   "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:botulism-medlineplus-nhs-who",
+   "term": "MedlinePlus, NHS, WHO"
+  },
+  {
+   "record": "med:brucellosis-nhs-who",
+   "term": "NHS, WHO"
+  },
+  {
+   "record": "med:campylobacter-who",
+   "term": "WHO fact sheet"
   },
   {
    "record": "med:cholera",
@@ -12320,6 +14786,14 @@
    "term": "NHS"
   },
   {
+   "record": "med:adhd-adults-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:adolescent-mental-health-who",
+   "term": "WHO fact sheet"
+  },
+  {
    "record": "med:alcohol-use-disorders",
    "term": "NHS, WHO, NICE CG115"
   },
@@ -12332,8 +14806,28 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:anxiety-disorders-who",
+   "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:anxiety-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:autism-spectrum-disorder-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:bipolar-disorder-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:bipolar-disorder",
    "term": "WHO, NHS, NICE CG185"
+  },
+  {
+   "record": "med:compulsive-gambling-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:depression",
@@ -12344,28 +14838,124 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:eating-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:eating-disorders",
    "term": "NHS, NICE NG69"
+  },
+  {
+   "record": "med:gambling-who",
+   "term": "WHO fact sheet"
   },
   {
    "record": "med:generalised-anxiety-disorder",
    "term": "GAD"
   },
   {
+   "record": "med:improve-mental-health-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:mental-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:mental-health-at-work-who",
+   "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:mental-health-medlineplus-who",
+   "term": "MedlinePlus and WHO fact sheet"
+  },
+  {
+   "record": "med:obsessive-compulsive-disorder-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:obsessive-compulsive-disorder",
    "term": "NHS, NICE CG31"
+  },
+  {
+   "record": "med:older-adult-mental-health-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:older-adults-mental-health-who",
+   "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:panic-disorder-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:personality-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:phobias-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:post-traumatic-stress-disorder-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:psychotic-disorders-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:ptsd",
    "term": "NHS, WHO, NICE NG116"
   },
   {
+   "record": "med:refugee-migrant-mental-health-who",
+   "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:schizophrenia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:schizophrenia",
    "term": "WHO, NHS, NICE CG178"
   },
   {
+   "record": "med:self-harm-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:sleep-apnea-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:sleep-apnoea-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:sleep-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:sleep-paralysis-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:suicide-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:suicide-prevention-overview",
    "term": "WHO, NICE NG105 and NG225, NHS"
+  },
+  {
+   "record": "med:teen-depression-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:teen-mental-health-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:tobacco-use",
@@ -12412,20 +15002,148 @@
    "term": "NICE NG246"
   },
   {
+   "record": "med:acute-lymphocytic-leukaemia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:acute-myeloid-leukaemia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:adrenal-gland-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:anal-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:benign-tumours-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:bile-duct-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:bladder-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:bone-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:bowel-cancer",
    "term": "colorectal cancer"
+  },
+  {
+   "record": "med:brain-tumors-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:brain-tumours-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:breast-cancer-who-factsheet",
+   "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:cancer-alternative-therapies-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:cancer-chemotherapy-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:cancer-immunotherapy-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:cancer-medlineplus-who-topic",
+   "term": "MedlinePlus and WHO health topic"
   },
   {
    "record": "med:cancer-overview",
    "term": "general overview"
   },
   {
+   "record": "med:carcinoid-tumours-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:cervical-cancer",
    "term": "WHO, NHS, NICE NG12"
   },
   {
+   "record": "med:colorectal-cancer-who-factsheet",
+   "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:esophageal-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:eye-cancer-medlineplus-nhs",
+   "term": "MedlinePlus and NHS"
+  },
+  {
+   "record": "med:gallbladder-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:head-and-neck-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hodgkin-lymphoma-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:intestinal-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:kaposi-sarcoma-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:kidney-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:leukaemia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:liver-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:living-with-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:lung-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:lung-cancer",
    "term": "WHO, NHS, NICE NG122"
+  },
+  {
+   "record": "med:lymphoma-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:male-breast-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:melanoma-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:melanoma-skin-cancer",
@@ -12436,6 +15154,30 @@
    "term": "NICE NG14, WHO, NHS"
   },
   {
+   "record": "med:mesothelioma-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:nasal-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:nasopharyngeal-cancer-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:non-cancerous-brain-tumours-nhs",
+   "term": "benign"
+  },
+  {
+   "record": "med:non-cancerous-brain-tumours-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:oral-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:ovarian-cancer",
    "term": "NHS, CDC, MedlinePlus"
   },
@@ -12444,8 +15186,64 @@
    "term": "NHS, MedlinePlus"
   },
   {
+   "record": "med:pituitary-tumours-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:retinoblastoma",
    "term": "eye cancer in children"
+  },
+  {
+   "record": "med:salivary-gland-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:skin-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:soft-tissue-sarcoma-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:stomach-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:testicular-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:throat-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:thymus-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:thyroid-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:uterine-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:vaginal-cancer-medlineplus-nhs",
+   "term": "MedlinePlus and NHS"
+  },
+  {
+   "record": "med:vulvar-cancer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:wilms-tumour-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:womb-cancer-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:otitis-media-acute",
@@ -12480,8 +15278,16 @@
    "term": "NICE CG140"
   },
   {
+   "record": "med:essential-medicines",
+   "term": "WHO"
+  },
+  {
    "record": "med:bowel-cancer-screening",
    "term": "NHS"
+  },
+  {
+   "record": "med:cervical-cancer-screening-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:cervical-screening",
@@ -12490,6 +15296,14 @@
   {
    "record": "med:nhs-health-check",
    "term": "NHS"
+  },
+  {
+   "record": "med:prostate-cancer-screening-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:assistive-technology-who",
+   "term": "WHO"
   },
   {
    "record": "med:cardiac-rehabilitation-heart-failure",
@@ -12524,6 +15338,10 @@
    "term": "UTI"
   },
   {
+   "record": "med:abortion",
+   "term": "MedlinePlus, WHO"
+  },
+  {
    "record": "med:adolescent-pregnancy",
    "term": "WHO"
   },
@@ -12554,6 +15372,10 @@
   {
    "record": "med:postnatal-care",
    "term": "NICE NG194"
+  },
+  {
+   "record": "med:postpartum-depression-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:pre-eclampsia",
@@ -12608,10 +15430,6 @@
    "term": "NHS"
   },
   {
-   "record": "med:essential-medicines",
-   "term": "WHO"
-  },
-  {
    "record": "med:herbal-medicines-safety",
    "term": "NHS"
   },
@@ -12632,6 +15450,10 @@
    "term": "systematic review and meta-analysis"
   },
   {
+   "record": "med:blindness-and-vision-impairment-who",
+   "term": "WHO fact sheet"
+  },
+  {
    "record": "med:childhood-myopia-control",
    "term": "Cochrane network meta-analysis"
   },
@@ -12642,6 +15464,10 @@
   {
    "record": "med:myopia-outdoor-time",
    "term": "Cochrane review"
+  },
+  {
+   "record": "med:bacterial-vaginosis-nhs-who",
+   "term": "NHS, WHO"
   },
   {
    "record": "med:endometriosis",
@@ -12685,6 +15511,10 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "bd-c4-tests",
+    "record": "med:bile-duct-cancer-medlineplus"
+   },
+   {
     "claim": "bo-c5c-us-diagnosis",
     "record": "med:bowel-cancer"
    },
@@ -12701,8 +15531,40 @@
     "record": "med:breast-cancer"
    },
    {
+    "claim": "eso-c3-diagnosis",
+    "record": "med:esophageal-cancer-medlineplus"
+   },
+   {
+    "claim": "hn-c5-tests",
+    "record": "med:head-and-neck-cancer-medlineplus"
+   },
+   {
+    "claim": "mes-c5-diagnosis",
+    "record": "med:mesothelioma-medlineplus"
+   },
+   {
+    "claim": "oc-c5-tests",
+    "record": "med:oral-cancer-medlineplus"
+   },
+   {
     "claim": "pc-c5-diagnosis",
     "record": "med:prostate-cancer"
+   },
+   {
+    "claim": "sts-c6-diagnose",
+    "record": "med:soft-tissue-sarcoma-medlineplus"
+   },
+   {
+    "claim": "stc-c4-diagnose",
+    "record": "med:stomach-cancer-medlineplus"
+   },
+   {
+    "claim": "thy-c4-diagnose",
+    "record": "med:thymus-cancer-medlineplus"
+   },
+   {
+    "claim": "vul-c5-diagnose",
+    "record": "med:vulvar-cancer-medlineplus"
    },
    {
     "claim": "pcs-c4-guideline",
@@ -12731,6 +15593,10 @@
     "record": "med:diabetes-type-2"
    },
    {
+    "claim": "bru-c3-dx",
+    "record": "med:brucellosis-nhs-who"
+   },
+   {
     "claim": "tb-c6-diagnosis",
     "record": "med:tuberculosis"
    },
@@ -12745,6 +15611,10 @@
    {
     "claim": "pc-c5-diagnosis",
     "record": "med:prostate-cancer"
+   },
+   {
+    "claim": "pcs-c2-tests",
+    "record": "med:prostate-cancer-screening-medlineplus"
    },
    {
     "claim": "pcs-c1-psa",
@@ -12817,6 +15687,10 @@
     "record": "med:migraine"
    },
    {
+    "claim": "bd-c4-tests",
+    "record": "med:bile-duct-cancer-medlineplus"
+   },
+   {
     "claim": "ks-c3-diagnosis",
     "record": "med:kidney-stones"
    },
@@ -12845,6 +15719,10 @@
    {
     "claim": "cc-c4-nhs-prevention",
     "record": "med:cervical-cancer"
+   },
+   {
+    "claim": "vag-c8-screening",
+    "record": "med:vaginal-cancer-medlineplus-nhs"
    },
    {
     "claim": "cs-c1-purpose",
@@ -12905,6 +15783,12 @@
     "record": "med:kidney-stones"
    }
   ],
+  "culture": [
+   {
+    "claim": "pers-c1-def",
+    "record": "med:personality-disorders-medlineplus"
+   }
+  ],
   "cystoscopy": [
    {
     "claim": "luts-c1-tests",
@@ -12957,6 +15841,10 @@
    {
     "claim": "gib-c4-colonoscopy",
     "record": "med:gastrointestinal-bleeding"
+   },
+   {
+    "claim": "stc-c4-diagnose",
+    "record": "med:stomach-cancer-medlineplus"
    }
   ],
   "eye test": [
@@ -13031,6 +15919,10 @@
     "record": "med:lung-cancer"
    },
    {
+    "claim": "nbt-c5-scan",
+    "record": "med:non-cancerous-brain-tumours-nhs"
+   },
+   {
     "claim": "pc-c5-diagnosis",
     "record": "med:prostate-cancer"
    },
@@ -13051,6 +15943,14 @@
    {
     "claim": "pc-c5-diagnosis",
     "record": "med:prostate-cancer"
+   },
+   {
+    "claim": "pcs-c2-tests",
+    "record": "med:prostate-cancer-screening-medlineplus"
+   },
+   {
+    "claim": "pcs-c3-psa",
+    "record": "med:prostate-cancer-screening-medlineplus"
    },
    {
     "claim": "pcs-c1-psa",
@@ -13187,6 +16087,10 @@
     "record": "med:migraine"
    },
    {
+    "claim": "cat-c3-examples",
+    "record": "med:cancer-alternative-therapies-medlineplus"
+   },
+   {
     "claim": "np-c5-check",
     "record": "med:non-drug-pain-management"
    },
@@ -13239,6 +16143,10 @@
    {
     "claim": "ab-c6-prophylaxis",
     "record": "med:antibiotics"
+   },
+   {
+    "claim": "antimicrobial-resistance-who-coverage",
+    "record": "med:antimicrobial-resistance-who"
    },
    {
     "claim": "sep-c8-coverage",
@@ -13311,6 +16219,10 @@
     "record": "med:animal-and-human-bites"
    },
    {
+    "claim": "bio-c2-medicines",
+    "record": "med:biodiversity-who"
+   },
+   {
     "claim": "dia-c3-causes",
     "record": "med:diarrhoea"
    },
@@ -13349,6 +16261,14 @@
    {
     "claim": "antibiotics-coverage",
     "record": "med:antibiotics"
+   },
+   {
+    "claim": "amr-c4-1in6",
+    "record": "med:antimicrobial-resistance-who"
+   },
+   {
+    "claim": "bru-c4-antibiotics",
+    "record": "med:brucellosis-nhs-who"
    },
    {
     "claim": "cho-c2-treatment",
@@ -13465,30 +16385,126 @@
     "record": "med:obsessive-compulsive-disorder"
    },
    {
+    "claim": "sp-c4-cbt",
+    "record": "med:sleep-paralysis-nhs"
+   },
+   {
     "claim": "mig-c8-prevention-self-care",
     "record": "med:migraine"
    }
   ],
   "chemotherapy": [
    {
+    "claim": "mm-c4-treatment",
+    "record": "med:multiple-myeloma-medlineplus"
+   },
+   {
     "claim": "tb-c5-risk-factors",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "acute-lymphocytic-leukaemia-medlineplus-coverage",
+    "record": "med:acute-lymphocytic-leukaemia-medlineplus"
+   },
+   {
+    "claim": "adr-c4-treatment",
+    "record": "med:adrenal-gland-cancer-medlineplus"
+   },
+   {
+    "claim": "bd-c5-treatment",
+    "record": "med:bile-duct-cancer-medlineplus"
+   },
+   {
+    "claim": "bl-c4-treatment",
+    "record": "med:bladder-cancer-medlineplus"
+   },
+   {
+    "claim": "bo-c4-treatment",
+    "record": "med:bone-cancer-medlineplus"
    },
    {
     "claim": "bo-c6-treatment-overview",
     "record": "med:bowel-cancer"
    },
    {
+    "claim": "bt-c3-treatment",
+    "record": "med:brain-tumors-medlineplus"
+   },
+   {
     "claim": "bc-c6-treatment-overview",
     "record": "med:breast-cancer"
+   },
+   {
+    "claim": "chemo-c1-def",
+    "record": "med:cancer-chemotherapy-medlineplus"
+   },
+   {
+    "claim": "chemo-c2-uses",
+    "record": "med:cancer-chemotherapy-medlineplus"
+   },
+   {
+    "claim": "chemo-c3-side",
+    "record": "med:cancer-chemotherapy-medlineplus"
+   },
+   {
+    "claim": "imm-c3-variable",
+    "record": "med:cancer-immunotherapy-medlineplus"
    },
    {
     "claim": "cbt-c3-treatment",
     "record": "med:childhood-brain-tumours"
    },
    {
+    "claim": "cr-c5-treatment",
+    "record": "med:colorectal-cancer-who-factsheet"
+   },
+   {
+    "claim": "eso-c4-treatment",
+    "record": "med:esophageal-cancer-medlineplus"
+   },
+   {
+    "claim": "gb-c6-treatment",
+    "record": "med:gallbladder-cancer-medlineplus"
+   },
+   {
+    "claim": "ic-c2-treatment",
+    "record": "med:intestinal-cancer-medlineplus"
+   },
+   {
+    "claim": "kc-c4-options",
+    "record": "med:kidney-cancer-medlineplus"
+   },
+   {
+    "claim": "lv-c4-treatment",
+    "record": "med:liver-cancer-medlineplus"
+   },
+   {
     "claim": "lc-c4-treatment",
     "record": "med:lung-cancer"
+   },
+   {
+    "claim": "ly-c5-treatment",
+    "record": "med:lymphoma-medlineplus"
+   },
+   {
+    "claim": "mbc-c4-other",
+    "record": "med:male-breast-cancer-medlineplus"
+   },
+   {
+    "claim": "mel-c3-treatment",
+    "record": "med:melanoma-medlineplus"
+   },
+   {
+    "claim": "nc-c5-treatment",
+    "record": "med:nasal-cancer-medlineplus"
+   },
+   {
+    "claim": "npc-c5-treatment",
+    "record": "med:nasopharyngeal-cancer-nhs"
+   },
+   {
+    "claim": "oc-c6-treatment",
+    "record": "med:oral-cancer-medlineplus"
    },
    {
     "claim": "ova-pm-pcs-nact",
@@ -13499,8 +16515,56 @@
     "record": "med:pancreatic-cancer"
    },
    {
+    "claim": "pt-c5-treatment",
+    "record": "med:pituitary-tumours-medlineplus"
+   },
+   {
     "claim": "pc-c6-treatment-overview",
     "record": "med:prostate-cancer"
+   },
+   {
+    "claim": "sg-c2-treat",
+    "record": "med:salivary-gland-cancer-medlineplus"
+   },
+   {
+    "claim": "sk-c5-treat",
+    "record": "med:skin-cancer-medlineplus"
+   },
+   {
+    "claim": "sts-c7-treat",
+    "record": "med:soft-tissue-sarcoma-medlineplus"
+   },
+   {
+    "claim": "stc-c6-treat",
+    "record": "med:stomach-cancer-medlineplus"
+   },
+   {
+    "claim": "tc-c5-treat",
+    "record": "med:testicular-cancer-medlineplus"
+   },
+   {
+    "claim": "thr-c4-treat",
+    "record": "med:throat-cancer-medlineplus"
+   },
+   {
+    "claim": "thy-c5-treat",
+    "record": "med:thymus-cancer-medlineplus"
+   },
+   {
+    "claim": "ut-c6-treat",
+    "record": "med:uterine-cancer-medlineplus"
+   },
+   {
+    "claim": "vag-c5-treat",
+    "record": "med:vaginal-cancer-medlineplus-nhs"
+   },
+   {
+    "claim": "vul-c6-treat",
+    "record": "med:vulvar-cancer-medlineplus"
+   },
+   {
+    "claim": "wil-c6-treat",
+    "record": "med:wilms-tumour-medlineplus"
    },
    {
     "claim": "gi-c3-chemotherapy-nausea-subgroup",
@@ -13525,6 +16589,10 @@
     "record": "med:obsessive-compulsive-disorder"
    },
    {
+    "claim": "sp-c4-cbt",
+    "record": "med:sleep-paralysis-nhs"
+   },
+   {
     "claim": "mig-c8-prevention-self-care",
     "record": "med:migraine"
    }
@@ -13541,6 +16609,10 @@
    {
     "claim": "oou-c2-moud",
     "record": "med:opioids-and-opioid-use-disorder"
+   },
+   {
+    "claim": "living-with-cancer-medlineplus-coverage",
+    "record": "med:living-with-cancer-medlineplus"
    },
    {
     "claim": "hl-c5-treatment-and-rehabilitation",
@@ -13635,6 +16707,10 @@
     "record": "med:cancer-overview"
    },
    {
+    "claim": "ic-c1-risk",
+    "record": "med:intestinal-cancer-medlineplus"
+   },
+   {
     "claim": "ca-c7-prevention",
     "record": "med:cataract"
    },
@@ -13709,6 +16785,10 @@
     "record": "med:falls"
    },
    {
+    "claim": "am-c5-habits",
+    "record": "med:adolescent-mental-health-who"
+   },
+   {
     "claim": "dep-c7-treatment-overview",
     "record": "med:depression"
    },
@@ -13779,6 +16859,10 @@
     "record": "med:medication-safety-overview"
    },
    {
+    "claim": "cat-c3-examples",
+    "record": "med:cancer-alternative-therapies-medlineplus"
+   },
+   {
     "claim": "cur-g-not-covered-phase3",
     "record": "med:curcumin-turmeric"
    },
@@ -13823,6 +16907,26 @@
    {
     "claim": "bc-c6-treatment-overview",
     "record": "med:breast-cancer"
+   },
+   {
+    "claim": "imm-c1-def",
+    "record": "med:cancer-immunotherapy-medlineplus"
+   },
+   {
+    "claim": "imm-c3-variable",
+    "record": "med:cancer-immunotherapy-medlineplus"
+   },
+   {
+    "claim": "imm-c4-monitor",
+    "record": "med:cancer-immunotherapy-medlineplus"
+   },
+   {
+    "claim": "cancer-immunotherapy-medlineplus-coverage",
+    "record": "med:cancer-immunotherapy-medlineplus"
+   },
+   {
+    "claim": "cr-c5-treatment",
+    "record": "med:colorectal-cancer-who-factsheet"
    },
    {
     "claim": "lc-c4-treatment",
@@ -14041,8 +17145,16 @@
     "record": "med:breast-cancer"
    },
    {
+    "claim": "cr-c5-treatment",
+    "record": "med:colorectal-cancer-who-factsheet"
+   },
+   {
     "claim": "lc-c4-treatment",
     "record": "med:lung-cancer"
+   },
+   {
+    "claim": "npc-c5-treatment",
+    "record": "med:nasopharyngeal-cancer-nhs"
    },
    {
     "claim": "pc-c6-treatment-overview",
@@ -14123,6 +17235,10 @@
     "record": "med:gastro-oesophageal-reflux-disease"
    },
    {
+    "claim": "botulism-medlineplus-nhs-who-coverage",
+    "record": "med:botulism-medlineplus-nhs-who"
+   },
+   {
     "claim": "lbp-c6-treatment-overview",
     "record": "med:low-back-pain"
    },
@@ -14159,20 +17275,92 @@
     "record": "med:obesity-in-children"
    },
    {
+    "claim": "adr-c4-treatment",
+    "record": "med:adrenal-gland-cancer-medlineplus"
+   },
+   {
+    "claim": "bd-c5-treatment",
+    "record": "med:bile-duct-cancer-medlineplus"
+   },
+   {
+    "claim": "bl-c4-treatment",
+    "record": "med:bladder-cancer-medlineplus"
+   },
+   {
+    "claim": "bo-c4-treatment",
+    "record": "med:bone-cancer-medlineplus"
+   },
+   {
     "claim": "bo-c6-treatment-overview",
     "record": "med:bowel-cancer"
+   },
+   {
+    "claim": "bt-c3-treatment",
+    "record": "med:brain-tumors-medlineplus"
+   },
+   {
+    "claim": "bc-c7-treatment",
+    "record": "med:breast-cancer-who-factsheet"
    },
    {
     "claim": "bc-c6-treatment-overview",
     "record": "med:breast-cancer"
    },
    {
+    "claim": "imm-c3-variable",
+    "record": "med:cancer-immunotherapy-medlineplus"
+   },
+   {
+    "claim": "car-c4-surgery",
+    "record": "med:carcinoid-tumours-medlineplus"
+   },
+   {
     "claim": "cbt-c3-treatment",
     "record": "med:childhood-brain-tumours"
    },
    {
+    "claim": "cr-c5-treatment",
+    "record": "med:colorectal-cancer-who-factsheet"
+   },
+   {
+    "claim": "eso-c4-treatment",
+    "record": "med:esophageal-cancer-medlineplus"
+   },
+   {
+    "claim": "gb-c6-treatment",
+    "record": "med:gallbladder-cancer-medlineplus"
+   },
+   {
+    "claim": "kc-c4-options",
+    "record": "med:kidney-cancer-medlineplus"
+   },
+   {
+    "claim": "lv-c4-treatment",
+    "record": "med:liver-cancer-medlineplus"
+   },
+   {
     "claim": "lc-c4-treatment",
     "record": "med:lung-cancer"
+   },
+   {
+    "claim": "mbc-c3-mastectomy",
+    "record": "med:male-breast-cancer-medlineplus"
+   },
+   {
+    "claim": "nc-c5-treatment",
+    "record": "med:nasal-cancer-medlineplus"
+   },
+   {
+    "claim": "npc-c6-surgery",
+    "record": "med:nasopharyngeal-cancer-nhs"
+   },
+   {
+    "claim": "non-cancerous-brain-tumours-nhs-coverage",
+    "record": "med:non-cancerous-brain-tumours-nhs"
+   },
+   {
+    "claim": "oc-c6-treatment",
+    "record": "med:oral-cancer-medlineplus"
    },
    {
     "claim": "ova-pm-pcs-nact",
@@ -14183,8 +17371,60 @@
     "record": "med:pancreatic-cancer"
    },
    {
+    "claim": "pt-c5-treatment",
+    "record": "med:pituitary-tumours-medlineplus"
+   },
+   {
     "claim": "pc-c6-treatment-overview",
     "record": "med:prostate-cancer"
+   },
+   {
+    "claim": "sg-c2-treat",
+    "record": "med:salivary-gland-cancer-medlineplus"
+   },
+   {
+    "claim": "sk-c5-treat",
+    "record": "med:skin-cancer-medlineplus"
+   },
+   {
+    "claim": "sts-c7-treat",
+    "record": "med:soft-tissue-sarcoma-medlineplus"
+   },
+   {
+    "claim": "stc-c6-treat",
+    "record": "med:stomach-cancer-medlineplus"
+   },
+   {
+    "claim": "tc-c5-treat",
+    "record": "med:testicular-cancer-medlineplus"
+   },
+   {
+    "claim": "thr-c4-treat",
+    "record": "med:throat-cancer-medlineplus"
+   },
+   {
+    "claim": "thy-c5-treat",
+    "record": "med:thymus-cancer-medlineplus"
+   },
+   {
+    "claim": "thyroid-cancer-medlineplus-coverage",
+    "record": "med:thyroid-cancer-medlineplus"
+   },
+   {
+    "claim": "ut-c6-treat",
+    "record": "med:uterine-cancer-medlineplus"
+   },
+   {
+    "claim": "vag-c5-treat",
+    "record": "med:vaginal-cancer-medlineplus-nhs"
+   },
+   {
+    "claim": "vul-c6-treat",
+    "record": "med:vulvar-cancer-medlineplus"
+   },
+   {
+    "claim": "wil-c6-treat",
+    "record": "med:wilms-tumour-medlineplus"
    },
    {
     "claim": "ca-c1-definition",
@@ -14271,6 +17511,10 @@
     "record": "med:copd"
    },
    {
+    "claim": "bl-c6-cataract",
+    "record": "med:blindness-and-vision-impairment-who"
+   },
+   {
     "claim": "dr-c3-referral",
     "record": "med:detached-retina"
    },
@@ -14287,6 +17531,18 @@
    {
     "claim": "hf-c6-treatment-overview",
     "record": "med:heart-failure"
+   },
+   {
+    "claim": "anal-c3-risk",
+    "record": "med:anal-cancer-medlineplus"
+   },
+   {
+    "claim": "ks-c4-transplant",
+    "record": "med:kaposi-sarcoma-medlineplus"
+   },
+   {
+    "claim": "tc-c5-treat",
+    "record": "med:testicular-cancer-medlineplus"
    },
    {
     "claim": "ckd-c5-treatment-overview",
@@ -14371,12 +17627,20 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "anal-cancer-medlineplus-coverage",
+    "record": "med:anal-cancer-medlineplus"
+   },
+   {
     "claim": "cc-c1-preventable",
     "record": "med:cervical-cancer"
    },
    {
     "claim": "cc-c4-nhs-prevention",
     "record": "med:cervical-cancer"
+   },
+   {
+    "claim": "cervical-cancer-screening-medlineplus-coverage",
+    "record": "med:cervical-cancer-screening-medlineplus"
    }
   ],
   "vaccine": [
@@ -14459,6 +17723,10 @@
    {
     "claim": "vaccines-overview-coverage",
     "record": "med:vaccines-overview"
+   },
+   {
+    "claim": "bru-c5-vaccine",
+    "record": "med:brucellosis-nhs-who"
    },
    {
     "claim": "cov-c5-nhs-vaccine",

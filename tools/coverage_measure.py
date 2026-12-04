@@ -52,7 +52,7 @@ INDEXES = {
         "name": "WHO fact sheets",
         "url": "https://www.who.int/news-room/fact-sheets/",
         "file": "who_factsheets.html",
-        "item_re": re.compile(r'<a[^>]*href="(?:https://www\.who\.int)?/news-room/fact-sheets/detail/([a-z0-9-]+)[^"]*"[^>]*>(.*?)</a>', re.S),
+        "item_re": re.compile(r'<a[^>]*href="(?:https://www\.who\.int)?/news-room/fact-sheets/detail/([^"?#/]+)[^"]*"[^>]*>(.*?)</a>', re.S),
         "item_url": "https://www.who.int/news-room/fact-sheets/detail/{slug}",
     },
     "MedlinePlus": {
@@ -67,7 +67,7 @@ INDEXES = {
 # Citation patterns: URL -> (index, slug)
 CITE_RES = [
     ("NHS", re.compile(r"https?://(?:www\.)?nhs\.uk/conditions/([a-z0-9-]+)")),
-    ("WHO", re.compile(r"https?://(?:www\.)?who\.int/news-room/fact-sheets/detail/([a-z0-9-]+)")),
+    ("WHO", re.compile(r"https?://(?:www\.)?who\.int/news-room/fact-sheets/detail/([^\s/?#\"]+)")),
     ("MedlinePlus", re.compile(r"https?://medlineplus\.gov/([a-z0-9]+)\.html")),
 ]
 

@@ -199,11 +199,11 @@ def write_md(idx):
         for rid in sorted(idx["folders"][folder]):
             lines.append(f"- `{rid}`")
         lines.append("")
-    lines.append("## Proposed folders (index only; no file has been moved)")
+    lines.append("## Placement folders (index only; agent B moved the first six files in a4cd969)")
     lines.append("")
     for pf, why in PROPOSED_FOLDERS.items():
         members = sorted(r for r, f in PROPOSED_PLACEMENT.items() if f == pf and r in {x["id"] for x in idx["records"]})
-        lines.append(f"## {pf} (proposed; {len(members)} records to place; {why})")
+        lines.append(f"## {pf} ({len(members)} records; placement; {why})")
         for rid in members:
             where = next(x["file"] for x in idx["records"] if x["id"] == rid)
             lines.append(f"- `{rid}` (currently {where})")

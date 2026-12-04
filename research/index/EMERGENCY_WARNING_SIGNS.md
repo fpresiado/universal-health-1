@@ -32,7 +32,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
 
-## 999 (28 claims)
+## 999 (32 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:chest-pain` / `cp-c3-999`
@@ -42,9 +42,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acid-and-chemical-burns` / `acb-c2-999`
 - `med:animal-and-human-bites` / `ah-c2-advice`
 - `med:hypothermia` / `hyp-c2-emergency`
+- `med:sea-creature-stings` / `scs-c4-ambulance`
+- `med:snake-bites` / `sb-c2-999`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:appendicitis` / `app-c6-help`
 - `med:diarrhoea` / `dia-c7-when-to-seek-help`
+- `med:food-poisoning` / `fp-c4-help`
 - `med:falls` / `fa-c3-urgent-advice`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:sepsis` / `sep-c5-urgent`
@@ -55,6 +58,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:headache-disorders` / `hd-c5-when-to-seek`
 - `med:migraine` / `mig-c9-urgent-and-emergency`
 - `med:bowel-cancer` / `bo-c3-urgent-advice`
+- `med:non-cancerous-brain-tumours-nhs` / `nbt-c4-999`
 - `med:glaucoma` / `gl-c3-urgent-advice`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
 - `med:miscarriage` / `mc-c4-urgent-advice`
@@ -62,9 +66,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## a&e (16 claims)
+## a&e (17 claims)
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
 - `med:animal-and-human-bites` / `ah-c2-advice`
+- `med:snake-bites` / `sb-c2-999`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:diarrhoea` / `dia-c7-when-to-seek-help`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`

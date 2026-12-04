@@ -106,7 +106,7 @@ Update at branch head e01d7c4 (the pass was extended because agent B committed B
 | research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 342 records (HIGH 288, LOW 54) | current |
 | research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | X-12 to X-16 (duplicates; no claim conflicts found in the scan) | current |
 | .futureai/DECISIONS_AND_BLOCKED.md | A | D-039 (placement), D-040 and D-041 (duplicates) | current |
-| research/records/traditional/ (six files) | B | to be moved to research/records/pharmacology-toxicology/ (B-PLACE.1) | open, agent B |
+| research/records/traditional/ -> research/records/pharmacology-toxicology/ (six files) | B | git mv of med-drug-reactions, med-drug-safety, med-essential-medicines, med-medication-errors, med-medicines-safety-and-use, med-over-the-counter-medicines (commit a4cd969); no record content changed by the move; traditional/ now has 13 files | done, agent B (B-PLACE.1) |
 
 Records were not edited by agent A. Limits: the duplicate scan compared titles; the accuracy samples test wording and figures (not clinical correctness); all 655 new claims are graded 'insufficient' (M-12); single-source claims 1681 of 1945 (documented limitation).
 

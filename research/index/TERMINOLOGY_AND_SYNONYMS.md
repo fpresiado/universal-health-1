@@ -9,6 +9,7 @@ Terms in parentheses in record titles (as the record writes them).
 - addendum July 2025 — `med:childhood-immunisation-schedules`
 - AFib — `med:atrial-fibrillation`
 - atopic dermatitis — `med:atopic-eczema`
+- benign — `med:non-cancerous-brain-tumours-nhs`
 - benign prostate enlargement — `med:enlarged-prostate`
 - birth defects — `med:congenital-anomalies`
 - C-section — `med:caesarean-delivery`
@@ -38,21 +39,101 @@ Terms in parentheses in record titles (as the record writes them).
 - HPV — `med:human-papillomavirus`
 - hypothyroidism — `med:hypothyroidism`
 - IBS — `med:irritable-bowel-syndrome`
+- jellyfish and others — `med:sea-creature-stings`
+- MedlinePlus — `med:acute-lymphocytic-leukaemia-medlineplus`
+- MedlinePlus — `med:acute-myeloid-leukaemia-medlineplus`
+- MedlinePlus — `med:adrenal-gland-cancer-medlineplus`
 - MedlinePlus — `med:advance-directives`
 - MedlinePlus — `med:anabolic-steroids`
+- MedlinePlus — `med:anal-cancer-medlineplus`
+- MedlinePlus — `med:anxiety-medlineplus`
+- MedlinePlus — `med:autism-spectrum-disorder-medlineplus`
+- MedlinePlus — `med:benign-tumours-medlineplus`
+- MedlinePlus — `med:bile-duct-cancer-medlineplus`
+- MedlinePlus — `med:bipolar-disorder-medlineplus`
+- MedlinePlus — `med:bladder-cancer-medlineplus`
+- MedlinePlus — `med:bone-cancer-medlineplus`
+- MedlinePlus — `med:brain-tumors-medlineplus`
+- MedlinePlus — `med:cancer-alternative-therapies-medlineplus`
+- MedlinePlus — `med:cancer-chemotherapy-medlineplus`
+- MedlinePlus — `med:cancer-immunotherapy-medlineplus`
+- MedlinePlus — `med:carcinoid-tumours-medlineplus`
+- MedlinePlus — `med:cervical-cancer-screening-medlineplus`
+- MedlinePlus — `med:chronic-lymphocytic-leukaemia-medlineplus`
+- MedlinePlus — `med:chronic-myeloid-leukaemia-medlineplus`
+- MedlinePlus — `med:compulsive-gambling-medlineplus`
 - MedlinePlus — `med:drug-use-and-addiction`
+- MedlinePlus — `med:eating-disorders-medlineplus`
+- MedlinePlus — `med:esophageal-cancer-medlineplus`
+- MedlinePlus — `med:gallbladder-cancer-medlineplus`
+- MedlinePlus — `med:head-and-neck-cancer-medlineplus`
+- MedlinePlus — `med:hodgkin-lymphoma-medlineplus`
 - MedlinePlus — `med:hospice-care`
+- MedlinePlus — `med:improve-mental-health-medlineplus`
+- MedlinePlus — `med:intestinal-cancer-medlineplus`
+- MedlinePlus — `med:kaposi-sarcoma-medlineplus`
+- MedlinePlus — `med:kidney-cancer-medlineplus`
+- MedlinePlus — `med:leukaemia-medlineplus`
+- MedlinePlus — `med:lewy-body-dementia-medlineplus`
+- MedlinePlus — `med:liver-cancer-medlineplus`
+- MedlinePlus — `med:living-with-cancer-medlineplus`
+- MedlinePlus — `med:lung-cancer-medlineplus`
+- MedlinePlus — `med:lymphoma-medlineplus`
+- MedlinePlus — `med:male-breast-cancer-medlineplus`
+- MedlinePlus — `med:melanoma-medlineplus`
+- MedlinePlus — `med:mental-disorders-medlineplus`
+- MedlinePlus — `med:mesothelioma-medlineplus`
+- MedlinePlus — `med:multiple-myeloma-medlineplus`
+- MedlinePlus — `med:nasal-cancer-medlineplus`
+- MedlinePlus — `med:obsessive-compulsive-disorder-medlineplus`
+- MedlinePlus — `med:older-adult-mental-health-medlineplus`
+- MedlinePlus — `med:oral-cancer-medlineplus`
+- MedlinePlus — `med:panic-disorder-medlineplus`
+- MedlinePlus — `med:personality-disorders-medlineplus`
+- MedlinePlus — `med:phobias-medlineplus`
+- MedlinePlus — `med:pituitary-tumours-medlineplus`
+- MedlinePlus — `med:post-traumatic-stress-disorder-medlineplus`
+- MedlinePlus — `med:postpartum-depression-medlineplus`
+- MedlinePlus — `med:prostate-cancer-screening-medlineplus`
+- MedlinePlus — `med:psychotic-disorders-medlineplus`
+- MedlinePlus — `med:salivary-gland-cancer-medlineplus`
+- MedlinePlus — `med:schizophrenia-medlineplus`
+- MedlinePlus — `med:self-harm-medlineplus`
+- MedlinePlus — `med:skin-cancer-medlineplus`
+- MedlinePlus — `med:sleep-apnea-medlineplus`
+- MedlinePlus — `med:sleep-disorders-medlineplus`
+- MedlinePlus — `med:soft-tissue-sarcoma-medlineplus`
+- MedlinePlus — `med:stomach-cancer-medlineplus`
+- MedlinePlus — `med:suicide-medlineplus`
+- MedlinePlus — `med:teen-depression-medlineplus`
+- MedlinePlus — `med:teen-mental-health-medlineplus`
+- MedlinePlus — `med:testicular-cancer-medlineplus`
+- MedlinePlus — `med:throat-cancer-medlineplus`
+- MedlinePlus — `med:thymus-cancer-medlineplus`
+- MedlinePlus — `med:thyroid-cancer-medlineplus`
+- MedlinePlus — `med:uterine-cancer-medlineplus`
+- MedlinePlus — `med:vulvar-cancer-medlineplus`
+- MedlinePlus — `med:wilms-tumour-medlineplus`
+- MedlinePlus and NHS — `med:eye-cancer-medlineplus-nhs`
+- MedlinePlus and NHS — `med:vaginal-cancer-medlineplus-nhs`
+- MedlinePlus and WHO fact sheet — `med:mental-health-medlineplus-who`
+- MedlinePlus and WHO health topic — `med:cancer-medlineplus-who-topic`
 - MedlinePlus, NHS — `med:breastfeeding`
 - MedlinePlus, NHS — `med:medication-safety-overview`
+- MedlinePlus, NHS, WHO — `med:botulism-medlineplus-nhs-who`
+- MedlinePlus, WHO — `med:abortion`
+- MedlinePlus, WHO — `med:arsenic-medlineplus-who`
 - MedlinePlus; NHS pages not found — `med:choking`
 - network meta-analysis — `med:allergic-rhinitis`
 - network meta-analysis — `med:benign-prostatic-hyperplasia-alpha-blockers`
 - NHS — `med:abdominal-pain-adults`
+- NHS — `med:adhd-adults-nhs`
 - NHS — `med:alcohol-poisoning`
 - NHS — `med:anabolic-steroid-misuse`
 - NHS — `med:angioedema`
 - NHS — `med:animal-and-human-bites`
 - NHS — `med:bowel-cancer-screening`
+- NHS — `med:brain-tumours-nhs`
 - NHS — `med:bronchiectasis`
 - NHS — `med:cervical-screening`
 - NHS — `med:chronic-lymphocytic-leukaemia`
@@ -64,6 +145,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:epididymitis`
 - NHS — `med:fainting`
 - NHS — `med:fever-adults`
+- NHS — `med:food-poisoning`
 - NHS — `med:frozen-shoulder`
 - NHS — `med:glomerulonephritis`
 - NHS — `med:haemophilia`
@@ -71,13 +153,18 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:infertility`
 - NHS — `med:iron-deficiency-anaemia-adults`
 - NHS — `med:mouth-ulcers`
+- NHS — `med:nasopharyngeal-cancer-nhs`
 - NHS — `med:nephrotic-syndrome`
 - NHS — `med:nhs-health-check`
+- NHS — `med:non-cancerous-brain-tumours-nhs`
 - NHS — `med:prostatitis`
+- NHS — `med:sleep-apnoea-nhs`
+- NHS — `med:sleep-paralysis-nhs`
 - NHS — `med:tension-headaches`
 - NHS — `med:thalassaemia`
 - NHS — `med:vascular-dementia`
 - NHS — `med:whooping-cough`
+- NHS — `med:womb-cancer-nhs`
 - NHS, CDC, MedlinePlus — `med:contraception-overview`
 - NHS, CDC, MedlinePlus — `med:ovarian-cancer`
 - NHS, MedlinePlus — `med:age-related-macular-degeneration`
@@ -100,6 +187,8 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS, NICE NG145 — `med:hypothyroidism`
 - NHS, NICE NG69 — `med:eating-disorders`
 - NHS, NICE NG97 — `med:alzheimers-disease`
+- NHS, WHO — `med:bacterial-vaginosis-nhs-who`
+- NHS, WHO — `med:brucellosis-nhs-who`
 - NHS, WHO, MedlinePlus — `med:vitamin-b12-folate-deficiency-anaemia`
 - NHS, WHO, NICE CG115 — `med:alcohol-use-disorders`
 - NHS, WHO, NICE NG116 — `med:ptsd`
@@ -148,10 +237,12 @@ Terms in parentheses in record titles (as the record writes them).
 - systematic review — `med:sickle-cell-disease`
 - systematic review and meta-analysis — `med:amblyopia-optical-treatment`
 - TB — `med:tuberculosis`
+- UK — `med:snake-bites`
 - urticaria — `med:hives`
 - UTI — `med:urinary-tract-infection`
 - WHO — `med:adolescent-pregnancy`
 - WHO — `med:asbestos-related-disease`
+- WHO — `med:assistive-technology-who`
 - WHO — `med:child-mortality-under-5`
 - WHO — `med:congenital-anomalies`
 - WHO — `med:diarrhoea`
@@ -173,6 +264,20 @@ Terms in parentheses in record titles (as the record writes them).
 - WHO — `med:snakebite-envenoming`
 - WHO — `med:typhoid`
 - WHO — `med:who-global-traditional-medicine-centre`
+- WHO fact sheet — `med:adolescent-mental-health-who`
+- WHO fact sheet — `med:adolescent-young-adult-health-who`
+- WHO fact sheet — `med:antimicrobial-resistance-who`
+- WHO fact sheet — `med:anxiety-disorders-who`
+- WHO fact sheet — `med:biodiversity-who`
+- WHO fact sheet — `med:blindness-and-vision-impairment-who`
+- WHO fact sheet — `med:blood-safety-and-availability-who`
+- WHO fact sheet — `med:breast-cancer-who-factsheet`
+- WHO fact sheet — `med:campylobacter-who`
+- WHO fact sheet — `med:colorectal-cancer-who-factsheet`
+- WHO fact sheet — `med:gambling-who`
+- WHO fact sheet — `med:mental-health-at-work-who`
+- WHO fact sheet — `med:older-adults-mental-health-who`
+- WHO fact sheet — `med:refugee-migrant-mental-health-who`
 - WHO global overview — `med:ageing-and-health`
 - WHO global overview — `med:preterm-birth`
 - WHO health topic page — `med:traditional-medicine-who-overview`

@@ -8,25 +8,36 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-children-teens` / `dct-c4-a1c`
 - `med:diabetes-overview` / `dm-c7-testing`
 
-## biopsy (8 claims)
+## biopsy (17 claims)
 - `med:tuberculosis` / `tb-c6-diagnosis`
+- `med:bile-duct-cancer-medlineplus` / `bd-c4-tests`
 - `med:bowel-cancer` / `bo-c5c-us-diagnosis`
 - `med:bowel-cancer` / `bo-c5d-uk-colonoscopy`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:breast-cancer` / `bcr-g2-no-routine-preop-mri`
+- `med:esophageal-cancer-medlineplus` / `eso-c3-diagnosis`
+- `med:head-and-neck-cancer-medlineplus` / `hn-c5-tests`
+- `med:mesothelioma-medlineplus` / `mes-c5-diagnosis`
+- `med:oral-cancer-medlineplus` / `oc-c5-tests`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
+- `med:soft-tissue-sarcoma-medlineplus` / `sts-c6-diagnose`
+- `med:stomach-cancer-medlineplus` / `stc-c4-diagnose`
+- `med:thymus-cancer-medlineplus` / `thy-c4-diagnose`
+- `med:vulvar-cancer-medlineplus` / `vul-c5-diagnose`
 - `med:prostate-cancer-screening` / `pcs-c4-guideline`
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 
-## blood test (15 claims)
+## blood test (17 claims)
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
 - `med:animal-and-human-bites` / `ah-c4-blood`
 - `med:diabetes-children-teens` / `dct-c4-a1c`
 - `med:diabetes-type-2` / `t2d-c5-diagnosis`
+- `med:brucellosis-nhs-who` / `bru-c3-dx`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:rheumatoid-arthritis` / `ra-g1-rheumatoid-factor-test`
 - `med:prostate-cancer` / `pc-c4-psa-test-and-when-to-seek-help`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
+- `med:prostate-cancer-screening-medlineplus` / `pcs-c2-tests`
 - `med:prostate-cancer-screening` / `pcs-c1-psa`
 - `med:chronic-kidney-disease` / `ckd-g3-meat-before-egfr`
 - `med:haemolytic-disease-fetus-newborn` / `hdfn-c2-tests`
@@ -35,7 +46,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:asthma` / `ast-c7-diagnosis`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (16 claims)
+## blood tests (17 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:diabetes-overview` / `dm-c7-testing`
 - `med:diabetes-type-1` / `t1d-c5-diagnosis`
@@ -46,6 +57,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:osteoarthritis` / `oa-c4-diagnosis`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:migraine` / `mig-c6-diagnosis`
+- `med:bile-duct-cancer-medlineplus` / `bd-c4-tests`
 - `med:kidney-stones` / `ks-c3-diagnosis`
 - `med:haemolytic-disease-fetus-newborn` / `hdfn-c2-tests`
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
@@ -53,8 +65,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c6-diagnosis`
 - `med:vaginal-bleeding` / `vb-c3-tests`
 
-## cervical screening (3 claims)
+## cervical screening (4 claims)
 - `med:cervical-cancer` / `cc-c4-nhs-prevention`
+- `med:vaginal-cancer-medlineplus-nhs` / `vag-c8-screening`
 - `med:cervical-screening` / `cs-c1-purpose`
 - `med:cervical-screening` / `cs-c2-invitation`
 
@@ -75,6 +88,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c6-diagnosis`
 - `med:kidney-stones` / `ks-c3-diagnosis`
 
+## culture (1 claims)
+- `med:personality-disorders-medlineplus` / `pers-c1-def`
+
 ## cystoscopy (1 claims)
 - `med:lower-urinary-tract-symptoms-men` / `luts-c1-tests`
 
@@ -92,9 +108,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:epilepsy` / `ep-c4-diagnosis`
 
-## endoscopy (2 claims)
+## endoscopy (3 claims)
 - `med:gastrointestinal-bleeding` / `gib-c3-endoscopy`
 - `med:gastrointestinal-bleeding` / `gib-c4-colonoscopy`
+- `med:stomach-cancer-medlineplus` / `stc-c4-diagnose`
 
 ## eye test (1 claims)
 - `med:glaucoma` / `gl-c5-diagnosis-and-eye-tests`
@@ -114,7 +131,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-cancer` / `bc-c4-prevention`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 
-## mri (9 claims)
+## mri (10 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:migraine` / `mig-c6-diagnosis`
@@ -122,13 +139,16 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:breast-cancer` / `bcr-g2-no-routine-preop-mri`
 - `med:lung-cancer` / `lc-c5-research-pci`
+- `med:non-cancerous-brain-tumours-nhs` / `nbt-c5-scan`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
 - `med:heavy-menstrual-bleeding` / `hmb-c3-imaging`
 
-## psa (5 claims)
+## psa (7 claims)
 - `med:enlarged-prostate` / `ep-nice-5ari-threshold`
 - `med:prostate-cancer` / `pc-c4-psa-test-and-when-to-seek-help`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
+- `med:prostate-cancer-screening-medlineplus` / `pcs-c2-tests`
+- `med:prostate-cancer-screening-medlineplus` / `pcs-c3-psa`
 - `med:prostate-cancer-screening` / `pcs-c1-psa`
 - `med:prostate-cancer-screening` / `pcs-c2-other-causes`
 

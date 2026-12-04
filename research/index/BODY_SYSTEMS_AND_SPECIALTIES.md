@@ -4,8 +4,9 @@
 
 Folders are the classification used by the records. Each folder is listed with its records.
 
-## adolescent-paediatric (28)
+## adolescent-paediatric (29)
 - `med:adhd-diagnosis-management`
+- `med:adolescent-young-adult-health-who`
 - `med:autism-children`
 - `med:baby-health-checkup`
 - `med:bronchiolitis-children`
@@ -73,7 +74,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:psoriasis`
 - `med:rosacea`
 
-## emergency-injury (15)
+## emergency-injury (22)
 - `med:acid-and-chemical-burns`
 - `med:animal-and-human-bites`
 - `med:animal-bites`
@@ -85,9 +86,16 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:emergency-medical-services`
 - `med:heat-exhaustion-and-heatstroke`
 - `med:hypothermia`
+- `med:insect-bites-and-stings`
+- `med:mosquito-bites`
+- `med:poison-ivy-oak-sumac`
 - `med:road-traffic-injuries`
+- `med:sea-creature-stings`
 - `med:shock`
+- `med:snake-bites`
 - `med:snakebite-envenoming`
+- `med:spider-bites`
+- `med:tick-bites`
 - `med:winter-weather-emergencies`
 
 ## emergency-poisoning (7)
@@ -110,19 +118,23 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:hypothyroidism`
 - `med:obesity-adults`
 
-## environmental-occupational (7)
+## environmental-occupational (10)
+- `med:arsenic-medlineplus-who`
 - `med:asbestos-related-disease`
+- `med:biodiversity-who`
 - `med:chemical-emergencies`
 - `med:household-air-pollution`
 - `med:lead-poisoning`
+- `med:lead-poisoning-medlineplus`
 - `med:occupational-noise-hearing`
 - `med:outdoor-air-quality`
 - `med:radiation-emergencies`
 
-## gastrointestinal (9)
+## gastrointestinal (10)
 - `med:appendicitis`
 - `med:coeliac-disease`
 - `med:diarrhoea`
+- `med:food-poisoning`
 - `med:gallstones`
 - `med:gastro-oesophageal-reflux-disease`
 - `med:gastrointestinal-bleeding`
@@ -130,20 +142,25 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:reflux-in-children`
 - `med:reflux-in-infants`
 
-## geriatric (6)
+## geriatric (7)
 - `med:ageing-and-health`
 - `med:dementia`
 - `med:dementia-with-lewy-bodies`
 - `med:falls`
 - `med:frontotemporal-dementia`
+- `med:lewy-body-dementia-medlineplus`
 - `med:vascular-dementia`
 
-## haematology (7)
+## haematology (11)
 - `med:bleeding-disorders`
+- `med:blood-safety-and-availability-who`
 - `med:chronic-lymphocytic-leukaemia`
+- `med:chronic-lymphocytic-leukaemia-medlineplus`
+- `med:chronic-myeloid-leukaemia-medlineplus`
 - `med:deep-vein-thrombosis`
 - `med:iron-deficiency-anaemia-adults`
 - `med:iron-deficiency-anaemia-children`
+- `med:multiple-myeloma-medlineplus`
 - `med:sickle-cell-disease`
 - `med:vitamin-b12-folate-deficiency-anaemia`
 
@@ -177,9 +194,13 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:food-allergy`
 - `med:steroids`
 
-## infectious-disease (29)
+## infectious-disease (33)
 - `med:antibiotic-resistance`
 - `med:antibiotics`
+- `med:antimicrobial-resistance-who`
+- `med:botulism-medlineplus-nhs-who`
+- `med:brucellosis-nhs-who`
+- `med:campylobacter-who`
 - `med:cholera`
 - `med:covid-19`
 - `med:crimean-congo-haemorrhagic-fever`
@@ -216,29 +237,60 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:lower-urinary-tract-symptoms-men`
 - `med:prostatitis`
 
-## mental-health (23)
+## mental-health (54)
+- `med:adhd-adults-nhs`
+- `med:adolescent-mental-health-who`
 - `med:alcohol-use-disorders`
 - `med:anabolic-steroid-misuse`
 - `med:anabolic-steroids`
 - `med:antidepressants`
+- `med:anxiety-disorders-who`
+- `med:anxiety-medlineplus`
+- `med:autism-spectrum-disorder-medlineplus`
 - `med:bipolar-disorder`
+- `med:bipolar-disorder-medlineplus`
 - `med:child-behaviour-disorders`
 - `med:child-mental-health`
 - `med:club-drugs`
+- `med:compulsive-gambling-medlineplus`
 - `med:depression`
 - `med:drug-use-and-addiction`
 - `med:drug-use-and-addiction-overview`
 - `med:eating-disorders`
+- `med:eating-disorders-medlineplus`
+- `med:gambling-who`
 - `med:generalised-anxiety-disorder`
+- `med:improve-mental-health-medlineplus`
+- `med:mental-disorders-medlineplus`
 - `med:mental-disorders-overview`
+- `med:mental-health-at-work-who`
 - `med:mental-health-in-emergencies`
+- `med:mental-health-medlineplus-who`
 - `med:obsessive-compulsive-disorder`
+- `med:obsessive-compulsive-disorder-medlineplus`
+- `med:older-adult-mental-health-medlineplus`
+- `med:older-adults-mental-health-who`
 - `med:opioid-use-disorder-treatment`
 - `med:opioids-and-opioid-use-disorder`
+- `med:panic-disorder-medlineplus`
+- `med:personality-disorders-medlineplus`
+- `med:phobias-medlineplus`
+- `med:post-traumatic-stress-disorder-medlineplus`
 - `med:prescription-drug-misuse`
+- `med:psychotic-disorders-medlineplus`
 - `med:ptsd`
+- `med:refugee-migrant-mental-health-who`
 - `med:schizophrenia`
+- `med:schizophrenia-medlineplus`
+- `med:self-harm-medlineplus`
+- `med:sleep-apnea-medlineplus`
+- `med:sleep-apnoea-nhs`
+- `med:sleep-disorders-medlineplus`
+- `med:sleep-paralysis-nhs`
+- `med:suicide-medlineplus`
 - `med:suicide-prevention-overview`
+- `med:teen-depression-medlineplus`
+- `med:teen-mental-health-medlineplus`
 - `med:tobacco-use`
 
 ## musculoskeletal (6)
@@ -271,21 +323,72 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:pregnancy-and-nutrition`
 - `med:toddler-nutrition`
 
-## oncology (14)
+## oncology (65)
+- `med:acute-lymphocytic-leukaemia-medlineplus`
+- `med:acute-myeloid-leukaemia-medlineplus`
+- `med:adrenal-gland-cancer-medlineplus`
+- `med:anal-cancer-medlineplus`
+- `med:benign-tumours-medlineplus`
+- `med:bile-duct-cancer-medlineplus`
+- `med:bladder-cancer-medlineplus`
+- `med:bone-cancer-medlineplus`
 - `med:bowel-cancer`
+- `med:brain-tumors-medlineplus`
+- `med:brain-tumours-nhs`
 - `med:breast-cancer`
+- `med:breast-cancer-who-factsheet`
+- `med:cancer-alternative-therapies-medlineplus`
+- `med:cancer-chemotherapy-medlineplus`
+- `med:cancer-immunotherapy-medlineplus`
+- `med:cancer-medlineplus-who-topic`
 - `med:cancer-overview`
+- `med:carcinoid-tumours-medlineplus`
 - `med:cervical-cancer`
 - `med:childhood-brain-tumours`
 - `med:childhood-cancer`
 - `med:childhood-leukaemia`
+- `med:colorectal-cancer-who-factsheet`
+- `med:esophageal-cancer-medlineplus`
+- `med:eye-cancer-medlineplus-nhs`
+- `med:gallbladder-cancer-medlineplus`
+- `med:head-and-neck-cancer-medlineplus`
+- `med:hodgkin-lymphoma-medlineplus`
+- `med:intestinal-cancer-medlineplus`
+- `med:kaposi-sarcoma-medlineplus`
+- `med:kidney-cancer-medlineplus`
+- `med:leukaemia-medlineplus`
+- `med:liver-cancer-medlineplus`
+- `med:living-with-cancer-medlineplus`
 - `med:lung-cancer`
+- `med:lung-cancer-medlineplus`
+- `med:lymphoma-medlineplus`
+- `med:male-breast-cancer-medlineplus`
+- `med:melanoma-medlineplus`
 - `med:melanoma-skin-cancer`
+- `med:mesothelioma-medlineplus`
+- `med:nasal-cancer-medlineplus`
+- `med:nasopharyngeal-cancer-nhs`
+- `med:non-cancerous-brain-tumours-nhs`
+- `med:oral-cancer-medlineplus`
 - `med:ovarian-cancer`
 - `med:pancreatic-cancer`
+- `med:pituitary-tumours-medlineplus`
 - `med:prostate-cancer`
 - `med:retinoblastoma`
+- `med:salivary-gland-cancer-medlineplus`
+- `med:skin-cancer-medlineplus`
+- `med:soft-tissue-sarcoma-medlineplus`
+- `med:stomach-cancer-medlineplus`
+- `med:testicular-cancer-medlineplus`
+- `med:throat-cancer-medlineplus`
+- `med:thymus-cancer-medlineplus`
+- `med:thyroid-cancer-medlineplus`
 - `med:tumours-and-pregnancy`
+- `med:uterine-cancer-medlineplus`
+- `med:vaginal-cancer-medlineplus-nhs`
+- `med:vulvar-cancer-medlineplus`
+- `med:wilms-tumour-medlineplus`
+- `med:womb-cancer-nhs`
 
 ## ophthalmology-ent (8)
 - `med:cataract`
@@ -305,14 +408,25 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:safe-opioid-use`
 - `med:strong-opioids-palliative`
 
-## preventive-screening (5)
+## pharmacology-toxicology (6)
+- `med:drug-reactions`
+- `med:drug-safety`
+- `med:essential-medicines`
+- `med:medication-errors`
+- `med:medicines-safety-and-use`
+- `med:over-the-counter-medicines`
+
+## preventive-screening (7)
 - `med:abdominal-aortic-aneurysm`
 - `med:bowel-cancer-screening`
+- `med:cervical-cancer-screening-medlineplus`
 - `med:cervical-screening`
 - `med:nhs-health-check`
 - `med:prostate-cancer-screening`
+- `med:prostate-cancer-screening-medlineplus`
 
-## rehabilitation (5)
+## rehabilitation (6)
+- `med:assistive-technology-who`
 - `med:broken-hip`
 - `med:cardiac-rehabilitation-heart-failure`
 - `med:chronic-pain`
@@ -327,7 +441,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:nephrotic-syndrome`
 - `med:urinary-tract-infection`
 
-## reproductive-maternal-neonatal (29)
+## reproductive-maternal-neonatal (31)
+- `med:abortion`
 - `med:adolescent-pregnancy`
 - `med:antenatal-care`
 - `med:birth-weight`
@@ -346,6 +461,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:molar-pregnancy`
 - `med:newborn-respiratory-distress-syndrome`
 - `med:postnatal-care`
+- `med:postpartum-depression-medlineplus`
 - `med:pre-eclampsia`
 - `med:pre-eclampsia-who-fact-sheet`
 - `med:pregnancy-and-medicines`
@@ -376,34 +492,30 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:non-drug-pain-management`
 - `med:tension-headaches`
 
-## traditional (18)
+## traditional (12)
 - `med:acupuncture-chronic-pain`
 - `med:complementary-and-alternative-medicine`
 - `med:complementary-and-integrative-medicine`
 - `med:curcumin-turmeric`
-- `med:drug-reactions`
-- `med:drug-safety`
-- `med:essential-medicines`
 - `med:ginger`
 - `med:ginkgo-biloba`
 - `med:herbal-medicine`
 - `med:herbal-medicines-safety`
 - `med:kava`
-- `med:medication-errors`
-- `med:medicines-safety-and-use`
-- `med:over-the-counter-medicines`
 - `med:st-johns-wort`
 - `med:traditional-medicine-who-overview`
 - `med:who-global-traditional-medicine-centre`
 
-## vision (5)
+## vision (6)
 - `med:age-related-macular-degeneration`
 - `med:amblyopia-optical-treatment`
+- `med:blindness-and-vision-impairment-who`
 - `med:childhood-myopia-control`
 - `med:detached-retina`
 - `med:myopia-outdoor-time`
 
-## womens-health (7)
+## womens-health (8)
+- `med:bacterial-vaginosis-nhs-who`
 - `med:emergency-contraception`
 - `med:endometriosis`
 - `med:heavy-menstrual-bleeding`
@@ -412,15 +524,15 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:polycystic-ovary-syndrome`
 - `med:vaginal-bleeding`
 
-## Proposed folders (index only; no file has been moved)
+## Placement folders (index only; agent B moved the first six files in a4cd969)
 
-## pharmacology-toxicology (proposed; 6 records to place; general medicines, drug safety and medication pages (future placement; see D-039))
-- `med:drug-reactions` (currently research/records/traditional/med-drug-reactions.json)
-- `med:drug-safety` (currently research/records/traditional/med-drug-safety.json)
-- `med:essential-medicines` (currently research/records/traditional/med-essential-medicines.json)
-- `med:medication-errors` (currently research/records/traditional/med-medication-errors.json)
-- `med:medicines-safety-and-use` (currently research/records/traditional/med-medicines-safety-and-use.json)
-- `med:over-the-counter-medicines` (currently research/records/traditional/med-over-the-counter-medicines.json)
+## pharmacology-toxicology (6 records; placement; general medicines, drug safety and medication pages (future placement; see D-039))
+- `med:drug-reactions` (currently research/records/pharmacology-toxicology/med-drug-reactions.json)
+- `med:drug-safety` (currently research/records/pharmacology-toxicology/med-drug-safety.json)
+- `med:essential-medicines` (currently research/records/pharmacology-toxicology/med-essential-medicines.json)
+- `med:medication-errors` (currently research/records/pharmacology-toxicology/med-medication-errors.json)
+- `med:medicines-safety-and-use` (currently research/records/pharmacology-toxicology/med-medicines-safety-and-use.json)
+- `med:over-the-counter-medicines` (currently research/records/pharmacology-toxicology/med-over-the-counter-medicines.json)
 
-## substance-use (proposed; 0 records to place; drug and substance use pages (future placement; no committed record yet))
+## substance-use (0 records; placement; drug and substance use pages (future placement; no committed record yet))
 
