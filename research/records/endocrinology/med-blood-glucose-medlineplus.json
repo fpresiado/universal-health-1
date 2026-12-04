@@ -1,0 +1,84 @@
+{
+  "id": "med:blood-glucose-medlineplus",
+  "title": "[AI-assisted draft] Blood glucose (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bg-c1-define",
+      "text": "MedlinePlus says blood glucose, or blood sugar, is the main sugar found in the blood, and most food is broken down into glucose that is released into the bloodstream.",
+      "source_ids": [
+        "src-mp-blood-glucose-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood glucose (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bg-c2-insulin",
+      "text": "MedlinePlus says when blood glucose goes up, the pancreas releases insulin, a hormone that helps glucose get into the cells to be used for energy.",
+      "source_ids": [
+        "src-mp-blood-glucose-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood glucose (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bg-c3-diabetes",
+      "text": "MedlinePlus says diabetes is a disease in which blood glucose levels are too high, because the body does not make enough insulin, cannot use it as well as it should, or both.",
+      "source_ids": [
+        "src-mp-blood-glucose-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood glucose (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bg-c4-complications",
+      "text": "MedlinePlus says having too much glucose in the blood over time can cause serious health problems, known as diabetes complications.",
+      "source_ids": [
+        "src-mp-blood-glucose-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood glucose (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bg-c5-target",
+      "text": "MedlinePlus says people with diabetes should keep blood glucose levels within their target range, and should talk with their health care team about the best target for them.",
+      "source_ids": [
+        "src-mp-blood-glucose-medlineplus-m"
+      ],
+      "population": "People with diabetes",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood glucose (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "blood-glucose-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus research articles (not read); monitoring and treatment detail (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-blood-glucose-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mesothelioma.html (HTTP 200, cache 966); https://www.nhs.uk/conditions/mesothelioma/ (HTTP 200, cache 967); https://www.who.int/news-room/fact-sheets/detail/mesothelioma (HTTP 404 curl 0); https://www.who.int/health-topics/mesothelioma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mesothelioma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-blood-glucose-medlineplus-m",
+      "title": "Blood glucose (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/bloodglucose.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1435).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

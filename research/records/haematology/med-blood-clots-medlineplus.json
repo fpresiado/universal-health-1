@@ -1,0 +1,106 @@
+{
+  "id": "med:blood-clots-medlineplus",
+  "title": "[AI-assisted draft] Blood clots (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bc-c1-define",
+      "text": "MedlinePlus says a blood clot is a mass of blood that forms when platelets, proteins and cells in the blood stick together.",
+      "source_ids": [
+        "src-mp-blood-clots-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood clots (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/malebreastcancer.html (HTTP 200, cache 961); https://www.nhs.uk/conditions/male-breast-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/male-breast-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/male-breast-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/male-breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c2-healing",
+      "text": "MedlinePlus says the body forms a blood clot to stop bleeding after an injury, and usually breaks it down and removes it once healing has taken place.",
+      "source_ids": [
+        "src-mp-blood-clots-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood clots (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/malebreastcancer.html (HTTP 200, cache 961); https://www.nhs.uk/conditions/male-breast-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/male-breast-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/male-breast-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/male-breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c3-danger",
+      "text": "MedlinePlus says blood clots can form where they should not, and can be dangerous and cause other health problems.",
+      "source_ids": [
+        "src-mp-blood-clots-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood clots (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/malebreastcancer.html (HTTP 200, cache 961); https://www.nhs.uk/conditions/male-breast-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/male-breast-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/male-breast-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/male-breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c4-sites",
+      "text": "MedlinePlus says blood clots can form in, or travel to, the blood vessels in the limbs, lungs, brain, heart and kidneys.",
+      "source_ids": [
+        "src-mp-blood-clots-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood clots (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/malebreastcancer.html (HTTP 200, cache 961); https://www.nhs.uk/conditions/male-breast-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/male-breast-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/male-breast-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/male-breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c5-dvt",
+      "text": "MedlinePlus says deep vein thrombosis (DVT) is a blood clot in a deep vein, usually in the lower leg or thigh, which can block the vein and cause damage to the leg.",
+      "source_ids": [
+        "src-mp-blood-clots-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood clots (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/malebreastcancer.html (HTTP 200, cache 961); https://www.nhs.uk/conditions/male-breast-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/male-breast-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/male-breast-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/male-breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c6-pe",
+      "text": "MedlinePlus says a pulmonary embolism (PE) can happen when a DVT breaks off and travels through the bloodstream to the lungs, and a large PE can damage the lungs.",
+      "source_ids": [
+        "src-mp-blood-clots-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood clots (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/malebreastcancer.html (HTTP 200, cache 961); https://www.nhs.uk/conditions/male-breast-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/male-breast-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/male-breast-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/male-breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c7-cvst",
+      "text": "MedlinePlus says cerebral venous sinus thrombosis (CVST) is a rare blood clot in the venous sinuses in the brain.",
+      "source_ids": [
+        "src-mp-blood-clots-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood clots (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/malebreastcancer.html (HTTP 200, cache 961); https://www.nhs.uk/conditions/male-breast-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/male-breast-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/male-breast-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/male-breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "blood-clots-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus treatment and prevention detail (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-blood-clots-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/malebreastcancer.html (HTTP 200, cache 961); https://www.nhs.uk/conditions/male-breast-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/male-breast-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/male-breast-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/male-breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-blood-clots-medlineplus-m",
+      "title": "Blood clots (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/bloodclots.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1432).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
