@@ -58,3 +58,27 @@ Each entry states the claim as it appears, the internal conflict (if any), the s
 
 - An entry closes only when a named qualified reviewer records a decision with a date, and the decision cites a retrieved source. No such entry exists yet.
 - Agent-drafted content must never be marked as clinically reviewed or physician-approved.
+
+## Evidence pointers added 2026-12-04 (agent A, source check)
+
+Each CRQ entry above stays OPEN (reviewers 0). The retrieved text for each item is in research/safety/SAFETY_AUDIT.md section 3 and the URLs are in research/sources/CITATION_VALIDATION.md.
+
+| CRQ | Item | Retrieved evidence (status) |
+|---|---|---|
+| CRQ-001 | Juice for constipation | AAP infant constipation (row 12): apple or pear juice from 1 month, and "not recommended ... under a year"; NHS (row 3): fibre foods, no juice rule. CONFLICT (AAP internal; AAP vs NHS). |
+| CRQ-002 | Eucalyptus oil | AAP coughs and colds (row 1): mentholated rub from 2 years. NOT SUPPORTED. |
+| CRQ-003 | Ibuprofen age | NHS (U-3): over 3 months, 3 to 6 months if over 5 kg; US OTC label (U-6): under 2 years ask a doctor. CONFLICT across jurisdictions. |
+| CRQ-004 | Schedule omissions | CDC schedule addendum July 2, 2025 (U-1) lists RSV monoclonal antibody, HPV, MenACWY, Tdap, MenB. CONFLICT with file (US schedule). |
+| CRQ-005 | Room temperature | AAP safe sleep (row 11): incline over 10 degrees unsafe; room temperature range not found. PARTIAL. |
+| CRQ-006 | Brain damage claim | Not found in AAP fever page (row 7). NOT SUPPORTED. |
+| CRQ-007 | Fever under 3 months = 911 | AAP fever page (row 7): call the pediatrician; 911 for breathing trouble or seizure over 15 minutes. CONFLICT. |
+| CRQ-008 | OTC cough and cold age limit | AAP (row 1): under 4 not recommended; CDC (row 21): under 6 not recommended. AAP and CDC DIFFER; English matches AAP, de/fil/ko match CDC. |
+| CRQ-009 | Wet diapers threshold | AAP dehydration (row 6): fewer than six. English consistent; fil fewer than 4 differs. CONFLICT (fil). |
+| CRQ-010 | Honey dose | AAP (row 1): 1 year and older, 2 to 5 mL; under 1 year no honey. CONSISTENT. Clinical review still required. |
+| CRQ-011 | Obstetric drugs | Magnesium 4 g load and 1 to 2 g/h maintenance match US label (U-7). Other drugs and the calcium gluconate antidote NOT RESOLVED. |
+| CRQ-012 | Per-drug doses (gyn and menopause) | No retrieved source. NOT RESOLVED. |
+| CRQ-013 | Perinatal lithium and citalopram | NICE CG192 recommendations (U-5b): 1.4.33 fragment "Do not offer lithium to women who are planning a pregnancy or pregnant, unless antipsychotic medication has not been effective"; "34 weeks" not found; citalopram and PPHN figures not found. PARTIAL (CONFLICT with fragment). |
+| CRQ-014 | Dyslipidaemia screening and M-CHAT | CDC 18-month milestones (U-2): no M-CHAT text. NOT RESOLVED. |
+| CRQ-015 | Sunscreen | Page not located. NOT RESOLVED. |
+| CRQ-016 | Feeding volumes and water under 6 months | Not resolved. NOT RESOLVED. |
+| CRQ-017 | Japanese two-month vaccines | Host not on the owner's list. BLOCKED. |

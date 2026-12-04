@@ -47,7 +47,8 @@ Written at Phase 1 close. Counts are real counts. Nothing here is a clinical app
 | Path | Owner | State |
 |---|---|---|
 | records/traditional/TIER_MAPPING.md | B | Written. No records |
-| records/<system>/ | B | No records written (batch 0 blocked: 11 hosts unreachable) |
+| records/cardiovascular/ (4), records/respiratory/ (3) | B | Committed batches 1 and 2: 7 draft records, 50 claims |
+| records/endocrine-metabolic/ (3) | B | Batch 3, uncommitted at the 2026-12-04 checkpoint; not staged by A |
 | batches/B_CHECKPOINT.md, batches/B_SOURCE_ACCESS.md | B | Batch log and host access log |
 
 ## Control files
@@ -57,3 +58,5 @@ Written at Phase 1 close. Counts are real counts. Nothing here is a clinical app
 | ../state.json | A | Phase status, counts, blockers |
 | ../.futureai/work_queue.md | A and B | Queue: [ ] open, [x] with proof, [!] owner or blocked |
 | ../.futureai/DECISIONS_AND_BLOCKED.md | A | Decisions and [!] owner items |
+
+| research/sources/CITATION_VALIDATION.md | A | Per-URL fetch results, 2026-12-04 |

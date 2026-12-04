@@ -5,17 +5,20 @@ Key: `[ ]` open, `[x]` done with proof (file or commit), `[!]` needs owner or is
 ## Phase 1 leftovers (agent A)
 - [x] A-1.1 Inventory of 66 files, checks A/B/C PASS. Proof: research/audit/PHASE1_INVENTORY.md; PHASE1_FINDINGS.md section 6.1; commit 004b4cc.
 - [x] A-1.2 Line-by-line read of the 18 structure-scan files. Proof: research/audit/PHASE1_STRUCTURE_SCAN_READ.md sections 1-18.
-- [!] A-1.3 ICD-11 fetch. BLOCKED(icd.who.int: curl HTTP 000; WebFetch getaddrinfo ENOTFOUND). Workaround tried: both routes. No other ICD-11 mirror is in the session's allow-list. recommendation: owner allows icd.who.int.
+- [!] A-1.3 ICD-11 chapter and block listing. BLOCKED(id.who.int not on owner allow-list; proxy refuses; API needs bearer token). icd.who.int browser page fetched as HTML shell only (no chapter text). Workaround tried: browser page, API paths (404), token endpoint (404), id.who.int (proxy 403). recommendation: owner adds id.who.int and decides on an ICD API credential (D-021). Proof: research/sources/CITATION_VALIDATION.md U-8 to U-10.
 
 ## Phase 4 source register and citation validation (agent A)
 - [x] A-4.1 Source register of 25 source entries, all NOT RETRIEVED. Proof: research/sources/SOURCE_REGISTER.md section 1.
 - [x] A-4.2 Access attempts with exact results. Proof: SOURCE_REGISTER.md section 2.
-- [!] A-4.3 Retrieval of primary text. BLOCKED(healthychildren.org ENOTFOUND; icd.who.int, nhs.uk, nice.org.uk, acog.org, fda.gov, dailymed, medlineplus, who.int HTTP 000; cdc.gov CONNECT 403 policy denial, not retried). Workaround tried: one attempt per host. recommendation: owner allows the listed hosts.
+- [x] A-4.3 Retrieval of citation text under the owner allow-list (2026-12-04): 20 of 47 agent A citation URLs fetched (HTTP 200); 1 attempt failed (fda.gov, not on list); 26 not fetched (hosts not on list). Proof: research/sources/CITATION_VALIDATION.md sections 1, 3, 4; research/sources/SOURCE_REGISTER.md section 5. Host gaps: [!] D-023.
+- [x] A-4.4 Citation validation of every URL in the register by a real fetch: 47 agent A URLs (above) and 19 agent B URLs (19 HTTP 200; page date matched B value for 11). Proof: research/sources/CITATION_VALIDATION.md sections 1 and 5.
 
 ## Phase 6 safety audit (agent A)
 - [x] A-6.1 Safety register S-1 to S-17 with source status. Proof: research/safety/SAFETY_AUDIT.md.
 - [x] A-6.2 Clinical review queue CRQ-001 to CRQ-021, reviewers none. Proof: research/governance/CLINICAL_REVIEW_QUEUE.md.
-- [!] A-6.3 Safety holds on S-1 to S-4. BLOCKED(owner or lead decision; clinical). recommendation: do-not-use pending qualified review.
+- [!] A-6.3 Safety holds S-1 to S-4 (owner or clinical decision; D-022). Source check done (A-6.6): S-1, S-3, S-4 show conflicts in retrieved pages. recommendation: do-not-use pending qualified review. No clinical reviewer assigned.
+- [x] A-6.6 Source check of S-1 to S-17 against retrieved pages. Result: CONSISTENT 1, CONFLICT 6, NOT SUPPORTED 2, PARTIAL 3, NOT RESOLVED 4, BLOCKED 1. Proof: research/safety/SAFETY_AUDIT.md section 3; CRQ evidence pointers in research/governance/CLINICAL_REVIEW_QUEUE.md. Source-checked is not clinical verification.
+- [!] A-6.7 S-12, S-14, S-15, S-16 NOT RESOLVED: no source page found on the allowed hosts in the attempts made (a locate gap, not a network block). recommendation: owner names the authoritative page per item or allows the drug-label and guideline pages needed; otherwise owner classifies these items. Proof of attempts: SAFETY_AUDIT section 3.
 - [x] A-6.4 Correction notes: research/governance/CORRECTION_NOTES.md (IC-01 to IC-35, XC-01 to XC-17); no medical correction made.
 
 ## Phase 6 additions (agent A)
@@ -34,6 +37,9 @@ Key: `[ ]` open, `[x]` done with proof (file or commit), `[!]` needs owner or is
 - [x] A-I.2 research/OWNER_QUESTIONS.md items 10-16 added; status of items 1-9 recorded.
 - [x] A-I.3 state.json, research/CHECKPOINT_LATEST.md updated; diary checkpoint after the commit.
 - [x] A-I.4 research/INDEX.md (Phase 7 index).
+- [x] A-I.5 Agent B counts integrated (7 committed records, 50 claims, 19 source URLs, UR-24 to UR-26). Proof: research/COVERAGE_CHECKLIST.md section E; research/governance/UNRESOLVED_REGISTER.md; research/sources/SOURCE_REGISTER.md section 6. Batch 3 (uncommitted) to be counted when committed.
+- [x] A-I.6 Phase 7 index updated over the committed records. Proof: research/INDEX.md.
+- [x] A-V.3 Validator on scratch copy with the 7 committed agent B records: "Records inspected: 7", exit 0. Proof: run output in the checkpoint.
 
 ## Agent B (owned by agent B; A integrates)
 - B-2 Draft condition records under research/records/<system>/. [!] BLOCKED(external): 0 of 11 authoritative hosts reachable (proxy 403 CONNECT tunnel failed, all candidates). 0 records written. Proof: research/batches/B_SOURCE_ACCESS.md; research/batches/B_CHECKPOINT.md. recommendation: owner allows the 11 hosts listed in B_SOURCE_ACCESS.md (OWNER_QUESTIONS item 9).

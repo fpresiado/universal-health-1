@@ -1,38 +1,41 @@
 # Checkpoint (latest) - agent A
 
-Branch: ccr-8ffb3a5e-1spkyk. Model in this session: claude-haiku-5-5 (trailer used: Haiku 5.5; see .futureai/DECISIONS_AND_BLOCKED.md D-001 and UR-12).
+Branch: ccr-8ffb3a5e-1spkyk. Checkpoint date 2026-12-04 (session date). Model: claude-haiku-5-5 (trailer Haiku 5.5; see .futureai/DECISIONS_AND_BLOCKED.md D-001 and UR-12).
 
-## Counts (real)
+## Counts (real, at this checkpoint)
 
 - Phase 1 inventory: 66 files (17 womens-health, 39 pediatric-health, 10 future/medical-governance). Checks A, B, C: PASS.
-- Structure-scan files read line by line: 18 of 18. Findings: research/audit/PHASE1_STRUCTURE_SCAN_READ.md sections 1-18.
-- Mechanical checks: 12 growth tables and 3 milestone tables (structure and counts only; cell values not compared with any source).
+- Structure-scan files read line by line: 18 of 18 (research/audit/PHASE1_STRUCTURE_SCAN_READ.md).
 - Contradictions recorded: 35 within-file, 17 cross-file (research/governance/CORRECTION_NOTES.md). Corrections made: 0.
-- Safety register: 17 items (CRITICAL 4, HIGH 9, MEDIUM 4), source status 0 verified, 17 UNVERIFIED. Proposed additions: 15 (S-18 to S-29, S-31 to S-33; S-30 unused), numbering for owner.
-- Clinical review queue: 47 entries (CRQ-001 to CRQ-047). Reviewers assigned: 0.
-- Source register: 25 entries; retrieved 0; validated citations 0.
-- Unresolved register: UR-01 to UR-23 (UR-18 closed).
-- Owner questions: 16 (items 1-9 open; 10-16 added in this checkpoint).
-- Records under research/records/: 0 JSON records. Agent B: research/records/traditional/TIER_MAPPING.md (tier mapping, no records); research/batches/B_*.md.
-- Validator (tools/validate_records.py from future/medical-governance, copied to a scratch folder with an empty records/ directory; installed jsonschema 4.26.0): verbatim output "Records inspected: 0" / "No structured records; coverage and release readiness NOT established." exit 0. This is a vacuous pass and is labelled as such.
-- Link check on research/**/*.md and .futureai/*.md: 0 unresolved links.
-- state.json: parses; required fields present.
+- Citation URLs (agent A, from the three branches): 47. Fetched with HTTP 200: 20. Attempt failed: 1 (fda.gov, not on list). Not fetched, host not on the owner's list: 26.
+- Citation URLs (agent B records): 19 unique, all HTTP 200; page date matched B value for 11.
+- Source register: 25 entries; 5 with a page read and used; claim-level citations validated: 0 (no claim-level identifiers in the source files).
+- Safety register: S-1 to S-17 source-checked against retrieved pages (research/safety/SAFETY_AUDIT.md section 3): CONSISTENT 1, CONFLICT 6, NOT SUPPORTED 2, PARTIAL 3, NOT RESOLVED 4, BLOCKED 1. Source-checked is not clinical verification. Proposed candidates: 15 (S-18 to S-33, S-30 unused).
+- Clinical review queue: 47 entries (CRQ-001 to CRQ-047), all open. Reviewers assigned: 0.
+- Unresolved register: UR-01 to UR-26.
+- ICD-11 chapter and block listing: NOT RETRIEVED. Browser page fetched as an HTML shell only; the data API host is not on the owner's list. Section B of the coverage checklist stays PROPOSED-UNSOURCED.
+- Agent B (committed): 7 draft records (cardiovascular 4, respiratory 3), 50 claims. Batch 3 (endocrine-metabolic, 3 records) uncommitted at this checkpoint and not counted. Records validated by agent B; not re-validated by A in this checkpoint.
+- Owner questions: 16 (items 1-9 open, 10-16 open).
+- Link check and state.json: state.json parses (re-checked in this checkpoint).
 
 ## Blockers
 
-- Authoritative sources: BLOCKED. icd.who.int: getaddrinfo ENOTFOUND (WebFetch) and HTTP 000 (curl). healthychildren.org: ENOTFOUND. cdc.gov: CONNECT tunnel failed, 403 policy denial (not retried). nhs.uk, nice.org.uk, acog.org, fda.gov, dailymed, medlineplus, who.int, publications.aap.org, lullabytrust: HTTP 000. Owner must allow these hosts in the session network. Full log: research/sources/SOURCE_REGISTER.md section 2 and research/batches/B_SOURCE_ACCESS.md.
-- Z: backup: BLOCKED (Z: unreachable).
-- PowerShell deploy script: N/A (PowerShell absent).
+- ICD-11 API host id.who.int: not on the owner's list; the API needs a bearer token. Owner item D-021.
+- Citation hosts not on the owner's list: 26 URLs (research/sources/CITATION_VALIDATION.md section 4). Owner item D-023.
+- Safety holds S-1 to S-4: owner or clinical decision (D-022). No clinical reviewer.
+- S-12, S-14, S-15, S-16: no source page found on the allowed hosts in the attempts made. Not a network block; a locate gap. Classified NOT RESOLVED.
+- S-17: Japanese schedule host not on the list. BLOCKED.
+- Z: backup BLOCKED (Z: unreachable). PowerShell N/A.
 
 ## Git
 
-- Branch: ccr-8ffb3a5e-1spkyk. Commits on this branch in this session: ef0d839 (agent A batch 1), f2e9284 (diary), 23e602f (agent B batch 0), ccd8965 (agent B diary).
-- This batch (agent A, Phase 1 close): the commit and push receipt are given in the phase-end report to the lead. The hash is not written here before the commit exists.
-- No force push. No push to main. No PR. No change to future/medical-governance, womens-health or pediatric-health. Agent B's uncommitted work_queue.md lines are not committed by agent A.
+- Branch: ccr-8ffb3a5e-1spkyk. Agent A commits this checkpoint by name. The commit hash and push receipt are in the commit message and the phase report, not written here before the commit exists.
+- Agent B commits on the same branch (eb5d9f3, 78fdfb3, 8fc40d2) are kept. Agent B's uncommitted work (batch 3 records and work queue lines) is not staged by agent A.
+- No force push. No push to main. No PR. No change to future/medical-governance, womens-health or pediatric-health.
 
 ## Next
 
-1. Owner decisions: .futureai/DECISIONS_AND_BLOCKED.md [!] items; research/OWNER_QUESTIONS.md 10-16.
-2. Source retrieval: blocked until the owner allows the listed hosts. Re-run the source access log when the owner confirms.
-3. Qualified reviewer: none assigned. No CRQ entry can close.
-4. Agent B: records remain blocked by the same host cause.
+1. Owner decisions: D-021 (ICD-11 host and credential), D-022 (holds), D-023 (host gaps); OWNER_QUESTIONS 10-16.
+2. Locate sources for S-12, S-14, S-15, S-16 on allowed hosts (DailyMed per-drug labels, NICE full guideline texts, a HealthyChildren sun-safety page), or record them as owner-classified.
+3. Count agent B batch 3 when committed; check its 3 dates (B16, B17, B19 are not confirmed).
+4. Qualified reviewer: none assigned. No CRQ entry can close.

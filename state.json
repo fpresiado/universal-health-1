@@ -32,7 +32,7 @@
   },
   "coverage": {
     "classification_fetch": {
-      "icd11": "FAILED - getaddrinfo ENOTFOUND icd.who.int",
+      "icd11": "BLOCKED - browser page fetched as HTML shell (no chapter text); API host id.who.int not on owner allow-list and API needs bearer token; no token requested (D-021)",
       "checklist_basis": "owner brief Phase 2 list plus PROPOSED-UNSOURCED items"
     },
     "measured_completeness": "UNAVAILABLE - no recognised classification fetched"
@@ -62,7 +62,7 @@
     {
       "id": "B3",
       "item": "ICD-11 fetch",
-      "status": "BLOCKED(icd.who.int not resolvable in session network)"
+      "status": "BLOCKED(id.who.int not on owner allow-list; API needs bearer token; D-021)"
     },
     {
       "id": "B4",
@@ -77,17 +77,36 @@
   "phase_6_status": {
     "safety_items": 17,
     "proposed_candidates": 15,
+    "source_check_2026_12_04": {
+      "CONSISTENT": 1,
+      "CONFLICT": 6,
+      "NOT_SUPPORTED": 2,
+      "PARTIAL": 3,
+      "NOT_RESOLVED": 4,
+      "BLOCKED": 1
+    },
     "source_status_verified": 0,
-    "source_status_unverified": 17,
-    "clinical_reviewers_assigned": 0
+    "clinical_reviewers_assigned": 0,
+    "note": "source-checked is not clinical verification"
   },
   "source_register": {
     "entries": 25,
-    "retrieved": 0,
-    "validated_citations": 0
+    "retrieved_used": 5,
+    "validated_citation_urls_a": {
+      "total": 47,
+      "fetched_http200": 20,
+      "attempt_failed": 1,
+      "not_fetched_host_not_on_list": 26
+    },
+    "validated_citation_urls_b": {
+      "total": 19,
+      "http200": 19,
+      "page_date_matches_b_value": 11
+    },
+    "validated_claim_level_citations": 0
   },
   "last_commit": "see research/CHECKPOINT_LATEST.md and the push receipt in the phase report (no hash is written here before the commit exists)",
-  "next_action": "agent A: phase-end report to lead. Owner items: .futureai/DECISIONS_AND_BLOCKED.md [!] items and research/OWNER_QUESTIONS.md items 10-16. Source retrieval remains BLOCKED (hosts in research/sources/SOURCE_REGISTER.md).",
+  "next_action": "agent A: commit checkpoint; owner items D-021 (ICD-11 host and credential), D-022 (S-1 to S-4 holds), D-023 (remaining host gaps); S-12, S-14, S-15, S-16 not resolved (sources not located on allowed hosts); agent B batch 3 to be counted when committed.",
   "clinical_review_queue": {
     "entries": 47,
     "reviewers_assigned": 0
@@ -99,8 +118,11 @@
     "file": "research/governance/CORRECTION_NOTES.md"
   },
   "agent_b": {
-    "records_written": 0,
+    "records_committed": 7,
+    "claims_committed": 50,
+    "records_uncommitted_batch3": 3,
+    "sources_unique": 19,
     "traditional_tier_mapping": "written",
-    "batch_0_blocked_hosts": 11
+    "contradictions_registered": "UR-24 to UR-26"
   }
 }
