@@ -1,0 +1,110 @@
+{
+  "id": "med:pre-eclampsia",
+  "title": "[AI-assisted draft] Pre-eclampsia (high blood pressure in pregnancy): definition, symptoms and urgent advice, risk factors, tests, treatment overview, prevention and aspirin",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pe-c1-definition",
+      "text": "The NHS page describes pre-eclampsia as a pregnancy-related condition that causes high blood pressure, which can have serious complications but for which there are treatments that can help. MedlinePlus describes preeclampsia as a sudden increase in blood pressure after the 20th week of pregnancy, usually in the last trimester, often with signs of damage to organs such as the liver or kidneys, such as protein in the urine. MedlinePlus says preeclampsia can be serious or even life-threatening, that eclampsia is preeclampsia that affects brain function and causes seizures or coma, and that HELLP syndrome is a rare and very serious condition involving the liver and blood cells. MedlinePlus says in rare cases symptoms begin after delivery (postpartum preeclampsia).",
+      "source_ids": ["src-nhs-pre-eclampsia", "src-medlineplus-preeclampsia"],
+      "population": "Pregnant people and people who have recently given birth",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "pe-c2-symptoms",
+      "text": "The NHS page says the early signs are high blood pressure and protein in the urine, which a person is unlikely to notice, so they are offered regular blood pressure and urine checks at antenatal appointments. Other symptoms it lists are a severe headache that does not go away with simple painkillers, vision problems such as blurred vision or seeing flashing lights, pain below the ribs, sudden swelling of the face, hands or feet, feeling very unwell, heartburn that does not go away with heartburn medicines, and being sick. MedlinePlus says high blood pressure usually has no symptoms, and lists protein in the urine, swelling of the face and hands, a headache that does not go away, vision problems, pain in the upper right abdomen and trouble breathing as symptoms of preeclampsia. It lists seizures, nausea or vomiting and low urine output as symptoms of eclampsia, and bleeding or bruising easily, extreme fatigue and liver failure as symptoms if HELLP syndrome develops.",
+      "source_ids": ["src-nhs-pre-eclampsia", "src-medlineplus-preeclampsia"],
+      "population": "Pregnant people and people who have recently given birth",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Symptom lists from two pages with no evidence grade. The NHS says pre-eclampsia is most likely from 20 weeks of pregnancy onwards. Not clinically reviewed."
+    },
+    {
+      "id": "pe-c3-urgent-advice",
+      "text": "The NHS page says that any of the symptoms of pre-eclampsia can be serious and need to be checked immediately, and that a person who is pregnant or has given birth in the last few weeks should get urgent medical help if they have symptoms. It says a pregnant person should call their maternity unit if they have the number, and a person who has recently given birth, or who cannot call their maternity unit, should call NHS 111.",
+      "source_ids": ["src-nhs-pre-eclampsia"],
+      "population": "Pregnant people and people who have recently given birth",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "UK urgent advice recorded as the NHS page states it and flagged for clinical review. This is not a clinical instruction. Not clinically reviewed."
+    },
+    {
+      "id": "pe-c4-risk-factors",
+      "text": "The NHS page lists a higher risk of pre-eclampsia for people with diabetes, high blood pressure or kidney disease, an autoimmune condition such as lupus or antiphospholipid syndrome, or pre-eclampsia in a previous pregnancy. It also lists a higher risk for a first pregnancy, age 40 or over, a Black or South Asian ethnic background, a multiple pregnancy (twins or triplets), a mother, sister or other relative who has had pre-eclampsia, 10 years or more since the last pregnancy, and a body mass index of 35 or more before pregnancy. MedlinePlus lists chronic high blood pressure or chronic kidney disease before pregnancy, high blood pressure or preeclampsia in a previous pregnancy, obesity, being under 20 or over 40, a multiple pregnancy, being African American, a family history of high blood pressure in pregnancy, and certain health conditions such as diabetes or lupus.",
+      "source_ids": ["src-nhs-pre-eclampsia", "src-medlineplus-preeclampsia"],
+      "population": "Pregnant people",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Risk lists from two pages that differ in scope and are recorded side by side, not reconciled. The NHS age and BMI thresholds are as the NHS page states them. No risk ratios. Not clinically reviewed."
+    },
+    {
+      "id": "pe-c5-tests-and-diagnosis",
+      "text": "The NHS page says the tests for pre-eclampsia are blood pressure checks and urine tests, and that if a midwife or doctor thinks a person may have pre-eclampsia they will usually refer them to hospital for a blood test and ultrasound scans to check the baby's growth. MedlinePlus says the provider checks blood pressure and urine at each prenatal visit, and that a high reading, which it gives as 140/90 or higher especially after the 20th week of pregnancy, makes the provider likely to order tests such as blood tests and a test for extra protein in the urine.",
+      "source_ids": ["src-nhs-pre-eclampsia", "src-medlineplus-preeclampsia"],
+      "population": "Pregnant people",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "The 140/90 threshold is MedlinePlus's own and is not in the NHS text; it is flagged for clinical review. Not clinically reviewed."
+    },
+    {
+      "id": "pe-c6-treatment-overview",
+      "text": "The NHS page says there is currently no cure for pre-eclampsia, that treatments can help manage symptoms, and that symptoms usually improve once the baby is born. It says a specialist, usually in hospital, will assess how severe the condition is and agree a care plan with more regular antenatal appointments and extra scans; a medicine to lower blood pressure is usually given to reduce the risk of stroke; severe cases may need hospital care, and a medicine to prevent seizures may be given by injection or drip. It says delivery may be planned early, in some cases before 37 weeks, by induction or caesarean section. MedlinePlus says a person with high blood pressure in pregnancy will be closely monitored, may need to check blood pressure at home, monitor fetal movements and adjust activity, may take a medicine to control blood pressure, and will be seen more often; for eclampsia, HELLP syndrome or severe preeclampsia, hospital care is usually needed, and early delivery may be recommended.",
+      "source_ids": ["src-nhs-pre-eclampsia", "src-medlineplus-preeclampsia"],
+      "population": "Pregnant people",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No drug names, doses, seizure-prevention regimens or delivery criteria are recorded. The NHS 37-week wording is flagged for clinical review. Not clinically reviewed."
+    },
+    {
+      "id": "pe-c7-prevention-general",
+      "text": "The NHS page says it is important to attend pregnancy (antenatal) appointments, where a midwife can work out whether a person is at risk of pre-eclampsia, and that maintaining a healthy weight through a healthy, balanced diet and exercise can help lower the risk. It says a midwife or doctor who thinks a person is at higher risk may prescribe aspirin and calcium supplements, and that people should not start aspirin or calcium supplements unless a midwife or GP has advised them to.",
+      "source_ids": ["src-nhs-pre-eclampsia"],
+      "population": "Pregnant people",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Prevention advice from a patient-information page with no evidence grade. The aspirin timing is covered in the two conflicting claims below. Not clinically reviewed."
+    },
+    {
+      "id": "pe-c8-aspirin-timing-nhs",
+      "text": "The NHS page says that if a midwife or doctor thinks a person is at higher risk of pre-eclampsia they may prescribe aspirin every day from week 12 of pregnancy until the baby is born.",
+      "source_ids": ["src-nhs-pre-eclampsia"],
+      "population": "Pregnant people judged to be at higher risk",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "conflicting",
+      "limitations": "Conflicts with the MedlinePlus statement on aspirin timing (next claim). Recorded as each authority states it, with no dose, and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed."
+    },
+    {
+      "id": "pe-c9-aspirin-timing-medlineplus",
+      "text": "MedlinePlus says that if a person is at risk of preeclampsia and their provider recommends it, they may take aspirin in the second trimester.",
+      "source_ids": ["src-medlineplus-preeclampsia"],
+      "population": "Pregnant people at risk of preeclampsia",
+      "jurisdiction": "US (MedlinePlus, NLM)",
+      "evidence": "conflicting",
+      "limitations": "Conflicts with the NHS statement on aspirin timing (previous claim). Recorded as the page states it, with no dose, and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-pre-eclampsia",
+      "title": "Pre-eclampsia",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/pre-eclampsia/",
+      "accessed": "2026-12-04",
+      "published": "2026-08-11",
+      "locator": "Rendered main section read in full (symptoms, urgent advice, tests, complications, treatment, causes, risk reduction, support). Page dateModified 2026-08-11; page states 'Page last reviewed: 23 March 2026'. The video section was not used.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-preeclampsia",
+      "title": "Preeclampsia (high blood pressure in pregnancy)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/preeclampsia.html",
+      "accessed": "2026-12-04",
+      "published": "2024-05-29",
+      "locator": "Summary section read (what high blood pressure in pregnancy is, types, who is more likely, symptoms, complications, diagnosis, treatments). Page states 'Last updated May 29, 2024'. The linked resources were not read.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}

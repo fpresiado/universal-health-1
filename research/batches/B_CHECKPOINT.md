@@ -1,6 +1,6 @@
 # B_CHECKPOINT - continuation checkpoint (agent B)
 
-Date (UTC): 2026-12-04 (last update after batch 12).
+Date (UTC): 2026-12-04 (last update after batch 13).
 Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>/) and traditional-medicine records (research/records/traditional/).
 
 ## Status
@@ -19,30 +19,32 @@ Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>
 - Batch 10 (dermatology): DONE. 3 records, 18 claims, 6 pages read; 2 WHO pages NOT RETRIEVED (WHO skin diseases HTTP 404; WHO psoriasis HTTP 500 on two attempts). Log: research/batches/B_10.md.
 - Batch 11 (ophthalmology and ENT: cataract, glaucoma, hearing loss): DONE. 3 records, 21 claims, 6 pages read; 2 sources NOT RETRIEVED (MedlinePlus hearing loss HTTP 404 at two URLs; WHO blindness HTTP 404, not cited). Log: research/batches/B_11.md.
 - Batch 12 (oncology: cancer overview, breast, bowel, prostate): DONE. 4 records, 24 claims, 7 pages read; no NOT RETRIEVED. Log: research/batches/B_12.md.
-- Cumulative: 38 records, 267 claims (validator: Records inspected: 38, exit 0).
-- Next: reproductive-maternal-neonatal (batch 13), then geriatric (batch 14); then the traditional-medicine records (turmeric/curcumin, ginger, St John's wort, acupuncture for chronic pain, ginkgo, kava as a known-harm example).
+- Batch 13 (reproductive, maternal and neonatal: pre-eclampsia, miscarriage, preterm birth): DONE. 3 records, 22 claims, 5 pages read; no NOT RETRIEVED; WHO maternal mortality fetched (HTTP 200) and not cited. Log: research/batches/B_13.md.
+- Cumulative: 41 records, 289 claims (validator: Records inspected: 41, exit 0).
+- Next: geriatric (batch 14); then the traditional-medicine records (turmeric/curcumin, ginger, St John's wort, acupuncture for chronic pain, ginkgo, kava as a known-harm example).
 
 ## Counts (from the work, not estimated)
 
-- Records written: 38 (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3, mental-health 3, neurological 3, musculoskeletal 3, gastrointestinal 3, renal-urological 3, dermatology 3, ophthalmology-ent 3, oncology 4; all status draft; 0 traditional records yet).
-- Claims: 267 (27 + 23 + 24 + 24 + 20 + 27 + 22 + 19 + 18 + 18 + 21 + 24). Pages read: 79 (7 + 8 + 4 + 5 + 5 + 9 + 9 + 7 + 6 + 6 + 6 + 7); NOT RETRIEVED: 6 (WHO chronic kidney disease and WHO urinary tract infections, HTTP 404; WHO skin diseases, HTTP 404; WHO psoriasis, HTTP 500 on two attempts; MedlinePlus hearing loss, HTTP 404 at two URLs; WHO blindness, HTTP 404, not cited).
-- Claims with evidence `conflicting`: 3 (hypertension thresholds x2; type 1 diabetes cause and prevention wording x1). Batches 5 to 12 add none.
-- Licence terms read: 0 of 79 pages (all `UNVERIFIED`).
-- Validator (scratch copy outside the repo, `python3 -I tools/validate_records.py`): cumulative `Records inspected: 38`, exit 0. Structural only.
-- Title and status check (python loop, all 38 records): 38 of 38 draft-prefixed, 38 of 38 status `draft`, 0 review objects.
-- Open date checks: the WHO musculoskeletal page date (first date string found in text: 14 July 2022) must be confirmed; it is used in two records.
-- Values withheld by rule: WHO percentage figures (batches 8, 11 and 12) are not recorded (no bare percentages).
+- Records written: 41 (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3, mental-health 3, neurological 3, musculoskeletal 3, gastrointestinal 3, renal-urological 3, dermatology 3, ophthalmology-ent 3, oncology 4, reproductive-maternal-neonatal 3; all status draft; 0 traditional records yet).
+- Claims: 289 (27 + 23 + 24 + 24 + 20 + 27 + 22 + 19 + 18 + 18 + 21 + 24 + 22). Pages read: 84 (7 + 8 + 4 + 5 + 5 + 9 + 9 + 7 + 6 + 6 + 6 + 7 + 5); NOT RETRIEVED: 6 (WHO chronic kidney disease and WHO urinary tract infections, HTTP 404; WHO skin diseases, HTTP 404; WHO psoriasis, HTTP 500 on two attempts; MedlinePlus hearing loss, HTTP 404 at two URLs; WHO blindness, HTTP 404, not cited).
+- Claims with evidence `conflicting`: 7 (hypertension thresholds x2; type 1 diabetes cause and prevention wording x1; miscarriage gestational cut-off, one claim per authority x2; pre-eclampsia aspirin timing, one claim per authority x2). Batches 5 to 12 add none.
+- Licence terms read: 0 of 84 pages (all `UNVERIFIED`).
+- Validator (scratch copy outside the repo, `python3 -I tools/validate_records.py`): cumulative `Records inspected: 41`, exit 0. Structural only.
+- Title and status check (python loop, all 41 records): 41 of 41 draft-prefixed, 41 of 41 status `draft`, 0 review objects.
+- Open date checks: the WHO musculoskeletal page date (first date string found in text: 14 July 2022) must be confirmed; it is used in two records. The WHO preterm birth page is dated 10 May 2023 (flagged in its record).
+- Values withheld by rule: WHO percentage figures (batches 8, 11, 12 and 13) are not recorded (no bare percentages).
 
 ## Schema gap raised
 
-The `evidence` enum has no value for "descriptive, not graded". Patient-information pages and fact sheets give no evidence grade. Batches 1 to 12 use `insufficient` with a limitation that says the source gave no grade. This needs a Future decision (B-10 line in .futureai/work_queue.md; MIGRATION_COORDINATION.md).
+The `evidence` enum has no value for "descriptive, not graded". Patient-information pages and fact sheets give no evidence grade. Batches 1 to 13 use `insufficient` with a limitation that says the source gave no grade. This needs a Future decision (B-10 line in .futureai/work_queue.md; MIGRATION_COORDINATION.md).
 
 ## Next action (exact)
 
-1. Batch 13 reproductive-maternal-neonatal: read NHS and MedlinePlus pages for the chosen conditions (WHO where it loads). Write draft records from what is read.
-2. Run the scratch validator and paste the verbatim output into research/batches/B_13.md.
+1. Batch 14 geriatric: read NHS and MedlinePlus pages for the chosen conditions (WHO where it loads). Write draft records from what is read.
+2. Run the scratch validator and paste the verbatim output into research/batches/B_14.md.
 3. Diary event, commit (only own files, by name), push to ccr-8ffb3a5e-1spkyk (merge, never rebase, on a rejected push), verify with ls-remote.
 4. Add a B- line with counts to .futureai/work_queue.md.
+5. After batch 14: Phase 5 traditional-medicine records, each with the mandatory tier line and safety segments (TIER_MAPPING.md).
 
 ## Attribution (re-confirmed)
 
