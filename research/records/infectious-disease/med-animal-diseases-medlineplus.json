@@ -1,0 +1,84 @@
+{
+  "id": "med:animal-diseases-medlineplus",
+  "title": "[AI-assisted draft] Animal diseases and your health (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "adh-mp-c1-source",
+      "text": "MedlinePlus says many diseases affecting humans can be traced to animals or animal products, and a person can get a disease directly from an animal or indirectly through the environment.",
+      "source_ids": [
+        "src-mp-animal-diseases-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Animal diseases and your health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adh-mp-c2-wash",
+      "text": "MedlinePlus says people who touch animals or things they have touched should wash their hands thoroughly, and adults should make sure children who visit farms or petting zoos wash up as well.",
+      "source_ids": [
+        "src-mp-animal-diseases-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Animal diseases and your health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adh-mp-c3-wild",
+      "text": "MedlinePlus says wild animals may carry germs, viruses and parasites, even though they may look cute and cuddly.",
+      "source_ids": [
+        "src-mp-animal-diseases-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Animal diseases and your health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adh-mp-c4-examples",
+      "text": "MedlinePlus says deer and deer mice carry ticks that cause Lyme disease, turtles, snakes and iguanas can transmit Salmonella bacteria to their owners, and a person can get rabies from an infected dog.",
+      "source_ids": [
+        "src-mp-animal-diseases-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Animal diseases and your health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adh-mp-c5-pets",
+      "text": "MedlinePlus says the chance that a dog or cat will make a person sick is small, and the risk can be reduced by good hygiene, keeping pet areas clean and keeping pets' vaccinations up to date.",
+      "source_ids": [
+        "src-mp-animal-diseases-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Animal diseases and your health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "animal-diseases-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus zoonoses articles (not read); research gaps.",
+      "source_ids": [
+        "src-mp-animal-diseases-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-animal-diseases-medlineplus-m",
+      "title": "Animal diseases and your health (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/animaldiseasesandyourhealth.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1361).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

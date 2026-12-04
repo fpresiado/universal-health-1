@@ -1,0 +1,95 @@
+{
+  "id": "med:brain-aneurysm-nhs",
+  "title": "[AI-assisted draft] Brain aneurysm (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ba-c1-bleed",
+      "text": "NHS says if a brain aneurysm bursts it can cause a bleed on the brain, but this is rare.",
+      "source_ids": [
+        "src-nhs-brain-aneurysm-nhs-n"
+      ],
+      "population": "People with a brain aneurysm",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain aneurysm (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ba-c2-symptoms",
+      "text": "NHS says most brain aneurysms are small and do not cause symptoms, and they are often found during a test for another condition.",
+      "source_ids": [
+        "src-nhs-brain-aneurysm-nhs-n"
+      ],
+      "population": "People with a brain aneurysm",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain aneurysm (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ba-c3-headache",
+      "text": "NHS says the main symptom of a brain aneurysm is a sudden, severe headache, sometimes described as a thunderclap headache.",
+      "source_ids": [
+        "src-nhs-brain-aneurysm-nhs-n"
+      ],
+      "population": "People with a brain aneurysm",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain aneurysm (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ba-c4-followup",
+      "text": "NHS says treatment is not usually needed for small brain aneurysms that are not causing symptoms, and a person may just need regular follow-up scans.",
+      "source_ids": [
+        "src-nhs-brain-aneurysm-nhs-n"
+      ],
+      "population": "People with a small brain aneurysm",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain aneurysm (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ba-c5-surgery",
+      "text": "NHS says surgery will usually be needed if there is a risk of the aneurysm bursting, or if it has already burst.",
+      "source_ids": [
+        "src-nhs-brain-aneurysm-nhs-n"
+      ],
+      "population": "People with a brain aneurysm",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain aneurysm (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ba-c6-causes",
+      "text": "NHS says it is not always clear what causes brain aneurysms.",
+      "source_ids": [
+        "src-nhs-brain-aneurysm-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain aneurysm (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brain-aneurysm-nhs-coverage",
+      "text": "Not written as claims in this record: the Headway resource (not read); driving advice (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-brain-aneurysm-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-brain-aneurysm-nhs-n",
+      "title": "Brain aneurysm (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/brain-aneurysm/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1355).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

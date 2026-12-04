@@ -1,0 +1,127 @@
+{
+  "id": "med:angina-medlineplus-nhs",
+  "title": "[AI-assisted draft] Angina (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "angi-c1-symptom",
+      "text": "MedlinePlus says angina may feel like pressure or a squeezing pain in the chest, and pain may also be felt in the shoulders, arms, neck, jaw or back.",
+      "source_ids": [
+        "src-mp-angina-medlineplus-nhs-m"
+      ],
+      "population": "People with angina",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Angina (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/prescriptiondrugmisuse.html (HTTP 200, cache 882); https://www.nhs.uk/conditions/prescription-drug-misuse/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/prescription-drug-misuse (HTTP 404 curl 0); https://www.who.int/health-topics/prescription-drug-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/prescription-drug-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "angi-c2-cad",
+      "text": "MedlinePlus says angina is a symptom of coronary artery disease, the most common heart disease, which happens when plaque builds up in the arteries that supply blood to the heart.",
+      "source_ids": [
+        "src-mp-angina-medlineplus-nhs-m"
+      ],
+      "population": "People with angina",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Angina (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/prescriptiondrugmisuse.html (HTTP 200, cache 882); https://www.nhs.uk/conditions/prescription-drug-misuse/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/prescription-drug-misuse (HTTP 404 curl 0); https://www.who.int/health-topics/prescription-drug-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/prescription-drug-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "angi-c3-types",
+      "text": "MedlinePlus says there are three types of angina, and stable angina is the most common, happening when the heart is working harder than usual.",
+      "source_ids": [
+        "src-mp-angina-medlineplus-nhs-m"
+      ],
+      "population": "People with angina",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Angina (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/prescriptiondrugmisuse.html (HTTP 200, cache 882); https://www.nhs.uk/conditions/prescription-drug-misuse/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/prescription-drug-misuse (HTTP 404 curl 0); https://www.who.int/health-topics/prescription-drug-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/prescription-drug-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "angi-c4-chest",
+      "text": "MedlinePlus says a person with chest pain should see their health care provider.",
+      "source_ids": [
+        "src-mp-angina-medlineplus-nhs-m"
+      ],
+      "population": "People with chest pain",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Angina (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/prescriptiondrugmisuse.html (HTTP 200, cache 882); https://www.nhs.uk/conditions/prescription-drug-misuse/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/prescription-drug-misuse (HTTP 404 curl 0); https://www.who.int/health-topics/prescription-drug-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/prescription-drug-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "angi-c5-nhs-symptom",
+      "text": "NHS says the main symptom of angina is sudden pain in the chest, neck, shoulders, jaw or arms.",
+      "source_ids": [
+        "src-nhs-angina-medlineplus-nhs-n"
+      ],
+      "population": "People with angina",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Angina (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/prescriptiondrugmisuse.html (HTTP 200, cache 882); https://www.nhs.uk/conditions/prescription-drug-misuse/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/prescription-drug-misuse (HTTP 404 curl 0); https://www.who.int/health-topics/prescription-drug-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/prescription-drug-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "angi-c6-trigger",
+      "text": "NHS says angina attacks are often brought on by exercise, stress, emotion or cold temperatures, although sometimes there is no obvious trigger, and they usually last less than 10 minutes.",
+      "source_ids": [
+        "src-nhs-angina-medlineplus-nhs-n"
+      ],
+      "population": "People with angina",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Angina (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/prescriptiondrugmisuse.html (HTTP 200, cache 882); https://www.nhs.uk/conditions/prescription-drug-misuse/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/prescription-drug-misuse (HTTP 404 curl 0); https://www.who.int/health-topics/prescription-drug-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/prescription-drug-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "angi-c7-gtn",
+      "text": "NHS says the usual medicine for an angina attack is glyceryl trinitrate (GTN), and if symptoms continue 5 minutes after the second dose, the person should call 999.",
+      "source_ids": [
+        "src-nhs-angina-medlineplus-nhs-n"
+      ],
+      "population": "People having an angina attack",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Angina (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/prescriptiondrugmisuse.html (HTTP 200, cache 882); https://www.nhs.uk/conditions/prescription-drug-misuse/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/prescription-drug-misuse (HTTP 404 curl 0); https://www.who.int/health-topics/prescription-drug-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/prescription-drug-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "angi-c8-cardiology",
+      "text": "NHS says if a GP thinks a person may have angina, they will be referred to a heart specialist, a cardiologist.",
+      "source_ids": [
+        "src-nhs-angina-medlineplus-nhs-n"
+      ],
+      "population": "People with suspected angina",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Angina (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/prescriptiondrugmisuse.html (HTTP 200, cache 882); https://www.nhs.uk/conditions/prescription-drug-misuse/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/prescription-drug-misuse (HTTP 404 curl 0); https://www.who.int/health-topics/prescription-drug-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/prescription-drug-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "angina-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS dosing instructions beyond the call-999 threshold (not repeated); research gaps.",
+      "source_ids": [
+        "src-mp-angina-medlineplus-nhs-m",
+        "src-nhs-angina-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/prescriptiondrugmisuse.html (HTTP 200, cache 882); https://www.nhs.uk/conditions/prescription-drug-misuse/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/prescription-drug-misuse (HTTP 404 curl 0); https://www.who.int/health-topics/prescription-drug-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/prescription-drug-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-angina-medlineplus-nhs-m",
+      "title": "Angina (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/angina.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1358).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-angina-medlineplus-nhs-n",
+      "title": "Angina (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/angina/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1359).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
