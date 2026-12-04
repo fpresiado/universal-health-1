@@ -1,0 +1,84 @@
+{
+  "id": "med:subarachnoid-haemorrhage",
+  "title": "[AI-assisted draft] Subarachnoid haemorrhage",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sah-c1-cause",
+      "text": "NHS says a subarachnoid haemorrhage most commonly happens when a brain aneurysm, a bulge in a blood vessel in the brain, bursts and bleeds into the space around the brain.",
+      "source_ids": [
+        "src-nhs-subarachnoid-haemorrhage"
+      ],
+      "population": "Adults",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Cause as stated on the NHS page. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/subarachnoid-haemorrhage/ (HTTP 200, cache 722); https://www.nhs.uk/conditions/brain-haemorrhage/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-haemorrhage (HTTP 404 curl 0); https://medlineplus.gov/brainhaemorrhage.html (HTTP 404 curl 0); https://www.who.int/health-topics/brain-haemorrhage (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-haemorrhage/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sah-c2-family",
+      "text": "NHS says most brain aneurysms do not cause problems, and that having a family member with one can make a person more likely to have one.",
+      "source_ids": [
+        "src-nhs-subarachnoid-haemorrhage"
+      ],
+      "population": "Adults",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the NHS page. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/subarachnoid-haemorrhage/ (HTTP 200, cache 722); https://www.nhs.uk/conditions/brain-haemorrhage/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-haemorrhage (HTTP 404 curl 0); https://medlineplus.gov/brainhaemorrhage.html (HTTP 404 curl 0); https://www.who.int/health-topics/brain-haemorrhage (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-haemorrhage/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sah-c3-urgent",
+      "text": "NHS says a subarachnoid haemorrhage is a life-threatening emergency that needs treatment in hospital as soon as possible.",
+      "source_ids": [
+        "src-nhs-subarachnoid-haemorrhage"
+      ],
+      "population": "Adults",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Emergency statement as stated on the NHS page. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/subarachnoid-haemorrhage/ (HTTP 200, cache 722); https://www.nhs.uk/conditions/brain-haemorrhage/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-haemorrhage (HTTP 404 curl 0); https://medlineplus.gov/brainhaemorrhage.html (HTTP 404 curl 0); https://www.who.int/health-topics/brain-haemorrhage (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-haemorrhage/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sah-c4-treatment",
+      "text": "NHS says the main treatment for a subarachnoid haemorrhage is surgery to stop the bleeding.",
+      "source_ids": [
+        "src-nhs-subarachnoid-haemorrhage"
+      ],
+      "population": "Adults",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Treatment statement as stated on the NHS page; surgical detail is not recorded. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/subarachnoid-haemorrhage/ (HTTP 200, cache 722); https://www.nhs.uk/conditions/brain-haemorrhage/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-haemorrhage (HTTP 404 curl 0); https://medlineplus.gov/brainhaemorrhage.html (HTTP 404 curl 0); https://www.who.int/health-topics/brain-haemorrhage (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-haemorrhage/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sah-c5-outcome",
+      "text": "NHS says recovery can take months or years, most people improve with treatment and some recover fully, but the condition can lead to mental and physical disability.",
+      "source_ids": [
+        "src-nhs-subarachnoid-haemorrhage"
+      ],
+      "population": "Adults",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Outcome statement as stated on the NHS page; no proportion is given on the page read. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/subarachnoid-haemorrhage/ (HTTP 200, cache 722); https://www.nhs.uk/conditions/brain-haemorrhage/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-haemorrhage (HTTP 404 curl 0); https://medlineplus.gov/brainhaemorrhage.html (HTTP 404 curl 0); https://www.who.int/health-topics/brain-haemorrhage (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-haemorrhage/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sah-c6-coverage",
+      "text": "Not written as claims in this record: surgical technique; survival figures; rehabilitation services; research gaps.",
+      "source_ids": [
+        "src-nhs-subarachnoid-haemorrhage"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the NHS page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/subarachnoid-haemorrhage/ (HTTP 200, cache 722); https://www.nhs.uk/conditions/brain-haemorrhage/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/brain-haemorrhage (HTTP 404 curl 0); https://medlineplus.gov/brainhaemorrhage.html (HTTP 404 curl 0); https://www.who.int/health-topics/brain-haemorrhage (HTTP 404 curl 0); https://cks.nice.org.uk/topics/brain-haemorrhage/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-subarachnoid-haemorrhage",
+      "title": "Subarachnoid haemorrhage (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/",
+      "accessed": "2026-12-04",
+      "locator": "Causes, treatment and recovery sections read. Page read 2026-12-04 (cache 722).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
