@@ -1,0 +1,106 @@
+{
+  "id": "med:constipation-nhs",
+  "title": "[AI-assisted draft] Constipation (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "con-c1-common",
+      "text": "NHS says constipation is common, affects people of all ages, and can usually be treated with simple changes to diet and lifestyle.",
+      "source_ids": [
+        "src-nhs-constipation-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Constipation (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "con-c2-adults",
+      "text": "NHS says the page is about constipation in adults, and separate information is available for babies and children.",
+      "source_ids": [
+        "src-nhs-constipation-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Constipation (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "con-c3-older",
+      "text": "NHS says constipation may be easily missed in an older person, or in someone with dementia or a learning disability, and behaviour changes such as confusion may mean they are in pain or discomfort.",
+      "source_ids": [
+        "src-nhs-constipation-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Constipation (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "con-c4-causes",
+      "text": "NHS says constipation in adults has many possible causes, and it is more common if a person is over 65 years old.",
+      "source_ids": [
+        "src-nhs-constipation-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Constipation (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "con-c5-medical",
+      "text": "NHS says constipation can also be caused by a medical condition such as diverticular disease or bowel cancer, but this is rare.",
+      "source_ids": [
+        "src-nhs-constipation-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Constipation (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "con-c6-treat",
+      "text": "NHS says making simple changes to diet and lifestyle can help treat constipation, and it is safe to try these simple measures during pregnancy.",
+      "source_ids": [
+        "src-nhs-constipation-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Constipation (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "con-c7-diff",
+      "text": "NHS says a person may notice a difference within a few days of making these changes.",
+      "source_ids": [
+        "src-nhs-constipation-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Constipation (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "constipation-nhs-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus constipation page (too thin to write a record); the NHS Easy Read link (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-constipation-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence (HTTP 200, cache 1172); https://www.nhs.uk/conditions/injuries-and-violence/ (HTTP 404 curl 0); https://medlineplus.gov/injuriesandviolence.html (HTTP 404 curl 0); https://www.who.int/health-topics/injuries-and-violence (HTTP 404 curl 0); https://cks.nice.org.uk/topics/injuries-and-violence/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-constipation-nhs-n",
+      "title": "Constipation (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/constipation/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1570).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

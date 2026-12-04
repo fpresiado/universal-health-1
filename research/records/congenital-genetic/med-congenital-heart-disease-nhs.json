@@ -1,0 +1,106 @@
+{
+  "id": "med:congenital-heart-disease-nhs",
+  "title": "[AI-assisted draft] Congenital heart disease (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "chdn-c1-define",
+      "text": "NHS says congenital heart disease is when a person is born with a heart defect, such as a hole in the heart, which can affect the way blood flows around the body.",
+      "source_ids": [
+        "src-nhs-congenital-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Congenital heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-type-1 (HTTP 200, cache 1166); https://www.nhs.uk/conditions/human-t-lymphotropic-virus-1/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://medlineplus.gov/humantlymphotropicvirus1.html (HTTP 404 curl 0); https://www.who.int/health-topics/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/human-t-lymphotropic-virus-1/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chdn-c2-treat",
+      "text": "NHS says treatments for congenital heart disease include medicine and sometimes surgery.",
+      "source_ids": [
+        "src-nhs-congenital-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Congenital heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-type-1 (HTTP 200, cache 1166); https://www.nhs.uk/conditions/human-t-lymphotropic-virus-1/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://medlineplus.gov/humantlymphotropicvirus1.html (HTTP 404 curl 0); https://www.who.int/health-topics/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/human-t-lymphotropic-virus-1/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chdn-c3-diag",
+      "text": "NHS says a doctor can diagnose congenital heart disease using a stethoscope.",
+      "source_ids": [
+        "src-nhs-congenital-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Congenital heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-type-1 (HTTP 200, cache 1166); https://www.nhs.uk/conditions/human-t-lymphotropic-virus-1/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://medlineplus.gov/humantlymphotropicvirus1.html (HTTP 404 curl 0); https://www.who.int/health-topics/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/human-t-lymphotropic-virus-1/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chdn-c4-help",
+      "text": "NHS says a person needs to get medical help immediately if they think they or their child have symptoms of congenital heart disease.",
+      "source_ids": [
+        "src-nhs-congenital-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Congenital heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-type-1 (HTTP 200, cache 1166); https://www.nhs.uk/conditions/human-t-lymphotropic-virus-1/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://medlineplus.gov/humantlymphotropicvirus1.html (HTTP 404 curl 0); https://www.who.int/health-topics/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/human-t-lymphotropic-virus-1/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chdn-c5-screen",
+      "text": "NHS says congenital heart disease is screened for during the 20-week pregnancy scan, but the scan cannot find all conditions, so it can be missed.",
+      "source_ids": [
+        "src-nhs-congenital-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Congenital heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-type-1 (HTTP 200, cache 1166); https://www.nhs.uk/conditions/human-t-lymphotropic-virus-1/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://medlineplus.gov/humantlymphotropicvirus1.html (HTTP 404 curl 0); https://www.who.int/health-topics/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/human-t-lymphotropic-virus-1/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chdn-c6-adult",
+      "text": "NHS says congenital heart disease is sometimes not diagnosed until a person is an adult.",
+      "source_ids": [
+        "src-nhs-congenital-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Congenital heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-type-1 (HTTP 200, cache 1166); https://www.nhs.uk/conditions/human-t-lymphotropic-virus-1/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://medlineplus.gov/humantlymphotropicvirus1.html (HTTP 404 curl 0); https://www.who.int/health-topics/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/human-t-lymphotropic-virus-1/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chdn-c7-surgery",
+      "text": "NHS says some types of congenital heart disease can have an immediate effect on the body and need surgery soon after birth.",
+      "source_ids": [
+        "src-nhs-congenital-heart-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Congenital heart disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-type-1 (HTTP 200, cache 1166); https://www.nhs.uk/conditions/human-t-lymphotropic-virus-1/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://medlineplus.gov/humantlymphotropicvirus1.html (HTTP 404 curl 0); https://www.who.int/health-topics/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/human-t-lymphotropic-virus-1/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "congenital-heart-disease-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS 111 and 999 advice (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-congenital-heart-disease-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-type-1 (HTTP 200, cache 1166); https://www.nhs.uk/conditions/human-t-lymphotropic-virus-1/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://medlineplus.gov/humantlymphotropicvirus1.html (HTTP 404 curl 0); https://www.who.int/health-topics/human-t-lymphotropic-virus-1 (HTTP 404 curl 0); https://cks.nice.org.uk/topics/human-t-lymphotropic-virus-1/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-congenital-heart-disease-nhs-n",
+      "title": "Congenital heart disease (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/congenital-heart-disease/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 431).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

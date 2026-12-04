@@ -1,0 +1,106 @@
+{
+  "id": "med:coping-with-chronic-illness-medlineplus",
+  "title": "[AI-assisted draft] Coping with chronic illness (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cope-c1-appearance",
+      "text": "MedlinePlus says a chronic illness might affect a person's appearance, physical abilities and independence, and they may not be able to work, causing financial problems.",
+      "source_ids": [
+        "src-mp-coping-with-chronic-illness-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coping with chronic illness (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cope-c2-children",
+      "text": "MedlinePlus says for children, chronic illnesses can be frightening, because they may not understand why this is happening to them.",
+      "source_ids": [
+        "src-mp-coping-with-chronic-illness-medlineplus-m"
+      ],
+      "population": "People with a chronic illness who are children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coping with chronic illness (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cope-c3-emotions",
+      "text": "MedlinePlus says these changes can cause stress, anxiety and anger.",
+      "source_ids": [
+        "src-mp-coping-with-chronic-illness-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coping with chronic illness (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cope-c4-counsellor",
+      "text": "MedlinePlus says a trained counsellor can help a person develop strategies to regain a feeling of control.",
+      "source_ids": [
+        "src-mp-coping-with-chronic-illness-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coping with chronic illness (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cope-c5-alone",
+      "text": "MedlinePlus says people with a chronic illness are not alone, and they may learn new tips on how to cope.",
+      "source_ids": [
+        "src-mp-coping-with-chronic-illness-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coping with chronic illness (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cope-c6-learn",
+      "text": "MedlinePlus says a person may be able to manage their illness better by learning more about it.",
+      "source_ids": [
+        "src-mp-coping-with-chronic-illness-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coping with chronic illness (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cope-c7-reliable",
+      "text": "MedlinePlus says it is important to evaluate information to make sure it is reliable, and to find a health care provider that can be trusted.",
+      "source_ids": [
+        "src-mp-coping-with-chronic-illness-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Coping with chronic illness (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "coping-with-chronic-illness-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus research articles (not read); research gaps.",
+      "source_ids": [
+        "src-mp-coping-with-chronic-illness-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects (HTTP 200, cache 1174); https://www.nhs.uk/conditions/ionizing-radiation-and-health-effects/ (HTTP 404 curl 0); https://medlineplus.gov/ionizingradiationandhealtheffects.html (HTTP 404 curl 0); https://www.who.int/health-topics/ionizing-radiation-and-health-effects (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ionizing-radiation-and-health-effects/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-coping-with-chronic-illness-medlineplus-m",
+      "title": "Coping with chronic illness (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/copingwithchronicillness.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1572).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

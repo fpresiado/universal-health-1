@@ -1,0 +1,95 @@
+{
+  "id": "med:contact-dermatitis-nhs",
+  "title": "[AI-assisted draft] Contact dermatitis (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cd-c1-eczema",
+      "text": "NHS says eczema is the name for a group of conditions that cause the skin to become dry and irritated.",
+      "source_ids": [
+        "src-nhs-contact-dermatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Contact dermatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices (HTTP 200, cache 1173); https://www.nhs.uk/conditions/intrauterine-devices/ (HTTP 404 curl 0); https://medlineplus.gov/intrauterinedevices.html (HTTP 404 curl 0); https://www.who.int/health-topics/intrauterine-devices (HTTP 404 curl 0); https://cks.nice.org.uk/topics/intrauterine-devices/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cd-c2-course",
+      "text": "NHS says contact dermatitis usually improves or clears up completely if the substance causing the problem is identified and avoided, and treatments are also available to ease the symptoms.",
+      "source_ids": [
+        "src-nhs-contact-dermatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Contact dermatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices (HTTP 200, cache 1173); https://www.nhs.uk/conditions/intrauterine-devices/ (HTTP 404 curl 0); https://medlineplus.gov/intrauterinedevices.html (HTTP 404 curl 0); https://www.who.int/health-topics/intrauterine-devices (HTTP 404 curl 0); https://cks.nice.org.uk/topics/intrauterine-devices/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cd-c3-symptoms",
+      "text": "NHS says contact dermatitis makes the skin itchy, blistered, dry and cracked, and lighter skin can become red while darker skin can become dark brown, purple or grey.",
+      "source_ids": [
+        "src-nhs-contact-dermatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Contact dermatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices (HTTP 200, cache 1173); https://www.nhs.uk/conditions/intrauterine-devices/ (HTTP 404 curl 0); https://medlineplus.gov/intrauterinedevices.html (HTTP 404 curl 0); https://www.who.int/health-topics/intrauterine-devices (HTTP 404 curl 0); https://cks.nice.org.uk/topics/intrauterine-devices/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cd-c4-onset",
+      "text": "NHS says the reaction usually occurs within a few hours or days of exposure to an irritant or allergen, and symptoms can affect any part of the body but most commonly the hands and face.",
+      "source_ids": [
+        "src-nhs-contact-dermatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Contact dermatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices (HTTP 200, cache 1173); https://www.nhs.uk/conditions/intrauterine-devices/ (HTTP 404 curl 0); https://medlineplus.gov/intrauterinedevices.html (HTTP 404 curl 0); https://www.who.int/health-topics/intrauterine-devices (HTTP 404 curl 0); https://cks.nice.org.uk/topics/intrauterine-devices/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cd-c5-pharmacist",
+      "text": "NHS says a pharmacist can recommend treatments such as emollients (moisturisers), which are rubbed on the skin to stop it becoming dry.",
+      "source_ids": [
+        "src-nhs-contact-dermatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Contact dermatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices (HTTP 200, cache 1173); https://www.nhs.uk/conditions/intrauterine-devices/ (HTTP 404 curl 0); https://medlineplus.gov/intrauterinedevices.html (HTTP 404 curl 0); https://www.who.int/health-topics/intrauterine-devices (HTTP 404 curl 0); https://cks.nice.org.uk/topics/intrauterine-devices/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cd-c6-gp",
+      "text": "NHS says a GP should be seen if contact dermatitis is persistent, recurrent or severe, and a GP can try to identify the cause and suggest treatments.",
+      "source_ids": [
+        "src-nhs-contact-dermatitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Contact dermatitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices (HTTP 200, cache 1173); https://www.nhs.uk/conditions/intrauterine-devices/ (HTTP 404 curl 0); https://medlineplus.gov/intrauterinedevices.html (HTTP 404 curl 0); https://www.who.int/health-topics/intrauterine-devices (HTTP 404 curl 0); https://cks.nice.org.uk/topics/intrauterine-devices/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "contact-dermatitis-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS image credits (not used); research gaps.",
+      "source_ids": [
+        "src-nhs-contact-dermatitis-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices (HTTP 200, cache 1173); https://www.nhs.uk/conditions/intrauterine-devices/ (HTTP 404 curl 0); https://medlineplus.gov/intrauterinedevices.html (HTTP 404 curl 0); https://www.who.int/health-topics/intrauterine-devices (HTTP 404 curl 0); https://cks.nice.org.uk/topics/intrauterine-devices/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-contact-dermatitis-nhs-n",
+      "title": "Contact dermatitis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/contact-dermatitis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1571).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

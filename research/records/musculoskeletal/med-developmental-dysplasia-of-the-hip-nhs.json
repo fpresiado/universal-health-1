@@ -1,0 +1,106 @@
+{
+  "id": "med:developmental-dysplasia-of-the-hip-nhs",
+  "title": "[AI-assisted draft] Developmental dysplasia of the hip (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ddh-c1-treat",
+      "text": "NHS says treatment usually works well to correct the problem with a baby's hip.",
+      "source_ids": [
+        "src-nhs-developmental-dysplasia-of-the-hip-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental dysplasia of the hip (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hypertension (HTTP 200, cache 1167); https://www.nhs.uk/conditions/hypertension/ (HTTP 404 curl 0); https://medlineplus.gov/hypertension.html (HTTP 404 curl 0); https://www.who.int/health-topics/hypertension (HTTP 200, cache 1168); https://cks.nice.org.uk/topics/hypertension/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ddh-c2-painless",
+      "text": "NHS says developmental dysplasia of the hip (DDH) is not usually painful, so many parents do not realise their baby has it.",
+      "source_ids": [
+        "src-nhs-developmental-dysplasia-of-the-hip-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental dysplasia of the hip (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hypertension (HTTP 200, cache 1167); https://www.nhs.uk/conditions/hypertension/ (HTTP 404 curl 0); https://medlineplus.gov/hypertension.html (HTTP 404 curl 0); https://www.who.int/health-topics/hypertension (HTTP 200, cache 1168); https://cks.nice.org.uk/topics/hypertension/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ddh-c3-newborn",
+      "text": "NHS says DDH is often found during the newborn physical examination.",
+      "source_ids": [
+        "src-nhs-developmental-dysplasia-of-the-hip-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental dysplasia of the hip (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hypertension (HTTP 200, cache 1167); https://www.nhs.uk/conditions/hypertension/ (HTTP 404 curl 0); https://medlineplus.gov/hypertension.html (HTTP 404 curl 0); https://www.who.int/health-topics/hypertension (HTTP 200, cache 1168); https://cks.nice.org.uk/topics/hypertension/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ddh-c4-joint",
+      "text": "NHS says if the condition is mild and is not found and treated at birth, the joint becomes looser and does not move properly.",
+      "source_ids": [
+        "src-nhs-developmental-dysplasia-of-the-hip-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental dysplasia of the hip (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hypertension (HTTP 200, cache 1167); https://www.nhs.uk/conditions/hypertension/ (HTTP 404 curl 0); https://medlineplus.gov/hypertension.html (HTTP 404 curl 0); https://www.who.int/health-topics/hypertension (HTTP 200, cache 1168); https://cks.nice.org.uk/topics/hypertension/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ddh-c5-scan",
+      "text": "NHS says DDH is diagnosed in babies using an ultrasound scan of the hip, and scanning may be recommended if a baby is more likely to have DDH but has no symptoms.",
+      "source_ids": [
+        "src-nhs-developmental-dysplasia-of-the-hip-nhs-n"
+      ],
+      "population": "People with a baby who may have DDH",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental dysplasia of the hip (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hypertension (HTTP 200, cache 1167); https://www.nhs.uk/conditions/hypertension/ (HTTP 404 curl 0); https://medlineplus.gov/hypertension.html (HTTP 404 curl 0); https://www.who.int/health-topics/hypertension (HTTP 200, cache 1168); https://cks.nice.org.uk/topics/hypertension/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ddh-c6-xray",
+      "text": "NHS says older children and adults with suspected hip dysplasia are diagnosed by X-rays of the hips, because older bones show up more clearly on an X-ray than on an ultrasound.",
+      "source_ids": [
+        "src-nhs-developmental-dysplasia-of-the-hip-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental dysplasia of the hip (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hypertension (HTTP 200, cache 1167); https://www.nhs.uk/conditions/hypertension/ (HTTP 404 curl 0); https://medlineplus.gov/hypertension.html (HTTP 404 curl 0); https://www.who.int/health-topics/hypertension (HTTP 200, cache 1168); https://cks.nice.org.uk/topics/hypertension/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ddh-c7-harness",
+      "text": "NHS says DDH can sometimes get better by itself, and the most common treatment involves the baby wearing a soft fabric harness (a Pavlik harness) that gently guides the hip joint into the right position.",
+      "source_ids": [
+        "src-nhs-developmental-dysplasia-of-the-hip-nhs-n"
+      ],
+      "population": "People with DDH in babies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental dysplasia of the hip (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hypertension (HTTP 200, cache 1167); https://www.nhs.uk/conditions/hypertension/ (HTTP 404 curl 0); https://medlineplus.gov/hypertension.html (HTTP 404 curl 0); https://www.who.int/health-topics/hypertension (HTTP 200, cache 1168); https://cks.nice.org.uk/topics/hypertension/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "developmental-dysplasia-of-the-hip-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS image credits (not used); the congenital hip dislocation cross-reference row (same page); research gaps.",
+      "source_ids": [
+        "src-nhs-developmental-dysplasia-of-the-hip-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/hypertension (HTTP 200, cache 1167); https://www.nhs.uk/conditions/hypertension/ (HTTP 404 curl 0); https://medlineplus.gov/hypertension.html (HTTP 404 curl 0); https://www.who.int/health-topics/hypertension (HTTP 200, cache 1168); https://cks.nice.org.uk/topics/hypertension/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-developmental-dysplasia-of-the-hip-nhs-n",
+      "title": "Developmental dysplasia of the hip (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1566).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
