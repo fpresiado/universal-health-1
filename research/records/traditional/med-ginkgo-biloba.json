@@ -26,6 +26,19 @@
       "jurisdiction": "International (published research; no national authority)",
       "evidence": "insufficient",
       "limitations": "TIER 2: moderate or limited evidence. The review includes only two trials, and the abstract gives no evidence grade, so the enum value is insufficient. The 'not significant' results are not evidence of no effect. TOXICITY: source-backed (26058281): no statistically significant difference in serious adverse effects between ginkgo and placebo, in the two included trials. CONTRAINDICATIONS: UNVERIFIED (no ginkgo-specific source retrieved); the NHS herbal medicines page is general, as in gk-c1. INTERACTIONS: UNVERIFIED (no ginkgo-specific interaction source retrieved). Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read); systematic review or meta-analysis (abstract read; certainty rating not in the abstract). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. The design is higher than a patient-information page, but no certainty rating appears in the abstract, so no grade is taken from the design. Not independently graded."
+    },
+    {
+      "id": "gin-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes; geriatric notes beyond the trial population; prognosis; global variation; research gaps; contraindications and drug interactions (no ginkgo-specific source retrieved).",
+      "source_ids": [
+        "src-pubmed-19017911",
+        "src-pubmed-26058281",
+        "src-nhs-herbal-medicines"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-pubmed-19017911, src-pubmed-26058281, src-nhs-herbal-medicines. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [

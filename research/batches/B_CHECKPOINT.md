@@ -71,3 +71,23 @@ Guideline host results (this session):
 - uspreventiveservicestaskforce.org: NOT RETRIEVED. Exact error: curl exit 56, "CONNECT tunnel failed, response 403" from the agent proxy (policy denial). Not routed around. USPSTF guidance is not cited in any record.
 
 Remaining for the remediation list: A-B.5 and A-B.6 for the other 33 existing records (infectious, mental health, neurological, musculoskeletal, oncology, ophthalmology, renal, reproductive, geriatric ageing, GI diarrhoea, traditional 6); A-B.7 single-source claims (139 of 323 at the start; count before and after to be reported); then new taxonomy records (haematology, immunology/allergy, ENT, dental and oral health, vision, women's and men's health, adolescent and paediatric, rehabilitation, nutrition, emergency medicine and poisoning, palliative care, environmental and occupational) with guideline-level sources.
+
+### Remediation progress (update 2026-12-04, after commit c01e7e5 and the traditional coverage commit)
+
+- A-B.3 grading lines and evidence changes: DONE (7812901).
+- A-B.4 licences: DONE (2916795); all 115 licence fields replaced from the register.
+- A-B.9 wording: DONE (2916795).
+- A-B.5 guideline or review source per existing record: DONE for all 50 condition and traditional records. Commits 9857c44 (batch 1, 10 records), 146a562 (batch 2, 7), 1c7a9f1 (batch 3, 8), af19ee7 (batch 4, 9), c01e7e5 (batch 5, 10). Epilepsy: PubMed PMID 37378757 (network meta-analysis of idiopathic generalised epilepsy; not the NICE NG217 recommendations, whose chapter text did not extract). Miscarriage: NICE NG126 scope only; recommendation text NOT RETRIEVED (chapter extraction returned evidence sections).
+- A-B.6 Phase 3 coverage: one "not covered by the sources read" claim per record (all 50 plus traditional coverage claims). Topic-level claims where the sources state them were added in batches 1 to 5 (for example, NICE recommendations on paediatric or pregnancy topics where stated). Not every Phase 3 topic is covered by an extracted statement; the coverage claim names the ones that are not.
+- A-B.7 single-source claims: NOT YET DONE. Count: 253 single-source claims (excluding coverage claims) out of 487 claims in the 50 records. (The starting count in A's plan was 139 of 323; the total rose because batches added claims.) No second authority was added in this pass. Next pass: for each single-source claim, search allowed hosts (NICE, WHO, PubMed) for the same statement; add the second source only after reading it; otherwise add the limitation "single source; no second authority found on allowed hosts (searched: ...)".
+- Percentages: re-scan of all claim fields: 0 bare percentages (commit 7812901 and later batches).
+- Validator (scratch copy outside the repo): Records inspected 50, exit 0 after each batch.
+
+Blockers and not-retrieved, cumulative for remediation:
+- USPSTF: NOT RETRIEVED. curl exit 56, "CONNECT tunnel failed, response 403" (proxy policy denial). Not routed around.
+- WHO publications item URL (guessed by agent B): timed out at 30 s (curl exit 28). Not used.
+- NICE CG161 falls: replaced by NG249 (CG161 page says so). NG249 used.
+- NICE NG217 (epilepsy) recommendations: chapter extraction returned research and evidence sections only; PubMed used instead.
+- NICE NG126 (miscarriage) recommendations: NOT RETRIEVED (see above).
+- NICE NG28 recommendations: the chapter extraction gave the committee discussion only; the type 2 record cites the committee statement and the scope.
+- PubMed E-utilities: intermittent empty or non-XML responses; retried after pauses; no result missing from a record.
