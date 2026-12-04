@@ -50,3 +50,17 @@ class ReleaseTests(unittest.TestCase):
     def test_missing_reference(self):
         self.entry["source_check_reference"]=""
         with self.assertRaises(ValueError): self.check()
+    def test_blank_reference(self):
+        self.entry["source_check_reference"]="  "
+        with self.assertRaises(ValueError): self.check()
+    def test_reference_wrong_type(self):
+        self.manifest["owner_approval_reference"]=True
+        with self.assertRaises(ValueError): self.check()
+    def test_commit_wrong_type(self):
+        self.manifest["source_commit"]=True
+        with self.assertRaises(ValueError): self.check()
+    def test_symlink(self):
+        link=self.fixture_link if hasattr(self,"fixture_link") else self.root/"records/link.json"
+        link.symlink_to(self.path)
+        self.entry["path"]="records/link.json"
+        with self.assertRaises(ValueError): self.check()
