@@ -99,10 +99,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (10 claims)
+## ibuprofen (13 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
+- `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
+- `med:eye-injuries-nhs` / `ei-n-home`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
+- `med:chickenpox-nhs` / `cp-n-ibu`
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:costochondritis-nhs` / `cost-c3-painkillers`
@@ -111,7 +114,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:fever-medlineplus` / `fev-c6-medicine`
 
-## insulin (45 claims)
+## insulin (49 claims)
 - `med:diabetes-and-pregnancy` / `dp-c1-def`
 - `med:diabetes-and-pregnancy` / `dp-c2-gdm`
 - `med:diabetes-and-pregnancy` / `diabetes-and-pregnancy-coverage`
@@ -148,6 +151,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hypoglycemia-medlineplus` / `hpo-c2-insulin`
 - `med:hypoglycemia-medlineplus` / `hpo-c6-common`
 - `med:hypoglycemia-medlineplus` / `hpo-c7-side`
+- `med:islet-cell-transplantation-medlineplus` / `islet-c1-glucose`
+- `med:islet-cell-transplantation-medlineplus` / `islet-c2-t1`
+- `med:islet-cell-transplantation-medlineplus` / `islet-c3-dangerous`
+- `med:islet-cell-transplantation-medlineplus` / `islet-c5-beta`
 - `med:low-blood-sugar-hypoglycaemia-nhs` / `lbs-n-sym`
 - `med:acute-pancreatitis-nhs` / `ap-c1-pancreas`
 - `med:chronic-pancreatitis-nhs` / `cpan-c2-define`
@@ -158,7 +165,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## iron (20 claims)
+## iron (29 claims)
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:haemochromatosis-nhs` / `hae-n-iron`
 - `med:haemochromatosis-nhs` / `hae-n-late`
@@ -175,7 +182,16 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:iron-deficiency-anaemia-children` / `ida-c4-coverage`
 - `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
 - `med:soil-transmitted-helminth-who` / `sth-c4-children`
+- `med:interstitial-lung-diseases-medlineplus` / `ild-m-types`
 - `med:child-nutrition` / `cn-c3-needs`
+- `med:iron-medlineplus` / `iron-c1-def`
+- `med:iron-medlineplus` / `iron-c2-hb`
+- `med:iron-medlineplus` / `iron-c3-other`
+- `med:iron-medlineplus` / `iron-c4-food`
+- `med:iron-medlineplus` / `iron-c5-enough`
+- `med:iron-medlineplus` / `iron-c6-causes`
+- `med:iron-medlineplus` / `iron-c7-anaemia`
+- `med:iron-medlineplus` / `iron-medlineplus-coverage`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:pregnancy-overview` / `po-c3-nutrients`
 - `med:menstrual-health-who` / `mh-c4-bleeding`
@@ -196,6 +212,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 
 ## magnesium sulfate (1 claims)
 - `med:pre-eclampsia-who-fact-sheet` / `pe-c4-mgso4`
+
+## melatonin (2 claims)
+- `med:jet-lag-nhs` / `jet-n-melatonin`
+- `med:jet-lag-nhs` / `jet-n-nhs-mel`
 
 ## metformin (2 claims)
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
@@ -219,17 +239,21 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (17 claims)
+## paracetamol (21 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
+- `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:broken-nose-nhs` / `bn-c3-painkiller`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
+- `med:eye-injuries-nhs` / `ei-n-home`
 - `med:paracetamol-overdose` / `para-c1-background`
 - `med:paracetamol-overdose` / `para-c2-acetylcysteine`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
+- `med:chickenpox-nhs` / `cp-n-home`
 - `med:chikungunya-who` / `chik-c4-treatment`
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:growing-pains-nhs` / `gp-n-para`
+- `med:kyphosis-nhs` / `kyp-n-meds`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`

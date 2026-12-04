@@ -36,6 +36,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:bowel-cancer` ↔ `med:bowel-cancer-screening` — shared source ids: src-medlineplus-colorectal-cancer, src-nhs-bowel-cancer-screening
 - `med:bowel-cancer` ↔ `med:cancer-overview` — shared source ids: src-nice-ng12
 - `med:bowel-cancer` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
+- `med:bowel-incontinence-medlineplus` ↔ `med:bowel-incontinence-nhs` — duplicate topic; both kept (X-178)
 - `med:bowel-polyps-nhs` ↔ `med:bowel-cancer` — related topic; cross-reference only (X-87)
 - `med:brain-abscess-nhs` ↔ `med:abscess-medlineplus` — related topic; cross-reference only (X-88)
 - `med:brain-aneurysm-nhs` ↔ `med:aneurysms-medlineplus` — related topic; cross-reference only (X-74)
@@ -49,7 +50,9 @@ Two records are listed as related when they cite at least one source in common.
 - `med:bronchitis-nhs` ↔ `med:acute-bronchitis-medlineplus` — duplicate topic; both kept (X-93)
 - `med:cancer-overview` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
 - `med:cardiovascular-disease-nhs` ↔ `med:cardiovascular-diseases-overview` — related topic; cross-reference only (X-120)
+- `med:cellulitis-medlineplus` ↔ `med:cellulitis-nhs` — duplicate topic; both kept (X-170)
 - `med:cervical-cancer-screening-medlineplus` ↔ `med:cervical-screening` — duplicate topic; both kept (X-21)
+- `med:chickenpox-nhs` ↔ `med:chickenpox-medlineplus` — duplicate topic; both kept (X-169)
 - `med:chikungunya-who` ↔ `med:chikungunya-medlineplus` — duplicate topic; both kept (X-38)
 - `med:child-mortality-under-5` ↔ `med:children-under-five-mortality-who` — duplicate topic; both kept (X-30)
 - `med:childhood-immunisation-schedules` ↔ `med:vaccine-preventable-diseases-overview` — shared source ids: src-nhs-vaccinations
@@ -62,6 +65,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:colonic-polyps-medlineplus` ↔ `med:bowel-polyps-nhs` — duplicate topic; both kept (X-112)
 - `med:complementary-and-alternative-medicine` ↔ `med:complementary-and-integrative-medicine` — duplicate topic; both kept (X-16)
 - `med:congenital-heart-disease-nhs` ↔ `med:congenital-heart-defects-medlineplus` — duplicate topic; both kept (X-114)
+- `med:constipation-medlineplus` ↔ `med:constipation-nhs` — duplicate topic; both kept (X-171)
 - `med:coronary-artery-disease-medlineplus` ↔ `med:acute-coronary-syndromes` — related topic; cross-reference only (X-121)
 - `med:coronary-artery-disease-medlineplus` ↔ `med:coronary-heart-disease-nhs` — duplicate topic; both kept (X-113)
 - `med:cough-medlineplus` ↔ `med:cough` — duplicate topic; both kept (X-111)
@@ -90,6 +94,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:drinking-water-who` ↔ `med:drinking-water-medlineplus` — duplicate topic; both kept (X-41)
 - `med:drug-use-and-addiction` ↔ `med:drug-use-and-addiction-overview` — duplicate topic; both kept (X-12)
 - `med:dyslexia-in-adults-nhs` ↔ `med:dyslexia-children` — related topic; cross-reference only (X-125)
+- `med:dystonia-medlineplus` ↔ `med:dystonia-nhs` — duplicate topic; both kept (X-173)
 - `med:early-or-premature-menopause-nhs` ↔ `med:menopause-medlineplus` — related topic; cross-reference only (X-124)
 - `med:eating-disorders-medlineplus` ↔ `med:eating-disorders` — duplicate topic; both kept (X-24)
 - `med:ebola-medlineplus` ↔ `med:ebola-disease-who` — duplicate topic; both kept (X-115)
@@ -100,6 +105,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:enlarged-prostate` ↔ `med:lower-urinary-tract-symptoms-men` — shared source ids: src-nice-cg97
 - `med:enlarged-prostate-bph-medlineplus` ↔ `med:enlarged-prostate` — duplicate topic; both kept (X-117)
 - `med:erectile-dysfunction-nhs` ↔ `med:erectile-dysfunction` — duplicate topic; both kept (X-109)
+- `med:eye-injuries-nhs` ↔ `med:eye-injuries-medlineplus` — duplicate topic; both kept (X-179)
 - `med:fainting-medlineplus` ↔ `med:fainting` — duplicate topic; both kept (X-99)
 - `med:fetal-alcohol-spectrum-disorder-nhs` ↔ `med:fetal-alcohol-spectrum-disorders-medlineplus` — duplicate topic; both kept (X-118)
 - `med:fever-medlineplus` ↔ `med:fever-under-5s` — related topic; cross-reference only (X-126)
@@ -122,6 +128,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:haemophilia` ↔ `med:hemophilia-medlineplus` — duplicate topic; both kept (X-142)
 - `med:haemophilus-influenzae-type-b-hib-nhs` ↔ `med:haemophilus-infections-medlineplus` — related topic; cross-reference only (X-132)
 - `med:hantavirus-who` ↔ `med:hantavirus-nhs` — duplicate topic; both kept (X-44)
+- `med:hay-fever-medlineplus` ↔ `med:hay-fever-nhs` — duplicate topic; both kept (X-176)
 - `med:hay-fever-nhs` ↔ `med:allergic-rhinitis-nhs` — duplicate topic; both kept (X-134)
 - `med:hdl-good-cholesterol-medlineplus` ↔ `med:cholesterol-medlineplus` — related topic; cross-reference only (X-159)
 - `med:head-lice-and-nits-nhs` ↔ `med:head-lice-medlineplus` — duplicate topic; both kept (X-135)
@@ -141,6 +148,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:herbal-medicines-safety` ↔ `med:kava` — shared source ids: src-nhs-herbal-medicines
 - `med:herbal-medicines-safety` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
 - `med:hernia-medlineplus` ↔ `med:umbilical-hernia-nhs` — related topic; cross-reference only (X-145)
+- `med:hernia-nhs` ↔ `med:hernia-medlineplus` — duplicate topic; both kept (X-175)
 - `med:herpes-simplex-virus-who` ↔ `med:herpes-simplex-medlineplus` — duplicate topic; both kept (X-144)
 - `med:herpetic-whitlow-nhs` ↔ `med:herpes-simplex-medlineplus` — related topic; cross-reference only (X-152)
 - `med:hiatal-hernia-medlineplus` ↔ `med:hiatus-hernia-nhs` — duplicate topic; both kept (X-140)
@@ -160,13 +168,22 @@ Two records are listed as related when they cite at least one source in common.
 - `med:hyperthyroidism` ↔ `med:hypothyroidism` — shared source ids: src-nice-ng145
 - `med:hypoglycemia-medlineplus` ↔ `med:low-blood-sugar-hypoglycaemia-nhs` — duplicate topic; both kept (X-164)
 - `med:hypothyroidism-medlineplus` ↔ `med:hypothyroidism` — duplicate topic; both kept (X-160)
+- `med:indoor-air-pollution-medlineplus` ↔ `med:household-air-pollution` — duplicate topic; both kept (X-177)
+- `med:infectious-mononucleosis-medlineplus` ↔ `med:glandular-fever-nhs` — duplicate topic; both kept (X-174)
 - `med:infertility` ↔ `med:infertility-medlineplus` — duplicate topic; both kept (X-46)
 - `med:infertility` ↔ `med:infertility-who` — duplicate topic; both kept (X-46)
 - `med:infertility-medlineplus` ↔ `med:infertility-who` — duplicate topic; both kept (X-46)
 - `med:inflammatory-bowel-disease-nhs` ↔ `med:irritable-bowel-syndrome` — related topic; cross-reference only (X-166)
+- `med:ingrown-hairs-nhs` ↔ `med:ingrown-toenail-nhs` — related topic; cross-reference only (X-180)
+- `med:iron-medlineplus` ↔ `med:iron-deficiency-anaemia-adults` — related topic; cross-reference only (X-181)
 - `med:ischemic-stroke-medlineplus` ↔ `med:stroke-medlineplus` — related topic; cross-reference only (X-60)
 - `med:japanese-encephalitis-who` ↔ `med:japanese-encephalitis-nhs` — duplicate topic; both kept (X-47)
+- `med:jaundice-medlineplus` ↔ `med:jaundice-nhs` — duplicate topic; both kept (X-172)
+- `med:joint-hypermobility-syndrome-nhs` ↔ `med:joint-disorders-medlineplus` — related topic; cross-reference only (X-184)
 - `med:kava` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:kidney-cysts-medlineplus` ↔ `med:autosomal-dominant-polycystic-kidney-disease-nhs` — related topic; cross-reference only (X-182)
+- `med:knee-replacement-medlineplus` ↔ `med:knee-injuries-and-disorders-medlineplus` — related topic; cross-reference only (X-183)
+- `med:laboratory-tests-medlineplus` ↔ `med:kidney-tests-medlineplus` — related topic; cross-reference only (X-185)
 - `med:lazy-eye-nhs` ↔ `med:amblyopia-medlineplus` — duplicate topic; both kept (X-67)
 - `med:lead-poisoning-medlineplus` ↔ `med:lead-poisoning` — duplicate topic; both kept (X-23)
 - `med:leishmaniasis-who` ↔ `med:leishmaniasis-medlineplus` — duplicate topic; both kept (X-48)

@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "cd70aa2",
+ "generated_from_commit": "02faeec",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -1965,8 +1965,10 @@
    "slug": "chickenpox",
    "name": "Chickenpox",
    "url": "https://www.nhs.uk/conditions/chickenpox/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chickenpox-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3357,8 +3359,10 @@
    "slug": "eye-injuries",
    "name": "Eye injuries",
    "url": "https://www.nhs.uk/conditions/eye-injuries/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:eye-injuries-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4332,8 +4336,10 @@
    "slug": "hernia",
    "name": "Hernia",
    "url": "https://www.nhs.uk/conditions/hernia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hernia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4670,8 +4676,10 @@
    "slug": "indigestion",
    "name": "Indigestion",
    "url": "https://www.nhs.uk/conditions/indigestion/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:indigestion-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4682,8 +4690,10 @@
    "slug": "infected-piercings",
    "name": "Infected piercings",
    "url": "https://www.nhs.uk/conditions/infected-piercings/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:infected-piercings-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4722,8 +4732,10 @@
    "slug": "ingrown-hairs",
    "name": "Ingrown hairs",
    "url": "https://www.nhs.uk/conditions/ingrown-hairs/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ingrown-hairs-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4734,8 +4746,10 @@
    "slug": "ingrown-toenail",
    "name": "Ingrown toenail",
    "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ingrown-toenail-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4760,8 +4774,10 @@
    "slug": "insomnia",
    "name": "Insomnia",
    "url": "https://www.nhs.uk/conditions/insomnia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:insomnia-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4772,8 +4788,10 @@
    "slug": "intracranial-hypertension",
    "name": "Intracranial hypertension",
    "url": "https://www.nhs.uk/conditions/intracranial-hypertension/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:intracranial-hypertension-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4826,8 +4844,10 @@
    "slug": "jaundice",
    "name": "Jaundice",
    "url": "https://www.nhs.uk/conditions/jaundice/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:jaundice-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4866,8 +4886,10 @@
    "slug": "jet-lag",
    "name": "Jet lag",
    "url": "https://www.nhs.uk/conditions/jet-lag/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:jet-lag-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4878,8 +4900,10 @@
    "slug": "joint-hypermobility-syndrome",
    "name": "Joint hypermobility syndrome",
    "url": "https://www.nhs.uk/conditions/joint-hypermobility-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:joint-hypermobility-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4890,8 +4914,10 @@
    "slug": "kawasaki-disease",
    "name": "Kawasaki disease",
    "url": "https://www.nhs.uk/conditions/kawasaki-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:kawasaki-disease-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4902,8 +4928,10 @@
    "slug": "keloid-scars",
    "name": "Keloid scars",
    "url": "https://www.nhs.uk/conditions/keloid-scars/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:keloid-scars-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4914,8 +4942,10 @@
    "slug": "keratosis-pilaris",
    "name": "Keratosis pilaris",
    "url": "https://www.nhs.uk/conditions/keratosis-pilaris/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:keratosis-pilaris-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4956,8 +4986,10 @@
    "slug": "kidney-infection",
    "name": "Kidney infection",
    "url": "https://www.nhs.uk/conditions/kidney-infection/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:kidney-infection-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4982,8 +5014,10 @@
    "slug": "klinefelters-syndrome",
    "name": "Klinefelter syndrome",
    "url": "https://www.nhs.uk/conditions/klinefelters-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:klinefelter-syndrome-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4994,8 +5028,10 @@
    "slug": "knocked-out-tooth",
    "name": "Knocked-out tooth",
    "url": "https://www.nhs.uk/conditions/knocked-out-tooth/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:knocked-out-tooth-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5006,8 +5042,10 @@
    "slug": "kyphosis",
    "name": "Kyphosis",
    "url": "https://www.nhs.uk/conditions/kyphosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:kyphosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5018,8 +5056,10 @@
    "slug": "labial-fusion",
    "name": "Labial fusion",
    "url": "https://www.nhs.uk/conditions/labial-fusion/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:labial-fusion-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5030,8 +5070,10 @@
    "slug": "labyrinthitis",
    "name": "Labyrinthitis and vestibular neuritis",
    "url": "https://www.nhs.uk/conditions/labyrinthitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:labyrinthitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5588,8 +5630,10 @@
    "slug": "meniscus-tear",
    "name": "Knee cartilage damage, see Meniscus tear (knee cartilage damage)",
    "url": "https://www.nhs.uk/conditions/meniscus-tear/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:meniscus-tear-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8001,8 +8045,10 @@
    "slug": "temporomandibular-disorder-tmd",
    "name": "Jaw pain, see Temporomandibular disorder (TMD)",
    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:temporomandibular-disorder-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12983,7 +13029,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -13931,12 +13979,12 @@
    "slug": "bowelincontinence",
    "name": "Bowel Incontinence",
    "url": "https://medlineplus.gov/bowelincontinence.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:bowel-incontinence-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:bowel-incontinence-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "digestive system"
   },
@@ -14537,8 +14585,10 @@
    "slug": "cellulitis",
    "name": "Cellulitis",
    "url": "https://medlineplus.gov/cellulitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cellulitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15500,8 +15550,10 @@
    "slug": "constipation",
    "name": "Constipation",
    "url": "https://medlineplus.gov/constipation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:constipation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16566,8 +16618,10 @@
    "slug": "dystonia",
    "name": "Dystonia",
    "url": "https://medlineplus.gov/dystonia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dystonia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17573,7 +17627,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18144,7 +18200,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18168,8 +18226,10 @@
    "slug": "hayfever",
    "name": "Hay Fever",
    "url": "https://medlineplus.gov/hayfever.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hay-fever-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18441,7 +18501,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18899,8 +18961,10 @@
    "slug": "homecareservices",
    "name": "Home Care Services",
    "url": "https://medlineplus.gov/homecareservices.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:home-care-services-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19257,8 +19321,10 @@
    "slug": "indigestion",
    "name": "Indigestion",
    "url": "https://medlineplus.gov/indigestion.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:indigestion-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19269,8 +19335,10 @@
    "slug": "indoorairpollution",
    "name": "Indoor Air Pollution",
    "url": "https://medlineplus.gov/indoorairpollution.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:indoor-air-pollution-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19326,7 +19394,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:infection-control-who"
+   ],
    "safety": "other",
    "body_system": "infection"
   },
@@ -19349,8 +19419,10 @@
    "slug": "infectiousarthritis",
    "name": "Infectious Arthritis",
    "url": "https://medlineplus.gov/infectiousarthritis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:infectious-arthritis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19361,8 +19433,10 @@
    "slug": "infectiousdiseases",
    "name": "Infectious Diseases",
    "url": "https://medlineplus.gov/infectiousdiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:infectious-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19373,8 +19447,10 @@
    "slug": "infectiousmononucleosis",
    "name": "Infectious Mononucleosis",
    "url": "https://medlineplus.gov/infectiousmononucleosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:infectious-mononucleosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19399,8 +19475,10 @@
    "slug": "inhalants",
    "name": "Inhalants",
    "url": "https://medlineplus.gov/inhalants.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:inhalants-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19411,8 +19489,10 @@
    "slug": "inhalationinjuries",
    "name": "Inhalation Injuries",
    "url": "https://medlineplus.gov/inhalationinjuries.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:inhalation-injuries-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19437,8 +19517,10 @@
    "slug": "insomnia",
    "name": "Insomnia",
    "url": "https://medlineplus.gov/insomnia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:insomnia-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19449,8 +19531,10 @@
    "slug": "interstitialcystitis",
    "name": "Interstitial Cystitis",
    "url": "https://medlineplus.gov/interstitialcystitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:interstitial-cystitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19461,8 +19545,10 @@
    "slug": "interstitiallungdiseases",
    "name": "Interstitial Lung Diseases",
    "url": "https://medlineplus.gov/interstitiallungdiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:interstitial-lung-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19513,8 +19599,10 @@
    "slug": "iron",
    "name": "Iron",
    "url": "https://medlineplus.gov/iron.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:iron-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19553,8 +19641,10 @@
    "slug": "isletcelltransplantation",
    "name": "Islet Cell Transplantation",
    "url": "https://medlineplus.gov/isletcelltransplantation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:islet-cell-transplantation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19565,8 +19655,10 @@
    "slug": "itching",
    "name": "Itching",
    "url": "https://medlineplus.gov/itching.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:itching-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19577,8 +19669,10 @@
    "slug": "jaundice",
    "name": "Jaundice",
    "url": "https://medlineplus.gov/jaundice.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:jaundice-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19589,17 +19683,12 @@
    "slug": "jawinjuriesanddisorders",
    "name": "Jaw Injuries and Disorders",
    "url": "https://medlineplus.gov/jawinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus",
-    "med:chest-injuries-and-disorders-medlineplus",
-    "med:elbow-injuries-and-disorders-medlineplus",
-    "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:jaw-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -19608,8 +19697,10 @@
    "slug": "jointdisorders",
    "name": "Joint Disorders",
    "url": "https://medlineplus.gov/jointdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:joint-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19620,8 +19711,10 @@
    "slug": "juvenilearthritis",
    "name": "Juvenile Arthritis",
    "url": "https://medlineplus.gov/juvenilearthritis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:juvenile-arthritis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19646,8 +19739,10 @@
    "slug": "kawasakidisease",
    "name": "Kawasaki Disease",
    "url": "https://medlineplus.gov/kawasakidisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:kawasaki-disease-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19672,8 +19767,10 @@
    "slug": "kidneycysts",
    "name": "Kidney Cysts",
    "url": "https://medlineplus.gov/kidneycysts.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:kidney-cysts-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19684,8 +19781,10 @@
    "slug": "kidneydiseases",
    "name": "Kidney Diseases",
    "url": "https://medlineplus.gov/kidneydiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:kidney-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19696,8 +19795,10 @@
    "slug": "kidneyfailure",
    "name": "Kidney Failure",
    "url": "https://medlineplus.gov/kidneyfailure.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:kidney-failure-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19722,12 +19823,12 @@
    "slug": "kidneytests",
    "name": "Kidney Tests",
    "url": "https://medlineplus.gov/kidneytests.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:chronic-kidney-disease"
+   "covered": true,
+   "cited_by": [
+    "med:kidney-tests-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"
   },
@@ -19736,8 +19837,10 @@
    "slug": "kidneytransplantation",
    "name": "Kidney Transplantation",
    "url": "https://medlineplus.gov/kidneytransplantation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:kidney-transplantation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19748,8 +19851,10 @@
    "slug": "klinefeltersyndrome",
    "name": "Klinefelter Syndrome",
    "url": "https://medlineplus.gov/klinefeltersyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:klinefelter-syndrome-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19760,17 +19865,12 @@
    "slug": "kneeinjuriesanddisorders",
    "name": "Knee Injuries and Disorders",
    "url": "https://medlineplus.gov/kneeinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus",
-    "med:chest-injuries-and-disorders-medlineplus",
-    "med:elbow-injuries-and-disorders-medlineplus",
-    "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -19779,8 +19879,10 @@
    "slug": "kneereplacement",
    "name": "Knee Replacement",
    "url": "https://medlineplus.gov/kneereplacement.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:knee-replacement-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19791,8 +19893,10 @@
    "slug": "laboratorytests",
    "name": "Laboratory Tests",
    "url": "https://medlineplus.gov/laboratorytests.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:laboratory-tests-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19888,7 +19992,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -20107,7 +20213,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:interstitial-lung-diseases-medlineplus"
+   ],
    "safety": "other",
    "body_system": "lungs and breathing"
   },
@@ -21029,7 +21137,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -21160,7 +21270,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -23427,7 +23539,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -23793,7 +23907,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -24594,7 +24710,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -25643,7 +25761,9 @@
     "med:elbow-injuries-and-disorders-medlineplus",
     "med:facial-injuries-and-disorders-medlineplus",
     "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus"
+    "med:hip-injuries-and-disorders-medlineplus",
+    "med:jaw-injuries-and-disorders-medlineplus",
+    "med:knee-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"

@@ -178,6 +178,17 @@ DUPLICATE_PAIRS = [
     ("med:human-papillomavirus", "med:human-papillomavirus-hpv-nhs", "X-162"),
     ("med:hyperglycemia-medlineplus", "med:high-blood-sugar-hyperglycaemia-nhs", "X-163"),
     ("med:hypoglycemia-medlineplus", "med:low-blood-sugar-hypoglycaemia-nhs", "X-164"),
+    ("med:chickenpox-nhs", "med:chickenpox-medlineplus", "X-169"),
+    ("med:cellulitis-medlineplus", "med:cellulitis-nhs", "X-170"),
+    ("med:constipation-medlineplus", "med:constipation-nhs", "X-171"),
+    ("med:jaundice-medlineplus", "med:jaundice-nhs", "X-172"),
+    ("med:dystonia-medlineplus", "med:dystonia-nhs", "X-173"),
+    ("med:infectious-mononucleosis-medlineplus", "med:glandular-fever-nhs", "X-174"),
+    ("med:hernia-nhs", "med:hernia-medlineplus", "X-175"),
+    ("med:hay-fever-medlineplus", "med:hay-fever-nhs", "X-176"),
+    ("med:indoor-air-pollution-medlineplus", "med:household-air-pollution", "X-177"),
+    ("med:bowel-incontinence-medlineplus", "med:bowel-incontinence-nhs", "X-178"),
+    ("med:eye-injuries-nhs", "med:eye-injuries-medlineplus", "X-179"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -241,6 +252,12 @@ RELATED_PAIRS = [
     ("med:inflammatory-bowel-disease-nhs", "med:irritable-bowel-syndrome", "X-166"),
     ("med:how-to-prevent-heart-disease-medlineplus", "med:heart-diseases-medlineplus", "X-167"),
     ("med:hyperparathyroidism-nhs", "med:hypoparathyroidism-nhs", "X-168"),
+    ("med:ingrown-hairs-nhs", "med:ingrown-toenail-nhs", "X-180"),
+    ("med:iron-medlineplus", "med:iron-deficiency-anaemia-adults", "X-181"),
+    ("med:kidney-cysts-medlineplus", "med:autosomal-dominant-polycystic-kidney-disease-nhs", "X-182"),
+    ("med:knee-replacement-medlineplus", "med:knee-injuries-and-disorders-medlineplus", "X-183"),
+    ("med:joint-hypermobility-syndrome-nhs", "med:joint-disorders-medlineplus", "X-184"),
+    ("med:laboratory-tests-medlineplus", "med:kidney-tests-medlineplus", "X-185"),
 ]
 
 

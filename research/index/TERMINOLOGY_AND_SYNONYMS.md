@@ -70,6 +70,7 @@ Terms in parentheses in record titles (as the record writes them).
 - IBS — `med:irritable-bowel-syndrome`
 - impotence — `med:erectile-dysfunction-nhs`
 - jellyfish and others — `med:sea-creature-stings`
+- knee cartilage damage — `med:meniscus-tear-nhs`
 - ME/CFS — `med:chronic-fatigue-syndrome-nhs`
 - MedlinePlus — `med:a1c-medlineplus`
 - MedlinePlus — `med:abdominal-pain-medlineplus`
@@ -153,6 +154,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:bone-infections-medlineplus`
 - MedlinePlus — `med:bone-marrow-transplantation-medlineplus`
 - MedlinePlus — `med:botox-medlineplus`
+- MedlinePlus — `med:bowel-incontinence-medlineplus`
 - MedlinePlus — `med:bowel-movement-medlineplus`
 - MedlinePlus — `med:brain-diseases-medlineplus`
 - MedlinePlus — `med:brain-malformations-medlineplus`
@@ -178,6 +180,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:caregiver-health-medlineplus`
 - MedlinePlus — `med:caregivers-medlineplus`
 - MedlinePlus — `med:carotid-artery-disease-medlineplus`
+- MedlinePlus — `med:cellulitis-medlineplus`
 - MedlinePlus — `med:cervical-cancer-screening-medlineplus`
 - MedlinePlus — `med:cervix-disorders-medlineplus`
 - MedlinePlus — `med:chest-injuries-and-disorders-medlineplus`
@@ -201,6 +204,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:coma-medlineplus`
 - MedlinePlus — `med:compulsive-gambling-medlineplus`
 - MedlinePlus — `med:congenital-heart-defects-medlineplus`
+- MedlinePlus — `med:constipation-medlineplus`
 - MedlinePlus — `med:coping-with-chronic-illness-medlineplus`
 - MedlinePlus — `med:coping-with-disasters-medlineplus`
 - MedlinePlus — `med:coronary-artery-bypass-surgery-medlineplus`
@@ -249,6 +253,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:dry-mouth-medlineplus`
 - MedlinePlus — `med:dual-diagnosis-medlineplus`
 - MedlinePlus — `med:dwarfism-medlineplus`
+- MedlinePlus — `med:dystonia-medlineplus`
 - MedlinePlus — `med:e-cigarettes-medlineplus`
 - MedlinePlus — `med:e-coli-infections-medlineplus`
 - MedlinePlus — `med:ear-disorders-medlineplus`
@@ -321,6 +326,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:haemophilus-infections-medlineplus`
 - MedlinePlus — `med:hair-loss-medlineplus`
 - MedlinePlus — `med:hantavirus-infections-medlineplus`
+- MedlinePlus — `med:hay-fever-medlineplus`
 - MedlinePlus — `med:hdl-good-cholesterol-medlineplus`
 - MedlinePlus — `med:head-and-neck-cancer-medlineplus`
 - MedlinePlus — `med:head-injuries-medlineplus`
@@ -359,6 +365,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:hiv-medlineplus`
 - MedlinePlus — `med:hiv-prep-and-pep-medlineplus`
 - MedlinePlus — `med:hodgkin-lymphoma-medlineplus`
+- MedlinePlus — `med:home-care-services-medlineplus`
 - MedlinePlus — `med:homelessness-and-health-medlineplus`
 - MedlinePlus — `med:hormone-therapy-for-menopause-medlineplus`
 - MedlinePlus — `med:hormones-medlineplus`
@@ -377,11 +384,34 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:hysterectomy-medlineplus`
 - MedlinePlus — `med:immune-system-and-disorders-medlineplus`
 - MedlinePlus — `med:improve-mental-health-medlineplus`
+- MedlinePlus — `med:indoor-air-pollution-medlineplus`
+- MedlinePlus — `med:infectious-arthritis-medlineplus`
+- MedlinePlus — `med:infectious-diseases-medlineplus`
+- MedlinePlus — `med:infectious-mononucleosis-medlineplus`
 - MedlinePlus — `med:infertility-medlineplus`
+- MedlinePlus — `med:inhalants-medlineplus`
+- MedlinePlus — `med:inhalation-injuries-medlineplus`
+- MedlinePlus — `med:interstitial-cystitis-medlineplus`
+- MedlinePlus — `med:interstitial-lung-diseases-medlineplus`
 - MedlinePlus — `med:intestinal-cancer-medlineplus`
+- MedlinePlus — `med:iron-medlineplus`
 - MedlinePlus — `med:ischemic-stroke-medlineplus`
+- MedlinePlus — `med:islet-cell-transplantation-medlineplus`
+- MedlinePlus — `med:itching-medlineplus`
+- MedlinePlus — `med:jaundice-medlineplus`
+- MedlinePlus — `med:jaw-injuries-and-disorders-medlineplus`
+- MedlinePlus — `med:joint-disorders-medlineplus`
+- MedlinePlus — `med:juvenile-arthritis-medlineplus`
 - MedlinePlus — `med:kaposi-sarcoma-medlineplus`
 - MedlinePlus — `med:kidney-cancer-medlineplus`
+- MedlinePlus — `med:kidney-cysts-medlineplus`
+- MedlinePlus — `med:kidney-diseases-medlineplus`
+- MedlinePlus — `med:kidney-failure-medlineplus`
+- MedlinePlus — `med:kidney-tests-medlineplus`
+- MedlinePlus — `med:kidney-transplantation-medlineplus`
+- MedlinePlus — `med:knee-injuries-and-disorders-medlineplus`
+- MedlinePlus — `med:knee-replacement-medlineplus`
+- MedlinePlus — `med:laboratory-tests-medlineplus`
 - MedlinePlus — `med:leishmaniasis-medlineplus`
 - MedlinePlus — `med:leukaemia-medlineplus`
 - MedlinePlus — `med:lewy-body-dementia-medlineplus`
@@ -438,6 +468,9 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus and NHS — `med:huntingtons-disease-medlineplus-nhs`
 - MedlinePlus and NHS — `med:hydrocephalus-medlineplus-nhs`
 - MedlinePlus and NHS — `med:impetigo-medlineplus-nhs`
+- MedlinePlus and NHS — `med:indigestion-medlineplus-nhs`
+- MedlinePlus and NHS — `med:insomnia-medlineplus-nhs`
+- MedlinePlus and NHS — `med:kawasaki-disease-medlineplus-nhs`
 - MedlinePlus and NHS — `med:vaginal-cancer-medlineplus-nhs`
 - MedlinePlus and WHO fact sheet — `med:mental-health-medlineplus-who`
 - MedlinePlus and WHO health topic — `med:cancer-medlineplus-who-topic`
@@ -480,6 +513,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus, NHS — `med:genital-warts`
 - MedlinePlus, NHS — `med:heart-attack-medlineplus-nhs`
 - MedlinePlus, NHS — `med:hepatitis`
+- MedlinePlus, NHS — `med:klinefelter-syndrome-medlineplus-nhs`
 - MedlinePlus, NHS — `med:medication-safety-overview`
 - MedlinePlus, NHS — `med:pulmonary-embolism-medlineplus-nhs`
 - MedlinePlus, NHS, WHO — `med:botulism-medlineplus-nhs-who`
@@ -567,6 +601,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:cervical-spondylosis-nhs`
 - NHS — `med:charles-bonnet-syndrome-nhs`
 - NHS — `med:chest-infection-nhs`
+- NHS — `med:chickenpox-nhs`
 - NHS — `med:chilblains-nhs`
 - NHS — `med:chlamydia-nhs`
 - NHS — `med:cholesteatoma-nhs`
@@ -635,6 +670,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:erythrocytosis-nhs`
 - NHS — `med:erythromelalgia-nhs`
 - NHS — `med:excessive-daytime-sleepiness-hypersomnia-nhs`
+- NHS — `med:eye-injuries-nhs`
 - NHS — `med:face-blindness-nhs`
 - NHS — `med:fainting`
 - NHS — `med:femoral-hernia-nhs`
@@ -677,6 +713,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:henoch-schonlein-purpura-nhs`
 - NHS — `med:herbal-medicines-safety`
 - NHS — `med:hereditary-spastic-paraplegia-nhs`
+- NHS — `med:hernia-nhs`
 - NHS — `med:herpes-simplex-eye-infections-nhs`
 - NHS — `med:herpetic-whitlow-nhs`
 - NHS — `med:hiatus-hernia-nhs`
@@ -691,15 +728,30 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:hypoparathyroidism-nhs`
 - NHS — `med:ichthyosis-nhs`
 - NHS — `med:idiopathic-pulmonary-fibrosis-nhs`
+- NHS — `med:infected-piercings-nhs`
 - NHS — `med:infertility`
 - NHS — `med:inflammatory-bowel-disease-nhs`
+- NHS — `med:ingrown-hairs-nhs`
+- NHS — `med:ingrown-toenail-nhs`
+- NHS — `med:intracranial-hypertension-nhs`
 - NHS — `med:iron-deficiency-anaemia-adults`
 - NHS — `med:japanese-encephalitis-nhs`
+- NHS — `med:jaundice-nhs`
+- NHS — `med:jet-lag-nhs`
+- NHS — `med:joint-hypermobility-syndrome-nhs`
+- NHS — `med:keloid-scars-nhs`
+- NHS — `med:keratosis-pilaris-nhs`
+- NHS — `med:kidney-infection-nhs`
+- NHS — `med:knocked-out-tooth-nhs`
+- NHS — `med:kyphosis-nhs`
+- NHS — `med:labial-fusion-nhs`
+- NHS — `med:labyrinthitis-nhs`
 - NHS — `med:lazy-eye-nhs`
 - NHS — `med:listeriosis-nhs`
 - NHS — `med:low-blood-pressure-nhs`
 - NHS — `med:low-blood-sugar-hypoglycaemia-nhs`
 - NHS — `med:medically-unexplained-symptoms-nhs`
+- NHS — `med:meniscus-tear-nhs`
 - NHS — `med:mouth-ulcers`
 - NHS — `med:nasopharyngeal-cancer-nhs`
 - NHS — `med:nephrotic-syndrome`
@@ -715,6 +767,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:sleep-apnoea-nhs`
 - NHS — `med:sleep-paralysis-nhs`
 - NHS — `med:temporal-arteritis-nhs`
+- NHS — `med:temporomandibular-disorder-nhs`
 - NHS — `med:tension-headaches`
 - NHS — `med:thalassaemia`
 - NHS — `med:tight-foreskin-phimosis-nhs`
@@ -829,6 +882,7 @@ Terms in parentheses in record titles (as the record writes them).
 - WHO — `med:household-air-pollution`
 - WHO — `med:human-papillomavirus`
 - WHO — `med:infant-young-child-feeding`
+- WHO — `med:infection-control-who`
 - WHO — `med:lead-poisoning`
 - WHO — `med:malnutrition`
 - WHO — `med:maternal-mortality`

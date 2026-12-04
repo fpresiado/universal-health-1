@@ -941,6 +941,11 @@
    "title": "Bowel cancer screening: home test and age range (NHS)"
   },
   {
+   "file": "research/records/gastroenterology/med-bowel-incontinence-medlineplus.json",
+   "record": "med:bowel-incontinence-medlineplus",
+   "title": "Bowel incontinence (MedlinePlus)"
+  },
+  {
    "file": "research/records/gastroenterology/med-bowel-incontinence-nhs.json",
    "record": "med:bowel-incontinence-nhs",
    "title": "Bowel incontinence (NHS)"
@@ -1281,6 +1286,11 @@
    "title": "Cavernoma (NHS)"
   },
   {
+   "file": "research/records/infectious-disease/med-cellulitis-medlineplus.json",
+   "record": "med:cellulitis-medlineplus",
+   "title": "Cellulitis (MedlinePlus)"
+  },
+  {
    "file": "research/records/infectious-disease/med-cellulitis-nhs.json",
    "record": "med:cellulitis-nhs",
    "title": "Cellulitis (NHS)"
@@ -1359,6 +1369,11 @@
    "file": "research/records/infectious-disease/med-chickenpox-medlineplus.json",
    "record": "med:chickenpox-medlineplus",
    "title": "Chickenpox (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-chickenpox-nhs.json",
+   "record": "med:chickenpox-nhs",
+   "title": "Chickenpox (NHS)"
   },
   {
    "file": "research/records/infectious-disease/med-chikungunya-medlineplus.json",
@@ -1784,6 +1799,11 @@
    "file": "research/records/ophthalmology/med-conjunctivitis-nhs.json",
    "record": "med:conjunctivitis-nhs",
    "title": "Conjunctivitis (NHS)"
+  },
+  {
+   "file": "research/records/gastroenterology/med-constipation-medlineplus.json",
+   "record": "med:constipation-medlineplus",
+   "title": "Constipation (MedlinePlus)"
   },
   {
    "file": "research/records/gastroenterology/med-constipation-nhs.json",
@@ -2381,6 +2401,11 @@
    "title": "Dyspraxia in adults (NHS)"
   },
   {
+   "file": "research/records/neurological/med-dystonia-medlineplus.json",
+   "record": "med:dystonia-medlineplus",
+   "title": "Dystonia (MedlinePlus)"
+  },
+  {
    "file": "research/records/neurological/med-dystonia-nhs.json",
    "record": "med:dystonia-nhs",
    "title": "Dystonia (NHS)"
@@ -2699,6 +2724,11 @@
    "file": "research/records/emergency-injury/med-eye-injuries-medlineplus.json",
    "record": "med:eye-injuries-medlineplus",
    "title": "Eye injuries (MedlinePlus)"
+  },
+  {
+   "file": "research/records/emergency-injury/med-eye-injuries-nhs.json",
+   "record": "med:eye-injuries-nhs",
+   "title": "Eye injuries (NHS)"
   },
   {
    "file": "research/records/vision/med-eye-movement-disorders-medlineplus.json",
@@ -3276,6 +3306,11 @@
    "title": "Hantavirus infections (MedlinePlus)"
   },
   {
+   "file": "research/records/allergy/med-hay-fever-medlineplus.json",
+   "record": "med:hay-fever-medlineplus",
+   "title": "Hay fever (MedlinePlus)"
+  },
+  {
    "file": "research/records/allergy/med-hay-fever-nhs.json",
    "record": "med:hay-fever-nhs",
    "title": "Hay fever (NHS)"
@@ -3546,6 +3581,11 @@
    "title": "Hernia (MedlinePlus)"
   },
   {
+   "file": "research/records/gastrointestinal/med-hernia-nhs.json",
+   "record": "med:hernia-nhs",
+   "title": "Hernia (NHS)"
+  },
+  {
    "file": "research/records/musculoskeletal/med-herniated-disk-medlineplus.json",
    "record": "med:herniated-disk-medlineplus",
    "title": "Herniated disk (MedlinePlus)"
@@ -3689,6 +3729,11 @@
    "file": "research/records/oncology/med-hodgkin-lymphoma-medlineplus.json",
    "record": "med:hodgkin-lymphoma-medlineplus",
    "title": "Hodgkin lymphoma (MedlinePlus)"
+  },
+  {
+   "file": "research/records/social-care/med-home-care-services-medlineplus.json",
+   "record": "med:home-care-services-medlineplus",
+   "title": "Home care services (MedlinePlus)"
   },
   {
    "file": "research/records/social-care/med-homelessness-and-health-medlineplus.json",
@@ -3876,6 +3921,16 @@
    "title": "Impetigo (MedlinePlus and NHS)"
   },
   {
+   "file": "research/records/gastrointestinal/med-indigestion-medlineplus-nhs.json",
+   "record": "med:indigestion-medlineplus-nhs",
+   "title": "Indigestion (MedlinePlus and NHS)"
+  },
+  {
+   "file": "research/records/environmental-health/med-indoor-air-pollution-medlineplus.json",
+   "record": "med:indoor-air-pollution-medlineplus",
+   "title": "Indoor air pollution (MedlinePlus)"
+  },
+  {
    "file": "research/records/adolescent-paediatric/med-infant-and-newborn-care.json",
    "record": "med:infant-and-newborn-care",
    "title": "Infant and newborn care"
@@ -3901,9 +3956,34 @@
    "title": "Infant safe sleep and SIDS: AAP and NHS statements (CDC pages returned HTTP 404)"
   },
   {
+   "file": "research/records/dermatology/med-infected-piercings-nhs.json",
+   "record": "med:infected-piercings-nhs",
+   "title": "Infected piercings (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-infection-control-who.json",
+   "record": "med:infection-control-who",
+   "title": "Infection control (WHO)"
+  },
+  {
    "file": "research/records/infectious-disease/med-infections-and-pregnancy.json",
    "record": "med:infections-and-pregnancy",
    "title": "Infections and pregnancy"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-infectious-arthritis-medlineplus.json",
+   "record": "med:infectious-arthritis-medlineplus",
+   "title": "Infectious arthritis (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-infectious-diseases-medlineplus.json",
+   "record": "med:infectious-diseases-medlineplus",
+   "title": "Infectious diseases (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-infectious-mononucleosis-medlineplus.json",
+   "record": "med:infectious-mononucleosis-medlineplus",
+   "title": "Infectious mononucleosis (MedlinePlus)"
   },
   {
    "file": "research/records/womens-health/med-infertility-medlineplus.json",
@@ -3931,6 +4011,26 @@
    "title": "Influenza (avian and other zoonotic) (WHO fact sheet)"
   },
   {
+   "file": "research/records/dermatology/med-ingrown-hairs-nhs.json",
+   "record": "med:ingrown-hairs-nhs",
+   "title": "Ingrown hairs (NHS)"
+  },
+  {
+   "file": "research/records/dermatology/med-ingrown-toenail-nhs.json",
+   "record": "med:ingrown-toenail-nhs",
+   "title": "Ingrown toenail (NHS)"
+  },
+  {
+   "file": "research/records/substance-use/med-inhalants-medlineplus.json",
+   "record": "med:inhalants-medlineplus",
+   "title": "Inhalants (MedlinePlus)"
+  },
+  {
+   "file": "research/records/emergency-injury/med-inhalation-injuries-medlineplus.json",
+   "record": "med:inhalation-injuries-medlineplus",
+   "title": "Inhalation injuries (MedlinePlus)"
+  },
+  {
    "file": "research/records/emergency-injury/med-injuries-violence-who.json",
    "record": "med:injuries-violence-who",
    "title": "Injuries and violence (WHO fact sheet)"
@@ -3939,6 +4039,21 @@
    "file": "research/records/emergency-injury/med-insect-bites-and-stings.json",
    "record": "med:insect-bites-and-stings",
    "title": "Insect bites and stings"
+  },
+  {
+   "file": "research/records/mental-health/med-insomnia-medlineplus-nhs.json",
+   "record": "med:insomnia-medlineplus-nhs",
+   "title": "Insomnia (MedlinePlus and NHS)"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-interstitial-cystitis-medlineplus.json",
+   "record": "med:interstitial-cystitis-medlineplus",
+   "title": "Interstitial cystitis (MedlinePlus)"
+  },
+  {
+   "file": "research/records/lungs-and-breathing/med-interstitial-lung-diseases-medlineplus.json",
+   "record": "med:interstitial-lung-diseases-medlineplus",
+   "title": "Interstitial lung diseases (MedlinePlus)"
   },
   {
    "file": "research/records/oncology/med-intestinal-cancer-medlineplus.json",
@@ -3951,6 +4066,11 @@
    "title": "Intimate partner violence"
   },
   {
+   "file": "research/records/neurological/med-intracranial-hypertension-nhs.json",
+   "record": "med:intracranial-hypertension-nhs",
+   "title": "Intracranial hypertension (NHS)"
+  },
+  {
    "file": "research/records/reproductive-maternal-neonatal/med-intrauterine-devices-who.json",
    "record": "med:intrauterine-devices-who",
    "title": "Intrauterine devices (WHO fact sheet)"
@@ -3959,6 +4079,11 @@
    "file": "research/records/environmental-occupational/med-ionizing-radiation-who.json",
    "record": "med:ionizing-radiation-who",
    "title": "Ionizing radiation (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/nutrition/med-iron-medlineplus.json",
+   "record": "med:iron-medlineplus",
+   "title": "Iron (MedlinePlus)"
   },
   {
    "file": "research/records/haematology/med-iron-deficiency-anaemia-children.json",
@@ -3981,6 +4106,16 @@
    "title": "Ischemic stroke (MedlinePlus)"
   },
   {
+   "file": "research/records/endocrinology/med-islet-cell-transplantation-medlineplus.json",
+   "record": "med:islet-cell-transplantation-medlineplus",
+   "title": "Islet cell transplantation (MedlinePlus)"
+  },
+  {
+   "file": "research/records/symptoms/med-itching-medlineplus.json",
+   "record": "med:itching-medlineplus",
+   "title": "Itching (MedlinePlus)"
+  },
+  {
    "file": "research/records/infectious-disease/med-japanese-encephalitis-nhs.json",
    "record": "med:japanese-encephalitis-nhs",
    "title": "Japanese encephalitis (NHS)"
@@ -3991,9 +4126,44 @@
    "title": "Japanese encephalitis (WHO fact sheet)"
   },
   {
+   "file": "research/records/gastroenterology/med-jaundice-medlineplus.json",
+   "record": "med:jaundice-medlineplus",
+   "title": "Jaundice (MedlinePlus)"
+  },
+  {
+   "file": "research/records/gastroenterology/med-jaundice-nhs.json",
+   "record": "med:jaundice-nhs",
+   "title": "Jaundice (NHS)"
+  },
+  {
    "file": "research/records/reproductive-maternal-neonatal/med-jaundice-babies.json",
    "record": "med:jaundice-babies",
    "title": "Jaundice in babies"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-jaw-injuries-and-disorders-medlineplus.json",
+   "record": "med:jaw-injuries-and-disorders-medlineplus",
+   "title": "Jaw injuries and disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/travel-medicine/med-jet-lag-nhs.json",
+   "record": "med:jet-lag-nhs",
+   "title": "Jet lag (NHS)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-joint-disorders-medlineplus.json",
+   "record": "med:joint-disorders-medlineplus",
+   "title": "Joint disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-joint-hypermobility-syndrome-nhs.json",
+   "record": "med:joint-hypermobility-syndrome-nhs",
+   "title": "Joint hypermobility syndrome (NHS)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-juvenile-arthritis-medlineplus.json",
+   "record": "med:juvenile-arthritis-medlineplus",
+   "title": "Juvenile arthritis (MedlinePlus)"
   },
   {
    "file": "research/records/oncology/med-kaposi-sarcoma-medlineplus.json",
@@ -4006,9 +4176,29 @@
    "title": "Kava: documented liver harm, traditional use and safety segments"
   },
   {
+   "file": "research/records/heart-and-circulation/med-kawasaki-disease-medlineplus-nhs.json",
+   "record": "med:kawasaki-disease-medlineplus-nhs",
+   "title": "Kawasaki disease (MedlinePlus and NHS)"
+  },
+  {
+   "file": "research/records/dermatology/med-keloid-scars-nhs.json",
+   "record": "med:keloid-scars-nhs",
+   "title": "Keloid scars (NHS)"
+  },
+  {
+   "file": "research/records/dermatology/med-keratosis-pilaris-nhs.json",
+   "record": "med:keratosis-pilaris-nhs",
+   "title": "Keratosis pilaris (NHS)"
+  },
+  {
    "file": "research/records/oncology/med-kidney-cancer-medlineplus.json",
    "record": "med:kidney-cancer-medlineplus",
    "title": "Kidney cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-kidney-cysts-medlineplus.json",
+   "record": "med:kidney-cysts-medlineplus",
+   "title": "Kidney cysts (MedlinePlus)"
   },
   {
    "file": "research/records/renal-urological/med-kidney-disease-who.json",
@@ -4016,9 +4206,74 @@
    "title": "Kidney disease (WHO fact sheet)"
   },
   {
+   "file": "research/records/kidneys-and-urinary/med-kidney-diseases-medlineplus.json",
+   "record": "med:kidney-diseases-medlineplus",
+   "title": "Kidney diseases (MedlinePlus)"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-kidney-failure-medlineplus.json",
+   "record": "med:kidney-failure-medlineplus",
+   "title": "Kidney failure (MedlinePlus)"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-kidney-infection-nhs.json",
+   "record": "med:kidney-infection-nhs",
+   "title": "Kidney infection (NHS)"
+  },
+  {
    "file": "research/records/renal-urological/med-kidney-stones.json",
    "record": "med:kidney-stones",
    "title": "Kidney stones: definition, symptoms, diagnosis, causes and recurrence risk, treatment overview, prevention, when to seek help"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-kidney-tests-medlineplus.json",
+   "record": "med:kidney-tests-medlineplus",
+   "title": "Kidney tests (MedlinePlus)"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-kidney-transplantation-medlineplus.json",
+   "record": "med:kidney-transplantation-medlineplus",
+   "title": "Kidney transplantation (MedlinePlus)"
+  },
+  {
+   "file": "research/records/genetics/med-klinefelter-syndrome-medlineplus-nhs.json",
+   "record": "med:klinefelter-syndrome-medlineplus-nhs",
+   "title": "Klinefelter syndrome (MedlinePlus, NHS)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-knee-injuries-and-disorders-medlineplus.json",
+   "record": "med:knee-injuries-and-disorders-medlineplus",
+   "title": "Knee injuries and disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-knee-replacement-medlineplus.json",
+   "record": "med:knee-replacement-medlineplus",
+   "title": "Knee replacement (MedlinePlus)"
+  },
+  {
+   "file": "research/records/dental-oral-health/med-knocked-out-tooth-nhs.json",
+   "record": "med:knocked-out-tooth-nhs",
+   "title": "Knocked-out tooth (NHS)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-kyphosis-nhs.json",
+   "record": "med:kyphosis-nhs",
+   "title": "Kyphosis (NHS)"
+  },
+  {
+   "file": "research/records/womens-health/med-labial-fusion-nhs.json",
+   "record": "med:labial-fusion-nhs",
+   "title": "Labial fusion (NHS)"
+  },
+  {
+   "file": "research/records/pathology/med-laboratory-tests-medlineplus.json",
+   "record": "med:laboratory-tests-medlineplus",
+   "title": "Laboratory tests (MedlinePlus)"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-labyrinthitis-nhs.json",
+   "record": "med:labyrinthitis-nhs",
+   "title": "Labyrinthitis and vestibular neuritis (NHS)"
   },
   {
    "file": "research/records/infectious-disease/med-lassa-fever-who.json",
@@ -4209,6 +4464,11 @@
    "file": "research/records/infectious-disease/med-meningitis.json",
    "record": "med:meningitis",
    "title": "Meningitis: definition, causes, belt surveillance figures and NICE NG240 scope (WHO, NICE NG240, NHS)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-meniscus-tear-nhs.json",
+   "record": "med:meniscus-tear-nhs",
+   "title": "Meniscus tear (knee cartilage damage) (NHS)"
   },
   {
    "file": "research/records/womens-health/med-menopause-medlineplus.json",
@@ -5241,6 +5501,11 @@
    "title": "Temporal arteritis (NHS)"
   },
   {
+   "file": "research/records/dental-oral-health/med-temporomandibular-disorder-nhs.json",
+   "record": "med:temporomandibular-disorder-nhs",
+   "title": "Temporomandibular disorder (NHS)"
+  },
+  {
    "file": "research/records/symptoms/med-tension-headaches.json",
    "record": "med:tension-headaches",
    "title": "Tension headaches: commonness, self-care with painkillers, GP referral and duration (NHS)"
@@ -5741,6 +6006,12 @@
    ]
   },
   {
+   "a": "med:bowel-incontinence-medlineplus",
+   "b": "med:bowel-incontinence-nhs",
+   "reason": "duplicate topic; both kept (X-178)",
+   "shared_sources": []
+  },
+  {
    "a": "med:bowel-polyps-nhs",
    "b": "med:bowel-cancer",
    "reason": "related topic; cross-reference only (X-87)",
@@ -5820,9 +6091,21 @@
    "shared_sources": []
   },
   {
+   "a": "med:cellulitis-medlineplus",
+   "b": "med:cellulitis-nhs",
+   "reason": "duplicate topic; both kept (X-170)",
+   "shared_sources": []
+  },
+  {
    "a": "med:cervical-cancer-screening-medlineplus",
    "b": "med:cervical-screening",
    "reason": "duplicate topic; both kept (X-21)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:chickenpox-nhs",
+   "b": "med:chickenpox-medlineplus",
+   "reason": "duplicate topic; both kept (X-169)",
    "shared_sources": []
   },
   {
@@ -5896,6 +6179,12 @@
    "a": "med:congenital-heart-disease-nhs",
    "b": "med:congenital-heart-defects-medlineplus",
    "reason": "duplicate topic; both kept (X-114)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:constipation-medlineplus",
+   "b": "med:constipation-nhs",
+   "reason": "duplicate topic; both kept (X-171)",
    "shared_sources": []
   },
   {
@@ -6081,6 +6370,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:dystonia-medlineplus",
+   "b": "med:dystonia-nhs",
+   "reason": "duplicate topic; both kept (X-173)",
+   "shared_sources": []
+  },
+  {
    "a": "med:early-or-premature-menopause-nhs",
    "b": "med:menopause-medlineplus",
    "reason": "related topic; cross-reference only (X-124)",
@@ -6139,6 +6434,12 @@
    "a": "med:erectile-dysfunction-nhs",
    "b": "med:erectile-dysfunction",
    "reason": "duplicate topic; both kept (X-109)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:eye-injuries-nhs",
+   "b": "med:eye-injuries-medlineplus",
+   "reason": "duplicate topic; both kept (X-179)",
    "shared_sources": []
   },
   {
@@ -6282,6 +6583,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:hay-fever-medlineplus",
+   "b": "med:hay-fever-nhs",
+   "reason": "duplicate topic; both kept (X-176)",
+   "shared_sources": []
+  },
+  {
    "a": "med:hay-fever-nhs",
    "b": "med:allergic-rhinitis-nhs",
    "reason": "duplicate topic; both kept (X-134)",
@@ -6401,6 +6708,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:hernia-nhs",
+   "b": "med:hernia-medlineplus",
+   "reason": "duplicate topic; both kept (X-175)",
+   "shared_sources": []
+  },
+  {
    "a": "med:herpes-simplex-virus-who",
    "b": "med:herpes-simplex-medlineplus",
    "reason": "duplicate topic; both kept (X-144)",
@@ -6516,6 +6829,18 @@
    "shared_sources": []
   },
   {
+   "a": "med:indoor-air-pollution-medlineplus",
+   "b": "med:household-air-pollution",
+   "reason": "duplicate topic; both kept (X-177)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:infectious-mononucleosis-medlineplus",
+   "b": "med:glandular-fever-nhs",
+   "reason": "duplicate topic; both kept (X-174)",
+   "shared_sources": []
+  },
+  {
    "a": "med:infertility",
    "b": "med:infertility-medlineplus",
    "reason": "duplicate topic; both kept (X-46)",
@@ -6540,6 +6865,18 @@
    "shared_sources": []
   },
   {
+   "a": "med:ingrown-hairs-nhs",
+   "b": "med:ingrown-toenail-nhs",
+   "reason": "related topic; cross-reference only (X-180)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:iron-medlineplus",
+   "b": "med:iron-deficiency-anaemia-adults",
+   "reason": "related topic; cross-reference only (X-181)",
+   "shared_sources": []
+  },
+  {
    "a": "med:ischemic-stroke-medlineplus",
    "b": "med:stroke-medlineplus",
    "reason": "related topic; cross-reference only (X-60)",
@@ -6552,11 +6889,41 @@
    "shared_sources": []
   },
   {
+   "a": "med:jaundice-medlineplus",
+   "b": "med:jaundice-nhs",
+   "reason": "duplicate topic; both kept (X-172)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:joint-hypermobility-syndrome-nhs",
+   "b": "med:joint-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-184)",
+   "shared_sources": []
+  },
+  {
    "a": "med:kava",
    "b": "med:st-johns-wort",
    "shared_sources": [
     "src-nhs-herbal-medicines"
    ]
+  },
+  {
+   "a": "med:kidney-cysts-medlineplus",
+   "b": "med:autosomal-dominant-polycystic-kidney-disease-nhs",
+   "reason": "related topic; cross-reference only (X-182)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:knee-replacement-medlineplus",
+   "b": "med:knee-injuries-and-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-183)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:laboratory-tests-medlineplus",
+   "b": "med:kidney-tests-medlineplus",
+   "reason": "related topic; cross-reference only (X-185)",
+   "shared_sources": []
   },
   {
    "a": "med:lazy-eye-nhs",
@@ -6801,8 +7168,20 @@
     "record": "med:atopic-eczema"
    },
    {
+    "claim": "ip-n-gp",
+    "record": "med:infected-piercings-nhs"
+   },
+   {
+    "claim": "lab-n-urgent",
+    "record": "med:labyrinthitis-nhs"
+   },
+   {
     "claim": "concussion-nhs-coverage",
     "record": "med:concussion-nhs"
+   },
+   {
+    "claim": "ei-n-gp",
+    "record": "med:eye-injuries-nhs"
    },
    {
     "claim": "t2d-c9-emergency",
@@ -6825,6 +7204,10 @@
     "record": "med:cyclical-vomiting-syndrome-nhs"
    },
    {
+    "claim": "jau-n-urgent",
+    "record": "med:jaundice-nhs"
+   },
+   {
     "claim": "dia-c7-when-to-seek-help",
     "record": "med:diarrhoea"
    },
@@ -6833,12 +7216,20 @@
     "record": "med:gastro-oesophageal-reflux-disease"
    },
    {
+    "claim": "hn-n-111",
+    "record": "med:hernia-nhs"
+   },
+   {
     "claim": "fa-c3-urgent-advice",
     "record": "med:falls"
    },
    {
     "claim": "cel-c2-urgent",
     "record": "med:cellulitis-nhs"
+   },
+   {
+    "claim": "cp-n-urgent",
+    "record": "med:chickenpox-nhs"
    },
    {
     "claim": "dysentery-nhs-coverage",
@@ -6859,6 +7250,10 @@
    {
     "claim": "yf-c6-urgent",
     "record": "med:yellow-fever-nhs-who"
+   },
+   {
+    "claim": "ki-n-111",
+    "record": "med:kidney-infection-nhs"
    },
    {
     "claim": "bronchitis-nhs-coverage",
@@ -7041,6 +7436,18 @@
     "record": "med:animal-and-human-bites"
    },
    {
+    "claim": "ei-n-aande",
+    "record": "med:eye-injuries-nhs"
+   },
+   {
+    "claim": "ei-n-sight",
+    "record": "med:eye-injuries-nhs"
+   },
+   {
+    "claim": "ei-n-drive",
+    "record": "med:eye-injuries-nhs"
+   },
+   {
     "claim": "hyp-c2-emergency",
     "record": "med:hypothermia"
    },
@@ -7103,6 +7510,10 @@
    {
     "claim": "tb-c9-emergency",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "ki-n-999",
+    "record": "med:kidney-infection-nhs"
    },
    {
     "claim": "bronchitis-nhs-coverage",
@@ -7215,6 +7626,18 @@
     "record": "med:concussion-nhs"
    },
    {
+    "claim": "ei-n-aande",
+    "record": "med:eye-injuries-nhs"
+   },
+   {
+    "claim": "ei-n-sight",
+    "record": "med:eye-injuries-nhs"
+   },
+   {
+    "claim": "ei-n-drive",
+    "record": "med:eye-injuries-nhs"
+   },
+   {
     "claim": "sb-c2-999",
     "record": "med:snake-bites"
    },
@@ -7243,6 +7666,10 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "ki-n-999",
+    "record": "med:kidney-infection-nhs"
+   },
+   {
     "claim": "bc-c4-emergency",
     "record": "med:bakers-cyst-nhs"
    },
@@ -7261,6 +7688,10 @@
    {
     "claim": "lbp-c8-when-to-seek-help",
     "record": "med:low-back-pain"
+   },
+   {
+    "claim": "mt-n-999",
+    "record": "med:meniscus-tear-nhs"
    },
    {
     "claim": "gbs2-c6-ae",
@@ -7323,6 +7754,10 @@
    {
     "claim": "sat-c5-rosier",
     "record": "med:stroke-and-tia"
+   },
+   {
+    "claim": "kot-n-emergency",
+    "record": "med:knocked-out-tooth-nhs"
    },
    {
     "claim": "erythema-multiforme-nhs-coverage",
@@ -7595,8 +8030,20 @@
     "record": "med:erythema-multiforme-nhs"
    },
    {
+    "claim": "ip-n-gp",
+    "record": "med:infected-piercings-nhs"
+   },
+   {
+    "claim": "lab-n-urgent",
+    "record": "med:labyrinthitis-nhs"
+   },
+   {
     "claim": "co-c4-urgent",
     "record": "med:concussion-nhs"
+   },
+   {
+    "claim": "ei-n-gp",
+    "record": "med:eye-injuries-nhs"
    },
    {
     "claim": "t1d-c7-ketoacidosis-emergency",
@@ -7625,6 +8072,18 @@
    {
     "claim": "bowel-polyps-nhs-coverage",
     "record": "med:bowel-polyps-nhs"
+   },
+   {
+    "claim": "jau-n-serious",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jau-n-urgent",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "hn-n-111",
+    "record": "med:hernia-nhs"
    },
    {
     "claim": "ea-c11-urgent",
@@ -7681,6 +8140,10 @@
    {
     "claim": "lbp-c8-when-to-seek-help",
     "record": "med:low-back-pain"
+   },
+   {
+    "claim": "meniscus-tear-nhs-coverage",
+    "record": "med:meniscus-tear-nhs"
    },
    {
     "claim": "enc-n-life",
@@ -7805,6 +8268,7 @@
   "allergy": [
    "med:allergic-rhinitis-nhs",
    "med:allergies-nhs",
+   "med:hay-fever-medlineplus",
    "med:hay-fever-nhs"
   ],
   "cardiovascular": [
@@ -7889,12 +8353,14 @@
    "med:dentures-medlineplus",
    "med:dry-mouth-medlineplus",
    "med:gum-disease",
+   "med:knocked-out-tooth-nhs",
    "med:mouth-ulcers",
    "med:noma-who",
    "med:oral-health-local-approaches",
    "med:oral-health-who",
    "med:sealant-versus-fluoride-varnish",
-   "med:sugars-dental-caries-who"
+   "med:sugars-dental-caries-who",
+   "med:temporomandibular-disorder-nhs"
   ],
   "dermatology": [
    "med:acanthosis-nigricans-nhs",
@@ -7924,6 +8390,11 @@
    "med:hidradenitis-suppurativa-nhs",
    "med:hives",
    "med:ichthyosis-nhs",
+   "med:infected-piercings-nhs",
+   "med:ingrown-hairs-nhs",
+   "med:ingrown-toenail-nhs",
+   "med:keloid-scars-nhs",
+   "med:keratosis-pilaris-nhs",
    "med:psoriasis",
    "med:ringworm-who",
    "med:rosacea",
@@ -7943,7 +8414,8 @@
    "med:glue-ear-nhs",
    "med:hearing-aids-medlineplus",
    "med:hearing-disorders-and-deafness-medlineplus",
-   "med:hyperacusis-nhs"
+   "med:hyperacusis-nhs",
+   "med:labyrinthitis-nhs"
   ],
   "emergency-injury": [
    "med:acid-and-chemical-burns",
@@ -7967,6 +8439,7 @@
    "med:electrical-injuries-medlineplus",
    "med:emergency-medical-services",
    "med:eye-injuries-medlineplus",
+   "med:eye-injuries-nhs",
    "med:facial-injuries-and-disorders-medlineplus",
    "med:first-aid-medlineplus",
    "med:floods-medlineplus",
@@ -7976,6 +8449,7 @@
    "med:heat-illness-medlineplus",
    "med:hurricanes-medlineplus",
    "med:hypothermia",
+   "med:inhalation-injuries-medlineplus",
    "med:injuries-violence-who",
    "med:insect-bites-and-stings",
    "med:mosquito-bites",
@@ -8036,11 +8510,13 @@
    "med:hypoglycemia-medlineplus",
    "med:hypoparathyroidism-nhs",
    "med:hypothyroidism-medlineplus",
+   "med:islet-cell-transplantation-medlineplus",
    "med:low-blood-sugar-hypoglycaemia-nhs"
   ],
   "environmental-health": [
    "med:air-pollution-medlineplus",
    "med:electromagnetic-fields-medlineplus",
+   "med:indoor-air-pollution-medlineplus",
    "med:wildfires-medlineplus-who"
   ],
   "environmental-occupational": [
@@ -8090,6 +8566,7 @@
    "med:anal-disorders-medlineplus",
    "med:anal-fistula-nhs",
    "med:bile-duct-diseases-medlineplus",
+   "med:bowel-incontinence-medlineplus",
    "med:bowel-incontinence-nhs",
    "med:bowel-movement-medlineplus",
    "med:bowel-polyps-nhs",
@@ -8097,6 +8574,7 @@
    "med:cirrhosis-medlineplus-nhs",
    "med:colonic-polyps-medlineplus",
    "med:colonoscopy-medlineplus",
+   "med:constipation-medlineplus",
    "med:constipation-nhs",
    "med:crohns-disease-medlineplus-nhs",
    "med:cyclical-vomiting-syndrome-nhs",
@@ -8104,7 +8582,9 @@
    "med:diverticulosis-and-diverticulitis-medlineplus",
    "med:eosinophilic-esophagitis-medlineplus",
    "med:esophagus-disorders-medlineplus",
-   "med:femoral-hernia-nhs"
+   "med:femoral-hernia-nhs",
+   "med:jaundice-medlineplus",
+   "med:jaundice-nhs"
   ],
   "gastrointestinal": [
    "med:appendicitis",
@@ -8127,9 +8607,11 @@
    "med:helicobacter-pylori-infections-medlineplus",
    "med:hemorrhoids-medlineplus",
    "med:hernia-medlineplus",
+   "med:hernia-nhs",
    "med:hiatal-hernia-medlineplus",
    "med:hiatus-hernia-nhs",
    "med:hirschsprungs-disease-nhs",
+   "med:indigestion-medlineplus-nhs",
    "med:inflammatory-bowel-disease-nhs",
    "med:irritable-bowel-syndrome",
    "med:mycotoxins-who",
@@ -8153,7 +8635,8 @@
    "med:fragile-x-syndrome-medlineplus",
    "med:genes-and-gene-therapy-medlineplus",
    "med:genetic-disorders-medlineplus",
-   "med:genetic-testing-medlineplus"
+   "med:genetic-testing-medlineplus",
+   "med:klinefelter-syndrome-medlineplus-nhs"
   ],
   "geriatric": [
    "med:ageing-and-health",
@@ -8221,6 +8704,7 @@
    "med:arteriovenous-malformations-medlineplus",
    "med:atherosclerosis-medlineplus-nhs",
    "med:heart-rhythm-problems-nhs",
+   "med:kawasaki-disease-medlineplus-nhs",
    "med:oedema-nhs"
   ],
   "immunisation": [
@@ -8278,9 +8762,11 @@
    "med:campylobacter-infections-medlineplus",
    "med:campylobacter-who",
    "med:candidiasis-who",
+   "med:cellulitis-medlineplus",
    "med:cellulitis-nhs",
    "med:chagas-disease-who",
    "med:chickenpox-medlineplus",
+   "med:chickenpox-nhs",
    "med:chikungunya-medlineplus",
    "med:chikungunya-who",
    "med:chlamydia-nhs",
@@ -8350,7 +8836,10 @@
    "med:hiv",
    "med:htlv-1-who",
    "med:impetigo-medlineplus-nhs",
+   "med:infection-control-who",
    "med:infections-and-pregnancy",
+   "med:infectious-diseases-medlineplus",
+   "med:infectious-mononucleosis-medlineplus",
    "med:influenza-seasonal",
    "med:influenza-zoonotic-who",
    "med:japanese-encephalitis-nhs",
@@ -8424,6 +8913,13 @@
    "med:diabetes-and-kidney-disease-medlineplus",
    "med:dialysis-medlineplus",
    "med:hydronephrosis-nhs",
+   "med:interstitial-cystitis-medlineplus",
+   "med:kidney-cysts-medlineplus",
+   "med:kidney-diseases-medlineplus",
+   "med:kidney-failure-medlineplus",
+   "med:kidney-infection-nhs",
+   "med:kidney-tests-medlineplus",
+   "med:kidney-transplantation-medlineplus",
    "med:urinary-incontinence-nhs"
   ],
   "lifestyle": [
@@ -8437,7 +8933,8 @@
    "med:bronchitis-nhs",
    "med:chest-infection-nhs",
    "med:chronic-bronchitis-medlineplus",
-   "med:emphysema-medlineplus"
+   "med:emphysema-medlineplus",
+   "med:interstitial-lung-diseases-medlineplus"
   ],
   "mens-health": [
    "med:benign-prostatic-hyperplasia-alpha-blockers",
@@ -8483,6 +8980,7 @@
    "med:gender-dysphoria-and-incongruence-nhs",
    "med:generalised-anxiety-disorder",
    "med:improve-mental-health-medlineplus",
+   "med:insomnia-medlineplus-nhs",
    "med:medically-unexplained-symptoms-nhs",
    "med:mental-disorders-medlineplus",
    "med:mental-disorders-overview",
@@ -8561,7 +9059,16 @@
    "med:herniated-disk-medlineplus",
    "med:hip-injuries-and-disorders-medlineplus",
    "med:hip-replacement-medlineplus",
+   "med:infectious-arthritis-medlineplus",
+   "med:jaw-injuries-and-disorders-medlineplus",
+   "med:joint-disorders-medlineplus",
+   "med:joint-hypermobility-syndrome-nhs",
+   "med:juvenile-arthritis-medlineplus",
+   "med:knee-injuries-and-disorders-medlineplus",
+   "med:knee-replacement-medlineplus",
+   "med:kyphosis-nhs",
    "med:low-back-pain",
+   "med:meniscus-tear-nhs",
    "med:osteoarthritis-who",
    "med:osteoarthritis",
    "med:osteoporosis",
@@ -8587,6 +9094,7 @@
    "med:dysarthria-nhs",
    "med:dyslexia-in-adults-nhs",
    "med:dyspraxia-in-adults-nhs",
+   "med:dystonia-medlineplus",
    "med:dystonia-nhs",
    "med:encephalitis-medlineplus-nhs",
    "med:epilepsy",
@@ -8599,6 +9107,7 @@
    "med:hereditary-spastic-paraplegia-nhs",
    "med:huntingtons-disease-medlineplus-nhs",
    "med:hydrocephalus-medlineplus-nhs",
+   "med:intracranial-hypertension-nhs",
    "med:migraine",
    "med:multiple-sclerosis",
    "med:parkinsons-disease",
@@ -8638,6 +9147,7 @@
    "med:how-to-lower-cholesterol-with-diet-medlineplus",
    "med:infant-and-newborn-nutrition",
    "med:infant-young-child-feeding",
+   "med:iron-medlineplus",
    "med:malnutrition",
    "med:nutrition-support-adults",
    "med:obesity-children-young-people",
@@ -8754,7 +9264,8 @@
   "pathology": [
    "med:biopsy-medlineplus",
    "med:ct-scans-medlineplus",
-   "med:diagnostic-imaging-medlineplus"
+   "med:diagnostic-imaging-medlineplus",
+   "med:laboratory-tests-medlineplus"
   ],
   "perioperative-care": [
    "med:after-surgery-medlineplus",
@@ -8906,6 +9417,7 @@
    "med:caregivers-medlineplus",
    "med:disabilities-medlineplus",
    "med:family-issues-medlineplus",
+   "med:home-care-services-medlineplus",
    "med:homelessness-and-health-medlineplus"
   ],
   "substance-use": [
@@ -8916,7 +9428,8 @@
    "med:cocaine-medlineplus",
    "med:dual-diagnosis-medlineplus",
    "med:e-cigarettes-medlineplus",
-   "med:heroin-medlineplus"
+   "med:heroin-medlineplus",
+   "med:inhalants-medlineplus"
   ],
   "symptoms": [
    "med:abdominal-pain-adults",
@@ -8929,6 +9442,7 @@
    "med:fever-medlineplus",
    "med:headache-medlineplus",
    "med:hiccups-medlineplus",
+   "med:itching-medlineplus",
    "med:non-drug-pain-management",
    "med:tension-headaches"
   ],
@@ -8947,7 +9461,8 @@
    "med:who-global-traditional-medicine-centre"
   ],
   "travel-medicine": [
-   "med:altitude-sickness-nhs"
+   "med:altitude-sickness-nhs",
+   "med:jet-lag-nhs"
   ],
   "violence-and-injury": [
    "med:bullying-and-cyberbullying-medlineplus",
@@ -8986,6 +9501,7 @@
    "med:infertility-medlineplus",
    "med:infertility-who",
    "med:infertility",
+   "med:labial-fusion-nhs",
    "med:menopause-medlineplus",
    "med:menopause-who",
    "med:menopause",
@@ -9261,12 +9777,24 @@
     "record": "med:febrile-seizures"
    },
    {
+    "claim": "tmd-n-self",
+    "record": "med:temporomandibular-disorder-nhs"
+   },
+   {
     "claim": "cut-c3-painkillers",
     "record": "med:cuts-and-grazes-nhs"
    },
    {
+    "claim": "ei-n-home",
+    "record": "med:eye-injuries-nhs"
+   },
+   {
     "claim": "gerd-c3-causes-risk",
     "record": "med:gastro-oesophageal-reflux-disease"
+   },
+   {
+    "claim": "cp-n-ibu",
+    "record": "med:chickenpox-nhs"
    },
    {
     "claim": "cc-n-c10-medicines",
@@ -9443,6 +9971,22 @@
     "record": "med:hypoglycemia-medlineplus"
    },
    {
+    "claim": "islet-c1-glucose",
+    "record": "med:islet-cell-transplantation-medlineplus"
+   },
+   {
+    "claim": "islet-c2-t1",
+    "record": "med:islet-cell-transplantation-medlineplus"
+   },
+   {
+    "claim": "islet-c3-dangerous",
+    "record": "med:islet-cell-transplantation-medlineplus"
+   },
+   {
+    "claim": "islet-c5-beta",
+    "record": "med:islet-cell-transplantation-medlineplus"
+   },
+   {
     "claim": "lbs-n-sym",
     "record": "med:low-blood-sugar-hypoglycaemia-nhs"
    },
@@ -9545,8 +10089,44 @@
     "record": "med:soil-transmitted-helminth-who"
    },
    {
+    "claim": "ild-m-types",
+    "record": "med:interstitial-lung-diseases-medlineplus"
+   },
+   {
     "claim": "cn-c3-needs",
     "record": "med:child-nutrition"
+   },
+   {
+    "claim": "iron-c1-def",
+    "record": "med:iron-medlineplus"
+   },
+   {
+    "claim": "iron-c2-hb",
+    "record": "med:iron-medlineplus"
+   },
+   {
+    "claim": "iron-c3-other",
+    "record": "med:iron-medlineplus"
+   },
+   {
+    "claim": "iron-c4-food",
+    "record": "med:iron-medlineplus"
+   },
+   {
+    "claim": "iron-c5-enough",
+    "record": "med:iron-medlineplus"
+   },
+   {
+    "claim": "iron-c6-causes",
+    "record": "med:iron-medlineplus"
+   },
+   {
+    "claim": "iron-c7-anaemia",
+    "record": "med:iron-medlineplus"
+   },
+   {
+    "claim": "iron-medlineplus-coverage",
+    "record": "med:iron-medlineplus"
    },
    {
     "claim": "pn-c3-folic",
@@ -9597,6 +10177,16 @@
    {
     "claim": "pe-c4-mgso4",
     "record": "med:pre-eclampsia-who-fact-sheet"
+   }
+  ],
+  "melatonin": [
+   {
+    "claim": "jet-n-melatonin",
+    "record": "med:jet-lag-nhs"
+   },
+   {
+    "claim": "jet-n-nhs-mel",
+    "record": "med:jet-lag-nhs"
    }
   ],
   "metformin": [
@@ -9663,12 +10253,20 @@
     "record": "med:febrile-seizures"
    },
    {
+    "claim": "tmd-n-self",
+    "record": "med:temporomandibular-disorder-nhs"
+   },
+   {
     "claim": "bn-c3-painkiller",
     "record": "med:broken-nose-nhs"
    },
    {
     "claim": "cut-c3-painkillers",
     "record": "med:cuts-and-grazes-nhs"
+   },
+   {
+    "claim": "ei-n-home",
+    "record": "med:eye-injuries-nhs"
    },
    {
     "claim": "para-c1-background",
@@ -9681,6 +10279,10 @@
    {
     "claim": "dia-c5-treatment-overview",
     "record": "med:diarrhoea"
+   },
+   {
+    "claim": "cp-n-home",
+    "record": "med:chickenpox-nhs"
    },
    {
     "claim": "chik-c4-treatment",
@@ -9697,6 +10299,10 @@
    {
     "claim": "gp-n-para",
     "record": "med:growing-pains-nhs"
+   },
+   {
+    "claim": "kyp-n-meds",
+    "record": "med:kyphosis-nhs"
    },
    {
     "claim": "lbp-c6-treatment-overview",
@@ -10589,6 +11195,10 @@
     "record": "med:child-dental-health"
    },
    {
+    "claim": "kot-n-cost",
+    "record": "med:knocked-out-tooth-nhs"
+   },
+   {
     "claim": "noma-c2-children",
     "record": "med:noma-who"
    },
@@ -10717,6 +11327,10 @@
     "record": "med:drowning"
    },
    {
+    "claim": "ei-n-gp",
+    "record": "med:eye-injuries-nhs"
+   },
+   {
     "claim": "hi2-risk",
     "record": "med:heat-illness-medlineplus"
    },
@@ -10827,6 +11441,10 @@
    {
     "claim": "bd-c4-atresia",
     "record": "med:bile-duct-diseases-medlineplus"
+   },
+   {
+    "claim": "bi-c3-ages",
+    "record": "med:bowel-incontinence-medlineplus"
    },
    {
     "claim": "con-c2-adults",
@@ -11073,6 +11691,22 @@
     "record": "med:violence-against-children"
    },
    {
+    "claim": "kd-m-rare",
+    "record": "med:kawasaki-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "kd-m-recover",
+    "record": "med:kawasaki-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "kd-m-catch",
+    "record": "med:kawasaki-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "kd-m-age",
+    "record": "med:kawasaki-disease-medlineplus-nhs"
+   },
+   {
     "claim": "imm-c4-nhs-dob",
     "record": "med:childhood-immunisation-schedules"
    },
@@ -11123,6 +11757,18 @@
    {
     "claim": "chk-c1-who",
     "record": "med:chickenpox-medlineplus"
+   },
+   {
+    "claim": "cp-n-common",
+    "record": "med:chickenpox-nhs"
+   },
+   {
+    "claim": "cp-n-vacc",
+    "record": "med:chickenpox-nhs"
+   },
+   {
+    "claim": "cp-n-older",
+    "record": "med:chickenpox-nhs"
    },
    {
     "claim": "cc-m-c2-frequency",
@@ -11203,6 +11849,10 @@
    {
     "claim": "imp-n-anyone",
     "record": "med:impetigo-medlineplus-nhs"
+   },
+   {
+    "claim": "mono-c5-child",
+    "record": "med:infectious-mononucleosis-medlineplus"
    },
    {
     "claim": "flu-c2-burden",
@@ -11353,6 +12003,10 @@
     "record": "med:bladder-stones-nhs"
    },
    {
+    "claim": "kidney-infection-nhs-coverage",
+    "record": "med:kidney-infection-nhs"
+   },
+   {
     "claim": "bronchitis-nhs-coverage",
     "record": "med:bronchitis-nhs"
    },
@@ -11437,6 +12091,10 @@
     "record": "med:generalised-anxiety-disorder"
    },
    {
+    "claim": "ins-n-hours",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
     "claim": "men-g-not-covered-phase3",
     "record": "med:mental-disorders-overview"
    },
@@ -11475,6 +12133,26 @@
    {
     "claim": "gp-n-hyper",
     "record": "med:growing-pains-nhs"
+   },
+   {
+    "claim": "jhs-n-children",
+    "record": "med:joint-hypermobility-syndrome-nhs"
+   },
+   {
+    "claim": "ja-c1-def",
+    "record": "med:juvenile-arthritis-medlineplus"
+   },
+   {
+    "claim": "ja-c4-growth",
+    "record": "med:juvenile-arthritis-medlineplus"
+   },
+   {
+    "claim": "ja-c6-jia",
+    "record": "med:juvenile-arthritis-medlineplus"
+   },
+   {
+    "claim": "kyp-n-gp",
+    "record": "med:kyphosis-nhs"
    },
    {
     "claim": "low-g-not-covered-phase3",
@@ -12075,6 +12753,10 @@
    {
     "claim": "fib2-children",
     "record": "med:fibroids-nhs"
+   },
+   {
+    "claim": "lf-n-gp",
+    "record": "med:labial-fusion-nhs"
    }
   ],
   "infants and babies": [
@@ -12387,6 +13069,10 @@
     "record": "med:child-dental-health"
    },
    {
+    "claim": "kot-n-baby",
+    "record": "med:knocked-out-tooth-nhs"
+   },
+   {
     "claim": "ae-c1-definition",
     "record": "med:atopic-eczema"
    },
@@ -12455,6 +13141,14 @@
     "record": "med:constipation-nhs"
    },
    {
+    "claim": "jau-m-babies",
+    "record": "med:jaundice-medlineplus"
+   },
+   {
+    "claim": "jau-n-babies",
+    "record": "med:jaundice-nhs"
+   },
+   {
     "claim": "dia-c1-definition",
     "record": "med:diarrhoea"
    },
@@ -12473,6 +13167,10 @@
    {
     "claim": "hir-n-mainly",
     "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
+    "claim": "ind-n-pregnant",
+    "record": "med:indigestion-medlineplus-nhs"
    },
    {
     "claim": "ri-c1-def",
@@ -12509,6 +13207,10 @@
    {
     "claim": "vac-c4-types",
     "record": "med:violence-against-children"
+   },
+   {
+    "claim": "kd-n-risk",
+    "record": "med:kawasaki-disease-medlineplus-nhs"
    },
    {
     "claim": "imm-c5-nhs-overview",
@@ -12751,6 +13453,10 @@
     "record": "med:tight-foreskin-phimosis-nhs"
    },
    {
+    "claim": "ins-n-hours",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
     "claim": "cmd-c4-screen",
     "record": "med:carbohydrate-metabolism-disorders-medlineplus"
    },
@@ -12777,6 +13483,10 @@
    {
     "claim": "hip-c7-babies",
     "record": "med:hip-injuries-and-disorders-medlineplus"
+   },
+   {
+    "claim": "kyp-n-types",
+    "record": "med:kyphosis-nhs"
    },
    {
     "claim": "bmf-c6-uneven",
@@ -13173,6 +13883,10 @@
    {
     "claim": "bra-c6-breastfeed",
     "record": "med:breast-abscess-nhs"
+   },
+   {
+    "claim": "lf-n-gp",
+    "record": "med:labial-fusion-nhs"
    }
   ],
   "men": [
@@ -13275,6 +13989,30 @@
    {
     "claim": "ais-c5-hormone",
     "record": "med:androgen-insensitivity-syndrome-nhs"
+   },
+   {
+    "claim": "kls-m-def",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
+   },
+   {
+    "claim": "kls-m-cause",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
+   },
+   {
+    "claim": "kls-m-xxy",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
+   },
+   {
+    "claim": "kls-n-sym",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
+   },
+   {
+    "claim": "kls-n-health",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
+   },
+   {
+    "claim": "kls-n-risk",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
    },
    {
     "claim": "amy-c7-attr",
@@ -13463,6 +14201,10 @@
    {
     "claim": "hr2-disl",
     "record": "med:hip-replacement-medlineplus"
+   },
+   {
+    "claim": "iart-c6-sex",
+    "record": "med:infectious-arthritis-medlineplus"
    },
    {
     "claim": "oa-c5-risk-factors",
@@ -13755,6 +14497,14 @@
     "record": "med:pesticide-residues-who"
    },
    {
+    "claim": "bi-c4-women",
+    "record": "med:bowel-incontinence-medlineplus"
+   },
+   {
+    "claim": "bi-c5-normal",
+    "record": "med:bowel-incontinence-medlineplus"
+   },
+   {
     "claim": "cpo-c2-common",
     "record": "med:colonic-polyps-medlineplus"
    },
@@ -13915,6 +14665,10 @@
     "record": "med:elder-abuse"
    },
    {
+    "claim": "kd-m-age",
+    "record": "med:kawasaki-disease-medlineplus-nhs"
+   },
+   {
     "claim": "fs-c3-risk",
     "record": "med:flu-shot-medlineplus"
    },
@@ -13929,6 +14683,10 @@
    {
     "claim": "chk-c1-who",
     "record": "med:chickenpox-medlineplus"
+   },
+   {
+    "claim": "cp-n-older",
+    "record": "med:chickenpox-nhs"
    },
    {
     "claim": "chik-c5-risk",
@@ -13979,6 +14737,10 @@
     "record": "med:autosomal-recessive-polycystic-kidney-disease-nhs"
    },
    {
+    "claim": "ki-n-older",
+    "record": "med:kidney-infection-nhs"
+   },
+   {
     "claim": "tf-n-retract",
     "record": "med:tight-foreskin-phimosis-nhs"
    },
@@ -13997,6 +14759,10 @@
    {
     "claim": "imh-c3-stages",
     "record": "med:improve-mental-health-medlineplus"
+   },
+   {
+    "claim": "ins-m-age",
+    "record": "med:insomnia-medlineplus-nhs"
    },
    {
     "claim": "p3-not-covered-a6",
@@ -14045,6 +14811,14 @@
    {
     "claim": "ff-c3-due",
     "record": "med:fragility-fractures-who"
+   },
+   {
+    "claim": "jhs-n-children",
+    "record": "med:joint-hypermobility-syndrome-nhs"
+   },
+   {
+    "claim": "kr-c3-goal",
+    "record": "med:knee-replacement-medlineplus"
    },
    {
     "claim": "lbp-p3-geriatric",
@@ -14237,6 +15011,10 @@
    {
     "claim": "cgs-c1-who",
     "record": "med:caregivers-medlineplus"
+   },
+   {
+    "claim": "hcs-m-older",
+    "record": "med:home-care-services-medlineplus"
    },
    {
     "claim": "acu-g-not-covered-phase3",
@@ -14489,6 +15267,10 @@
     "record": "med:hiatus-hernia-nhs"
    },
    {
+    "claim": "ind-n-pregnant",
+    "record": "med:indigestion-medlineplus-nhs"
+   },
+   {
     "claim": "irr-g-not-covered-phase3",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -14523,6 +15305,10 @@
    {
     "claim": "chk-c7-serious",
     "record": "med:chickenpox-medlineplus"
+   },
+   {
+    "claim": "cp-n-urgent",
+    "record": "med:chickenpox-nhs"
    },
    {
     "claim": "chik-c1-spread",
@@ -14671,6 +15457,10 @@
    {
     "claim": "hyd-n-antenatal",
     "record": "med:hydronephrosis-nhs"
+   },
+   {
+    "claim": "ki-n-hosp",
+    "record": "med:kidney-infection-nhs"
    },
    {
     "claim": "dep-c2-burden",
@@ -15459,6 +16249,14 @@
     "record": "med:top-10-causes-of-death-who"
    },
    {
+    "claim": "bi-c4-women",
+    "record": "med:bowel-incontinence-medlineplus"
+   },
+   {
+    "claim": "ind-n-pregnant",
+    "record": "med:indigestion-medlineplus-nhs"
+   },
+   {
     "claim": "ibs-c2-who-is-affected",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -15603,6 +16401,18 @@
     "record": "med:bladder-stones-nhs"
    },
    {
+    "claim": "ic-c3-period",
+    "record": "med:interstitial-cystitis-medlineplus"
+   },
+   {
+    "claim": "ic-c4-sex",
+    "record": "med:interstitial-cystitis-medlineplus"
+   },
+   {
+    "claim": "ki-n-women",
+    "record": "med:kidney-infection-nhs"
+   },
+   {
     "claim": "adhd-c3-women",
     "record": "med:adhd-adults-nhs"
    },
@@ -15633,6 +16443,10 @@
    {
     "claim": "gc-n-sex",
     "record": "med:ganglion-cyst-nhs"
+   },
+   {
+    "claim": "iart-c6-sex",
+    "record": "med:infectious-arthritis-medlineplus"
    },
    {
     "claim": "lbp-c1-burden",
@@ -16516,6 +17330,15 @@
   },
   {
    "claims": 7,
+   "file": "research/records/allergy/med-hay-fever-medlineplus.json",
+   "folder": "allergy",
+   "id": "med:hay-fever-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hay fever (MedlinePlus)"
+  },
+  {
+   "claims": 7,
    "file": "research/records/allergy/med-hay-fever-nhs.json",
    "folder": "allergy",
    "id": "med:hay-fever-nhs",
@@ -17199,6 +18022,15 @@
    "title": "Gum disease: definition, plaque cause, severity range and reversal of gingivitis (NHS, MedlinePlus)"
   },
   {
+   "claims": 11,
+   "file": "research/records/dental-oral-health/med-knocked-out-tooth-nhs.json",
+   "folder": "dental-oral-health",
+   "id": "med:knocked-out-tooth-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Knocked-out tooth (NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/dental-oral-health/med-mouth-ulcers.json",
    "folder": "dental-oral-health",
@@ -17251,6 +18083,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Sugars and dental caries (WHO fact sheet)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dental-oral-health/med-temporomandibular-disorder-nhs.json",
+   "folder": "dental-oral-health",
+   "id": "med:temporomandibular-disorder-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Temporomandibular disorder (NHS)"
   },
   {
    "claims": 7,
@@ -17496,6 +18337,51 @@
    "title": "Ichthyosis (NHS)"
   },
   {
+   "claims": 10,
+   "file": "research/records/dermatology/med-infected-piercings-nhs.json",
+   "folder": "dermatology",
+   "id": "med:infected-piercings-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Infected piercings (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dermatology/med-ingrown-hairs-nhs.json",
+   "folder": "dermatology",
+   "id": "med:ingrown-hairs-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ingrown hairs (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/dermatology/med-ingrown-toenail-nhs.json",
+   "folder": "dermatology",
+   "id": "med:ingrown-toenail-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ingrown toenail (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dermatology/med-keloid-scars-nhs.json",
+   "folder": "dermatology",
+   "id": "med:keloid-scars-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Keloid scars (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dermatology/med-keratosis-pilaris-nhs.json",
+   "folder": "dermatology",
+   "id": "med:keratosis-pilaris-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Keratosis pilaris (NHS)"
+  },
+  {
    "claims": 11,
    "file": "research/records/dermatology/med-psoriasis.json",
    "folder": "dermatology",
@@ -17656,6 +18542,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Hyperacusis (NHS)"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/ear-nose-throat/med-labyrinthitis-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:labyrinthitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Labyrinthitis and vestibular neuritis (NHS)"
   },
   {
    "claims": 6,
@@ -17847,6 +18742,15 @@
    "title": "Eye injuries (MedlinePlus)"
   },
   {
+   "claims": 11,
+   "file": "research/records/emergency-injury/med-eye-injuries-nhs.json",
+   "folder": "emergency-injury",
+   "id": "med:eye-injuries-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Eye injuries (NHS)"
+  },
+  {
    "claims": 7,
    "file": "research/records/emergency-injury/med-facial-injuries-and-disorders-medlineplus.json",
    "folder": "emergency-injury",
@@ -17926,6 +18830,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Hypothermia"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/emergency-injury/med-inhalation-injuries-medlineplus.json",
+   "folder": "emergency-injury",
+   "id": "med:inhalation-injuries-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Inhalation injuries (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -18414,6 +19327,15 @@
    "title": "Hypothyroidism (MedlinePlus)"
   },
   {
+   "claims": 7,
+   "file": "research/records/endocrinology/med-islet-cell-transplantation-medlineplus.json",
+   "folder": "endocrinology",
+   "id": "med:islet-cell-transplantation-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Islet cell transplantation (MedlinePlus)"
+  },
+  {
    "claims": 9,
    "file": "research/records/endocrinology/med-low-blood-sugar-hypoglycaemia-nhs.json",
    "folder": "endocrinology",
@@ -18439,6 +19361,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Electromagnetic fields (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/environmental-health/med-indoor-air-pollution-medlineplus.json",
+   "folder": "environmental-health",
+   "id": "med:indoor-air-pollution-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Indoor air pollution (MedlinePlus)"
   },
   {
    "claims": 12,
@@ -18828,6 +19759,15 @@
    "title": "Bile duct diseases (MedlinePlus)"
   },
   {
+   "claims": 8,
+   "file": "research/records/gastroenterology/med-bowel-incontinence-medlineplus.json",
+   "folder": "gastroenterology",
+   "id": "med:bowel-incontinence-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Bowel incontinence (MedlinePlus)"
+  },
+  {
    "claims": 7,
    "file": "research/records/gastroenterology/med-bowel-incontinence-nhs.json",
    "folder": "gastroenterology",
@@ -18889,6 +19829,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Colonoscopy (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/gastroenterology/med-constipation-medlineplus.json",
+   "folder": "gastroenterology",
+   "id": "med:constipation-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Constipation (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -18961,6 +19910,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Femoral hernia (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/gastroenterology/med-jaundice-medlineplus.json",
+   "folder": "gastroenterology",
+   "id": "med:jaundice-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Jaundice (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/gastroenterology/med-jaundice-nhs.json",
+   "folder": "gastroenterology",
+   "id": "med:jaundice-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Jaundice (NHS)"
   },
   {
    "claims": 7,
@@ -19143,6 +20110,15 @@
    "title": "Hernia (MedlinePlus)"
   },
   {
+   "claims": 9,
+   "file": "research/records/gastrointestinal/med-hernia-nhs.json",
+   "folder": "gastrointestinal",
+   "id": "med:hernia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hernia (NHS)"
+  },
+  {
    "claims": 8,
    "file": "research/records/gastrointestinal/med-hiatal-hernia-medlineplus.json",
    "folder": "gastrointestinal",
@@ -19168,6 +20144,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Hirschsprung's disease (NHS)"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/gastrointestinal/med-indigestion-medlineplus-nhs.json",
+   "folder": "gastrointestinal",
+   "id": "med:indigestion-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Indigestion (MedlinePlus and NHS)"
   },
   {
    "claims": 10,
@@ -19366,6 +20351,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Genetic testing (MedlinePlus)"
+  },
+  {
+   "claims": 21,
+   "file": "research/records/genetics/med-klinefelter-syndrome-medlineplus-nhs.json",
+   "folder": "genetics",
+   "id": "med:klinefelter-syndrome-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Klinefelter syndrome (MedlinePlus, NHS)"
   },
   {
    "claims": 7,
@@ -19881,6 +20875,15 @@
    "title": "Heart rhythm problems (arrhythmia) (NHS)"
   },
   {
+   "claims": 16,
+   "file": "research/records/heart-and-circulation/med-kawasaki-disease-medlineplus-nhs.json",
+   "folder": "heart-and-circulation",
+   "id": "med:kawasaki-disease-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Kawasaki disease (MedlinePlus and NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/heart-and-circulation/med-oedema-nhs.json",
    "folder": "heart-and-circulation",
@@ -20323,6 +21326,15 @@
   },
   {
    "claims": 7,
+   "file": "research/records/infectious-disease/med-cellulitis-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:cellulitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Cellulitis (MedlinePlus)"
+  },
+  {
+   "claims": 7,
    "file": "research/records/infectious-disease/med-cellulitis-nhs.json",
    "folder": "infectious-disease",
    "id": "med:cellulitis-nhs",
@@ -20347,6 +21359,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Chickenpox (MedlinePlus)"
+  },
+  {
+   "claims": 16,
+   "file": "research/records/infectious-disease/med-chickenpox-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:chickenpox-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Chickenpox (NHS)"
   },
   {
    "claims": 8,
@@ -20970,6 +21991,15 @@
    "title": "Impetigo (MedlinePlus and NHS)"
   },
   {
+   "claims": 9,
+   "file": "research/records/infectious-disease/med-infection-control-who.json",
+   "folder": "infectious-disease",
+   "id": "med:infection-control-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Infection control (WHO)"
+  },
+  {
    "claims": 5,
    "file": "research/records/infectious-disease/med-infections-and-pregnancy.json",
    "folder": "infectious-disease",
@@ -20977,6 +22007,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Infections and pregnancy"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/infectious-disease/med-infectious-diseases-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:infectious-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Infectious diseases (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-infectious-mononucleosis-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:infectious-mononucleosis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Infectious mononucleosis (MedlinePlus)"
   },
   {
    "claims": 12,
@@ -21600,6 +22648,69 @@
    "title": "Hydronephrosis (NHS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/kidneys-and-urinary/med-interstitial-cystitis-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:interstitial-cystitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Interstitial cystitis (MedlinePlus)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/kidneys-and-urinary/med-kidney-cysts-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:kidney-cysts-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Kidney cysts (MedlinePlus)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/kidneys-and-urinary/med-kidney-diseases-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:kidney-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Kidney diseases (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/kidneys-and-urinary/med-kidney-failure-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:kidney-failure-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Kidney failure (MedlinePlus)"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/kidneys-and-urinary/med-kidney-infection-nhs.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:kidney-infection-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Kidney infection (NHS)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/kidneys-and-urinary/med-kidney-tests-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:kidney-tests-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Kidney tests (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/kidneys-and-urinary/med-kidney-transplantation-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:kidney-transplantation-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Kidney transplantation (MedlinePlus)"
+  },
+  {
    "claims": 8,
    "file": "research/records/kidneys-and-urinary/med-urinary-incontinence-nhs.json",
    "folder": "kidneys-and-urinary",
@@ -21688,6 +22799,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Emphysema (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/lungs-and-breathing/med-interstitial-lung-diseases-medlineplus.json",
+   "folder": "lungs-and-breathing",
+   "id": "med:interstitial-lung-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Interstitial lung diseases (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -22057,6 +23177,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "How to improve mental health (MedlinePlus)"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/mental-health/med-insomnia-medlineplus-nhs.json",
+   "folder": "mental-health",
+   "id": "med:insomnia-medlineplus-nhs",
+   "proposed_folder": null,
+   "sources": 2,
+   "title": "Insomnia (MedlinePlus and NHS)"
   },
   {
    "claims": 9,
@@ -22725,6 +23854,78 @@
    "title": "Hip replacement (MedlinePlus)"
   },
   {
+   "claims": 9,
+   "file": "research/records/musculoskeletal/med-infectious-arthritis-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:infectious-arthritis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Infectious arthritis (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/musculoskeletal/med-jaw-injuries-and-disorders-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:jaw-injuries-and-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Jaw injuries and disorders (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/musculoskeletal/med-joint-disorders-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:joint-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Joint disorders (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/musculoskeletal/med-joint-hypermobility-syndrome-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:joint-hypermobility-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Joint hypermobility syndrome (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-juvenile-arthritis-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:juvenile-arthritis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Juvenile arthritis (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-knee-injuries-and-disorders-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:knee-injuries-and-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Knee injuries and disorders (MedlinePlus)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/musculoskeletal/med-knee-replacement-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:knee-replacement-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Knee replacement (MedlinePlus)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/musculoskeletal/med-kyphosis-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:kyphosis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Kyphosis (NHS)"
+  },
+  {
    "claims": 16,
    "file": "research/records/musculoskeletal/med-low-back-pain.json",
    "folder": "musculoskeletal",
@@ -22732,6 +23933,15 @@
    "proposed_folder": null,
    "sources": 5,
    "title": "Low back pain: definition, burden, duration, symptoms, causes and risk, treatment overview, when to seek help"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/musculoskeletal/med-meniscus-tear-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:meniscus-tear-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Meniscus tear (knee cartilage damage) (NHS)"
   },
   {
    "claims": 7,
@@ -22942,6 +24152,15 @@
   },
   {
    "claims": 8,
+   "file": "research/records/neurological/med-dystonia-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:dystonia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Dystonia (MedlinePlus)"
+  },
+  {
+   "claims": 8,
    "file": "research/records/neurological/med-dystonia-nhs.json",
    "folder": "neurological",
    "id": "med:dystonia-nhs",
@@ -23047,6 +24266,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Hydrocephalus (MedlinePlus and NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/neurological/med-intracranial-hypertension-nhs.json",
+   "folder": "neurological",
+   "id": "med:intracranial-hypertension-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Intracranial hypertension (NHS)"
   },
   {
    "claims": 15,
@@ -23362,6 +24590,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Infant and young child feeding: burden of child malnutrition and breastfeeding recommendations (WHO)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/nutrition/med-iron-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:iron-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Iron (MedlinePlus)"
   },
   {
    "claims": 3,
@@ -24325,6 +25562,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Diagnostic imaging (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/pathology/med-laboratory-tests-medlineplus.json",
+   "folder": "pathology",
+   "id": "med:laboratory-tests-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Laboratory tests (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -25507,6 +26753,15 @@
   },
   {
    "claims": 7,
+   "file": "research/records/social-care/med-home-care-services-medlineplus.json",
+   "folder": "social-care",
+   "id": "med:home-care-services-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Home care services (MedlinePlus)"
+  },
+  {
+   "claims": 7,
    "file": "research/records/social-care/med-homelessness-and-health-medlineplus.json",
    "folder": "social-care",
    "id": "med:homelessness-and-health-medlineplus",
@@ -25585,6 +26840,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Heroin (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/substance-use/med-inhalants-medlineplus.json",
+   "folder": "substance-use",
+   "id": "med:inhalants-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Inhalants (MedlinePlus)"
   },
   {
    "claims": 3,
@@ -25675,6 +26939,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Hiccups (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/symptoms/med-itching-medlineplus.json",
+   "folder": "symptoms",
+   "id": "med:itching-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Itching (MedlinePlus)"
   },
   {
    "claims": 6,
@@ -25810,6 +27083,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Altitude sickness (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/travel-medicine/med-jet-lag-nhs.json",
+   "folder": "travel-medicine",
+   "id": "med:jet-lag-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Jet lag (NHS)"
   },
   {
    "claims": 8,
@@ -26100,6 +27382,15 @@
    "title": "Infertility: natural conception odds and when couples should seek help (NHS)"
   },
   {
+   "claims": 12,
+   "file": "research/records/womens-health/med-labial-fusion-nhs.json",
+   "folder": "womens-health",
+   "id": "med:labial-fusion-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Labial fusion (NHS)"
+  },
+  {
    "claims": 7,
    "file": "research/records/womens-health/med-menopause-medlineplus.json",
    "folder": "womens-health",
@@ -26161,6 +27452,10 @@
     "record": "med:acne"
    },
    {
+    "claim": "lab-n-rehab",
+    "record": "med:labyrinthitis-nhs"
+   },
+   {
     "claim": "eq-c6-prepared",
     "record": "med:earthquakes-medlineplus"
    },
@@ -26183,6 +27478,10 @@
    {
     "claim": "gerd-c3-causes-risk",
     "record": "med:gastro-oesophageal-reflux-disease"
+   },
+   {
+    "claim": "kls-n-lifestyle",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
    },
    {
     "claim": "dm-c6-treatment-and-care",
@@ -26733,6 +28032,14 @@
     "record": "med:chickenpox-medlineplus"
    },
    {
+    "claim": "cp-n-stages",
+    "record": "med:chickenpox-nhs"
+   },
+   {
+    "claim": "cp-n-catch",
+    "record": "med:chickenpox-nhs"
+   },
+   {
     "claim": "hs2-blister",
     "record": "med:herpes-simplex-medlineplus"
    },
@@ -27011,8 +28318,28 @@
     "record": "med:colic-nhs"
    },
    {
+    "claim": "bi-c6-causes",
+    "record": "med:bowel-incontinence-medlineplus"
+   },
+   {
     "claim": "bm-c3-constipation",
     "record": "med:bowel-movement-medlineplus"
+   },
+   {
+    "claim": "con-c3-short",
+    "record": "med:constipation-medlineplus"
+   },
+   {
+    "claim": "con-c4-prevent",
+    "record": "med:constipation-medlineplus"
+   },
+   {
+    "claim": "con-c5-laxatives",
+    "record": "med:constipation-medlineplus"
+   },
+   {
+    "claim": "constipation-medlineplus-coverage",
+    "record": "med:constipation-medlineplus"
    },
    {
     "claim": "con-c1-common",
@@ -27275,6 +28602,10 @@
     "record": "med:drinking-water-who"
    },
    {
+    "claim": "bi-c6-causes",
+    "record": "med:bowel-incontinence-medlineplus"
+   },
+   {
     "claim": "bin-c3-urgent",
     "record": "med:bowel-incontinence-nhs"
    },
@@ -27431,6 +28762,10 @@
     "record": "med:measles"
    },
    {
+    "claim": "ki-n-sym",
+    "record": "med:kidney-infection-nhs"
+   },
+   {
     "claim": "deh-c3-causes",
     "record": "med:dehydration"
    },
@@ -27557,6 +28892,14 @@
    {
     "claim": "af-c7-emergency",
     "record": "med:atrial-fibrillation"
+   },
+   {
+    "claim": "lab-n-sym",
+    "record": "med:labyrinthitis-nhs"
+   },
+   {
+    "claim": "lab-n-rehab",
+    "record": "med:labyrinthitis-nhs"
    },
    {
     "claim": "con-c3-symptoms",
@@ -27793,6 +29136,18 @@
     "record": "med:fever-under-5s"
    },
    {
+    "claim": "hf-m-pollen",
+    "record": "med:hay-fever-medlineplus"
+   },
+   {
+    "claim": "hf-m-diag",
+    "record": "med:hay-fever-medlineplus"
+   },
+   {
+    "claim": "hay-fever-medlineplus-coverage",
+    "record": "med:hay-fever-medlineplus"
+   },
+   {
     "claim": "hf-n-cure",
     "record": "med:hay-fever-nhs"
    },
@@ -27849,6 +29204,14 @@
     "record": "med:eosinophilic-esophagitis-medlineplus"
    },
    {
+    "claim": "kd-n-fever",
+    "record": "med:kawasaki-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "kd-n-risk",
+    "record": "med:kawasaki-disease-medlineplus-nhs"
+   },
+   {
     "claim": "vs-c1-side",
     "record": "med:vaccine-safety"
    },
@@ -27867,6 +29230,10 @@
    {
     "claim": "camp-c3-symptoms",
     "record": "med:campylobacter-infections-medlineplus"
+   },
+   {
+    "claim": "cell-c3-sym",
+    "record": "med:cellulitis-medlineplus"
    },
    {
     "claim": "chk-c4-other",
@@ -28101,6 +29468,10 @@
     "record": "med:acute-bronchitis-medlineplus"
    },
    {
+    "claim": "iart-c3-sym",
+    "record": "med:infectious-arthritis-medlineplus"
+   },
+   {
     "claim": "afm-c5-prior",
     "record": "med:acute-flaccid-myelitis-medlineplus"
    },
@@ -28191,8 +29562,16 @@
     "record": "med:cardiovascular-diseases-overview"
    },
    {
+    "claim": "tmd-n-sym",
+    "record": "med:temporomandibular-disorder-nhs"
+   },
+   {
     "claim": "con-c5-activity",
     "record": "med:concussion"
+   },
+   {
+    "claim": "ei-n-sight",
+    "record": "med:eye-injuries-nhs"
    },
    {
     "claim": "chk-c4-other",
@@ -28403,15 +29782,59 @@
    {
     "claim": "dr-c4-skin",
     "record": "med:drug-reactions"
+   },
+   {
+    "claim": "itch-c4-rash",
+    "record": "med:itching-medlineplus"
    }
   ],
   "insomnia": [
+   {
+    "claim": "ins-m-sleep",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
+    "claim": "ins-m-type",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
+    "claim": "ins-m-secondary",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
+    "claim": "ins-m-primary",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
+    "claim": "ins-m-age",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
+    "claim": "ins-n-habits",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
+    "claim": "ins-n-long",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
+    "claim": "ins-n-products",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
+    "claim": "insomnia-medlineplus-nhs-coverage",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
    {
     "claim": "pd-c4-symptoms",
     "record": "med:parkinsons-disease"
    }
   ],
   "itching": [
+   {
+    "claim": "hf-m-sym",
+    "record": "med:hay-fever-medlineplus"
+   },
    {
     "claim": "cs-n-c7-start",
     "record": "med:cold-sores-medlineplus-nhs"
@@ -28489,6 +29912,34 @@
     "record": "med:heroin-medlineplus"
    },
    {
+    "claim": "itch-c1-def",
+    "record": "med:itching-medlineplus"
+   },
+   {
+    "claim": "itch-c2-pain",
+    "record": "med:itching-medlineplus"
+   },
+   {
+    "claim": "itch-c3-area",
+    "record": "med:itching-medlineplus"
+   },
+   {
+    "claim": "itch-c4-rash",
+    "record": "med:itching-medlineplus"
+   },
+   {
+    "claim": "itch-c5-symptom",
+    "record": "med:itching-medlineplus"
+   },
+   {
+    "claim": "itch-c6-treat",
+    "record": "med:itching-medlineplus"
+   },
+   {
+    "claim": "itching-medlineplus-coverage",
+    "record": "med:itching-medlineplus"
+   },
+   {
     "claim": "bv-c3-symptoms",
     "record": "med:bacterial-vaginosis-nhs-who"
    }
@@ -28525,6 +29976,86 @@
    {
     "claim": "cir-m-c2-complications",
     "record": "med:cirrhosis-medlineplus-nhs"
+   },
+   {
+    "claim": "jau-m-cause",
+    "record": "med:jaundice-medlineplus"
+   },
+   {
+    "claim": "jau-m-cause",
+    "record": "med:jaundice-medlineplus"
+   },
+   {
+    "claim": "jau-m-babies",
+    "record": "med:jaundice-medlineplus"
+   },
+   {
+    "claim": "jau-m-babies",
+    "record": "med:jaundice-medlineplus"
+   },
+   {
+    "claim": "jau-m-any",
+    "record": "med:jaundice-medlineplus"
+   },
+   {
+    "claim": "jau-m-any",
+    "record": "med:jaundice-medlineplus"
+   },
+   {
+    "claim": "jaundice-medlineplus-coverage",
+    "record": "med:jaundice-medlineplus"
+   },
+   {
+    "claim": "jaundice-medlineplus-coverage",
+    "record": "med:jaundice-medlineplus"
+   },
+   {
+    "claim": "jau-n-serious",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jau-n-serious",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jau-n-sym",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jau-n-sym",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jau-n-causes",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jau-n-causes",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jau-n-treat",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jau-n-treat",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jau-n-babies",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jau-n-babies",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jaundice-nhs-coverage",
+    "record": "med:jaundice-nhs"
+   },
+   {
+    "claim": "jaundice-nhs-coverage",
+    "record": "med:jaundice-nhs"
    },
    {
     "claim": "gil-n-sym",
@@ -28651,8 +30182,20 @@
   ],
   "lump": [
    {
+    "claim": "ip-n-treat-lump",
+    "record": "med:infected-piercings-nhs"
+   },
+   {
     "claim": "ibs-c3-symptoms",
     "record": "med:insect-bites-and-stings"
+   },
+   {
+    "claim": "hn-n-lump",
+    "record": "med:hernia-nhs"
+   },
+   {
+    "claim": "hn-n-sym",
+    "record": "med:hernia-nhs"
    },
    {
     "claim": "uh-n-baby",
@@ -28729,6 +30272,14 @@
     "record": "med:cardiovascular-diseases-overview"
    },
    {
+    "claim": "lab-n-sym",
+    "record": "med:labyrinthitis-nhs"
+   },
+   {
+    "claim": "lab-n-rehab",
+    "record": "med:labyrinthitis-nhs"
+   },
+   {
     "claim": "con-c3-symptoms",
     "record": "med:concussion"
    },
@@ -28747,6 +30298,10 @@
    {
     "claim": "hia-c3-gerd",
     "record": "med:hiatal-hernia-medlineplus"
+   },
+   {
+    "claim": "ind-m-sym",
+    "record": "med:indigestion-medlineplus-nhs"
    },
    {
     "claim": "camp-c3-symptoms",
@@ -28969,6 +30524,14 @@
     "record": "med:oral-health-who"
    },
    {
+    "claim": "tmd-n-sym",
+    "record": "med:temporomandibular-disorder-nhs"
+   },
+   {
+    "claim": "tmd-n-worse",
+    "record": "med:temporomandibular-disorder-nhs"
+   },
+   {
     "claim": "ak-c4-treat",
     "record": "med:actinic-keratoses-nhs"
    },
@@ -28983,6 +30546,10 @@
    {
     "claim": "erythema-nodosum-nhs-coverage",
     "record": "med:erythema-nodosum-nhs"
+   },
+   {
+    "claim": "int-n-pain",
+    "record": "med:ingrown-toenail-nhs"
    },
    {
     "claim": "ps-c7-when-to-seek-help",
@@ -29007,6 +30574,14 @@
    {
     "claim": "eyin-c5-chem",
     "record": "med:eye-injuries-medlineplus"
+   },
+   {
+    "claim": "ei-n-sight",
+    "record": "med:eye-injuries-nhs"
+   },
+   {
+    "claim": "ei-n-home",
+    "record": "med:eye-injuries-nhs"
    },
    {
     "claim": "fac-c4-nerve",
@@ -29145,8 +30720,16 @@
     "record": "med:hernia-medlineplus"
    },
    {
+    "claim": "hn-n-111",
+    "record": "med:hernia-nhs"
+   },
+   {
     "claim": "hia-c7-dx",
     "record": "med:hiatal-hernia-medlineplus"
+   },
+   {
+    "claim": "ind-m-doctor",
+    "record": "med:indigestion-medlineplus-nhs"
    },
    {
     "claim": "rc-c3-diagnosis",
@@ -29199,6 +30782,10 @@
    {
     "claim": "camp-c3-symptoms",
     "record": "med:campylobacter-infections-medlineplus"
+   },
+   {
+    "claim": "cp-n-home",
+    "record": "med:chickenpox-nhs"
    },
    {
     "claim": "chik-c3-common",
@@ -29319,6 +30906,30 @@
    {
     "claim": "hyd-n-drain",
     "record": "med:hydronephrosis-nhs"
+   },
+   {
+    "claim": "ic-c1-pain",
+    "record": "med:interstitial-cystitis-medlineplus"
+   },
+   {
+    "claim": "ic-c2-urgency",
+    "record": "med:interstitial-cystitis-medlineplus"
+   },
+   {
+    "claim": "ic-c4-sex",
+    "record": "med:interstitial-cystitis-medlineplus"
+   },
+   {
+    "claim": "kc-c5-sym",
+    "record": "med:kidney-cysts-medlineplus"
+   },
+   {
+    "claim": "ki-n-sym",
+    "record": "med:kidney-infection-nhs"
+   },
+   {
+    "claim": "ki-n-gp",
+    "record": "med:kidney-infection-nhs"
    },
    {
     "claim": "pro-pm-aua-part2",
@@ -29485,6 +31096,50 @@
     "record": "med:hip-replacement-medlineplus"
    },
    {
+    "claim": "iart-c3-sym",
+    "record": "med:infectious-arthritis-medlineplus"
+   },
+   {
+    "claim": "joint-c7-sym",
+    "record": "med:joint-disorders-medlineplus"
+   },
+   {
+    "claim": "jhs-n-clinic",
+    "record": "med:joint-hypermobility-syndrome-nhs"
+   },
+   {
+    "claim": "ja-c2-sym",
+    "record": "med:juvenile-arthritis-medlineplus"
+   },
+   {
+    "claim": "kid-m-pain",
+    "record": "med:knee-injuries-and-disorders-medlineplus"
+   },
+   {
+    "claim": "kid-m-oa",
+    "record": "med:knee-injuries-and-disorders-medlineplus"
+   },
+   {
+    "claim": "kr-c2-when",
+    "record": "med:knee-replacement-medlineplus"
+   },
+   {
+    "claim": "kr-c3-goal",
+    "record": "med:knee-replacement-medlineplus"
+   },
+   {
+    "claim": "kyp-n-curve",
+    "record": "med:kyphosis-nhs"
+   },
+   {
+    "claim": "kyp-n-severe",
+    "record": "med:kyphosis-nhs"
+   },
+   {
+    "claim": "kyp-n-meds",
+    "record": "med:kyphosis-nhs"
+   },
+   {
     "claim": "lbp-c1-burden",
     "record": "med:low-back-pain"
    },
@@ -29539,6 +31194,18 @@
    {
     "claim": "lbp-p3-contraindication",
     "record": "med:low-back-pain"
+   },
+   {
+    "claim": "mt-n-symptoms",
+    "record": "med:meniscus-tear-nhs"
+   },
+   {
+    "claim": "mt-n-gp",
+    "record": "med:meniscus-tear-nhs"
+   },
+   {
+    "claim": "mt-n-physio",
+    "record": "med:meniscus-tear-nhs"
    },
    {
     "claim": "oa-c1-def",
@@ -29599,6 +31266,10 @@
    {
     "claim": "crps-n-c12-gp",
     "record": "med:complex-regional-pain-syndrome-medlineplus-nhs"
+   },
+   {
+    "claim": "dys-c7-treat",
+    "record": "med:dystonia-medlineplus"
    },
    {
     "claim": "mig-c1-definition",
@@ -29909,6 +31580,10 @@
     "record": "med:headache-medlineplus"
    },
    {
+    "claim": "itch-c2-pain",
+    "record": "med:itching-medlineplus"
+   },
+   {
     "claim": "np-c1-def",
     "record": "med:non-drug-pain-management"
    },
@@ -30129,8 +31804,16 @@
     "record": "med:henoch-schonlein-purpura-nhs"
    },
    {
+    "claim": "cell-c3-sym",
+    "record": "med:cellulitis-medlineplus"
+   },
+   {
     "claim": "chk-c3-rash",
     "record": "med:chickenpox-medlineplus"
+   },
+   {
+    "claim": "cp-n-sym",
+    "record": "med:chickenpox-nhs"
    },
    {
     "claim": "cmv-n-flu",
@@ -30223,6 +31906,10 @@
    {
     "claim": "om-c4-adverse",
     "record": "med:otitis-media-acute"
+   },
+   {
+    "claim": "itch-c4-rash",
+    "record": "med:itching-medlineplus"
    }
   ],
   "seizure": [
@@ -30561,8 +32248,24 @@
     "record": "med:hip-replacement-medlineplus"
    },
    {
+    "claim": "iart-c3-sym",
+    "record": "med:infectious-arthritis-medlineplus"
+   },
+   {
+    "claim": "ja-c2-sym",
+    "record": "med:juvenile-arthritis-medlineplus"
+   },
+   {
+    "claim": "kid-m-oa",
+    "record": "med:knee-injuries-and-disorders-medlineplus"
+   },
+   {
     "claim": "lbp-c8-when-to-seek-help",
     "record": "med:low-back-pain"
+   },
+   {
+    "claim": "mt-n-symptoms",
+    "record": "med:meniscus-tear-nhs"
    },
    {
     "claim": "oa-c1-def",
@@ -30799,8 +32502,16 @@
     "record": "med:diarrhoea"
    },
    {
+    "claim": "hn-n-111",
+    "record": "med:hernia-nhs"
+   },
+   {
     "claim": "hia-c3-gerd",
     "record": "med:hiatal-hernia-medlineplus"
+   },
+   {
+    "claim": "ind-m-sym",
+    "record": "med:indigestion-medlineplus-nhs"
    },
    {
     "claim": "camp-c3-symptoms",
@@ -31082,6 +32793,10 @@
   {
    "record": "med:allergies-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:hay-fever-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:hay-fever-nhs",
@@ -31368,6 +33083,10 @@
    "term": "NHS, MedlinePlus"
   },
   {
+   "record": "med:knocked-out-tooth-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:mouth-ulcers",
    "term": "NHS"
   },
@@ -31390,6 +33109,10 @@
   {
    "record": "med:sugars-dental-caries-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:temporomandibular-disorder-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:acanthosis-nigricans-nhs",
@@ -31512,6 +33235,26 @@
    "term": "NHS"
   },
   {
+   "record": "med:infected-piercings-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:ingrown-hairs-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:ingrown-toenail-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:keloid-scars-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:keratosis-pilaris-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:ringworm-who",
    "term": "tinea"
   },
@@ -31584,6 +33327,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:labyrinthitis-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:animal-and-human-bites",
    "term": "NHS"
   },
@@ -31648,6 +33395,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:eye-injuries-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:facial-injuries-and-disorders-medlineplus",
    "term": "MedlinePlus"
   },
@@ -31673,6 +33424,10 @@
   },
   {
    "record": "med:hurricanes-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:inhalation-injuries-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -31856,6 +33611,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:islet-cell-transplantation-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:low-blood-sugar-hypoglycaemia-nhs",
    "term": "hypoglycaemia"
   },
@@ -31869,6 +33628,10 @@
   },
   {
    "record": "med:electromagnetic-fields-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:indoor-air-pollution-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -32044,6 +33807,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:bowel-incontinence-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:bowel-incontinence-nhs",
    "term": "NHS"
   },
@@ -32069,6 +33836,10 @@
   },
   {
    "record": "med:colonoscopy-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:constipation-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -32101,6 +33872,14 @@
   },
   {
    "record": "med:femoral-hernia-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:jaundice-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:jaundice-nhs",
    "term": "NHS"
   },
   {
@@ -32176,6 +33955,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:hernia-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:hiatal-hernia-medlineplus",
    "term": "MedlinePlus"
   },
@@ -32186,6 +33969,10 @@
   {
    "record": "med:hirschsprungs-disease-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:indigestion-medlineplus-nhs",
+   "term": "MedlinePlus and NHS"
   },
   {
    "record": "med:inflammatory-bowel-disease-nhs",
@@ -32278,6 +34065,10 @@
   {
    "record": "med:genetic-testing-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:klinefelter-syndrome-medlineplus-nhs",
+   "term": "MedlinePlus, NHS"
   },
   {
    "record": "med:ageing-and-health",
@@ -32472,6 +34263,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:kawasaki-disease-medlineplus-nhs",
+   "term": "MedlinePlus and NHS"
+  },
+  {
    "record": "med:oedema-nhs",
    "term": "swollen ankles, feet and legs"
   },
@@ -32664,6 +34459,10 @@
    "term": "WHO fact sheet"
   },
   {
+   "record": "med:cellulitis-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:cellulitis-nhs",
    "term": "NHS"
   },
@@ -32678,6 +34477,10 @@
   {
    "record": "med:chickenpox-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:chickenpox-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:chikungunya-medlineplus",
@@ -32958,6 +34761,18 @@
   {
    "record": "med:impetigo-medlineplus-nhs",
    "term": "MedlinePlus and NHS"
+  },
+  {
+   "record": "med:infection-control-who",
+   "term": "WHO"
+  },
+  {
+   "record": "med:infectious-diseases-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:infectious-mononucleosis-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:influenza-seasonal",
@@ -33244,6 +35059,34 @@
    "term": "NHS"
   },
   {
+   "record": "med:interstitial-cystitis-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:kidney-cysts-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:kidney-diseases-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:kidney-failure-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:kidney-infection-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:kidney-tests-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:kidney-transplantation-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:urinary-incontinence-nhs",
    "term": "NHS"
   },
@@ -33281,6 +35124,10 @@
   },
   {
    "record": "med:emphysema-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:interstitial-lung-diseases-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -33442,6 +35289,10 @@
   {
    "record": "med:improve-mental-health-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:insomnia-medlineplus-nhs",
+   "term": "MedlinePlus and NHS"
   },
   {
    "record": "med:medically-unexplained-symptoms-nhs",
@@ -33720,6 +35571,46 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:infectious-arthritis-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:jaw-injuries-and-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:joint-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:joint-hypermobility-syndrome-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:juvenile-arthritis-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:knee-injuries-and-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:knee-replacement-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:kyphosis-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:meniscus-tear-nhs",
+   "term": "knee cartilage damage"
+  },
+  {
+   "record": "med:meniscus-tear-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:osteoarthritis-who",
    "term": "WHO fact sheet"
   },
@@ -33812,6 +35703,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:dystonia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:dystonia-nhs",
    "term": "NHS"
   },
@@ -33862,6 +35757,10 @@
   {
    "record": "med:hydrocephalus-medlineplus-nhs",
    "term": "MedlinePlus and NHS"
+  },
+  {
+   "record": "med:intracranial-hypertension-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:multiple-sclerosis",
@@ -33974,6 +35873,10 @@
   {
    "record": "med:infant-young-child-feeding",
    "term": "WHO"
+  },
+  {
+   "record": "med:iron-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:malnutrition",
@@ -34349,6 +36252,10 @@
   },
   {
    "record": "med:diagnostic-imaging-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:laboratory-tests-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -34764,6 +36671,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:home-care-services-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:homelessness-and-health-medlineplus",
    "term": "MedlinePlus"
   },
@@ -34808,6 +36719,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:inhalants-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:abdominal-pain-adults",
    "term": "stomach ache"
   },
@@ -34848,6 +36763,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:itching-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:tension-headaches",
    "term": "NHS"
   },
@@ -34869,6 +36788,10 @@
   },
   {
    "record": "med:altitude-sickness-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:jet-lag-nhs",
    "term": "NHS"
   },
   {
@@ -34996,6 +36919,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:labial-fusion-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:menopause-medlineplus",
    "term": "MedlinePlus"
   },
@@ -35071,6 +36998,10 @@
    {
     "claim": "tb-c6-diagnosis",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "kt-c9-biopsy",
+    "record": "med:kidney-tests-medlineplus"
    },
    {
     "claim": "cmt-m-c4-diag",
@@ -35211,6 +37142,10 @@
     "record": "med:gastritis-nhs"
    },
    {
+    "claim": "kls-n-test",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
+   },
+   {
     "claim": "g6-c7-test",
     "record": "med:g6pd-deficiency-medlineplus"
    },
@@ -35221,6 +37156,10 @@
    {
     "claim": "bru-c3-dx",
     "record": "med:brucellosis-nhs-who"
+   },
+   {
+    "claim": "cell-c5-tests",
+    "record": "med:cellulitis-medlineplus"
    },
    {
     "claim": "chik-c6-test",
@@ -35241,6 +37180,10 @@
    {
     "claim": "tb-c6-diagnosis",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "jhs-n-tests",
+    "record": "med:joint-hypermobility-syndrome-nhs"
    },
    {
     "claim": "ra-g1-rheumatoid-factor-test",
@@ -35301,6 +37244,10 @@
   ],
   "blood tests": [
    {
+    "claim": "hf-m-tests",
+    "record": "med:hay-fever-medlineplus"
+   },
+   {
     "claim": "af-c5-tests",
     "record": "med:atrial-fibrillation"
    },
@@ -35311,6 +37258,10 @@
    {
     "claim": "hht-c2-blood",
     "record": "med:heart-health-tests-medlineplus"
+   },
+   {
+    "claim": "inj-c5-diag",
+    "record": "med:inhalation-injuries-medlineplus"
    },
    {
     "claim": "dm-c7-testing",
@@ -35367,6 +37318,10 @@
    {
     "claim": "men-c6-tests",
     "record": "med:meningitis-medlineplus"
+   },
+   {
+    "claim": "kt-c5-gfr",
+    "record": "med:kidney-tests-medlineplus"
    },
    {
     "claim": "mus-n-gp",
@@ -35593,6 +37548,10 @@
   ],
   "culture": [
    {
+    "claim": "cell-c5-tests",
+    "record": "med:cellulitis-medlineplus"
+   },
+   {
     "claim": "cb-c4-dx",
     "record": "med:chromoblastomycosis-who"
    },
@@ -35691,6 +37650,10 @@
     "record": "med:hiatal-hernia-medlineplus"
    },
    {
+    "claim": "ind-m-diag",
+    "record": "med:indigestion-medlineplus-nhs"
+   },
+   {
     "claim": "stc-c4-diagnose",
     "record": "med:stomach-cancer-medlineplus"
    }
@@ -35735,6 +37698,12 @@
     "record": "med:hearing-problems-children"
    }
   ],
+  "lung function": [
+   {
+    "claim": "inj-c5-diag",
+    "record": "med:inhalation-injuries-medlineplus"
+   }
+  ],
   "mammogram": [
    {
     "claim": "bc-c4-prevention",
@@ -35753,6 +37722,10 @@
    {
     "claim": "bc-c5-tests",
     "record": "med:bakers-cyst-nhs"
+   },
+   {
+    "claim": "kyp-n-tests",
+    "record": "med:kyphosis-nhs"
    },
    {
     "claim": "chi-n-c8-asymptomatic",
@@ -35973,6 +37946,10 @@
     "record": "med:diabetes-type-1"
    },
    {
+    "claim": "kt-c7-albumin",
+    "record": "med:kidney-tests-medlineplus"
+   },
+   {
     "claim": "ckd-c2-symptoms-and-detection",
     "record": "med:chronic-kidney-disease"
    },
@@ -35993,6 +37970,10 @@
    {
     "claim": "hht-c6-cad",
     "record": "med:heart-health-tests-medlineplus"
+   },
+   {
+    "claim": "kot-n-treat",
+    "record": "med:knocked-out-tooth-nhs"
    },
    {
     "claim": "hia-c7-dx",
@@ -36025,6 +38006,14 @@
    {
     "claim": "fd2-refer",
     "record": "med:foot-drop-nhs"
+   },
+   {
+    "claim": "jhs-n-tests",
+    "record": "med:joint-hypermobility-syndrome-nhs"
+   },
+   {
+    "claim": "kyp-n-tests",
+    "record": "med:kyphosis-nhs"
    },
    {
     "claim": "ra-g3-target-remission-high-risk",
@@ -36177,6 +38166,10 @@
     "record": "med:yaws-who"
    },
    {
+    "claim": "ki-n-treat",
+    "record": "med:kidney-infection-nhs"
+   },
+   {
     "claim": "acute-bronchitis-medlineplus-coverage",
     "record": "med:acute-bronchitis-medlineplus"
    },
@@ -36267,8 +38260,16 @@
     "record": "med:hidradenitis-suppurativa-nhs"
    },
    {
+    "claim": "ip-n-antibiotics",
+    "record": "med:infected-piercings-nhs"
+   },
+   {
     "claim": "ei-m-treat",
     "record": "med:ear-infections-medlineplus-nhs"
+   },
+   {
+    "claim": "lab-n-viral",
+    "record": "med:labyrinthitis-nhs"
    },
    {
     "claim": "ah-c3-treat",
@@ -36375,6 +38376,10 @@
     "record": "med:campylobacter-infections-medlineplus"
    },
    {
+    "claim": "cell-c6-treat",
+    "record": "med:cellulitis-medlineplus"
+   },
+   {
     "claim": "chl-c4-treatment",
     "record": "med:chlamydia-who"
    },
@@ -36449,6 +38454,14 @@
    {
     "claim": "tb-c7-treatment-overview",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "ki-n-gp",
+    "record": "med:kidney-infection-nhs"
+   },
+   {
+    "claim": "ki-n-hosp",
+    "record": "med:kidney-infection-nhs"
    },
    {
     "claim": "bro-c6-antibiotics",
@@ -36641,6 +38654,10 @@
     "record": "med:generalised-anxiety-disorder"
    },
    {
+    "claim": "ins-n-cbt",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
     "claim": "mus-n-therapy",
     "record": "med:medically-unexplained-symptoms-nhs"
    },
@@ -36677,6 +38694,10 @@
    {
     "claim": "asp-c5-immune",
     "record": "med:aspergillosis-medlineplus-nhs"
+   },
+   {
+    "claim": "cp-n-risk",
+    "record": "med:chickenpox-nhs"
    },
    {
     "claim": "hw-n-immune",
@@ -36877,6 +38898,10 @@
     "record": "med:generalised-anxiety-disorder"
    },
    {
+    "claim": "ins-n-cbt",
+    "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
     "claim": "mus-n-therapy",
     "record": "med:medically-unexplained-symptoms-nhs"
    },
@@ -36969,6 +38994,26 @@
     "record": "med:dialysis-medlineplus"
    },
    {
+    "claim": "kc-c7-treat",
+    "record": "med:kidney-cysts-medlineplus"
+   },
+   {
+    "claim": "kc-c8-acquired",
+    "record": "med:kidney-cysts-medlineplus"
+   },
+   {
+    "claim": "kdis-c9-failure",
+    "record": "med:kidney-diseases-medlineplus"
+   },
+   {
+    "claim": "kf-c3-treat",
+    "record": "med:kidney-failure-medlineplus"
+   },
+   {
+    "claim": "kt2-c1-work",
+    "record": "med:kidney-transplantation-medlineplus"
+   },
+   {
     "claim": "ckd-c5-treatment-overview",
     "record": "med:chronic-kidney-disease"
    },
@@ -37027,6 +39072,10 @@
     "record": "med:adhesions-medlineplus"
    },
    {
+    "claim": "bi-c7-treat",
+    "record": "med:bowel-incontinence-medlineplus"
+   },
+   {
     "claim": "con-c1-common",
     "record": "med:constipation-nhs"
    },
@@ -37041,6 +39090,10 @@
    {
     "claim": "ibs-c6-medicine-overview",
     "record": "med:irritable-bowel-syndrome"
+   },
+   {
+    "claim": "kls-n-lifestyle",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
    },
    {
     "claim": "hc-c7-treat",
@@ -37141,6 +39194,14 @@
    {
     "claim": "how-to-lower-cholesterol-with-diet-medlineplus-coverage",
     "record": "med:how-to-lower-cholesterol-with-diet-medlineplus"
+   },
+   {
+    "claim": "iron-c5-enough",
+    "record": "med:iron-medlineplus"
+   },
+   {
+    "claim": "iron-c6-causes",
+    "record": "med:iron-medlineplus"
    },
    {
     "claim": "obesity-in-children-coverage",
@@ -37249,12 +39310,20 @@
     "record": "med:diabetes-type-2"
    },
    {
+    "claim": "con-c4-prevent",
+    "record": "med:constipation-medlineplus"
+   },
+   {
     "claim": "ibs-c5-diet-and-lifestyle",
     "record": "med:irritable-bowel-syndrome"
    },
    {
     "claim": "cf-c8-treat",
     "record": "med:cystic-fibrosis-medlineplus"
+   },
+   {
+    "claim": "kls-n-lifestyle",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
    },
    {
     "claim": "exo-c1-types",
@@ -37357,12 +39426,24 @@
     "record": "med:hip-replacement-medlineplus"
    },
    {
+    "claim": "kyp-n-exercise",
+    "record": "med:kyphosis-nhs"
+   },
+   {
+    "claim": "kyphosis-nhs-coverage",
+    "record": "med:kyphosis-nhs"
+   },
+   {
     "claim": "lbp-c6-treatment-overview",
     "record": "med:low-back-pain"
    },
    {
     "claim": "lbp-g4-group-exercise",
     "record": "med:low-back-pain"
+   },
+   {
+    "claim": "mt-n-self",
+    "record": "med:meniscus-tear-nhs"
    },
    {
     "claim": "oa-c6-management",
@@ -37677,6 +39758,22 @@
     "record": "med:hypoglycemia-medlineplus"
    },
    {
+    "claim": "islet-c1-glucose",
+    "record": "med:islet-cell-transplantation-medlineplus"
+   },
+   {
+    "claim": "islet-c2-t1",
+    "record": "med:islet-cell-transplantation-medlineplus"
+   },
+   {
+    "claim": "islet-c3-dangerous",
+    "record": "med:islet-cell-transplantation-medlineplus"
+   },
+   {
+    "claim": "islet-c5-beta",
+    "record": "med:islet-cell-transplantation-medlineplus"
+   },
+   {
     "claim": "lbs-n-sym",
     "record": "med:low-blood-sugar-hypoglycaemia-nhs"
    },
@@ -37787,6 +39884,10 @@
     "record": "med:atherosclerosis-medlineplus-nhs"
    },
    {
+    "claim": "kc-c7-treat",
+    "record": "med:kidney-cysts-medlineplus"
+   },
+   {
     "claim": "ed-c2-lifestyle",
     "record": "med:erectile-dysfunction"
    },
@@ -37877,12 +39978,20 @@
     "record": "med:hypothermia"
    },
    {
+    "claim": "inj-c7-treat",
+    "record": "med:inhalation-injuries-medlineplus"
+   },
+   {
     "claim": "com-pm-oxygen-prehospital",
     "record": "med:carbon-monoxide-poisoning"
    },
    {
     "claim": "sep-c4-oxygen",
     "record": "med:suspected-sepsis"
+   },
+   {
+    "claim": "jau-m-bili",
+    "record": "med:jaundice-medlineplus"
    },
    {
     "claim": "bld-c2-roles",
@@ -37925,12 +40034,24 @@
     "record": "med:emphysema-medlineplus"
    },
    {
+    "claim": "ild-m-oxygen",
+    "record": "med:interstitial-lung-diseases-medlineplus"
+   },
+   {
+    "claim": "ild-m-treat",
+    "record": "med:interstitial-lung-diseases-medlineplus"
+   },
+   {
     "claim": "ba-c7-emergency",
     "record": "med:brain-abscess-nhs"
    },
    {
     "claim": "ata-c2-causes",
     "record": "med:ataxia-nhs"
+   },
+   {
+    "claim": "iron-c2-hb",
+    "record": "med:iron-medlineplus"
    },
    {
     "claim": "wp-c1-ignite",
@@ -37967,6 +40088,10 @@
     "record": "med:down-syndrome"
    },
    {
+    "claim": "lab-n-refer",
+    "record": "med:labyrinthitis-nhs"
+   },
+   {
     "claim": "bl-c5-physio",
     "record": "med:broken-leg-nhs"
    },
@@ -37983,8 +40108,20 @@
     "record": "med:cervical-spondylosis-nhs"
    },
    {
+    "claim": "kyp-n-meds",
+    "record": "med:kyphosis-nhs"
+   },
+   {
+    "claim": "kyp-n-exercise",
+    "record": "med:kyphosis-nhs"
+   },
+   {
     "claim": "lbp-c6-treatment-overview",
     "record": "med:low-back-pain"
+   },
+   {
+    "claim": "mt-n-physio",
+    "record": "med:meniscus-tear-nhs"
    },
    {
     "claim": "ra-c6-treatment-overview",
@@ -38181,6 +40318,10 @@
     "record": "med:noma-who"
    },
    {
+    "claim": "tmd-n-specialist",
+    "record": "med:temporomandibular-disorder-nhs"
+   },
+   {
     "claim": "bm-mp-c4-treat",
     "record": "med:birthmarks-medlineplus-nhs"
    },
@@ -38265,6 +40406,10 @@
     "record": "med:anal-fistula-nhs"
    },
    {
+    "claim": "bi-c7-treat",
+    "record": "med:bowel-incontinence-medlineplus"
+   },
+   {
     "claim": "bin-c5-surgery",
     "record": "med:bowel-incontinence-nhs"
    },
@@ -38321,6 +40466,14 @@
     "record": "med:hernia-medlineplus"
    },
    {
+    "claim": "hn-n-course",
+    "record": "med:hernia-nhs"
+   },
+   {
+    "claim": "hn-n-options",
+    "record": "med:hernia-nhs"
+   },
+   {
     "claim": "hh-n-gord",
     "record": "med:hiatus-hernia-nhs"
    },
@@ -38339,6 +40492,10 @@
    {
     "claim": "uh-n-anaes",
     "record": "med:umbilical-hernia-nhs"
+   },
+   {
+    "claim": "kls-m-options",
+    "record": "med:klinefelter-syndrome-medlineplus-nhs"
    },
    {
     "claim": "btd-c1-need",
@@ -38469,8 +40626,48 @@
     "record": "med:hip-replacement-medlineplus"
    },
    {
+    "claim": "iart-c8-treat",
+    "record": "med:infectious-arthritis-medlineplus"
+   },
+   {
+    "claim": "kr-c1-def",
+    "record": "med:knee-replacement-medlineplus"
+   },
+   {
+    "claim": "kr-c4-decision",
+    "record": "med:knee-replacement-medlineplus"
+   },
+   {
+    "claim": "kr-c5-cause",
+    "record": "med:knee-replacement-medlineplus"
+   },
+   {
+    "claim": "kr-c6-surgery",
+    "record": "med:knee-replacement-medlineplus"
+   },
+   {
+    "claim": "kr-c8-home",
+    "record": "med:knee-replacement-medlineplus"
+   },
+   {
+    "claim": "kr-c9-risks",
+    "record": "med:knee-replacement-medlineplus"
+   },
+   {
+    "claim": "kr-c10-life",
+    "record": "med:knee-replacement-medlineplus"
+   },
+   {
+    "claim": "knee-replacement-medlineplus-coverage",
+    "record": "med:knee-replacement-medlineplus"
+   },
+   {
     "claim": "lbp-c6-treatment-overview",
     "record": "med:low-back-pain"
+   },
+   {
+    "claim": "mt-n-physio",
+    "record": "med:meniscus-tear-nhs"
    },
    {
     "claim": "oa-c6-management",
@@ -38505,6 +40702,10 @@
     "record": "med:complex-regional-pain-syndrome-medlineplus-nhs"
    },
    {
+    "claim": "dys-c7-treat",
+    "record": "med:dystonia-medlineplus"
+   },
+   {
     "claim": "dyst-c6-dbs",
     "record": "med:dystonia-nhs"
    },
@@ -38519,6 +40720,10 @@
    {
     "claim": "hyd-m-shunt",
     "record": "med:hydrocephalus-medlineplus-nhs"
+   },
+   {
+    "claim": "intracranial-hypertension-nhs-coverage",
+    "record": "med:intracranial-hypertension-nhs"
    },
    {
     "claim": "pd-c7-treatment-overview",
@@ -38825,6 +41030,10 @@
     "record": "med:copd"
    },
    {
+    "claim": "hcs-m-ill",
+    "record": "med:home-care-services-medlineplus"
+   },
+   {
     "claim": "bl-c6-cataract",
     "record": "med:blindness-and-vision-impairment-who"
    },
@@ -38871,6 +41080,14 @@
    {
     "claim": "inf-c7-options",
     "record": "med:infertility-medlineplus"
+   },
+   {
+    "claim": "lf-n-surgery",
+    "record": "med:labial-fusion-nhs"
+   },
+   {
+    "claim": "lf-n-return",
+    "record": "med:labial-fusion-nhs"
    },
    {
     "claim": "men-c6-surgery",
@@ -38929,6 +41146,26 @@
    {
     "claim": "dial-c3-transplant",
     "record": "med:dialysis-medlineplus"
+   },
+   {
+    "claim": "kdis-c9-failure",
+    "record": "med:kidney-diseases-medlineplus"
+   },
+   {
+    "claim": "kf-c3-treat",
+    "record": "med:kidney-failure-medlineplus"
+   },
+   {
+    "claim": "kt2-c2-surgery",
+    "record": "med:kidney-transplantation-medlineplus"
+   },
+   {
+    "claim": "kt2-c6-drugs",
+    "record": "med:kidney-transplantation-medlineplus"
+   },
+   {
+    "claim": "ild-m-treat",
+    "record": "med:interstitial-lung-diseases-medlineplus"
    },
    {
     "claim": "anal-c3-risk",
@@ -39169,6 +41406,18 @@
    {
     "claim": "bru-c5-vaccine",
     "record": "med:brucellosis-nhs-who"
+   },
+   {
+    "claim": "cp-n-vacc",
+    "record": "med:chickenpox-nhs"
+   },
+   {
+    "claim": "cp-n-older",
+    "record": "med:chickenpox-nhs"
+   },
+   {
+    "claim": "cp-n-risk",
+    "record": "med:chickenpox-nhs"
    },
    {
     "claim": "chik-c7-vaccine",
