@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""Generate the Phase 7 indexes from research/records/**/*.json.
+
+Every index entry is derived from a record file (record id, claim id, source id).
+Keyword-based indexes (symptoms, medicines, tests, treatments, emergency signs, populations)
+use the dictionaries below and list only the record and claim where a term occurs in the claim text.
+Outputs: research/index/*.md and research/index/index.json. Run tools/check_indexes.py afterwards.
+"""
+import glob
+import json
+import os
+import re
+from collections import defaultdict
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "research", "index")
+
+SYMPTOMS = ["fever", "cough", "headache", "chest pain", "shortness of breath", "breathlessness", "rash", "vomiting",
+            "diarrhoea", "diarrhea", "constipation", "pain", "fatigue", "tiredness", "dizziness", "bleeding", "swelling",
+            "itching", "weight loss", "jaundice", "nausea", "palpitations", "seizure", "fainting", "blurred vision",
+            "sore throat", "wheeze", "numbness", "tremor", "confusion", "low mood", "anxiety", "insomnia", "hallucination",
+            "urinary frequency", "blood in urine", "blood in stool", "lump", "discharge", "hives", "blisters", "jaundice"]
+TESTS = ["ECG", "electrocardiogram", "echocardiogram", "echocardiography", "blood test", "blood tests", "HbA1c", "A1C",
+         "chest X-ray", "x-ray", "MRI", "CT scan", "ultrasound", "biopsy", "PSA", "mammogram", "mammography",
+         "colonoscopy", "spirometry", "lung function", "urine test", "glucose test", "stool test", "endoscopy",
+         "cystoscopy", "smear test", "cervical screening", "hearing test", "eye test", "dexa", "bone density", "culture"]
+TREATMENTS = ["surgery", "antibiotic", "antibiotics", "antiviral", "inhaler", "physiotherapy", "cognitive behavioural therapy",
+              "cognitive behavioral therapy", "CBT", "counselling", "chemotherapy", "radiotherapy", "immunotherapy",
+              "dialysis", "oxygen", "rehydration", "vaccine", "vaccination", "insulin", "lifestyle changes", "exercise",
+              "diet", "acupuncture", "herbal", "supplement", "transplant", "stent", "catheter"]
+EMERGENCY = ["999", "911", "112", "119", "111", "A&E", "emergency", "call an ambulance", "urgent"]
+POPULATIONS = {"infants and babies": r"\b(infant|infants|baby|babies|newborn)\b",
+               "children": r"\b(child|children|paediatric|pediatric|toddler)\b",
+               "adolescents": r"\b(adolescent|teenager|teen)\b",
+               "pregnancy": r"\bpregnan\w*",
+               "breastfeeding": r"breastfe\w*|breast milk|lactat\w*",
+               "older adults": r"\b(older|over 65|aged 65|elderly|geriatric|ageing)\b",
+               "women": r"\b(women|woman|female)\b",
+               "men": r"\b(men|man|male)\b"}
+MED_NAMES = ["aspirin", "paracetamol", "acetaminophen", "ibuprofen", "warfarin", "insulin", "metformin", "codeine",
+             "morphine", "levothyroxine", "salbutamol", "adrenaline", "clomiphene", "letrozole", "medroxyprogesterone",
+             "magnesium sulfate", "tranexamic acid", "spironolactone", "omeprazole", "fluoxetine", "sertraline",
+             "lithium", "prednisolone", "amoxicillin", "clarithromycin", "doxycycline", "nitrofurantoin", "penicillin",
+             "tamoxifen", "anti-D", "oral rehydration", "zinc", "iron", "folic acid", "vitamin D", "St John's wort",
+             "ginkgo", "kava", "curcumin", "turmeric", "ginger", "melatonin", "botulinum toxin", "hydroxychloroquine"]
+MED_SUFFIX = re.compile(r"\b[a-z]+(?:mab|pril|sartan|statin|prazole|oxetine|cillin|mycin|floxacin|azole|olol|dipine|"
+                        r"gliptin|glutide|xaban|tinib|platin|rubicin|profen|codone)\b", re.I)
+
+
+def clean_title(t):
+    return re.sub(r"^\[AI-assisted draft\]\s*", "", t).strip()
+
+
+def synonyms_from_title(t):
+    out = []
+    for m in re.finditer(r"\(([^)]{2,160})\)", clean_title(t)):
+        out.append(m.group(1).strip())
+    return out
+
+
+def load():
+    recs = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "research", "records", "**", "*.json"), recursive=True)):
+        with open(f, encoding="utf-8") as fh:
+            r = json.load(fh)
+        rel = os.path.relpath(f, ROOT)
+        folder = rel.split(os.sep)[2]
+        recs.append({"file": rel, "folder": folder, "data": r})
+    return recs
+
+
+def kw_hits(text, terms):
+    found = []
+    for t in terms:
+        if re.search(r"(?<![A-Za-z])" + re.escape(t) + r"(?![A-Za-z])", text, re.I):
+            found.append(t.lower())
+    return found
+
+
+def build():
+    recs = load()
+    idx = {"records": [], "conditions_az": [], "folders": defaultdict(list), "symptoms": defaultdict(list),
+           "medicines": defaultdict(list), "tests": defaultdict(list), "treatments": defaultdict(list),
+           "emergency_signs": defaultdict(list), "populations": defaultdict(list), "synonyms": [],
+           "cross_references": []}
+    by_source = defaultdict(set)
+    for rec in recs:
+        r = rec["data"]
+        rid = r["id"]
+        title = clean_title(r["title"])
+        idx["records"].append({"id": rid, "file": rec["file"], "folder": rec["folder"], "title": title,
+                               "claims": len(r["claims"]), "sources": len(r["sources"])})
+        idx["folders"][rec["folder"]].append(rid)
+        for syn in synonyms_from_title(r["title"]):
+            idx["synonyms"].append({"record": rid, "term": syn})
+        for s in r["sources"]:
+            by_source[s["id"]].add(rid)
+        for c in r["claims"]:
+            txt = c["text"]
+            for name, terms, key in [("symptoms", SYMPTOMS, "symptoms"), ("tests", TESTS, "tests"),
+                                     ("treatments", TREATMENTS, "treatments")]:
+                for h in kw_hits(txt, terms):
+                    idx[key][h].append({"record": rid, "claim": c["id"]})
+            meds = kw_hits(txt, MED_NAMES) + [m.group(0).lower() for m in MED_SUFFIX.finditer(txt)]
+            for h in sorted(set(meds)):
+                idx["medicines"][h].append({"record": rid, "claim": c["id"]})
+            for h in kw_hits(txt, EMERGENCY):
+                idx["emergency_signs"][h].append({"record": rid, "claim": c["id"]})
+            for pop, pat in POPULATIONS.items():
+                if re.search(pat, txt, re.I):
+                    idx["populations"][pop].append({"record": rid, "claim": c["id"]})
+    for rec in recs:
+        idx["conditions_az"].append({"record": rec["data"]["id"], "title": clean_title(rec["data"]["title"]),
+                                     "file": rec["file"]})
+    idx["conditions_az"].sort(key=lambda x: x["title"].lower())
+    # cross references: records that cite the same source id
+    seen = set()
+    for sid, rids in by_source.items():
+        rl = sorted(rids)
+        for i in range(len(rl)):
+            for j in range(i + 1, len(rl)):
+                key = (rl[i], rl[j])
+                if key in seen:
+                    continue
+                seen.add(key)
+                shared = sorted(s for s, r2 in by_source.items() if rl[i] in r2 and rl[j] in r2)
+                idx["cross_references"].append({"a": rl[i], "b": rl[j], "shared_sources": shared})
+    return idx
+
+
+def az_group(items, key):
+    groups = defaultdict(list)
+    for it in items:
+        k = key(it)[:1].upper()
+        groups[k if k.isalpha() else "#"].append(it)
+    return groups
+
+
+def write_md(idx):
+    os.makedirs(OUT, exist_ok=True)
+    def w(name, lines):
+        with open(os.path.join(OUT, name), "w", encoding="utf-8") as fh:
+            fh.write("\n".join(lines) + "\n")
+    header = ["> Generated by tools/build_indexes.py from research/records/**/*.json. Do not edit by hand. Check: tools/check_indexes.py.", ""]
+    n_rec = len(idx["records"])
+    # conditions A-Z
+    lines = header + [f"# Conditions A-Z ({n_rec} records)", ""]
+    for letter, items in sorted(az_group(idx["conditions_az"], lambda x: x["title"]).items()):
+        lines.append(f"## {letter}")
+        for it in items:
+            lines.append(f"- {it['title']} — `{it['record']}` ({it['file']})")
+        lines.append("")
+    w("CONDITIONS_A_Z.md", lines)
+    # folders
+    lines = header + ["# Body systems and specialty folders", "", "Folders are the classification used by the records. Each folder is listed with its records.", ""]
+    for folder in sorted(idx["folders"]):
+        lines.append(f"## {folder} ({len(idx['folders'][folder])})")
+        for rid in sorted(idx["folders"][folder]):
+            lines.append(f"- `{rid}`")
+        lines.append("")
+    w("BODY_SYSTEMS_AND_SPECIALTIES.md", lines)
+    # keyword indexes
+    def term_index(fname, title, data):
+        lines = header + [f"# {title}", "", "Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.", ""]
+        for term in sorted(data):
+            hits = data[term]
+            lines.append(f"## {term} ({len(hits)} claims)")
+            for h in hits:
+                lines.append(f"- `{h['record']}` / `{h['claim']}`")
+            lines.append("")
+        if not data:
+            lines.append("No entries: no matching term found in the records.")
+        w(fname, lines)
+    term_index("SYMPTOMS_A_Z.md", "Symptoms A-Z", idx["symptoms"])
+    term_index("MEDICATIONS_A_Z.md", "Medicines A-Z", idx["medicines"])
+    term_index("DIAGNOSTIC_TESTS.md", "Diagnostic tests", idx["tests"])
+    term_index("TREATMENTS.md", "Treatments and self-care", idx["treatments"])
+    term_index("EMERGENCY_WARNING_SIGNS.md", "Emergency and urgent-advice wording (numbers and words as they occur)", idx["emergency_signs"])
+    term_index("POPULATIONS.md", "Population-specific guidance", idx["populations"])
+    # terminology
+    lines = header + ["# Terminology and synonyms", "", "Terms in parentheses in record titles (as the record writes them).", ""]
+    for s in sorted(idx["synonyms"], key=lambda x: (x["term"].lower(), x["record"])):
+        lines.append(f"- {s['term']} — `{s['record']}`")
+    w("TERMINOLOGY_AND_SYNONYMS.md", lines)
+    # cross references
+    lines = header + ["# Cross-references between records", "", "Two records are listed as related when they cite at least one source in common.", ""]
+    for x in idx["cross_references"]:
+        lines.append(f"- `{x['a']}` ↔ `{x['b']}` — shared source ids: {', '.join(x['shared_sources'])}")
+    w("CROSS_REFERENCES.md", lines)
+
+
+def write_json(idx):
+    out = {"records": idx["records"], "conditions_az": idx["conditions_az"],
+           "folders": {k: v for k, v in sorted(idx["folders"].items())},
+           "symptoms": idx["symptoms"], "medicines": idx["medicines"], "tests": idx["tests"],
+           "treatments": idx["treatments"], "emergency_signs": idx["emergency_signs"],
+           "populations": idx["populations"], "synonyms": idx["synonyms"],
+           "cross_references": idx["cross_references"]}
+    with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as fh:
+        json.dump(out, fh, ensure_ascii=False, indent=1, sort_keys=True)
+        fh.write("\n")
+
+
+if __name__ == "__main__":
+    idx = build()
+    write_md(idx)
+    write_json(idx)
+    print("records", len(idx["records"]), "conditions", len(idx["conditions_az"]), "folders", len(idx["folders"]),
+          "symptom terms", len(idx["symptoms"]), "medicine terms", len(idx["medicines"]),
+          "test terms", len(idx["tests"]), "treatment terms", len(idx["treatments"]),
+          "emergency terms", len(idx["emergency_signs"]), "population groups", len(idx["populations"]),
+          "synonyms", len(idx["synonyms"]), "cross-references", len(idx["cross_references"]))

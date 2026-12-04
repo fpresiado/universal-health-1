@@ -127,3 +127,8 @@ Effect on the checklist categories in section A:
 - Full chapter listing: NOT RETRIEVED. Status: EXTERNALLY BLOCKED (owner decision D-021 and D-029). Details and each URL tried: research/sources/CITATION_VALIDATION.md section 8.
 - Evidence grading: the 323 claims are audited in research/governance/EVIDENCE_GRADING_AUDIT.md. 308 insufficient (fallback, mandatory grading line), 10 conflicting (2 new), 3 traditional_only, 2 known_harm. Enum gap raised as M-12. Records are agent B's files; the line and the two value changes are applied by agent B (A-B.3).
 
+
+## H. Phase 7 indexes, 2026-12-04 (agent A)
+
+- Generated indexes: research/index/ (11 files). Generator tools/build_indexes.py; check tools/check_indexes.py. Check result at 9c8d908 records: OK (164 records; conditions 164; folders 164 entries; cross-references 27).
+- Counts in this section are counts of record files, not coverage. Measured completeness stays UNAVAILABLE (section C, item 1: no classification denominator).
