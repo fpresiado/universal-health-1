@@ -3186,14 +3186,44 @@
    "title": "Growing pains (NHS)"
   },
   {
+   "file": "research/records/endocrinology/med-growth-disorders-medlineplus.json",
+   "record": "med:growth-disorders-medlineplus",
+   "title": "Growth disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-guide-to-good-posture-medlineplus.json",
+   "record": "med:guide-to-good-posture-medlineplus",
+   "title": "Guide to good posture (MedlinePlus)"
+  },
+  {
    "file": "research/records/neurological/med-guillain-barre-nhs.json",
    "record": "med:guillain-barre-nhs",
    "title": "Guillain-Barre syndrome (NHS)"
   },
   {
+   "file": "research/records/neurological/med-guillain-barre-syndrome-medlineplus.json",
+   "record": "med:guillain-barre-syndrome-medlineplus",
+   "title": "Guillain-Barré syndrome (MedlinePlus)"
+  },
+  {
    "file": "research/records/dental-oral-health/med-gum-disease.json",
    "record": "med:gum-disease",
    "title": "Gum disease: definition, plaque cause, severity range and reversal of gingivitis (NHS, MedlinePlus)"
+  },
+  {
+   "file": "research/records/endocrinology/med-gynaecomastia-nhs.json",
+   "record": "med:gynaecomastia-nhs",
+   "title": "Gynaecomastia (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-h1n1-flu-swine-flu-medlineplus.json",
+   "record": "med:h1n1-flu-swine-flu-medlineplus",
+   "title": "H1N1 flu (swine flu) (MedlinePlus)"
+  },
+  {
+   "file": "research/records/haematology/med-haemochromatosis-nhs.json",
+   "record": "med:haemochromatosis-nhs",
+   "title": "Haemochromatosis (NHS)"
   },
   {
    "file": "research/records/reproductive-maternal-neonatal/med-haemolytic-disease-fetus-newborn.json",
@@ -3206,9 +3236,29 @@
    "title": "Haemophilia: rare bleeding condition, inherited cause and treatment (NHS)"
   },
   {
+   "file": "research/records/infectious-disease/med-haemophilus-infections-medlineplus.json",
+   "record": "med:haemophilus-infections-medlineplus",
+   "title": "Haemophilus infections (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-haemophilus-influenzae-type-b-hib-nhs.json",
+   "record": "med:haemophilus-influenzae-type-b-hib-nhs",
+   "title": "Haemophilus influenzae type b (Hib) (NHS)"
+  },
+  {
    "file": "research/records/infectious-disease/med-haemorrhagic-fevers.json",
    "record": "med:haemorrhagic-fevers",
    "title": "Haemorrhagic fevers"
+  },
+  {
+   "file": "research/records/dermatology/med-hair-loss-medlineplus.json",
+   "record": "med:hair-loss-medlineplus",
+   "title": "Hair loss (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-hamstring-injury-nhs.json",
+   "record": "med:hamstring-injury-nhs",
+   "title": "Hamstring injury (NHS)"
   },
   {
    "file": "research/records/infectious-disease/med-hantavirus-nhs.json",
@@ -3219,6 +3269,16 @@
    "file": "research/records/infectious-disease/med-hantavirus-who.json",
    "record": "med:hantavirus-who",
    "title": "Hantavirus (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-hantavirus-infections-medlineplus.json",
+   "record": "med:hantavirus-infections-medlineplus",
+   "title": "Hantavirus infections (MedlinePlus)"
+  },
+  {
+   "file": "research/records/allergy/med-hay-fever-nhs.json",
+   "record": "med:hay-fever-nhs",
+   "title": "Hay fever (NHS)"
   },
   {
    "file": "research/records/oncology/med-head-and-neck-cancer-medlineplus.json",
@@ -4209,6 +4269,11 @@
    "file": "research/records/preventive-screening/med-physical-activity-who.json",
    "record": "med:physical-activity-who",
    "title": "Physical activity (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-piles-haemorrhoids-nhs.json",
+   "record": "med:piles-haemorrhoids-nhs",
+   "title": "Piles (haemorrhoids) (NHS)"
   },
   {
    "file": "research/records/dental-oral-health/med-sealant-versus-fluoride-varnish.json",
@@ -5806,9 +5871,33 @@
    "shared_sources": []
   },
   {
+   "a": "med:growth-disorders-medlineplus",
+   "b": "med:restricted-growth-nhs",
+   "reason": "related topic; cross-reference only (X-133)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:guillain-barre-syndrome-medlineplus",
+   "b": "med:guillain-barre-nhs",
+   "reason": "duplicate topic; both kept (X-131)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:haemophilus-influenzae-type-b-hib-nhs",
+   "b": "med:haemophilus-infections-medlineplus",
+   "reason": "related topic; cross-reference only (X-132)",
+   "shared_sources": []
+  },
+  {
    "a": "med:hantavirus-who",
    "b": "med:hantavirus-nhs",
    "reason": "duplicate topic; both kept (X-44)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:hay-fever-nhs",
+   "b": "med:allergic-rhinitis-nhs",
+   "reason": "duplicate topic; both kept (X-134)",
    "shared_sources": []
   },
   {
@@ -6741,6 +6830,10 @@
     "record": "med:gastrointestinal-bleeding"
    },
    {
+    "claim": "piles-haemorrhoids-nhs-coverage",
+    "record": "med:piles-haemorrhoids-nhs"
+   },
+   {
     "claim": "antiphospholipid-syndrome-nhs-coverage",
     "record": "med:antiphospholipid-syndrome-nhs"
    },
@@ -6771,6 +6864,10 @@
    {
     "claim": "ebn-c9-emergency",
     "record": "med:ebola-virus-disease-nhs"
+   },
+   {
+    "claim": "haemophilus-influenzae-type-b-hib-nhs-coverage",
+    "record": "med:haemophilus-influenzae-type-b-hib-nhs"
    },
    {
     "claim": "zika-c12-phe",
@@ -7104,7 +7201,8 @@
   ],
   "allergy": [
    "med:allergic-rhinitis-nhs",
-   "med:allergies-nhs"
+   "med:allergies-nhs",
+   "med:hay-fever-nhs"
   ],
   "cardiovascular": [
    "med:acute-coronary-syndromes",
@@ -7206,6 +7304,7 @@
    "med:erythema-nodosum-nhs",
    "med:fungal-nail-infection-nhs",
    "med:granuloma-annulare-nhs",
+   "med:hair-loss-medlineplus",
    "med:hives",
    "med:psoriasis",
    "med:ringworm-who",
@@ -7304,7 +7403,9 @@
    "med:diabetic-foot-medlineplus",
    "med:diabetic-ketoacidosis-nhs",
    "med:endocrine-diseases-medlineplus",
-   "med:goitre-nhs"
+   "med:goitre-nhs",
+   "med:growth-disorders-medlineplus",
+   "med:gynaecomastia-nhs"
   ],
   "environmental-health": [
    "med:air-pollution-medlineplus",
@@ -7394,6 +7495,7 @@
    "med:irritable-bowel-syndrome",
    "med:mycotoxins-who",
    "med:natural-toxins-who",
+   "med:piles-haemorrhoids-nhs",
    "med:reflux-in-children",
    "med:reflux-in-infants",
    "med:salmonella-who"
@@ -7443,6 +7545,7 @@
    "med:deep-vein-thrombosis",
    "med:erythrocytosis-nhs",
    "med:g6pd-deficiency-medlineplus",
+   "med:haemochromatosis-nhs",
    "med:iron-deficiency-anaemia-adults",
    "med:iron-deficiency-anaemia-children",
    "med:multiple-myeloma-medlineplus",
@@ -7574,7 +7677,11 @@
    "med:glandular-fever-nhs",
    "med:gonorrhoea-who",
    "med:group-b-strep-nhs",
+   "med:h1n1-flu-swine-flu-medlineplus",
+   "med:haemophilus-infections-medlineplus",
+   "med:haemophilus-influenzae-type-b-hib-nhs",
    "med:haemorrhagic-fevers",
+   "med:hantavirus-infections-medlineplus",
    "med:hantavirus-nhs",
    "med:hantavirus-who",
    "med:hepatitis-a-medlineplus",
@@ -7791,6 +7898,8 @@
    "med:ganglion-cyst-nhs",
    "med:gout",
    "med:growing-pains-nhs",
+   "med:guide-to-good-posture-medlineplus",
+   "med:hamstring-injury-nhs",
    "med:low-back-pain",
    "med:osteoarthritis-who",
    "med:osteoarthritis",
@@ -7824,6 +7933,7 @@
    "med:excessive-daytime-sleepiness-hypersomnia-nhs",
    "med:face-blindness-nhs",
    "med:guillain-barre-nhs",
+   "med:guillain-barre-syndrome-medlineplus",
    "med:headache-disorders",
    "med:migraine",
    "med:multiple-sclerosis",
@@ -8659,6 +8769,14 @@
    {
     "claim": "thal-c3-complications",
     "record": "med:thalassaemia"
+   },
+   {
+    "claim": "hae-n-iron",
+    "record": "med:haemochromatosis-nhs"
+   },
+   {
+    "claim": "hae-n-late",
+    "record": "med:haemochromatosis-nhs"
    },
    {
     "claim": "ida-c1-cause",
@@ -9885,6 +10003,26 @@
     "record": "med:diabetic-ketoacidosis-nhs"
    },
    {
+    "claim": "gro-c1-normal",
+    "record": "med:growth-disorders-medlineplus"
+   },
+   {
+    "claim": "gro-c2-parents",
+    "record": "med:growth-disorders-medlineplus"
+   },
+   {
+    "claim": "gro-c3-define",
+    "record": "med:growth-disorders-medlineplus"
+   },
+   {
+    "claim": "gro-c5-gh",
+    "record": "med:growth-disorders-medlineplus"
+   },
+   {
+    "claim": "gro-c7-gig",
+    "record": "med:growth-disorders-medlineplus"
+   },
+   {
     "claim": "ap-c4-risk",
     "record": "med:air-pollution-medlineplus"
    },
@@ -10061,6 +10199,10 @@
     "record": "med:chronic-myeloid-leukaemia-medlineplus"
    },
    {
+    "claim": "hae-n-onecopy",
+    "record": "med:haemochromatosis-nhs"
+   },
+   {
     "claim": "ida-c1-pooled",
     "record": "med:iron-deficiency-anaemia-children"
    },
@@ -10223,6 +10365,30 @@
    {
     "claim": "gia-c2-risk",
     "record": "med:giardia-infections-medlineplus"
+   },
+   {
+    "claim": "hi-c2-hib",
+    "record": "med:haemophilus-infections-medlineplus"
+   },
+   {
+    "claim": "hi-c3-spread",
+    "record": "med:haemophilus-infections-medlineplus"
+   },
+   {
+    "claim": "hi-c4-nose",
+    "record": "med:haemophilus-infections-medlineplus"
+   },
+   {
+    "claim": "hi-c6-vacc",
+    "record": "med:haemophilus-infections-medlineplus"
+   },
+   {
+    "claim": "hib-n-risk",
+    "record": "med:haemophilus-influenzae-type-b-hib-nhs"
+   },
+   {
+    "claim": "hib-n-trust",
+    "record": "med:haemophilus-influenzae-type-b-hib-nhs"
    },
    {
     "claim": "hav-c4-adults",
@@ -11463,6 +11629,10 @@
     "record": "med:adrenal-gland-disorders-medlineplus"
    },
    {
+    "claim": "gyn-n-puberty",
+    "record": "med:gynaecomastia-nhs"
+   },
+   {
     "claim": "hg-c6-pregnancy",
     "record": "med:mercury-medlineplus"
    },
@@ -11605,6 +11775,10 @@
    {
     "claim": "gbs-n-late",
     "record": "med:group-b-strep-nhs"
+   },
+   {
+    "claim": "hib-n-risk",
+    "record": "med:haemophilus-influenzae-type-b-hib-nhs"
    },
    {
     "claim": "hbv-c5-uk-vaccine",
@@ -12165,6 +12339,10 @@
     "record": "med:dandruff-cradle-cap-scalp-medlineplus"
    },
    {
+    "claim": "hl-c2-men",
+    "record": "med:hair-loss-medlineplus"
+   },
+   {
     "claim": "ros-c2-nhs-who",
     "record": "med:rosacea"
    },
@@ -12191,6 +12369,10 @@
    {
     "claim": "cush-n-c4-women",
     "record": "med:cushings-syndrome-nhs"
+   },
+   {
+    "claim": "gyn-n-who",
+    "record": "med:gynaecomastia-nhs"
    },
    {
     "claim": "cpo-c2-common",
@@ -12613,6 +12795,10 @@
    {
     "claim": "ga-n-who",
     "record": "med:granuloma-annulare-nhs"
+   },
+   {
+    "claim": "hl-c2-men",
+    "record": "med:hair-loss-medlineplus"
    },
    {
     "claim": "ps-c2-symptoms-and-sites",
@@ -14219,6 +14405,10 @@
     "record": "med:edwards-syndrome-nhs"
    },
    {
+    "claim": "hl-c2-men",
+    "record": "med:hair-loss-medlineplus"
+   },
+   {
     "claim": "ros-c2-nhs-who",
     "record": "med:rosacea"
    },
@@ -15299,6 +15489,15 @@
    "title": "Allergies (NHS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/allergy/med-hay-fever-nhs.json",
+   "folder": "allergy",
+   "id": "med:hay-fever-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hay fever (NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/cardiovascular/med-acute-coronary-syndromes.json",
    "folder": "cardiovascular",
@@ -16118,6 +16317,15 @@
    "title": "Granuloma annulare (NHS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/dermatology/med-hair-loss-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:hair-loss-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hair loss (MedlinePlus)"
+  },
+  {
    "claims": 5,
    "file": "research/records/dermatology/med-hives.json",
    "folder": "dermatology",
@@ -16919,6 +17127,24 @@
    "title": "Goitre (NHS)"
   },
   {
+   "claims": 10,
+   "file": "research/records/endocrinology/med-growth-disorders-medlineplus.json",
+   "folder": "endocrinology",
+   "id": "med:growth-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Growth disorders (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/endocrinology/med-gynaecomastia-nhs.json",
+   "folder": "endocrinology",
+   "id": "med:gynaecomastia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Gynaecomastia (NHS)"
+  },
+  {
    "claims": 6,
    "file": "research/records/environmental-health/med-air-pollution-medlineplus.json",
    "folder": "environmental-health",
@@ -17630,6 +17856,15 @@
    "title": "Natural toxins in food (WHO fact sheet)"
   },
   {
+   "claims": 8,
+   "file": "research/records/gastrointestinal/med-piles-haemorrhoids-nhs.json",
+   "folder": "gastrointestinal",
+   "id": "med:piles-haemorrhoids-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Piles (haemorrhoids) (NHS)"
+  },
+  {
    "claims": 4,
    "file": "research/records/gastrointestinal/med-reflux-in-children.json",
    "folder": "gastrointestinal",
@@ -18015,6 +18250,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "G6PD deficiency (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/haematology/med-haemochromatosis-nhs.json",
+   "folder": "haematology",
+   "id": "med:haemochromatosis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Haemochromatosis (NHS)"
   },
   {
    "claims": 5,
@@ -19070,6 +19314,33 @@
    "title": "Group B strep (NHS)"
   },
   {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-h1n1-flu-swine-flu-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:h1n1-flu-swine-flu-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "H1N1 flu (swine flu) (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/infectious-disease/med-haemophilus-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:haemophilus-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Haemophilus infections (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/infectious-disease/med-haemophilus-influenzae-type-b-hib-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:haemophilus-influenzae-type-b-hib-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Haemophilus influenzae type b (Hib) (NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/infectious-disease/med-haemorrhagic-fevers.json",
    "folder": "infectious-disease",
@@ -19077,6 +19348,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Haemorrhagic fevers"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/infectious-disease/med-hantavirus-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:hantavirus-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hantavirus infections (MedlinePlus)"
   },
   {
    "claims": 6,
@@ -20879,6 +21159,24 @@
    "title": "Growing pains (NHS)"
   },
   {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-guide-to-good-posture-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:guide-to-good-posture-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Guide to good posture (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-hamstring-injury-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:hamstring-injury-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hamstring injury (NHS)"
+  },
+  {
    "claims": 16,
    "file": "research/records/musculoskeletal/med-low-back-pain.json",
    "folder": "musculoskeletal",
@@ -21156,6 +21454,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Guillain-Barre syndrome (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/neurological/med-guillain-barre-syndrome-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:guillain-barre-syndrome-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Guillain-Barré syndrome (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -25029,6 +25336,10 @@
     "record": "med:germs-and-hygiene-medlineplus"
    },
    {
+    "claim": "h1n1-c4-sym",
+    "record": "med:h1n1-flu-swine-flu-medlineplus"
+   },
+   {
     "claim": "flu-c3-symptoms",
     "record": "med:influenza-seasonal"
    },
@@ -25459,6 +25770,10 @@
     "record": "med:aplastic-anaemia-medlineplus"
    },
    {
+    "claim": "hv-c6-sym",
+    "record": "med:hantavirus-infections-medlineplus"
+   },
+   {
     "claim": "baro-c4-symptoms",
     "record": "med:barotrauma-medlineplus"
    },
@@ -25595,6 +25910,14 @@
     "record": "med:flu-medlineplus"
    },
    {
+    "claim": "h1n1-c4-sym",
+    "record": "med:h1n1-flu-swine-flu-medlineplus"
+   },
+   {
+    "claim": "hv-c6-sym",
+    "record": "med:hantavirus-infections-medlineplus"
+   },
+   {
     "claim": "pcc-c3-symptoms",
     "record": "med:post-covid-19-condition-who"
    },
@@ -25659,6 +25982,34 @@
    {
     "claim": "f5-c4-dehydration",
     "record": "med:fever-under-5s"
+   },
+   {
+    "claim": "hf-n-cure",
+    "record": "med:hay-fever-nhs"
+   },
+   {
+    "claim": "hf-n-pc",
+    "record": "med:hay-fever-nhs"
+   },
+   {
+    "claim": "hf-n-long",
+    "record": "med:hay-fever-nhs"
+   },
+   {
+    "claim": "hf-n-immuno",
+    "record": "med:hay-fever-nhs"
+   },
+   {
+    "claim": "hf-n-imm2",
+    "record": "med:hay-fever-nhs"
+   },
+   {
+    "claim": "hf-n-cause",
+    "record": "med:hay-fever-nhs"
+   },
+   {
+    "claim": "hay-fever-nhs-coverage",
+    "record": "med:hay-fever-nhs"
    },
    {
     "claim": "gang-m-internal",
@@ -25797,12 +26148,24 @@
     "record": "med:glandular-fever-nhs"
    },
    {
+    "claim": "h1n1-c4-sym",
+    "record": "med:h1n1-flu-swine-flu-medlineplus"
+   },
+   {
     "claim": "hf-c1-viruses",
     "record": "med:haemorrhagic-fevers"
    },
    {
     "claim": "hf-c4-geography",
     "record": "med:haemorrhagic-fevers"
+   },
+   {
+    "claim": "hv-c6-sym",
+    "record": "med:hantavirus-infections-medlineplus"
+   },
+   {
+    "claim": "hv-c8-see",
+    "record": "med:hantavirus-infections-medlineplus"
    },
    {
     "claim": "hv-c4-europe",
@@ -26037,6 +26400,10 @@
    {
     "claim": "fd-c9-symptoms",
     "record": "med:fifth-disease-medlineplus"
+   },
+   {
+    "claim": "h1n1-c4-sym",
+    "record": "med:h1n1-flu-swine-flu-medlineplus"
    },
    {
     "claim": "flu-c3-symptoms",
@@ -27173,6 +27540,14 @@
     "record": "med:growing-pains-nhs"
    },
    {
+    "claim": "gp2-prevent",
+    "record": "med:guide-to-good-posture-medlineplus"
+   },
+   {
+    "claim": "ham-n-pain",
+    "record": "med:hamstring-injury-nhs"
+   },
+   {
     "claim": "lbp-c1-burden",
     "record": "med:low-back-pain"
    },
@@ -27937,6 +28312,10 @@
     "record": "med:g6pd-deficiency-medlineplus"
    },
    {
+    "claim": "hv-c8-see",
+    "record": "med:hantavirus-infections-medlineplus"
+   },
+   {
     "claim": "ab-c2-symptoms",
     "record": "med:acute-bronchitis-medlineplus"
    },
@@ -27997,6 +28376,10 @@
    {
     "claim": "flu-c5-symptoms",
     "record": "med:flu-medlineplus"
+   },
+   {
+    "claim": "h1n1-c4-sym",
+    "record": "med:h1n1-flu-swine-flu-medlineplus"
    },
    {
     "claim": "flu-c3-symptoms",
@@ -28664,6 +29047,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:hay-fever-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:acute-coronary-syndromes",
    "term": "NICE NG185, WHO, NHS"
   },
@@ -29008,6 +29395,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:hair-loss-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:hives",
    "term": "urticaria"
   },
@@ -29297,6 +29688,14 @@
   },
   {
    "record": "med:goitre-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:growth-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:gynaecomastia-nhs",
    "term": "NHS"
   },
   {
@@ -29608,6 +30007,14 @@
    "term": "WHO fact sheet"
   },
   {
+   "record": "med:piles-haemorrhoids-nhs",
+   "term": "haemorrhoids"
+  },
+  {
+   "record": "med:piles-haemorrhoids-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:salmonella-who",
    "term": "non-typhoidal"
   },
@@ -29762,6 +30169,10 @@
   {
    "record": "med:g6pd-deficiency-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:haemochromatosis-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:iron-deficiency-anaemia-adults",
@@ -30210,6 +30621,30 @@
   {
    "record": "med:group-b-strep-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:h1n1-flu-swine-flu-medlineplus",
+   "term": "swine flu"
+  },
+  {
+   "record": "med:h1n1-flu-swine-flu-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:haemophilus-infections-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:haemophilus-influenzae-type-b-hib-nhs",
+   "term": "Hib"
+  },
+  {
+   "record": "med:haemophilus-influenzae-type-b-hib-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:hantavirus-infections-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:hantavirus-nhs",
@@ -30988,6 +31423,14 @@
    "term": "NHS"
   },
   {
+   "record": "med:guide-to-good-posture-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:hamstring-injury-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:osteoarthritis-who",
    "term": "WHO fact sheet"
   },
@@ -31110,6 +31553,10 @@
   {
    "record": "med:guillain-barre-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:guillain-barre-syndrome-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:headache-disorders",
@@ -33543,6 +33990,14 @@
     "record": "med:group-b-strep-nhs"
    },
    {
+    "claim": "hib-n-abx",
+    "record": "med:haemophilus-influenzae-type-b-hib-nhs"
+   },
+   {
+    "claim": "hib-n-contact",
+    "record": "med:haemophilus-influenzae-type-b-hib-nhs"
+   },
+   {
     "claim": "flu-c8-antibiotics-and-children",
     "record": "med:influenza-seasonal"
    },
@@ -33689,6 +34144,10 @@
     "record": "med:cytomegalovirus-infections-medlineplus"
    },
    {
+    "claim": "h1n1-c5-antiviral",
+    "record": "med:h1n1-flu-swine-flu-medlineplus"
+   },
+   {
     "claim": "mvd-c5-vaccines",
     "record": "med:marburg-virus-disease-who"
    },
@@ -33758,6 +34217,10 @@
    }
   ],
   "chemotherapy": [
+   {
+    "claim": "hl-c3-meds",
+    "record": "med:hair-loss-medlineplus"
+   },
    {
     "claim": "mm-c4-treatment",
     "record": "med:multiple-myeloma-medlineplus"
@@ -34085,6 +34548,10 @@
    {
     "claim": "ae-c4-self-care",
     "record": "med:atopic-eczema"
+   },
+   {
+    "claim": "hl-c4-causes",
+    "record": "med:hair-loss-medlineplus"
    },
    {
     "claim": "dct-c3-manage",
@@ -34521,6 +34988,14 @@
   ],
   "immunotherapy": [
    {
+    "claim": "hf-n-immuno",
+    "record": "med:hay-fever-nhs"
+   },
+   {
+    "claim": "hf-n-imm2",
+    "record": "med:hay-fever-nhs"
+   },
+   {
     "claim": "bo-c6-treatment-overview",
     "record": "med:bowel-cancer"
    },
@@ -34885,6 +35360,10 @@
     "record": "med:anaphylaxis"
    },
    {
+    "claim": "hib-n-support",
+    "record": "med:haemophilus-influenzae-type-b-hib-nhs"
+   },
+   {
     "claim": "ex-c5-heart",
     "record": "med:benefits-of-exercise-medlineplus"
    },
@@ -35161,6 +35640,14 @@
     "record": "med:goitre-nhs"
    },
    {
+    "claim": "gro-c9-options",
+    "record": "med:growth-disorders-medlineplus"
+   },
+   {
+    "claim": "gyn-n-surg",
+    "record": "med:gynaecomastia-nhs"
+   },
+   {
     "claim": "adh-c4-surgery",
     "record": "med:adhesions-medlineplus"
    },
@@ -35217,6 +35704,10 @@
     "record": "med:gastro-oesophageal-reflux-disease"
    },
    {
+    "claim": "pil-n-surg",
+    "record": "med:piles-haemorrhoids-nhs"
+   },
+   {
     "claim": "btd-c1-need",
     "record": "med:blood-transfusion-and-donation-medlineplus"
    },
@@ -35247,6 +35738,10 @@
    {
     "claim": "ech-c5-treatment",
     "record": "med:echinococcosis-who"
+   },
+   {
+    "claim": "hib-n-support",
+    "record": "med:haemophilus-influenzae-type-b-hib-nhs"
    },
    {
     "claim": "bi-c4-treat",
@@ -35355,6 +35850,10 @@
    {
     "claim": "ep-c6-treatment-overview",
     "record": "med:epilepsy"
+   },
+   {
+    "claim": "gbs2-trigger",
+    "record": "med:guillain-barre-syndrome-medlineplus"
    },
    {
     "claim": "pd-c7-treatment-overview",
@@ -35805,6 +36304,10 @@
     "record": "med:covid-19"
    },
    {
+    "claim": "hib-n-vacc",
+    "record": "med:haemophilus-influenzae-type-b-hib-nhs"
+   },
+   {
     "claim": "flu-c9-transmission-and-prevention",
     "record": "med:influenza-seasonal"
    },
@@ -35863,6 +36366,10 @@
    {
     "claim": "zoo-c5-prevent",
     "record": "med:zoonoses-who"
+   },
+   {
+    "claim": "gbs2-trigger",
+    "record": "med:guillain-barre-syndrome-medlineplus"
    },
    {
     "claim": "anal-cancer-medlineplus-coverage",
@@ -36001,6 +36508,18 @@
    {
     "claim": "ebola-disease-who-coverage",
     "record": "med:ebola-disease-who"
+   },
+   {
+    "claim": "h1n1-c6-vacc",
+    "record": "med:h1n1-flu-swine-flu-medlineplus"
+   },
+   {
+    "claim": "hi-c6-vacc",
+    "record": "med:haemophilus-infections-medlineplus"
+   },
+   {
+    "claim": "hv-c9-notx",
+    "record": "med:hantavirus-infections-medlineplus"
    },
    {
     "claim": "hav-c7-vaccine",

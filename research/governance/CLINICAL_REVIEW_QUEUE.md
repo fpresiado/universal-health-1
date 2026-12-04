@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1020 committed records at HEAD 2e81650)
+## 4. Record review priority (generated 2026-12-04 from the 1033 committed records at HEAD 32314cf)
 
-Priority counts: HIGH 789, MEDIUM 0, LOW 231 (1020 records). Base set (211 records, before B-GAP batch 1): HIGH 168, LOW 43. B-GAP batches 1 to 20 (131): HIGH 129, LOW 2. B-GAP batches 21 to 37 (110): HIGH 94, LOW 16. B-GAP batches 38 to 57 (114): HIGH 88, LOW 26. B-GAP batches 62 to 72 (81 records; batches 58 to 61 added aliases only): HIGH 65, LOW 16. B-GAP batches 73 to 77 (37 records): HIGH 22, LOW 15. B-GAP batches 78 to 84 (52 records): HIGH 29, LOW 23. B-GAP batches 78 to 84 (52 records): HIGH 29, LOW 23. B-GAP batches 85 to 89 (31 records): HIGH 23, LOW 8. B-GAP batches 90 to 124 (238 records): HIGH 157, LOW 81. B-GAP batches 125 and 126 (15 records): HIGH 14, LOW 1.
+Priority counts: HIGH 800, MEDIUM 0, LOW 233 (1033 records). Base set (211 records, before B-GAP batch 1): HIGH 168, LOW 43. B-GAP batches 1 to 20 (131): HIGH 129, LOW 2. B-GAP batches 21 to 37 (110): HIGH 94, LOW 16. B-GAP batches 38 to 57 (114): HIGH 88, LOW 26. B-GAP batches 62 to 72 (81 records; batches 58 to 61 added aliases only): HIGH 65, LOW 16. B-GAP batches 73 to 77 (37 records): HIGH 22, LOW 15. B-GAP batches 78 to 84 (52 records): HIGH 29, LOW 23. B-GAP batches 78 to 84 (52 records): HIGH 29, LOW 23. B-GAP batches 85 to 89 (31 records): HIGH 23, LOW 8. B-GAP batches 90 to 124 (238 records): HIGH 157, LOW 81. B-GAP batches 125 and 126 (15 records): HIGH 14, LOW 1. B-GAP batches 127 and 128 (13 records): HIGH 11, LOW 2.
 
 HIGH = safety-priority record. The rule has three parts, any one of which is enough: (a) the record is in the safety folder list; (b) a claim's text matches the keyword list (medicine, dose, drug, overdose, poison, self-harm, pregnancy, breastfeeding, infant, child, newborn, paediatric, emergency, emergency numbers, interaction, contraindication, herbal, supplement, antibiotic, vaccine, cancer, tumour); (c) a claim carries dose text: a number followed by mg, mcg, µg, g, ml, mL, units, IU, mmol or %, or the words dose, dosage or dosing. Rule (c) was added in this pass, so every dose-bearing claim is HIGH; 180 records carry dose text. The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. Open items count conflicting, unverified and not-retrieved claim flags in each record. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). The Added column names the B-GAP batch that added the record (base set: -).
 
@@ -294,13 +294,13 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:bullous-pemphigoid-nhs | dermatology | HIGH | yes: keywords: antibiotic | dermatologist | none | - | - |
 | med:burns | emergency-injury | HIGH | yes: folder; keywords: child | emergency medicine physician | none | 1 | - |
 | med:burns-medlineplus | emergency-injury | HIGH | yes: folder; keywords: emergency | emergency medicine physician | none | - | B-GAP 38-57 |
-| med:bursitis-medlineplus-nhs | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP 90 |
-| med:c-diff-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | B-GAP 90 |
-| med:c-difficile-nhs | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | B-GAP 97 |
+| med:bursitis-medlineplus-nhs | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | - |
+| med:c-diff-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | - |
+| med:c-difficile-nhs | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | - |
 | med:caesarean-delivery | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, baby, emergency | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
-| med:caffeine-medlineplus | nutrition | HIGH | yes: keywords: medicine, supplement; dose text | dietitian or public health nutritionist | none | - | B-GAP 90 |
-| med:calcium-medlineplus | nutrition | HIGH | yes: keywords: child, supplement | dietitian or public health nutritionist | none | - | B-GAP 90 |
-| med:campylobacter-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | B-GAP 90 |
+| med:caffeine-medlineplus | nutrition | HIGH | yes: keywords: medicine, supplement; dose text | dietitian or public health nutritionist | none | - | - |
+| med:calcium-medlineplus | nutrition | HIGH | yes: keywords: child, supplement | dietitian or public health nutritionist | none | - | - |
+| med:campylobacter-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | - |
 | med:campylobacter-who | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | 1 | B-GAP 21-37 |
 | med:cancer-alternative-therapies-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, herbal, medicine | oncologist | none | - | B-GAP 21-37 |
 | med:cancer-chemotherapy-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
@@ -310,33 +310,33 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:cancer-nhs | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 38-57 |
 | med:cancer-overview | oncology | HIGH | yes: folder; keywords: cancer, drug, pregnan | oncologist | none | 1 | - |
 | med:candidiasis-who | infectious-disease | HIGH | yes: keywords: babies, drug, medication | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
-| med:cannabis-medlineplus | substance-use | HIGH | yes: keywords: cancer, pregnan | GP or relevant specialist | none | - | B-GAP 91 |
-| med:carbohydrate-metabolism-disorders-medlineplus | metabolic | HIGH | yes: keywords: newborn | GP or relevant specialist | none | - | B-GAP 91 |
+| med:cannabis-medlineplus | substance-use | HIGH | yes: keywords: cancer, pregnan | GP or relevant specialist | none | - | - |
+| med:carbohydrate-metabolism-disorders-medlineplus | metabolic | HIGH | yes: keywords: newborn | GP or relevant specialist | none | - | - |
 | med:carbon-monoxide-poisoning | emergency-poisoning | HIGH | yes: folder; keywords: poison; dose text | medical toxicologist or emergency physician | none | - | - |
 | med:carcinoid-tumours-medlineplus | oncology | HIGH | yes: folder; keywords: drug, tumour | oncologist | none | - | B-GAP 21-37 |
-| med:cardiomyopathy-medlineplus-nhs | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | B-GAP 91 |
-| med:cardiovascular-disease-nhs | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | B-GAP 91 |
+| med:cardiomyopathy-medlineplus-nhs | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | - |
+| med:cardiovascular-disease-nhs | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | - |
 | med:cardiovascular-diseases-overview | cardiovascular | HIGH | yes: keywords: child, drug, pregnan | cardiologist or GP | none | 1 | - |
-| med:caregiver-health-medlineplus | social-care | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | B-GAP 91 |
-| med:caregivers-medlineplus | social-care | HIGH | yes: keywords: child | GP or relevant specialist | none | - | B-GAP 91 |
+| med:caregiver-health-medlineplus | social-care | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | - |
+| med:caregivers-medlineplus | social-care | HIGH | yes: keywords: child | GP or relevant specialist | none | - | - |
 | med:cataract | ophthalmology-ent | HIGH | yes: keywords: drug, medicine, pregnan | ophthalmologist or ENT surgeon | none | - | - |
-| med:catarrh-nhs | ear-nose-throat | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP 92 |
-| med:cavernoma-nhs | neurological | HIGH | yes: keywords: child | neurologist | none | - | B-GAP 92 |
-| med:cellulitis-nhs | infectious-disease | HIGH | yes: keywords: 111 | infectious diseases physician or GP | none | - | B-GAP 92 |
-| med:cerebral-palsy-medlineplus-nhs | neurological | HIGH | yes: keywords: baby, child | neurologist | none | - | B-GAP 93 |
+| med:catarrh-nhs | ear-nose-throat | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | - |
+| med:cavernoma-nhs | neurological | HIGH | yes: keywords: child | neurologist | none | - | - |
+| med:cellulitis-nhs | infectious-disease | HIGH | yes: keywords: 111 | infectious diseases physician or GP | none | - | - |
+| med:cerebral-palsy-medlineplus-nhs | neurological | HIGH | yes: keywords: baby, child | neurologist | none | - | - |
 | med:cervical-cancer | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | 2 | - |
 | med:cervical-cancer-screening-medlineplus | preventive-screening | HIGH | yes: keywords: cancer, vaccin | public health clinician | none | - | B-GAP 21-37 |
 | med:cervical-screening | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - | - |
-| med:cervical-spondylosis-nhs | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP 93 |
-| med:cervix-disorders-medlineplus | womens-health | HIGH | yes: keywords: cancer, child, pregnan | gynaecologist or GP | none | - | B-GAP 93 |
+| med:cervical-spondylosis-nhs | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | - |
+| med:cervix-disorders-medlineplus | womens-health | HIGH | yes: keywords: cancer, child, pregnan | gynaecologist or GP | none | - | - |
 | med:chagas-disease-who | infectious-disease | HIGH | yes: keywords: pregnan | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
-| med:charles-bonnet-syndrome-nhs | ophthalmology | HIGH | yes: keywords: 111, medicine | GP or relevant specialist | none | - | B-GAP 93 |
+| med:charles-bonnet-syndrome-nhs | ophthalmology | HIGH | yes: keywords: 111, medicine | GP or relevant specialist | none | - | - |
 | med:chemical-emergencies | environmental-occupational | HIGH | yes: keywords: emergency | occupational physician or public health clinician | none | - | B-GAP 1-20 |
-| med:chest-infection-nhs | lungs-and-breathing | HIGH | yes: keywords: 999, child, medicine | GP or relevant specialist | none | - | B-GAP 93 |
-| med:chest-injuries-and-disorders-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 93 |
+| med:chest-infection-nhs | lungs-and-breathing | HIGH | yes: keywords: 999, child, medicine | GP or relevant specialist | none | - | - |
+| med:chest-injuries-and-disorders-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | - |
 | med:chest-pain | cardiovascular | HIGH | yes: keywords: 999 | cardiologist or GP | none | - | - |
-| med:chiari-malformation-medlineplus-nhs | neurological | HIGH | yes: keywords: child, medicine | neurologist | none | - | B-GAP 94 |
-| med:chickenpox-medlineplus | infectious-disease | HIGH | yes: keywords: babies, child | infectious diseases physician or GP | none | - | B-GAP 94 |
+| med:chiari-malformation-medlineplus-nhs | neurological | HIGH | yes: keywords: child, medicine | neurologist | none | - | - |
+| med:chickenpox-medlineplus | infectious-disease | HIGH | yes: keywords: babies, child | infectious diseases physician or GP | none | - | - |
 | med:chikungunya-medlineplus | infectious-disease | HIGH | yes: keywords: newborn, pregnan, vaccin | infectious diseases physician or GP | none | - | B-GAP 38-57 |
 | med:chikungunya-who | infectious-disease | HIGH | yes: keywords: babies, medicine, vaccin | infectious diseases physician or GP | none | 1 | B-GAP 62 |
 | med:child-abuse | harmful-practices | HIGH | yes: folder; keywords: child | safeguarding or FGM specialist clinician | none | - | - |
@@ -360,7 +360,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:childhood-vaccines | immunisation | HIGH | yes: folder; keywords: child, vaccin; dose text | public health or immunisation clinician (paediatric) | none | - | B-GAP 1-20 |
 | med:children-under-five-mortality-who | adolescent-paediatric | HIGH | yes: folder; keywords: child, neonat; dose text | paediatrician | none | 1 | B-GAP 38-57 |
 | med:childrens-health | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | B-GAP 1-20 |
-| med:chlamydia-infections-medlineplus | sexual-health | HIGH | yes: keywords: baby | GP or relevant specialist | none | - | B-GAP 94 |
+| med:chlamydia-infections-medlineplus | sexual-health | HIGH | yes: keywords: baby | GP or relevant specialist | none | - | - |
 | med:chlamydia-who | infectious-disease | HIGH | yes: keywords: antibiotic, pregnan | infectious diseases physician or GP | none | 1 | B-GAP 62 |
 | med:choking | emergency-injury | HIGH | yes: folder; keywords: child | emergency medicine physician | none | - | - |
 | med:cholera | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | 1 | - |
@@ -370,105 +370,105 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:chronic-lymphocytic-leukaemia | haematology | HIGH | yes: keywords: cancer | haematologist | none | - | - |
 | med:chronic-myeloid-leukaemia-medlineplus | haematology | HIGH | yes: keywords: child, drug | haematologist | none | - | B-GAP 21-37 |
 | med:chronic-pain | rehabilitation | HIGH | yes: keywords: drug | rehabilitation physician or physiotherapist | none | - | - |
-| med:chronic-pancreatitis-nhs | gastroenterology | HIGH | yes: keywords: 111 | GP or relevant specialist | none | - | B-GAP 96 |
-| med:chronic-traumatic-encephalopathy-nhs | neurological | HIGH | yes: keywords: suicid | neurologist | none | - | B-GAP 96 |
-| med:circumcision-medlineplus | mens-health | HIGH | yes: keywords: baby, cancer | urologist or GP | none | - | B-GAP 96 |
-| med:cirrhosis-medlineplus-nhs | gastroenterology | HIGH | yes: keywords: cancer, medicine | GP or relevant specialist | none | - | B-GAP 96 |
+| med:chronic-pancreatitis-nhs | gastroenterology | HIGH | yes: keywords: 111 | GP or relevant specialist | none | - | - |
+| med:chronic-traumatic-encephalopathy-nhs | neurological | HIGH | yes: keywords: suicid | neurologist | none | - | - |
+| med:circumcision-medlineplus | mens-health | HIGH | yes: keywords: baby, cancer | urologist or GP | none | - | - |
+| med:cirrhosis-medlineplus-nhs | gastroenterology | HIGH | yes: keywords: cancer, medicine | GP or relevant specialist | none | - | - |
 | med:civil-registration-who | preventive-screening | HIGH | yes: dose text | public health clinician | none | 1 | B-GAP 38-57 |
-| med:cleft-lip-and-palate-medlineplus-nhs | congenital-genetic | HIGH | yes: folder; keywords: baby, child, newborn, pregnan | clinical geneticist or paediatrician | none | - | B-GAP 96 |
+| med:cleft-lip-and-palate-medlineplus-nhs | congenital-genetic | HIGH | yes: folder; keywords: baby, child, newborn, pregnan | clinical geneticist or paediatrician | none | - | - |
 | med:club-drugs | mental-health | HIGH | yes: keywords: drug | psychiatrist or mental-health clinician | none | - | B-GAP 1-20 |
-| med:clubfoot-nhs | congenital-genetic | HIGH | yes: folder; keywords: babies, baby, pregnan | clinical geneticist or paediatrician | none | - | B-GAP 97 |
-| med:cluster-headaches-nhs | neurological | HIGH | yes: keywords: medicine | neurologist | none | - | B-GAP 97 |
-| med:cocaine-medlineplus | substance-use | HIGH | yes: keywords: drug | GP or relevant specialist | none | - | B-GAP 97 |
+| med:clubfoot-nhs | congenital-genetic | HIGH | yes: folder; keywords: babies, baby, pregnan | clinical geneticist or paediatrician | none | - | - |
+| med:cluster-headaches-nhs | neurological | HIGH | yes: keywords: medicine | neurologist | none | - | - |
+| med:cocaine-medlineplus | substance-use | HIGH | yes: keywords: drug | GP or relevant specialist | none | - | - |
 | med:cold-and-cough-medicines | respiratory | HIGH | yes: keywords: antibiotic, medicine; dose text | respiratory physician or GP | none | - | B-GAP 1-20 |
-| med:cold-sores-medlineplus-nhs | dermatology | HIGH | yes: keywords: medicine | dermatologist | none | - | B-GAP 97 |
-| med:colic-nhs | adolescent-paediatric | HIGH | yes: folder; keywords: 111, 999, babies, baby, herbal | paediatrician | none | - | B-GAP 98 |
-| med:colonic-polyps-medlineplus | gastroenterology | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | B-GAP 98 |
-| med:colonoscopy-medlineplus | gastroenterology | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | B-GAP 98 |
+| med:cold-sores-medlineplus-nhs | dermatology | HIGH | yes: keywords: medicine | dermatologist | none | - | - |
+| med:colic-nhs | adolescent-paediatric | HIGH | yes: folder; keywords: 111, 999, babies, baby, herbal | paediatrician | none | - | - |
+| med:colonic-polyps-medlineplus | gastroenterology | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | - |
+| med:colonoscopy-medlineplus | gastroenterology | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | - |
 | med:colorectal-cancer-who-factsheet | oncology | HIGH | yes: folder; keywords: cancer, tumour | oncologist | none | 1 | B-GAP 21-37 |
-| med:colour-vision-deficiency-nhs | ophthalmology | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | B-GAP 98 |
-| med:common-cold-medlineplus-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, child, medicine, supplement | infectious diseases physician or GP | none | - | B-GAP 98 |
+| med:colour-vision-deficiency-nhs | ophthalmology | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | - |
+| med:common-cold-medlineplus-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, child, medicine, supplement | infectious diseases physician or GP | none | - | - |
 | med:common-infant-and-newborn-problems | adolescent-paediatric | HIGH | yes: folder; keywords: babies, baby, neonat | paediatrician | none | - | B-GAP 1-20 |
-| med:compartment-syndrome-nhs | musculoskeletal | HIGH | yes: keywords: 999, medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP 98 |
+| med:compartment-syndrome-nhs | musculoskeletal | HIGH | yes: keywords: 999, medicine | rheumatologist or orthopaedic clinician | none | - | - |
 | med:complementary-and-alternative-medicine | traditional | HIGH | yes: folder; keywords: medicine | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | - |
 | med:complementary-and-integrative-medicine | traditional | HIGH | yes: folder; keywords: medicine | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | B-GAP 1-20 |
-| med:complex-regional-pain-syndrome-medlineplus-nhs | neurological | HIGH | yes: keywords: child | neurologist | none | - | B-GAP 98 |
+| med:complex-regional-pain-syndrome-medlineplus-nhs | neurological | HIGH | yes: keywords: child | neurologist | none | - | - |
 | med:comprehensive-sexuality-education-who | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | 1 | B-GAP 38-57 |
 | med:concussion | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 1-20 |
 | med:concussion-nhs | emergency-injury | HIGH | yes: folder; keywords: 111 | emergency medicine physician | none | - | B-GAP 38-57 |
 | med:congenital-anomalies | congenital-genetic | HIGH | yes: folder; keywords: child, neonat, vaccin | clinical geneticist or paediatrician | none | 1 | - |
-| med:congenital-heart-defects-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: babies, child, pregnan | clinical geneticist or paediatrician | none | - | B-GAP 99 |
-| med:congenital-heart-disease-nhs | congenital-genetic | HIGH | yes: folder; keywords: 111, child, medicine, pregnan | clinical geneticist or paediatrician | none | - | B-GAP 99 |
-| med:conjunctivitis-nhs | ophthalmology | HIGH | yes: keywords: 111, child | GP or relevant specialist | none | - | B-GAP 99 |
-| med:constipation-nhs | gastroenterology | HIGH | yes: keywords: babies, cancer, pregnan | GP or relevant specialist | none | - | B-GAP 99 |
+| med:congenital-heart-defects-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: babies, child, pregnan | clinical geneticist or paediatrician | none | - | - |
+| med:congenital-heart-disease-nhs | congenital-genetic | HIGH | yes: folder; keywords: 111, child, medicine, pregnan | clinical geneticist or paediatrician | none | - | - |
+| med:conjunctivitis-nhs | ophthalmology | HIGH | yes: keywords: 111, child | GP or relevant specialist | none | - | - |
+| med:constipation-nhs | gastroenterology | HIGH | yes: keywords: babies, cancer, pregnan | GP or relevant specialist | none | - | - |
 | med:contraception-overview | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: medicine, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
 | med:copd | respiratory | HIGH | yes: keywords: 999, cancer, child, contraindicat, pregnan, vaccin | respiratory physician or GP | none | 1 | - |
-| med:coping-with-chronic-illness-medlineplus | mental-health | HIGH | yes: keywords: child | psychiatrist or mental-health clinician | none | - | B-GAP 99 |
-| med:coronary-artery-bypass-surgery-medlineplus | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | B-GAP 100 |
-| med:coronary-artery-disease-medlineplus | cardiovascular | HIGH | yes: dose text | cardiologist or GP | none | - | B-GAP 100 |
+| med:coping-with-chronic-illness-medlineplus | mental-health | HIGH | yes: keywords: child | psychiatrist or mental-health clinician | none | - | - |
+| med:coronary-artery-bypass-surgery-medlineplus | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | - |
+| med:coronary-artery-disease-medlineplus | cardiovascular | HIGH | yes: dose text | cardiologist or GP | none | - | - |
 | med:corporal-punishment-of-children | harmful-practices | HIGH | yes: folder; keywords: child; dose text | safeguarding or FGM specialist clinician | none | 1 | B-GAP 1-20 |
-| med:cosmetics-medlineplus | pharmacology-toxicology | HIGH | yes: keywords: drug | GP or relevant specialist | none | - | B-GAP 100 |
-| med:costochondritis-nhs | musculoskeletal | HIGH | yes: keywords: 111, emergency | rheumatologist or orthopaedic clinician | none | - | B-GAP 101 |
-| med:cough-medlineplus | respiratory | HIGH | yes: keywords: child, medicine | respiratory physician or GP | none | - | B-GAP 101 |
+| med:cosmetics-medlineplus | pharmacology-toxicology | HIGH | yes: keywords: drug | GP or relevant specialist | none | - | - |
+| med:costochondritis-nhs | musculoskeletal | HIGH | yes: keywords: 111, emergency | rheumatologist or orthopaedic clinician | none | - | - |
+| med:cough-medlineplus | respiratory | HIGH | yes: keywords: child, medicine | respiratory physician or GP | none | - | - |
 | med:covid-19 | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 | - |
-| med:covid-19-nhs | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | B-GAP 101 |
+| med:covid-19-nhs | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | - |
 | med:covid-19-vaccines | immunisation | HIGH | yes: folder; keywords: vaccin; dose text | public health or immunisation clinician (paediatric) | none | - | B-GAP 1-20 |
-| med:cpr-medlineplus | emergency-injury | HIGH | yes: folder; keywords: emergency | emergency medicine physician | none | - | B-GAP 101 |
-| med:cradle-cap-nhs | dermatology | HIGH | yes: keywords: babies, baby | dermatologist | none | - | B-GAP 101 |
-| med:craniosynostosis-nhs | congenital-genetic | HIGH | yes: folder; keywords: babies, child | clinical geneticist or paediatrician | none | - | B-GAP 102 |
+| med:cpr-medlineplus | emergency-injury | HIGH | yes: folder; keywords: emergency | emergency medicine physician | none | - | - |
+| med:cradle-cap-nhs | dermatology | HIGH | yes: keywords: babies, baby | dermatologist | none | - | - |
+| med:craniosynostosis-nhs | congenital-genetic | HIGH | yes: folder; keywords: babies, child | clinical geneticist or paediatrician | none | - | - |
 | med:crimean-congo-haemorrhagic-fever | infectious-disease | HIGH | yes: keywords: vaccin; dose text | infectious diseases physician or GP | none | 1 | B-GAP 1-20 |
-| med:critical-care-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 102 |
-| med:crohns-disease-medlineplus-nhs | gastroenterology | HIGH | yes: keywords: child | GP or relevant specialist | none | - | B-GAP 102 |
+| med:critical-care-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | - |
+| med:crohns-disease-medlineplus-nhs | gastroenterology | HIGH | yes: keywords: child | GP or relevant specialist | none | - | - |
 | med:croup | respiratory | HIGH | yes: keywords: 111, child, medicine | respiratory physician or GP | none | - | B-GAP 1-20 |
-| med:ct-scans-medlineplus | pathology | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | B-GAP 102 |
+| med:ct-scans-medlineplus | pathology | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | - |
 | med:curcumin-turmeric | traditional | HIGH | yes: folder; keywords: contraindicat, medication, medicine, pregnan, supplement | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | - |
-| med:cushing-syndrome-medlineplus | endocrinology | HIGH | yes: keywords: child, dose, medicine, tumour; dose text | GP or relevant specialist | none | - | B-GAP 102 |
-| med:cushings-syndrome-nhs | endocrinology | HIGH | yes: keywords: cancer, child, dose; dose text | GP or relevant specialist | none | - | B-GAP 102 |
-| med:cuts-and-grazes-nhs | emergency-injury | HIGH | yes: folder; keywords: child | emergency medicine physician | none | - | B-GAP 103 |
-| med:cyclical-vomiting-syndrome-nhs | gastroenterology | HIGH | yes: keywords: 111, child, emergency, medicine | GP or relevant specialist | none | - | B-GAP 103 |
-| med:cyclospora-nhs | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | B-GAP 103 |
+| med:cushing-syndrome-medlineplus | endocrinology | HIGH | yes: keywords: child, dose, medicine, tumour; dose text | GP or relevant specialist | none | - | - |
+| med:cushings-syndrome-nhs | endocrinology | HIGH | yes: keywords: cancer, child, dose; dose text | GP or relevant specialist | none | - | - |
+| med:cuts-and-grazes-nhs | emergency-injury | HIGH | yes: folder; keywords: child | emergency medicine physician | none | - | - |
+| med:cyclical-vomiting-syndrome-nhs | gastroenterology | HIGH | yes: keywords: 111, child, emergency, medicine | GP or relevant specialist | none | - | - |
+| med:cyclospora-nhs | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | - |
 | med:cystic-fibrosis | congenital-genetic | HIGH | yes: folder; keywords: medicine, newborn | clinical geneticist or paediatrician | none | - | - |
-| med:cystic-fibrosis-medlineplus | genetics | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | B-GAP 103 |
-| med:cytomegalovirus-cmv-nhs | infectious-disease | HIGH | yes: keywords: babies, baby, pregnan | infectious diseases physician or GP | none | - | B-GAP 103 |
-| med:cytomegalovirus-infections-medlineplus | infectious-disease | HIGH | yes: keywords: babies, medicine, pregnan; dose text | infectious diseases physician or GP | none | - | B-GAP 103 |
-| med:dandruff-cradle-cap-scalp-medlineplus | dermatology | HIGH | yes: keywords: babies, baby | dermatologist | none | - | B-GAP 103 |
+| med:cystic-fibrosis-medlineplus | genetics | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | - |
+| med:cytomegalovirus-cmv-nhs | infectious-disease | HIGH | yes: keywords: babies, baby, pregnan | infectious diseases physician or GP | none | - | - |
+| med:cytomegalovirus-infections-medlineplus | infectious-disease | HIGH | yes: keywords: babies, medicine, pregnan; dose text | infectious diseases physician or GP | none | - | - |
+| med:dandruff-cradle-cap-scalp-medlineplus | dermatology | HIGH | yes: keywords: babies, baby | dermatologist | none | - | - |
 | med:deep-vein-thrombosis | haematology | HIGH | yes: keywords: dose; dose text | haematologist | none | - | - |
-| med:deep-vein-thrombosis-medlineplus | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | B-GAP 104 |
+| med:deep-vein-thrombosis-medlineplus | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | - |
 | med:dehydration | nutrition | HIGH | yes: keywords: babies | dietitian or public health nutritionist | none | - | - |
 | med:deliberate-events-who | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 | B-GAP 38-57 |
-| med:delirium-medlineplus | mental-health | HIGH | yes: keywords: cancer, medicine | psychiatrist or mental-health clinician | none | - | B-GAP 104 |
+| med:delirium-medlineplus | mental-health | HIGH | yes: keywords: cancer, medicine | psychiatrist or mental-health clinician | none | - | - |
 | med:dementia | geriatric | HIGH | yes: keywords: contraindicat, medicine, paediatric | geriatrician | none | 1 | - |
-| med:dengue-medlineplus | infectious-disease | HIGH | yes: keywords: baby | infectious diseases physician or GP | none | - | B-GAP 104 |
+| med:dengue-medlineplus | infectious-disease | HIGH | yes: keywords: baby | infectious diseases physician or GP | none | - | - |
 | med:depression | mental-health | HIGH | yes: keywords: contraindicat, interaction, medicine, pregnan, suicid | psychiatrist or mental-health clinician | none | 1 | - |
 | med:developmental-coordination-disorder | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | B-GAP 1-20 |
-| med:developmental-disabilities-medlineplus | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | B-GAP 105 |
-| med:developmental-dysplasia-of-the-hip-nhs | musculoskeletal | HIGH | yes: keywords: babies, baby, child, newborn | rheumatologist or orthopaedic clinician | none | - | B-GAP 99 |
+| med:developmental-disabilities-medlineplus | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | - |
+| med:developmental-dysplasia-of-the-hip-nhs | musculoskeletal | HIGH | yes: keywords: babies, baby, child, newborn | rheumatologist or orthopaedic clinician | none | - | - |
 | med:diabetes-and-pregnancy | endocrine-metabolic | HIGH | yes: keywords: medicine, pregnan; dose text | endocrinologist or GP | none | - | B-GAP 1-20 |
 | med:diabetes-children-teens | endocrine-metabolic | HIGH | yes: keywords: child, dose, medicine; dose text | endocrinologist or GP | none | - | B-GAP 1-20 |
-| med:diabetes-insipidus-medlineplus-nhs | endocrinology | HIGH | yes: keywords: child | GP or relevant specialist | none | - | B-GAP 105 |
+| med:diabetes-insipidus-medlineplus-nhs | endocrinology | HIGH | yes: keywords: child | GP or relevant specialist | none | - | - |
 | med:diabetes-medicines | endocrine-metabolic | HIGH | yes: keywords: medicine; dose text | endocrinologist or GP | none | - | B-GAP 1-20 |
-| med:diabetes-nhs | endocrinology | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | B-GAP 105 |
+| med:diabetes-nhs | endocrinology | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | - |
 | med:diabetes-overview | endocrine-metabolic | HIGH | yes: keywords: contraindicat, pregnan | endocrinologist or GP | none | 1 | - |
 | med:diabetes-type-1 | endocrine-metabolic | HIGH | yes: keywords: 999, contraindicat, medicine, paediatric, pregnan | endocrinologist or GP | 1 conflicting | 1 | - |
 | med:diabetes-type-2 | endocrine-metabolic | HIGH | yes: keywords: 111, drug, medication, medicine, pregnan | endocrinologist or GP | none | 1 | - |
-| med:diabetic-ketoacidosis-nhs | endocrinology | HIGH | yes: keywords: 999, child | GP or relevant specialist | none | - | B-GAP 106 |
-| med:diabetic-retinopathy-nhs | ophthalmology | HIGH | yes: keywords: 111 | GP or relevant specialist | none | - | B-GAP 106 |
-| med:diagnostic-imaging-medlineplus | pathology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP 106 |
+| med:diabetic-ketoacidosis-nhs | endocrinology | HIGH | yes: keywords: 999, child | GP or relevant specialist | none | - | - |
+| med:diabetic-retinopathy-nhs | ophthalmology | HIGH | yes: keywords: 111 | GP or relevant specialist | none | - | - |
+| med:diagnostic-imaging-medlineplus | pathology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | - |
 | med:diarrhoea | gastrointestinal | HIGH | yes: keywords: breastfe, child, drug, pregnan, supplement | gastroenterologist | none | 1 | - |
-| med:diets-medlineplus | nutrition | HIGH | yes: keywords: cancer | dietitian or public health nutritionist | none | - | B-GAP 107 |
-| med:differences-in-sex-development-nhs | genetics | HIGH | yes: keywords: child | GP or relevant specialist | none | - | B-GAP 107 |
-| med:digeorge-syndrome-nhs | congenital-genetic | HIGH | yes: folder; keywords: child, pregnan; dose text | clinical geneticist or paediatrician | none | - | B-GAP 107 |
+| med:diets-medlineplus | nutrition | HIGH | yes: keywords: cancer | dietitian or public health nutritionist | none | - | - |
+| med:differences-in-sex-development-nhs | genetics | HIGH | yes: keywords: child | GP or relevant specialist | none | - | - |
+| med:digeorge-syndrome-nhs | congenital-genetic | HIGH | yes: folder; keywords: child, pregnan; dose text | clinical geneticist or paediatrician | none | - | - |
 | med:dioxins-who | environmental-occupational | HIGH | yes: dose text | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
 | med:diphtheria | immunisation | HIGH | yes: folder; keywords: vaccin; dose text | public health or immunisation clinician (paediatric) | none | 1 | - |
-| med:diphtheria-medlineplus | infectious-disease | HIGH | yes: keywords: child, vaccin; dose text | infectious diseases physician or GP | none | - | B-GAP 108 |
+| med:diphtheria-medlineplus | infectious-disease | HIGH | yes: keywords: child, vaccin; dose text | infectious diseases physician or GP | none | - | - |
 | med:disability-who | rehabilitation | HIGH | yes: keywords: interaction; dose text | rehabilitation physician or physiotherapist | none | 1 | B-GAP 38-57 |
-| med:disaster-preparation-and-recovery-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 108 |
-| med:dislocated-kneecap-nhs | musculoskeletal | HIGH | yes: keywords: emergency, medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP 108 |
-| med:dislocated-shoulder-medlineplus-nhs | musculoskeletal | HIGH | yes: keywords: emergency | rheumatologist or orthopaedic clinician | none | - | B-GAP 108 |
-| med:dislocations-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP 108 |
-| med:dizziness-and-vertigo-medlineplus | neurological | HIGH | yes: keywords: medicine | neurologist | none | - | B-GAP 109 |
+| med:disaster-preparation-and-recovery-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | - |
+| med:dislocated-kneecap-nhs | musculoskeletal | HIGH | yes: keywords: emergency, medicine | rheumatologist or orthopaedic clinician | none | - | - |
+| med:dislocated-shoulder-medlineplus-nhs | musculoskeletal | HIGH | yes: keywords: emergency | rheumatologist or orthopaedic clinician | none | - | - |
+| med:dislocations-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | - |
+| med:dizziness-and-vertigo-medlineplus | neurological | HIGH | yes: keywords: medicine | neurologist | none | - | - |
 | med:down-syndrome | congenital-genetic | HIGH | yes: folder; keywords: child | clinical geneticist or paediatrician | none | - | - |
-| med:down-syndrome-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: baby | clinical geneticist or paediatrician | none | - | B-GAP 109 |
+| med:down-syndrome-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: baby | clinical geneticist or paediatrician | none | - | - |
 | med:drinking-water-who | environmental-occupational | HIGH | yes: dose text | occupational physician or public health clinician | none | 1 | B-GAP 62 |
 | med:drowning | emergency-injury | HIGH | yes: folder; keywords: child; dose text | emergency medicine physician | none | 1 | - |
 | med:drowning-medlineplus | emergency-injury | HIGH | yes: folder; keywords: emergency | emergency medicine physician | none | - | B-GAP 38-57 |
@@ -478,134 +478,144 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:drug-use-and-addiction | mental-health | HIGH | yes: keywords: drug | psychiatrist or mental-health clinician | none | - | - |
 | med:drug-use-and-addiction-overview | mental-health | HIGH | yes: keywords: drug; dose text | psychiatrist or mental-health clinician | none | - | B-GAP 1-20 |
 | med:drugs-and-young-people | adolescent-paediatric | HIGH | yes: folder; keywords: drug, medicine; dose text | paediatrician | none | - | B-GAP 1-20 |
-| med:dual-diagnosis-medlineplus | substance-use | HIGH | yes: keywords: drug | GP or relevant specialist | none | - | B-GAP 109 |
-| med:dvt-nhs | cardiovascular | HIGH | yes: keywords: drug, medicine, pregnan | cardiologist or GP | none | - | B-GAP 109 |
-| med:dwarfism-medlineplus | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - | B-GAP 110 |
-| med:dysarthria-nhs | neurological | HIGH | yes: keywords: emergency, medicine | neurologist | none | - | B-GAP 110 |
-| med:dysentery-nhs | infectious-disease | HIGH | yes: keywords: 111, antibiotic, child | infectious diseases physician or GP | none | - | B-GAP 110 |
+| med:dual-diagnosis-medlineplus | substance-use | HIGH | yes: keywords: drug | GP or relevant specialist | none | - | - |
+| med:dvt-nhs | cardiovascular | HIGH | yes: keywords: drug, medicine, pregnan | cardiologist or GP | none | - | - |
+| med:dwarfism-medlineplus | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - | - |
+| med:dysarthria-nhs | neurological | HIGH | yes: keywords: emergency, medicine | neurologist | none | - | - |
+| med:dysentery-nhs | infectious-disease | HIGH | yes: keywords: 111, antibiotic, child | infectious diseases physician or GP | none | - | - |
 | med:dyslexia-children | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | B-GAP 1-20 |
-| med:dyslexia-in-adults-nhs | neurological | HIGH | yes: keywords: child | neurologist | none | - | B-GAP 110 |
+| med:dyslexia-in-adults-nhs | neurological | HIGH | yes: keywords: child | neurologist | none | - | - |
 | med:dyslipidaemia-who | cardiovascular | HIGH | yes: keywords: drug; dose text | cardiologist or GP | none | 1 | B-GAP 38-57 |
-| med:dyspraxia-in-adults-nhs | neurological | HIGH | yes: keywords: child | neurologist | none | - | B-GAP 105 |
-| med:e-cigarettes-medlineplus | substance-use | HIGH | yes: keywords: child, drug | GP or relevant specialist | none | - | B-GAP 110 |
-| med:e-coli-infections-medlineplus | infectious-disease | HIGH | yes: keywords: child, poison | infectious diseases physician or GP | none | - | B-GAP 110 |
+| med:dyspraxia-in-adults-nhs | neurological | HIGH | yes: keywords: child | neurologist | none | - | - |
+| med:e-cigarettes-medlineplus | substance-use | HIGH | yes: keywords: child, drug | GP or relevant specialist | none | - | - |
+| med:e-coli-infections-medlineplus | infectious-disease | HIGH | yes: keywords: child, poison | infectious diseases physician or GP | none | - | - |
 | med:e-coli-who | gastrointestinal | HIGH | yes: keywords: poison | gastroenterologist | none | 1 | B-GAP 38-57 |
 | med:e-waste-who | environmental-occupational | HIGH | yes: keywords: child; dose text | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
-| med:ear-disorders-medlineplus | ear-nose-throat | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP 111 |
-| med:ear-infections-medlineplus-nhs | ear-nose-throat | HIGH | yes: keywords: antibiotic, babies, child | GP or relevant specialist | none | - | B-GAP 111 |
-| med:early-or-delayed-puberty-nhs | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | B-GAP 111 |
-| med:early-or-premature-menopause-nhs | womens-health | HIGH | yes: keywords: cancer | gynaecologist or GP | none | - | B-GAP 111 |
-| med:earthquakes-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 111 |
-| med:earwax-build-up-nhs | ear-nose-throat | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP 111 |
+| med:ear-disorders-medlineplus | ear-nose-throat | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | - |
+| med:ear-infections-medlineplus-nhs | ear-nose-throat | HIGH | yes: keywords: antibiotic, babies, child | GP or relevant specialist | none | - | - |
+| med:early-or-delayed-puberty-nhs | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | - |
+| med:early-or-premature-menopause-nhs | womens-health | HIGH | yes: keywords: cancer | gynaecologist or GP | none | - | - |
+| med:earthquakes-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | - |
+| med:earwax-build-up-nhs | ear-nose-throat | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | - |
 | med:ebola-disease-who | infectious-disease | HIGH | yes: keywords: vaccin; dose text | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
-| med:ebola-virus-disease-nhs | infectious-disease | HIGH | yes: keywords: emergency | infectious diseases physician or GP | none | - | B-GAP 112 |
+| med:ebola-virus-disease-nhs | infectious-disease | HIGH | yes: keywords: emergency | infectious diseases physician or GP | none | - | - |
 | med:echinococcosis-who | infectious-disease | HIGH | yes: keywords: drug | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:ectopic-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: 111, medicine, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
-| med:edwards-syndrome-nhs | congenital-genetic | HIGH | yes: folder; keywords: baby, pregnan | clinical geneticist or paediatrician | none | - | B-GAP 112 |
-| med:ejaculation-problems-nhs | sexual-health | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP 112 |
+| med:edwards-syndrome-nhs | congenital-genetic | HIGH | yes: folder; keywords: baby, pregnan | clinical geneticist or paediatrician | none | - | - |
+| med:ejaculation-problems-nhs | sexual-health | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | - |
 | med:elder-abuse | harmful-practices | HIGH | yes: folder; keywords: 911, emergency | safeguarding or FGM specialist clinician | none | 1 | - |
-| med:electrical-injuries-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 113 |
+| med:electrical-injuries-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | - |
 | med:electricity-health-facilities-who | environmental-occupational | HIGH | yes: dose text | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
-| med:electromagnetic-fields-medlineplus | environmental-health | HIGH | yes: keywords: cancer, child | GP or relevant specialist | none | - | B-GAP 113 |
+| med:electromagnetic-fields-medlineplus | environmental-health | HIGH | yes: keywords: cancer, child | GP or relevant specialist | none | - | - |
 | med:emergency-contraception | womens-health | HIGH | yes: keywords: contraindicat, emergency; dose text | gynaecologist or GP | none | 1 | B-GAP 1-20 |
 | med:emergency-medical-services | emergency-injury | HIGH | yes: folder; keywords: 911, ambulance, emergency | emergency medicine physician | none | - | B-GAP 1-20 |
-| med:encephalitis-medlineplus-nhs | neurological | HIGH | yes: keywords: vaccin | neurologist | none | - | B-GAP 113 |
+| med:encephalitis-medlineplus-nhs | neurological | HIGH | yes: keywords: vaccin | neurologist | none | - | - |
 | med:end-of-life-care-adults | palliative-care | HIGH | yes: folder; keywords: drug | palliative care physician | none | - | - |
-| med:endocarditis-medlineplus-nhs | cardiovascular | HIGH | yes: keywords: antibiotic, medicine | cardiologist or GP | none | - | B-GAP 113 |
-| med:endocrine-diseases-medlineplus | endocrinology | HIGH | yes: keywords: supplement | GP or relevant specialist | none | - | B-GAP 113 |
+| med:endocarditis-medlineplus-nhs | cardiovascular | HIGH | yes: keywords: antibiotic, medicine | cardiologist or GP | none | - | - |
+| med:endocrine-diseases-medlineplus | endocrinology | HIGH | yes: keywords: supplement | GP or relevant specialist | none | - | - |
 | med:endometriosis | womens-health | HIGH | yes: keywords: medicine, pregnan | gynaecologist or GP | none | - | - |
 | med:enlarged-prostate | mens-health | HIGH | yes: dose text | urologist or GP | none | - | - |
-| med:enlarged-prostate-bph-medlineplus | mens-health | HIGH | yes: keywords: cancer | urologist or GP | none | - | B-GAP 114 |
-| med:epidermolysis-bullosa-nhs | dermatology | HIGH | yes: keywords: babies, baby, child | dermatologist | none | - | B-GAP 114 |
+| med:enlarged-prostate-bph-medlineplus | mens-health | HIGH | yes: keywords: cancer | urologist or GP | none | - | - |
+| med:epidermolysis-bullosa-nhs | dermatology | HIGH | yes: keywords: babies, baby, child | dermatologist | none | - | - |
 | med:epididymitis | mens-health | HIGH | yes: keywords: antibiotic | urologist or GP | none | - | - |
-| med:epiglottitis-nhs | respiratory | HIGH | yes: keywords: antibiotic, emergency | respiratory physician or GP | none | - | B-GAP 114 |
+| med:epiglottitis-nhs | respiratory | HIGH | yes: keywords: antibiotic, emergency | respiratory physician or GP | none | - | - |
 | med:epilepsy | neurological | HIGH | yes: keywords: 999, child, contraindicat, medication, medicine, pregnan, tumour | neurologist | none | 1 | - |
-| med:erectile-dysfunction-nhs | mens-health | HIGH | yes: keywords: medicine | urologist or GP | none | - | B-GAP 114 |
-| med:erythema-multiforme-nhs | dermatology | HIGH | yes: keywords: emergency | dermatologist | none | - | B-GAP 115 |
-| med:erythema-nodosum-nhs | dermatology | HIGH | yes: keywords: antibiotic | dermatologist | none | - | B-GAP 115 |
-| med:erythrocytosis-nhs | haematology | HIGH | yes: keywords: emergency, medicine | haematologist | none | - | B-GAP 115 |
+| med:erectile-dysfunction-nhs | mens-health | HIGH | yes: keywords: medicine | urologist or GP | none | - | - |
+| med:erythema-multiforme-nhs | dermatology | HIGH | yes: keywords: emergency | dermatologist | none | - | - |
+| med:erythema-nodosum-nhs | dermatology | HIGH | yes: keywords: antibiotic | dermatologist | none | - | - |
+| med:erythrocytosis-nhs | haematology | HIGH | yes: keywords: emergency, medicine | haematologist | none | - | - |
 | med:esophageal-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
 | med:essential-medicines | pharmacology-toxicology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | 2 | B-GAP 1-20 |
-| med:excessive-daytime-sleepiness-hypersomnia-nhs | neurological | HIGH | yes: keywords: medicine | neurologist | none | - | B-GAP 115 |
+| med:excessive-daytime-sleepiness-hypersomnia-nhs | neurological | HIGH | yes: keywords: medicine | neurologist | none | - | - |
 | med:exercise-for-children | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | B-GAP 1-20 |
 | med:eye-cancer-medlineplus-nhs | oncology | HIGH | yes: folder; keywords: cancer, tumour | oncologist | none | - | B-GAP 21-37 |
-| med:eye-care-medlineplus | ophthalmology | HIGH | yes: dose text | GP or relevant specialist | none | - | B-GAP 116 |
-| med:eye-infections-medlineplus | ophthalmology | HIGH | yes: keywords: antibiotic, child | GP or relevant specialist | none | - | B-GAP 116 |
-| med:eye-injuries-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 116 |
-| med:eyelid-disorders-medlineplus | ophthalmology | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | B-GAP 117 |
-| med:eyewear-medlineplus | vision | HIGH | yes: keywords: child; dose text | optometrist or ophthalmologist | none | - | B-GAP 117 |
-| med:facial-injuries-and-disorders-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 117 |
-| med:fainting-medlineplus | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | B-GAP 117 |
+| med:eye-care-medlineplus | ophthalmology | HIGH | yes: dose text | GP or relevant specialist | none | - | - |
+| med:eye-infections-medlineplus | ophthalmology | HIGH | yes: keywords: antibiotic, child | GP or relevant specialist | none | - | - |
+| med:eye-injuries-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | - |
+| med:eyelid-disorders-medlineplus | ophthalmology | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | - |
+| med:eyewear-medlineplus | vision | HIGH | yes: keywords: child; dose text | optometrist or ophthalmologist | none | - | - |
+| med:facial-injuries-and-disorders-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | - |
+| med:fainting-medlineplus | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | - |
 | med:falls | geriatric | HIGH | yes: keywords: 999, medication, medicine, pregnan | geriatrician | none | - | - |
 | med:falls-who | geriatric | HIGH | yes: dose text | geriatrician | none | 1 | B-GAP 38-57 |
-| med:family-history-medlineplus | genetics | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | B-GAP 117 |
-| med:family-issues-medlineplus | social-care | HIGH | yes: keywords: child | GP or relevant specialist | none | - | B-GAP 117 |
+| med:family-history-medlineplus | genetics | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | - |
+| med:family-issues-medlineplus | social-care | HIGH | yes: keywords: child | GP or relevant specialist | none | - | - |
 | med:family-planning-who | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: child, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | 1 | B-GAP 38-57 |
 | med:febrile-seizures | adolescent-paediatric | HIGH | yes: folder; keywords: child, dose; dose text | paediatrician | none | - | B-GAP 1-20 |
 | med:female-genital-mutilation | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | 1 | - |
-| med:female-infertility-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, medicine | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 118 |
-| med:femoral-hernia-nhs | gastroenterology | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | B-GAP 118 |
-| med:fetal-alcohol-spectrum-disorder-nhs | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, baby, child, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 118 |
-| med:fetal-alcohol-spectrum-disorders-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: child, medicine, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 118 |
-| med:fetal-health-and-development-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 118 |
-| med:fever-medlineplus | symptoms | HIGH | yes: keywords: child, medicine | GP | none | - | B-GAP 118 |
+| med:female-infertility-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, medicine | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:femoral-hernia-nhs | gastroenterology | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | - |
+| med:fetal-alcohol-spectrum-disorder-nhs | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, baby, child, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:fetal-alcohol-spectrum-disorders-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: child, medicine, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:fetal-health-and-development-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:fever-medlineplus | symptoms | HIGH | yes: keywords: child, medicine | GP | none | - | - |
 | med:fever-under-5s | adolescent-paediatric | HIGH | yes: folder; keywords: child; dose text | paediatrician | none | - | - |
-| med:fibroids-nhs | womens-health | HIGH | yes: keywords: child, pregnan | gynaecologist or GP | none | - | B-GAP 118 |
-| med:first-aid-medlineplus | emergency-injury | HIGH | yes: folder; keywords: 911, emergency | emergency medicine physician | none | - | B-GAP 119 |
-| med:flat-feet-nhs | musculoskeletal | HIGH | yes: keywords: child | rheumatologist or orthopaedic clinician | none | - | B-GAP 119 |
+| med:fibroids-nhs | womens-health | HIGH | yes: keywords: child, pregnan | gynaecologist or GP | none | - | - |
+| med:first-aid-medlineplus | emergency-injury | HIGH | yes: folder; keywords: 911, emergency | emergency medicine physician | none | - | - |
+| med:flat-feet-nhs | musculoskeletal | HIGH | yes: keywords: child | rheumatologist or orthopaedic clinician | none | - | - |
 | med:flat-head-syndrome-nhs | adolescent-paediatric | HIGH | yes: folder; keywords: baby | paediatrician | none | - | - |
-| med:floods-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 120 |
-| med:flu-medlineplus | infectious-disease | HIGH | yes: keywords: newborn | infectious diseases physician or GP | none | - | B-GAP 120 |
-| med:flu-shot-medlineplus | immunisation | HIGH | yes: folder; keywords: pregnan, vaccin | public health or immunisation clinician (paediatric) | none | - | B-GAP 120 |
+| med:floods-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | - |
+| med:flu-medlineplus | infectious-disease | HIGH | yes: keywords: newborn | infectious diseases physician or GP | none | - | - |
+| med:flu-shot-medlineplus | immunisation | HIGH | yes: folder; keywords: pregnan, vaccin | public health or immunisation clinician (paediatric) | none | - | - |
 | med:food-allergy | immunology-allergy | HIGH | yes: keywords: infant, supplement | immunologist or allergist | none | - | - |
-| med:food-labeling-medlineplus | nutrition | HIGH | yes: dose text | dietitian or public health nutritionist | none | - | B-GAP 120 |
+| med:food-labeling-medlineplus | nutrition | HIGH | yes: dose text | dietitian or public health nutritionist | none | - | - |
 | med:food-poisoning | gastrointestinal | HIGH | yes: keywords: 999, child, poison | gastroenterologist | none | - | B-GAP 21-37 |
 | med:food-safety-medlineplus | gastrointestinal | HIGH | yes: keywords: poison | gastroenterologist | none | - | B-GAP 38-57 |
 | med:food-safety-who | gastrointestinal | HIGH | yes: keywords: cancer, child, infant, poison; dose text | gastroenterologist | none | 1 | B-GAP 62 |
-| med:foodborne-illness-medlineplus | infectious-disease | HIGH | yes: keywords: medicine | infectious diseases physician or GP | none | - | B-GAP 120 |
+| med:foodborne-illness-medlineplus | infectious-disease | HIGH | yes: keywords: medicine | infectious diseases physician or GP | none | - | - |
 | med:foodborne-trematode-infections-who | infectious-disease | HIGH | yes: keywords: medicine | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
-| med:fragile-x-syndrome-medlineplus | genetics | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP 121 |
-| med:frostbite | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 122 |
-| med:fungal-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic, medicine | infectious diseases physician or GP | none | - | B-GAP 122 |
-| med:fungal-nail-infection-nhs | dermatology | HIGH | yes: keywords: medicine | dermatologist | none | - | B-GAP 122 |
-| med:g6pd-deficiency-medlineplus | haematology | HIGH | yes: keywords: medicine | haematologist | none | - | B-GAP 122 |
+| med:fragile-x-syndrome-medlineplus | genetics | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | - |
+| med:frostbite | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | - |
+| med:fungal-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic, medicine | infectious diseases physician or GP | none | - | - |
+| med:fungal-nail-infection-nhs | dermatology | HIGH | yes: keywords: medicine | dermatologist | none | - | - |
+| med:g6pd-deficiency-medlineplus | haematology | HIGH | yes: keywords: medicine | haematologist | none | - | - |
 | med:gallbladder-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
 | med:gambling-who | mental-health | HIGH | yes: keywords: suicid; dose text | psychiatrist or mental-health clinician | none | 1 | B-GAP 21-37 |
-| med:gangrene | cardiovascular | HIGH | yes: keywords: antibiotic | cardiologist or GP | none | - | B-GAP 122 |
-| med:gastritis-nhs | gastrointestinal | HIGH | yes: keywords: antibiotic, emergency | gastroenterologist | none | - | B-GAP 123 |
+| med:gangrene | cardiovascular | HIGH | yes: keywords: antibiotic | cardiologist or GP | none | - | - |
+| med:gastritis-nhs | gastrointestinal | HIGH | yes: keywords: antibiotic, emergency | gastroenterologist | none | - | - |
 | med:gastro-oesophageal-reflux-disease | gastrointestinal | HIGH | yes: keywords: contraindicat, dose, medicine, pregnan; dose text | gastroenterologist | none | - | - |
-| med:gastroenteritis-medlineplus | infectious-disease | HIGH | yes: keywords: medicine, poison | infectious diseases physician or GP | none | - | B-GAP 123 |
+| med:gastroenteritis-medlineplus | infectious-disease | HIGH | yes: keywords: medicine, poison | infectious diseases physician or GP | none | - | - |
 | med:gastrointestinal-bleeding | gastrointestinal | HIGH | yes: keywords: emergency | gastroenterologist | none | - | B-GAP 1-20 |
-| med:gaucher-disease-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: child, infant, medicine | clinical geneticist or paediatrician | none | - | B-GAP 123 |
-| med:gender-dysphoria-and-incongruence-nhs | mental-health | HIGH | yes: keywords: child, paediatric, self-harm | psychiatrist or mental-health clinician | none | - | B-GAP 123 |
+| med:gaucher-disease-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: child, infant, medicine | clinical geneticist or paediatrician | none | - | - |
+| med:gender-dysphoria-and-incongruence-nhs | mental-health | HIGH | yes: keywords: child, paediatric, self-harm | psychiatrist or mental-health clinician | none | - | - |
 | med:generalised-anxiety-disorder | mental-health | HIGH | yes: keywords: child, contraindicat, drug, medicine, pregnan | psychiatrist or mental-health clinician | none | 1 | - |
-| med:genital-herpes | sexual-health | HIGH | yes: keywords: babies, medicine, newborn | GP or relevant specialist | none | - | B-GAP 124 |
-| med:genital-warts | sexual-health | HIGH | yes: keywords: baby, vaccin | GP or relevant specialist | none | - | B-GAP 124 |
+| med:genital-herpes | sexual-health | HIGH | yes: keywords: babies, medicine, newborn | GP or relevant specialist | none | - | - |
+| med:genital-warts | sexual-health | HIGH | yes: keywords: baby, vaccin | GP or relevant specialist | none | - | - |
 | med:gestational-diabetes | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
-| med:giardia-infections-medlineplus | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | - | B-GAP 125 |
-| med:giardiasis-nhs | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | B-GAP 125 |
+| med:giardia-infections-medlineplus | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | - | - |
+| med:giardiasis-nhs | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | - |
 | med:ginger | traditional | HIGH | yes: folder; keywords: breastfe, paediatric, pregnan, supplement; dose text | clinical pharmacist or pharmacologist (herbal/supplement safety) | 1 unverified | - | - |
 | med:ginkgo-biloba | traditional | HIGH | yes: folder; keywords: pregnan | clinical pharmacist or pharmacologist (herbal/supplement safety) | 1 unverified | - | - |
-| med:glandular-fever-nhs | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | B-GAP 125 |
+| med:glandular-fever-nhs | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | - |
 | med:glaucoma | ophthalmology-ent | HIGH | yes: keywords: 999, child, contraindicat, drug, medicine, pregnan | ophthalmologist or ENT surgeon | none | - | - |
-| med:global-health-medlineplus | health-systems | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP 125 |
-| med:glue-ear-nhs | ear-nose-throat | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | B-GAP 125 |
-| med:gluten-sensitivity-medlineplus | gastrointestinal | HIGH | yes: keywords: medicine | gastroenterologist | none | - | B-GAP 125 |
-| med:goitre-nhs | endocrinology | HIGH | yes: keywords: ambulance | GP or relevant specialist | none | - | B-GAP 126 |
-| med:gonorrhea-medlineplus | sexual-health | HIGH | yes: keywords: drug, pregnan | GP or relevant specialist | none | - | B-GAP 126 |
+| med:global-health-medlineplus | health-systems | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | - |
+| med:glue-ear-nhs | ear-nose-throat | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | - |
+| med:gluten-sensitivity-medlineplus | gastrointestinal | HIGH | yes: keywords: medicine | gastroenterologist | none | - | - |
+| med:goitre-nhs | endocrinology | HIGH | yes: keywords: ambulance | GP or relevant specialist | none | - | - |
+| med:gonorrhea-medlineplus | sexual-health | HIGH | yes: keywords: drug, pregnan | GP or relevant specialist | none | - | - |
 | med:gonorrhoea-who | infectious-disease | HIGH | yes: keywords: antibiotic, neonat | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:gout | musculoskeletal | HIGH | yes: keywords: contraindicat, drug | rheumatologist or orthopaedic clinician | none | - | - |
-| med:granuloma-annulare-nhs | dermatology | HIGH | yes: keywords: child | dermatologist | none | - | B-GAP 126 |
-| med:granulomatosis-with-polyangiitis-medlineplus | rheumatology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP 126 |
-| med:granulomatosis-with-polyangiitis-nhs | rheumatology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP 126 |
-| med:group-b-strep-nhs | infectious-disease | HIGH | yes: keywords: baby, pregnan | infectious diseases physician or GP | none | - | B-GAP 126 |
+| med:granuloma-annulare-nhs | dermatology | HIGH | yes: keywords: child | dermatologist | none | - | - |
+| med:granulomatosis-with-polyangiitis-medlineplus | rheumatology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | - |
+| med:granulomatosis-with-polyangiitis-nhs | rheumatology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | - |
+| med:group-b-strep-nhs | infectious-disease | HIGH | yes: keywords: baby, pregnan | infectious diseases physician or GP | none | - | - |
 | med:group-b-streptococcus-who | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: antibiotic, babies, infant, pregnan, vaccin; dose text | obstetrician or midwife (neonatal: neonatologist) | none | 1 | B-GAP 38-57 |
-| med:growing-pains-nhs | musculoskeletal | HIGH | yes: keywords: child | rheumatologist or orthopaedic clinician | none | - | B-GAP 126 |
+| med:growing-pains-nhs | musculoskeletal | HIGH | yes: keywords: child | rheumatologist or orthopaedic clinician | none | - | - |
+| med:growth-disorders-medlineplus | endocrinology | HIGH | yes: keywords: child, tumour | GP or relevant specialist | none | - | B-GAP 127 |
 | med:guillain-barre-nhs | neurological | HIGH | yes: keywords: 999 | neurologist | none | - | B-GAP 38-57 |
+| med:guillain-barre-syndrome-medlineplus | neurological | HIGH | yes: keywords: medicine, vaccin | neurologist | none | - | B-GAP 127 |
+| med:gynaecomastia-nhs | endocrinology | HIGH | yes: keywords: newborn | GP or relevant specialist | none | - | B-GAP 127 |
+| med:h1n1-flu-swine-flu-medlineplus | infectious-disease | HIGH | yes: keywords: medicine, vaccin | infectious diseases physician or GP | none | - | B-GAP 127 |
+| med:haemochromatosis-nhs | haematology | HIGH | yes: keywords: child | haematologist | none | - | B-GAP 127 |
 | med:haemolytic-disease-fetus-newborn | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, neonat, newborn, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
 | med:haemophilia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - | - |
+| med:haemophilus-infections-medlineplus | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | - | B-GAP 127 |
+| med:haemophilus-influenzae-type-b-hib-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, babies, child, emergency, medicine, vaccin | infectious diseases physician or GP | none | - | B-GAP 127 |
 | med:haemorrhagic-fevers | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | B-GAP 1-20 |
+| med:hair-loss-medlineplus | dermatology | HIGH | yes: keywords: cancer, medicine | dermatologist | none | - | B-GAP 128 |
+| med:hantavirus-infections-medlineplus | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | B-GAP 128 |
 | med:hantavirus-who | infectious-disease | HIGH | yes: dose text | infectious diseases physician or GP | none | 1 | B-GAP 63 |
+| med:hay-fever-nhs | allergy | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP 128 |
 | med:head-and-neck-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
 | med:head-injuries-medlineplus | emergency-injury | HIGH | yes: folder; keywords: emergency | emergency medicine physician | none | - | B-GAP 38-57 |
 | med:head-injury | emergency-poisoning | HIGH | yes: folder; keywords: emergency | medical toxicologist or emergency physician | none | - | - |
@@ -630,7 +640,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:herbal-medicine | traditional | HIGH | yes: folder; keywords: dose, herbal, medicine; dose text | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | B-GAP 1-20 |
 | med:herbal-medicines-safety | traditional | HIGH | yes: folder; keywords: herbal, medicine | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | - |
 | med:hereditary-haemorrhagic-telangiectasia | congenital-genetic | HIGH | yes: folder; keywords: child | clinical geneticist or paediatrician | none | - | B-GAP 1-20 |
-| med:herpes-simplex-eye-infections-nhs | ophthalmology | HIGH | yes: keywords: emergency | GP or relevant specialist | none | - | B-GAP 116 |
+| med:herpes-simplex-eye-infections-nhs | ophthalmology | HIGH | yes: keywords: emergency | GP or relevant specialist | none | - | - |
 | med:herpes-simplex-virus-who | infectious-disease | HIGH | yes: keywords: medicine; dose text | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:high-blood-pressure-in-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: medicine, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
 | med:high-cholesterol-children-teens | cardiovascular | HIGH | yes: keywords: child, medicine; dose text | cardiologist or GP | none | - | B-GAP 1-20 |
@@ -699,7 +709,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:marburg-virus-disease-who | infectious-disease | HIGH | yes: keywords: vaccin; dose text | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:maternal-mortality | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: child, pregnan; dose text | obstetrician or midwife (neonatal: neonatologist) | none | 1 | B-GAP 1-20 |
 | med:measles | infectious-disease | HIGH | yes: keywords: child, drug, pregnan, vaccin; dose text | infectious diseases physician or GP | none | 1 | - |
-| med:medically-unexplained-symptoms-nhs | mental-health | HIGH | yes: keywords: medicine | psychiatrist or mental-health clinician | none | - | B-GAP 122 |
+| med:medically-unexplained-symptoms-nhs | mental-health | HIGH | yes: keywords: medicine | psychiatrist or mental-health clinician | none | - | - |
 | med:medication-errors | pharmacology-toxicology | HIGH | yes: keywords: medication, medicine | GP or relevant specialist | none | - | B-GAP 1-20 |
 | med:medication-safety-overview | emergency-poisoning | HIGH | yes: folder; keywords: drug, medication, medicine, poison, supplement; dose text | medical toxicologist or emergency physician | none | - | - |
 | med:medicines-and-children | adolescent-paediatric | HIGH | yes: folder; keywords: child, dose, medicine; dose text | paediatrician | none | - | B-GAP 1-20 |
@@ -777,6 +787,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:patient-safety-who | preventive-screening | HIGH | yes: keywords: medication; dose text | public health clinician | none | 1 | B-GAP 64 |
 | med:phobias-medlineplus | mental-health | HIGH | yes: keywords: child | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:physical-activity-who | preventive-screening | HIGH | yes: dose text | public health clinician | none | 1 | B-GAP 38-57 |
+| med:piles-haemorrhoids-nhs | gastrointestinal | HIGH | yes: keywords: emergency | gastroenterologist | none | - | B-GAP 128 |
 | med:pituitary-tumours-medlineplus | oncology | HIGH | yes: folder; keywords: drug, tumour | oncologist | none | - | B-GAP 21-37 |
 | med:plague-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | B-GAP 38-57 |
 | med:plague-who | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | 1 | B-GAP 64 |
@@ -819,7 +830,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:refugee-migrant-health-who | preventive-screening | HIGH | yes: keywords: child | public health clinician | none | 1 | B-GAP 38-57 |
 | med:refugee-migrant-mental-health-who | mental-health | HIGH | yes: dose text | psychiatrist or mental-health clinician | none | 1 | B-GAP 21-37 |
 | med:rehabilitation-who | rehabilitation | HIGH | yes: keywords: child; dose text | rehabilitation physician or physiotherapist | none | 1 | B-GAP 65 |
-| med:restricted-growth-nhs | congenital-genetic | HIGH | yes: folder; keywords: child, medicine | clinical geneticist or paediatrician | none | - | B-GAP 110 |
+| med:restricted-growth-nhs | congenital-genetic | HIGH | yes: folder; keywords: child, medicine | clinical geneticist or paediatrician | none | - | - |
 | med:retinoblastoma | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 1-20 |
 | med:rheumatic-heart-disease-who | cardiovascular | HIGH | yes: keywords: child, pregnan | cardiologist or GP | none | 1 | B-GAP 38-57 |
 | med:rheumatoid-arthritis | musculoskeletal | HIGH | yes: keywords: breastfe, contraindicat, medicine, pregnan | rheumatologist or orthopaedic clinician | none | 1 | - |
@@ -829,7 +840,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:rsv-nhs | infectious-disease | HIGH | yes: keywords: babies, child, vaccin | infectious diseases physician or GP | none | - | B-GAP 38-57 |
 | med:rsv-who | infectious-disease | HIGH | yes: keywords: child, infant, paediatric, vaccin; dose text | infectious diseases physician or GP | none | 1 | B-GAP 65 |
 | med:rubella-medlineplus-who | infectious-disease | HIGH | yes: keywords: pregnan, vaccin | infectious diseases physician or GP | none | 1 | B-GAP 65 |
-| med:rubella-nhs | infectious-disease | HIGH | yes: keywords: pregnan | infectious diseases physician or GP | none | - | B-GAP 124 |
+| med:rubella-nhs | infectious-disease | HIGH | yes: keywords: pregnan | infectious diseases physician or GP | none | - | - |
 | med:safe-opioid-use | palliative-care | HIGH | yes: folder; keywords: dose, drug, medicine, overdos; dose text | palliative care physician | none | - | B-GAP 1-20 |
 | med:salivary-gland-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, tumour | oncologist | none | - | B-GAP 21-37 |
 | med:salmonella-who | gastrointestinal | HIGH | yes: keywords: child | gastroenterologist | none | 1 | B-GAP 65 |
@@ -879,7 +890,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:taeniasis-cysticercosis-who | infectious-disease | HIGH | yes: dose text | infectious diseases physician or GP | none | 1 | B-GAP 68 |
 | med:teen-depression-medlineplus | mental-health | HIGH | yes: keywords: child, suicid | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:teenage-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
-| med:temporal-arteritis-nhs | rheumatology | HIGH | yes: keywords: 111, dose, medicine; dose text | GP or relevant specialist | none | - | B-GAP 125 |
+| med:temporal-arteritis-nhs | rheumatology | HIGH | yes: keywords: 111, dose, medicine; dose text | GP or relevant specialist | none | - | - |
 | med:testicular-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, dose; dose text | oncologist | none | - | B-GAP 21-37 |
 | med:tetanus | immunisation | HIGH | yes: folder; keywords: vaccin | public health or immunisation clinician (paediatric) | none | 1 | - |
 | med:tetanus-diphtheria-pertussis-vaccines | immunisation | HIGH | yes: folder; keywords: dose, vaccin; dose text | public health or immunisation clinician (paediatric) | none | - | B-GAP 1-20 |
@@ -888,7 +899,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:thymus-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, child | oncologist | none | - | B-GAP 21-37 |
 | med:thyroid-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
 | med:tick-bites | emergency-injury | HIGH | yes: folder; keywords: child | emergency medicine physician | none | - | B-GAP 21-37 |
-| med:tight-foreskin-phimosis-nhs | mens-health | HIGH | yes: keywords: babies, emergency | urologist or GP | none | - | B-GAP 121 |
+| med:tight-foreskin-phimosis-nhs | mens-health | HIGH | yes: keywords: babies, emergency | urologist or GP | none | - | - |
 | med:tobacco-use | mental-health | HIGH | yes: keywords: pregnan | psychiatrist or mental-health clinician | none | 1 | - |
 | med:toddler-development | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | B-GAP 1-20 |
 | med:toddler-health | adolescent-paediatric | HIGH | yes: folder; keywords: child, vaccin | paediatrician | none | - | B-GAP 1-20 |
@@ -985,124 +996,126 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:broken-hip | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
 | med:broken-leg-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
 | med:bruises-medlineplus | injury-and-poisoning | LOW | no | GP or relevant specialist | none | - | - |
-| med:bullying-and-cyberbullying-medlineplus | violence-and-injury | LOW | no | GP or relevant specialist | none | - | B-GAP 90 |
-| med:bunions-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 90 |
+| med:bullying-and-cyberbullying-medlineplus | violence-and-injury | LOW | no | GP or relevant specialist | none | - | - |
+| med:bunions-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
 | med:buruli-ulcer-who | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
-| med:canker-sores-medlineplus | dental-oral-health | LOW | no | dentist | none | - | B-GAP 90 |
-| med:carbohydrates-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 91 |
+| med:canker-sores-medlineplus | dental-oral-health | LOW | no | dentist | none | - | - |
+| med:carbohydrates-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | - |
 | med:cardiac-rehabilitation-heart-failure | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
-| med:carotid-artery-disease-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 92 |
-| med:carpal-tunnel-syndrome-medlineplus-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 92 |
-| med:charcot-marie-tooth-disease-medlineplus-nhs | neurological | LOW | no | neurologist | none | - | B-GAP 93 |
-| med:chilblains-nhs | dermatology | LOW | no | dermatologist | none | - | B-GAP 94 |
+| med:carotid-artery-disease-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
+| med:carpal-tunnel-syndrome-medlineplus-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:charcot-marie-tooth-disease-medlineplus-nhs | neurological | LOW | no | neurologist | none | - | - |
+| med:chilblains-nhs | dermatology | LOW | no | dermatologist | none | - | - |
 | med:chlamydia-nhs | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 38-57 |
-| med:cholera-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 94 |
-| med:cholesteatoma-nhs | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | B-GAP 95 |
-| med:cholesterol-levels-what-you-need-to-know-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 95 |
-| med:cholesterol-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 95 |
-| med:chronic-bronchitis-medlineplus | lungs-and-breathing | LOW | no | GP or relevant specialist | none | - | B-GAP 95 |
-| med:chronic-fatigue-syndrome-nhs | neurological | LOW | no | neurologist | none | - | B-GAP 95 |
+| med:cholera-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
+| med:cholesteatoma-nhs | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | - |
+| med:cholesterol-levels-what-you-need-to-know-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
+| med:cholesterol-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
+| med:chronic-bronchitis-medlineplus | lungs-and-breathing | LOW | no | GP or relevant specialist | none | - | - |
+| med:chronic-fatigue-syndrome-nhs | neurological | LOW | no | neurologist | none | - | - |
 | med:chronic-lymphocytic-leukaemia-medlineplus | haematology | LOW | no | haematologist | none | - | B-GAP 21-37 |
-| med:chronic-pain-medlineplus | symptoms | LOW | no | GP | none | - | B-GAP 95 |
-| med:cleaning-disinfecting-sanitizing-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 96 |
+| med:chronic-pain-medlineplus | symptoms | LOW | no | GP | none | - | - |
+| med:cleaning-disinfecting-sanitizing-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
 | med:climate-change-medlineplus | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - | B-GAP 38-57 |
 | med:climate-change-who | environmental-occupational | LOW | no | occupational physician or public health clinician | none | 1 | B-GAP 62 |
-| med:clinical-trials-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | B-GAP 96 |
+| med:clinical-trials-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | - |
 | med:coeliac-disease | gastrointestinal | LOW | no | gastroenterologist | none | - | - |
-| med:coma-medlineplus | neurological | LOW | no | neurologist | none | - | B-GAP 98 |
+| med:coma-medlineplus | neurological | LOW | no | neurologist | none | - | - |
 | med:commercial-determinants-who | environmental-occupational | LOW | no | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
 | med:community-based-health-insurance-who | preventive-screening | LOW | no | public health clinician | none | 1 | B-GAP 38-57 |
 | med:compulsive-gambling-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:condoms-who | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
-| med:contact-dermatitis-nhs | dermatology | LOW | no | dermatologist | none | - | B-GAP 99 |
-| med:coping-with-disasters-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 100 |
-| med:corns-and-calluses-medlineplus-nhs | dermatology | LOW | no | dermatologist | none | - | B-GAP 100 |
-| med:coronary-heart-disease-nhs | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 100 |
-| med:corticobasal-degeneration-nhs | neurological | LOW | no | neurologist | none | - | B-GAP 100 |
+| med:contact-dermatitis-nhs | dermatology | LOW | no | dermatologist | none | - | - |
+| med:coping-with-disasters-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | - |
+| med:corns-and-calluses-medlineplus-nhs | dermatology | LOW | no | dermatologist | none | - | - |
+| med:coronary-heart-disease-nhs | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
+| med:corticobasal-degeneration-nhs | neurological | LOW | no | neurologist | none | - | - |
 | med:cough | symptoms | LOW | no | GP | none | - | - |
-| med:covid-19-testing-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 101 |
-| med:creutzfeldt-jakob-disease-nhs | neurological | LOW | no | neurologist | none | - | B-GAP 96 |
-| med:cryptosporidiosis-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 102 |
+| med:covid-19-testing-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
+| med:creutzfeldt-jakob-disease-nhs | neurological | LOW | no | neurologist | none | - | - |
+| med:cryptosporidiosis-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
 | med:cvd-prevention-risk-assessment | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
-| med:dandruff-nhs | dermatology | LOW | no | dermatologist | none | - | B-GAP 103 |
-| med:dash-eating-plan-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 104 |
+| med:dandruff-nhs | dermatology | LOW | no | dermatologist | none | - | - |
+| med:dash-eating-plan-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | - |
 | med:dementia-with-lewy-bodies | geriatric | LOW | no | geriatrician | none | - | - |
 | med:dengue | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | - |
 | med:dental-caries-silver-diamine-fluoride | dental-oral-health | LOW | no | dentist | none | - | - |
-| med:dentures-medlineplus | dental-oral-health | LOW | no | dentist | none | - | B-GAP 104 |
+| med:dentures-medlineplus | dental-oral-health | LOW | no | dentist | none | - | - |
 | med:detached-retina | vision | LOW | no | optometrist or ophthalmologist | none | - | - |
-| med:diabetes-and-kidney-disease-medlineplus | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | B-GAP 105 |
-| med:diabetes-complications-medlineplus | endocrinology | LOW | no | GP or relevant specialist | none | - | B-GAP 105 |
-| med:diabetes-type-1-medlineplus | endocrinology | LOW | no | GP or relevant specialist | none | - | B-GAP 105 |
-| med:diabetes-type-2-medlineplus | endocrinology | LOW | no | GP or relevant specialist | none | - | B-GAP 105 |
-| med:diabetic-diet-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 106 |
-| med:diabetic-eye-problems-medlineplus | ophthalmology | LOW | no | GP or relevant specialist | none | - | B-GAP 106 |
-| med:diabetic-foot-medlineplus | endocrinology | LOW | no | GP or relevant specialist | none | - | B-GAP 106 |
-| med:diabetic-heart-disease-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 106 |
-| med:dialysis-medlineplus | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | B-GAP 107 |
-| med:dietary-fats-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 107 |
-| med:dietary-fiber-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 107 |
-| med:dietary-proteins-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 107 |
-| med:disabilities-medlineplus | social-care | LOW | no | GP or relevant specialist | none | - | B-GAP 108 |
-| med:discoid-eczema-nhs | dermatology | LOW | no | dermatologist | none | - | B-GAP 108 |
-| med:diverticular-disease-and-diverticulitis-nhs | gastroenterology | LOW | no | GP or relevant specialist | none | - | B-GAP 109 |
-| med:diverticulosis-and-diverticulitis-medlineplus | gastroenterology | LOW | no | GP or relevant specialist | none | - | B-GAP 109 |
+| med:diabetes-and-kidney-disease-medlineplus | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | - |
+| med:diabetes-complications-medlineplus | endocrinology | LOW | no | GP or relevant specialist | none | - | - |
+| med:diabetes-type-1-medlineplus | endocrinology | LOW | no | GP or relevant specialist | none | - | - |
+| med:diabetes-type-2-medlineplus | endocrinology | LOW | no | GP or relevant specialist | none | - | - |
+| med:diabetic-diet-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | - |
+| med:diabetic-eye-problems-medlineplus | ophthalmology | LOW | no | GP or relevant specialist | none | - | - |
+| med:diabetic-foot-medlineplus | endocrinology | LOW | no | GP or relevant specialist | none | - | - |
+| med:diabetic-heart-disease-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
+| med:dialysis-medlineplus | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | - |
+| med:dietary-fats-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | - |
+| med:dietary-fiber-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | - |
+| med:dietary-proteins-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | - |
+| med:disabilities-medlineplus | social-care | LOW | no | GP or relevant specialist | none | - | - |
+| med:discoid-eczema-nhs | dermatology | LOW | no | dermatologist | none | - | - |
+| med:diverticular-disease-and-diverticulitis-nhs | gastroenterology | LOW | no | GP or relevant specialist | none | - | - |
+| med:diverticulosis-and-diverticulitis-medlineplus | gastroenterology | LOW | no | GP or relevant specialist | none | - | - |
 | med:dracunculiasis-who | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:drinking-water-medlineplus | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - | B-GAP 38-57 |
-| med:dry-mouth-medlineplus | dental-oral-health | LOW | no | dentist | none | - | B-GAP 109 |
-| med:dupuytrens-contracture-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 109 |
-| med:dystonia-nhs | neurological | LOW | no | neurologist | none | - | B-GAP 110 |
+| med:dry-mouth-medlineplus | dental-oral-health | LOW | no | dentist | none | - | - |
+| med:dupuytrens-contracture-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:dystonia-nhs | neurological | LOW | no | neurologist | none | - | - |
 | med:eating-disorders | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | - |
 | med:eating-disorders-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
-| med:ebola-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 111 |
-| med:ectropion-nhs | ophthalmology | LOW | no | GP or relevant specialist | none | - | B-GAP 112 |
-| med:ehlers-danlos-syndromes-eds-nhs | genetics | LOW | no | GP or relevant specialist | none | - | B-GAP 112 |
-| med:elbow-injuries-and-disorders-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 113 |
-| med:emphysema-medlineplus | lungs-and-breathing | LOW | no | GP or relevant specialist | none | - | B-GAP 113 |
+| med:ebola-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
+| med:ectropion-nhs | ophthalmology | LOW | no | GP or relevant specialist | none | - | - |
+| med:ehlers-danlos-syndromes-eds-nhs | genetics | LOW | no | GP or relevant specialist | none | - | - |
+| med:elbow-injuries-and-disorders-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:emphysema-medlineplus | lungs-and-breathing | LOW | no | GP or relevant specialist | none | - | - |
 | med:endometriosis-medlineplus | womens-health | LOW | no | gynaecologist or GP | none | - | B-GAP 38-57 |
 | med:endometriosis-nhs-who | womens-health | LOW | no | gynaecologist or GP | none | 1 | B-GAP 66 |
 | med:enso-who | environmental-occupational | LOW | no | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
-| med:eosinophilic-esophagitis-medlineplus | gastroenterology | LOW | no | GP or relevant specialist | none | - | B-GAP 114 |
+| med:eosinophilic-esophagitis-medlineplus | gastroenterology | LOW | no | GP or relevant specialist | none | - | - |
 | med:erectile-dysfunction | mens-health | LOW | no | urologist or GP | none | - | - |
-| med:erythromelalgia-nhs | neurological | LOW | no | neurologist | none | - | B-GAP 115 |
-| med:esophagus-disorders-medlineplus | gastroenterology | LOW | no | GP or relevant specialist | none | - | B-GAP 115 |
-| med:evaluating-health-information-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | B-GAP 115 |
-| med:exercise-and-physical-fitness-medlineplus | lifestyle | LOW | no | GP or relevant specialist | none | - | B-GAP 116 |
-| med:exercise-for-older-adults-medlineplus | geriatric | LOW | no | geriatrician | none | - | B-GAP 116 |
-| med:eye-diseases-medlineplus | ophthalmology | LOW | no | GP or relevant specialist | none | - | B-GAP 116 |
-| med:eye-movement-disorders-medlineplus | vision | LOW | no | optometrist or ophthalmologist | none | - | B-GAP 117 |
-| med:face-blindness-nhs | neurological | LOW | no | neurologist | none | - | B-GAP 117 |
+| med:erythromelalgia-nhs | neurological | LOW | no | neurologist | none | - | - |
+| med:esophagus-disorders-medlineplus | gastroenterology | LOW | no | GP or relevant specialist | none | - | - |
+| med:evaluating-health-information-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | - |
+| med:exercise-and-physical-fitness-medlineplus | lifestyle | LOW | no | GP or relevant specialist | none | - | - |
+| med:exercise-for-older-adults-medlineplus | geriatric | LOW | no | geriatrician | none | - | - |
+| med:eye-diseases-medlineplus | ophthalmology | LOW | no | GP or relevant specialist | none | - | - |
+| med:eye-movement-disorders-medlineplus | vision | LOW | no | optometrist or ophthalmologist | none | - | - |
+| med:face-blindness-nhs | neurological | LOW | no | neurologist | none | - | - |
 | med:fainting | symptoms | LOW | no | GP | none | - | - |
-| med:fatigue-medlineplus | symptoms | LOW | no | GP | none | - | B-GAP 118 |
+| med:fatigue-medlineplus | symptoms | LOW | no | GP | none | - | - |
 | med:fever-adults | symptoms | LOW | no | GP | none | - | - |
-| med:fibromyalgia | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 119 |
-| med:fifth-disease-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 119 |
-| med:finger-injuries-and-disorders-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 119 |
-| med:fluid-and-electrolyte-balance-medlineplus | metabolic | LOW | no | GP or relevant specialist | none | - | B-GAP 120 |
+| med:fibromyalgia | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:fifth-disease-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
+| med:finger-injuries-and-disorders-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:fluid-and-electrolyte-balance-medlineplus | metabolic | LOW | no | GP or relevant specialist | none | - | - |
 | med:food-additives-who | nutrition | LOW | no | dietitian or public health nutritionist | none | 1 | B-GAP 38-57 |
-| med:food-intolerance-nhs | gastrointestinal | LOW | no | gastroenterologist | none | - | B-GAP 120 |
-| med:foot-drop-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 121 |
-| med:foot-health-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 121 |
-| med:fractures-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 121 |
+| med:food-intolerance-nhs | gastrointestinal | LOW | no | gastroenterologist | none | - | - |
+| med:foot-drop-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:foot-health-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:fractures-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
 | med:fragility-fractures-who | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | 1 | B-GAP 38-57 |
 | med:free-health-care-policies-who | preventive-screening | LOW | no | public health clinician | none | 1 | B-GAP 38-57 |
 | med:frontotemporal-dementia | geriatric | LOW | no | geriatrician | none | - | - |
 | med:frozen-shoulder | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
-| med:gallbladder-diseases-medlineplus | gastrointestinal | LOW | no | gastroenterologist | none | - | B-GAP 122 |
+| med:gallbladder-diseases-medlineplus | gastrointestinal | LOW | no | gastroenterologist | none | - | - |
 | med:gallstones | gastrointestinal | LOW | no | gastroenterologist | none | - | - |
-| med:ganglion-cyst-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 122 |
-| med:gas-medlineplus | gastrointestinal | LOW | no | gastroenterologist | none | - | B-GAP 123 |
-| med:genes-and-gene-therapy-medlineplus | genetics | LOW | no | GP or relevant specialist | none | - | B-GAP 123 |
-| med:genetic-disorders-medlineplus | genetics | LOW | no | GP or relevant specialist | none | - | B-GAP 124 |
-| med:genetic-testing-medlineplus | genetics | LOW | no | GP or relevant specialist | none | - | B-GAP 124 |
-| med:germs-and-hygiene-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 124 |
-| med:giant-cell-arteritis-medlineplus | rheumatology | LOW | no | GP or relevant specialist | none | - | B-GAP 124 |
-| med:gilberts-syndrome-nhs | gastrointestinal | LOW | no | gastroenterologist | none | - | B-GAP 125 |
+| med:ganglion-cyst-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:gas-medlineplus | gastrointestinal | LOW | no | gastroenterologist | none | - | - |
+| med:genes-and-gene-therapy-medlineplus | genetics | LOW | no | GP or relevant specialist | none | - | - |
+| med:genetic-disorders-medlineplus | genetics | LOW | no | GP or relevant specialist | none | - | - |
+| med:genetic-testing-medlineplus | genetics | LOW | no | GP or relevant specialist | none | - | - |
+| med:germs-and-hygiene-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
+| med:giant-cell-arteritis-medlineplus | rheumatology | LOW | no | GP or relevant specialist | none | - | - |
+| med:gilberts-syndrome-nhs | gastrointestinal | LOW | no | gastroenterologist | none | - | - |
 | med:glomerulonephritis | renal-urological | LOW | no | nephrologist or urologist | none | - | - |
+| med:guide-to-good-posture-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 127 |
 | med:gum-disease | dental-oral-health | LOW | no | dentist | none | - | - |
+| med:hamstring-injury-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP 128 |
 | med:hantavirus-nhs | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 38-57 |
 | med:heavy-menstrual-bleeding | womens-health | LOW | no | gynaecologist or GP | none | - | - |
-| med:high-cholesterol-nhs | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 95 |
+| med:high-cholesterol-nhs | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
 | med:human-rights-who | preventive-screening | LOW | no | public health clinician | none | 1 | B-GAP 38-57 |
 | med:hyperthyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - | - |
 | med:hypothyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - | - |
@@ -1151,7 +1164,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:toddler-nutrition | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 1-20 |
 | med:tungiasis-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 68 |
 | med:universal-health-coverage-who | health-systems | LOW | no | GP or relevant specialist | none | 1 | B-GAP 68 |
-| med:varicose-eczema-nhs | dermatology | LOW | no | dermatologist | none | - | B-GAP 112 |
+| med:varicose-eczema-nhs | dermatology | LOW | no | dermatologist | none | - | - |
 | med:vascular-dementia | geriatric | LOW | no | geriatrician | none | - | - |
 | med:vitamin-b12-folate-deficiency-anaemia | haematology | LOW | no | haematologist | none | 1 | - |
 | med:white-phosphorus-who | pharmacology-toxicology | LOW | no | GP or relevant specialist | none | 1 | B-GAP 69 |

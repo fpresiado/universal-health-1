@@ -139,7 +139,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (62 claims)
+## emergency (64 claims)
 - `med:febrile-seizures` / `fs-c3-hospital`
 - `med:heart-attack-medlineplus-nhs` / `ha-c5-def`
 - `med:hemorrhagic-stroke-medlineplus` / `hemorrhagic-stroke-medlineplus-coverage`
@@ -168,6 +168,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cyclical-vomiting-syndrome-nhs` / `cyclical-vomiting-syndrome-nhs-coverage`
 - `med:gastritis-nhs` / `gastritis-nhs-coverage`
 - `med:gastrointestinal-bleeding` / `gib-c5-coverage`
+- `med:piles-haemorrhoids-nhs` / `piles-haemorrhoids-nhs-coverage`
 - `med:antiphospholipid-syndrome-nhs` / `antiphospholipid-syndrome-nhs-coverage`
 - `med:erythrocytosis-nhs` / `erythrocytosis-nhs-coverage`
 - `med:elder-abuse` / `ea-c10-response`
@@ -176,6 +177,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:heart-rhythm-problems-nhs` / `heart-rhythm-problems-nhs-coverage`
 - `med:anaphylaxis` / `ana-c2-adrenaline`
 - `med:ebola-virus-disease-nhs` / `ebn-c9-emergency`
+- `med:haemophilus-influenzae-type-b-hib-nhs` / `haemophilus-influenzae-type-b-hib-nhs-coverage`
 - `med:zika-virus-medlineplus-nhs-who` / `zika-c12-phe`
 - `med:tight-foreskin-phimosis-nhs` / `tf-n-para`
 - `med:depression` / `dep-c9-crisis`

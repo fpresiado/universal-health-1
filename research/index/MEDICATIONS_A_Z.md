@@ -149,8 +149,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## iron (14 claims)
+## iron (16 claims)
 - `med:thalassaemia` / `thal-c3-complications`
+- `med:haemochromatosis-nhs` / `hae-n-iron`
+- `med:haemochromatosis-nhs` / `hae-n-late`
 - `med:iron-deficiency-anaemia-adults` / `ida-c1-cause`
 - `med:iron-deficiency-anaemia-adults` / `ida-c2-symptoms`
 - `med:iron-deficiency-anaemia-adults` / `ida-c3-treatment`

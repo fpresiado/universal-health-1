@@ -53,7 +53,9 @@ Terms in parentheses in record titles (as the record writes them).
 - global burden — `med:pneumonia`
 - GPA — `med:granulomatosis-with-polyangiitis-nhs`
 - Guinea-worm disease — `med:dracunculiasis-who`
+- haemorrhoids — `med:piles-haemorrhoids-nhs`
 - herpes zoster — `med:shingles-who`
+- Hib — `med:haemophilus-influenzae-type-b-hib-nhs`
 - high blood pressure — `med:hypertension-adult`
 - high blood pressure in pregnancy — `med:pre-eclampsia`
 - HPV — `med:human-papillomavirus`
@@ -307,6 +309,13 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:gluten-sensitivity-medlineplus`
 - MedlinePlus — `med:gonorrhea-medlineplus`
 - MedlinePlus — `med:granulomatosis-with-polyangiitis-medlineplus`
+- MedlinePlus — `med:growth-disorders-medlineplus`
+- MedlinePlus — `med:guide-to-good-posture-medlineplus`
+- MedlinePlus — `med:guillain-barre-syndrome-medlineplus`
+- MedlinePlus — `med:h1n1-flu-swine-flu-medlineplus`
+- MedlinePlus — `med:haemophilus-infections-medlineplus`
+- MedlinePlus — `med:hair-loss-medlineplus`
+- MedlinePlus — `med:hantavirus-infections-medlineplus`
 - MedlinePlus — `med:head-and-neck-cancer-medlineplus`
 - MedlinePlus — `med:head-injuries-medlineplus`
 - MedlinePlus — `med:hemorrhagic-stroke-medlineplus`
@@ -595,8 +604,13 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:group-b-strep-nhs`
 - NHS — `med:growing-pains-nhs`
 - NHS — `med:guillain-barre-nhs`
+- NHS — `med:gynaecomastia-nhs`
+- NHS — `med:haemochromatosis-nhs`
 - NHS — `med:haemophilia`
+- NHS — `med:haemophilus-influenzae-type-b-hib-nhs`
+- NHS — `med:hamstring-injury-nhs`
 - NHS — `med:hantavirus-nhs`
+- NHS — `med:hay-fever-nhs`
 - NHS — `med:heart-rhythm-problems-nhs`
 - NHS — `med:herbal-medicines-safety`
 - NHS — `med:herpes-simplex-eye-infections-nhs`
@@ -614,6 +628,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:nhs-health-check`
 - NHS — `med:non-cancerous-brain-tumours-nhs`
 - NHS — `med:oedema-nhs`
+- NHS — `med:piles-haemorrhoids-nhs`
 - NHS — `med:prostatitis`
 - NHS — `med:restricted-growth-nhs`
 - NHS — `med:rsv-nhs`
@@ -706,6 +721,7 @@ Terms in parentheses in record titles (as the record writes them).
 - sleeping sickness — `med:trypanosomiasis-human-african-who`
 - solar keratoses — `med:actinic-keratoses-nhs`
 - stomach ache — `med:abdominal-pain-adults`
+- swine flu — `med:h1n1-flu-swine-flu-medlineplus`
 - swollen ankles, feet and legs — `med:oedema-nhs`
 - systematic review — `med:anaphylaxis`
 - systematic review — `med:occupational-noise-hearing`

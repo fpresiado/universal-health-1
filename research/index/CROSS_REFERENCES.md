@@ -116,7 +116,11 @@ Two records are listed as related when they cite at least one source in common.
 - `med:ginkgo-biloba` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
 - `med:granulomatosis-with-polyangiitis-medlineplus` ↔ `med:granulomatosis-with-polyangiitis-nhs` — duplicate topic; both kept (X-130)
 - `med:group-b-strep-nhs` ↔ `med:group-b-streptococcus-who` — duplicate topic; both kept (X-128)
+- `med:growth-disorders-medlineplus` ↔ `med:restricted-growth-nhs` — related topic; cross-reference only (X-133)
+- `med:guillain-barre-syndrome-medlineplus` ↔ `med:guillain-barre-nhs` — duplicate topic; both kept (X-131)
+- `med:haemophilus-influenzae-type-b-hib-nhs` ↔ `med:haemophilus-infections-medlineplus` — related topic; cross-reference only (X-132)
 - `med:hantavirus-who` ↔ `med:hantavirus-nhs` — duplicate topic; both kept (X-44)
+- `med:hay-fever-nhs` ↔ `med:allergic-rhinitis-nhs` — duplicate topic; both kept (X-134)
 - `med:headache-disorders` ↔ `med:migraine` — shared source ids: src-nice-cg150, src-who-headache
 - `med:headache-disorders` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
 - `med:hepatitis-a-nhs-who` ↔ `med:hepatitis-a-medlineplus` — duplicate topic; both kept (X-45)

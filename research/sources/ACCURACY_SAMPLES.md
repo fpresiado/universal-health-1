@@ -1020,3 +1020,22 @@ Sampling: five records per batch drawn at random (seed 126), one factual claim p
 | 126 | med:group-b-strep-nhs | gbs-n-test | NHS says group B strep is not routinely tested for, and routine testing is not currently recommended. | faithful |
 
 Result: 10 claims read, 10 faithful, 0 errors, 0 unsupported. This pass closes the D-050 manual-read gap for batches 125 and 126 only.
+
+## 14. B-GAP batches 127 and 128: claims read manually by agent A (HEAD 32314cf, 13 new records)
+
+Sampling: five records per batch drawn at random (seed 128; batch 128 has 5 records, so all of them), one factual claim per record; coverage notes excluded. Each claim was read against the cached page text; the batch 128 piles claim was checked in the full page text.
+
+| Batch | Record | Claim id | Claim (short) | Verdict |
+|---|---|---|---|---|
+| 127 | med:h1n1-flu-swine-flu-medlineplus | h1n1-c4-sym | MedlinePlus says symptoms of swine flu in people are similar to those of regular human flu and include fever,  | faithful |
+| 127 | med:guillain-barre-syndrome-medlineplus | gbs2-pns | MedlinePlus says the PNS nerves connect the brain and spinal cord with the rest of the body. | faithful |
+| 127 | med:haemophilus-infections-medlineplus | hi-c2-hib | MedlinePlus says one common type, Hib (Haemophilus influenzae type b), causes serious disease and usually stri | faithful |
+| 127 | med:haemochromatosis-nhs | hae-n-onecopy | NHS says a person will not get haemochromatosis if they inherit only 1 copy of the faulty gene, but they could | faithful |
+| 127 | med:gynaecomastia-nhs | gyn-n-puberty | NHS says when gynaecomastia happens in newborn babies, or is caused by puberty, it usually goes away by itself | faithful |
+| 128 | med:piles-haemorrhoids-nhs | pil-n-colour | NHS says piles can be pink or purple, and they can grow into larger lumps. | faithful |
+| 128 | med:hamstring-injury-nhs | ham-n-ice | NHS says ice, such as an ice pack wrapped in a tea towel, can be applied to the injury for up to 20 minutes ev | faithful |
+| 128 | med:hay-fever-nhs | hf-n-long | NHS says hay fever can last for weeks or months, unlike a cold, which usually goes away after 1 to 2 weeks. | faithful |
+| 128 | med:hantavirus-infections-medlineplus | hv-c2-air | MedlinePlus says tiny droplets with the virus can enter the air. | faithful |
+| 128 | med:hair-loss-medlineplus | hl-c6-treat | MedlinePlus says other treatments for hair loss include medicines and hair restoration. | faithful |
+
+Result: 10 claims read, 10 faithful, 0 errors, 0 unsupported. Of the 13 records in batches 127 and 128, 10 were sampled (5 in batch 127 of 8; all 5 in batch 128); 3 records of batch 127 were not sampled.

@@ -105,7 +105,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-abscess-nhs` / `bra-c1-who`
 - `med:breast-diseases-medlineplus` / `bdis-c1-changes`
 
-## children (423 claims)
+## children (435 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -226,6 +226,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cushings-syndrome-nhs` / `cush-n-c5-child`
 - `med:diabetes-insipidus-medlineplus-nhs` / `di-n-child`
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-diagnosis`
+- `med:growth-disorders-medlineplus` / `gro-c1-normal`
+- `med:growth-disorders-medlineplus` / `gro-c2-parents`
+- `med:growth-disorders-medlineplus` / `gro-c3-define`
+- `med:growth-disorders-medlineplus` / `gro-c5-gh`
+- `med:growth-disorders-medlineplus` / `gro-c7-gig`
 - `med:air-pollution-medlineplus` / `ap-c4-risk`
 - `med:e-waste-who` / `ew-c4-vulnerable`
 - `med:e-waste-who` / `ew-c7-labour`
@@ -270,6 +275,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ageing-and-health` / `age-g-not-covered-phase3`
 - `med:dementia` / `dem-g-not-covered-phase3`
 - `med:chronic-myeloid-leukaemia-medlineplus` / `cml-c5-inherit`
+- `med:haemochromatosis-nhs` / `hae-n-onecopy`
 - `med:iron-deficiency-anaemia-children` / `ida-c1-pooled`
 - `med:iron-deficiency-anaemia-children` / `ida-c4-coverage`
 - `med:child-abuse` / `ca-c1-neglect`
@@ -311,6 +317,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dysentery-nhs` / `dysen-c1-gp`
 - `med:e-coli-infections-medlineplus` / `ecoli-c4-risk`
 - `med:giardia-infections-medlineplus` / `gia-c2-risk`
+- `med:haemophilus-infections-medlineplus` / `hi-c2-hib`
+- `med:haemophilus-infections-medlineplus` / `hi-c3-spread`
+- `med:haemophilus-infections-medlineplus` / `hi-c4-nose`
+- `med:haemophilus-infections-medlineplus` / `hi-c6-vacc`
+- `med:haemophilus-influenzae-type-b-hib-nhs` / `hib-n-risk`
+- `med:haemophilus-influenzae-type-b-hib-nhs` / `hib-n-trust`
 - `med:hepatitis-a-medlineplus` / `hav-c4-adults`
 - `med:hepatitis-b` / `hbv-c3-transmission`
 - `med:htlv-1-who` / `htlv-c6-mtct`
@@ -530,7 +542,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:myopia-outdoor-time` / `out-c1-conclusion`
 - `med:fibroids-nhs` / `fib2-children`
 
-## infants and babies (260 claims)
+## infants and babies (262 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -622,6 +634,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ear-infections-medlineplus-nhs` / `ei-m-treat`
 - `med:diabetes-and-pregnancy` / `dp-c4-effects`
 - `med:adrenal-gland-disorders-medlineplus` / `agd-c5-newborn`
+- `med:gynaecomastia-nhs` / `gyn-n-puberty`
 - `med:mercury-medlineplus` / `hg-c6-pregnancy`
 - `med:constipation-nhs` / `con-c2-adults`
 - `med:diarrhoea` / `dia-c1-definition`
@@ -658,6 +671,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:group-b-strep-nhs` / `gbs-n-baby`
 - `med:group-b-strep-nhs` / `gbs-n-abx`
 - `med:group-b-strep-nhs` / `gbs-n-late`
+- `med:haemophilus-influenzae-type-b-hib-nhs` / `hib-n-risk`
 - `med:hepatitis-b` / `hbv-c5-uk-vaccine`
 - `med:hiv-and-pregnancy` / `hiv-c1-transmit`
 - `med:hiv-and-pregnancy` / `hiv-c2-treat`
@@ -792,13 +806,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gonorrhea-medlineplus` / `gon-m-spread`
 - `med:breast-abscess-nhs` / `bra-c6-breastfeed`
 
-## men (100 claims)
+## men (102 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:endocarditis-medlineplus-nhs` / `end-n-who`
 - `med:high-cholesterol-nhs` / `hc-c2-risk`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:dandruff-cradle-cap-scalp-medlineplus` / `scalp-c3-onset`
+- `med:hair-loss-medlineplus` / `hl-c2-men`
 - `med:rosacea` / `ros-c2-nhs-who`
 - `med:disaster-preparation-and-recovery-medlineplus` / `dpr-c1-types`
 - `med:sea-creature-stings` / `scs-c3-welts`
@@ -806,6 +821,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hyperthyroidism` / `hyper-c2-who-affected`
 - `med:cushing-syndrome-medlineplus` / `cush-m-c6-who`
 - `med:cushings-syndrome-nhs` / `cush-n-c4-women`
+- `med:gynaecomastia-nhs` / `gyn-n-who`
 - `med:colonic-polyps-medlineplus` / `cpo-c2-common`
 - `med:gilberts-syndrome-nhs` / `gil-n-men`
 - `med:irritable-bowel-syndrome` / `ibs-c2-who-is-affected`
@@ -894,7 +910,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-who` / `if-c1-def`
 - `med:infertility-who` / `if-c3-factors`
 
-## older adults (154 claims)
+## older adults (155 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -913,6 +929,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:birthmarks-medlineplus-nhs` / `bm-mp-c5-course`
 - `med:granuloma-annulare-nhs` / `ga-n-who`
+- `med:hair-loss-medlineplus` / `hl-c2-men`
 - `med:psoriasis` / `ps-c2-symptoms-and-sites`
 - `med:diabetes-type-1` / `p3-not-covered-a6`
 - `med:air-pollution-medlineplus` / `ap-c4-risk`
@@ -1312,11 +1329,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause-who` / `mw-c7-pregnancy`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (190 claims)
+## women (191 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:rheumatic-heart-disease-who` / `rhd-c7-pregnancy`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
+- `med:hair-loss-medlineplus` / `hl-c2-men`
 - `med:rosacea` / `ros-c2-nhs-who`
 - `med:tungiasis-who` / `tun-c1-cause`
 - `med:mosquito-bites` / `mb-c2-bite`

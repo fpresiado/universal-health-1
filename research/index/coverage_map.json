@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "2e81650",
+ "generated_from_commit": "32314cf",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -3983,8 +3983,10 @@
    "slug": "gynaecomastia",
    "name": "Gynaecomastia",
    "url": "https://www.nhs.uk/conditions/gynaecomastia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gynaecomastia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3995,8 +3997,10 @@
    "slug": "haemochromatosis",
    "name": "Haemochromatosis",
    "url": "https://www.nhs.uk/conditions/haemochromatosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:haemochromatosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4021,8 +4025,10 @@
    "slug": "hamstring-injury",
    "name": "Hamstring injury",
    "url": "https://www.nhs.uk/conditions/hamstring-injury/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hamstring-injury-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4059,8 +4065,10 @@
    "slug": "hay-fever",
    "name": "Hay fever",
    "url": "https://www.nhs.uk/conditions/hay-fever/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hay-fever-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4365,8 +4373,10 @@
    "slug": "hib",
    "name": "Haemophilus influenzae type b (Hib)",
    "url": "https://www.nhs.uk/conditions/hib/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:haemophilus-influenzae-type-b-hib-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6554,8 +6564,10 @@
    "slug": "piles-haemorrhoids",
    "name": "Haemorrhoids, see Piles (haemorrhoids)",
    "url": "https://www.nhs.uk/conditions/piles-haemorrhoids/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:piles-haemorrhoids-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10010,7 +10022,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:guillain-barre-nhs"
+    "med:guillain-barre-nhs",
+    "med:guillain-barre-syndrome-medlineplus"
    ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
@@ -17963,8 +17976,10 @@
    "slug": "growthdisorders",
    "name": "Growth Disorders",
    "url": "https://medlineplus.gov/growthdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:growth-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17975,8 +17990,10 @@
    "slug": "guidetogoodposture",
    "name": "Guide to Good Posture",
    "url": "https://medlineplus.gov/guidetogoodposture.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:guide-to-good-posture-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17987,12 +18004,12 @@
    "slug": "guillainbarresyndrome",
    "name": "Guillain-Barre Syndrome",
    "url": "https://medlineplus.gov/guillainbarresyndrome.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:guillain-barre-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:guillain-barre-syndrome-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -18015,8 +18032,10 @@
    "slug": "h1n1fluswineflu",
    "name": "H1N1 Flu (Swine Flu)",
    "url": "https://medlineplus.gov/h1n1fluswineflu.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:h1n1-flu-swine-flu-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18027,8 +18046,10 @@
    "slug": "haemophilusinfections",
    "name": "Haemophilus Infections",
    "url": "https://medlineplus.gov/haemophilusinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:haemophilus-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18039,8 +18060,10 @@
    "slug": "hairloss",
    "name": "Hair Loss",
    "url": "https://medlineplus.gov/hairloss.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hair-loss-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18081,8 +18104,10 @@
    "slug": "hantavirusinfections",
    "name": "Hantavirus Infections",
    "url": "https://medlineplus.gov/hantavirusinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hantavirus-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

@@ -1634,3 +1634,9 @@ Per-batch detail for 238 records is in the scratchpad table (not committed). Rec
 Scope: 15 record files, 15 source entries, all unique (MedlinePlus 5, NHS 10). HTTP status on 2026-12-04: 15 of 15 returned 200 (curl, redirects followed). No source carries a `published` field. 0 page dates NOT FOUND (tools/citation_dates.py).
 
 Records' accessed dates were not compared with page dates in this run.
+
+## 27. Citation run for records added in B-GAP batches 127 and 128 (committed records at 32314cf, 1033 files)
+
+Scope: 13 record files, 13 source entries, all unique (MedlinePlus 7, NHS 6). HTTP status on 2026-12-04: 13 of 13 returned 200 (curl, redirects followed). No source carries a `published` field. 0 page dates NOT FOUND (tools/citation_dates.py).
+
+Records' accessed dates were not compared with page dates in this run.

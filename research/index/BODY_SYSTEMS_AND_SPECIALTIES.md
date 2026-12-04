@@ -41,9 +41,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:toddler-health`
 - `med:uncommon-infant-and-newborn-problems`
 
-## allergy (2)
+## allergy (3)
 - `med:allergic-rhinitis-nhs`
 - `med:allergies-nhs`
+- `med:hay-fever-nhs`
 
 ## cardiovascular (38)
 - `med:acute-coronary-syndromes`
@@ -123,7 +124,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sealant-versus-fluoride-varnish`
 - `med:sugars-dental-caries-who`
 
-## dermatology (28)
+## dermatology (29)
 - `med:acanthosis-nigricans-nhs`
 - `med:acne`
 - `med:actinic-keratoses-nhs`
@@ -145,6 +146,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:erythema-nodosum-nhs`
 - `med:fungal-nail-infection-nhs`
 - `med:granuloma-annulare-nhs`
+- `med:hair-loss-medlineplus`
 - `med:hives`
 - `med:psoriasis`
 - `med:ringworm-who`
@@ -226,7 +228,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:hypothyroidism`
 - `med:obesity-adults`
 
-## endocrinology (17)
+## endocrinology (19)
 - `med:a1c-medlineplus`
 - `med:acromegaly-nhs`
 - `med:addison-disease-medlineplus`
@@ -244,6 +246,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:diabetic-ketoacidosis-nhs`
 - `med:endocrine-diseases-medlineplus`
 - `med:goitre-nhs`
+- `med:growth-disorders-medlineplus`
+- `med:gynaecomastia-nhs`
 
 ## environmental-health (3)
 - `med:air-pollution-medlineplus`
@@ -313,7 +317,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:esophagus-disorders-medlineplus`
 - `med:femoral-hernia-nhs`
 
-## gastrointestinal (22)
+## gastrointestinal (23)
 - `med:appendicitis`
 - `med:coeliac-disease`
 - `med:diarrhoea`
@@ -333,6 +337,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:irritable-bowel-syndrome`
 - `med:mycotoxins-who`
 - `med:natural-toxins-who`
+- `med:piles-haemorrhoids-nhs`
 - `med:reflux-in-children`
 - `med:reflux-in-infants`
 - `med:salmonella-who`
@@ -365,7 +370,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:lewy-body-dementia-medlineplus`
 - `med:vascular-dementia`
 
-## haematology (22)
+## haematology (23)
 - `med:amyloidosis-medlineplus-nhs`
 - `med:antiphospholipid-syndrome-nhs`
 - `med:aplastic-anaemia-medlineplus`
@@ -382,6 +387,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:deep-vein-thrombosis`
 - `med:erythrocytosis-nhs`
 - `med:g6pd-deficiency-medlineplus`
+- `med:haemochromatosis-nhs`
 - `med:iron-deficiency-anaemia-adults`
 - `med:iron-deficiency-anaemia-children`
 - `med:multiple-myeloma-medlineplus`
@@ -445,7 +451,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:food-allergy`
 - `med:steroids`
 
-## infectious-disease (141)
+## infectious-disease (145)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -513,7 +519,11 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:glandular-fever-nhs`
 - `med:gonorrhoea-who`
 - `med:group-b-strep-nhs`
+- `med:h1n1-flu-swine-flu-medlineplus`
+- `med:haemophilus-infections-medlineplus`
+- `med:haemophilus-influenzae-type-b-hib-nhs`
 - `med:haemorrhagic-fevers`
+- `med:hantavirus-infections-medlineplus`
 - `med:hantavirus-nhs`
 - `med:hantavirus-who`
 - `med:hepatitis-a-medlineplus`
@@ -697,7 +707,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:carbohydrate-metabolism-disorders-medlineplus`
 - `med:fluid-and-electrolyte-balance-medlineplus`
 
-## musculoskeletal (37)
+## musculoskeletal (39)
 - `med:bakers-cyst-nhs`
 - `med:bone-cyst-nhs`
 - `med:bone-density-medlineplus`
@@ -730,13 +740,15 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:ganglion-cyst-nhs`
 - `med:gout`
 - `med:growing-pains-nhs`
+- `med:guide-to-good-posture-medlineplus`
+- `med:hamstring-injury-nhs`
 - `med:low-back-pain`
 - `med:osteoarthritis`
 - `med:osteoarthritis-who`
 - `med:osteoporosis`
 - `med:rheumatoid-arthritis`
 
-## neurological (32)
+## neurological (33)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -763,6 +775,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:excessive-daytime-sleepiness-hypersomnia-nhs`
 - `med:face-blindness-nhs`
 - `med:guillain-barre-nhs`
+- `med:guillain-barre-syndrome-medlineplus`
 - `med:headache-disorders`
 - `med:migraine`
 - `med:multiple-sclerosis`
