@@ -524,3 +524,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B91: rows 259-266: 7 written (MedlinePlus, NHS); 262 left open
 - B_GAP_B92: rows 267-274: 5 written (MedlinePlus, NHS); 269, 270, 274 and MedlinePlus part of 273 left open
 - B_GAP_B93: rows 275-282: 7 written (MedlinePlus, NHS); 278 held for review (URL guard)
+- B_GAP_B94: rows 283-290: 5 written (MedlinePlus, NHS); 283, 287, 288 left open; NHS part of 285 left unwritten
