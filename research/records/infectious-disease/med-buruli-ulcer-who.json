@@ -1,0 +1,95 @@
+{
+  "id": "med:buruli-ulcer-who",
+  "title": "[AI-assisted draft] Buruli ulcer (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bu-c1-cause",
+      "text": "WHO says Buruli ulcer is caused by a bacterium called Mycobacterium ulcerans, which produces a toxin that causes skin damage.",
+      "source_ids": [
+        "src-who-buruli-ulcer-who-w"
+      ],
+      "population": "People with Buruli ulcer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Buruli ulcer (Mycobacterium ulcerans infection) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer- (HTTP 404 curl 0); https://www.nhs.uk/conditions/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://medlineplus.gov/buruliulcermycobacteriumulceransinfection.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://cks.nice.org.uk/topics/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection) (HTTP 200, cache 1077); https://www.nhs.uk/conditions/buruli-ulcer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer (HTTP 200, cache 1078); https://medlineplus.gov/buruliulcer.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer (HTTP 200, cache 1079); https://cks.nice.org.uk/topics/buruli-ulcer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bu-c2-countries",
+      "text": "WHO says Buruli ulcer has been reported in 33 countries in Africa, the Americas, Asia and the Western Pacific.",
+      "source_ids": [
+        "src-who-buruli-ulcer-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Buruli ulcer (Mycobacterium ulcerans infection) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer- (HTTP 404 curl 0); https://www.nhs.uk/conditions/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://medlineplus.gov/buruliulcermycobacteriumulceransinfection.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://cks.nice.org.uk/topics/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection) (HTTP 200, cache 1077); https://www.nhs.uk/conditions/buruli-ulcer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer (HTTP 200, cache 1078); https://medlineplus.gov/buruliulcer.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer (HTTP 200, cache 1079); https://cks.nice.org.uk/topics/buruli-ulcer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bu-c3-disability",
+      "text": "WHO says Buruli ulcer often affects the skin and sometimes bone, and can lead to permanent disfigurement and long-term disability.",
+      "source_ids": [
+        "src-who-buruli-ulcer-who-w"
+      ],
+      "population": "People with Buruli ulcer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Buruli ulcer (Mycobacterium ulcerans infection) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer- (HTTP 404 curl 0); https://www.nhs.uk/conditions/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://medlineplus.gov/buruliulcermycobacteriumulceransinfection.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://cks.nice.org.uk/topics/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection) (HTTP 200, cache 1077); https://www.nhs.uk/conditions/buruli-ulcer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer (HTTP 200, cache 1078); https://medlineplus.gov/buruliulcer.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer (HTTP 200, cache 1079); https://cks.nice.org.uk/topics/buruli-ulcer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bu-c4-transmission",
+      "text": "WHO says the mode of transmission of Buruli ulcer is not known and there is no prevention for the disease.",
+      "source_ids": [
+        "src-who-buruli-ulcer-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Buruli ulcer (Mycobacterium ulcerans infection) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer- (HTTP 404 curl 0); https://www.nhs.uk/conditions/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://medlineplus.gov/buruliulcermycobacteriumulceransinfection.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://cks.nice.org.uk/topics/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection) (HTTP 200, cache 1077); https://www.nhs.uk/conditions/buruli-ulcer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer (HTTP 200, cache 1078); https://medlineplus.gov/buruliulcer.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer (HTTP 200, cache 1079); https://cks.nice.org.uk/topics/buruli-ulcer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bu-c5-early",
+      "text": "WHO says without early treatment, Buruli ulcer can lead to long-term disability.",
+      "source_ids": [
+        "src-who-buruli-ulcer-who-w"
+      ],
+      "population": "People with Buruli ulcer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Buruli ulcer (Mycobacterium ulcerans infection) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer- (HTTP 404 curl 0); https://www.nhs.uk/conditions/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://medlineplus.gov/buruliulcermycobacteriumulceransinfection.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://cks.nice.org.uk/topics/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection) (HTTP 200, cache 1077); https://www.nhs.uk/conditions/buruli-ulcer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer (HTTP 200, cache 1078); https://medlineplus.gov/buruliulcer.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer (HTTP 200, cache 1079); https://cks.nice.org.uk/topics/buruli-ulcer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bu-c6-regions",
+      "text": "WHO says most cases occur in tropical and subtropical regions, except in Australia and Japan.",
+      "source_ids": [
+        "src-who-buruli-ulcer-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Buruli ulcer (Mycobacterium ulcerans infection) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer- (HTTP 404 curl 0); https://www.nhs.uk/conditions/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://medlineplus.gov/buruliulcermycobacteriumulceransinfection.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://cks.nice.org.uk/topics/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection) (HTTP 200, cache 1077); https://www.nhs.uk/conditions/buruli-ulcer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer (HTTP 200, cache 1078); https://medlineplus.gov/buruliulcer.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer (HTTP 200, cache 1079); https://cks.nice.org.uk/topics/buruli-ulcer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "buruli-ulcer-who-coverage",
+      "text": "Not written as claims in this record: treatment in detail; the global health observatory data; the WHO health-topic page (read, not a listed index for this item, not used). Research gaps.",
+      "source_ids": [
+        "src-who-buruli-ulcer-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer- (HTTP 404 curl 0); https://www.nhs.uk/conditions/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://medlineplus.gov/buruliulcermycobacteriumulceransinfection.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer-mycobacterium-ulcerans-infection (HTTP 404 curl 0); https://cks.nice.org.uk/topics/buruli-ulcer-mycobacterium-ulcerans-infection/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection) (HTTP 200, cache 1077); https://www.nhs.uk/conditions/buruli-ulcer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer (HTTP 200, cache 1078); https://medlineplus.gov/buruliulcer.html (HTTP 404 curl 0); https://www.who.int/health-topics/buruli-ulcer (HTTP 200, cache 1079); https://cks.nice.org.uk/topics/buruli-ulcer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-buruli-ulcer-who-w",
+      "title": "Buruli ulcer (Mycobacterium ulcerans infection) (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection)",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1077).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Buruli ulcer (Mycobacterium ulcerans infection) (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

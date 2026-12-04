@@ -1,0 +1,84 @@
+{
+  "id": "med:ambient-air-pollution-who",
+  "title": "[AI-assisted draft] Ambient (outdoor) air pollution (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "am-c1-deaths",
+      "text": "WHO says ambient (outdoor) air pollution is estimated to have caused 4.2 million premature deaths worldwide in 2019.",
+      "source_ids": [
+        "src-who-ambient-air-pollution-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2019 estimate. Not clinically reviewed. Single source (Ambient (outdoor) air quality and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ambient- (HTTP 404 curl 0); https://www.nhs.uk/conditions/ambient-outdoor-air-pollution/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://medlineplus.gov/ambientoutdoorairpollution.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient-outdoor-air-pollution/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health (HTTP 200, cache 1076); https://www.nhs.uk/conditions/ambient/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient (HTTP 404 curl 0); https://medlineplus.gov/ambient.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "am-c2-lmic",
+      "text": "WHO says 89% of those premature deaths occurred in low- and middle-income countries.",
+      "source_ids": [
+        "src-who-ambient-air-pollution-who-w"
+      ],
+      "population": "Countries with low and middle incomes",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ambient (outdoor) air quality and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ambient- (HTTP 404 curl 0); https://www.nhs.uk/conditions/ambient-outdoor-air-pollution/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://medlineplus.gov/ambientoutdoorairpollution.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient-outdoor-air-pollution/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health (HTTP 200, cache 1076); https://www.nhs.uk/conditions/ambient/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient (HTTP 404 curl 0); https://medlineplus.gov/ambient.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "am-c3-combined",
+      "text": "WHO says the combined effects of ambient air pollution and household air pollution are associated with 6.7 million premature deaths annually.",
+      "source_ids": [
+        "src-who-ambient-air-pollution-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ambient (outdoor) air quality and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ambient- (HTTP 404 curl 0); https://www.nhs.uk/conditions/ambient-outdoor-air-pollution/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://medlineplus.gov/ambientoutdoorairpollution.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient-outdoor-air-pollution/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health (HTTP 200, cache 1076); https://www.nhs.uk/conditions/ambient/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient (HTTP 404 curl 0); https://medlineplus.gov/ambient.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "am-c4-cvd",
+      "text": "WHO says the latest burden estimates reflect the significant role air pollution plays in cardiovascular illness and death.",
+      "source_ids": [
+        "src-who-ambient-air-pollution-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ambient (outdoor) air quality and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ambient- (HTTP 404 curl 0); https://www.nhs.uk/conditions/ambient-outdoor-air-pollution/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://medlineplus.gov/ambientoutdoorairpollution.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient-outdoor-air-pollution/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health (HTTP 200, cache 1076); https://www.nhs.uk/conditions/ambient/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient (HTTP 404 curl 0); https://medlineplus.gov/ambient.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "am-c5-ncd",
+      "text": "WHO says air pollution is the second highest risk factor for noncommunicable diseases.",
+      "source_ids": [
+        "src-who-ambient-air-pollution-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Ambient (outdoor) air quality and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ambient- (HTTP 404 curl 0); https://www.nhs.uk/conditions/ambient-outdoor-air-pollution/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://medlineplus.gov/ambientoutdoorairpollution.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient-outdoor-air-pollution/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health (HTTP 200, cache 1076); https://www.nhs.uk/conditions/ambient/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient (HTTP 404 curl 0); https://medlineplus.gov/ambient.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ambient-air-pollution-who-coverage",
+      "text": "Not written as claims in this record: policy options in detail; particulate matter by size; household energy; research gaps. The WHO health-topic and NHS URLs for this item return a not-found error and are not used.",
+      "source_ids": [
+        "src-who-ambient-air-pollution-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/ambient- (HTTP 404 curl 0); https://www.nhs.uk/conditions/ambient-outdoor-air-pollution/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://medlineplus.gov/ambientoutdoorairpollution.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient-outdoor-air-pollution (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient-outdoor-air-pollution/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health (HTTP 200, cache 1076); https://www.nhs.uk/conditions/ambient/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/ambient (HTTP 404 curl 0); https://medlineplus.gov/ambient.html (HTTP 404 curl 0); https://www.who.int/health-topics/ambient (HTTP 404 curl 0); https://cks.nice.org.uk/topics/ambient/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-ambient-air-pollution-who-w",
+      "title": "Ambient (outdoor) air quality and health (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1076).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Ambient (outdoor) air quality and health (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
