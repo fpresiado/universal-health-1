@@ -705,3 +705,37 @@ Five claims per batch, round-robin across that batch's new records, read in the 
 | B72 | med:acute-pancreatitis-nhs | ap-c1-pancreas | faithful | grep: "middle of your tummy" |
 
 Result: 15 claims sampled (5 per batch, batches 70 to 72); 0 errors. The samples test wording and figures only; they are not clinical review.
+
+## 9. B-GAP batches 73 to 77: five claims per batch read by agent A (HEAD e26e5a3, 37 new records)
+
+Sampling: five records per batch drawn at random (seed 73077), one claim per record (seed 7307 for the replacements). Claims that were coverage notes ('Not written as claims...') were not counted; each was replaced by a random factual claim from the same record. Each claim was read against the cached page text (curl, 2026-12-04).
+
+| Batch | Record | Claim id | Claim (short) | Verdict |
+|---|---|---|---|---|
+| 73 | med:allergic-rhinitis-nhs | ar-nhs-c4-avoid | NHS says if they can, people with allergic rhinitis should try to avoid the things that trigger their allergie | faithful |
+| 73 | med:albinism-nhs | alb-c1-lifelong | NHS says albinism is a lifelong condition, but it does not get worse over time. | faithful |
+| 73 | med:alcohol-related-liver-disease-nhs | arld-c5-stage2 | NHS says stage 2, alcohol-related hepatitis, is when the liver is swollen and damaged, and the liver may be ab | faithful |
+| 73 | med:alcohol-medlineplus | alc-c2-less | MedlinePlus says drinking less is better for health than drinking more, and some people should not drink at al | faithful. Second half of the claim is a paraphrase of the page guidance (not drink or drink in moderation); accepted as faithful. |
+| 73 | med:alcohol-use-disorder-medlineplus | aud-c7-binge-risk | MedlinePlus says not everyone who binge drinks has alcohol use disorder, but they are at higher risk of gettin | faithful |
+| 74 | med:amino-acid-metabolism-disorders-medlineplus | aam-c5-buildup | MedlinePlus says these problems cause a buildup of harmful substances in the body, which can lead to serious a | faithful |
+| 74 | med:lazy-eye-nhs | lazy-c5-treat | NHS says treatment for a lazy eye aims to improve vision in the weaker eye. | faithful |
+| 74 | med:alzheimers-disease-medlineplus | ad-mp-c5-onset | MedlinePlus says late-onset Alzheimer's disease occurs in adults aged 65 and older, and early-onset disease ha | faithful |
+| 74 | med:allergies-nhs | all-c1-mild | NHS says allergy symptoms can be mild, but for some people they can be very serious. | faithful |
+| 74 | med:alpha-1-antitrypsin-deficiency-medlineplus | aat-c1-def | MedlinePlus says alpha-1 antitrypsin deficiency is an inherited condition that raises the risk of lung and liv | faithful |
+| 75 | med:anesthesia-medlineplus | ane-c4-sedation | MedlinePlus says unlike full anaesthesia, sedation does not make a person completely unconscious, and recovery | faithful |
+| 75 | med:anal-fistula-nhs | afi-c1-cause | NHS says an anal fistula is usually caused by an infection near the anus, which results in a collection of pus | faithful |
+| 75 | med:amyloidosis-medlineplus-nhs | amy-c5-cure | NHS says amyloidosis cannot be cured, but there are treatments that may help with symptoms. | faithful |
+| 75 | med:anal-disorders-medlineplus | anal-c1-anus | MedlinePlus says the anus is the opening at the end of the large intestine. | faithful |
+| 75 | med:amyotrophic-lateral-sclerosis-medlineplus | als-c2-muscles | MedlinePlus says motor neurons send messages from the brain and spinal cord to the voluntary muscles, which ar | faithful |
+| 76 | med:animal-diseases-medlineplus | adh-mp-c1-source | MedlinePlus says many diseases affecting humans can be traced to animals or animal products, and a person can  | faithful |
+| 76 | med:angelman-syndrome-nhs | ang-c6-parents | NHS says in most cases of Angelman syndrome the child's parents do not have the condition. | faithful |
+| 76 | med:oedema-nhs | oed-c2-signs | NHS says swelling of the ankles, feet and legs can be accompanied by changes in skin colour, dry skin, discomf | faithful. Items are listed on the page as changes to look for with swelling; faithful. |
+| 76 | med:ankle-injuries-medlineplus | ank-c4-sport | MedlinePlus says ankle sprains and fractures are common sports injuries. | faithful |
+| 76 | med:brain-aneurysm-nhs | ba-c5-surgery | NHS says surgery will usually be needed if there is a risk of the aneurysm bursting, or if it has already burs | faithful |
+| 77 | med:aphasia-medlineplus-nhs | aph-c1-def | MedlinePlus says aphasia is a language disorder that makes it hard to read, write and say what a person means, | faithful |
+| 77 | med:aortic-aneurysm-medlineplus | aoa-c5-symptoms | MedlinePlus says any symptoms depend on where the aneurysm is and whether it has grown large enough to affect  | faithful |
+| 77 | med:antiphospholipid-syndrome-nhs | aps-c6-procedures | NHS says a person with APS should speak to their doctor before having any medical procedures or starting any n | faithful |
+| 77 | med:ankylosing-spondylitis-medlineplus-nhs | as-c1-def | MedlinePlus says ankylosing spondylitis is a type of arthritis of the spine, which causes inflammation between | faithful |
+| 77 | med:aplastic-anaemia-medlineplus | apl-c1-def | MedlinePlus says aplastic anaemia is a rare but serious blood disorder in which the bone marrow does not make  | faithful |
+
+Result: 25 claims read, 25 faithful, 0 errors, 0 unsupported. Records: 37 committed in batches 73 to 77.

@@ -143,4 +143,15 @@ Records were not edited by agent A. Limits: the duplicate scan compared titles; 
 
 Limits: duplicate scan compared titles; accuracy samples test wording and figures only; all new claims are graded as recorded (see M-12 for the schema gap).
 
+## Integration of B-GAP batches 73 to 77 and citation-date check (agent A, 2026-12-04; HEAD e26e5a3, 684 records)
 
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| tools/citation_dates.py | A | new per-host citation date extractor (NHS dateModified, MedlinePlus Last updated, WHO datePublished or title date, NICE Published:, PubMed E-utilities) | current (D-046) |
+| research/sources/CITATION_VALIDATION.md | A | section 21: 20 published-field sources checked, 17 match, 3 NICE mismatches; section 22: 41 URLs of batches 73 to 77, all HTTP 200 | current |
+| research/sources/ACCURACY_SAMPLES.md | A | section 9: 25 claims read for batches 73 to 77, all faithful | current |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | rows X-67 to X-75 (3 duplicate, 6 related; cross-reference only) | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 684 records (HIGH 566, LOW 118); no conflicting, unverified or not-retrieved claims in batches 73 to 77 | current |
+| tools/build_indexes.py | A | DUPLICATE_PAIRS X-67 to X-69; RELATED_PAIRS X-70 to X-75 | current |
+| research/index/*.md, research/index/index.json, research/index/coverage_map.json, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at 684 records, pinned to e26e5a3; 1013 uncovered rows; 68 manual aliases unchanged | current |
+| .futureai/work_queue.md | A | B-GAP block regenerated (150 open lines); B-DATE-001 to B-DATE-004 and B-61-LOG requests | current |

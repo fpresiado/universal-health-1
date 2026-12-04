@@ -10,6 +10,8 @@ Terms in parentheses in record titles (as the record writes them).
 - AFib — `med:atrial-fibrillation`
 - American trypanosomiasis — `med:chagas-disease-who`
 - atopic dermatitis — `med:atopic-eczema`
+- AUD — `med:alcohol-use-disorder-medlineplus`
+- AUD — `med:alcohol-use-disorder-treatment-medlineplus`
 - avian and other zoonotic — `med:influenza-zoonotic-who`
 - benign — `med:non-cancerous-brain-tumours-nhs`
 - benign prostate enlargement — `med:enlarged-prostate`
@@ -63,9 +65,30 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:adrenal-gland-cancer-medlineplus`
 - MedlinePlus — `med:adrenal-gland-disorders-medlineplus`
 - MedlinePlus — `med:advance-directives`
+- MedlinePlus — `med:after-surgery-medlineplus`
+- MedlinePlus — `med:air-pollution-medlineplus`
+- MedlinePlus — `med:alcohol-medlineplus`
+- MedlinePlus — `med:alcohol-use-disorder-medlineplus`
+- MedlinePlus — `med:alcohol-use-disorder-treatment-medlineplus`
+- MedlinePlus — `med:alpha-1-antitrypsin-deficiency-medlineplus`
+- MedlinePlus — `med:alzheimers-caregivers-medlineplus`
+- MedlinePlus — `med:alzheimers-disease-medlineplus`
+- MedlinePlus — `med:amblyopia-medlineplus`
+- MedlinePlus — `med:amino-acid-metabolism-disorders-medlineplus`
+- MedlinePlus — `med:amyotrophic-lateral-sclerosis-medlineplus`
 - MedlinePlus — `med:anabolic-steroids`
 - MedlinePlus — `med:anal-cancer-medlineplus`
+- MedlinePlus — `med:anal-disorders-medlineplus`
+- MedlinePlus — `med:anesthesia-medlineplus`
+- MedlinePlus — `med:aneurysms-medlineplus`
+- MedlinePlus — `med:angioplasty-medlineplus`
+- MedlinePlus — `med:animal-diseases-medlineplus`
+- MedlinePlus — `med:ankle-injuries-medlineplus`
+- MedlinePlus — `med:anthrax-medlineplus`
+- MedlinePlus — `med:antioxidants-medlineplus`
 - MedlinePlus — `med:anxiety-medlineplus`
+- MedlinePlus — `med:aortic-aneurysm-medlineplus`
+- MedlinePlus — `med:aplastic-anaemia-medlineplus`
 - MedlinePlus — `med:asthma-children-medlineplus`
 - MedlinePlus — `med:autism-spectrum-disorder-medlineplus`
 - MedlinePlus — `med:benign-tumours-medlineplus`
@@ -162,7 +185,11 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus and NHS — `med:vaginal-cancer-medlineplus-nhs`
 - MedlinePlus and WHO fact sheet — `med:mental-health-medlineplus-who`
 - MedlinePlus and WHO health topic — `med:cancer-medlineplus-who-topic`
+- MedlinePlus, NHS — `med:amyloidosis-medlineplus-nhs`
 - MedlinePlus, NHS — `med:anaphylaxis-medlineplus-nhs`
+- MedlinePlus, NHS — `med:angina-medlineplus-nhs`
+- MedlinePlus, NHS — `med:ankylosing-spondylitis-medlineplus-nhs`
+- MedlinePlus, NHS — `med:aphasia-medlineplus-nhs`
 - MedlinePlus, NHS — `med:breastfeeding`
 - MedlinePlus, NHS — `med:heart-attack-medlineplus-nhs`
 - MedlinePlus, NHS — `med:medication-safety-overview`
@@ -195,11 +222,21 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:adenomyosis-nhs`
 - NHS — `med:adhd-adults-nhs`
 - NHS — `med:adhd-children-nhs`
+- NHS — `med:albinism-nhs`
 - NHS — `med:alcohol-poisoning`
+- NHS — `med:alcohol-related-liver-disease-nhs`
+- NHS — `med:allergic-rhinitis-nhs`
+- NHS — `med:allergies-nhs`
+- NHS — `med:altitude-sickness-nhs`
 - NHS — `med:anabolic-steroid-misuse`
+- NHS — `med:anal-fistula-nhs`
+- NHS — `med:androgen-insensitivity-syndrome-nhs`
+- NHS — `med:angelman-syndrome-nhs`
 - NHS — `med:angioedema`
 - NHS — `med:animal-and-human-bites`
+- NHS — `med:antiphospholipid-syndrome-nhs`
 - NHS — `med:bowel-cancer-screening`
+- NHS — `med:brain-aneurysm-nhs`
 - NHS — `med:brain-tumours-nhs`
 - NHS — `med:bronchiectasis`
 - NHS — `med:cancer-nhs`
@@ -225,12 +262,14 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:infertility`
 - NHS — `med:iron-deficiency-anaemia-adults`
 - NHS — `med:japanese-encephalitis-nhs`
+- NHS — `med:lazy-eye-nhs`
 - NHS — `med:listeriosis-nhs`
 - NHS — `med:mouth-ulcers`
 - NHS — `med:nasopharyngeal-cancer-nhs`
 - NHS — `med:nephrotic-syndrome`
 - NHS — `med:nhs-health-check`
 - NHS — `med:non-cancerous-brain-tumours-nhs`
+- NHS — `med:oedema-nhs`
 - NHS — `med:prostatitis`
 - NHS — `med:rsv-nhs`
 - NHS — `med:sleep-apnoea-nhs`
@@ -316,6 +355,7 @@ Terms in parentheses in record titles (as the record writes them).
 - sleeping sickness — `med:trypanosomiasis-human-african-who`
 - solar keratoses — `med:actinic-keratoses-nhs`
 - stomach ache — `med:abdominal-pain-adults`
+- swollen ankles, feet and legs — `med:oedema-nhs`
 - systematic review — `med:anaphylaxis`
 - systematic review — `med:occupational-noise-hearing`
 - systematic review — `med:sealant-versus-fluoride-varnish`

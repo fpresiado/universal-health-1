@@ -100,7 +100,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kava` / `kav-g-not-covered-phase3`
 - `med:st-johns-wort` / `p3-not-covered-a6`
 
-## children (313 claims)
+## children (326 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -190,6 +190,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-1` / `p3-not-covered-a6`
 - `med:diabetes-type-2` / `dia-g-not-covered-phase3`
 - `med:addisons-disease-nhs` / `ads-c3-tests`
+- `med:air-pollution-medlineplus` / `ap-c4-risk`
 - `med:e-waste-who` / `ew-c4-vulnerable`
 - `med:e-waste-who` / `ew-c7-labour`
 - `med:e-waste-who` / `e-waste-who-coverage`
@@ -212,6 +213,15 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:irritable-bowel-syndrome` / `irr-g-not-covered-phase3`
 - `med:reflux-in-children` / `rc-c1-def`
 - `med:salmonella-who` / `sal-c5-burden`
+- `med:albinism-nhs` / `alb-c6-inherit`
+- `med:albinism-nhs` / `alb-c7-carrier`
+- `med:alpha-1-antitrypsin-deficiency-medlineplus` / `aat-c4-cirrhosis`
+- `med:androgen-insensitivity-syndrome-nhs` / `ais-c4-genetic`
+- `med:angelman-syndrome-nhs` / `ang-c2-dev`
+- `med:angelman-syndrome-nhs` / `ang-c3-speech`
+- `med:angelman-syndrome-nhs` / `ang-c4-movement`
+- `med:angelman-syndrome-nhs` / `ang-c5-seizures`
+- `med:angelman-syndrome-nhs` / `ang-c6-parents`
 - `med:ageing-and-health` / `ag-c1-population-change`
 - `med:ageing-and-health` / `age-g-not-covered-phase3`
 - `med:dementia` / `dem-g-not-covered-phase3`
@@ -245,6 +255,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:vaccine-preventable-diseases-overview` / `vpd-c4-nhs`
 - `med:allergic-rhinitis` / `ar-c4-coverage`
 - `med:food-allergy` / `fa-pm-prevention`
+- `med:animal-diseases-medlineplus` / `adh-mp-c2-wash`
 - `med:antibiotics` / `ab-c5-routine`
 - `med:campylobacter-who` / `camp-c3-mild`
 - `med:campylobacter-who` / `camp-c6-children`
@@ -358,6 +369,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:otitis-media-acute` / `om-c3-pain10d`
 - `med:otitis-media-acute` / `om-c4-adverse`
 - `med:sinusitis-acute` / `sin-c2-steroid`
+- `med:amblyopia-medlineplus` / `amb-c4-patch`
+- `med:lazy-eye-nhs` / `lazy-c2-check`
 - `med:safe-opioid-use` / `so-c5-safety`
 - `med:safe-opioid-use` / `so-c6-child`
 - `med:essential-medicines` / `em-c2-list`
@@ -415,7 +428,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:childhood-myopia-control` / `myo-c1-progression`
 - `med:myopia-outdoor-time` / `out-c1-conclusion`
 
-## infants and babies (175 claims)
+## infants and babies (176 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -477,6 +490,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:reflux-in-infants` / `ri-c3-gerd`
 - `med:reflux-in-infants` / `ri-c4-valve`
 - `med:reflux-in-infants` / `reflux-in-infants-coverage`
+- `med:androgen-insensitivity-syndrome-nhs` / `ais-c3-discovery`
 - `med:sickle-cell-disease-medlineplus-nhs-who` / `sickle-cell-disease-medlineplus-nhs-who-coverage`
 - `med:violence-against-children` / `vac-c4-types`
 - `med:childhood-immunisation-schedules` / `imm-c5-nhs-overview`
@@ -592,7 +606,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia` / `pn-c3-at-risk-and-prevention`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## men (68 claims)
+## men (73 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:rosacea` / `ros-c2-nhs-who`
@@ -600,6 +614,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-1` / `dt1-p3-contraindication`
 - `med:hyperthyroidism` / `hyper-c2-who-affected`
 - `med:irritable-bowel-syndrome` / `ibs-c2-who-is-affected`
+- `med:androgen-insensitivity-syndrome-nhs` / `ais-c2-genitals`
+- `med:androgen-insensitivity-syndrome-nhs` / `ais-c5-hormone`
+- `med:amyloidosis-medlineplus-nhs` / `amy-c7-attr`
 - `med:iron-deficiency-anaemia-adults` / `ida-pm-bsg-gi`
 - `med:child-maltreatment-who` / `cm-c3-sexual`
 - `med:human-papillomavirus` / `hpv-c3-burden`
@@ -637,6 +654,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rheumatoid-arthritis` / `ra-c2-burden`
 - `med:migraine` / `mig-c5-women-and-course`
 - `med:parkinsons-disease` / `pd-c3-onset-and-sex`
+- `med:amyotrophic-lateral-sclerosis-medlineplus` / `als-c6-risk`
 - `med:bladder-cancer-medlineplus` / `bl-c3-risk`
 - `med:breast-cancer-who-factsheet` / `bc-c2-men`
 - `med:breast-cancer` / `bc-c1-definition`
@@ -657,12 +675,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:urinary-tract-infection` / `uti-c1-definition-and-who`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
 - `med:urinary-tract-infection` / `uti-g1-immediate-antibiotic-pregnant-men`
+- `med:alcohol-use-disorder-medlineplus` / `aud-c6-binge`
 - `med:youth-violence-who` / `yv-c8-sex`
 - `med:infertility-medlineplus` / `inf-c5-tests`
 - `med:infertility-who` / `if-c1-def`
 - `med:infertility-who` / `if-c3-factors`
 
-## older adults (122 claims)
+## older adults (127 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
 - `med:older-children-young-adolescent-mortality` / `ocm-c1-risk`
@@ -678,6 +697,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:psoriasis` / `ps-c2-symptoms-and-sites`
 - `med:diabetes-type-1` / `p3-not-covered-a6`
+- `med:air-pollution-medlineplus` / `ap-c4-risk`
 - `med:heat-and-health-who` / `hh-c2-mortality`
 - `med:lead-poisoning-medlineplus` / `lp-c1-sources`
 - `med:pesticide-residues-who` / `pest-c6-stockholm`
@@ -690,6 +710,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ageing-and-health` / `ag-c3-common-conditions-and-geriatric-syndromes`
 - `med:ageing-and-health` / `ag-c4-ageing-biology-and-healthy-ageing`
 - `med:ageing-and-health` / `ag-g1-frailty-by-setting`
+- `med:alzheimers-disease-medlineplus` / `ad-mp-c1-common`
+- `med:alzheimers-disease-medlineplus` / `ad-mp-c3-start`
+- `med:alzheimers-disease-medlineplus` / `ad-mp-c5-onset`
 - `med:dementia` / `dm-c1-definition`
 - `med:dementia` / `dm-c2-types`
 - `med:dementia` / `dm-c3-risk-factors`
@@ -700,6 +723,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:frontotemporal-dementia` / `ftd-c2-age`
 - `med:lewy-body-dementia-medlineplus` / `lbd-c1-def`
 - `med:lewy-body-dementia-medlineplus` / `lewy-body-dementia-medlineplus-coverage`
+- `med:amyloidosis-medlineplus-nhs` / `amy-c7-attr`
 - `med:multiple-myeloma-medlineplus` / `mm-c2-causes`
 - `med:child-abuse` / `ca-c4-signs`
 - `med:child-sexual-abuse` / `csa-c1-def`
@@ -786,7 +810,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-medlineplus` / `inf-c2-age35`
 - `med:menopause-who` / `mw-c2-age`
 
-## pregnancy (213 claims)
+## pregnancy (214 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -820,6 +844,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
 - `med:gastro-oesophageal-reflux-disease` / `gas-g-not-covered-phase3`
 - `med:irritable-bowel-syndrome` / `irr-g-not-covered-phase3`
+- `med:androgen-insensitivity-syndrome-nhs` / `ais-c6-pregnancy`
 - `med:ageing-and-health` / `age-g-not-covered-phase3`
 - `med:dementia` / `dem-g-not-covered-phase3`
 - `med:falls` / `fal-g-not-covered-phase3`
@@ -1001,7 +1026,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause-who` / `mw-c7-pregnancy`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (145 claims)
+## women (148 claims)
 - `med:rheumatic-heart-disease-who` / `rhd-c7-pregnancy`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:rosacea` / `ros-c2-nhs-who`
@@ -1017,6 +1042,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:podoconiosis-who` / `pod-c3-women`
 - `med:top-10-causes-of-death-who` / `top-c7-dementia`
 - `med:irritable-bowel-syndrome` / `ibs-c2-who-is-affected`
+- `med:androgen-insensitivity-syndrome-nhs` / `ais-c2-genitals`
+- `med:androgen-insensitivity-syndrome-nhs` / `ais-c4-genetic`
+- `med:antiphospholipid-syndrome-nhs` / `aps-c3-women`
 - `med:iron-deficiency-anaemia-adults` / `ida-pm-bsg-gi`
 - `med:child-maltreatment-who` / `cm-c3-sexual`
 - `med:female-genital-mutilation` / `fgm-c1-count`

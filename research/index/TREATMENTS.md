@@ -47,7 +47,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:group-b-streptococcus-who` / `group-b-streptococcus-who-coverage`
 - `med:bronchiectasis` / `bro-nice-scope`
 
-## antibiotics (44 claims)
+## antibiotics (45 claims)
 - `med:mouth-ulcers` / `mou-pm-first-aid`
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:animal-and-human-bites` / `ah-c3-treat`
@@ -57,6 +57,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c5-medicines-overview`
 - `med:actinomycosis-nhs` / `act-c1-serious`
 - `med:actinomycosis-nhs` / `act-c5-treat`
+- `med:anthrax-medlineplus` / `anth-c5-treat`
 - `med:antibiotic-resistance` / `ar-c4-share`
 - `med:antibiotics` / `ab-c1-def`
 - `med:antibiotics` / `ab-c2-only`
@@ -180,11 +181,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 - `med:infertility-medlineplus` / `infertility-medlineplus-coverage`
 
-## dialysis (2 claims)
+## dialysis (3 claims)
+- `med:amyloidosis-medlineplus-nhs` / `amy-c8-dialysis`
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:kidney-disease-who` / `kd-c6-failure`
 
-## diet (33 claims)
+## diet (34 claims)
 - `med:acute-coronary-syndromes` / `acs-c2-prevention`
 - `med:dyslipidaemia-who` / `dyl-c4-lifestyle`
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
@@ -200,6 +202,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
 - `med:generalised-anxiety-disorder` / `gad-c7-self-care-and-cautions`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
+- `med:antioxidants-medlineplus` / `anto-c3-diet`
 - `med:healthy-diet-who` / `hd-c2-core`
 - `med:healthy-diet-who` / `hd-c3-foundation`
 - `med:healthy-diet-who` / `hd-c5-carbs`
@@ -219,7 +222,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (30 claims)
+## exercise (31 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -230,6 +233,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-2` / `t2d-c3-risk-factors`
 - `med:irritable-bowel-syndrome` / `ibs-c5-diet-and-lifestyle`
 - `med:falls` / `fa-c5-prevention`
+- `med:angina-medlineplus-nhs` / `angi-c6-trigger`
 - `med:anaphylaxis-medlineplus-nhs` / `anaphylaxis-medlineplus-nhs-coverage`
 - `med:adhd-children-nhs` / `adhd-c7-lifestyle`
 - `med:adolescent-mental-health-who` / `am-c5-habits`
@@ -311,7 +315,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c6-prevention-lifestyle`
 - `med:polycystic-ovary-syndrome` / `pcos-c4-pmos-nhs`
 
-## oxygen (15 claims)
+## oxygen (16 claims)
 - `med:bronchiolitis-children` / `bro-c3-oxygen-saturation`
 - `med:bronchiolitis-children` / `bro-c4-respiratory-failure`
 - `med:bronchiolitis-children` / `bro-c5-oximeter`
@@ -321,6 +325,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hypothermia` / `hyp-c3-treatment`
 - `med:carbon-monoxide-poisoning` / `com-pm-oxygen-prehospital`
 - `med:suspected-sepsis` / `sep-c4-oxygen`
+- `med:aneurysms-medlineplus` / `an-mp-c1-artery`
 - `med:anaphylaxis` / `ana-c4-coverage`
 - `med:white-phosphorus-who` / `wp-c1-ignite`
 - `med:white-phosphorus-who` / `wp-c7-reignite`
@@ -354,10 +359,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lassa-fever-who` / `lassa-c7-care`
 - `med:marburg-virus-disease-who` / `mvd-c4-care`
 
+## stent (1 claims)
+- `med:angioplasty-medlineplus` / `angioplasty-medlineplus-coverage`
+
 ## supplement (1 claims)
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (100 claims)
+## surgery (109 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:heart-failure` / `hf-c6-treatment-overview`
@@ -369,11 +377,15 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:addisons-disease-nhs` / `ads-c5-extra`
 - `med:adhesions-medlineplus` / `adh-c4-surgery`
 - `med:adhesions-medlineplus` / `adh-c5-obstruction`
+- `med:anal-fistula-nhs` / `afi-c6-hospital`
+- `med:anal-fistula-nhs` / `anal-fistula-nhs-coverage`
 - `med:appendicitis` / `app-c5-surgery`
 - `med:appendicitis` / `app-c7-coverage`
 - `med:diarrhoea` / `dia-c3-causes`
 - `med:gallstones` / `gall-c4-surgery`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c5-medicines-overview`
+- `med:aneurysms-medlineplus` / `an-mp-c6-treat`
+- `med:angioplasty-medlineplus` / `angioplasty-medlineplus-coverage`
 - `med:actinomycosis-nhs` / `act-c5-treat`
 - `med:botulism-medlineplus-nhs-who` / `botulism-medlineplus-nhs-who-coverage`
 - `med:echinococcosis-who` / `ech-c5-treatment`
@@ -387,6 +399,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:subarachnoid-haemorrhage` / `sah-c4-treatment`
 - `med:acoustic-neuroma-medlineplus` / `ac-c6-treatment`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
+- `med:brain-aneurysm-nhs` / `ba-c5-surgery`
 - `med:obesity-children-young-people` / `ob-c6-coverage`
 - `med:obesity-in-children` / `obesity-in-children-coverage`
 - `med:adrenal-gland-cancer-medlineplus` / `adr-c4-treatment`
@@ -436,7 +449,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cataract` / `cat-g3-refractive-surgery-history`
 - `med:childhood-cataracts` / `childhood-cataracts-coverage`
 - `med:glaucoma` / `gl-c6-treatment-overview`
+- `med:lazy-eye-nhs` / `lazy-c6-surgery`
 - `med:safe-opioid-use` / `so-c1-def`
+- `med:after-surgery-medlineplus` / `as-c2-complications`
+- `med:after-surgery-medlineplus` / `as-c4-expect`
+- `med:anesthesia-medlineplus` / `ane-c1-def`
 - `med:abdominal-aortic-aneurysm` / `aaa-c5-guideline`
 - `med:patient-safety-medlineplus` / `ps-c3-surgery`
 - `med:broken-hip` / `bh-c2-surgery`
@@ -500,7 +517,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cervical-cancer` / `cc-c4-nhs-prevention`
 - `med:cervical-cancer-screening-medlineplus` / `cervical-cancer-screening-medlineplus-coverage`
 
-## vaccine (55 claims)
+## vaccine (56 claims)
 - `med:toddler-health` / `toddler-health-coverage`
 - `med:animal-bites` / `ab2-c5-rabies`
 - `med:animal-bites` / `animal-bites-coverage`
@@ -521,6 +538,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:vaccine-safety` / `vs-c4-immunity`
 - `med:vaccine-safety` / `vaccine-safety-coverage`
 - `med:vaccines-overview` / `vaccines-overview-coverage`
+- `med:anthrax-medlineplus` / `anth-c7-vacc`
 - `med:brucellosis-nhs-who` / `bru-c5-vaccine`
 - `med:chikungunya-medlineplus` / `chik-c7-vaccine`
 - `med:chikungunya-who` / `chikungunya-who-coverage`

@@ -7,7 +7,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## acetaminophen (1 claims)
 - `med:acute-bronchitis-medlineplus` / `ab-c7-treat`
 
-## adrenaline (4 claims)
+## adrenaline (6 claims)
+- `med:allergies-nhs` / `all-c4-autoinjector`
+- `med:allergies-nhs` / `allergies-nhs-coverage`
 - `med:adrenal-gland-disorders-medlineplus` / `agd-c2-hormones`
 - `med:anaphylaxis-medlineplus-nhs` / `ana-c7-discharge`
 - `med:anaphylaxis` / `ana-c2-adrenaline`
@@ -194,7 +196,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`
 
-## warfarin (1 claims)
+## warfarin (4 claims)
+- `med:antiphospholipid-syndrome-nhs` / `aps-c4-treat`
+- `med:antiphospholipid-syndrome-nhs` / `aps-c5-life`
+- `med:antiphospholipid-syndrome-nhs` / `antiphospholipid-syndrome-nhs-coverage`
 - `med:st-johns-wort` / `sj-c3-documented-drug-interactions`
 
 ## zinc (4 claims)

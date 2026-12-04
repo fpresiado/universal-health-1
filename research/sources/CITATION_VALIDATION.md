@@ -1463,3 +1463,53 @@ Sample: 20 URLs drawn at random (seed 20261204) from the 161 committed sources t
 Result: 17 of 20 match; 3 mismatches, all NICE, all in the same direction: the record `published` holds the 'Last updated' date where the other NICE records hold the 'Published' date (7 of the 10 NICE sources in this sample match 'Published'; the 3 mismatches are the only NICE sources in the sample that hold 'Last updated'). Mismatches: med-atrial-fibrillation (src-nice-ng196; record 2021-06-30, Published 2021-04-27), med-atopic-eczema (src-nice-ng-cg57; record 2025-09-22, Published 2007-12-12), med-irritable-bowel-syndrome (src-nice-cg61; record 2017-04-04, Published 2008-02-23). Corrections requested from B as B-DATE-001 to B-DATE-003 in .futureai/work_queue.md; A has not edited these records. Decision D-046.
 
 Not yet checked: the remaining 141 published-field sources (the sample shows the NICE convention is mixed, so a full NICE pass is needed before the field is treated as verified). Errors in the extractor found and fixed during this check: NHS lastReviewed list read as a maximum returned the next-review date (2028); the rule now uses dateModified, then the first lastReviewed entry.
+
+## 22. Citation run for records added in B-GAP batches 73 to 77 (committed records at e26e5a3, 684 files)
+
+Scope: 37 record files, 41 source URLs (25 MedlinePlus, 16 NHS), all unique. HTTP status of every URL on 2026-12-04: 41 of 41 returned 200 (curl, redirects followed). No source in these records carries a `published` field, so the date column is the page's own date from tools/citation_dates.py (informational; it is not compared with a record field). Accessed dates are in the records.
+
+| Batch | Record | Source URL | HTTP | Page date (method) |
+|---|---|---|---|---|
+| 73 | med:after-surgery-medlineplus | https://medlineplus.gov/aftersurgery.html | 200 | 2025-12-08 (medlineplus 'Last updated') |
+| 73 | med:air-pollution-medlineplus | https://medlineplus.gov/airpollution.html | 200 | 2026-01-26 (medlineplus 'Last updated') |
+| 73 | med:albinism-nhs | https://www.nhs.uk/conditions/albinism/ | 200 | 2026-07-29 (nhs JSON-LD dateModified) |
+| 73 | med:alcohol-medlineplus | https://medlineplus.gov/alcohol.html | 200 | 2026-07-27 (medlineplus 'Last updated') |
+| 73 | med:alcohol-related-liver-disease-nhs | https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/ | 200 | 2026-08-17 (nhs JSON-LD dateModified) |
+| 73 | med:alcohol-use-disorder-medlineplus | https://medlineplus.gov/alcoholusedisorderaud.html | 200 | 2026-07-27 (medlineplus 'Last updated') |
+| 73 | med:alcohol-use-disorder-treatment-medlineplus | https://medlineplus.gov/alcoholusedisorderaudtreatment.html | 200 | 2025-11-18 (medlineplus 'Last updated') |
+| 73 | med:allergic-rhinitis-nhs | https://www.nhs.uk/conditions/allergic-rhinitis/ | 200 | 2026-10-19 (nhs JSON-LD dateModified) |
+| 74 | med:allergies-nhs | https://www.nhs.uk/conditions/allergies/ | 200 | 2026-03-06 (nhs JSON-LD dateModified) |
+| 74 | med:alpha-1-antitrypsin-deficiency-medlineplus | https://medlineplus.gov/alpha1antitrypsindeficiency.html | 200 | 2024-05-03 (medlineplus 'Last updated') |
+| 74 | med:altitude-sickness-nhs | https://www.nhs.uk/conditions/altitude-sickness/ | 200 | 2026-05-12 (nhs JSON-LD dateModified) |
+| 74 | med:alzheimers-caregivers-medlineplus | https://medlineplus.gov/alzheimerscaregivers.html | 200 | 2025-01-13 (medlineplus 'Last updated') |
+| 74 | med:alzheimers-disease-medlineplus | https://medlineplus.gov/alzheimersdisease.html | 200 | 2025-03-12 (medlineplus 'Last updated') |
+| 74 | med:amblyopia-medlineplus | https://medlineplus.gov/amblyopia.html | 200 | 2025-11-16 (medlineplus 'Last updated') |
+| 74 | med:amino-acid-metabolism-disorders-medlineplus | https://medlineplus.gov/aminoacidmetabolismdisorders.html | 200 | 2025-06-22 (medlineplus 'Last updated') |
+| 74 | med:lazy-eye-nhs | https://www.nhs.uk/conditions/lazy-eye/ | 200 | 2026-08-26 (nhs JSON-LD dateModified) |
+| 75 | med:amyloidosis-medlineplus-nhs | https://medlineplus.gov/amyloidosis.html | 200 | 2026-07-05 (medlineplus 'Last updated') |
+| 75 | med:amyloidosis-medlineplus-nhs | https://www.nhs.uk/conditions/amyloidosis/ | 200 | 2026-05-21 (nhs JSON-LD dateModified) |
+| 75 | med:amyotrophic-lateral-sclerosis-medlineplus | https://medlineplus.gov/amyotrophiclateralsclerosis.html | 200 | 2026-11-04 (medlineplus 'Last updated') |
+| 75 | med:anal-disorders-medlineplus | https://medlineplus.gov/analdisorders.html | 200 | 2025-12-20 (medlineplus 'Last updated') |
+| 75 | med:anal-fistula-nhs | https://www.nhs.uk/conditions/anal-fistula/ | 200 | 2023-12-04 (nhs JSON-LD dateModified) |
+| 75 | med:androgen-insensitivity-syndrome-nhs | https://www.nhs.uk/conditions/androgen-insensitivity-syndrome/ | 200 | 2026-06-09 (nhs JSON-LD dateModified) |
+| 75 | med:anesthesia-medlineplus | https://medlineplus.gov/anesthesia.html | 200 | 2025-09-30 (medlineplus 'Last updated') |
+| 76 | med:aneurysms-medlineplus | https://medlineplus.gov/aneurysms.html | 200 | 2024-09-30 (medlineplus 'Last updated') |
+| 76 | med:angelman-syndrome-nhs | https://www.nhs.uk/conditions/angelman-syndrome/ | 200 | 2023-04-13 (nhs JSON-LD dateModified) |
+| 76 | med:angina-medlineplus-nhs | https://medlineplus.gov/angina.html | 200 | 2025-03-17 (medlineplus 'Last updated') |
+| 76 | med:angina-medlineplus-nhs | https://www.nhs.uk/conditions/angina/ | 200 | 2026-11-19 (nhs JSON-LD dateModified) |
+| 76 | med:angioplasty-medlineplus | https://medlineplus.gov/angioplasty.html | 200 | 2025-03-12 (medlineplus 'Last updated') |
+| 76 | med:animal-diseases-medlineplus | https://medlineplus.gov/animaldiseasesandyourhealth.html | 200 | 2021-05-21 (medlineplus 'Last updated') |
+| 76 | med:ankle-injuries-medlineplus | https://medlineplus.gov/ankleinjuriesanddisorders.html | 200 | 2024-09-30 (medlineplus 'Last updated') |
+| 76 | med:brain-aneurysm-nhs | https://www.nhs.uk/conditions/brain-aneurysm/ | 200 | 2025-10-10 (nhs JSON-LD dateModified) |
+| 76 | med:oedema-nhs | https://www.nhs.uk/conditions/oedema/ | 200 | 2026-03-10 (nhs JSON-LD dateModified) |
+| 77 | med:ankylosing-spondylitis-medlineplus-nhs | https://medlineplus.gov/ankylosingspondylitis.html | 200 | 2025-03-03 (medlineplus 'Last updated') |
+| 77 | med:ankylosing-spondylitis-medlineplus-nhs | https://www.nhs.uk/conditions/ankylosing-spondylitis/ | 200 | 2026-11-03 (nhs JSON-LD dateModified) |
+| 77 | med:anthrax-medlineplus | https://medlineplus.gov/anthrax.html | 200 | 2023-03-21 (medlineplus 'Last updated') |
+| 77 | med:antioxidants-medlineplus | https://medlineplus.gov/antioxidants.html | 200 | 2025-11-18 (medlineplus 'Last updated') |
+| 77 | med:antiphospholipid-syndrome-nhs | https://www.nhs.uk/conditions/antiphospholipid-syndrome/ | 200 | 2026-05-13 (nhs JSON-LD dateModified) |
+| 77 | med:aortic-aneurysm-medlineplus | https://medlineplus.gov/aorticaneurysm.html | 200 | 2026-10-14 (medlineplus 'Last updated') |
+| 77 | med:aphasia-medlineplus-nhs | https://medlineplus.gov/aphasia.html | 200 | 2024-04-22 (medlineplus 'Last updated') |
+| 77 | med:aphasia-medlineplus-nhs | https://www.nhs.uk/conditions/aphasia/ | 200 | 2026-08-07 (nhs JSON-LD dateModified) |
+| 77 | med:aplastic-anaemia-medlineplus | https://medlineplus.gov/aplasticanemia.html | 200 | 2023-11-28 (medlineplus 'Last updated') |
+
+Result: 41 of 41 HTTP 200; 0 dates NOT FOUND. Note: the records' `accessed` dates were not compared with the page dates in this run.

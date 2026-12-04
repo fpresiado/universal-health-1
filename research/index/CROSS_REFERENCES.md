@@ -4,19 +4,27 @@
 
 Two records are listed as related when they cite at least one source in common.
 
+- `med:abdominal-aortic-aneurysm` ↔ `med:aortic-aneurysm-medlineplus` — related topic; cross-reference only (X-72)
 - `med:abdominal-pain-medlineplus` ↔ `med:abdominal-pain-adults` — duplicate topic; both kept (X-62)
 - `med:acoustic-neuroma-medlineplus` ↔ `med:acoustic-neuroma-nhs` — duplicate topic; both kept (X-65)
 - `med:acupuncture-medlineplus` ↔ `med:acupuncture-chronic-pain` — related topic; cross-reference only (X-66)
 - `med:addison-disease-medlineplus` ↔ `med:addisons-disease-nhs` — duplicate topic; both kept (X-63)
 - `med:adrenal-gland-disorders-medlineplus` ↔ `med:addison-disease-medlineplus` — related topic; cross-reference only (X-64)
+- `med:alcohol-use-disorder-medlineplus` ↔ `med:alcohol-use-disorder-treatment-medlineplus` — related topic; cross-reference only (X-70)
+- `med:alcohol-use-disorders` ↔ `med:alcohol-use-disorder-medlineplus` — duplicate topic; both kept (X-69)
+- `med:allergic-rhinitis` ↔ `med:allergic-rhinitis-nhs` — related topic; cross-reference only (X-73)
+- `med:alzheimers-disease` ↔ `med:alzheimers-disease-medlineplus` — duplicate topic; both kept (X-68)
 - `med:alzheimers-disease` ↔ `med:dementia` — shared source ids: src-nice-ng97
 - `med:alzheimers-disease` ↔ `med:vascular-dementia` — shared source ids: src-nice-ng97
+- `med:alzheimers-disease-medlineplus` ↔ `med:alzheimers-caregivers-medlineplus` — related topic; cross-reference only (X-71)
 - `med:ambient-air-pollution-who` ↔ `med:household-air-pollution` — related topic; cross-reference only (X-33)
 - `med:anaphylaxis` ↔ `med:anaphylaxis-medlineplus-nhs` — duplicate topic; both kept (X-31)
+- `med:animal-diseases-medlineplus` ↔ `med:zoonoses-who` — related topic; cross-reference only (X-75)
 - `med:autism-spectrum-disorders-who` ↔ `med:autism-spectrum-disorder-medlineplus` — duplicate topic; both kept (X-37)
 - `med:bowel-cancer` ↔ `med:bowel-cancer-screening` — shared source ids: src-medlineplus-colorectal-cancer, src-nhs-bowel-cancer-screening
 - `med:bowel-cancer` ↔ `med:cancer-overview` — shared source ids: src-nice-ng12
 - `med:bowel-cancer` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
+- `med:brain-aneurysm-nhs` ↔ `med:aneurysms-medlineplus` — related topic; cross-reference only (X-74)
 - `med:breast-cancer-who-factsheet` ↔ `med:breast-cancer` — duplicate topic; both kept (X-27)
 - `med:cancer-overview` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
 - `med:cervical-cancer-screening-medlineplus` ↔ `med:cervical-screening` — duplicate topic; both kept (X-21)
@@ -71,6 +79,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:ischemic-stroke-medlineplus` ↔ `med:stroke-medlineplus` — related topic; cross-reference only (X-60)
 - `med:japanese-encephalitis-who` ↔ `med:japanese-encephalitis-nhs` — duplicate topic; both kept (X-47)
 - `med:kava` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:lazy-eye-nhs` ↔ `med:amblyopia-medlineplus` — duplicate topic; both kept (X-67)
 - `med:lead-poisoning-medlineplus` ↔ `med:lead-poisoning` — duplicate topic; both kept (X-23)
 - `med:leishmaniasis-who` ↔ `med:leishmaniasis-medlineplus` — duplicate topic; both kept (X-48)
 - `med:listeriosis-who` ↔ `med:listeriosis-nhs` — duplicate topic; both kept (X-49)

@@ -37,7 +37,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
 
-## 999 (35 claims)
+## 999 (38 claims)
+- `med:allergies-nhs` / `all-c3-anaphylaxis`
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:chest-pain` / `cp-c3-999`
@@ -55,6 +56,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diarrhoea` / `dia-c7-when-to-seek-help`
 - `med:food-poisoning` / `fp-c4-help`
 - `med:falls` / `fa-c3-urgent-advice`
+- `med:angina-medlineplus-nhs` / `angi-c7-gtn`
+- `med:angina-medlineplus-nhs` / `angina-medlineplus-nhs-coverage`
 - `med:anaphylaxis-medlineplus-nhs` / `ana-c6-999`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:sepsis` / `sep-c5-urgent`
@@ -96,7 +99,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (42 claims)
+## emergency (45 claims)
 - `med:febrile-seizures` / `fs-c3-hospital`
 - `med:heart-attack-medlineplus-nhs` / `ha-c5-def`
 - `med:hemorrhagic-stroke-medlineplus` / `hemorrhagic-stroke-medlineplus-coverage`
@@ -119,7 +122,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:radiation-emergencies` / `rad-c1-def`
 - `med:radiation-emergencies` / `rad-c3-protect`
 - `med:gastrointestinal-bleeding` / `gib-c5-coverage`
+- `med:antiphospholipid-syndrome-nhs` / `antiphospholipid-syndrome-nhs-coverage`
 - `med:elder-abuse` / `ea-c10-response`
+- `med:angioplasty-medlineplus` / `angp-c5-emergency`
+- `med:aortic-aneurysm-medlineplus` / `aoa-c6-emergency`
 - `med:anaphylaxis` / `ana-c2-adrenaline`
 - `med:zika-virus-medlineplus-nhs-who` / `zika-c12-phe`
 - `med:depression` / `dep-c9-crisis`

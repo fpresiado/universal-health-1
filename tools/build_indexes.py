@@ -128,6 +128,9 @@ DUPLICATE_PAIRS = [
     ("med:addison-disease-medlineplus", "med:addisons-disease-nhs", "X-63"),
     ("med:acoustic-neuroma-medlineplus", "med:acoustic-neuroma-nhs", "X-65"),
     ("med:sickle-cell-disease-medlineplus-nhs-who", "med:sickle-cell-disease", "X-59"),
+    ("med:lazy-eye-nhs", "med:amblyopia-medlineplus", "X-67"),
+    ("med:alzheimers-disease", "med:alzheimers-disease-medlineplus", "X-68"),
+    ("med:alcohol-use-disorders", "med:alcohol-use-disorder-medlineplus", "X-69"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -139,6 +142,12 @@ RELATED_PAIRS = [
     ("med:ischemic-stroke-medlineplus", "med:stroke-medlineplus", "X-60"),
     ("med:adrenal-gland-disorders-medlineplus", "med:addison-disease-medlineplus", "X-64"),
     ("med:acupuncture-medlineplus", "med:acupuncture-chronic-pain", "X-66"),
+    ("med:alcohol-use-disorder-medlineplus", "med:alcohol-use-disorder-treatment-medlineplus", "X-70"),
+    ("med:alzheimers-disease-medlineplus", "med:alzheimers-caregivers-medlineplus", "X-71"),
+    ("med:abdominal-aortic-aneurysm", "med:aortic-aneurysm-medlineplus", "X-72"),
+    ("med:allergic-rhinitis", "med:allergic-rhinitis-nhs", "X-73"),
+    ("med:brain-aneurysm-nhs", "med:aneurysms-medlineplus", "X-74"),
+    ("med:animal-diseases-medlineplus", "med:zoonoses-who", "X-75"),
 ]
 
 

@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "10c8ba1",
+ "generated_from_commit": "e26e5a3",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -501,8 +501,10 @@
    "slug": "albinism",
    "name": "Albinism",
    "url": "https://www.nhs.uk/conditions/albinism/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:albinism-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -527,8 +529,10 @@
    "slug": "alcohol-related-liver-disease-arld",
    "name": "Alcohol-related liver disease (ARLD)",
    "url": "https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:alcohol-related-liver-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -553,14 +557,14 @@
    "slug": "allergic-rhinitis",
    "name": "Allergic rhinitis",
    "url": "https://www.nhs.uk/conditions/allergic-rhinitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:allergic-rhinitis-nhs"
+   ],
    "manual_alias_records": [
     "med:allergic-rhinitis"
    ],
-   "title_candidates": [
-    "med:allergic-rhinitis"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "blood and immune system"
   },
@@ -569,8 +573,10 @@
    "slug": "allergies",
    "name": "Allergies",
    "url": "https://www.nhs.uk/conditions/allergies/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:allergies-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -581,8 +587,10 @@
    "slug": "altitude-sickness",
    "name": "Altitude sickness",
    "url": "https://www.nhs.uk/conditions/altitude-sickness/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:altitude-sickness-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -607,8 +615,10 @@
    "slug": "amyloidosis",
    "name": "Amyloidosis",
    "url": "https://www.nhs.uk/conditions/amyloidosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:amyloidosis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -661,8 +671,10 @@
    "slug": "anal-fistula",
    "name": "Anal fistula",
    "url": "https://www.nhs.uk/conditions/anal-fistula/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:anal-fistula-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -687,8 +699,10 @@
    "slug": "androgen-insensitivity-syndrome",
    "name": "Androgen insensitivity syndrome",
    "url": "https://www.nhs.uk/conditions/androgen-insensitivity-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:androgen-insensitivity-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -699,8 +713,10 @@
    "slug": "angelman-syndrome",
    "name": "Angelman syndrome",
    "url": "https://www.nhs.uk/conditions/angelman-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:angelman-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -711,8 +727,10 @@
    "slug": "angina",
    "name": "Angina",
    "url": "https://www.nhs.uk/conditions/angina/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:angina-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -751,8 +769,10 @@
    "slug": "ankylosing-spondylitis",
    "name": "Ankylosing spondylitis",
    "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ankylosing-spondylitis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -763,8 +783,10 @@
    "slug": "antiphospholipid-syndrome",
    "name": "Antiphospholipid syndrome (APS)",
    "url": "https://www.nhs.uk/conditions/antiphospholipid-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:antiphospholipid-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -775,8 +797,10 @@
    "slug": "aphasia",
    "name": "Aphasia",
    "url": "https://www.nhs.uk/conditions/aphasia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:aphasia-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1321,8 +1345,10 @@
    "slug": "brain-aneurysm",
    "name": "Aneurysm (brain), see Brain aneurysm",
    "url": "https://www.nhs.uk/conditions/brain-aneurysm/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:brain-aneurysm-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4733,8 +4759,10 @@
    "slug": "lazy-eye",
    "name": "Amblyopia, see Lazy eye",
    "url": "https://www.nhs.uk/conditions/lazy-eye/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lazy-eye-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4886,7 +4914,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:alcohol-related-liver-disease-nhs"
+   ],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"
   },
@@ -5728,7 +5758,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:allergic-rhinitis"
+    "med:allergic-rhinitis",
+    "med:allergic-rhinitis-nhs"
    ],
    "safety": "other",
    "body_system": "blood and immune system"
@@ -5821,8 +5852,10 @@
    "slug": "oedema",
    "name": "Ankles (swollen), see Swollen ankles, feet and legs (oedema)",
    "url": "https://www.nhs.uk/conditions/oedema/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:oedema-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12080,8 +12113,10 @@
    "slug": "aftersurgery",
    "name": "After Surgery",
    "url": "https://medlineplus.gov/aftersurgery.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:after-surgery-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12092,8 +12127,10 @@
    "slug": "airpollution",
    "name": "Air Pollution",
    "url": "https://medlineplus.gov/airpollution.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:air-pollution-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12104,8 +12141,10 @@
    "slug": "alcohol",
    "name": "Alcohol",
    "url": "https://medlineplus.gov/alcohol.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:alcohol-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12116,14 +12155,14 @@
    "slug": "alcoholusedisorderaud",
    "name": "Alcohol Use Disorder (AUD)",
    "url": "https://medlineplus.gov/alcoholusedisorderaud.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:alcohol-use-disorder-medlineplus"
+   ],
    "manual_alias_records": [
     "med:alcohol-use-disorders"
    ],
-   "title_candidates": [
-    "med:alcohol-use-disorders"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -12132,16 +12171,12 @@
    "slug": "alcoholusedisorderaudtreatment",
    "name": "Alcohol Use Disorder (AUD) Treatment",
    "url": "https://medlineplus.gov/alcoholusedisorderaudtreatment.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:alcohol-use-disorders",
-    "med:depression",
-    "med:generalised-anxiety-disorder",
-    "med:obsessive-compulsive-disorder",
-    "med:opioid-use-disorder-treatment"
+   "covered": true,
+   "cited_by": [
+    "med:alcohol-use-disorder-treatment-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -12150,8 +12185,10 @@
    "slug": "alpha1antitrypsindeficiency",
    "name": "Alpha-1 Antitrypsin Deficiency",
    "url": "https://medlineplus.gov/alpha1antitrypsindeficiency.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:alpha-1-antitrypsin-deficiency-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12162,8 +12199,10 @@
    "slug": "alzheimerscaregivers",
    "name": "Alzheimer's Caregivers",
    "url": "https://medlineplus.gov/alzheimerscaregivers.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:alzheimers-caregivers-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12174,14 +12213,14 @@
    "slug": "alzheimersdisease",
    "name": "Alzheimer's Disease",
    "url": "https://medlineplus.gov/alzheimersdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:alzheimers-disease-medlineplus"
+   ],
    "manual_alias_records": [
     "med:alzheimers-disease"
    ],
-   "title_candidates": [
-    "med:alzheimers-disease"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -12190,8 +12229,10 @@
    "slug": "amblyopia",
    "name": "Amblyopia",
    "url": "https://medlineplus.gov/amblyopia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:amblyopia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12202,8 +12243,10 @@
    "slug": "aminoacidmetabolismdisorders",
    "name": "Amino Acid Metabolism Disorders",
    "url": "https://medlineplus.gov/aminoacidmetabolismdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:amino-acid-metabolism-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12214,8 +12257,10 @@
    "slug": "amyloidosis",
    "name": "Amyloidosis",
    "url": "https://medlineplus.gov/amyloidosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:amyloidosis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12226,8 +12271,10 @@
    "slug": "amyotrophiclateralsclerosis",
    "name": "Amyotrophic Lateral Sclerosis",
    "url": "https://medlineplus.gov/amyotrophiclateralsclerosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:amyotrophic-lateral-sclerosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12266,8 +12313,10 @@
    "slug": "analdisorders",
    "name": "Anal Disorders",
    "url": "https://medlineplus.gov/analdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:anal-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12318,8 +12367,10 @@
    "slug": "anesthesia",
    "name": "Anesthesia",
    "url": "https://medlineplus.gov/anesthesia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:anesthesia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12330,8 +12381,10 @@
    "slug": "aneurysms",
    "name": "Aneurysms",
    "url": "https://medlineplus.gov/aneurysms.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:aneurysms-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12342,8 +12395,10 @@
    "slug": "angina",
    "name": "Angina",
    "url": "https://medlineplus.gov/angina.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:angina-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12354,8 +12409,10 @@
    "slug": "angioplasty",
    "name": "Angioplasty",
    "url": "https://medlineplus.gov/angioplasty.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:angioplasty-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12380,8 +12437,10 @@
    "slug": "animaldiseasesandyourhealth",
    "name": "Animal Diseases and Your Health",
    "url": "https://medlineplus.gov/animaldiseasesandyourhealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:animal-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12392,8 +12451,10 @@
    "slug": "ankleinjuriesanddisorders",
    "name": "Ankle Injuries and Disorders",
    "url": "https://medlineplus.gov/ankleinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12404,8 +12465,10 @@
    "slug": "ankylosingspondylitis",
    "name": "Ankylosing Spondylitis",
    "url": "https://medlineplus.gov/ankylosingspondylitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ankylosing-spondylitis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12416,8 +12479,10 @@
    "slug": "anthrax",
    "name": "Anthrax",
    "url": "https://medlineplus.gov/anthrax.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:anthrax-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12470,8 +12535,10 @@
    "slug": "antioxidants",
    "name": "Antioxidants",
    "url": "https://medlineplus.gov/antioxidants.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:antioxidants-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12496,12 +12563,12 @@
    "slug": "aorticaneurysm",
    "name": "Aortic Aneurysm",
    "url": "https://medlineplus.gov/aorticaneurysm.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:abdominal-aortic-aneurysm"
+   "covered": true,
+   "cited_by": [
+    "med:aortic-aneurysm-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -12510,8 +12577,10 @@
    "slug": "aphasia",
    "name": "Aphasia",
    "url": "https://medlineplus.gov/aphasia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:aphasia-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12522,8 +12591,10 @@
    "slug": "aplasticanemia",
    "name": "Aplastic Anemia",
    "url": "https://medlineplus.gov/aplasticanemia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:aplastic-anaemia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -12551,7 +12622,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -13459,7 +13532,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:brain-aneurysm-nhs"
+   ],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -13791,7 +13866,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:amino-acid-metabolism-disorders-medlineplus"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -14111,7 +14188,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -16034,7 +16113,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -16464,7 +16545,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -16622,7 +16705,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -16794,7 +16879,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -17304,7 +17391,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -17568,7 +17657,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -17848,7 +17939,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -18646,7 +18739,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -18810,7 +18905,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -18922,7 +19019,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -19014,7 +19113,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:amino-acid-metabolism-disorders-medlineplus"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -20049,7 +20150,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -20173,7 +20276,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -22428,7 +22533,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -22787,7 +22894,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -22885,7 +22994,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:alcohol-related-liver-disease-nhs"
+   ],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"
   },
@@ -23579,7 +23690,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -24619,7 +24732,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ankle-injuries-medlineplus"
+   ],
    "safety": "other",
    "body_system": "injury and poisoning"
   },

@@ -130,8 +130,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gastrointestinal-bleeding` / `gib-c4-colonoscopy`
 - `med:stomach-cancer-medlineplus` / `stc-c4-diagnose`
 
-## eye test (1 claims)
+## eye test (2 claims)
 - `med:glaucoma` / `gl-c5-diagnosis-and-eye-tests`
+- `med:lazy-eye-nhs` / `lazy-c1-symptoms`
 
 ## glucose test (1 claims)
 - `med:diabetes-type-1` / `t1d-c5-diagnosis`
@@ -200,10 +201,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 
-## x-ray (5 claims)
+## x-ray (7 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:rheumatoid-arthritis` / `ra-g3-target-remission-high-risk`
 - `med:copd` / `copd-c6-diagnosis`
+- `med:ankylosing-spondylitis-medlineplus-nhs` / `as-c6-xray`
+- `med:ankylosing-spondylitis-medlineplus-nhs` / `as-c7-similar`
 
