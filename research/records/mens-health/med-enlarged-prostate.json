@@ -1,0 +1,51 @@
+{
+  "id": "med:enlarged-prostate",
+  "title": "[AI-assisted draft] Enlarged prostate (benign prostate enlargement): definition, age group and main symptoms (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bph-c1-definition",
+      "text": "The NHS enlarged prostate page says an enlarged prostate, sometimes called benign prostate enlargement, is when the prostate gets bigger.",
+      "source_ids": [
+        "src-nhs-enlarged-prostate"
+      ],
+      "population": "Men, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source (MedlinePlus enlarged-prostate pages returned HTTP 404). Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'benign prostatic hyperplasia' returned CG97; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bph-c2-age",
+      "text": "The NHS page says an enlarged prostate is most common in men over 50.",
+      "source_ids": [
+        "src-nhs-enlarged-prostate"
+      ],
+      "population": "Men over 50, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'benign prostatic hyperplasia' returned CG97; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bph-c3-symptoms",
+      "text": "The NHS page says the main symptoms of an enlarged prostate are problems with peeing.",
+      "source_ids": [
+        "src-nhs-enlarged-prostate"
+      ],
+      "population": "Men with an enlarged prostate, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Symptom sentence read; the list of symptoms is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'benign prostatic hyperplasia' returned CG97; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-enlarged-prostate",
+      "title": "Enlarged prostate",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/enlarged-prostate/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: an enlarged prostate is when the prostate gets bigger; most common in men over 50; main symptoms are problems with peeing; the prostate controls the flow of urine from the bladder.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

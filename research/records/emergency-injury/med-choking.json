@@ -1,0 +1,40 @@
+{
+  "id": "med:choking",
+  "title": "[AI-assisted draft] Choking: risk groups, quick action and first-aid techniques (MedlinePlus; NHS pages not found)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cho-c1-children",
+      "text": "MedlinePlus says young children are at an especially high risk of choking, including on foods such as hot dogs, nuts and grapes, and on small objects such as toy pieces and coins.",
+      "source_ids": [
+        "src-mp-choking"
+      ],
+      "population": "Young children, as described on the page",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the topic summary; the page is US-based. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'choking' returned QS107, NG1, QS112, NG42; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cho-c2-first-aid",
+      "text": "MedlinePlus says quick action can be lifesaving when someone is choking, and tells readers to learn back blows, the Heimlich maneuver (abdominal thrusts) and CPR.",
+      "source_ids": [
+        "src-mp-choking"
+      ],
+      "population": "People who may need to help someone choking",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "The page attributes this guidance to the American College of Emergency Physicians; no UK first-aid authority was retrieved (NHS choking URLs returned HTTP 404). Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'choking' returned QS107, NG1, QS112, NG42; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-choking",
+      "title": "Choking",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/choking.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic summary read directly on 2026-12-04: young children at high risk; quick action can be lifesaving; learn back blows, the Heimlich maneuver (abdominal thrusts) and CPR; page credits the American College of Emergency Physicians.",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
