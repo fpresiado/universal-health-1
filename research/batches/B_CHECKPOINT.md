@@ -566,3 +566,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B133: rows 599-606: 8 written; queue head 606 of 1174
 - B_GAP_B134: rows 607 to 614 written (8 records, MedlinePlus); validator exit 0; claim checks 0 hits
 - B_GAP_B135: rows 615 to 622: 6 written (MedlinePlus), 2 open thin pages (615, 619); validator exit 0; claim checks 0 hits
+- B_GAP_B136: rows 623 to 630 written (8 rows; rows 628 and 630 as combined records); validator exit 0; claim checks 0 hits
