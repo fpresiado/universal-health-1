@@ -1,0 +1,121 @@
+{
+  "id": "med:low-back-pain",
+  "title": "[AI-assisted draft] Low back pain: definition, burden, duration, symptoms, causes and risk, treatment overview, when to seek help",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "lbp-c1-burden",
+      "text": "The WHO fact sheet states that in 2020 low back pain (LBP) affected 619 million people globally, that the number of cases is estimated to increase to 843 million by 2050, and that LBP is the single leading cause of disability worldwide. It states that most people experience LBP at least once in their life, that the highest number of cases occurs at age 50 to 55, and that LBP is more prevalent in women.",
+      "source_ids": ["src-who-low-back-pain"],
+      "population": "All ages; the age and sex figures apply to LBP in general",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the WHO fact sheet dated 19 June 2023. The WHO musculoskeletal fact sheet gives a different prevalence figure for low back pain (570 million prevalent cases) with a different date basis; both are recorded in their own claims and are not reconciled. Not checked against the underlying data. Not clinically reviewed."
+    },
+    {
+      "id": "lbp-c2-burden-musculoskeletal-page",
+      "text": "The WHO musculoskeletal conditions fact sheet states that low back pain is the main contributor to the overall burden of musculoskeletal conditions, with 570 million prevalent cases worldwide, responsible for 7.4% of global years lived with disability.",
+      "source_ids": ["src-who-musculoskeletal"],
+      "population": "All ages, global",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the WHO musculoskeletal page. The year of the estimate was not identified in the text read; the page date recorded in the source entry is the first date string found in the page text and must be checked. This differs from the 2020 figure on the WHO low back pain page (see lbp-c1-burden). Not clinically reviewed."
+    },
+    {
+      "id": "lbp-c3-definition-duration",
+      "text": "WHO describes low back pain as pain between the lower edge of the ribs and the buttock, which can be acute (under 6 weeks), sub-acute (6 to 12 weeks) or chronic (over 12 weeks). MedlinePlus says acute back pain comes on suddenly and usually lasts from a few days to a few weeks, and that back pain is called chronic if it lasts more than three months. The NHS page says back pain, particularly lower back pain, is very common, usually improves within a few weeks, but can sometimes last longer or keep coming back.",
+      "source_ids": ["src-who-low-back-pain", "src-medlineplus-back-pain", "src-nhs-back-pain"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "The WHO and MedlinePlus duration cut-offs differ (6 and 12 weeks against three months) and are recorded as each page states them; they are not reconciled. Not clinically reviewed."
+    },
+    {
+      "id": "lbp-c4-symptoms-leg-pain",
+      "text": "WHO says low back pain can be a dull ache or sharp pain, can radiate into other areas of the body (especially the legs), and can restrict movement and affect sleep, low mood and distress. WHO describes spine-related leg pain (sometimes called sciatica or radicular pain) as a dull sensation or a sharp, electric-shock feeling, sometimes with numbness, tingling or weakness in some muscles. MedlinePlus says back pain can range from a dull, constant ache to a sudden, sharp pain, and that about 8 out of 10 people have back pain at some point in their lives.",
+      "source_ids": ["src-who-low-back-pain", "src-medlineplus-back-pain"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO), US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Symptom descriptions from two pages with no evidence grade. The '8 out of 10' figure is recorded as the MedlinePlus page states it and was not checked against the underlying study. Not clinically reviewed."
+    },
+    {
+      "id": "lbp-c5-causes-risk",
+      "text": "WHO states that low back pain is non-specific in about 90% of cases, meaning the pain cannot be confidently attributed to a specific disease or structural cause, and lists low physical activity, smoking, obesity and high physical stress at work as risk factors for non-specific LBP. It says specific LBP can be due to an underlying disease (for example cancer), tissue damage (for example fracture), or pain referred from another organ (for example kidney or aortic aneurysm). The NHS page lists injury such as a strain as a common cause, and says medical conditions such as a slipped disc, sciatica or ankylosing spondylitis can cause back pain; it says a serious problem such as a broken bone, cancer or infection is very rarely the cause.",
+      "source_ids": ["src-who-low-back-pain", "src-nhs-back-pain"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Causes and risk factors from two pages with no evidence grade and no risk ratios. The 90% figure is WHO's as stated. Not clinically reviewed."
+    },
+    {
+      "id": "lbp-c6-treatment-overview",
+      "text": "WHO states that treatment depends on the nature of the pain, that for specific LBP treatment focuses on the underlying condition, and that for non-specific LBP options include physical therapies to improve strength and ability to move and resume activity, psychological and social support, reducing strain during physical work, and lifestyle change including more physical activity, healthy diet and good sleep. WHO says medicines can reduce symptoms but should ideally be combined with other treatments, and that painkillers should not be the first-line treatment. The NHS page advises staying active, taking an anti-inflammatory medicine such as ibuprofen (which may not be suitable for everyone), and using a cold or heat pack, and says paracetamol on its own is not recommended for back pain but may be used with another painkiller. It lists group exercise sessions and physiotherapy as further treatments if pain does not improve after a few weeks, and says NHS community musculoskeletal services may offer physiotherapy without a GP referral in many areas. MedlinePlus says over-the-counter pain relievers and resting can help, but that staying in bed for more than one or two days can make it worse, and lists hot or cold packs, exercise, medicines, injections, complementary treatments and sometimes surgery.",
+      "source_ids": ["src-who-low-back-pain", "src-nhs-back-pain", "src-medlineplus-back-pain"],
+      "population": "Adults; older people and people with other conditions should speak to a health care provider before using medicines (WHO)",
+      "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. Medicine classes and one example (ibuprofen; paracetamol; over-the-counter pain relievers) are named; no doses, durations or contraindications are recorded. The NHS statement on paracetamol is recorded as the page gives it and is a medication item for clinical review. Not clinically reviewed."
+    },
+    {
+      "id": "lbp-c7-self-care",
+      "text": "WHO lists self-care steps to reduce symptoms and help prevent further episodes of non-specific LBP: being physically active, looking after mental well-being, maintaining a healthy body weight, not smoking, getting good sleep, being engaged in social and work activities, and making ergonomic adjustments at work. The NHS page suggests trying specific exercises and stretches (and stopping if pain gets worse), activities such as walking, swimming, yoga and pilates, and avoiding long periods in bed.",
+      "source_ids": ["src-who-low-back-pain", "src-nhs-back-pain"],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO), UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Self-care advice from two pages with no evidence grade and no effect sizes. Not clinically reviewed."
+    },
+    {
+      "id": "lbp-c8-when-to-seek-help",
+      "text": "MedlinePlus says to call a health care provider if back pain is severe or does not improve after three days, and to get medical attention for back pain following an injury. The NHS page says to see a GP if back pain does not improve after treatment at home for a few weeks, stops daily activities, comes with weight loss without trying, a lump or swelling in the back, or pain that does not improve after resting or is worse at night. It says to ask for an urgent GP appointment or call NHS 111 for back pain with feeling hot, cold, shivery or unwell, or sudden severe pain or rapidly worsening pain. It says to call 999 or go to A&E for back pain with pain, tingling, weakness or numbness in both legs, loss of feeling around the genitals or anus, changes in bladder or bowel control, changes in sexual function, chest pain, or pain that started after a serious accident.",
+      "source_ids": ["src-medlineplus-back-pain", "src-nhs-back-pain"],
+      "population": "All ages",
+      "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Warning signs as each page states them, with the three-day (MedlinePlus) and few-week (NHS) timings recorded as stated. Flagged for clinical review; not a clinical instruction. UK emergency numbers are recorded; no US or WHO emergency numbers were read. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-low-back-pain",
+      "title": "Low back pain, fact sheet",
+      "issuer": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/low-back-pain",
+      "accessed": "2026-12-04",
+      "published": "2023-06-19",
+      "locator": "Fact sheet sections read: 'Key facts', 'Overview', 'Scope of the problem', 'Signs and symptoms', 'Cause and risk factors', 'Treatment and management' (first part), 'Self-care'. Page dated 19 June 2023. The WHO response section was not read in full.",
+      "license": "UNVERIFIED: WHO reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-back-pain",
+      "title": "Back pain",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/back-pain/",
+      "accessed": "2026-12-04",
+      "published": "2026-09-22",
+      "locator": "Rendered main section read (causes, when to see a GP, when to call 111 or 999, ease back pain yourself, treatments). Page dateModified 2026-09-22; page states 'Page last reviewed: 05 March 2026'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-back-pain",
+      "title": "Back Pain",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/backpain.html",
+      "accessed": "2026-12-04",
+      "published": "2025-06-29",
+      "locator": "Summary section read. The URL https://medlineplus.gov/lowbackpain.html returned HTTP 404 and was not used. Page states 'updated June 29, 2025'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-who-musculoskeletal",
+      "title": "Musculoskeletal health, fact sheet",
+      "issuer": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/musculoskeletal-conditions",
+      "accessed": "2026-12-04",
+      "published": "2022-07-14",
+      "locator": "Burden paragraph read (low back pain figure). The page date is the first date string found in the page text and must be checked before use.",
+      "license": "UNVERIFIED: WHO reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}

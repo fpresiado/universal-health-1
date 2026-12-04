@@ -1,6 +1,6 @@
 # B_CHECKPOINT - continuation checkpoint (agent B)
 
-Date (UTC): 2026-12-04 (last update after batch 6).
+Date (UTC): 2026-12-04 (last update after batch 7).
 Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>/) and traditional-medicine records (research/records/traditional/).
 
 ## Status
@@ -11,28 +11,30 @@ Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>
 - Batch 2 (respiratory): DONE. 3 records, 23 claims, 8 sources, all read in session. Log: research/batches/B_2.md.
 - Batch 3 (endocrine-metabolic, diabetes): DONE. 3 records, 24 claims, 4 pages read. Log: research/batches/B_3.md.
 - Batch 4 (infectious disease: influenza, tuberculosis, measles): DONE. 3 records, 24 claims, 5 pages read. Log: research/batches/B_4.md.
-- Batch 5 (mental health: depression, generalised anxiety disorder, mental disorders overview): DONE. 3 records, 20 claims, 5 pages read. Log: research/batches/B_5.md.
+- Batch 5 (mental health): DONE. 3 records, 20 claims, 5 pages read. Log: research/batches/B_5.md.
 - Batch 6 (neurological: epilepsy, migraine, Parkinson's disease): DONE. 3 records, 27 claims, 9 pages read. Log: research/batches/B_6.md.
-- Cumulative: 19 records, 145 claims (validator: Records inspected: 19, exit 0).
-- Next: batch 7 musculoskeletal, then GI, renal-urological, dermatology, ophthalmology/ENT, oncology, reproductive-maternal-neonatal, geriatric; then the traditional-medicine records (turmeric/curcumin, ginger, St John's wort, acupuncture for chronic pain, ginkgo, kava as a known-harm example).
+- Batch 7 (musculoskeletal: osteoarthritis, low back pain, rheumatoid arthritis): DONE. 3 records, 22 claims, 9 distinct pages read. Log: research/batches/B_7.md.
+- Cumulative: 22 records, 167 claims (validator: Records inspected: 22, exit 0).
+- Next: batch 8 gastrointestinal, then renal-urological, dermatology, ophthalmology/ENT, oncology, reproductive-maternal-neonatal, geriatric; then the traditional-medicine records (turmeric/curcumin, ginger, St John's wort, acupuncture for chronic pain, ginkgo, kava as a known-harm example).
 
 ## Counts (from the work, not estimated)
 
-- Records written: 19 (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3, mental-health 3, neurological 3; all status draft; 0 traditional records yet).
-- Claims: 145 (27 + 23 + 24 + 24 + 20 + 27). Pages read: 38 (7 + 8 + 4 + 5 + 5 + 9); NOT RETRIEVED: 0.
-- Claims with evidence `conflicting`: 3 (hypertension thresholds x2; type 1 diabetes cause and prevention wording x1). Batches 5 and 6 add none.
-- Licence terms read: 0 of 38 pages (all `UNVERIFIED`).
-- Validator (scratch copy outside the repo, `python3 -I tools/validate_records.py`): cumulative `Records inspected: 19`, exit 0. Structural only.
-- Title and status check (Python loop): 19 of 19 titles carry the draft prefix; 19 of 19 have status `draft`; none has a review object.
+- Records written: 22 (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3, mental-health 3, neurological 3, musculoskeletal 3; all status draft; 0 traditional records yet).
+- Claims: 167 (27 + 23 + 24 + 24 + 20 + 27 + 22). Pages read: 47 (7 + 8 + 4 + 5 + 5 + 9 + 9); NOT RETRIEVED: 0.
+- Claims with evidence `conflicting`: 3 (hypertension thresholds x2; type 1 diabetes cause and prevention wording x1). Batches 5 to 7 add none.
+- Licence terms read: 0 of 47 pages (all `UNVERIFIED`).
+- Validator (scratch copy outside the repo, `python3 -I tools/validate_records.py`): cumulative `Records inspected: 22`, exit 0. Structural only.
+- Title and status check (Python loop): 22 of 22 titles carry the draft prefix; 22 of 22 have status `draft`; none has a review object.
+- Open date checks: the WHO musculoskeletal page date (first date string found in text: 14 July 2022) must be confirmed; it is used in two records.
 
 ## Schema gap raised
 
-The `evidence` enum has no value for "descriptive, not graded". Patient-information pages and fact sheets give no evidence grade. Batches 1 to 6 use `insufficient` with a limitation that says the source gave no grade. This needs a Future decision (B-10 line in .futureai/work_queue.md; MIGRATION_COORDINATION.md).
+The `evidence` enum has no value for "descriptive, not graded". Patient-information pages and fact sheets give no evidence grade. Batches 1 to 7 use `insufficient` with a limitation that says the source gave no grade. This needs a Future decision (B-10 line in .futureai/work_queue.md; MIGRATION_COORDINATION.md).
 
 ## Next action (exact)
 
-1. Batch 7 musculoskeletal: read WHO, NHS and MedlinePlus pages for the chosen conditions. Write draft records from what is read.
-2. Run the scratch validator and paste the verbatim output into research/batches/B_7.md.
+1. Batch 8 gastrointestinal: read WHO, NHS and MedlinePlus pages for the chosen conditions. Write draft records from what is read.
+2. Run the scratch validator and paste the verbatim output into research/batches/B_8.md.
 3. Diary event, commit (only own files, by name), push to ccr-8ffb3a5e-1spkyk (merge, never rebase, on a rejected push), verify with ls-remote.
 4. Add a B- line with counts to .futureai/work_queue.md.
 

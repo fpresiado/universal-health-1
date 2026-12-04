@@ -1,0 +1,102 @@
+{
+  "id": "med:rheumatoid-arthritis",
+  "title": "[AI-assisted draft] Rheumatoid arthritis: definition, burden, symptoms, causes and risk, prevention, treatment overview, complications",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ra-c1-definition",
+      "text": "WHO describes rheumatoid arthritis (RA) as a chronic disease that causes inflammation around the body and commonly presents with joint pain, and as a systemic autoimmune disease that affects multiple body systems, most often the joints of the hands, wrists, feet, ankles, knees, shoulders and elbows. The NHS page describes RA as a long-term condition that causes pain, swelling and stiffness in the joints, and as an autoimmune disease in which the immune system attacks the cells lining the joints by mistake. MedlinePlus describes RA as an autoimmune disease that causes pain, swelling and stiffness in the joints, and says it differs from osteoarthritis because it affects the lining of the joints.",
+      "source_ids": ["src-who-rheumatoid-arthritis", "src-nhs-rheumatoid-arthritis", "src-medlineplus-rheumatoid-arthritis"],
+      "population": "Adults; the typical onset is in the sixties (WHO)",
+      "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Definitions from three pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "ra-c2-burden",
+      "text": "The WHO fact sheet states that in 2019, 18 million people worldwide were living with rheumatoid arthritis; that about 70% of people with RA are women and 55% are older than 55; that 13 million people with moderate or severe RA could benefit from rehabilitation; and that women are two to three times more often affected than men.",
+      "source_ids": ["src-who-rheumatoid-arthritis"],
+      "population": "Adults; the sex and age figures are as stated on the page",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the WHO fact sheet dated 28 June 2023. Not checked against the underlying data. Not clinically reviewed."
+    },
+    {
+      "id": "ra-c3-symptoms",
+      "text": "WHO lists early signs and symptoms as pain, stiffness, tenderness, and swelling or redness in one or more joints, usually in a symmetrical pattern (for example both hands or both feet). It says RA is most common in the small joints of the hands, wrists and feet, and that people with RA often feel fatigue and general malaise and may have depressive symptoms. MedlinePlus lists joint pain or stiffness that is usually worse in the morning or after inactivity, and says RA usually affects both sides, so that if one hand or knee is affected the other usually is too. The NHS page says the condition usually affects the hands, feet and wrists, and that symptoms can come in flare-ups, which are difficult to predict.",
+      "source_ids": ["src-who-rheumatoid-arthritis", "src-medlineplus-rheumatoid-arthritis", "src-nhs-rheumatoid-arthritis"],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO), US (MedlinePlus, NLM), UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Symptom descriptions from three pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "ra-c4-causes-risk",
+      "text": "WHO states that the specific causes of RA are unknown, and lists modifiable lifestyle factors (smoking, obesity) and non-modifiable factors (genetics, female sex, age) as risk factors; it also lists exposure to air pollution. The NHS page says it is not clear what triggers the immune problem and that the risk is increased for women, people with a family history, and smokers. MedlinePlus says no one knows the cause, and that genes, the environment (including cigarette smoke) and sex hormones may play a part; it says RA symptoms may change during and after pregnancy.",
+      "source_ids": ["src-who-rheumatoid-arthritis", "src-nhs-rheumatoid-arthritis", "src-medlineplus-rheumatoid-arthritis"],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Risk factors from three pages with no evidence grade and no risk ratios. Not clinically reviewed."
+    },
+    {
+      "id": "ra-c5-prevention",
+      "text": "WHO proposes key prevention strategies to prevent RA and control its progression: reducing exposure to inhaled silica, dusts and occupational risks, and lifestyle behaviours such as stopping smoking, healthy nutrition, physical activity, maintaining a normal body weight and good dental hygiene. It says some evidence suggests breastfeeding may be protective to the mother.",
+      "source_ids": ["src-who-rheumatoid-arthritis"],
+      "population": "Adults; the breastfeeding point concerns mothers",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Prevention statements from a WHO fact sheet. The breastfeeding point is described by WHO as 'some evidence suggests' and carries no evidence grade here. Not clinically reviewed."
+    },
+    {
+      "id": "ra-c6-treatment-overview",
+      "text": "WHO states that RA is not curable, that if diagnosed in time symptoms and disease progression can be controlled with pharmacological treatment and optimal function maintained through rehabilitation (including assistive products), and that surgery including joint replacement may help in cases with severe joint damage. The NHS page says there is no cure, but early diagnosis and treatment enable many people to have months or years between flares; it lists long-term medicine to relieve symptoms and slow progression, supportive treatments such as physiotherapy and occupational therapy, and surgery to correct joint problems that develop. MedlinePlus says there is no cure, but early treatment can help manage symptoms, reduce joint damage and lead a productive life.",
+      "source_ids": ["src-who-rheumatoid-arthritis", "src-nhs-rheumatoid-arthritis", "src-medlineplus-rheumatoid-arthritis"],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO), UK (NHS England), US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No medicine names, doses, durations or monitoring requirements are recorded; disease-modifying treatment choices are clinical review items. The MedlinePlus treatment section beyond its summary was not read in full. Not clinically reviewed."
+    },
+    {
+      "id": "ra-c7-complications",
+      "text": "WHO states that untreated RA can cause severe joint damage and can lead to heart, lung or nervous system problems. The NHS page lists possible complications as carpal tunnel syndrome, inflammation of other body areas such as the lungs, heart and eyes, and an increased risk of heart attack and stroke, and says good control of RA can reduce the risk of these complications.",
+      "source_ids": ["src-who-rheumatoid-arthritis", "src-nhs-rheumatoid-arthritis"],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Complication lists from two pages with no evidence grade and no incidence figures. The NHS page describes some complications as sometimes life-threatening; no figure is recorded. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-rheumatoid-arthritis",
+      "title": "Rheumatoid arthritis, fact sheet",
+      "issuer": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rheumatoid-arthritis",
+      "accessed": "2026-12-04",
+      "published": "2023-06-28",
+      "locator": "Fact sheet sections read: 'Key facts', 'Overview', 'Scope of the problem', 'Signs and symptoms', 'Causes and risk factors', 'Prevention and control', 'Treatment and management' (first part). Page dated 28 June 2023.",
+      "license": "UNVERIFIED: WHO reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-rheumatoid-arthritis",
+      "title": "Rheumatoid arthritis",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/",
+      "accessed": "2026-12-04",
+      "published": "2026-05-13",
+      "locator": "Rendered main section read (overview, when to get advice, causes, treating, living with, complications). Page dateModified 2026-05-13; page states 'Page last reviewed: 08 March 2023'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-rheumatoid-arthritis",
+      "title": "Rheumatoid Arthritis",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/rheumatoidarthritis.html",
+      "accessed": "2026-12-04",
+      "published": "2025-09-13",
+      "locator": "Summary section read (what it is, who is more likely to get it, causes, symptoms). The treatment section beyond the summary was not read in full. Page states 'updated September 13, 2025'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
