@@ -9,7 +9,7 @@ Status: proposed; not clinical approval.
 - fm-manager: website and public claims in its own project.
 
 ## Release gates
-Research draft → source checked → clinical review required → qualified clinical review → safety testing → release approval. AI review cannot substitute for qualified clinical review. Existing content is unverified unless supported by documented review evidence. Never expose unapproved material as approved clinical guidance.
+Research draft → source checked → technical safety testing → owner-approved educational release. Independent clinical certification is outside current scope; clinical approval labels remain prohibited without actual qualified review. See RELEASE.md. Existing content is unverified until source checks are documented.
 
 Every clinical claim must identify its source, applicable population, jurisdiction, effective date, evidence limitations and review state. Preserve conflicting guidance and distinguish traditional use from demonstrated efficacy. Record source licensing before reuse. Never store patient-identifiable information in this public repository.
 
