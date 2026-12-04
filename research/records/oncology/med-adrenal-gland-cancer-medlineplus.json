@@ -1,0 +1,73 @@
+{
+  "id": "med:adrenal-gland-cancer-medlineplus",
+  "title": "[AI-assisted draft] Adrenal gland cancer (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "adr-c1-hormones",
+      "text": "MedlinePlus says the adrenal glands produce hormones that the body needs, including sex hormones and cortisol, which helps the body respond to stress.",
+      "source_ids": [
+        "src-mp-adrenal-gland-cancer-medlineplus-m"
+      ],
+      "population": "People with adrenal gland disorders",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adrenal gland cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/adrenalglandcancer.html (HTTP 200, cache 915); https://www.nhs.uk/conditions/adrenal-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adrenal-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/adrenal-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adrenal-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adr-c2-disorders",
+      "text": "MedlinePlus says a number of disorders, including tumours, can affect the adrenal glands, and that these disorders usually do not cause symptoms and may not require treatment.",
+      "source_ids": [
+        "src-mp-adrenal-gland-cancer-medlineplus-m"
+      ],
+      "population": "People with adrenal gland disorders",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; the page does not separate tumour types in this sentence. Not clinically reviewed. Single source (Adrenal gland cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/adrenalglandcancer.html (HTTP 200, cache 915); https://www.nhs.uk/conditions/adrenal-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adrenal-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/adrenal-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adrenal-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adr-c3-types",
+      "text": "MedlinePlus lists adrenocortical carcinoma, a cancer of the outer part of the gland; neuroblastoma, a type of childhood cancer; and pheochromocytoma, a rare tumour that is usually benign.",
+      "source_ids": [
+        "src-mp-adrenal-gland-cancer-medlineplus-m"
+      ],
+      "population": "People with adrenal tumours",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adrenal gland cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/adrenalglandcancer.html (HTTP 200, cache 915); https://www.nhs.uk/conditions/adrenal-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adrenal-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/adrenal-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adrenal-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adr-c4-treatment",
+      "text": "MedlinePlus says treatments for adrenal gland tumours may include surgery, chemotherapy or radiation therapy.",
+      "source_ids": [
+        "src-mp-adrenal-gland-cancer-medlineplus-m"
+      ],
+      "population": "People with adrenal gland tumours",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Adrenal gland cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/adrenalglandcancer.html (HTTP 200, cache 915); https://www.nhs.uk/conditions/adrenal-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adrenal-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/adrenal-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adrenal-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adrenal-gland-cancer-medlineplus-coverage",
+      "text": "Not written as claims in this record: hormone disorders in full; drug treatment choices; pheochromocytoma detail; research gaps.",
+      "source_ids": [
+        "src-mp-adrenal-gland-cancer-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/adrenalglandcancer.html (HTTP 200, cache 915); https://www.nhs.uk/conditions/adrenal-gland-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adrenal-gland-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/adrenal-gland-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adrenal-gland-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-adrenal-gland-cancer-medlineplus-m",
+      "title": "Adrenal gland cancer (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/adrenalglandcancer.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 915).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

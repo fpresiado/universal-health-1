@@ -1,0 +1,95 @@
+{
+  "id": "med:non-cancerous-brain-tumours-nhs",
+  "title": "[AI-assisted draft] Non-cancerous (benign) brain tumours (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "nbt-c1-def",
+      "text": "NHS says non-cancerous (benign) brain tumours usually grow slowly and are less likely to spread than cancerous tumours.",
+      "source_ids": [
+        "src-nhs-non-cancerous-brain-tumours-nhs-n"
+      ],
+      "population": "People with non-cancerous brain tumours",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Non-cancerous (benign) brain tumours (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nbt-c2-symptoms",
+      "text": "NHS says the symptoms of a brain tumour depend on which part of the brain is affected, and that because non-cancerous tumours grow slowly, symptoms usually come on gradually and may get worse over months or years.",
+      "source_ids": [
+        "src-nhs-non-cancerous-brain-tumours-nhs-n"
+      ],
+      "population": "People with non-cancerous brain tumours",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Non-cancerous (benign) brain tumours (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nbt-c3-age",
+      "text": "NHS says non-cancerous brain tumours are more common in older adults, although some types can affect young adults or children.",
+      "source_ids": [
+        "src-nhs-non-cancerous-brain-tumours-nhs-n"
+      ],
+      "population": "People with non-cancerous brain tumours",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Non-cancerous (benign) brain tumours (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nbt-c4-999",
+      "text": "NHS says a person should call 999 if they have a headache that came on suddenly and is extremely painful, or if someone has a seizure (fit) for the first time.",
+      "source_ids": [
+        "src-nhs-non-cancerous-brain-tumours-nhs-n"
+      ],
+      "population": "People with sudden severe headache or a first seizure",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Non-cancerous (benign) brain tumours (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nbt-c5-scan",
+      "text": "NHS says the main test to check for a brain tumour is a brain scan, usually an MRI scan, which can show a possible tumour but usually needs further tests to confirm it.",
+      "source_ids": [
+        "src-nhs-non-cancerous-brain-tumours-nhs-n"
+      ],
+      "population": "People being tested for a brain tumour",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Non-cancerous (benign) brain tumours (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nbt-c6-referral",
+      "text": "NHS says being referred for tests does not mean anything is seriously wrong.",
+      "source_ids": [
+        "src-nhs-non-cancerous-brain-tumours-nhs-n"
+      ],
+      "population": "People referred for brain tests",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Non-cancerous (benign) brain tumours (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "non-cancerous-brain-tumours-nhs-coverage",
+      "text": "Not written as claims in this record: cancerous brain tumours (separate NHS information); treatment; surgery; research gaps.",
+      "source_ids": [
+        "src-nhs-non-cancerous-brain-tumours-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ (HTTP 200, cache 918); https://www.nhs.uk/conditions/benign-brain-tumours/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/benign-brain-tumours (HTTP 404 curl 0); https://medlineplus.gov/benignbraintumours.html (HTTP 404 curl 0); https://www.who.int/health-topics/benign-brain-tumours (HTTP 404 curl 0); https://cks.nice.org.uk/topics/benign-brain-tumours/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-non-cancerous-brain-tumours-nhs-n",
+      "title": "Non-cancerous (benign) brain tumours (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 918).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

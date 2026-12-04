@@ -454,3 +454,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_CARRY: carried-over items 6-51 logged as aliases or duplicate skip; six general-medicines records moved to pharmacology-toxicology
 - B_GAP_B21: B_GAP_B21: 5 records (153 to 157), aliases 151 and 152 logged
 - B_GAP_B22: B_GAP_B22: 7 records (158 to 163, 165), 164 not written (no usable NHS text)
+- B_GAP_B23: B_GAP_B23: 6 records (167 to 172), 166 and 173 not written (no usable NHS text)
