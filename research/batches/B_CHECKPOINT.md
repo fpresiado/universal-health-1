@@ -1,6 +1,6 @@
 # B_CHECKPOINT - continuation checkpoint (agent B)
 
-Date (UTC): 2026-12-04 (last update after batch 3).
+Date (UTC): 2026-12-04 (last update after batch 4).
 Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>/) and traditional-medicine records (research/records/traditional/).
 
 ## Status
@@ -10,16 +10,17 @@ Branch: ccr-8ffb3a5e-1spkyk. Scope: condition records (research/records/<system>
 - Batch 1 (cardiovascular): DONE. 4 records, 27 claims, 7 sources, all read in session. Log: research/batches/B_1.md.
 - Batch 2 (respiratory): DONE. 3 records, 23 claims, 8 sources, all read in session. Log: research/batches/B_2.md.
 - Batch 3 (endocrine-metabolic, diabetes): DONE. 3 records, 24 claims, 4 pages read. Log: research/batches/B_3.md.
-- Cumulative: 10 records (validator: Records inspected: 10, exit 0).
-- Next: batch 4 (infectious disease), then mental health, neurological, musculoskeletal, GI, renal-urological, dermatology, ophthalmology/ENT, oncology, reproductive-maternal-neonatal, geriatric; then traditional-medicine records.
+- Batch 4 (infectious disease: influenza, tuberculosis, measles): DONE. 3 records, 24 claims, 5 pages read. Log: research/batches/B_4.md.
+- Cumulative: 13 records (validator: Records inspected: 13, exit 0).
+- Next: batch 5 (mental health: depression, anxiety), then neurological, musculoskeletal, GI, renal-urological, dermatology, ophthalmology/ENT, oncology, reproductive-maternal-neonatal, geriatric; then traditional-medicine records.
 
 ## Counts (from the work, not estimated)
 
-- Records written: 10 (cardiovascular 4, respiratory 3, endocrine-metabolic 3; all status draft; 0 traditional records yet).
-- Claims: 74 (27 + 23 + 24). Pages read: 19 (7 + 8 + 4); NOT RETRIEVED: 0.
+- Records written: 13 (cardiovascular 4, respiratory 3, endocrine-metabolic 3, infectious-disease 3; all status draft; 0 traditional records yet).
+- Claims: 98 (27 + 23 + 24 + 24). Pages read: 24 (7 + 8 + 4 + 5); NOT RETRIEVED: 0.
 - Claims with evidence `conflicting`: 3 (hypertension thresholds x2; type 1 diabetes cause and prevention wording x1).
-- Licence terms read: 0 of 19 pages (all `UNVERIFIED`).
-- Validator (scratch copy outside the repo, `python3 -I tools/validate_records.py`): cumulative `Records inspected: 10`, exit 0.
+- Licence terms read: 0 of 24 pages (all `UNVERIFIED`).
+- Validator (scratch copy outside the repo, `python3 -I tools/validate_records.py`): cumulative `Records inspected: 13`, exit 0.
 
 ## Schema gap raised
 
@@ -27,8 +28,8 @@ The `evidence` enum has no value for "descriptive, not graded". Patient-informat
 
 ## Next action (exact)
 
-1. Batch 4 infectious disease: read MedlinePlus, NHS and WHO pages for 3 to 5 topics. Write draft records from what is read.
-2. Run the scratch validator and paste the verbatim output into research/batches/B_4.md.
+1. Batch 5 mental health: read WHO, NHS and MedlinePlus pages for depression and anxiety. Write draft records from what is read.
+2. Run the scratch validator and paste the verbatim output into research/batches/B_5.md.
 3. Diary event, commit (only own files, by name), push to ccr-8ffb3a5e-1spkyk (merge, never rebase, on a rejected push), verify with ls-remote.
 4. Send A a B- line with counts.
 

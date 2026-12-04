@@ -1,0 +1,73 @@
+{
+  "id": "med:measles",
+  "title": "[AI-assisted draft] Measles: definition, transmission, symptoms and rash timing, complications, who is at risk, vaccination burden",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ms-c1-definition-transmission",
+      "text": "Measles is a highly contagious disease caused by a virus. It spreads easily when an infected person breathes, coughs or sneezes, and it can cause severe disease, complications and death (WHO). It is most common in children, and it infects the respiratory tract before spreading through the body.",
+      "source_ids": ["src-who-measles"],
+      "population": "Anyone who is not immune; most common in children",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Definition from a WHO fact sheet with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "ms-c2-burden",
+      "text": "The WHO fact sheet states that an estimated 72 000 people died from measles in 2025, mostly children under 5, and that deaths fell from about 770 000 in 2000. It states that measles vaccination averted more than 60 million deaths between 2000 and 2025, and that 84% of children received a first dose of measles vaccine in 2025, slightly below the 2019 level of 86%.",
+      "source_ids": ["src-who-measles"],
+      "population": "All ages, global; deaths mostly in children under 5",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the WHO fact sheet dated 27 November 2026. Not checked against the underlying data tables, which were not read. Not clinically reviewed."
+    },
+    {
+      "id": "ms-c3-symptoms-timing",
+      "text": "Symptoms usually begin 7 to 14 days after exposure. Early symptoms usually last 4 to 7 days and include fever, runny nose, cough, red and watery eyes, and small white spots inside the cheeks. The rash appears 3 to 5 days after the first symptoms, usually starting on the face and upper neck, spreads over about 3 days towards the trunk, arms, legs and feet, and usually lasts 4 to 8 days before fading.",
+      "source_ids": ["src-who-measles"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Timings as stated on the WHO fact sheet with no evidence grade. Timings are typical ranges as stated and are not individual predictions. Not clinically reviewed."
+    },
+    {
+      "id": "ms-c4-complications",
+      "text": "Complications named by WHO include blindness, encephalitis (brain swelling that can cause brain damage), severe diarrhoea with dehydration, ear infections, and severe breathing problems including pneumonia. Most measles deaths are from complications. Complications are most common in children under 5 and adults over 30, and are more likely in children who are malnourished, especially without enough vitamin A, or who have a weak immune system such as from HIV. Measles in pregnancy can cause miscarriage or premature birth with low birth weight, and can be dangerous for the mother.",
+      "source_ids": ["src-who-measles"],
+      "population": "All ages; pregnant people; children under 5; adults over 30",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Complication list from a WHO fact sheet with no evidence grade and no incidence figures. The vitamin A point is recorded as the page states it and is not a dosing recommendation. Not clinically reviewed."
+    },
+    {
+      "id": "ms-c5-who-at-risk",
+      "text": "Any person who is not immune, meaning unvaccinated or vaccinated without developing immunity, can be infected. Unvaccinated young children and pregnant people are at highest risk of severe complications, according to WHO.",
+      "source_ids": ["src-who-measles"],
+      "population": "Non-immune people; young children; pregnant people",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement from a WHO fact sheet with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "ms-c6-vaccine",
+      "text": "WHO states that vaccination is the best way to prevent measles and spreading it to others, that the vaccine is safe, and that it helps the body fight off the virus. Measles vaccination is described as safe and cost-effective.",
+      "source_ids": ["src-who-measles"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Vaccine statement from a WHO fact sheet. The page describes the vaccine as safe and cost-effective but gives no evidence grade and cites no review, so no evidence grade is assigned here. A grade needs a retrieved systematic review or guideline. Efficacy figures and schedules are not recorded. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-measles",
+      "title": "Measles, fact sheet",
+      "issuer": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+      "accessed": "2026-12-04",
+      "published": "2026-11-27",
+      "locator": "Fact sheet sections read: 'Key facts', 'Overview', 'Signs and symptoms', 'Who is at risk?'. The vaccination and treatment sections were not read in full. Page dated 27 November 2026.",
+      "license": "UNVERIFIED: WHO reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}

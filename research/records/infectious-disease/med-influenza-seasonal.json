@@ -1,0 +1,110 @@
+{
+  "id": "med:influenza-seasonal",
+  "title": "[AI-assisted draft] Seasonal influenza (flu): definition, burden, symptoms, flu compared with cold, risk groups, when to get help, prevention",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "flu-c1-definition",
+      "text": "Seasonal influenza (the flu) is an acute respiratory infection caused by influenza viruses. It is common in all parts of the world, and most people recover without treatment (WHO). The NHS page says flu often gets better on its own but can make some people seriously ill.",
+      "source_ids": ["src-who-influenza", "src-nhs-flu"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition from two pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "flu-c2-burden",
+      "text": "The WHO fact sheet states that there are around a billion cases of seasonal influenza annually, including 3-5 million cases of severe illness, and that it causes 290 000 to 650 000 respiratory deaths annually. It states that 99% of deaths in children under 5 with influenza-related lower respiratory infections occur in developing countries.",
+      "source_ids": ["src-who-influenza"],
+      "population": "All ages, global; the child-death figure applies to children under 5",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the WHO fact sheet dated 28 February 2025. Not checked against the underlying data tables, which were not read. Not clinically reviewed."
+    },
+    {
+      "id": "flu-c3-symptoms",
+      "text": "Flu symptoms come on quickly and can include a sudden high temperature, aching body, tiredness, dry cough, sore throat, headache, difficulty sleeping and loss of appetite (NHS). WHO lists sudden onset of fever, usually dry cough, headache, muscle and joint pain, severe malaise, sore throat and runny nose, with symptoms beginning 1 to 4 days after infection and usually lasting around a week. The WHO page says the cough can last 2 weeks or more.",
+      "source_ids": ["src-nhs-flu", "src-who-influenza"],
+      "population": "All ages; the NHS page says children may also have ear pain, sore eyes, swollen glands and appear less active",
+      "jurisdiction": "UK (NHS England) and global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Symptom lists from two pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "flu-c4-cold-comparison",
+      "text": "The NHS page states that cold and flu symptoms are similar, but flu tends to be more severe: flu appears quickly within a few hours and affects more than the nose and throat, while a cold appears gradually over 1 to 2 days and mainly affects the nose and throat.",
+      "source_ids": ["src-nhs-flu"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Comparison from a patient-information page with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "flu-c5-complications",
+      "text": "WHO states that influenza can worsen symptoms of other chronic diseases and, in severe cases, can lead to pneumonia and sepsis. Hospitalisation and death occur mainly among high-risk groups, and in industrialised countries most flu-associated deaths occur in people aged 65 or older.",
+      "source_ids": ["src-who-influenza"],
+      "population": "All ages; the high-risk groups are named in flu-c6-risk-groups",
+      "jurisdiction": "Global (WHO), with the industrialised-country figure as stated",
+      "evidence": "insufficient",
+      "limitations": "Statement from a WHO fact sheet with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "flu-c6-risk-groups",
+      "text": "WHO lists people at greater risk of severe disease as pregnant women, children under 5, older people, people with chronic conditions (cardiac, pulmonary, renal, metabolic, neurodevelopmental, liver or haematologic) and people with immunosuppression such as HIV. The NHS page gives urgent-advice groups: people aged 65 or over, pregnant people or those who have recently given birth, people with long-term conditions such as diabetes or conditions of the heart, lungs, liver, kidneys, brain or nerves, and people with a weakened immune system.",
+      "source_ids": ["src-who-influenza", "src-nhs-flu"],
+      "population": "Adults and children at higher risk",
+      "jurisdiction": "Global (WHO) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Risk groups as named on the two pages. The lists differ in detail and are recorded as each page states them. Not clinically reviewed."
+    },
+    {
+      "id": "flu-c7-when-to-get-help",
+      "text": "The NHS page says to ask for an urgent GP appointment or call 111 if the person is at higher risk, feels very unwell or short of breath, or if symptoms do not improve after 7 days, or if there is worry about a baby's or child's symptoms. It says to call 999 or go to A&E for sudden chest pain, severe difficulty breathing (gasping, choking or unable to speak), or coughing up blood. WHO states that people with other medical issues or severe symptoms should seek medical care.",
+      "source_ids": ["src-nhs-flu", "src-who-influenza"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England) and global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "UK emergency and urgent-care wording (999, 111). The US contact was not read and is not recorded. The 7-day threshold is recorded as the NHS page states it. Not clinically reviewed."
+    },
+    {
+      "id": "flu-c8-antibiotics-and-children",
+      "text": "The NHS page states that antibiotics do not work for viral infections such as flu, and that GPs do not recommend them for flu. It also says not to give aspirin to children under 16.",
+      "source_ids": ["src-nhs-flu"],
+      "population": "Adults and children; the aspirin statement applies to children under 16",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Safety statements from a patient-information page with no evidence grade. No antiviral drug names, doses or durations are recorded (medication items for clinical review). Other symptom-relief medicine advice on the page is not recorded here. Not clinically reviewed."
+    },
+    {
+      "id": "flu-c9-transmission-and-prevention",
+      "text": "Influenza spreads easily when people cough or sneeze, and vaccination is the best way to prevent the disease (WHO). The NHS page says people are most infectious in the first 5 days after infection, that flu germs can live on hands and surfaces for 24 hours, and recommends frequent handwashing, covering coughs and sneezes, binning tissues, and staying at home when unwell. The NHS flu vaccine is offered each autumn or early winter to some adults and children at higher risk.",
+      "source_ids": ["src-who-influenza", "src-nhs-flu"],
+      "population": "All ages",
+      "jurisdiction": "Global (WHO) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Prevention statements from two pages. No vaccine efficacy figures are recorded because none were read. Eligibility details are not recorded beyond the phrase 'some adults and children at higher risk' (NHS). Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-influenza",
+      "title": "Influenza (seasonal), fact sheet",
+      "issuer": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)",
+      "accessed": "2026-12-04",
+      "published": "2025-02-28",
+      "locator": "Fact sheet sections: 'Key facts', 'Overview', 'Signs and symptoms', 'Epidemiology'. Page dated 28 February 2025.",
+      "license": "UNVERIFIED: WHO reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-nhs-flu",
+      "title": "Flu",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/flu/",
+      "accessed": "2026-12-04",
+      "published": "2026-02-03",
+      "locator": "Page sections read: 'Symptoms of flu', 'Telling the difference between cold and flu', 'How to treat flu yourself', 'Antibiotics', 'When and where to get medical help' (urgent and immediate advice), 'How to avoid spreading the flu', 'Flu vaccine'. Page states 'Page last reviewed: 03 February 2026'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
