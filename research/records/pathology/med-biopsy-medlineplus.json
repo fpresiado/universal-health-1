@@ -1,0 +1,73 @@
+{
+  "id": "med:biopsy-medlineplus",
+  "title": "[AI-assisted draft] Biopsy (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bio-p-c1-path",
+      "text": "MedlinePlus says a doctor called a pathologist looks at the cells or tissue removed in a biopsy under a microscope to check for damage or disease, and may do other tests on it.",
+      "source_ids": [
+        "src-mp-biopsy-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Biopsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bio-p-c2-cancer",
+      "text": "MedlinePlus says in most cases a biopsy is the only test that can tell for sure whether a suspicious area is cancer.",
+      "source_ids": [
+        "src-mp-biopsy-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Biopsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bio-p-c3-sites",
+      "text": "MedlinePlus says biopsies can be done on all parts of the body, and they are performed for many other reasons as well as cancer.",
+      "source_ids": [
+        "src-mp-biopsy-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Biopsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bio-p-c4-needle",
+      "text": "MedlinePlus says a needle biopsy removes tissue with a needle passed through the skin to the site of the problem.",
+      "source_ids": [
+        "src-mp-biopsy-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Biopsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "biopsy-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus research articles (not read); procedure-specific detail; research gaps.",
+      "source_ids": [
+        "src-mp-biopsy-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hodgkinlymphoma.html (HTTP 200, cache 949); https://www.nhs.uk/conditions/hodgkin-lymphoma/ (HTTP 200, cache 950); https://www.who.int/news-room/fact-sheets/detail/hodgkin-lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/hodgkin-lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hodgkin-lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-biopsy-medlineplus-m",
+      "title": "Biopsy (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/biopsy.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1420).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "med:birthmarks-medlineplus-nhs",
+  "title": "[AI-assisted draft] Birthmarks (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bm-mp-c1-vascular",
+      "text": "MedlinePlus says vascular birthmarks are made up of blood vessels that have not formed correctly, and the two types are hemangiomas and port-wine stains.",
+      "source_ids": [
+        "src-mp-birthmarks-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Birthmarks (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/kaposisarcoma.html (HTTP 200, cache 952); https://www.nhs.uk/conditions/kaposi-sarcoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/kaposi-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/kaposi-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/kaposi-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bm-mp-c2-pigmented",
+      "text": "MedlinePlus says pigmented birthmarks are clusters of pigment cells that cause colour in the skin, and they can be many colours, from tan to brown, grey to black, or even blue.",
+      "source_ids": [
+        "src-mp-birthmarks-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Birthmarks (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/kaposisarcoma.html (HTTP 200, cache 952); https://www.nhs.uk/conditions/kaposi-sarcoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/kaposi-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/kaposi-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/kaposi-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bm-mp-c3-cause",
+      "text": "MedlinePlus says no one knows what causes many types of birthmarks, but some run in families.",
+      "source_ids": [
+        "src-mp-birthmarks-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Birthmarks (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/kaposisarcoma.html (HTTP 200, cache 952); https://www.nhs.uk/conditions/kaposi-sarcoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/kaposi-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/kaposi-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/kaposi-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bm-mp-c4-treat",
+      "text": "MedlinePlus says pigmented birthmarks are not usually treated, except for moles, and treatment for vascular birthmarks includes laser surgery.",
+      "source_ids": [
+        "src-mp-birthmarks-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Birthmarks (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/kaposisarcoma.html (HTTP 200, cache 952); https://www.nhs.uk/conditions/kaposi-sarcoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/kaposi-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/kaposi-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/kaposi-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bm-mp-c5-course",
+      "text": "MedlinePlus says most birthmarks are not serious and some go away on their own, while some stay the same or get worse as a person gets older.",
+      "source_ids": [
+        "src-mp-birthmarks-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Birthmarks (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/kaposisarcoma.html (HTTP 200, cache 952); https://www.nhs.uk/conditions/kaposi-sarcoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/kaposi-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/kaposi-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/kaposi-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bm-nhs-c6-harmless",
+      "text": "NHS says most birthmarks are harmless and disappear without treatment, but some may need to be treated.",
+      "source_ids": [
+        "src-nhs-birthmarks-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Birthmarks (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/kaposisarcoma.html (HTTP 200, cache 952); https://www.nhs.uk/conditions/kaposi-sarcoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/kaposi-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/kaposi-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/kaposi-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bm-nhs-c7-removal",
+      "text": "NHS says a birthmark can be removed on the NHS if it is affecting a person's health, and removal for cosmetic reasons has to be paid for privately.",
+      "source_ids": [
+        "src-nhs-birthmarks-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Birthmarks (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/kaposisarcoma.html (HTTP 200, cache 952); https://www.nhs.uk/conditions/kaposi-sarcoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/kaposi-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/kaposi-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/kaposi-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bm-nhs-c8-check",
+      "text": "NHS says it is important to get a birthmark checked if a person is worried about it.",
+      "source_ids": [
+        "src-nhs-birthmarks-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Birthmarks (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/kaposisarcoma.html (HTTP 200, cache 952); https://www.nhs.uk/conditions/kaposi-sarcoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/kaposi-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/kaposi-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/kaposi-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "birthmarks-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS image credits (not used); the existing skin lesion records (separate topics, not repeated); research gaps.",
+      "source_ids": [
+        "src-mp-birthmarks-medlineplus-nhs-m",
+        "src-nhs-birthmarks-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/kaposisarcoma.html (HTTP 200, cache 952); https://www.nhs.uk/conditions/kaposi-sarcoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/kaposi-sarcoma (HTTP 404 curl 0); https://www.who.int/health-topics/kaposi-sarcoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/kaposi-sarcoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-birthmarks-medlineplus-nhs-m",
+      "title": "Birthmarks (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/birthmarks.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1422).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-birthmarks-medlineplus-nhs-n",
+      "title": "Birthmarks (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/birthmarks/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1423).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

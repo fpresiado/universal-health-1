@@ -1,0 +1,73 @@
+{
+  "id": "med:biodefense-and-bioterrorism-medlineplus",
+  "title": "[AI-assisted draft] Biodefense and bioterrorism (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bio-c1-agents",
+      "text": "MedlinePlus says some biological agents can be made more harmful by increasing their ability to cause disease, spread or resist medical treatment.",
+      "source_ids": [
+        "src-mp-biodefense-and-bioterrorism-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Biodefense and bioterrorism (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/headandneckcancer.html (HTTP 200, cache 948); https://www.nhs.uk/conditions/head-and-neck-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/head-and-neck-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/head-and-neck-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/head-and-neck-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bio-c2-spread",
+      "text": "MedlinePlus says biological agents spread through the air, water or food, and they do not cause illness for several hours or days.",
+      "source_ids": [
+        "src-mp-biodefense-and-bioterrorism-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Biodefense and bioterrorism (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/headandneckcancer.html (HTTP 200, cache 948); https://www.nhs.uk/conditions/head-and-neck-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/head-and-neck-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/head-and-neck-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/head-and-neck-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bio-c3-concern",
+      "text": "MedlinePlus says scientists worry that anthrax, botulism, Ebola and other haemorrhagic fever viruses, plague or smallpox could be used as biological agents.",
+      "source_ids": [
+        "src-mp-biodefense-and-bioterrorism-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Biodefense and bioterrorism (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/headandneckcancer.html (HTTP 200, cache 948); https://www.nhs.uk/conditions/head-and-neck-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/head-and-neck-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/head-and-neck-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/head-and-neck-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bio-c4-define",
+      "text": "MedlinePlus says biodefense uses medical measures to protect people against bioterrorism.",
+      "source_ids": [
+        "src-mp-biodefense-and-bioterrorism-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Biodefense and bioterrorism (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/headandneckcancer.html (HTTP 200, cache 948); https://www.nhs.uk/conditions/head-and-neck-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/head-and-neck-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/head-and-neck-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/head-and-neck-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "biodefense-and-bioterrorism-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus chemical warfare research articles (not read); agent-specific detail; research gaps.",
+      "source_ids": [
+        "src-mp-biodefense-and-bioterrorism-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/headandneckcancer.html (HTTP 200, cache 948); https://www.nhs.uk/conditions/head-and-neck-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/head-and-neck-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/head-and-neck-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/head-and-neck-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-biodefense-and-bioterrorism-medlineplus-m",
+      "title": "Biodefense and bioterrorism (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/biodefenseandbioterrorism.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1419).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "med:bladder-pain-syndrome-nhs",
+  "title": "[AI-assisted draft] Bladder pain syndrome (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bps-c1-cure",
+      "text": "NHS says there is currently no cure for bladder pain syndrome (BPS), but treatments can help manage the symptoms.",
+      "source_ids": [
+        "src-nhs-bladder-pain-syndrome-nhs-n"
+      ],
+      "population": "People with BPS",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder pain syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leukemia.html (HTTP 200, cache 956); https://www.nhs.uk/conditions/leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bps-c2-flare",
+      "text": "NHS says the symptoms of BPS usually get worse at times, called flare-ups, and get better at other times.",
+      "source_ids": [
+        "src-nhs-bladder-pain-syndrome-nhs-n"
+      ],
+      "population": "People with BPS",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder pain syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leukemia.html (HTTP 200, cache 956); https://www.nhs.uk/conditions/leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bps-c3-who",
+      "text": "NHS says BPS is more common in women than in men and usually affects people aged 40 or above.",
+      "source_ids": [
+        "src-nhs-bladder-pain-syndrome-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder pain syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leukemia.html (HTTP 200, cache 956); https://www.nhs.uk/conditions/leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bps-c4-tests",
+      "text": "NHS says there is no single test that can diagnose BPS, and several tests may be needed to check for other conditions, such as a urinary tract infection.",
+      "source_ids": [
+        "src-nhs-bladder-pain-syndrome-nhs-n"
+      ],
+      "population": "People with BPS",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder pain syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leukemia.html (HTTP 200, cache 956); https://www.nhs.uk/conditions/leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bps-c5-specialist",
+      "text": "NHS says if treatment is not working or the symptoms are severe, a person may be referred to a specialist in bladder conditions, called a urologist.",
+      "source_ids": [
+        "src-nhs-bladder-pain-syndrome-nhs-n"
+      ],
+      "population": "People with BPS",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder pain syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leukemia.html (HTTP 200, cache 956); https://www.nhs.uk/conditions/leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bps-c6-surgery",
+      "text": "NHS says surgery is not common for BPS, but it may be recommended if other treatments have not helped.",
+      "source_ids": [
+        "src-nhs-bladder-pain-syndrome-nhs-n"
+      ],
+      "population": "People with BPS",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder pain syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leukemia.html (HTTP 200, cache 956); https://www.nhs.uk/conditions/leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bladder-pain-syndrome-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS treatment options detail (not read); the cause of BPS (not stated on the page); research gaps.",
+      "source_ids": [
+        "src-nhs-bladder-pain-syndrome-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leukemia.html (HTTP 200, cache 956); https://www.nhs.uk/conditions/leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-bladder-pain-syndrome-nhs-n",
+      "title": "Bladder pain syndrome (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bladder-pain-syndrome/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1426).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

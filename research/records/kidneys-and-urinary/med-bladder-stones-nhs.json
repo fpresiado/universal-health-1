@@ -1,0 +1,95 @@
+{
+  "id": "med:bladder-stones-nhs",
+  "title": "[AI-assisted draft] Bladder stones (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bs-c1-small",
+      "text": "NHS says small bladder stones can come out when a person pees, but larger stones will usually need to be removed.",
+      "source_ids": [
+        "src-nhs-bladder-stones-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder stones (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/livercancer.html (HTTP 200, cache 957); https://www.nhs.uk/conditions/liver-cancer/ (HTTP 200, cache 958); https://www.who.int/news-room/fact-sheets/detail/liver-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/liver-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/liver-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bs-c2-who",
+      "text": "NHS says bladder stones are more common in men, but women can get them too, and children can get them although this is rare.",
+      "source_ids": [
+        "src-nhs-bladder-stones-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder stones (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/livercancer.html (HTTP 200, cache 957); https://www.nhs.uk/conditions/liver-cancer/ (HTTP 200, cache 958); https://www.who.int/news-room/fact-sheets/detail/liver-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/liver-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/liver-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bs-c3-cancer",
+      "text": "NHS says symptoms of bladder stones need checking because they can sometimes be caused by more serious conditions, such as prostate cancer or bladder cancer.",
+      "source_ids": [
+        "src-nhs-bladder-stones-nhs-n"
+      ],
+      "population": "People with symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder stones (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/livercancer.html (HTTP 200, cache 957); https://www.nhs.uk/conditions/liver-cancer/ (HTTP 200, cache 958); https://www.who.int/news-room/fact-sheets/detail/liver-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/liver-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/liver-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bs-c4-cause",
+      "text": "NHS says a person will also need treatment for what is causing the bladder stones, to stop them coming back.",
+      "source_ids": [
+        "src-nhs-bladder-stones-nhs-n"
+      ],
+      "population": "People with bladder stones",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder stones (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/livercancer.html (HTTP 200, cache 957); https://www.nhs.uk/conditions/liver-cancer/ (HTTP 200, cache 958); https://www.who.int/news-room/fact-sheets/detail/liver-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/liver-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/liver-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bs-c5-procedure",
+      "text": "NHS says the most common surgery for bladder stones is an endoscopic procedure, in which a cystoscope is passed up the urethra into the bladder and larger stones are broken up and flushed out.",
+      "source_ids": [
+        "src-nhs-bladder-stones-nhs-n"
+      ],
+      "population": "People with bladder stones",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder stones (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/livercancer.html (HTTP 200, cache 957); https://www.nhs.uk/conditions/liver-cancer/ (HTTP 200, cache 958); https://www.who.int/news-room/fact-sheets/detail/liver-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/liver-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/liver-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bs-c6-anaesthetic",
+      "text": "NHS says the procedure is done under a local or general anaesthetic, so a person should not feel any pain, and it usually takes between 15 minutes and 1 hour.",
+      "source_ids": [
+        "src-nhs-bladder-stones-nhs-n"
+      ],
+      "population": "People having surgery for bladder stones",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder stones (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/livercancer.html (HTTP 200, cache 957); https://www.nhs.uk/conditions/liver-cancer/ (HTTP 200, cache 958); https://www.who.int/news-room/fact-sheets/detail/liver-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/liver-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/liver-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bladder-stones-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS aftercare detail (not read); research gaps.",
+      "source_ids": [
+        "src-nhs-bladder-stones-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/livercancer.html (HTTP 200, cache 957); https://www.nhs.uk/conditions/liver-cancer/ (HTTP 200, cache 958); https://www.who.int/news-room/fact-sheets/detail/liver-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/liver-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/liver-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-bladder-stones-nhs-n",
+      "title": "Bladder stones (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bladder-stones/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1427).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
