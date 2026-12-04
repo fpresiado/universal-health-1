@@ -206,6 +206,8 @@ DUPLICATE_PAIRS = [
     ("med:ehlers-danlos-syndrome-medlineplus", "med:ehlers-danlos-syndromes-eds-nhs", "X-275"),
     ("med:gonorrhoea-nhs", "med:gonorrhea-medlineplus", "X-276"),
     ("med:gonorrhoea-nhs", "med:gonorrhoea-who", "X-277"),
+    ("med:menieres-disease-nhs", "med:menieres-disease-medlineplus", "X-285"),
+    ("med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus", "med:chronic-fatigue-syndrome-nhs", "X-286"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -357,6 +359,16 @@ RELATED_PAIRS = [
     ("med:multiple-system-atrophy-nhs", "med:parkinsons-disease", "X-282"),
     ("med:fire-safety-medlineplus", "med:burns-medlineplus", "X-283"),
     ("med:fire-safety-medlineplus", "med:wildfires-medlineplus-who", "X-284"),
+    ("med:short-sightedness-nhs", "med:childhood-myopia-control", "X-287"),
+    ("med:short-sightedness-nhs", "med:myopia-outdoor-time", "X-288"),
+    ("med:narcolepsy-nhs", "med:excessive-daytime-sleepiness-hypersomnia-nhs", "X-289"),
+    ("med:narcolepsy-nhs", "med:sleep-disorders-medlineplus", "X-290"),
+    ("med:necrotising-fasciitis-nhs", "med:cellulitis-nhs", "X-291"),
+    ("med:nausea-and-vomiting-medlineplus", "med:cyclical-vomiting-syndrome-nhs", "X-292"),
+    ("med:nausea-and-vomiting-medlineplus", "med:ginger", "X-293"),
+    ("med:nasal-polyps-nhs", "med:sinusitis-acute", "X-294"),
+    ("med:menieres-disease-nhs", "med:labyrinthitis-nhs", "X-295"),
+    ("med:nail-diseases-medlineplus", "med:fungal-nail-infection-nhs", "X-296"),
 ]
 
 

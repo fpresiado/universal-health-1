@@ -172,3 +172,29 @@ Method as section 36. The nine URLs were fetched at f232bc4 and all returned HTT
 | https://www.nhs.uk/conditions/hand-foot-mouth-disease/ | 200 | 2026-10-23T09:28:49+00:00 | NHS JSON-LD dateModified/lastReviewed |
 | https://www.nhs.uk/conditions/mucositis/ | 200 | 2023-09-04T16:09:05+00:00 | NHS JSON-LD dateModified/lastReviewed |
 | https://www.nhs.uk/conditions/multiple-system-atrophy/ | 200 | 2025-08-20T08:12:26+00:00 | NHS JSON-LD dateModified/lastReviewed |
+
+
+## 38. B-GAP batches 182 to 184: citation dates and HTTP status (pin ffa6dda, 18 URLs for 18 new records)
+
+Method as section 36. The 18 URLs were fetched at ffa6dda and all returned HTTP 200. Dates: NHS JSON-LD dateModified or lastReviewed; MedlinePlus 'Last updated'. The records carry no published field, so no published-date comparison applies. None of the 18 URLs overlaps the earlier 117; union 135 unique URLs across batches 152 to 184.
+
+| URL | HTTP | Extracted date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/musculardystrophy.html | 200 | December 27, 2023 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html | 200 | May 1, 2024 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/myastheniagravis.html | 200 | June 10, 2024 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/myelodysplasticsyndromes.html | 200 | January 9, 2026 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/myositis.html | 200 | December 11, 2024 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/naildiseases.html | 200 | June 22, 2025 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/nauseaandvomiting.html | 200 | September 17, 2024 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/neckinjuriesanddisorders.html | 200 | August 4, 2026 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/neuraltubedefects.html | 200 | September 16, 2025 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/neuroblastoma.html | 200 | October 17, 2023 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/neurofibromatosis.html | 200 | December 8, 2025 | MedlinePlus "Last updated" |
+| https://www.nhs.uk/conditions/menieres-disease/ | 200 | 2026-09-14T10:52:49+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/narcolepsy/ | 200 | 2026-09-14T10:29:15+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/nasal-polyps/ | 200 | 2025-05-23T15:57:20+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/necrotising-fasciitis/ | 200 | 2026-02-04T16:48:31+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/neurofibromatosis-type-1/ | 200 | 2025-06-03T08:17:08+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/neurofibromatosis-type-2/ | 200 | 2026-11-30T10:27:16+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/short-sightedness/ | 200 | 2025-12-12T15:26:51+00:00 | NHS JSON-LD dateModified/lastReviewed |

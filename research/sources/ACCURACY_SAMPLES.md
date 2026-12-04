@@ -214,3 +214,27 @@ Sampling: five claims per batch, read against the full cached page text. Batch 1
 | 181 | multiple-system-atrophy-nhs | msa-early | NHS: early symptoms can be very similar to Parkinson's disease | In the early stages, the symptoms can also be very similar to other conditions such as Parkinson's disease. | faithful |
 
 Result: 25 claims read manually, 25 faithful, 0 mismatches. Mismatches reported to B: none.
+
+## 29. B-GAP batches 182 to 184: claims read manually by agent A (pin ffa6dda, 18 new records)
+
+Sampling: five claims per batch, read against the full cached page text. Batch 182: 5 records (muscular-dystrophy, ME/CFS, myasthenia-gravis, myelodysplastic-syndromes, short-sightedness), one claim each. Batch 183: 7 records (myositis, menieres-disease, nail-diseases, narcolepsy, nasal-polyps, nausea-and-vomiting, neck-injuries), 5 claims from 5 records. Batch 184: 6 records (neural-tube-defects, neurofibromatosis, NF1, NF2, necrotising-fasciitis, neuroblastoma), 5 claims from 5 records. For short-sightedness, B logged the extract as starting partway through the page; the claim was checked against the full cached page text.
+
+| Batch | Record | Claim id | Claim (short) | Page sentence (full cached page text) | Verdict |
+|---|---|---|---|---|---|
+| 182 | muscular-dystrophy-medlineplus | md-duchenne | MedlinePlus: Duchenne is the most common childhood form, severe, more often in boys, symptoms usually start ages 3 to 6 | Duchenne muscular dystrophy, which is the most common childhood form. It is severe and affects boys more often than girls. The symptoms usually start between ages 3 and 6. | faithful |
+| 182 | myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus | me-fatigue | MedlinePlus: the fatigue must last six months or longer and is not improved by rest | The fatigue must last six months or longer, and it is not improved by rest. | faithful |
+| 182 | myasthenia-gravis-medlineplus | mg-activity | MedlinePlus: weakness gets worse with activity and better with rest | This weakness gets worse with activity, and better with rest. | faithful |
+| 182 | myelodysplastic-syndromes-medlineplus | mds-tx | MedlinePlus: treatment options include transfusions, drug therapy, chemotherapy, and transplants | Treatment options include transfusions, drug therapy, chemotherapy, and blood or bone marrow stem cell transplants. | faithful |
+| 182 | short-sightedness-nhs | my-onset | NHS: short-sightedness usually starts in children from age 6 to 13 | Short-sightedness usually starts in children from age 6 to 13. | faithful |
+| 183 | myositis-medlineplus | my-steroid | MedlinePlus: polymyositis and dermatomyositis are first treated with high-dose corticosteroid | Polymyositis and dermatomyositis are first treated with high doses of a corticosteroid. | faithful |
+| 183 | menieres-disease-nhs | mn-cure | NHS: Meniere's disease cannot be cured, but treatment can help the symptoms | It cannot be cured, but treatment can help the symptoms. | faithful |
+| 183 | nasal-polyps-nhs | np-serious | NHS: nasal polyps are not usually serious, but can keep growing and block the nose if untreated | They're not usually serious, but they can keep growing and block your nose if not treated. | faithful |
+| 183 | narcolepsy-nhs | nar-cure | NHS: no cure currently; medicines and lifestyle changes can help manage it | There's currently no cure but medicines and lifestyle changes can help manage it. | faithful |
+| 183 | neck-injuries-and-disorders-medlineplus | nk-whiplash | MedlinePlus: whiplash, a soft tissue injury to the neck, is also called neck sprain or strain | Whiplash, a soft tissue injury to the neck, is also called neck sprain or strain. | faithful |
+| 184 | neural-tube-defects-medlineplus | ntd-common | MedlinePlus: the two most common neural tube defects are spina bifida and anencephaly | The two most common neural tube defects are spina bifida and anencephaly. | faithful |
+| 184 | neurofibromatosis-type-1-nhs | nf1-life | NHS: NF1 is a lifelong condition that usually gets worse over time | Neurofibromatosis type 1 (NF1) is a lifelong condition that usually gets worse over time. | faithful |
+| 184 | neurofibromatosis-type-2-nhs | nf2-inner | NHS: most people with NF2 get tumours in their inner ear | Most people with neurofibromatosis type 2 (NF2) get tumours in their inner ear. | faithful |
+| 184 | necrotising-fasciitis-nhs | nf-fatal | NHS: necrotising fasciitis gets worse quickly and can be fatal | Necrotising fasciitis gets worse quickly and can be fatal. | faithful |
+| 184 | neuroblastoma-medlineplus | nb-age | MedlinePlus: neuroblastoma often begins in early childhood | Neuroblastoma often begins in early childhood. | faithful |
+
+Result: 15 claims read manually, 15 faithful, 0 mismatches. Mismatches reported to B: none.

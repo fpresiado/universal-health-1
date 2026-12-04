@@ -485,7 +485,18 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:multiple-myeloma-medlineplus`
 - MedlinePlus — `med:mumps-medlineplus`
 - MedlinePlus — `med:muscle-cramps-medlineplus`
+- MedlinePlus — `med:muscular-dystrophy-medlineplus`
+- MedlinePlus — `med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus`
+- MedlinePlus — `med:myasthenia-gravis-medlineplus`
+- MedlinePlus — `med:myelodysplastic-syndromes-medlineplus`
+- MedlinePlus — `med:myositis-medlineplus`
+- MedlinePlus — `med:nail-diseases-medlineplus`
 - MedlinePlus — `med:nasal-cancer-medlineplus`
+- MedlinePlus — `med:nausea-and-vomiting-medlineplus`
+- MedlinePlus — `med:neck-injuries-and-disorders-medlineplus`
+- MedlinePlus — `med:neural-tube-defects-medlineplus`
+- MedlinePlus — `med:neuroblastoma-medlineplus`
+- MedlinePlus — `med:neurofibromatosis-medlineplus`
 - MedlinePlus — `med:nose-injuries-medlineplus`
 - MedlinePlus — `med:nuclear-scans-medlineplus`
 - MedlinePlus — `med:nursing-homes-medlineplus`
@@ -623,8 +634,11 @@ Terms in parentheses in record titles (as the record writes them).
 - MERS — `med:mers-nhs`
 - MERS — `med:mers-who`
 - MSA — `med:multiple-system-atrophy-nhs`
+- myopia — `med:short-sightedness-nhs`
 - network meta-analysis — `med:allergic-rhinitis`
 - network meta-analysis — `med:benign-prostatic-hyperplasia-alpha-blockers`
+- NF1 — `med:neurofibromatosis-type-1-nhs`
+- NF2 — `med:neurofibromatosis-type-2-nhs`
 - NHS — `med:abdominal-pain-adults`
 - NHS — `med:acanthosis-nigricans-nhs`
 - NHS — `med:achalasia-nhs`
@@ -869,6 +883,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:mastocytosis-nhs`
 - NHS — `med:mastoiditis-nhs`
 - NHS — `med:medically-unexplained-symptoms-nhs`
+- NHS — `med:menieres-disease-nhs`
 - NHS — `med:meniscus-tear-nhs`
 - NHS — `med:mers-nhs`
 - NHS — `med:molluscum-contagiosum-nhs`
@@ -877,8 +892,13 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:mouth-ulcers`
 - NHS — `med:mucositis-nhs`
 - NHS — `med:multiple-system-atrophy-nhs`
+- NHS — `med:narcolepsy-nhs`
+- NHS — `med:nasal-polyps-nhs`
 - NHS — `med:nasopharyngeal-cancer-nhs`
+- NHS — `med:necrotising-fasciitis-nhs`
 - NHS — `med:nephrotic-syndrome`
+- NHS — `med:neurofibromatosis-type-1-nhs`
+- NHS — `med:neurofibromatosis-type-2-nhs`
 - NHS — `med:nhs-health-check`
 - NHS — `med:non-cancerous-brain-tumours-nhs`
 - NHS — `med:nosebleed-nhs`
@@ -899,6 +919,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:rsv-nhs`
 - NHS — `med:rubella-nhs`
 - NHS — `med:schistosomiasis-nhs`
+- NHS — `med:short-sightedness-nhs`
 - NHS — `med:sleep-apnoea-nhs`
 - NHS — `med:sleep-paralysis-nhs`
 - NHS — `med:tailbone-coccyx-pain-nhs`

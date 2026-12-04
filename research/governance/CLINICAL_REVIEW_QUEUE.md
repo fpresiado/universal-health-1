@@ -128,9 +128,10 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1294 committed records at HEAD f232bc4)
+## 4. Record review priority (generated 2026-12-04 from the 1312 committed records at HEAD ffa6dda)
 
-Priority counts: HIGH 991, MEDIUM 0, LOW 303 (1294 records). Records committed before batches 176 to 181 (1285 at 04c2805): HIGH 983, LOW 302. B-GAP batches 176 to 181 (9 records): HIGH 8, LOW 1.
+Priority counts: HIGH 1006, MEDIUM 0, LOW 306 (1312 records). Records committed before batches 182 to 184 (1294 at f232bc4): HIGH 991, LOW 303. B-GAP batches 182 to 184 (18 records): HIGH 15, LOW 3.
+
 
 
 
@@ -910,15 +911,29 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:multiple-system-atrophy-nhs | neurological | HIGH | yes: keywords: child, medicine | neurologist | none | - | B-GAP batch 181 |
 | med:mumps-medlineplus | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | B-GAP batch 181 |
 | med:muscle-cramps-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 181 |
+| med:muscular-dystrophy-medlineplus | musculoskeletal | HIGH | yes: keywords: child | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 182 |
+| med:myasthenia-gravis-medlineplus | neurological | HIGH | yes: keywords: emergency, medicine, neonat, pregnan | neurologist | none | - | B-GAP batch 182 |
 | med:mycotoxins-who | gastrointestinal | HIGH | yes: keywords: poison | gastroenterologist | none | 1 | B-GAP 38-57 |
+| med:myelodysplastic-syndromes-medlineplus | oncology | HIGH | yes: folder; keywords: drug | oncologist | none | - | B-GAP batch 182 |
 | med:myopia-outdoor-time | vision | HIGH | yes: keywords: child | optometrist or ophthalmologist | none | - | - |
+| med:myositis-medlineplus | musculoskeletal | HIGH | yes: keywords: dose, medication; dose text | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 183 |
+| med:nail-diseases-medlineplus | dermatology | HIGH | yes: keywords: tumor | dermatologist | none | - | B-GAP batch 183 |
+| med:narcolepsy-nhs | neurological | HIGH | yes: keywords: medicine | neurologist | none | - | B-GAP batch 183 |
 | med:nasal-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, tumour | oncologist | none | - | B-GAP 21-37 |
+| med:nasal-polyps-nhs | ear-nose-throat | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | B-GAP batch 183 |
 | med:nasopharyngeal-cancer-nhs | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
 | med:natural-toxins-who | gastrointestinal | HIGH | yes: keywords: cancer | gastroenterologist | none | 1 | B-GAP 38-57 |
+| med:nausea-and-vomiting-medlineplus | gastrointestinal | HIGH | yes: keywords: medicine | gastroenterologist | none | - | B-GAP batch 183 |
+| med:necrotising-fasciitis-nhs | infectious-disease | HIGH | yes: keywords: 111, 999, antibiotic, emergency | infectious diseases physician or GP | none | - | B-GAP batch 184 |
 | med:neglected-tropical-diseases | infectious-disease | HIGH | yes: keywords: child; dose text | infectious diseases physician or GP | none | 3 | - |
 | med:neonatal-herpes | infectious-disease | HIGH | yes: keywords: baby, dose, neonat, newborn; dose text | infectious diseases physician or GP | none | - | B-GAP 1-20 |
 | med:neonatal-jaundice | adolescent-paediatric | HIGH | yes: folder; keywords: babies, newborn | paediatrician | none | - | - |
 | med:nephrotic-syndrome | renal-urological | HIGH | yes: keywords: child, medication, paediatric | nephrologist or urologist | none | - | - |
+| med:neural-tube-defects-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: babies, infant, pregnan | clinical geneticist or paediatrician | none | - | B-GAP batch 184 |
+| med:neuroblastoma-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, child, dose; dose text | oncologist | none | - | B-GAP batch 184 |
+| med:neurofibromatosis-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: child, tumor, tumour | clinical geneticist or paediatrician | none | - | B-GAP batch 184 |
+| med:neurofibromatosis-type-1-nhs | congenital-genetic | HIGH | yes: folder; keywords: child, pregnan, tumour; dose text | clinical geneticist or paediatrician | none | - | B-GAP batch 184 |
+| med:neurofibromatosis-type-2-nhs | congenital-genetic | HIGH | yes: folder; keywords: child, tumour; dose text | clinical geneticist or paediatrician | none | - | B-GAP batch 184 |
 | med:newborn-mortality | adolescent-paediatric | HIGH | yes: folder; keywords: child, neonat; dose text | paediatrician | none | 1 | B-GAP 1-20 |
 | med:newborn-respiratory-distress-syndrome | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, baby, newborn | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
 | med:newborn-screening | adolescent-paediatric | HIGH | yes: folder; keywords: baby, newborn | paediatrician | none | - | B-GAP 1-20 |
@@ -1047,6 +1062,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:sepsis | infectious-disease | HIGH | yes: keywords: 999, antibiotic, child; dose text | infectious diseases physician or GP | none | 1 | B-GAP 1-20 |
 | med:shingles-who | infectious-disease | HIGH | yes: keywords: medication, vaccin | infectious diseases physician or GP | none | 1 | B-GAP 66 |
 | med:shock | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 1-20 |
+| med:short-sightedness-nhs | ophthalmology | HIGH | yes: keywords: child | GP or relevant specialist | none | - | B-GAP batch 182 |
 | med:sickle-cell-disease | haematology | HIGH | yes: dose text | haematologist | none | - | - |
 | med:sickle-cell-disease-medlineplus-nhs-who | haematology | HIGH | yes: keywords: newborn, vaccin | haematologist | none | 1 | B-GAP 66 |
 | med:sinusitis-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic, dose; dose text | ophthalmologist or ENT surgeon | none | - | - |
@@ -1366,6 +1382,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:lyme-disease | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
 | med:macular-hole-nhs | ophthalmology | LOW | no | GP or relevant specialist | none | - | B-GAP batch 154 |
 | med:managed-care-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | B-GAP batch 155 |
+| med:menieres-disease-nhs | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | B-GAP batch 183 |
 | med:meniscus-tear-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 146 |
 | med:mental-disorders-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:mental-health-strengthening-who | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 | B-GAP 38-57 |
@@ -1376,7 +1393,9 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:mortons-neuroma-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 160 |
 | med:mouth-disorders-medlineplus | dental-oral-health | LOW | no | dentist | none | - | B-GAP batch 161 |
 | med:multiple-sclerosis | neurological | LOW | no | neurologist | none | 1 | - |
+| med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus | neurological | LOW | no | neurologist | none | - | B-GAP batch 182 |
 | med:mycetoma-who | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
+| med:neck-injuries-and-disorders-medlineplus | injury-and-poisoning | LOW | no | GP or relevant specialist | none | - | B-GAP batch 183 |
 | med:nhs-health-check | preventive-screening | LOW | no | public health clinician | none | - | - |
 | med:nose-injuries-medlineplus | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | B-GAP batch 162 |
 | med:nursing-homes-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | B-GAP batch 163 |

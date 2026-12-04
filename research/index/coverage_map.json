@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "f232bc4",
+ "generated_from_commit": "ffa6dda",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -5666,8 +5666,10 @@
    "slug": "menieres-disease",
    "name": "Ménière's disease",
    "url": "https://www.nhs.uk/conditions/menieres-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:menieres-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5983,7 +5985,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:muscular-dystrophy-medlineplus"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -5995,7 +5999,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:myasthenia-gravis-medlineplus"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -6042,8 +6048,10 @@
    "slug": "narcolepsy",
    "name": "Narcolepsy",
    "url": "https://www.nhs.uk/conditions/narcolepsy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:narcolepsy-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6070,8 +6078,10 @@
    "slug": "nasal-polyps",
    "name": "Nasal polyps",
    "url": "https://www.nhs.uk/conditions/nasal-polyps/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:nasal-polyps-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6096,8 +6106,10 @@
    "slug": "necrotising-fasciitis",
    "name": "Necrotising fasciitis",
    "url": "https://www.nhs.uk/conditions/necrotising-fasciitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:necrotising-fasciitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6150,8 +6162,10 @@
    "slug": "neurofibromatosis-type-1",
    "name": "Neurofibromatosis type 1 (NF1)",
    "url": "https://www.nhs.uk/conditions/neurofibromatosis-type-1/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:neurofibromatosis-type-1-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6162,8 +6176,10 @@
    "slug": "neurofibromatosis-type-2",
    "name": "Neurofibromatosis type 2 (NF2)",
    "url": "https://www.nhs.uk/conditions/neurofibromatosis-type-2/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:neurofibromatosis-type-2-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7642,8 +7658,10 @@
    "slug": "short-sightedness",
    "name": "Myopia, see Short-sightedness (myopia)",
    "url": "https://www.nhs.uk/conditions/short-sightedness/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:short-sightedness-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13139,6 +13157,7 @@
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
+    "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
@@ -17748,6 +17767,7 @@
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
+    "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
@@ -18323,6 +18343,7 @@
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
+    "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
@@ -18626,6 +18647,7 @@
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
+    "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
@@ -21230,8 +21252,10 @@
    "slug": "musculardystrophy",
    "name": "Muscular Dystrophy",
    "url": "https://medlineplus.gov/musculardystrophy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:muscular-dystrophy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21242,8 +21266,10 @@
    "slug": "myalgicencephalomyelitischronicfatiguesyndrome",
    "name": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
    "url": "https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21254,8 +21280,10 @@
    "slug": "myastheniagravis",
    "name": "Myasthenia Gravis",
    "url": "https://medlineplus.gov/myastheniagravis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:myasthenia-gravis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21278,8 +21306,10 @@
    "slug": "myelodysplasticsyndromes",
    "name": "Myelodysplastic Syndromes",
    "url": "https://medlineplus.gov/myelodysplasticsyndromes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:myelodysplastic-syndromes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21290,8 +21320,10 @@
    "slug": "myositis",
    "name": "Myositis",
    "url": "https://medlineplus.gov/myositis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:myositis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21302,8 +21334,10 @@
    "slug": "naildiseases",
    "name": "Nail Diseases",
    "url": "https://medlineplus.gov/naildiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:nail-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21328,12 +21362,12 @@
    "slug": "nauseaandvomiting",
    "name": "Nausea and Vomiting",
    "url": "https://medlineplus.gov/nauseaandvomiting.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ginger"
+   "covered": true,
+   "cited_by": [
+    "med:nausea-and-vomiting-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "digestive system"
   },
@@ -21342,21 +21376,12 @@
    "slug": "neckinjuriesanddisorders",
    "name": "Neck Injuries and Disorders",
    "url": "https://medlineplus.gov/neckinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus",
-    "med:chest-injuries-and-disorders-medlineplus",
-    "med:elbow-injuries-and-disorders-medlineplus",
-    "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus",
-    "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:neck-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -21365,8 +21390,10 @@
    "slug": "neuraltubedefects",
    "name": "Neural Tube Defects",
    "url": "https://medlineplus.gov/neuraltubedefects.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:neural-tube-defects-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21377,8 +21404,10 @@
    "slug": "neuroblastoma",
    "name": "Neuroblastoma",
    "url": "https://medlineplus.gov/neuroblastoma.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:neuroblastoma-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21389,8 +21418,10 @@
    "slug": "neurofibromatosis",
    "name": "Neurofibromatosis",
    "url": "https://medlineplus.gov/neurofibromatosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:neurofibromatosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23793,6 +23824,7 @@
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
+    "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
@@ -24163,6 +24195,7 @@
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
+    "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
@@ -24969,6 +25002,7 @@
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
+    "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus"
    ],
    "safety": "other",
@@ -26022,6 +26056,7 @@
     "med:jaw-injuries-and-disorders-medlineplus",
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
+    "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus"
    ],
    "safety": "other",

@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (60 claims)
+## 111 (62 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -33,6 +33,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:legionnaires-disease-medlineplus-nhs` / `leg-n-urgent`
 - `med:mers-nhs` / `mers-n-urgent`
+- `med:necrotising-fasciitis-nhs` / `nf-111`
+- `med:necrotising-fasciitis-nhs` / `necrotising-fasciitis-nhs-coverage`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c6-urgent`
 - `med:kidney-infection-nhs` / `ki-n-111`
@@ -74,7 +76,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
 
-## 999 (60 claims)
+## 999 (62 claims)
 - `med:colic-nhs` / `col-c8-emergency`
 - `med:allergies-nhs` / `all-c3-anaphylaxis`
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
@@ -108,6 +110,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:anaphylaxis-medlineplus-nhs` / `ana-c6-999`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:mers-nhs` / `mers-n-999`
+- `med:necrotising-fasciitis-nhs` / `nf-ae`
+- `med:necrotising-fasciitis-nhs` / `necrotising-fasciitis-nhs-coverage`
 - `med:sepsis` / `sep-c5-urgent`
 - `med:toxic-shock-syndrome` / `tss-c3-action`
 - `med:tuberculosis` / `tb-c9-emergency`
@@ -136,7 +140,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## a&e (32 claims)
+## a&e (34 claims)
 - `med:colic-nhs` / `col-c8-emergency`
 - `med:pulmonary-embolism-medlineplus-nhs` / `pe-c7-urgent`
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
@@ -151,6 +155,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-999`
 - `med:diarrhoea` / `dia-c7-when-to-seek-help`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
+- `med:necrotising-fasciitis-nhs` / `nf-ae`
+- `med:necrotising-fasciitis-nhs` / `necrotising-fasciitis-nhs-coverage`
 - `med:toxic-shock-syndrome` / `tss-c3-action`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:kidney-infection-nhs` / `ki-n-999`
@@ -170,7 +176,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (72 claims)
+## emergency (74 claims)
 - `med:febrile-seizures` / `fs-c3-hospital`
 - `med:heart-attack-medlineplus-nhs` / `ha-c5-def`
 - `med:heart-surgery-medlineplus` / `hs-c2-emerg`
@@ -217,6 +223,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:anaphylaxis` / `ana-c2-adrenaline`
 - `med:ebola-virus-disease-nhs` / `ebn-c9-emergency`
 - `med:haemophilus-influenzae-type-b-hib-nhs` / `haemophilus-influenzae-type-b-hib-nhs-coverage`
+- `med:necrotising-fasciitis-nhs` / `necrotising-fasciitis-nhs-coverage`
 - `med:zika-virus-medlineplus-nhs-who` / `zika-c12-phe`
 - `med:tight-foreskin-phimosis-nhs` / `tf-n-para`
 - `med:depression` / `dep-c9-crisis`
@@ -225,6 +232,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dislocated-shoulder-medlineplus-nhs` / `dislocated-shoulder-medlineplus-nhs-coverage`
 - `med:brain-abscess-nhs` / `ba-c7-emergency`
 - `med:dysarthria-nhs` / `dysarthria-nhs-coverage`
+- `med:myasthenia-gravis-medlineplus` / `mg-crisis`
 - `med:seizures` / `sz-c3-duration`
 - `med:subarachnoid-haemorrhage` / `sah-c3-urgent`
 - `med:glaucoma` / `gl-c3-urgent-advice`

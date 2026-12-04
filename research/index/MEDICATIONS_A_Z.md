@@ -29,10 +29,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
-## aspirin (20 claims)
+## aspirin (21 claims)
 - `med:acute-coronary-syndromes` / `acs-c4-aspirin`
 - `med:atrial-fibrillation` / `af-g2-no-aspirin-monotherapy`
 - `med:stroke-and-tia` / `sat-c4-tia-aspirin`
+- `med:nasal-polyps-nhs` / `np-risk`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
 - `med:blood-thinners-medlineplus` / `bt-c3-antiplatelet`

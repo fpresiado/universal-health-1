@@ -107,3 +107,17 @@
 | research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 452 of 640, 484 with aliases; WHO 243 of 244; MedlinePlus 701 of 1005, 708 with aliases) | current |
 | .futureai/work_queue.md | A | B-GAP block regenerated; integration entry | current |
 | .futureai/DECISIONS_AND_BLOCKED.md | A | D-065 | current |
+
+## Integration of B-GAP batches 182 to 184 (agent A, 2026-12-04; pin ffa6dda, 18 new records, 1312 committed)
+
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| research/sources/ACCURACY_SAMPLES.md | A | section 29: 15 claims of batches 182 to 184 read manually, all faithful | current |
+| research/sources/CITATION_VALIDATION.md | A | section 38: 18 URLs, all HTTP 200, dates extracted (union 135, 152 to 184) | current |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | rows X-285 to X-296 (2 duplicate, 10 related; cross-reference only); next number X-297 | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 1312 records (HIGH 1006, LOW 306) | current |
+| tools/build_indexes.py | A | DUPLICATE_PAIRS X-285, X-286; RELATED_PAIRS X-287 to X-296 | current |
+| research/index/*, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at ffa6dda (1312 records; check_indexes OK; validator 1312 inspected, exit 0) | current |
+| research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 459 of 640, 491 with aliases; WHO 243 of 244; MedlinePlus 712 of 1005, 719 with aliases) | current |
+| .futureai/work_queue.md | A | B-GAP block regenerated; integration entry | current |
+| .futureai/DECISIONS_AND_BLOCKED.md | A | D-066 | current |
