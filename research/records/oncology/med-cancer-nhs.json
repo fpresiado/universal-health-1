@@ -1,0 +1,106 @@
+{
+  "id": "med:cancer-nhs",
+  "title": "[AI-assisted draft] Cancer (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ca-c1-def",
+      "text": "NHS says cancer is a condition where cells in the body grow in an uncontrolled way.",
+      "source_ids": [
+        "src-nhs-cancer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cancer.html (HTTP 200, cache 930); https://www.nhs.uk/conditions/cancer/ (HTTP 200, cache 391); https://www.who.int/news-room/fact-sheets/detail/cancer (HTTP 200, cache 164); https://www.who.int/health-topics/cancer (HTTP 200, cache 931); https://cks.nice.org.uk/topics/cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ca-c2-symptoms",
+      "text": "NHS says having cancer symptoms does not definitely mean a person has cancer, but it is important to get checked by a GP.",
+      "source_ids": [
+        "src-nhs-cancer-nhs-n"
+      ],
+      "population": "People with symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cancer.html (HTTP 200, cache 930); https://www.nhs.uk/conditions/cancer/ (HTTP 200, cache 391); https://www.who.int/news-room/fact-sheets/detail/cancer (HTTP 200, cache 164); https://www.who.int/health-topics/cancer (HTTP 200, cache 931); https://cks.nice.org.uk/topics/cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ca-c3-early",
+      "text": "NHS says if symptoms are caused by cancer, finding it early may mean it is easier to treat.",
+      "source_ids": [
+        "src-nhs-cancer-nhs-n"
+      ],
+      "population": "People with cancer",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cancer.html (HTTP 200, cache 930); https://www.nhs.uk/conditions/cancer/ (HTTP 200, cache 391); https://www.who.int/news-room/fact-sheets/detail/cancer (HTTP 200, cache 164); https://www.who.int/health-topics/cancer (HTTP 200, cache 931); https://cks.nice.org.uk/topics/cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ca-c4-causes",
+      "text": "NHS says anyone can get cancer and it is not always clear what causes it, but there are things that can increase the risk of certain types of cancer.",
+      "source_ids": [
+        "src-nhs-cancer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cancer.html (HTTP 200, cache 930); https://www.nhs.uk/conditions/cancer/ (HTTP 200, cache 391); https://www.who.int/news-room/fact-sheets/detail/cancer (HTTP 200, cache 164); https://www.who.int/health-topics/cancer (HTTP 200, cache 931); https://cks.nice.org.uk/topics/cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ca-c5-types",
+      "text": "NHS says there are more than 200 different types of cancer.",
+      "source_ids": [
+        "src-nhs-cancer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cancer.html (HTTP 200, cache 930); https://www.nhs.uk/conditions/cancer/ (HTTP 200, cache 391); https://www.who.int/news-room/fact-sheets/detail/cancer (HTTP 200, cache 164); https://www.who.int/health-topics/cancer (HTTP 200, cache 931); https://cks.nice.org.uk/topics/cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ca-c6-parts",
+      "text": "NHS says cancer can affect any part of the body, including the organs, blood, bone marrow and immune system.",
+      "source_ids": [
+        "src-nhs-cancer-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cancer.html (HTTP 200, cache 930); https://www.nhs.uk/conditions/cancer/ (HTTP 200, cache 391); https://www.who.int/news-room/fact-sheets/detail/cancer (HTTP 200, cache 164); https://www.who.int/health-topics/cancer (HTTP 200, cache 931); https://cks.nice.org.uk/topics/cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ca-c7-common",
+      "text": "NHS says most cancer symptoms are very common and can be caused by other conditions.",
+      "source_ids": [
+        "src-nhs-cancer-nhs-n"
+      ],
+      "population": "People with symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cancer.html (HTTP 200, cache 930); https://www.nhs.uk/conditions/cancer/ (HTTP 200, cache 391); https://www.who.int/news-room/fact-sheets/detail/cancer (HTTP 200, cache 164); https://www.who.int/health-topics/cancer (HTTP 200, cache 931); https://cks.nice.org.uk/topics/cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cancer-nhs-coverage",
+      "text": "Not written as claims in this record: cancer types and their treatment; screening; research gaps. The WHO fact sheet and health topic and the MedlinePlus cancer page were read for this item but are not listed indexes for it, so they are not used.",
+      "source_ids": [
+        "src-nhs-cancer-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cancer.html (HTTP 200, cache 930); https://www.nhs.uk/conditions/cancer/ (HTTP 200, cache 391); https://www.who.int/news-room/fact-sheets/detail/cancer (HTTP 200, cache 164); https://www.who.int/health-topics/cancer (HTTP 200, cache 931); https://cks.nice.org.uk/topics/cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cancer-nhs-n",
+      "title": "Cancer (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cancer/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 391).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
