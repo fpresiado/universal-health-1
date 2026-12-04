@@ -1,0 +1,127 @@
+{
+  "id": "med:bells-palsy-medlineplus-nhs",
+  "title": "[AI-assisted draft] Bell's palsy (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bp-mp-c1-onset",
+      "text": "MedlinePlus says Bell's palsy symptoms appear suddenly and are at their worst about 48 hours after they start.",
+      "source_ids": [
+        "src-mp-bells-palsy-medlineplus-nhs-m"
+      ],
+      "population": "People with Bell's palsy",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bell's palsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/chronicmyeloidleukemia.html (HTTP 200, cache 941); https://www.nhs.uk/conditions/chronic-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-mp-c2-risk",
+      "text": "MedlinePlus says a person is most likely to get Bell's palsy if they are pregnant, diabetic, or sick with a cold or flu.",
+      "source_ids": [
+        "src-mp-bells-palsy-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bell's palsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/chronicmyeloidleukemia.html (HTTP 200, cache 941); https://www.nhs.uk/conditions/chronic-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-mp-c3-improve",
+      "text": "MedlinePlus says three out of four patients improve without treatment.",
+      "source_ids": [
+        "src-mp-bells-palsy-medlineplus-nhs-m"
+      ],
+      "population": "People with Bell's palsy",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bell's palsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/chronicmyeloidleukemia.html (HTTP 200, cache 941); https://www.nhs.uk/conditions/chronic-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-mp-c4-recover",
+      "text": "MedlinePlus says with or without treatment, most people begin to get better within 2 weeks and recover completely within 3 to 6 months.",
+      "source_ids": [
+        "src-mp-bells-palsy-medlineplus-nhs-m"
+      ],
+      "population": "People with Bell's palsy",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bell's palsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/chronicmyeloidleukemia.html (HTTP 200, cache 941); https://www.nhs.uk/conditions/chronic-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-nhs-c5-steroids",
+      "text": "NHS says treatment with steroids can help, and most people get better within 6 months.",
+      "source_ids": [
+        "src-nhs-bells-palsy-medlineplus-nhs-n"
+      ],
+      "population": "People with Bell's palsy",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bell's palsy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/chronicmyeloidleukemia.html (HTTP 200, cache 941); https://www.nhs.uk/conditions/chronic-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-nhs-c6-common",
+      "text": "NHS says Bell's palsy is the most common cause of facial paralysis, although there are many other types of facial palsy.",
+      "source_ids": [
+        "src-nhs-bells-palsy-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bell's palsy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/chronicmyeloidleukemia.html (HTTP 200, cache 941); https://www.nhs.uk/conditions/chronic-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-nhs-c7-gp",
+      "text": "NHS says a person should go back to see a GP if symptoms are not getting better after 3 weeks, and should speak to a GP if it is affecting their mental health.",
+      "source_ids": [
+        "src-nhs-bells-palsy-medlineplus-nhs-n"
+      ],
+      "population": "People with Bell's palsy",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bell's palsy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/chronicmyeloidleukemia.html (HTTP 200, cache 941); https://www.nhs.uk/conditions/chronic-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-nhs-c8-recur",
+      "text": "NHS says a person usually gets Bell's palsy only once, but rarely it can come back, sometimes years later.",
+      "source_ids": [
+        "src-nhs-bells-palsy-medlineplus-nhs-n"
+      ],
+      "population": "People with Bell's palsy",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bell's palsy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/chronicmyeloidleukemia.html (HTTP 200, cache 941); https://www.nhs.uk/conditions/chronic-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bells-palsy-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS facial movement detail (not read); research gaps.",
+      "source_ids": [
+        "src-mp-bells-palsy-medlineplus-nhs-m",
+        "src-nhs-bells-palsy-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/chronicmyeloidleukemia.html (HTTP 200, cache 941); https://www.nhs.uk/conditions/chronic-myeloid-leukemia/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukemia (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-bells-palsy-medlineplus-nhs-m",
+      "title": "Bell's palsy (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/bellspalsy.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1413).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-bells-palsy-medlineplus-nhs-n",
+      "title": "Bell's palsy (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bells-palsy/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1414).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

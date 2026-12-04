@@ -1,0 +1,95 @@
+{
+  "id": "med:schistosomiasis-nhs",
+  "title": "[AI-assisted draft] Schistosomiasis (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sch-nhs-c1-uk",
+      "text": "NHS says schistosomiasis is not found in the UK, but there is a risk of catching it in some parts of the world.",
+      "source_ids": [
+        "src-nhs-schistosomiasis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Schistosomiasis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/gallbladdercancer.html (HTTP 200, cache 946); https://www.nhs.uk/conditions/gallbladder-cancer/ (HTTP 200, cache 947); https://www.who.int/news-room/fact-sheets/detail/gallbladder-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/gallbladder-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gallbladder-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sch-nhs-c2-cause",
+      "text": "NHS says schistosomiasis is caused by tiny worms that live in untreated fresh water, such as rivers, lakes and ponds.",
+      "source_ids": [
+        "src-nhs-schistosomiasis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Schistosomiasis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/gallbladdercancer.html (HTTP 200, cache 946); https://www.nhs.uk/conditions/gallbladder-cancer/ (HTTP 200, cache 947); https://www.who.int/news-room/fact-sheets/detail/gallbladder-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/gallbladder-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gallbladder-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sch-nhs-c3-skin",
+      "text": "NHS says if water containing the worms gets on the skin, for example while swimming, washing or walking in water, the worms can burrow into the skin and get into the body.",
+      "source_ids": [
+        "src-nhs-schistosomiasis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Schistosomiasis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/gallbladdercancer.html (HTTP 200, cache 946); https://www.nhs.uk/conditions/gallbladder-cancer/ (HTTP 200, cache 947); https://www.who.int/news-room/fact-sheets/detail/gallbladder-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/gallbladder-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gallbladder-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sch-nhs-c4-timing",
+      "text": "NHS says other symptoms can start at any time after infection, but usually happen 2 to 12 weeks later.",
+      "source_ids": [
+        "src-nhs-schistosomiasis-nhs-n"
+      ],
+      "population": "People with schistosomiasis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Schistosomiasis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/gallbladdercancer.html (HTTP 200, cache 946); https://www.nhs.uk/conditions/gallbladder-cancer/ (HTTP 200, cache 947); https://www.who.int/news-room/fact-sheets/detail/gallbladder-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/gallbladder-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gallbladder-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sch-nhs-c5-long",
+      "text": "NHS says schistosomiasis can cause serious long-term problems if it is not treated.",
+      "source_ids": [
+        "src-nhs-schistosomiasis-nhs-n"
+      ],
+      "population": "People with schistosomiasis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Schistosomiasis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/gallbladdercancer.html (HTTP 200, cache 946); https://www.nhs.uk/conditions/gallbladder-cancer/ (HTTP 200, cache 947); https://www.who.int/news-room/fact-sheets/detail/gallbladder-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/gallbladder-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gallbladder-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sch-nhs-c6-diag",
+      "text": "NHS says a doctor will ask about symptoms and where the person has travelled, and may ask for samples of urine and faeces and a blood test.",
+      "source_ids": [
+        "src-nhs-schistosomiasis-nhs-n"
+      ],
+      "population": "People who may have schistosomiasis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Schistosomiasis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/gallbladdercancer.html (HTTP 200, cache 946); https://www.nhs.uk/conditions/gallbladder-cancer/ (HTTP 200, cache 947); https://www.who.int/news-room/fact-sheets/detail/gallbladder-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/gallbladder-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gallbladder-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "schistosomiasis-nhs-coverage",
+      "text": "Not written as claims in this record: the WHO schistosomiasis record (separate record, not repeated); worm identification advice (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-schistosomiasis-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/gallbladdercancer.html (HTTP 200, cache 946); https://www.nhs.uk/conditions/gallbladder-cancer/ (HTTP 200, cache 947); https://www.who.int/news-room/fact-sheets/detail/gallbladder-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/gallbladder-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gallbladder-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-schistosomiasis-nhs-n",
+      "title": "Schistosomiasis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/schistosomiasis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1418).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

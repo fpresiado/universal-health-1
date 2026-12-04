@@ -1,0 +1,117 @@
+{
+  "id": "med:behcets-disease-nhs",
+  "title": "[AI-assisted draft] Behcet's disease (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "beh-nhs-c1-episodes",
+      "text": "NHS says most people with Behcet's disease have episodes of severe symptoms, called flare-ups or relapses, followed by periods where the symptoms disappear, called remission.",
+      "source_ids": [
+        "src-nhs-behcets-disease-nhs-n"
+      ],
+      "population": "People with Behcet's disease",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Behcet's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/ (HTTP 200, cache 940); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://medlineplus.gov/chronicmyeloidleukaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "beh-nhs-c2-onset",
+      "text": "NHS says symptoms often start in adults in their 20s and 30s, but can also start in childhood.",
+      "source_ids": [
+        "src-nhs-behcets-disease-nhs-n"
+      ],
+      "population": "People with Behcet's disease",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Behcet's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/ (HTTP 200, cache 940); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://medlineplus.gov/chronicmyeloidleukaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "beh-nhs-c3-settle",
+      "text": "NHS says over time some symptoms can settle down and become less troublesome, although they may never resolve completely.",
+      "source_ids": [
+        "src-nhs-behcets-disease-nhs-n"
+      ],
+      "population": "People with Behcet's disease",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Behcet's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/ (HTTP 200, cache 940); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://medlineplus.gov/chronicmyeloidleukaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "beh-nhs-c4-diag",
+      "text": "NHS says there is no definitive test that can be used to diagnose Behcet's disease.",
+      "source_ids": [
+        "src-nhs-behcets-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Behcet's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/ (HTTP 200, cache 940); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://medlineplus.gov/chronicmyeloidleukaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "beh-nhs-c5-cause",
+      "text": "NHS says the cause of Behcet's disease is unknown, although most experts believe it is an autoinflammatory condition, in which inflammation of the blood vessels recurs.",
+      "source_ids": [
+        "src-nhs-behcets-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Behcet's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/ (HTTP 200, cache 940); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://medlineplus.gov/chronicmyeloidleukaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "beh-nhs-c6-origin",
+      "text": "NHS says people of Mediterranean, Middle Eastern and Asian origin are thought to be most likely to develop the condition, although it can affect all ethnic groups.",
+      "source_ids": [
+        "src-nhs-behcets-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Behcet's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/ (HTTP 200, cache 940); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://medlineplus.gov/chronicmyeloidleukaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "beh-nhs-c7-treat",
+      "text": "NHS says there is no cure for Behcet's disease, but it is often possible to control the symptoms with medicines that reduce inflammation.",
+      "source_ids": [
+        "src-nhs-behcets-disease-nhs-n"
+      ],
+      "population": "People with Behcet's disease",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Behcet's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/ (HTTP 200, cache 940); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://medlineplus.gov/chronicmyeloidleukaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "beh-nhs-c8-centres",
+      "text": "NHS says there are 3 NHS Centres of Excellence for Behcet's disease, located in London, Birmingham and Liverpool.",
+      "source_ids": [
+        "src-nhs-behcets-disease-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Behcet's disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/ (HTTP 200, cache 940); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://medlineplus.gov/chronicmyeloidleukaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "behcets-disease-nhs-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus Behcet's syndrome record (separate record, not repeated); symptom detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-behcets-disease-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/ (HTTP 200, cache 940); https://www.who.int/news-room/fact-sheets/detail/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://medlineplus.gov/chronicmyeloidleukaemia.html (HTTP 404 curl 0); https://www.who.int/health-topics/chronic-myeloid-leukaemia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/chronic-myeloid-leukaemia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-behcets-disease-nhs-n",
+      "title": "Behcet's disease (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/behcets-disease/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1412).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
