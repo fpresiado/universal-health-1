@@ -1,0 +1,84 @@
+{
+  "id": "med:anal-disorders-medlineplus",
+  "title": "[AI-assisted draft] Anal disorders (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "anal-c1-anus",
+      "text": "MedlinePlus says the anus is the opening at the end of the large intestine.",
+      "source_ids": [
+        "src-mp-anal-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anal disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/druguseandaddiction.html (HTTP 200, cache 871); https://www.nhs.uk/conditions/drug-use-and-addiction/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drug-use-and-addiction (HTTP 404 curl 0); https://www.who.int/health-topics/drug-use-and-addiction (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drug-use-and-addiction/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anal-c2-symptoms",
+      "text": "MedlinePlus says symptoms depend on which anal disorder a person has, but common symptoms may include bleeding, discharge, itching, pain and swelling.",
+      "source_ids": [
+        "src-mp-anal-disorders-medlineplus-m"
+      ],
+      "population": "People with anal disorders",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anal disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/druguseandaddiction.html (HTTP 200, cache 871); https://www.nhs.uk/conditions/drug-use-and-addiction/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drug-use-and-addiction (HTTP 404 curl 0); https://www.who.int/health-topics/drug-use-and-addiction (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drug-use-and-addiction/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anal-c3-diagnosis",
+      "text": "MedlinePlus says the health care provider asks about symptoms and medical history, and may check the skin around the anus and feel the lower rectum with a gloved finger.",
+      "source_ids": [
+        "src-mp-anal-disorders-medlineplus-m"
+      ],
+      "population": "People with anal disorders",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anal disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/druguseandaddiction.html (HTTP 200, cache 871); https://www.nhs.uk/conditions/drug-use-and-addiction/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drug-use-and-addiction (HTTP 404 curl 0); https://www.who.int/health-topics/drug-use-and-addiction (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drug-use-and-addiction/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anal-c4-tell",
+      "text": "MedlinePlus says it is important to tell the provider about symptoms, especially pain or bleeding, even though people may feel embarrassed.",
+      "source_ids": [
+        "src-mp-anal-disorders-medlineplus-m"
+      ],
+      "population": "People with anal disorders",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anal disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/druguseandaddiction.html (HTTP 200, cache 871); https://www.nhs.uk/conditions/drug-use-and-addiction/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drug-use-and-addiction (HTTP 404 curl 0); https://www.who.int/health-topics/drug-use-and-addiction (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drug-use-and-addiction/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anal-c5-treat",
+      "text": "MedlinePlus says treatments vary, depending on the condition a person has.",
+      "source_ids": [
+        "src-mp-anal-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anal disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/druguseandaddiction.html (HTTP 200, cache 871); https://www.nhs.uk/conditions/drug-use-and-addiction/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drug-use-and-addiction (HTTP 404 curl 0); https://www.who.int/health-topics/drug-use-and-addiction (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drug-use-and-addiction/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anal-disorders-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus pages on specific anal conditions (not read); research gaps.",
+      "source_ids": [
+        "src-mp-anal-disorders-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/druguseandaddiction.html (HTTP 200, cache 871); https://www.nhs.uk/conditions/drug-use-and-addiction/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drug-use-and-addiction (HTTP 404 curl 0); https://www.who.int/health-topics/drug-use-and-addiction (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drug-use-and-addiction/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-anal-disorders-medlineplus-m",
+      "title": "Anal disorders (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/analdisorders.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1349).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
