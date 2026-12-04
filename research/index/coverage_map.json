@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "2fa616f",
+ "generated_from_commit": "8e35199",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -168,8 +168,10 @@
    "slug": "acid-and-chemical-burns",
    "name": "Acid and chemical burns",
    "url": "https://www.nhs.uk/conditions/acid-and-chemical-burns/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:acid-and-chemical-burns"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -500,8 +502,10 @@
    "slug": "anabolic-steroid-misuse",
    "name": "Anabolic steroid misuse",
    "url": "https://www.nhs.uk/conditions/anabolic-steroid-misuse/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:anabolic-steroid-misuse"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -610,8 +614,10 @@
    "slug": "animal-and-human-bites",
    "name": "Animal and human bites",
    "url": "https://www.nhs.uk/conditions/animal-and-human-bites/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:animal-and-human-bites"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "poisoning",
@@ -658,8 +664,10 @@
    "slug": "appendicitis",
    "name": "Appendicitis",
    "url": "https://www.nhs.uk/conditions/appendicitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:appendicitis"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -1187,7 +1195,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:childhood-brain-tumours"
+   ],
    "safety": "cancer",
    "body_system": "cancer"
   },
@@ -1698,8 +1708,10 @@
    "slug": "childhood-cataracts",
    "name": "Childhood cataracts",
    "url": "https://www.nhs.uk/conditions/childhood-cataracts/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:childhood-cataracts"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -2132,8 +2144,10 @@
    "slug": "croup",
    "name": "Croup",
    "url": "https://www.nhs.uk/conditions/croup/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:croup"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -2326,8 +2340,10 @@
    "slug": "developmental-coordination-disorder-dyspraxia",
    "name": "Developmental co-ordination disorder (dyspraxia) in children",
    "url": "https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:developmental-coordination-disorder"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -2341,7 +2357,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:developmental-coordination-disorder"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -2560,8 +2578,10 @@
    "slug": "dyslexia-in-children",
    "name": "Dyslexia in children",
    "url": "https://www.nhs.uk/conditions/dyslexia-in-children/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dyslexia-children"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -2644,8 +2664,10 @@
    "slug": "ectopic-pregnancy",
    "name": "Ectopic pregnancy",
    "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ectopic-pregnancy"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -2944,8 +2966,10 @@
    "slug": "febrile-seizures",
    "name": "Febrile seizures",
    "url": "https://www.nhs.uk/conditions/febrile-seizures/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:febrile-seizures"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -3666,8 +3690,10 @@
    "slug": "heat-exhaustion-heatstroke",
    "name": "Heat exhaustion and heatstroke",
    "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heat-exhaustion-and-heatstroke"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -3766,8 +3792,10 @@
    "slug": "hereditary-haemorrahagic-telangiectasia",
    "name": "Hereditary haemorrhagic telangiectasia (HHT)",
    "url": "https://www.nhs.uk/conditions/hereditary-haemorrahagic-telangiectasia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hereditary-haemorrhagic-telangiectasia"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -3891,7 +3919,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:high-cholesterol-children-teens"
+   ],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -4040,8 +4070,10 @@
    "slug": "hypothermia",
    "name": "Hypothermia",
    "url": "https://www.nhs.uk/conditions/hypothermia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hypothermia"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -4250,8 +4282,10 @@
    "slug": "jaundice-in-babies",
    "name": "Jaundice in babies",
    "url": "https://www.nhs.uk/conditions/jaundice-in-babies/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:jaundice-babies"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -4690,6 +4724,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:blood-pressure-medicines",
+    "med:high-blood-pressure-in-pregnancy",
     "med:hypertension-adult",
     "med:pre-eclampsia"
    ],
@@ -5063,8 +5099,10 @@
    "slug": "molar-pregnancy",
    "name": "Molar pregnancy",
    "url": "https://www.nhs.uk/conditions/molar-pregnancy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:molar-pregnancy"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -5355,8 +5393,10 @@
    "slug": "neonatal-herpes",
    "name": "Herpes in babies, see Neonatal herpes (herpes in a baby)",
    "url": "https://www.nhs.uk/conditions/neonatal-herpes/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:neonatal-herpes"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -5367,8 +5407,10 @@
    "slug": "neonatal-respiratory-distress-syndrome",
    "name": "Newborn respiratory distress syndrome",
    "url": "https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:newborn-respiratory-distress-syndrome"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -6418,12 +6460,12 @@
    "slug": "reflux-in-babies",
    "name": "Acid reflux in babies, see Reflux in babies",
    "url": "https://www.nhs.uk/conditions/reflux-in-babies/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:gastro-oesophageal-reflux-disease"
+   "covered": true,
+   "cited_by": [
+    "med:reflux-in-babies"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "digestive system"
   },
@@ -6504,8 +6546,10 @@
    "slug": "retinoblastoma",
    "name": "Eye cancer in children, see Retinoblastoma",
    "url": "https://www.nhs.uk/conditions/retinoblastoma/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:retinoblastoma"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -6540,8 +6584,10 @@
    "slug": "rhesus-disease-hdfn",
    "name": "Haemolytic disease of the fetus and newborn (HDFN)",
    "url": "https://www.nhs.uk/conditions/rhesus-disease-hdfn/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:haemolytic-disease-fetus-newborn"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -6760,8 +6806,10 @@
    "slug": "sepsis",
    "name": "Sepsis",
    "url": "https://www.nhs.uk/conditions/sepsis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sepsis"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -7212,8 +7260,10 @@
    "slug": "subarachnoid-haemorrhage",
    "name": "Brain haemorrhage, see Subarachnoid haemorrhage",
    "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:subarachnoid-haemorrhage"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -7542,8 +7592,10 @@
    "slug": "toxic-shock-syndrome",
    "name": "Toxic shock syndrome",
    "url": "https://www.nhs.uk/conditions/toxic-shock-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:toxic-shock-syndrome"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -8108,6 +8160,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:child-mental-health",
+    "med:mental-health-in-emergencies",
     "med:postnatal-care"
    ],
    "safety": "mental health",
@@ -8118,8 +8172,10 @@
    "slug": "adolescent-pregnancy",
    "name": "Adolescent pregnancy",
    "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:adolescent-pregnancy"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -8198,8 +8254,10 @@
    "slug": "animal-bites",
    "name": "Animal bites",
    "url": "https://www.who.int/news-room/fact-sheets/detail/animal-bites",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:animal-bites"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "poisoning",
@@ -8338,8 +8396,10 @@
    "slug": "birth-defects",
    "name": "Congenital disorders",
    "url": "https://www.who.int/news-room/fact-sheets/detail/birth-defects",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:birth-defects"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8466,8 +8526,10 @@
    "slug": "cancer-in-children",
    "name": "Childhood cancer",
    "url": "https://www.who.int/news-room/fact-sheets/detail/cancer-in-children",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:childhood-cancer"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -8571,7 +8633,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:childrens-health"
+   ],
    "safety": "infant/child",
    "body_system": "not classified by keyword rules"
   },
@@ -8758,8 +8822,10 @@
    "slug": "corporal-punishment-and-health",
    "name": "Corporal punishment of children and health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:corporal-punishment-of-children"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -8770,8 +8836,10 @@
    "slug": "crimean-congo-haemorrhagic-fever",
    "name": "Crimean-Congo haemorrhagic fever",
    "url": "https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:crimean-congo-haemorrhagic-fever"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -9040,8 +9108,10 @@
    "slug": "emergency-contraception",
    "name": "Emergency contraception",
    "url": "https://www.who.int/news-room/fact-sheets/detail/emergency-contraception",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:emergency-contraception"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -9078,8 +9148,10 @@
    "slug": "essential-medicines",
    "name": "Essential medicines",
    "url": "https://www.who.int/news-room/fact-sheets/detail/essential-medicines",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:essential-medicines"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -9268,7 +9340,8 @@
    "manual_alias_records": [],
    "title_candidates": [
     "med:advance-directives",
-    "med:postnatal-care"
+    "med:postnatal-care",
+    "med:pregnancy-overview"
    ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
@@ -9406,8 +9479,10 @@
    "slug": "hiv-drug-resistance",
    "name": "HIV drug resistance",
    "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-drug-resistance",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hiv-drug-resistance"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -9768,8 +9843,10 @@
    "slug": "maternal-mortality",
    "name": "Maternal mortality",
    "url": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:maternal-mortality"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -9851,6 +9928,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:child-mental-health",
+    "med:mental-health-in-emergencies",
     "med:postnatal-care"
    ],
    "safety": "mental health",
@@ -9861,12 +9940,12 @@
    "slug": "mental-health-in-emergencies",
    "name": "Mental health in emergencies",
    "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:postnatal-care"
+   "covered": true,
+   "cited_by": [
+    "med:mental-health-in-emergencies"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "emergency",
    "body_system": "mental and behavioural"
   },
@@ -9891,6 +9970,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:child-mental-health",
+    "med:mental-health-in-emergencies",
     "med:postnatal-care"
    ],
    "safety": "mental health",
@@ -9949,8 +10030,10 @@
    "slug": "multi-drug-resistant-gonorrhoea",
    "name": "Multi-drug resistant gonorrhoea",
    "url": "https://www.who.int/news-room/fact-sheets/detail/multi-drug-resistant-gonorrhoea",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:multidrug-resistant-gonorrhoea"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -10026,8 +10109,10 @@
    "slug": "newborn-mortality",
    "name": "Newborn mortality",
    "url": "https://www.who.int/news-room/fact-sheets/detail/newborn-mortality",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:newborn-mortality"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -10112,8 +10197,10 @@
    "slug": "older-children-and-young-adolescent-mortality-",
    "name": "Older children and young adolescent mortality (5 to 14 years)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality-",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:older-children-young-adolescent-mortality"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -10148,8 +10235,10 @@
    "slug": "opioid-overdose",
    "name": "Opioid overdose",
    "url": "https://www.who.int/news-room/fact-sheets/detail/opioid-overdose",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:opioid-overdose"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -10368,8 +10457,10 @@
    "slug": "pre-eclampsia",
    "name": "Pre-eclampsia",
    "url": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pre-eclampsia-who-fact-sheet"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -10411,7 +10502,8 @@
    "manual_alias_records": [],
    "title_candidates": [
     "med:advance-directives",
-    "med:postnatal-care"
+    "med:postnatal-care",
+    "med:pregnancy-overview"
    ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
@@ -10672,8 +10764,10 @@
    "slug": "sepsis",
    "name": "Sepsis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sepsis"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -11062,8 +11156,10 @@
    "slug": "violence-against-children",
    "name": "Violence against children",
    "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-children",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:violence-against-children"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -11077,7 +11173,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:violence-against-children"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -11451,7 +11549,8 @@
     "med:alcohol-use-disorders",
     "med:depression",
     "med:generalised-anxiety-disorder",
-    "med:obsessive-compulsive-disorder"
+    "med:obsessive-compulsive-disorder",
+    "med:opioid-use-disorder-treatment"
    ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
@@ -11549,8 +11648,10 @@
    "slug": "anabolicsteroids",
    "name": "Anabolic Steroids",
    "url": "https://medlineplus.gov/anabolicsteroids.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:anabolic-steroids"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -11671,8 +11772,10 @@
    "slug": "animalbites",
    "name": "Animal Bites",
    "url": "https://medlineplus.gov/animalbites.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:animal-bites"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "poisoning",
@@ -11731,8 +11834,10 @@
    "slug": "antibioticresistance",
    "name": "Antibiotic Resistance",
    "url": "https://medlineplus.gov/antibioticresistance.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:antibiotic-resistance"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -11743,8 +11848,10 @@
    "slug": "antibiotics",
    "name": "Antibiotics",
    "url": "https://medlineplus.gov/antibiotics.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:antibiotics"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -11755,8 +11862,10 @@
    "slug": "antidepressants",
    "name": "Antidepressants",
    "url": "https://medlineplus.gov/antidepressants.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:antidepressants"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -11829,8 +11938,10 @@
    "slug": "appendicitis",
    "name": "Appendicitis",
    "url": "https://medlineplus.gov/appendicitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:appendicitis"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -12103,8 +12214,10 @@
    "slug": "babyhealthcheckup",
    "name": "Baby Health Checkup",
    "url": "https://medlineplus.gov/babyhealthcheckup.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:baby-health-checkup"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -12355,14 +12468,14 @@
    "slug": "birthdefects",
    "name": "Birth Defects",
    "url": "https://medlineplus.gov/birthdefects.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:birth-defects"
+   ],
    "manual_alias_records": [
     "med:congenital-anomalies"
    ],
-   "title_candidates": [
-    "med:congenital-anomalies"
-   ],
+   "title_candidates": [],
    "safety": "pregnancy",
    "body_system": "pregnancy and childbirth"
   },
@@ -12383,8 +12496,10 @@
    "slug": "birthweight",
    "name": "Birth Weight",
    "url": "https://medlineplus.gov/birthweight.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:birth-weight"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -12419,8 +12534,10 @@
    "slug": "bleeding",
    "name": "Bleeding",
    "url": "https://medlineplus.gov/bleeding.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bleeding"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -12431,8 +12548,10 @@
    "slug": "bleedingdisorders",
    "name": "Bleeding Disorders",
    "url": "https://medlineplus.gov/bleedingdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bleeding-disorders"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -12517,13 +12636,12 @@
    "slug": "bloodpressuremedicines",
    "name": "Blood Pressure Medicines",
    "url": "https://medlineplus.gov/bloodpressuremedicines.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:hypertension-adult",
-    "med:pre-eclampsia"
+   "covered": true,
+   "cited_by": [
+    "med:blood-pressure-medicines"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "medication",
    "body_system": "heart and circulation"
   },
@@ -12995,7 +13113,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:retinoblastoma"
+   ],
    "safety": "infant/child",
    "body_system": "cancer"
   },
@@ -13310,8 +13430,10 @@
    "slug": "cesareandelivery",
    "name": "Cesarean Delivery",
    "url": "https://medlineplus.gov/cesareandelivery.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:caesarean-delivery"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -13346,8 +13468,10 @@
    "slug": "chemicalemergencies",
    "name": "Chemical Emergencies",
    "url": "https://medlineplus.gov/chemicalemergencies.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chemical-emergencies"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -13436,8 +13560,10 @@
    "slug": "childbehaviordisorders",
    "name": "Child Behavior Disorders",
    "url": "https://medlineplus.gov/childbehaviordisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:child-behaviour-disorders"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13448,8 +13574,10 @@
    "slug": "childbirth",
    "name": "Childbirth",
    "url": "https://medlineplus.gov/childbirth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:childbirth"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13460,8 +13588,10 @@
    "slug": "childbirthproblems",
    "name": "Childbirth Problems",
    "url": "https://medlineplus.gov/childbirthproblems.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:childbirth-problems"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13472,8 +13602,10 @@
    "slug": "childdentalhealth",
    "name": "Child Dental Health",
    "url": "https://medlineplus.gov/childdentalhealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:child-dental-health"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13484,8 +13616,10 @@
    "slug": "childdevelopment",
    "name": "Child Development",
    "url": "https://medlineplus.gov/childdevelopment.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:child-development"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13496,8 +13630,10 @@
    "slug": "childhoodbraintumors",
    "name": "Childhood Brain Tumors",
    "url": "https://medlineplus.gov/childhoodbraintumors.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:childhood-brain-tumours"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13508,8 +13644,10 @@
    "slug": "childhoodleukemia",
    "name": "Childhood Leukemia",
    "url": "https://medlineplus.gov/childhoodleukemia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:childhood-leukaemia"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13520,8 +13658,10 @@
    "slug": "childhoodvaccines",
    "name": "Childhood Vaccines",
    "url": "https://medlineplus.gov/childhoodvaccines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:childhood-vaccines"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13532,12 +13672,12 @@
    "slug": "childmentalhealth",
    "name": "Child Mental Health",
    "url": "https://medlineplus.gov/childmentalhealth.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:postnatal-care"
+   "covered": true,
+   "cited_by": [
+    "med:child-mental-health"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "mental and behavioural"
   },
@@ -13546,8 +13686,10 @@
    "slug": "childnutrition",
    "name": "Child Nutrition",
    "url": "https://medlineplus.gov/childnutrition.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:child-nutrition"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13558,8 +13700,10 @@
    "slug": "childrenshealth",
    "name": "Children's Health",
    "url": "https://medlineplus.gov/childrenshealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:childrens-health"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13570,8 +13714,10 @@
    "slug": "childsafety",
    "name": "Child Safety",
    "url": "https://medlineplus.gov/childsafety.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:child-safety"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13582,12 +13728,12 @@
    "slug": "childsexualabuse",
    "name": "Child Sexual Abuse",
    "url": "https://medlineplus.gov/childsexualabuse.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:child-abuse"
+   "covered": true,
+   "cited_by": [
+    "med:child-sexual-abuse"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "reproductive and sexual health"
   },
@@ -13670,8 +13816,10 @@
    "slug": "cholesterolmedicines",
    "name": "Cholesterol Medicines",
    "url": "https://medlineplus.gov/cholesterolmedicines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cholesterol-medicines"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -13847,8 +13995,10 @@
    "slug": "clubdrugs",
    "name": "Club Drugs",
    "url": "https://medlineplus.gov/clubdrugs.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:club-drugs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -13883,8 +14033,10 @@
    "slug": "coldandcoughmedicines",
    "name": "Cold and Cough Medicines",
    "url": "https://medlineplus.gov/coldandcoughmedicines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cold-and-cough-medicines"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -14018,8 +14170,10 @@
    "slug": "commoninfantandnewbornproblems",
    "name": "Common Infant and Newborn Problems",
    "url": "https://medlineplus.gov/commoninfantandnewbornproblems.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:common-infant-and-newborn-problems"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -14030,12 +14184,12 @@
    "slug": "complementaryandintegrativemedicine",
    "name": "Complementary and Integrative Medicine",
    "url": "https://medlineplus.gov/complementaryandintegrativemedicine.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:complementary-and-alternative-medicine"
+   "covered": true,
+   "cited_by": [
+    "med:complementary-and-integrative-medicine"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "medication",
    "body_system": "not classified by keyword rules"
   },
@@ -14068,8 +14222,10 @@
    "slug": "concussion",
    "name": "Concussion",
    "url": "https://medlineplus.gov/concussion.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:concussion"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -14252,8 +14408,10 @@
    "slug": "covid19vaccines",
    "name": "COVID-19 Vaccines",
    "url": "https://medlineplus.gov/covid19vaccines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:covid-19-vaccines"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -14324,8 +14482,10 @@
    "slug": "croup",
    "name": "Croup",
    "url": "https://medlineplus.gov/croup.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:croup"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -14503,7 +14663,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:child-dental-health"
+   ],
    "safety": "other",
    "body_system": "mouth and teeth"
   },
@@ -14580,8 +14742,10 @@
    "slug": "diabetesandpregnancy",
    "name": "Diabetes and Pregnancy",
    "url": "https://medlineplus.gov/diabetesandpregnancy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diabetes-and-pregnancy"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -14608,8 +14772,10 @@
    "slug": "diabetesinchildrenandteens",
    "name": "Diabetes in Children and Teens",
    "url": "https://medlineplus.gov/diabetesinchildrenandteens.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diabetes-children-teens"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -14632,8 +14798,10 @@
    "slug": "diabetesmedicines",
    "name": "Diabetes Medicines",
    "url": "https://medlineplus.gov/diabetesmedicines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:diabetes-medicines"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -14980,8 +15148,10 @@
    "slug": "drugreactions",
    "name": "Drug Reactions",
    "url": "https://medlineplus.gov/drugreactions.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:drug-reactions"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -14992,12 +15162,12 @@
    "slug": "drugsafety",
    "name": "Drug Safety",
    "url": "https://medlineplus.gov/drugsafety.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:st-johns-wort"
+   "covered": true,
+   "cited_by": [
+    "med:drug-safety"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "medication",
    "body_system": "not classified by keyword rules"
   },
@@ -15006,12 +15176,12 @@
    "slug": "drugsandyoungpeople",
    "name": "Drugs and Young People",
    "url": "https://medlineplus.gov/drugsandyoungpeople.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:obesity-children-young-people"
+   "covered": true,
+   "cited_by": [
+    "med:drugs-and-young-people"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "not classified by keyword rules"
   },
@@ -15020,12 +15190,12 @@
    "slug": "druguseandaddiction",
    "name": "Drug Use and Addiction",
    "url": "https://medlineplus.gov/druguseandaddiction.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:drug-use-and-addiction"
+   "covered": true,
+   "cited_by": [
+    "med:drug-use-and-addiction-overview"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "medication",
    "body_system": "mental and behavioural"
   },
@@ -15168,8 +15338,10 @@
    "slug": "ectopicpregnancy",
    "name": "Ectopic Pregnancy",
    "url": "https://medlineplus.gov/ectopicpregnancy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ectopic-pregnancy"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -15268,8 +15440,10 @@
    "slug": "emergencymedicalservices",
    "name": "Emergency Medical Services",
    "url": "https://medlineplus.gov/emergencymedicalservices.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:emergency-medical-services"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -15514,8 +15688,10 @@
    "slug": "exerciseforchildren",
    "name": "Exercise for Children",
    "url": "https://medlineplus.gov/exerciseforchildren.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:exercise-for-children"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -16135,8 +16311,10 @@
    "slug": "gastrointestinalbleeding",
    "name": "Gastrointestinal Bleeding",
    "url": "https://medlineplus.gov/gastrointestinalbleeding.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gastrointestinal-bleeding"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -16589,8 +16767,10 @@
    "slug": "hearingproblemsinchildren",
    "name": "Hearing Problems in Children",
    "url": "https://medlineplus.gov/hearingproblemsinchildren.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hearing-problems-children"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -16774,8 +16954,10 @@
    "slug": "hemorrhagicfevers",
    "name": "Hemorrhagic Fevers",
    "url": "https://medlineplus.gov/hemorrhagicfevers.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:haemorrhagic-fevers"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -16858,8 +17040,10 @@
    "slug": "herbalmedicine",
    "name": "Herbal Medicine",
    "url": "https://medlineplus.gov/herbalmedicine.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:herbal-medicine"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -16968,13 +17152,12 @@
    "slug": "highbloodpressureinpregnancy",
    "name": "High Blood Pressure in Pregnancy",
    "url": "https://medlineplus.gov/highbloodpressureinpregnancy.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:hypertension-adult",
-    "med:pre-eclampsia"
+   "covered": true,
+   "cited_by": [
+    "med:high-blood-pressure-in-pregnancy"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "pregnancy",
    "body_system": "pregnancy and childbirth"
   },
@@ -16983,8 +17166,10 @@
    "slug": "highcholesterolinchildrenandteens",
    "name": "High Cholesterol in Children and Teens",
    "url": "https://medlineplus.gov/highcholesterolinchildrenandteens.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:high-cholesterol-children-teens"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -17055,8 +17240,10 @@
    "slug": "hivandpregnancy",
    "name": "HIV and Pregnancy",
    "url": "https://medlineplus.gov/hivandpregnancy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hiv-and-pregnancy"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -17093,8 +17280,10 @@
    "slug": "hivmedicines",
    "name": "HIV Medicines",
    "url": "https://medlineplus.gov/hivmedicines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hiv-medicines"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -17219,6 +17408,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:child-mental-health",
+    "med:mental-health-in-emergencies",
     "med:postnatal-care"
    ],
    "safety": "mental health",
@@ -17281,6 +17472,7 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:high-blood-pressure-in-pregnancy",
     "med:hypertension-adult",
     "med:pre-eclampsia"
    ],
@@ -17378,8 +17570,10 @@
    "slug": "hypothermia",
    "name": "Hypothermia",
    "url": "https://medlineplus.gov/hypothermia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hypothermia"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -17474,12 +17668,12 @@
    "slug": "infantandnewborncare",
    "name": "Infant and Newborn Care",
    "url": "https://medlineplus.gov/infantandnewborncare.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:preterm-birth"
+   "covered": true,
+   "cited_by": [
+    "med:infant-and-newborn-care"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "not classified by keyword rules"
   },
@@ -17488,8 +17682,10 @@
    "slug": "infantandnewborndevelopment",
    "name": "Infant and Newborn Development",
    "url": "https://medlineplus.gov/infantandnewborndevelopment.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:infant-and-newborn-development"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -17500,8 +17696,10 @@
    "slug": "infantandnewbornnutrition",
    "name": "Infant and Newborn Nutrition",
    "url": "https://medlineplus.gov/infantandnewbornnutrition.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:infant-and-newborn-nutrition"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -17524,8 +17722,10 @@
    "slug": "infectionsandpregnancy",
    "name": "Infections and Pregnancy",
    "url": "https://medlineplus.gov/infectionsandpregnancy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:infections-and-pregnancy"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -18216,6 +18416,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:blood-pressure-medicines",
+    "med:high-blood-pressure-in-pregnancy",
     "med:hypertension-adult",
     "med:pre-eclampsia"
    ],
@@ -18515,8 +18717,10 @@
    "slug": "medicationerrors",
    "name": "Medication Errors",
    "url": "https://medlineplus.gov/medicationerrors.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:medication-errors"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -18527,8 +18731,10 @@
    "slug": "medicines",
    "name": "Medicines",
    "url": "https://medlineplus.gov/medicines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:medicines-safety-and-use"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -18539,12 +18745,12 @@
    "slug": "medicinesandchildren",
    "name": "Medicines and Children",
    "url": "https://medlineplus.gov/medicinesandchildren.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:herbal-medicines-safety"
+   "covered": true,
+   "cited_by": [
+    "med:medicines-and-children"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "not classified by keyword rules"
   },
@@ -18669,6 +18875,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:child-mental-health",
+    "med:mental-health-in-emergencies",
     "med:postnatal-care"
    ],
    "safety": "mental health",
@@ -19205,12 +19413,12 @@
    "slug": "newbornscreening",
    "name": "Newborn Screening",
    "url": "https://medlineplus.gov/newbornscreening.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:cystic-fibrosis"
+   "covered": true,
+   "cited_by": [
+    "med:newborn-screening"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "not classified by keyword rules"
   },
@@ -19231,14 +19439,12 @@
    "slug": "nondrugpainmanagement",
    "name": "Non-Drug Pain Management",
    "url": "https://medlineplus.gov/nondrugpainmanagement.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:chronic-pain",
-    "med:drug-allergy",
-    "med:endometriosis"
+   "covered": true,
+   "cited_by": [
+    "med:non-drug-pain-management"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "medication",
    "body_system": "not classified by keyword rules"
   },
@@ -19346,14 +19552,14 @@
    "slug": "obesityinchildren",
    "name": "Obesity in Children",
    "url": "https://medlineplus.gov/obesityinchildren.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:obesity-in-children"
+   ],
    "manual_alias_records": [
     "med:obesity-children-young-people"
    ],
-   "title_candidates": [
-    "med:obesity-children-young-people"
-   ],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "hormones and metabolism"
   },
@@ -19438,8 +19644,10 @@
    "slug": "opioidoverdose",
    "name": "Opioid Overdose",
    "url": "https://medlineplus.gov/opioidoverdose.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:opioid-overdose"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -19450,8 +19658,10 @@
    "slug": "opioidsandopioidusedisorderoud",
    "name": "Opioids and Opioid Use Disorder (OUD)",
    "url": "https://medlineplus.gov/opioidsandopioidusedisorderoud.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:opioids-and-opioid-use-disorder"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -19462,14 +19672,12 @@
    "slug": "opioidusedisorderoudtreatment",
    "name": "Opioid Use Disorder (OUD) Treatment",
    "url": "https://medlineplus.gov/opioidusedisorderoudtreatment.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:depression",
-    "med:generalised-anxiety-disorder",
-    "med:obsessive-compulsive-disorder"
+   "covered": true,
+   "cited_by": [
+    "med:opioid-use-disorder-treatment"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "medication",
    "body_system": "not classified by keyword rules"
   },
@@ -19652,8 +19860,10 @@
    "slug": "overthecountermedicines",
    "name": "Over-the-Counter Medicines",
    "url": "https://medlineplus.gov/overthecountermedicines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:over-the-counter-medicines"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -20441,8 +20651,10 @@
    "slug": "pregnancy",
    "name": "Pregnancy",
    "url": "https://medlineplus.gov/pregnancy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pregnancy-overview"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -20453,8 +20665,10 @@
    "slug": "pregnancyandmedicines",
    "name": "Pregnancy and Medicines",
    "url": "https://medlineplus.gov/pregnancyandmedicines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pregnancy-and-medicines"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -20465,8 +20679,10 @@
    "slug": "pregnancyandnutrition",
    "name": "Pregnancy and Nutrition",
    "url": "https://medlineplus.gov/pregnancyandnutrition.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pregnancy-and-nutrition"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -20477,8 +20693,10 @@
    "slug": "pregnancyandopioids",
    "name": "Pregnancy and Opioids",
    "url": "https://medlineplus.gov/pregnancyandopioids.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pregnancy-and-opioids"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -20489,8 +20707,10 @@
    "slug": "pregnancyandsubstanceuse",
    "name": "Pregnancy and Substance Use",
    "url": "https://medlineplus.gov/pregnancyandsubstanceuse.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pregnancy-and-substance-use"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -20501,8 +20721,10 @@
    "slug": "prematurebabies",
    "name": "Premature Babies",
    "url": "https://medlineplus.gov/prematurebabies.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:premature-babies"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -20549,8 +20771,10 @@
    "slug": "prescriptiondrugmisuse",
    "name": "Prescription Drug Misuse",
    "url": "https://medlineplus.gov/prescriptiondrugmisuse.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:prescription-drug-misuse"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -20573,8 +20797,10 @@
    "slug": "pretermlabor",
    "name": "Preterm Labor",
    "url": "https://medlineplus.gov/pretermlabor.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:preterm-labour"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -20793,8 +21019,10 @@
    "slug": "radiationemergencies",
    "name": "Radiation Emergencies",
    "url": "https://medlineplus.gov/radiationemergencies.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:radiation-emergencies"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -20889,8 +21117,10 @@
    "slug": "refluxinchildren",
    "name": "Reflux in Children",
    "url": "https://medlineplus.gov/refluxinchildren.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:reflux-in-children"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -20901,8 +21131,10 @@
    "slug": "refluxininfants",
    "name": "Reflux in Infants",
    "url": "https://medlineplus.gov/refluxininfants.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:reflux-in-infants"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -21135,8 +21367,10 @@
    "slug": "safeopioiduse",
    "name": "Safe Opioid Use",
    "url": "https://medlineplus.gov/safeopioiduse.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:safe-opioid-use"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -21315,8 +21549,10 @@
    "slug": "seizures",
    "name": "Seizures",
    "url": "https://medlineplus.gov/seizures.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:seizures"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -21341,8 +21577,10 @@
    "slug": "sepsis",
    "name": "Sepsis",
    "url": "https://medlineplus.gov/sepsis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sepsis"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -21429,8 +21667,10 @@
    "slug": "shock",
    "name": "Shock",
    "url": "https://medlineplus.gov/shock.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:shock"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -21701,8 +21941,10 @@
    "slug": "speechandlanguageproblemsinchildren",
    "name": "Speech and Language Problems in Children",
    "url": "https://medlineplus.gov/speechandlanguageproblemsinchildren.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:speech-and-language-problems-children"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -21873,8 +22115,10 @@
    "slug": "statins",
    "name": "Statins",
    "url": "https://medlineplus.gov/statins.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:statins"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -21909,8 +22153,10 @@
    "slug": "steroids",
    "name": "Steroids",
    "url": "https://medlineplus.gov/steroids.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:steroids"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -22021,8 +22267,10 @@
    "slug": "suddencardiacarrest",
    "name": "Sudden Cardiac Arrest",
    "url": "https://medlineplus.gov/suddencardiacarrest.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sudden-cardiac-arrest"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -22033,8 +22281,10 @@
    "slug": "suddeninfantdeathsyndrome",
    "name": "Sudden Infant Death Syndrome",
    "url": "https://medlineplus.gov/suddeninfantdeathsyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sudden-infant-death-syndrome"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -22201,8 +22451,10 @@
    "slug": "teenagepregnancy",
    "name": "Teenage Pregnancy",
    "url": "https://medlineplus.gov/teenagepregnancy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:teenage-pregnancy"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -22253,6 +22505,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:child-mental-health",
+    "med:mental-health-in-emergencies",
     "med:postnatal-care"
    ],
    "safety": "mental health",
@@ -22359,8 +22613,10 @@
    "slug": "tetanusdiphtheriaandpertussisvaccines",
    "name": "Tetanus, Diphtheria, and Pertussis Vaccines",
    "url": "https://medlineplus.gov/tetanusdiphtheriaandpertussisvaccines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tetanus-diphtheria-pertussis-vaccines"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -22503,8 +22759,10 @@
    "slug": "toddlerdevelopment",
    "name": "Toddler Development",
    "url": "https://medlineplus.gov/toddlerdevelopment.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:toddler-development"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -22515,8 +22773,10 @@
    "slug": "toddlerhealth",
    "name": "Toddler Health",
    "url": "https://medlineplus.gov/toddlerhealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:toddler-health"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -22527,8 +22787,10 @@
    "slug": "toddlernutrition",
    "name": "Toddler Nutrition",
    "url": "https://medlineplus.gov/toddlernutrition.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:toddler-nutrition"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -22783,8 +23045,10 @@
    "slug": "tumorsandpregnancy",
    "name": "Tumors and Pregnancy",
    "url": "https://medlineplus.gov/tumorsandpregnancy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tumours-and-pregnancy"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "pregnancy",
@@ -22831,8 +23095,10 @@
    "slug": "uncommoninfantandnewbornproblems",
    "name": "Uncommon Infant and Newborn Problems",
    "url": "https://medlineplus.gov/uncommoninfantandnewbornproblems.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:uncommon-infant-and-newborn-problems"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -22989,8 +23255,10 @@
    "slug": "vaccines",
    "name": "Vaccines",
    "url": "https://medlineplus.gov/vaccines.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vaccines-overview"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -23001,8 +23269,10 @@
    "slug": "vaccinesafety",
    "name": "Vaccine Safety",
    "url": "https://medlineplus.gov/vaccinesafety.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vaccine-safety"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "medication",
@@ -23013,8 +23283,10 @@
    "slug": "vaginalbleeding",
    "name": "Vaginal Bleeding",
    "url": "https://medlineplus.gov/vaginalbleeding.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vaginal-bleeding"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -23499,8 +23771,10 @@
    "slug": "winterweatheremergencies",
    "name": "Winter Weather Emergencies",
    "url": "https://medlineplus.gov/winterweatheremergencies.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:winter-weather-emergencies"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -23526,7 +23800,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:baby-health-checkup"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },

@@ -333,7 +333,7 @@ def main():
         if r["covered"]:
             continue
         k = re.sub(r"[^a-z0-9]", "", r["name"].lower())
-        g = gap.setdefault(k, {"name": r["name"], "indexes": [], "urls": [], "safety": r["safety"],
+        g = gap.setdefault(k, {"key": k, "name": r["name"], "indexes": [], "urls": [], "safety": r["safety"],
                                "body_system": r["body_system"], "candidates": set()})
         g["indexes"].append(r["index"])
         g["urls"].append(r["url"])
@@ -509,21 +509,65 @@ def write_queue(today, head, summary, queue_items):
     open(QUEUE, "w", encoding="utf-8").write("\n".join(L) + "\n")
 
 
+ASSIGN = os.path.join(ROOT, "research", "batches", "B_GAP_ASSIGNED.json")
+BATCH_SIZE = 150
+
+
+def load_assignments(queue_items):
+    """Assignment ledger: B-GAP ids handed to agent B. Seeded once from the existing B-GAP lines."""
+    if os.path.exists(ASSIGN):
+        return json.load(open(ASSIGN, encoding="utf-8"))
+    text = open(WORK_QUEUE, encoding="utf-8").read() if os.path.exists(WORK_QUEUE) else ""
+    by_name = {re.sub(r"[^a-z0-9]", "", g["name"].lower()): g["key"] for g in queue_items}
+    entries = []
+    for m in re.finditer(r"- \[ \] B-GAP-(\d{3}) (.+?) \((?:NHS|WHO|MedlinePlus);", text):
+        nm = re.sub(r"[^a-z0-9]", "", m.group(2).lower())
+        entries.append({"id": f"B-GAP-{m.group(1)}", "name": m.group(2), "key": nm, "source": "seeded from earlier B-GAP lines"})
+    return {"entries": entries}
+
+
 def update_work_queue(queue_items):
+    data = load_assignments(queue_items)
+    entries = data["entries"]
+    by_key = {g["key"]: g for g in queue_items}
+    # Open = handed out and still uncovered; a seeded entry is matched by its key (normalised name)
+    for e in entries:
+        if "key" not in e:
+            e["key"] = re.sub(r"[^a-z0-9]", "", e["name"].lower())
+    open_entries = sorted([e for e in entries if e["key"] in by_key], key=lambda e: e["id"])
+    next_id = max([int(e["id"][-3:]) for e in entries], default=0) + 1
+    assigned_keys = {e["key"] for e in entries}
+    need = BATCH_SIZE - len(open_entries)
+    added = []
+    for g in queue_items:
+        if need <= 0:
+            break
+        if g["key"] in assigned_keys:
+            continue
+        e = {"id": f"B-GAP-{next_id:03d}", "key": g["key"], "name": g["name"], "source": "measure run"}
+        entries.append(e); open_entries.append(e); added.append(e)
+        assigned_keys.add(g["key"]); next_id += 1; need -= 1
+    open_entries = sorted(open_entries, key=lambda e: e["id"])
+    data["entries"] = entries
+    with open(ASSIGN, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, indent=1, ensure_ascii=False); fh.write("\n")
     lines = [MARK_START]
-    for i, g in enumerate(queue_items[:150], start=1):
+    for e in open_entries:
+        g = by_key.get(e["key"])
+        if g is None:
+            continue
         url = sorted(set(g["urls"]))[0]
-        lines.append(f"- [ ] B-GAP-{i:03d} {g['name']} ({', '.join(sorted(set(g['indexes'])))}; {g['safety']}; {g['body_system']}). "
-                     f"Source: {url}. Write a record only from fetched pages, using the existing batch format. Do not write from memory. "
-                     f"Queue: research/batches/B_GAP_QUEUE.md.")
-    lines.append(f"- Gap queue: {len(queue_items)} uncovered rows in research/batches/B_GAP_QUEUE.md; rerun tools/coverage_measure.py after each batch.")
+        note = f" Note: {e['note']}" if e.get("note") else ""
+        lines.append(f"- [ ] {e['id']} {g['name']} ({', '.join(sorted(set(g['indexes'])))}; {g['safety']}; {g['body_system']}). "
+                     f"Source: {url}. Write a record only from fetched pages, using the existing batch format. Do not write from memory."
+                     f"{note} Queue: research/batches/B_GAP_QUEUE.md.")
+    lines.append(f"- Open gap lines: {len(open_entries)} (new this run: {len(added)}). Uncovered rows in the queue: {len(queue_items)}. "
+                 f"Lines stay open until the item is covered by a committed record citing its URL.")
     lines.append(MARK_END)
     block = "\n".join(lines)
     text = open(WORK_QUEUE, encoding="utf-8").read() if os.path.exists(WORK_QUEUE) else ""
     if MARK_START in text and MARK_END in text:
-        pre = text.split(MARK_START)[0]
-        post = text.split(MARK_END, 1)[1]
-        text = pre + block + post
+        text = text.split(MARK_START)[0] + block + text.split(MARK_END, 1)[1]
     else:
         text = text.rstrip("\n") + "\n\n## B gap queue (generated)\n\n" + block + "\n"
     open(WORK_QUEUE, "w", encoding="utf-8").write(text)
