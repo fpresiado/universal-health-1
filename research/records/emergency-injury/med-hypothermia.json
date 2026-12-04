@@ -1,0 +1,84 @@
+{
+  "id": "med:hypothermia",
+  "title": "[AI-assisted draft] Hypothermia",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hyp-c1-def",
+      "text": "MedlinePlus says hypothermia is abnormally low body temperature, which happens when the body loses heat faster than it can produce it, and NHS says it happens when body temperature drops below 35C.",
+      "source_ids": [
+        "src-mp-hypothermia",
+        "src-nhs-hypothermia"
+      ],
+      "population": "Adults and children",
+      "jurisdiction": "United States (MedlinePlus) and United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Two pages give the definition; the 35C threshold is from the NHS page. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/hypothermia.html (HTTP 200, cache 738); https://www.nhs.uk/conditions/hypothermia/ (HTTP 200, cache 739); https://www.who.int/news-room/fact-sheets/detail/hypothermia (HTTP 404 curl 0); https://www.who.int/health-topics/hypothermia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hypothermia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hyp-c2-emergency",
+      "text": "NHS says hypothermia is a medical emergency that needs treatment in hospital, and advises asking someone to drive the person or calling 999 for an ambulance.",
+      "source_ids": [
+        "src-nhs-hypothermia"
+      ],
+      "population": "Adults and children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Emergency route as stated on the NHS page; the 999 route is UK-specific. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/hypothermia.html (HTTP 200, cache 738); https://www.nhs.uk/conditions/hypothermia/ (HTTP 200, cache 739); https://www.who.int/news-room/fact-sheets/detail/hypothermia (HTTP 404 curl 0); https://www.who.int/health-topics/hypothermia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hypothermia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hyp-c3-treatment",
+      "text": "NHS says hospital treatment can include heart rate monitoring, oxygen, and warm fluids given into a vein, and that severe hypothermia may need intensive care.",
+      "source_ids": [
+        "src-nhs-hypothermia"
+      ],
+      "population": "Adults and children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Treatment as stated on the NHS page; no doses or temperatures for treatment are recorded. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/hypothermia.html (HTTP 200, cache 738); https://www.nhs.uk/conditions/hypothermia/ (HTTP 200, cache 739); https://www.who.int/news-room/fact-sheets/detail/hypothermia (HTTP 404 curl 0); https://www.who.int/health-topics/hypothermia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hypothermia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hyp-c4-gradual",
+      "text": "MedlinePlus says hypothermia happens gradually and affects thinking, so the affected person may not realise they need help.",
+      "source_ids": [
+        "src-mp-hypothermia"
+      ],
+      "population": "Adults and children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the topic summary. Not clinically reviewed. Single source (MedlinePlus topic summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/hypothermia.html (HTTP 200, cache 738); https://www.nhs.uk/conditions/hypothermia/ (HTTP 200, cache 739); https://www.who.int/news-room/fact-sheets/detail/hypothermia (HTTP 404 curl 0); https://www.who.int/health-topics/hypothermia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hypothermia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hyp-c5-coverage",
+      "text": "Not written as claims in this record: frostbite; rewarming protocols; outcomes by age; research gaps.",
+      "source_ids": [
+        "src-mp-hypothermia",
+        "src-nhs-hypothermia"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the two pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/hypothermia.html (HTTP 200, cache 738); https://www.nhs.uk/conditions/hypothermia/ (HTTP 200, cache 739); https://www.who.int/news-room/fact-sheets/detail/hypothermia (HTTP 404 curl 0); https://www.who.int/health-topics/hypothermia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hypothermia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-hypothermia",
+      "title": "Hypothermia (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/hypothermia.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 738).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-hypothermia",
+      "title": "Hypothermia (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/hypothermia/",
+      "accessed": "2026-12-04",
+      "locator": "Causes, first-aid and treatment sections read. Page read 2026-12-04 (cache 739).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

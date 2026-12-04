@@ -1,0 +1,73 @@
+{
+  "id": "med:haemorrhagic-fevers",
+  "title": "[AI-assisted draft] Haemorrhagic fevers",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hf-c1-viruses",
+      "text": "MedlinePlus says the viral haemorrhagic fevers it covers include those caused by Ebola, Marburg, Lassa fever and yellow fever viruses.",
+      "source_ids": [
+        "src-mp-haemorrhagic-fevers"
+      ],
+      "population": "People in affected areas",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Virus list as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hemorrhagicfevers.html (HTTP 200, cache 735); https://www.nhs.uk/conditions/hemorrhagic-fevers/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hemorrhagic-fevers (HTTP 404 curl 0); https://www.who.int/health-topics/hemorrhagic-fevers (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hemorrhagic-fevers/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-c2-features",
+      "text": "MedlinePlus says viral haemorrhagic fevers have common features: they affect many organs, damage the blood vessels, and affect the body's ability to regulate itself.",
+      "source_ids": [
+        "src-mp-haemorrhagic-fevers"
+      ],
+      "population": "People with viral haemorrhagic fever",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Features as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hemorrhagicfevers.html (HTTP 200, cache 735); https://www.nhs.uk/conditions/hemorrhagic-fevers/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hemorrhagic-fevers (HTTP 404 curl 0); https://www.who.int/health-topics/hemorrhagic-fevers (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hemorrhagic-fevers/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-c3-severity",
+      "text": "MedlinePlus says some viral haemorrhagic fevers cause mild disease, while Ebola or Marburg can cause severe disease and death.",
+      "source_ids": [
+        "src-mp-haemorrhagic-fevers"
+      ],
+      "population": "People with viral haemorrhagic fever",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Severity as stated on the summary; no case figures are given. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hemorrhagicfevers.html (HTTP 200, cache 735); https://www.nhs.uk/conditions/hemorrhagic-fevers/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hemorrhagic-fevers (HTTP 404 curl 0); https://www.who.int/health-topics/hemorrhagic-fevers (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hemorrhagic-fevers/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-c4-geography",
+      "text": "MedlinePlus says specific diseases are usually limited to areas where the carrier animals live, for example Lassa fever in rural areas of West Africa where rats and mice carry the virus.",
+      "source_ids": [
+        "src-mp-haemorrhagic-fevers"
+      ],
+      "population": "People in affected areas",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Geographic statement as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hemorrhagicfevers.html (HTTP 200, cache 735); https://www.nhs.uk/conditions/hemorrhagic-fevers/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hemorrhagic-fevers (HTTP 404 curl 0); https://www.who.int/health-topics/hemorrhagic-fevers (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hemorrhagic-fevers/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-c5-coverage",
+      "text": "Not written as claims in this record: treatment and vaccines for each virus; case counts; infection control; research gaps.",
+      "source_ids": [
+        "src-mp-haemorrhagic-fevers"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the MedlinePlus summary sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/hemorrhagicfevers.html (HTTP 200, cache 735); https://www.nhs.uk/conditions/hemorrhagic-fevers/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/hemorrhagic-fevers (HTTP 404 curl 0); https://www.who.int/health-topics/hemorrhagic-fevers (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hemorrhagic-fevers/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-haemorrhagic-fevers",
+      "title": "Hemorrhagic fevers (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/hemorrhagicfevers.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 735).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

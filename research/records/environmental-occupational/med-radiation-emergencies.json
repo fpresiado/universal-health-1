@@ -1,0 +1,83 @@
+{
+  "id": "med:radiation-emergencies",
+  "title": "[AI-assisted draft] Radiation emergencies",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "rad-c1-def",
+      "text": "WHO describes a nuclear emergency as one involving release of energy from a nuclear chain reaction or the decay of its products, and a radiological emergency as one involving radiation exposure from a radioactive source.",
+      "source_ids": [
+        "src-who-radiation-emergencies"
+      ],
+      "population": "People near a radiation emergency",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Definitions as stated on the WHO page. Not clinically reviewed. Single source (WHO health topic; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, WHO): https://medlineplus.gov/radiationemergencies.html (HTTP 200, cache 745); https://www.nhs.uk/conditions/radiation-emergencies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radiation-emergencies (HTTP 200, cache 746); https://www.who.int/health-topics/radiation-emergencies (HTTP 200, cache 747); https://cks.nice.org.uk/topics/radiation-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rad-c2-impact",
+      "text": "WHO says radiation emergencies can greatly affect human health and the environment, and that the risk of health effects increases with the radiation dose.",
+      "source_ids": [
+        "src-who-radiation-emergencies"
+      ],
+      "population": "People near a radiation emergency",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the WHO page; no dose thresholds are recorded. Not clinically reviewed. Single source (WHO health topic; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, WHO): https://medlineplus.gov/radiationemergencies.html (HTTP 200, cache 745); https://www.nhs.uk/conditions/radiation-emergencies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radiation-emergencies (HTTP 200, cache 746); https://www.who.int/health-topics/radiation-emergencies (HTTP 200, cache 747); https://cks.nice.org.uk/topics/radiation-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rad-c3-protect",
+      "text": "WHO says protective actions in a radiation emergency, such as sheltering, evacuation or resettling from contaminated areas, can have socio-economic impacts.",
+      "source_ids": [
+        "src-who-radiation-emergencies"
+      ],
+      "population": "Affected populations",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the WHO page; no action thresholds are recorded. Not clinically reviewed. Single source (WHO health topic; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, WHO): https://medlineplus.gov/radiationemergencies.html (HTTP 200, cache 745); https://www.nhs.uk/conditions/radiation-emergencies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radiation-emergencies (HTTP 200, cache 746); https://www.who.int/health-topics/radiation-emergencies (HTTP 200, cache 747); https://cks.nice.org.uk/topics/radiation-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rad-c4-mp",
+      "text": "MedlinePlus says people are exposed to small amounts of radiation every day from sources such as sunlight, and that a large enough exposure can cause premature aging or death.",
+      "source_ids": [
+        "src-mp-radiation-emergencies"
+      ],
+      "population": "Public",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the summary. Not clinically reviewed. Single source (MedlinePlus summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, WHO): https://medlineplus.gov/radiationemergencies.html (HTTP 200, cache 745); https://www.nhs.uk/conditions/radiation-emergencies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radiation-emergencies (HTTP 200, cache 746); https://www.who.int/health-topics/radiation-emergencies (HTTP 200, cache 747); https://cks.nice.org.uk/topics/radiation-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rad-c5-coverage",
+      "text": "Not written as claims in this record: radiation doses and thresholds; iodine prophylaxis; treatment of radiation injury; research gaps.",
+      "source_ids": [
+        "src-mp-radiation-emergencies",
+        "src-who-radiation-emergencies"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the two pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, WHO): https://medlineplus.gov/radiationemergencies.html (HTTP 200, cache 745); https://www.nhs.uk/conditions/radiation-emergencies/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/radiation-emergencies (HTTP 200, cache 746); https://www.who.int/health-topics/radiation-emergencies (HTTP 200, cache 747); https://cks.nice.org.uk/topics/radiation-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-radiation-emergencies",
+      "title": "Radiation emergencies (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/radiationemergencies.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 745).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-radiation-emergencies",
+      "title": "Radiation emergencies (WHO health topic)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/health-topics/radiation-emergencies",
+      "accessed": "2026-12-04",
+      "locator": "Overview and impact sections read. Page read 2026-12-04 (cache 747).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Radiation emergencies (WHO health topic), accessed 2026-12-04.\""
+    }
+  ]
+}

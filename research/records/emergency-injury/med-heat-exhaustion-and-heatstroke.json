@@ -1,0 +1,62 @@
+{
+  "id": "med:heat-exhaustion-and-heatstroke",
+  "title": "[AI-assisted draft] Heat exhaustion and heatstroke",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "heat-c1-emergency",
+      "text": "NHS says heatstroke needs to be treated as an emergency, and that anyone showing heatstroke symptoms needs immediate medical help.",
+      "source_ids": [
+        "src-nhs-heat-exhaustion-heatstroke"
+      ],
+      "population": "People with heat illness",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Emergency statement as stated on the NHS page. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/ (HTTP 200, cache 733); https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/ (HTTP 200, cache 734); https://www.who.int/news-room/fact-sheets/detail/heat-exhaustion-and-heatstroke (HTTP 404 curl 0); https://medlineplus.gov/heatexhaustionandheatstroke.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-exhaustion-and-heatstroke (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-exhaustion-and-heatstroke/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "heat-c2-cooling",
+      "text": "NHS says a person with heat exhaustion should be moved to a cool place, have unnecessary clothing removed, be cooled with cool water and fanning, and be given fluids.",
+      "source_ids": [
+        "src-nhs-heat-exhaustion-heatstroke"
+      ],
+      "population": "People with heat exhaustion",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "First-aid steps as stated on the NHS page; not a substitute for medical help. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/ (HTTP 200, cache 733); https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/ (HTTP 200, cache 734); https://www.who.int/news-room/fact-sheets/detail/heat-exhaustion-and-heatstroke (HTTP 404 curl 0); https://medlineplus.gov/heatexhaustionandheatstroke.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-exhaustion-and-heatstroke (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-exhaustion-and-heatstroke/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "heat-c3-progress",
+      "text": "NHS says heat exhaustion can turn into heatstroke if it is not treated.",
+      "source_ids": [
+        "src-nhs-heat-exhaustion-heatstroke"
+      ],
+      "population": "People with heat exhaustion",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the NHS page. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/ (HTTP 200, cache 733); https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/ (HTTP 200, cache 734); https://www.who.int/news-room/fact-sheets/detail/heat-exhaustion-and-heatstroke (HTTP 404 curl 0); https://medlineplus.gov/heatexhaustionandheatstroke.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-exhaustion-and-heatstroke (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-exhaustion-and-heatstroke/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "heat-c4-coverage",
+      "text": "Not written as claims in this record: temperature thresholds; treatment in hospital; prevention in workplaces; research gaps.",
+      "source_ids": [
+        "src-nhs-heat-exhaustion-heatstroke"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the NHS page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/ (HTTP 200, cache 733); https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/ (HTTP 200, cache 734); https://www.who.int/news-room/fact-sheets/detail/heat-exhaustion-and-heatstroke (HTTP 404 curl 0); https://medlineplus.gov/heatexhaustionandheatstroke.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-exhaustion-and-heatstroke (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-exhaustion-and-heatstroke/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-heat-exhaustion-heatstroke",
+      "title": "Heat exhaustion and heatstroke (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+      "accessed": "2026-12-04",
+      "locator": "Symptoms and first-aid sections read. The same text is also served at https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/ (cache 734). Page read 2026-12-04 (cache 733).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
