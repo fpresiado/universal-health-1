@@ -1,0 +1,95 @@
+{
+  "id": "med:skin-cancer-medlineplus",
+  "title": "[AI-assisted draft] Skin cancer (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sk-c1-types",
+      "text": "MedlinePlus says the two most common types of skin cancer are basal cell cancer and squamous cell cancer, which usually form on the head, face, neck, hands and arms.",
+      "source_ids": [
+        "src-mp-skin-cancer-medlineplus-m"
+      ],
+      "population": "People with skin cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Skin Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/skincancer.html (HTTP 200, cache 981); https://www.nhs.uk/conditions/skin-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/skin-cancer (HTTP 200, cache 982); https://www.who.int/health-topics/skin-cancer (HTTP 200, cache 983); https://cks.nice.org.uk/topics/skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sk-c2-melanoma",
+      "text": "MedlinePlus says melanoma is another type of skin cancer that is more dangerous but less common.",
+      "source_ids": [
+        "src-mp-skin-cancer-medlineplus-m"
+      ],
+      "population": "People with skin cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Skin Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/skincancer.html (HTTP 200, cache 981); https://www.nhs.uk/conditions/skin-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/skin-cancer (HTTP 200, cache 982); https://www.who.int/health-topics/skin-cancer (HTTP 200, cache 983); https://cks.nice.org.uk/topics/skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sk-c3-early",
+      "text": "MedlinePlus says treatment is more likely to work well when skin cancer is found early.",
+      "source_ids": [
+        "src-mp-skin-cancer-medlineplus-m"
+      ],
+      "population": "People with skin cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Skin Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/skincancer.html (HTTP 200, cache 981); https://www.nhs.uk/conditions/skin-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/skin-cancer (HTTP 200, cache 982); https://www.who.int/health-topics/skin-cancer (HTTP 200, cache 983); https://cks.nice.org.uk/topics/skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sk-c4-spread",
+      "text": "MedlinePlus says if skin cancer is not treated, some types of skin cancer cells can spread to other tissues and organs.",
+      "source_ids": [
+        "src-mp-skin-cancer-medlineplus-m"
+      ],
+      "population": "People with untreated skin cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Skin Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/skincancer.html (HTTP 200, cache 981); https://www.nhs.uk/conditions/skin-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/skin-cancer (HTTP 200, cache 982); https://www.who.int/health-topics/skin-cancer (HTTP 200, cache 983); https://cks.nice.org.uk/topics/skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sk-c5-treat",
+      "text": "MedlinePlus says treatments for skin cancer include surgery, radiation therapy, chemotherapy, photodynamic therapy (PDT) and biologic therapy.",
+      "source_ids": [
+        "src-mp-skin-cancer-medlineplus-m"
+      ],
+      "population": "People with skin cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Skin Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/skincancer.html (HTTP 200, cache 981); https://www.nhs.uk/conditions/skin-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/skin-cancer (HTTP 200, cache 982); https://www.who.int/health-topics/skin-cancer (HTTP 200, cache 983); https://cks.nice.org.uk/topics/skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sk-c6-pdt",
+      "text": "MedlinePlus says PDT uses a drug and a type of laser light to kill cancer cells.",
+      "source_ids": [
+        "src-mp-skin-cancer-medlineplus-m"
+      ],
+      "population": "People receiving PDT",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Skin Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/skincancer.html (HTTP 200, cache 981); https://www.nhs.uk/conditions/skin-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/skin-cancer (HTTP 200, cache 982); https://www.who.int/health-topics/skin-cancer (HTTP 200, cache 983); https://cks.nice.org.uk/topics/skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "skin-cancer-medlineplus-coverage",
+      "text": "Not written as claims in this record: sun protection; melanoma detail (see the melanoma records); survival figures; research gaps. Overlaps the existing melanoma records (oncology/med-melanoma-skin-cancer and oncology/med-melanoma-medlineplus) for the melanoma statement; all are kept.",
+      "source_ids": [
+        "src-mp-skin-cancer-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/skincancer.html (HTTP 200, cache 981); https://www.nhs.uk/conditions/skin-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/skin-cancer (HTTP 200, cache 982); https://www.who.int/health-topics/skin-cancer (HTTP 200, cache 983); https://cks.nice.org.uk/topics/skin-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-skin-cancer-medlineplus-m",
+      "title": "Skin Cancer (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/skincancer.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 981).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

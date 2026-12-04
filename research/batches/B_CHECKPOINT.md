@@ -461,3 +461,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B27: B_GAP_B27: 6 records (198, 199, 201 to 204), 200 and 205 not written (no usable NHS text)
 - B_GAP_B28: B_GAP_B28: 4 records (206, 208, 209, 211); 207, 210, 212, 213 not written (no usable NHS text)
 - B_GAP_B29: B_GAP_B29: 5 records (214, 215, 218, 220, 221); 216, 217, 219 not written (no usable NHS text)
+- B_GAP_B30: B_GAP_B30: 8 records (222 to 229), MedlinePlus index used where the NHS or WHO index had no usable text

@@ -1,0 +1,84 @@
+{
+  "id": "med:throat-cancer-medlineplus",
+  "title": "[AI-assisted draft] Throat cancer (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "thr-c1-names",
+      "text": "MedlinePlus says throat cancer has different names depending on which part of the throat is affected, and that the parts are the oropharynx, hypopharynx, nasopharynx and larynx (voice box).",
+      "source_ids": [
+        "src-mp-throat-cancer-medlineplus-m"
+      ],
+      "population": "People with throat cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Throat Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "thr-c2-risk",
+      "text": "MedlinePlus says the main risk factors for throat cancer are tobacco use and heavy drinking.",
+      "source_ids": [
+        "src-mp-throat-cancer-medlineplus-m"
+      ],
+      "population": "People at risk of throat cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Throat Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "thr-c3-hpv",
+      "text": "MedlinePlus says having HPV is a risk factor for oropharyngeal cancer.",
+      "source_ids": [
+        "src-mp-throat-cancer-medlineplus-m"
+      ],
+      "population": "People with oropharyngeal cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Throat Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "thr-c4-treat",
+      "text": "MedlinePlus says treatments for throat cancer include surgery, radiation therapy and chemotherapy, and that some types may also be treated with targeted therapy.",
+      "source_ids": [
+        "src-mp-throat-cancer-medlineplus-m"
+      ],
+      "population": "People with throat cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Throat Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "thr-c5-targeted",
+      "text": "MedlinePlus says targeted therapy uses drugs or other substances that attack specific cancer cells with less harm to normal cells.",
+      "source_ids": [
+        "src-mp-throat-cancer-medlineplus-m"
+      ],
+      "population": "People receiving targeted therapy",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Throat Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "throat-cancer-medlineplus-coverage",
+      "text": "Not written as claims in this record: named subtypes; staging; survival figures; research gaps. The NHS index page for throat cancer could not be used and is not used here.",
+      "source_ids": [
+        "src-mp-throat-cancer-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/throatcancer.html (HTTP 200, cache 988); https://www.nhs.uk/conditions/throat-cancer/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/throat-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/throat-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/throat-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-throat-cancer-medlineplus-m",
+      "title": "Throat Cancer (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/throatcancer.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 988).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

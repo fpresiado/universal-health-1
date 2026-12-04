@@ -1,0 +1,95 @@
+{
+  "id": "med:stomach-cancer-medlineplus",
+  "title": "[AI-assisted draft] Stomach cancer (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "stc-c1-age",
+      "text": "MedlinePlus says stomach cancer mostly affects older people, and two-thirds of people who have it are over age 65.",
+      "source_ids": [
+        "src-mp-stomach-cancer-medlineplus-m"
+      ],
+      "population": "People with stomach cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page; the denominator is people with stomach cancer. Not clinically reviewed. Single source (Stomach cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/stomachcancer.html (HTTP 200, cache 986); https://www.nhs.uk/conditions/stomach-cancer/ (HTTP 200, cache 987); https://www.who.int/news-room/fact-sheets/detail/stomach-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/stomach-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/stomach-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "stc-c2-symptoms",
+      "text": "MedlinePlus says indigestion and stomach discomfort can be symptoms of early stomach cancer, but other problems can cause the same symptoms.",
+      "source_ids": [
+        "src-mp-stomach-cancer-medlineplus-m"
+      ],
+      "population": "People with indigestion or stomach discomfort",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/stomachcancer.html (HTTP 200, cache 986); https://www.nhs.uk/conditions/stomach-cancer/ (HTTP 200, cache 987); https://www.who.int/news-room/fact-sheets/detail/stomach-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/stomach-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/stomach-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "stc-c3-advanced",
+      "text": "MedlinePlus says in advanced stomach cancer there may be blood in the stool, vomiting, unexplained weight loss, jaundice or trouble swallowing.",
+      "source_ids": [
+        "src-mp-stomach-cancer-medlineplus-m"
+      ],
+      "population": "People with advanced stomach cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/stomachcancer.html (HTTP 200, cache 986); https://www.nhs.uk/conditions/stomach-cancer/ (HTTP 200, cache 987); https://www.who.int/news-room/fact-sheets/detail/stomach-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/stomach-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/stomach-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "stc-c4-diagnose",
+      "text": "MedlinePlus says doctors diagnose stomach cancer with a physical exam, blood and imaging tests, an endoscopy and a biopsy.",
+      "source_ids": [
+        "src-mp-stomach-cancer-medlineplus-m"
+      ],
+      "population": "People being assessed for stomach cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/stomachcancer.html (HTTP 200, cache 986); https://www.nhs.uk/conditions/stomach-cancer/ (HTTP 200, cache 987); https://www.who.int/news-room/fact-sheets/detail/stomach-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/stomach-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/stomach-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "stc-c5-late",
+      "text": "MedlinePlus says stomach cancer is often found late, which makes it hard to treat.",
+      "source_ids": [
+        "src-mp-stomach-cancer-medlineplus-m"
+      ],
+      "population": "People with stomach cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/stomachcancer.html (HTTP 200, cache 986); https://www.nhs.uk/conditions/stomach-cancer/ (HTTP 200, cache 987); https://www.who.int/news-room/fact-sheets/detail/stomach-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/stomach-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/stomach-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "stc-c6-treat",
+      "text": "MedlinePlus says treatment options for stomach cancer include surgery, chemotherapy, radiation or a combination.",
+      "source_ids": [
+        "src-mp-stomach-cancer-medlineplus-m"
+      ],
+      "population": "People with stomach cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Stomach cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/stomachcancer.html (HTTP 200, cache 986); https://www.nhs.uk/conditions/stomach-cancer/ (HTTP 200, cache 987); https://www.who.int/news-room/fact-sheets/detail/stomach-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/stomach-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/stomach-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "stomach-cancer-medlineplus-coverage",
+      "text": "Not written as claims in this record: staging; survival figures; named drugs; research gaps. The NHS index page for stomach cancer returned no usable text and is not used here.",
+      "source_ids": [
+        "src-mp-stomach-cancer-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/stomachcancer.html (HTTP 200, cache 986); https://www.nhs.uk/conditions/stomach-cancer/ (HTTP 200, cache 987); https://www.who.int/news-room/fact-sheets/detail/stomach-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/stomach-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/stomach-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-stomach-cancer-medlineplus-m",
+      "title": "Stomach cancer (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/stomachcancer.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 986).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
