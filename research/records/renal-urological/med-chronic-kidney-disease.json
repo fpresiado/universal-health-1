@@ -1,0 +1,83 @@
+{
+  "id": "med:chronic-kidney-disease",
+  "title": "[AI-assisted draft] Chronic kidney disease (CKD): definition, symptoms and detection, causes, tests and staging, treatment overview, prevention",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ckd-c1-definition-and-course",
+      "text": "The NHS page describes chronic kidney disease (CKD) as a long-term condition in which the kidneys do not work as well as they should, and as a common condition often associated with getting older. It says CKD can affect anyone but is more common in people who are Black or of South Asian origin, can get worse over time, and that the kidneys may eventually stop working altogether, which is uncommon; many people with CKD live long lives. MedlinePlus describes CKD as kidney damage that means the kidneys cannot filter blood as they should, so wastes can build up in the body. It says the damage occurs slowly over many years, and that diabetes and high blood pressure are the most common causes.",
+      "source_ids": ["src-nhs-chronic-kidney-disease", "src-medlineplus-chronic-kidney-disease"],
+      "population": "Adults; the NHS page notes that CKD is more common with age and in people who are Black or of South Asian origin",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Definitions from two pages with no evidence grade. The NHS ethnicity statement is recorded as the page states it. Not clinically reviewed."
+    },
+    {
+      "id": "ckd-c2-symptoms-and-detection",
+      "text": "The NHS page says there are usually no symptoms of kidney disease in the early stages, and that it may only be diagnosed when a blood or urine test done for another reason shows a possible problem. At a more advanced stage the NHS page lists tiredness, swollen ankles, feet or hands, shortness of breath, feeling sick, and blood in the urine. MedlinePlus says many people have no symptoms until the disease is very advanced, and that blood and urine tests are the only way to know whether a person has kidney disease.",
+      "source_ids": ["src-nhs-chronic-kidney-disease", "src-medlineplus-chronic-kidney-disease"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Symptom and detection statements from two pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "ckd-c3-causes",
+      "text": "The NHS page says CKD is usually caused by other conditions that strain the kidneys, often a combination of problems, and lists high blood pressure, diabetes, high cholesterol, kidney infections, glomerulonephritis (kidney inflammation), autosomal dominant polycystic kidney disease, blockages in the flow of urine (for example from kidney stones that keep coming back or an enlarged prostate), and long-term regular use of certain medicines such as lithium and non-steroidal anti-inflammatory drugs (NSAIDs). MedlinePlus says diabetes and high blood pressure are the most common causes.",
+      "source_ids": ["src-nhs-chronic-kidney-disease", "src-medlineplus-chronic-kidney-disease"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Cause lists from two pages with no evidence grade and no risk ratios. Not clinically reviewed."
+    },
+    {
+      "id": "ckd-c4-tests-and-stages",
+      "text": "The NHS page says CKD is diagnosed with blood and urine tests that look for high levels of substances that show the kidneys are not working properly, and that people at high risk (for example with high blood pressure or diabetes) may be advised to have regular tests. The NHS page says the results can be used to give a stage of kidney disease, a number reflecting how severe the damage is, with a higher number indicating more serious CKD.",
+      "source_ids": ["src-nhs-chronic-kidney-disease"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Diagnostic description from a UK patient-information page with no evidence grade. The stage scale and its numerical cut-offs are not recorded because they were not read on the page text. Not clinically reviewed."
+    },
+    {
+      "id": "ckd-c5-treatment-overview",
+      "text": "The NHS page says there is no cure for CKD, but treatment can relieve symptoms and stop it getting worse, and that the treatment depends on how severe the condition is. It lists lifestyle changes and medicines to control associated problems such as high blood pressure and high cholesterol. MedlinePlus says treatments cannot cure kidney disease but may slow it, and include medicines to lower blood pressure, control blood sugar and lower cholesterol; it says CKD may still get worse and may lead to kidney failure, in which case dialysis or a kidney transplant may be needed.",
+      "source_ids": ["src-nhs-chronic-kidney-disease", "src-medlineplus-chronic-kidney-disease"],
+      "population": "Adults",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No medicine names, doses or targets are recorded; medicine choice and blood pressure or blood sugar targets are clinical review items. The NHS treatment section was not read to the end. Not clinically reviewed."
+    },
+    {
+      "id": "ckd-c6-prevention-lifestyle",
+      "text": "MedlinePlus lists steps to keep the kidneys healthier for longer: choosing foods with less salt (sodium), controlling blood pressure, keeping blood sugar in the target range if the person has diabetes, limiting alcohol, choosing heart-healthy foods (fruits, vegetables, whole grains and low-fat dairy), losing weight if overweight, being physically active, and not smoking. The NHS page says healthy lifestyle changes and keeping underlying conditions well controlled can help prevent CKD.",
+      "source_ids": ["src-medlineplus-chronic-kidney-disease", "src-nhs-chronic-kidney-disease"],
+      "population": "Adults",
+      "jurisdiction": "US (MedlinePlus, NLM) and UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Lifestyle advice from two pages with no evidence grade and no effect sizes. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-chronic-kidney-disease",
+      "title": "Chronic kidney disease",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/kidney-disease/",
+      "accessed": "2026-12-04",
+      "published": "2026-09-29",
+      "locator": "Rendered main section read (overview, symptoms, causes, tests, treatments). Page dateModified 2026-09-29; page states 'Page last reviewed: 22 March 2023'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-chronic-kidney-disease",
+      "title": "Chronic Kidney Disease",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/chronickidneydisease.html",
+      "accessed": "2026-12-04",
+      "published": "2025-09-21",
+      "locator": "Summary section read (what the kidneys do, what CKD means, causes, symptoms, treatments, steps to keep kidneys healthier). Page states 'Last updated September 21, 2025'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
