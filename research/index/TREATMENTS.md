@@ -4,13 +4,14 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## acupuncture (14 claims)
+## acupuncture (15 claims)
 - `med:acupuncture-medlineplus` / `acu-c1-def`
 - `med:acupuncture-medlineplus` / `acu-c2-mech`
 - `med:alzheimers-disease` / `alz-c4-not-offer`
 - `med:migraine` / `mig-c8-prevention-self-care`
 - `med:cancer-alternative-therapies-medlineplus` / `cat-c3-examples`
 - `med:non-drug-pain-management` / `np-c5-check`
+- `med:pain-medlineplus` / `pa-treat`
 - `med:acupuncture-chronic-pain` / `ac-c1-chronic-pain-ipd-2012`
 - `med:acupuncture-chronic-pain` / `ac-c2-chronic-pain-ipd-update-2018`
 - `med:acupuncture-chronic-pain` / `ac-c3-nhs-service-statement`
@@ -288,7 +289,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:kidney-disease-who` / `kd-c6-failure`
 
-## diet (69 claims)
+## diet (74 claims)
 - `med:acute-coronary-syndromes` / `acs-c2-prevention`
 - `med:dyslipidaemia-who` / `dyl-c4-lifestyle`
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
@@ -311,6 +312,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:irritable-bowel-syndrome` / `ibs-c5-diet-and-lifestyle`
 - `med:irritable-bowel-syndrome` / `ibs-c6-medicine-overview`
 - `med:klinefelter-syndrome-medlineplus-nhs` / `kls-n-lifestyle`
+- `med:nutrition-older-adults-medlineplus` / `nao-def`
 - `med:hemochromatosis-medlineplus` / `hc-c7-treat`
 - `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
 - `med:benefits-of-exercise-medlineplus` / `ex-c4-weight`
@@ -342,6 +344,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:malnutrition-medlineplus-nhs` / `mal-m-treat`
 - `med:malnutrition-medlineplus-nhs` / `mal-n-prev`
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
+- `med:nutrition-medlineplus` / `nu-strict`
+- `med:nutrition-medlineplus` / `nu-nodiet`
+- `med:nutrition-medlineplus` / `nu-doc`
+- `med:nutrition-medlineplus` / `nutrition-medlineplus-coverage`
 - `med:obesity-in-children` / `obesity-in-children-coverage`
 - `med:pregnancy-and-nutrition` / `pn-c1-def`
 - `med:trans-fat-who` / `tf-c6-limit`
@@ -359,7 +365,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (67 claims)
+## exercise (70 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -416,11 +422,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:osteoarthritis` / `oa-c7-prevention`
 - `med:osteoarthritis` / `oa-g2-tailored-exercise`
 - `med:osteoarthritis` / `oa-g3-supervised-exercise`
+- `med:pagets-disease-bone-medlineplus` / `pb-ex`
+- `med:pagets-disease-bone-medlineplus` / `pagets-disease-bone-medlineplus-coverage`
 - `med:dyspraxia-in-adults-nhs` / `dysp-c9-exercise`
 - `med:migraine` / `mig-c4-causes-triggers`
 - `med:migraine` / `mig-c8-prevention-self-care`
 - `med:diets-medlineplus` / `diet-c7-exercise`
 - `med:obesity-in-children` / `obesity-in-children-coverage`
+- `med:obesity-medlineplus` / `ob-treat`
 - `med:cardiac-rehabilitation-heart-failure` / `ecr-c1-hrqol`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
@@ -512,7 +521,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## lifestyle changes (36 claims)
+## lifestyle changes (37 claims)
 - `med:blood-pressure-medicines` / `bpm-c3-medicine`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
 - `med:cholesterol-medicines` / `cm-c3-lifestyle`
@@ -547,6 +556,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c6-prevention-lifestyle`
 - `med:lupus-medlineplus-nhs` / `lup-m-treat`
 - `med:headache-medlineplus` / `hea-c6-better`
+- `med:pain-medlineplus` / `pa-treat`
 - `med:early-or-premature-menopause-nhs` / `men-c8-refer`
 - `med:polycystic-ovary-syndrome` / `pcos-c4-pmos-nhs`
 
@@ -641,7 +651,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (247 claims)
+## surgery (251 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -768,6 +778,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:osteoarthritis-who` / `oa-c6-management`
 - `med:osteoarthritis` / `oa-c5-risk-factors`
 - `med:osteoarthritis` / `oa-c6-course-and-treatment`
+- `med:pagets-disease-bone-medlineplus` / `pb-treat`
 - `med:rheumatoid-arthritis` / `ra-c6-treatment-overview`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `cmt-m-c6-treat`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c5-surgery`
@@ -786,6 +797,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:brain-aneurysm-nhs` / `ba-c5-surgery`
 - `med:obesity-children-young-people` / `ob-c6-coverage`
 - `med:obesity-in-children` / `obesity-in-children-coverage`
+- `med:obesity-medlineplus` / `ob-treat`
 - `med:adrenal-gland-cancer-medlineplus` / `adr-c4-treatment`
 - `med:bile-duct-cancer-medlineplus` / `bd-c5-treatment`
 - `med:bladder-cancer-medlineplus` / `bl-c4-treatment`
@@ -814,6 +826,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:non-cancerous-brain-tumours-nhs` / `non-cancerous-brain-tumours-nhs-coverage`
 - `med:oral-cancer-medlineplus` / `oc-c6-treatment`
 - `med:ovarian-cancer` / `ova-pm-pcs-nact`
+- `med:pagets-disease-nipple-nhs` / `pn-treat`
 - `med:pancreatic-cancer` / `pan-c4-treatment`
 - `med:pituitary-tumours-medlineplus` / `pt-c5-treatment`
 - `med:prostate-cancer` / `pc-c6-treatment-overview`
@@ -873,6 +886,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:female-infertility-medlineplus` / `finf-c8-treat`
 - `med:copd` / `copd-c7-treatment-overview`
 - `med:home-care-services-medlineplus` / `hcs-m-ill`
+- `med:pain-medlineplus` / `pa-treat`
 - `med:blindness-and-vision-impairment-who` / `bl-c6-cataract`
 - `med:detached-retina` / `dr-c3-referral`
 - `med:eye-movement-disorders-medlineplus` / `eyemv-c6-treat`

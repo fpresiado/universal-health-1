@@ -4,8 +4,11 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## acetaminophen (2 claims)
+## acetaminophen (5 claims)
 - `med:acute-bronchitis-medlineplus` / `ab-c7-treat`
+- `med:pain-relievers-medlineplus` / `pr-acet`
+- `med:pain-relievers-medlineplus` / `pr-acet-limit`
+- `med:pain-relievers-medlineplus` / `pain-relievers-medlineplus-coverage`
 - `med:fever-medlineplus` / `fev-c6-medicine`
 
 ## adalimumab (1 claims)
@@ -26,7 +29,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
-## aspirin (19 claims)
+## aspirin (20 claims)
 - `med:acute-coronary-syndromes` / `acs-c4-aspirin`
 - `med:atrial-fibrillation` / `af-g2-no-aspirin-monotherapy`
 - `med:stroke-and-tia` / `sat-c4-tia-aspirin`
@@ -37,6 +40,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:influenza-seasonal` / `flu-c8-antibiotics-and-children`
 - `med:acute-bronchitis-medlineplus` / `ab-c7-treat`
 - `med:migraine` / `mig-g3-tension-acute-analgesia`
+- `med:pain-relievers-medlineplus` / `pr-nsaid`
 - `med:kidney-stones` / `ks-c4-causes-and-recurrence`
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:pre-eclampsia` / `pe-c8-aspirin-timing-nhs`
@@ -101,7 +105,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (17 claims)
+## ibuprofen (18 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:laryngitis-nhs` / `lar-n-pharm`
@@ -117,6 +121,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mortons-neuroma-nhs` / `mort-n-self`
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
+- `med:pain-relievers-medlineplus` / `pr-nsaid`
 - `med:fever-medlineplus` / `fev-c6-medicine`
 - `med:mastitis-nhs` / `mas-n-home`
 
@@ -305,12 +310,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (8 claims)
+## vitamin d (10 claims)
 - `med:cholesterol-medlineplus` / `chol-m-c2-need`
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
 - `med:falls` / `fa-c5-prevention`
 - `med:bone-density-medlineplus` / `bdn-c6-prevent`
+- `med:pagets-disease-bone-medlineplus` / `pb-ex`
+- `med:pagets-disease-bone-medlineplus` / `pagets-disease-bone-medlineplus-coverage`
 - `med:malnutrition-medlineplus-nhs` / `mal-m-vit`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`

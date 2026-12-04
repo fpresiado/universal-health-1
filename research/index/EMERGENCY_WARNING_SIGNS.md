@@ -72,7 +72,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
 
-## 999 (59 claims)
+## 999 (60 claims)
 - `med:colic-nhs` / `col-c8-emergency`
 - `med:allergies-nhs` / `all-c3-anaphylaxis`
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
@@ -127,6 +127,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bowel-cancer` / `bo-c3-urgent-advice`
 - `med:non-cancerous-brain-tumours-nhs` / `nbt-c4-999`
 - `med:glaucoma` / `gl-c3-urgent-advice`
+- `med:retinal-ocular-migraine-nhs` / `rm-help`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
 - `med:miscarriage` / `mc-c4-urgent-advice`
 - `med:asthma` / `ast-c6-attack-emergency`

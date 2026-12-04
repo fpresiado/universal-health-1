@@ -5131,9 +5131,29 @@
    "title": "Nursing and midwifery (WHO fact sheet)"
   },
   {
+   "file": "research/records/health-systems/med-nursing-homes-medlineplus.json",
+   "record": "med:nursing-homes-medlineplus",
+   "title": "Nursing Homes (MedlinePlus)"
+  },
+  {
+   "file": "research/records/nutrition/med-nutrition-medlineplus.json",
+   "record": "med:nutrition-medlineplus",
+   "title": "Nutrition (MedlinePlus)"
+  },
+  {
+   "file": "research/records/geriatric/med-nutrition-older-adults-medlineplus.json",
+   "record": "med:nutrition-older-adults-medlineplus",
+   "title": "Nutrition for Older Adults (MedlinePlus)"
+  },
+  {
    "file": "research/records/nutrition/med-nutrition-support-adults.json",
    "record": "med:nutrition-support-adults",
    "title": "Nutrition support for adults: refeeding risk and starting doses (NICE CG32)"
+  },
+  {
+   "file": "research/records/nutrition/med-obesity-medlineplus.json",
+   "record": "med:obesity-medlineplus",
+   "title": "Obesity (MedlinePlus)"
   },
   {
    "file": "research/records/endocrine-metabolic/med-obesity-adults.json",
@@ -5154,6 +5174,11 @@
    "file": "research/records/mental-health/med-obsessive-compulsive-disorder.json",
    "record": "med:obsessive-compulsive-disorder",
    "title": "Obsessive-compulsive disorder: definition, obsessions and psychological treatment (NHS, NICE CG31)"
+  },
+  {
+   "file": "research/records/environmental-occupational/med-occupational-health-healthcare-providers-medlineplus.json",
+   "record": "med:occupational-health-healthcare-providers-medlineplus",
+   "title": "Occupational Health for Health Care Providers (MedlinePlus)"
   },
   {
    "file": "research/records/environmental-occupational/med-occupational-noise-hearing.json",
@@ -5269,6 +5294,26 @@
    "file": "research/records/heart-and-circulation/med-pacemakers-icd-medlineplus.json",
    "record": "med:pacemakers-icd-medlineplus",
    "title": "Pacemakers and Implantable Defibrillators (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-pagets-disease-bone-medlineplus.json",
+   "record": "med:pagets-disease-bone-medlineplus",
+   "title": "Paget's disease of bone (MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-pagets-disease-nipple-nhs.json",
+   "record": "med:pagets-disease-nipple-nhs",
+   "title": "Paget's disease of the nipple (NHS)"
+  },
+  {
+   "file": "research/records/symptoms/med-pain-medlineplus.json",
+   "record": "med:pain-medlineplus",
+   "title": "Pain (MedlinePlus)"
+  },
+  {
+   "file": "research/records/pharmacology-toxicology/med-pain-relievers-medlineplus.json",
+   "record": "med:pain-relievers-medlineplus",
+   "title": "Pain Relievers (MedlinePlus)"
   },
   {
    "file": "research/records/palliative-care/med-strong-opioids-palliative.json",
@@ -5594,6 +5639,11 @@
    "file": "research/records/congenital-genetic/med-restricted-growth-nhs.json",
    "record": "med:restricted-growth-nhs",
    "title": "Restricted growth (NHS)"
+  },
+  {
+   "file": "research/records/ophthalmology/med-retinal-ocular-migraine-nhs.json",
+   "record": "med:retinal-ocular-migraine-nhs",
+   "title": "Retinal (ocular) migraine (NHS)"
   },
   {
    "file": "research/records/oncology/med-retinoblastoma.json",
@@ -7837,9 +7887,33 @@
    "shared_sources": []
   },
   {
+   "a": "med:nursing-homes-medlineplus",
+   "b": "med:dementia",
+   "reason": "related topic; cross-reference only (X-251)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:nutrition-older-adults-medlineplus",
+   "b": "med:nutrition-medlineplus",
+   "reason": "related topic; cross-reference only (X-252)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:obesity-medlineplus",
+   "b": "med:obesity-adults",
+   "reason": "duplicate topic; both kept (X-249)",
+   "shared_sources": []
+  },
+  {
    "a": "med:obsessive-compulsive-disorder-medlineplus",
    "b": "med:obsessive-compulsive-disorder",
    "reason": "duplicate topic; both kept (X-19)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:occupational-health-healthcare-providers-medlineplus",
+   "b": "med:occupational-noise-hearing",
+   "reason": "related topic; cross-reference only (X-257)",
    "shared_sources": []
   },
   {
@@ -7852,6 +7926,36 @@
    "a": "med:pacemakers-icd-medlineplus",
    "b": "med:heart-rhythm-problems-nhs",
    "reason": "related topic; cross-reference only (X-247)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pagets-disease-bone-medlineplus",
+   "b": "med:osteoporosis",
+   "reason": "related topic; cross-reference only (X-258)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pagets-disease-bone-medlineplus",
+   "b": "med:pagets-disease-nipple-nhs",
+   "reason": "related topic; cross-reference only (X-250)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pagets-disease-nipple-nhs",
+   "b": "med:breast-cancer",
+   "reason": "related topic; cross-reference only (X-253)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pain-medlineplus",
+   "b": "med:chronic-pain",
+   "reason": "related topic; cross-reference only (X-256)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pain-relievers-medlineplus",
+   "b": "med:paracetamol-overdose",
+   "reason": "related topic; cross-reference only (X-255)",
    "shared_sources": []
   },
   {
@@ -7906,6 +8010,12 @@
    "a": "med:rehabilitation-who",
    "b": "med:rehabilitation-medlineplus",
    "reason": "duplicate topic; both kept (X-57)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:retinal-ocular-migraine-nhs",
+   "b": "med:migraine",
+   "reason": "related topic; cross-reference only (X-254)",
    "shared_sources": []
   },
   {
@@ -8440,6 +8550,10 @@
    {
     "claim": "gl-c3-urgent-advice",
     "record": "med:glaucoma"
+   },
+   {
+    "claim": "rm-help",
+    "record": "med:retinal-ocular-migraine-nhs"
    },
    {
     "claim": "uti-c4-when-to-seek-help",
@@ -9476,6 +9590,7 @@
    "med:lead-poisoning",
    "med:mercury-medlineplus",
    "med:mercury-who",
+   "med:occupational-health-healthcare-providers-medlineplus",
    "med:occupational-noise-hearing",
    "med:outdoor-air-quality",
    "med:pesticide-residues-who",
@@ -9588,6 +9703,7 @@
    "med:falls",
    "med:frontotemporal-dementia",
    "med:lewy-body-dementia-medlineplus",
+   "med:nutrition-older-adults-medlineplus",
    "med:vascular-dementia"
   ],
   "haematology": [
@@ -9637,6 +9753,7 @@
    "med:medical-device-safety-medlineplus",
    "med:medical-ethics-medlineplus",
    "med:medicare-medlineplus",
+   "med:nursing-homes-medlineplus",
    "med:universal-health-coverage-who",
    "med:urban-health-who"
   ],
@@ -10053,6 +10170,7 @@
    "med:osteoarthritis-who",
    "med:osteoarthritis",
    "med:osteoporosis",
+   "med:pagets-disease-bone-medlineplus",
    "med:rheumatoid-arthritis"
   ],
   "neurological": [
@@ -10139,9 +10257,11 @@
    "med:malnutrition-medlineplus-nhs",
    "med:malnutrition",
    "med:minerals-medlineplus",
+   "med:nutrition-medlineplus",
    "med:nutrition-support-adults",
    "med:obesity-children-young-people",
    "med:obesity-in-children",
+   "med:obesity-medlineplus",
    "med:pregnancy-and-nutrition",
    "med:sodium-reduction-who",
    "med:toddler-nutrition",
@@ -10198,6 +10318,7 @@
    "med:non-cancerous-brain-tumours-nhs",
    "med:oral-cancer-medlineplus",
    "med:ovarian-cancer",
+   "med:pagets-disease-nipple-nhs",
    "med:pancreatic-cancer",
    "med:pituitary-tumours-medlineplus",
    "med:prostate-cancer",
@@ -10235,7 +10356,8 @@
    "med:laser-eye-surgery-medlineplus",
    "med:lazy-eye-nhs",
    "med:long-sightedness-nhs",
-   "med:macular-hole-nhs"
+   "med:macular-hole-nhs",
+   "med:retinal-ocular-migraine-nhs"
   ],
   "ophthalmology-ent": [
    "med:cataract",
@@ -10276,6 +10398,7 @@
    "med:medication-errors",
    "med:medicines-safety-and-use",
    "med:over-the-counter-medicines",
+   "med:pain-relievers-medlineplus",
    "med:substandard-falsified-medical-products-who",
    "med:white-phosphorus-who"
   ],
@@ -10444,6 +10567,7 @@
    "med:hiccups-medlineplus",
    "med:itching-medlineplus",
    "med:non-drug-pain-management",
+   "med:pain-medlineplus",
    "med:tension-headaches"
   ],
   "traditional": [
@@ -10517,6 +10641,18 @@
    {
     "claim": "ab-c7-treat",
     "record": "med:acute-bronchitis-medlineplus"
+   },
+   {
+    "claim": "pr-acet",
+    "record": "med:pain-relievers-medlineplus"
+   },
+   {
+    "claim": "pr-acet-limit",
+    "record": "med:pain-relievers-medlineplus"
+   },
+   {
+    "claim": "pain-relievers-medlineplus-coverage",
+    "record": "med:pain-relievers-medlineplus"
    },
    {
     "claim": "fev-c6-medicine",
@@ -10611,6 +10747,10 @@
    {
     "claim": "mig-g3-tension-acute-analgesia",
     "record": "med:migraine"
+   },
+   {
+    "claim": "pr-nsaid",
+    "record": "med:pain-relievers-medlineplus"
    },
    {
     "claim": "ks-c4-causes-and-recurrence",
@@ -10841,6 +10981,10 @@
    {
     "claim": "mig-c7-treatment-symptoms",
     "record": "med:migraine"
+   },
+   {
+    "claim": "pr-nsaid",
+    "record": "med:pain-relievers-medlineplus"
    },
    {
     "claim": "fev-c6-medicine",
@@ -11479,6 +11623,14 @@
    {
     "claim": "bdn-c6-prevent",
     "record": "med:bone-density-medlineplus"
+   },
+   {
+    "claim": "pb-ex",
+    "record": "med:pagets-disease-bone-medlineplus"
+   },
+   {
+    "claim": "pagets-disease-bone-medlineplus-coverage",
+    "record": "med:pagets-disease-bone-medlineplus"
    },
    {
     "claim": "mal-m-vit",
@@ -13493,6 +13645,10 @@
     "record": "med:malnutrition"
    },
    {
+    "claim": "nu-age",
+    "record": "med:nutrition-medlineplus"
+   },
+   {
     "claim": "ob-c1-maintenance",
     "record": "med:obesity-children-young-people"
    },
@@ -13703,6 +13859,10 @@
    {
     "claim": "over-the-counter-medicines-coverage",
     "record": "med:over-the-counter-medicines"
+   },
+   {
+    "claim": "pr-acet-limit",
+    "record": "med:pain-relievers-medlineplus"
    },
    {
     "claim": "hl-c2-europe",
@@ -14835,6 +14995,10 @@
     "record": "med:infant-young-child-feeding"
    },
    {
+    "claim": "nu-age",
+    "record": "med:nutrition-medlineplus"
+   },
+   {
     "claim": "pn-c4-weight",
     "record": "med:pregnancy-and-nutrition"
    },
@@ -15665,6 +15829,10 @@
     "record": "med:nasopharyngeal-cancer-nhs"
    },
    {
+    "claim": "pn-freq",
+    "record": "med:pagets-disease-nipple-nhs"
+   },
+   {
     "claim": "pc-c1-definition",
     "record": "med:prostate-cancer"
    },
@@ -16019,6 +16187,14 @@
     "record": "med:lewy-body-dementia-medlineplus"
    },
    {
+    "claim": "nao-fat",
+    "record": "med:nutrition-older-adults-medlineplus"
+   },
+   {
+    "claim": "nao-fluid",
+    "record": "med:nutrition-older-adults-medlineplus"
+   },
+   {
     "claim": "amy-c7-attr",
     "record": "med:amyloidosis-medlineplus-nhs"
    },
@@ -16065,6 +16241,10 @@
    {
     "claim": "medi-m-def",
     "record": "med:medicare-medlineplus"
+   },
+   {
+    "claim": "nh-any",
+    "record": "med:nursing-homes-medlineplus"
    },
    {
     "claim": "kd-m-age",
@@ -16287,6 +16467,10 @@
     "record": "med:osteoporosis"
    },
    {
+    "claim": "pb-genes",
+    "record": "med:pagets-disease-bone-medlineplus"
+   },
+   {
     "claim": "ra-c2-burden",
     "record": "med:rheumatoid-arthritis"
    },
@@ -16329,6 +16513,14 @@
    {
     "claim": "mal-m-risk",
     "record": "med:malnutrition-medlineplus-nhs"
+   },
+   {
+    "claim": "nu-age",
+    "record": "med:nutrition-medlineplus"
+   },
+   {
+    "claim": "ob-bmi-limit",
+    "record": "med:obesity-medlineplus"
    },
    {
     "claim": "bl-c3-risk",
@@ -18121,6 +18313,22 @@
    {
     "claim": "npc-c2-sex",
     "record": "med:nasopharyngeal-cancer-nhs"
+   },
+   {
+    "claim": "pn-freq",
+    "record": "med:pagets-disease-nipple-nhs"
+   },
+   {
+    "claim": "pn-lump",
+    "record": "med:pagets-disease-nipple-nhs"
+   },
+   {
+    "claim": "pn-nolump",
+    "record": "med:pagets-disease-nipple-nhs"
+   },
+   {
+    "claim": "pn-screen",
+    "record": "med:pagets-disease-nipple-nhs"
    },
    {
     "claim": "vul-c1-def",
@@ -21341,6 +21549,15 @@
    "title": "Mercury and health (WHO fact sheet)"
   },
   {
+   "claims": 5,
+   "file": "research/records/environmental-occupational/med-occupational-health-healthcare-providers-medlineplus.json",
+   "folder": "environmental-occupational",
+   "id": "med:occupational-health-healthcare-providers-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Occupational Health for Health Care Providers (MedlinePlus)"
+  },
+  {
    "claims": 3,
    "file": "research/records/environmental-occupational/med-occupational-noise-hearing.json",
    "folder": "environmental-occupational",
@@ -22259,6 +22476,15 @@
    "title": "Lewy body dementia (MedlinePlus)"
   },
   {
+   "claims": 9,
+   "file": "research/records/geriatric/med-nutrition-older-adults-medlineplus.json",
+   "folder": "geriatric",
+   "id": "med:nutrition-older-adults-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Nutrition for Older Adults (MedlinePlus)"
+  },
+  {
    "claims": 3,
    "file": "research/records/geriatric/med-vascular-dementia.json",
    "folder": "geriatric",
@@ -22644,6 +22870,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Medicare (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/health-systems/med-nursing-homes-medlineplus.json",
+   "folder": "health-systems",
+   "id": "med:nursing-homes-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Nursing Homes (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -26156,6 +26391,15 @@
    "title": "Osteoporosis: weak bones, silent course, common fracture sites and risk groups (NHS, MedlinePlus)"
   },
   {
+   "claims": 10,
+   "file": "research/records/musculoskeletal/med-pagets-disease-bone-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:pagets-disease-bone-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Paget's disease of bone (MedlinePlus)"
+  },
+  {
    "claims": 12,
    "file": "research/records/musculoskeletal/med-rheumatoid-arthritis.json",
    "folder": "musculoskeletal",
@@ -26876,6 +27120,15 @@
    "title": "Minerals (MedlinePlus)"
   },
   {
+   "claims": 9,
+   "file": "research/records/nutrition/med-nutrition-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:nutrition-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Nutrition (MedlinePlus)"
+  },
+  {
    "claims": 4,
    "file": "research/records/nutrition/med-nutrition-support-adults.json",
    "folder": "nutrition",
@@ -26901,6 +27154,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Obesity in children"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/nutrition/med-obesity-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:obesity-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Obesity (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -27389,6 +27651,15 @@
    "title": "Ovarian cancer: symptoms, late diagnosis, types and related cancers (NHS, CDC, MedlinePlus)"
   },
   {
+   "claims": 11,
+   "file": "research/records/oncology/med-pagets-disease-nipple-nhs.json",
+   "folder": "oncology",
+   "id": "med:pagets-disease-nipple-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Paget's disease of the nipple (NHS)"
+  },
+  {
    "claims": 6,
    "file": "research/records/oncology/med-pancreatic-cancer.json",
    "folder": "oncology",
@@ -27785,6 +28056,15 @@
    "title": "Macular hole (NHS)"
   },
   {
+   "claims": 8,
+   "file": "research/records/ophthalmology/med-retinal-ocular-migraine-nhs.json",
+   "folder": "ophthalmology",
+   "id": "med:retinal-ocular-migraine-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Retinal (ocular) migraine (NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/palliative-care/med-advance-directives.json",
    "folder": "palliative-care",
@@ -27981,6 +28261,15 @@
    "proposed_folder": "pharmacology-toxicology",
    "sources": 1,
    "title": "Over-the-counter medicines"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/pharmacology-toxicology/med-pain-relievers-medlineplus.json",
+   "folder": "pharmacology-toxicology",
+   "id": "med:pain-relievers-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pain Relievers (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -29315,6 +29604,15 @@
    "title": "Non-drug pain management"
   },
   {
+   "claims": 9,
+   "file": "research/records/symptoms/med-pain-medlineplus.json",
+   "folder": "symptoms",
+   "id": "med:pain-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pain (MedlinePlus)"
+  },
+  {
    "claims": 5,
    "file": "research/records/symptoms/med-tension-headaches.json",
    "folder": "symptoms",
@@ -30258,6 +30556,10 @@
    {
     "claim": "lk-c6-symptoms",
     "record": "med:leukaemia-medlineplus"
+   },
+   {
+    "claim": "pn-unlikely",
+    "record": "med:pagets-disease-nipple-nhs"
    },
    {
     "claim": "ut-c4-symptoms",
@@ -32970,6 +33272,18 @@
     "record": "med:eye-cancer-medlineplus-nhs"
    },
    {
+    "claim": "pn-lump",
+    "record": "med:pagets-disease-nipple-nhs"
+   },
+   {
+    "claim": "pn-nolump",
+    "record": "med:pagets-disease-nipple-nhs"
+   },
+   {
+    "claim": "pn-gp",
+    "record": "med:pagets-disease-nipple-nhs"
+   },
+   {
     "claim": "sts-c3-lump",
     "record": "med:soft-tissue-sarcoma-medlineplus"
    },
@@ -33122,6 +33436,10 @@
    {
     "claim": "gl-c3-urgent-advice",
     "record": "med:glaucoma"
+   },
+   {
+    "claim": "pr-nsaid-harm",
+    "record": "med:pain-relievers-medlineplus"
    },
    {
     "claim": "pe-c2-symptoms",
@@ -34068,6 +34386,10 @@
     "record": "med:osteoarthritis"
    },
    {
+    "claim": "pb-treat",
+    "record": "med:pagets-disease-bone-medlineplus"
+   },
+   {
     "claim": "ra-c1-definition",
     "record": "med:rheumatoid-arthritis"
    },
@@ -34266,6 +34588,38 @@
    {
     "claim": "bx-c3-side",
     "record": "med:botox-medlineplus"
+   },
+   {
+    "claim": "pr-def",
+    "record": "med:pain-relievers-medlineplus"
+   },
+   {
+    "claim": "pr-many",
+    "record": "med:pain-relievers-medlineplus"
+   },
+   {
+    "claim": "pr-acet",
+    "record": "med:pain-relievers-medlineplus"
+   },
+   {
+    "claim": "pr-nsaid",
+    "record": "med:pain-relievers-medlineplus"
+   },
+   {
+    "claim": "pr-nsaid-harm",
+    "record": "med:pain-relievers-medlineplus"
+   },
+   {
+    "claim": "pr-opioid",
+    "record": "med:pain-relievers-medlineplus"
+   },
+   {
+    "claim": "pr-plan",
+    "record": "med:pain-relievers-medlineplus"
+   },
+   {
+    "claim": "pain-relievers-medlineplus-coverage",
+    "record": "med:pain-relievers-medlineplus"
    },
    {
     "claim": "cp-c1-assess",
@@ -34470,6 +34824,42 @@
    {
     "claim": "non-drug-pain-management-coverage",
     "record": "med:non-drug-pain-management"
+   },
+   {
+    "claim": "pa-def",
+    "record": "med:pain-medlineplus"
+   },
+   {
+    "claim": "pa-person",
+    "record": "med:pain-medlineplus"
+   },
+   {
+    "claim": "pa-alert",
+    "record": "med:pain-medlineplus"
+   },
+   {
+    "claim": "pa-acute",
+    "record": "med:pain-medlineplus"
+   },
+   {
+    "claim": "pa-chronic",
+    "record": "med:pain-medlineplus"
+   },
+   {
+    "claim": "pa-episodic",
+    "record": "med:pain-medlineplus"
+   },
+   {
+    "claim": "pa-types",
+    "record": "med:pain-medlineplus"
+   },
+   {
+    "claim": "pa-treat",
+    "record": "med:pain-medlineplus"
+   },
+   {
+    "claim": "pain-medlineplus-coverage",
+    "record": "med:pain-medlineplus"
    },
    {
     "claim": "ac-c1-chronic-pain-ipd-2012",
@@ -34838,6 +35228,10 @@
    {
     "claim": "bc-c2-symptoms",
     "record": "med:breast-cancer"
+   },
+   {
+    "claim": "pn-sympt",
+    "record": "med:pagets-disease-nipple-nhs"
    },
    {
     "claim": "om-c4-adverse",
@@ -36891,6 +37285,10 @@
    "term": "WHO fact sheet"
   },
   {
+   "record": "med:occupational-health-healthcare-providers-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:occupational-noise-hearing",
    "term": "systematic review"
   },
@@ -37275,6 +37673,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:nutrition-older-adults-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:vascular-dementia",
    "term": "NHS"
   },
@@ -37416,6 +37818,10 @@
   },
   {
    "record": "med:medicare-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:nursing-homes-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -38971,6 +39377,10 @@
    "term": "NHS, MedlinePlus"
   },
   {
+   "record": "med:pagets-disease-bone-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:alzheimers-disease",
    "term": "NHS, NICE NG97"
   },
@@ -39271,12 +39681,20 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:nutrition-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:nutrition-support-adults",
    "term": "NICE CG32"
   },
   {
    "record": "med:obesity-children-young-people",
    "term": "NICE NG246"
+  },
+  {
+   "record": "med:obesity-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:sodium-reduction-who",
@@ -39479,6 +39897,10 @@
    "term": "NHS, CDC, MedlinePlus"
   },
   {
+   "record": "med:pagets-disease-nipple-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:pancreatic-cancer",
    "term": "NHS, MedlinePlus"
   },
@@ -39627,6 +40049,14 @@
    "term": "NHS"
   },
   {
+   "record": "med:retinal-ocular-migraine-nhs",
+   "term": "ocular"
+  },
+  {
+   "record": "med:retinal-ocular-migraine-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:advance-directives",
    "term": "MedlinePlus"
   },
@@ -39689,6 +40119,10 @@
   {
    "record": "med:essential-medicines",
    "term": "WHO"
+  },
+  {
+   "record": "med:pain-relievers-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:substandard-falsified-medical-products-who",
@@ -40195,6 +40629,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:pain-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:tension-headaches",
    "term": "NHS"
   },
@@ -40484,6 +40922,14 @@
     "record": "med:oral-cancer-medlineplus"
    },
    {
+    "claim": "pn-gp",
+    "record": "med:pagets-disease-nipple-nhs"
+   },
+   {
+    "claim": "pagets-disease-nipple-nhs-coverage",
+    "record": "med:pagets-disease-nipple-nhs"
+   },
+   {
     "claim": "pc-c5-diagnosis",
     "record": "med:prostate-cancer"
    },
@@ -40644,6 +41090,10 @@
    {
     "claim": "jhs-n-tests",
     "record": "med:joint-hypermobility-syndrome-nhs"
+   },
+   {
+    "claim": "pb-diag",
+    "record": "med:pagets-disease-bone-medlineplus"
    },
    {
     "claim": "ra-g1-rheumatoid-factor-test",
@@ -41676,6 +42126,10 @@
    {
     "claim": "np-c5-check",
     "record": "med:non-drug-pain-management"
+   },
+   {
+    "claim": "pa-treat",
+    "record": "med:pain-medlineplus"
    },
    {
     "claim": "ac-c1-chronic-pain-ipd-2012",
@@ -42818,6 +43272,10 @@
     "record": "med:klinefelter-syndrome-medlineplus-nhs"
    },
    {
+    "claim": "nao-def",
+    "record": "med:nutrition-older-adults-medlineplus"
+   },
+   {
     "claim": "hc-c7-treat",
     "record": "med:hemochromatosis-medlineplus"
    },
@@ -42940,6 +43398,22 @@
    {
     "claim": "minerals-medlineplus-coverage",
     "record": "med:minerals-medlineplus"
+   },
+   {
+    "claim": "nu-strict",
+    "record": "med:nutrition-medlineplus"
+   },
+   {
+    "claim": "nu-nodiet",
+    "record": "med:nutrition-medlineplus"
+   },
+   {
+    "claim": "nu-doc",
+    "record": "med:nutrition-medlineplus"
+   },
+   {
+    "claim": "nutrition-medlineplus-coverage",
+    "record": "med:nutrition-medlineplus"
    },
    {
     "claim": "obesity-in-children-coverage",
@@ -43232,6 +43706,14 @@
     "record": "med:osteoarthritis"
    },
    {
+    "claim": "pb-ex",
+    "record": "med:pagets-disease-bone-medlineplus"
+   },
+   {
+    "claim": "pagets-disease-bone-medlineplus-coverage",
+    "record": "med:pagets-disease-bone-medlineplus"
+   },
+   {
     "claim": "dysp-c9-exercise",
     "record": "med:dyspraxia-in-adults-nhs"
    },
@@ -43250,6 +43732,10 @@
    {
     "claim": "obesity-in-children-coverage",
     "record": "med:obesity-in-children"
+   },
+   {
+    "claim": "ob-treat",
+    "record": "med:obesity-medlineplus"
    },
    {
     "claim": "ecr-c1-hrqol",
@@ -43724,6 +44210,10 @@
    {
     "claim": "hea-c6-better",
     "record": "med:headache-medlineplus"
+   },
+   {
+    "claim": "pa-treat",
+    "record": "med:pain-medlineplus"
    },
    {
     "claim": "men-c8-refer",
@@ -44568,6 +45058,10 @@
     "record": "med:osteoarthritis"
    },
    {
+    "claim": "pb-treat",
+    "record": "med:pagets-disease-bone-medlineplus"
+   },
+   {
     "claim": "ra-c6-treatment-overview",
     "record": "med:rheumatoid-arthritis"
    },
@@ -44638,6 +45132,10 @@
    {
     "claim": "obesity-in-children-coverage",
     "record": "med:obesity-in-children"
+   },
+   {
+    "claim": "ob-treat",
+    "record": "med:obesity-medlineplus"
    },
    {
     "claim": "adr-c4-treatment",
@@ -44750,6 +45248,10 @@
    {
     "claim": "ova-pm-pcs-nact",
     "record": "med:ovarian-cancer"
+   },
+   {
+    "claim": "pn-treat",
+    "record": "med:pagets-disease-nipple-nhs"
    },
    {
     "claim": "pan-c4-treatment",
@@ -44986,6 +45488,10 @@
    {
     "claim": "hcs-m-ill",
     "record": "med:home-care-services-medlineplus"
+   },
+   {
+    "claim": "pa-treat",
+    "record": "med:pain-medlineplus"
    },
    {
     "claim": "bl-c6-cataract",

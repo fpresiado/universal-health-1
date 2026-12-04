@@ -477,11 +477,19 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:nasal-cancer-medlineplus`
 - MedlinePlus — `med:nose-injuries-medlineplus`
 - MedlinePlus — `med:nuclear-scans-medlineplus`
+- MedlinePlus — `med:nursing-homes-medlineplus`
+- MedlinePlus — `med:nutrition-medlineplus`
+- MedlinePlus — `med:nutrition-older-adults-medlineplus`
+- MedlinePlus — `med:obesity-medlineplus`
 - MedlinePlus — `med:obsessive-compulsive-disorder-medlineplus`
+- MedlinePlus — `med:occupational-health-healthcare-providers-medlineplus`
 - MedlinePlus — `med:older-adult-mental-health-medlineplus`
 - MedlinePlus — `med:oral-cancer-medlineplus`
 - MedlinePlus — `med:ozone-medlineplus`
 - MedlinePlus — `med:pacemakers-icd-medlineplus`
+- MedlinePlus — `med:pagets-disease-bone-medlineplus`
+- MedlinePlus — `med:pain-medlineplus`
+- MedlinePlus — `med:pain-relievers-medlineplus`
 - MedlinePlus — `med:panic-disorder-medlineplus`
 - MedlinePlus — `med:patient-safety-medlineplus`
 - MedlinePlus — `med:personality-disorders-medlineplus`
@@ -847,9 +855,11 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:nosebleed-nhs`
 - NHS — `med:oedema-nhs`
 - NHS — `med:oral-thrush-nhs`
+- NHS — `med:pagets-disease-nipple-nhs`
 - NHS — `med:piles-haemorrhoids-nhs`
 - NHS — `med:prostatitis`
 - NHS — `med:restricted-growth-nhs`
+- NHS — `med:retinal-ocular-migraine-nhs`
 - NHS — `med:rsv-nhs`
 - NHS — `med:rubella-nhs`
 - NHS — `med:schistosomiasis-nhs`
@@ -931,6 +941,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NICE NG95, NHS — `med:lyme-disease`
 - NICE PH55 — `med:oral-health-local-approaches`
 - non-typhoidal — `med:salmonella-who`
+- ocular — `med:retinal-ocular-migraine-nhs`
 - outdoor — `med:ambient-air-pollution-who`
 - overactive thyroid — `med:hyperthyroidism`
 - PCOS, called PMOS by NHS — `med:polycystic-ovary-syndrome`

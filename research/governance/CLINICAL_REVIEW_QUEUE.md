@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1249 committed records at HEAD d41ce99)
+## 4. Record review priority (generated 2026-12-04 from the 1259 committed records at HEAD eb3775d)
 
-Priority counts: HIGH 961, MEDIUM 0, LOW 288 (1249 records). Records committed before batch 162 (1243 at d5cddb0): HIGH 957, LOW 286. B-GAP batch 162 (6 records): HIGH 4, LOW 2.
+Priority counts: HIGH 969, MEDIUM 0, LOW 290 (1259 records). Records committed before batches 163 and 164 (1249 at d41ce99): HIGH 961, LOW 288. B-GAP batches 163 and 164 (10 records): HIGH 8, LOW 2.
 
 HIGH = safety-priority record. The rule has three parts, any one of which is enough: (a) the record is in the safety folder list; (b) a claim's text matches the keyword list (medicine, dose, drug, overdose, poison, self-harm, pregnancy, breastfeeding, infant, child, newborn, paediatric, emergency, emergency numbers, interaction, contraindication, herbal, supplement, antibiotic, vaccine, cancer, tumour); (c) a claim carries dose text: a number followed by mg, mcg, µg, g, ml, mL, units, IU, mmol or %, or the words dose, dosage or dosing. Rule (c) was added in this pass, so every dose-bearing claim is HIGH; 180 records carry dose text. The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. Open items count conflicting, unverified and not-retrieved claim flags in each record. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). The Added column names the B-GAP batch that added the record (base set: -).
 
@@ -917,9 +917,12 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:nosebleed-nhs | ear-nose-throat | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | B-GAP batch 162 |
 | med:nuclear-scans-medlineplus | pathology | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | B-GAP batch 162 |
 | med:nursing-midwifery-who | preventive-screening | HIGH | yes: dose text | public health clinician | none | 1 | B-GAP 38-57 |
+| med:nutrition-medlineplus | nutrition | HIGH | yes: keywords: baby, cancer | dietitian or public health nutritionist | none | - | B-GAP batch 163 |
+| med:nutrition-older-adults-medlineplus | geriatric | HIGH | yes: keywords: cancer, medicine | geriatrician | none | - | B-GAP batch 163 |
 | med:obesity-adults | endocrine-metabolic | HIGH | yes: keywords: cancer; dose text | endocrinologist or GP | none | 1 | - |
 | med:obesity-children-young-people | nutrition | HIGH | yes: keywords: child, medicine | dietitian or public health nutritionist | none | - | - |
 | med:obesity-in-children | nutrition | HIGH | yes: keywords: child, medicine | dietitian or public health nutritionist | none | - | B-GAP 1-20 |
+| med:obesity-medlineplus | nutrition | HIGH | yes: keywords: medicine; dose text | dietitian or public health nutritionist | none | - | B-GAP batch 164 |
 | med:obsessive-compulsive-disorder-medlineplus | mental-health | HIGH | yes: keywords: pregnan | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:older-adults-mental-health-who | mental-health | HIGH | yes: dose text | psychiatrist or mental-health clinician | none | 1 | B-GAP 21-37 |
 | med:older-children-young-adolescent-mortality | adolescent-paediatric | HIGH | yes: folder; keywords: child; dose text | paediatrician | none | 1 | B-GAP 1-20 |
@@ -939,6 +942,10 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:ovarian-cancer | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | - |
 | med:over-the-counter-medicines | pharmacology-toxicology | HIGH | yes: keywords: drug, medicine; dose text | GP or relevant specialist | none | - | B-GAP 1-20 |
 | med:ozone-medlineplus | environmental-health | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | B-GAP batch 162 |
+| med:pagets-disease-bone-medlineplus | musculoskeletal | HIGH | yes: keywords: cancer, medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 163 |
+| med:pagets-disease-nipple-nhs | oncology | HIGH | yes: folder; keywords: cancer; dose text | oncologist | none | - | B-GAP batch 163 |
+| med:pain-medlineplus | symptoms | HIGH | yes: keywords: medicine | GP | none | - | B-GAP batch 163 |
+| med:pain-relievers-medlineplus | pharmacology-toxicology | HIGH | yes: keywords: drug, medicine; dose text | GP or relevant specialist | none | - | B-GAP batch 164 |
 | med:palliative-care-overview | palliative-care | HIGH | yes: folder; dose text | palliative care physician | none | 1 | - |
 | med:pancreatic-cancer | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | - |
 | med:paracetamol-overdose | emergency-poisoning | HIGH | yes: folder; keywords: overdos, poison; dose text | medical toxicologist or emergency physician | none | - | - |
@@ -991,6 +998,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:refugee-migrant-mental-health-who | mental-health | HIGH | yes: dose text | psychiatrist or mental-health clinician | none | 1 | B-GAP 21-37 |
 | med:rehabilitation-who | rehabilitation | HIGH | yes: keywords: child; dose text | rehabilitation physician or physiotherapist | none | 1 | B-GAP 65 |
 | med:restricted-growth-nhs | congenital-genetic | HIGH | yes: folder; keywords: child, medicine | clinical geneticist or paediatrician | none | - | - |
+| med:retinal-ocular-migraine-nhs | ophthalmology | HIGH | yes: keywords: 999 | GP or relevant specialist | none | - | B-GAP batch 164 |
 | med:retinoblastoma | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 1-20 |
 | med:rheumatic-heart-disease-who | cardiovascular | HIGH | yes: keywords: child, pregnan | cardiologist or GP | none | 1 | B-GAP 38-57 |
 | med:rheumatoid-arthritis | musculoskeletal | HIGH | yes: keywords: breastfe, contraindicat, medicine, pregnan | rheumatologist or orthopaedic clinician | none | 1 | - |
@@ -1344,8 +1352,10 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:mycetoma-who | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:nhs-health-check | preventive-screening | LOW | no | public health clinician | none | - | - |
 | med:nose-injuries-medlineplus | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | B-GAP batch 162 |
+| med:nursing-homes-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | B-GAP batch 163 |
 | med:nutrition-support-adults | nutrition | LOW | no | dietitian or public health nutritionist | none | - | - |
 | med:obsessive-compulsive-disorder | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | - |
+| med:occupational-health-healthcare-providers-medlineplus | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - | B-GAP batch 164 |
 | med:occupational-noise-hearing | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - | - |
 | med:oedema-nhs | heart-and-circulation | LOW | no | GP or relevant specialist | none | - | - |
 | med:older-adult-mental-health-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |

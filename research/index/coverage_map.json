@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "8beae4f",
+ "generated_from_commit": "eb3775d",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -6490,7 +6490,10 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:pagets-disease-bone-medlineplus",
+    "med:pagets-disease-nipple-nhs"
+   ],
    "safety": "other",
    "body_system": "bones and joints and muscles"
   },
@@ -6499,8 +6502,10 @@
    "slug": "pagets-disease-nipple",
    "name": "Paget's disease of the nipple",
    "url": "https://www.nhs.uk/conditions/pagets-disease-nipple/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pagets-disease-nipple-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7267,8 +7272,10 @@
    "slug": "retinal-ocular-migraine",
    "name": "Ocular migraine, see Retinal (ocular) migraine",
    "url": "https://www.nhs.uk/conditions/retinal-ocular-migraine/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:retinal-ocular-migraine-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21457,8 +21464,10 @@
    "slug": "nursinghomes",
    "name": "Nursing Homes",
    "url": "https://medlineplus.gov/nursinghomes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:nursing-homes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21469,8 +21478,10 @@
    "slug": "nutrition",
    "name": "Nutrition",
    "url": "https://medlineplus.gov/nutrition.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:nutrition-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21493,15 +21504,12 @@
    "slug": "nutritionforolderadults",
    "name": "Nutrition for Older Adults",
    "url": "https://medlineplus.gov/nutritionforolderadults.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:exercise-for-older-adults-medlineplus",
-    "med:nutrition-support-adults",
-    "med:older-adults-mental-health-who",
-    "med:urinary-tract-infection"
+   "covered": true,
+   "cited_by": [
+    "med:nutrition-older-adults-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -21510,8 +21518,10 @@
    "slug": "obesity",
    "name": "Obesity",
    "url": "https://medlineplus.gov/obesity.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:obesity-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21557,7 +21567,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:occupational-health-healthcare-providers-medlineplus"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -21566,8 +21578,10 @@
    "slug": "occupationalhealthforhealthcareproviders",
    "name": "Occupational Health for Health Care Providers",
    "url": "https://medlineplus.gov/occupationalhealthforhealthcareproviders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:occupational-health-healthcare-providers-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21892,8 +21906,10 @@
    "slug": "pagetsdiseaseofbone",
    "name": "Paget's Disease of Bone",
    "url": "https://medlineplus.gov/pagetsdiseaseofbone.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pagets-disease-bone-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21904,8 +21920,10 @@
    "slug": "pain",
    "name": "Pain",
    "url": "https://medlineplus.gov/pain.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pain-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21916,8 +21934,10 @@
    "slug": "painrelievers",
    "name": "Pain Relievers",
    "url": "https://medlineplus.gov/painrelievers.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pain-relievers-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

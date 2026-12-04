@@ -13,7 +13,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:a1c-medlineplus` / `a1c-c5-frequency`
 - `med:a1c-medlineplus` / `a1c-c6-goal`
 
-## biopsy (28 claims)
+## biopsy (30 claims)
 - `med:epidermolysis-bullosa-nhs` / `eb-c5-biopsy`
 - `med:erythema-nodosum-nhs` / `en-c7-biopsy`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c4-dx`
@@ -31,6 +31,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:head-and-neck-cancer-medlineplus` / `hn-c5-tests`
 - `med:mesothelioma-medlineplus` / `mes-c5-diagnosis`
 - `med:oral-cancer-medlineplus` / `oc-c5-tests`
+- `med:pagets-disease-nipple-nhs` / `pn-gp`
+- `med:pagets-disease-nipple-nhs` / `pagets-disease-nipple-nhs-coverage`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
 - `med:soft-tissue-sarcoma-medlineplus` / `sts-c6-diagnose`
 - `med:stomach-cancer-medlineplus` / `stc-c4-diagnose`
@@ -43,7 +45,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (43 claims)
+## blood test (44 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -73,6 +75,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:male-menopause-nhs` / `mm-n-gp`
 - `med:metabolic-syndrome-medlineplus-nhs` / `mets-n-symp`
 - `med:joint-hypermobility-syndrome-nhs` / `jhs-n-tests`
+- `med:pagets-disease-bone-medlineplus` / `pb-diag`
 - `med:rheumatoid-arthritis` / `ra-g1-rheumatoid-factor-test`
 - `med:huntingtons-disease-medlineplus-nhs` / `hd-m-test`
 - `med:prostate-cancer` / `pc-c4-psa-test-and-when-to-seek-help`

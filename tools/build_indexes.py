@@ -198,6 +198,7 @@ DUPLICATE_PAIRS = [
     ("med:malnutrition-medlineplus-nhs", "med:malnutrition", "X-209"),
     ("med:measles-medlineplus-nhs", "med:measles", "X-215"),
     ("med:mers-nhs", "med:mers-who", "X-226"),
+    ("med:obesity-medlineplus", "med:obesity-adults", "X-249"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -321,6 +322,15 @@ RELATED_PAIRS = [
     ("med:ozone-medlineplus", "med:air-pollution-medlineplus", "X-246"),
     ("med:pacemakers-icd-medlineplus", "med:heart-rhythm-problems-nhs", "X-247"),
     ("med:nuclear-scans-medlineplus", "med:diagnostic-imaging-medlineplus", "X-248"),
+    ("med:pagets-disease-bone-medlineplus", "med:pagets-disease-nipple-nhs", "X-250"),
+    ("med:nursing-homes-medlineplus", "med:dementia", "X-251"),
+    ("med:nutrition-older-adults-medlineplus", "med:nutrition-medlineplus", "X-252"),
+    ("med:pagets-disease-nipple-nhs", "med:breast-cancer", "X-253"),
+    ("med:retinal-ocular-migraine-nhs", "med:migraine", "X-254"),
+    ("med:pain-relievers-medlineplus", "med:paracetamol-overdose", "X-255"),
+    ("med:pain-medlineplus", "med:chronic-pain", "X-256"),
+    ("med:occupational-health-healthcare-providers-medlineplus", "med:occupational-noise-hearing", "X-257"),
+    ("med:pagets-disease-bone-medlineplus", "med:osteoporosis", "X-258"),
 ]
 
 

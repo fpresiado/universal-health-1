@@ -65,3 +65,17 @@
 | research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 437 of 640, 469 with aliases; WHO 243 of 244; MedlinePlus 672 of 1005, 679 with aliases) | current |
 | .futureai/work_queue.md | A | B-GAP block regenerated; integration entry | current |
 | .futureai/DECISIONS_AND_BLOCKED.md | A | D-061 (and D-060 carried from the re-check commit) | current |
+
+## Integration of B-GAP batches 163 and 164 (agent A, 2026-12-04; pin eb3775d, 1259 records)
+
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| research/sources/ACCURACY_SAMPLES.md | A | section 25: 10 claims of batches 163 and 164 read manually, all faithful | current |
+| research/sources/CITATION_VALIDATION.md | A | section 35: 10 URLs of batches 163 and 164, all HTTP 200, dates extracted (82 unique URLs across batches 152 to 164) | current |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | rows X-249 to X-258 (1 duplicate, 9 related); next number X-259 | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 1259 records (HIGH 969, LOW 290) | current |
+| tools/build_indexes.py | A | DUPLICATE_PAIRS X-249; RELATED_PAIRS X-250 to X-258 | current |
+| research/index/*, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at eb3775d (1259 records; index check OK; validator 1259 inspected, exit 0) | current |
+| research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 439 of 640, 471 with aliases; WHO 243 of 244; MedlinePlus 680 of 1005, 687 with aliases) | current |
+| .futureai/work_queue.md | A | B-GAP block regenerated; integration entry | current |
+| .futureai/DECISIONS_AND_BLOCKED.md | A | D-062 | current |

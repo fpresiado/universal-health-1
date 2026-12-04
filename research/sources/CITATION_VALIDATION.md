@@ -104,3 +104,20 @@ Method as section 28. The six URLs of batch 162 were fetched at d41ce99 and all 
 | https://medlineplus.gov/ozone.html | 200 | 2026-05-24 | medlineplus 'Last updated' |
 | https://medlineplus.gov/pacemakersandimplantabledefibrillators.html | 200 | 2025-08-12 | medlineplus 'Last updated' |
 | https://medlineplus.gov/nuclearscans.html | 200 | 2026-07-02 | medlineplus 'Last updated' |
+
+## 35. B-GAP batches 163 and 164: citation dates and HTTP status (pin eb3775d, 10 new records, 10 URLs; 82 unique URLs across batches 152 to 164)
+
+Method as section 28. The ten URLs of batches 163 and 164 were fetched at eb3775d and all returned HTTP 200. All dates were extracted. The records carry no published field, so no published-date comparison applies.
+
+| URL | HTTP | Extracted date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/occupationalhealthforhealthcareproviders.html | 200 | 2026-07-26 | medlineplus 'Last updated' |
+| https://medlineplus.gov/nutritionforolderadults.html | 200 | 2024-03-13 | medlineplus 'Last updated' |
+| https://medlineplus.gov/nursinghomes.html | 200 | 2023-04-21 | medlineplus 'Last updated' |
+| https://medlineplus.gov/pagetsdiseaseofbone.html | 200 | 2024-03-25 | medlineplus 'Last updated' |
+| https://medlineplus.gov/nutrition.html | 200 | 2026-09-29 | medlineplus 'Last updated' |
+| https://medlineplus.gov/obesity.html | 200 | 2025-09-02 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/pagets-disease-nipple/ | 200 | 2025-06-02 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/retinal-ocular-migraine/ | 200 | 2026-11-30 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/painrelievers.html | 200 | 2025-07-30 | medlineplus 'Last updated' |
+| https://medlineplus.gov/pain.html | 200 | 2025-09-21 | medlineplus 'Last updated' |
