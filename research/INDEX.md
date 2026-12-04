@@ -83,3 +83,10 @@ Written at Phase 1 close. Counts are real counts. Nothing here is a clinical app
 | **Total** | **50** | **323** | **104** | insufficient 310, conflicting 8, traditional_only 3, known_harm 2 |
 
 All records carry status draft and are not clinically reviewed (reviewers 0). Evidence values are agent B's grades and are not clinical approval. Records folder counts are from the committed files at this checkpoint; agent B mental-health and later batches are counted when committed.
+
+## Counts at 2026-12-04 (agent A, from tools/state_check.py)
+
+- Records 50, claims 323, unique source URLs 104, claims with one source 139, folders 15. Evidence: insufficient 310, conflicting 8, traditional_only 3, known_harm 2. (state.json agrees: tools/state_check.py exit 0.)
+- Records with a guideline or systematic-review source on an allowed host: 6 of 50 (the traditional-medicine records, PubMed). Others: 0. Required by A-B.5.
+- Claims carrying a GRADING line: 0 (A-B.3 not applied by agent B). Licence fields UNVERIFIED: 115 (A-B.4 not applied).
+- Keyword topic counts (rough; not a coverage measure): medication or interaction 74, pregnancy 38, paediatric 50, geriatric or older 31, global variation 30, research gap 15, contraindication 9, breastfeeding 8, prognosis 4.
