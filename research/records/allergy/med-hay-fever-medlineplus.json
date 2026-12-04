@@ -1,0 +1,95 @@
+{
+  "id": "med:hay-fever-medlineplus",
+  "title": "[AI-assisted draft] Hay fever (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hf-m-pollen",
+      "text": "MedlinePlus says some pollen ends up in the nose and throat, and this can trigger a type of allergy called hay fever.",
+      "source_ids": [
+        "src-mp-hay-fever-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hay fever (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-m-sym",
+      "text": "MedlinePlus says symptoms can include sneezing, often with a runny or clogged nose, coughing and postnasal drip, itching eyes, nose and throat, red and watery eyes, and dark circles under the eyes.",
+      "source_ids": [
+        "src-mp-hay-fever-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hay fever (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-m-diag",
+      "text": "MedlinePlus says a health care provider may diagnose hay fever based on a physical exam and the symptoms.",
+      "source_ids": [
+        "src-mp-hay-fever-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hay fever (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-m-tests",
+      "text": "MedlinePlus says skin or blood tests are sometimes used.",
+      "source_ids": [
+        "src-mp-hay-fever-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hay fever (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-m-treat",
+      "text": "MedlinePlus says taking medicines and using nasal sprays can relieve symptoms.",
+      "source_ids": [
+        "src-mp-hay-fever-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hay fever (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-m-shots",
+      "text": "MedlinePlus says allergy shots can help make a person less sensitive to pollen and provide long-term relief.",
+      "source_ids": [
+        "src-mp-hay-fever-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hay fever (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hay-fever-medlineplus-coverage",
+      "text": "Coverage: the MedlinePlus hay fever page, read in full; the page is short, so this record covers its body text only. The article and organisation links are not repeated; the NHS hay fever page is covered by its own record; research gaps.",
+      "source_ids": [
+        "src-mp-hay-fever-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-hay-fever-medlineplus-m",
+      "title": "Hay fever (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/hayfever.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1814).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
