@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "1011b6b",
+ "generated_from_commit": "cef4a4e",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -363,14 +363,14 @@
    "slug": "adhd-children-teenagers",
    "name": "ADHD in children and young people",
    "url": "https://www.nhs.uk/conditions/adhd-children-teenagers/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:adhd-children-nhs"
+   ],
    "manual_alias_records": [
     "med:adhd-diagnosis-management"
    ],
-   "title_candidates": [
-    "med:obesity-children-young-people"
-   ],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "mental and behavioural"
   },
@@ -563,8 +563,10 @@
    "slug": "anaphylaxis",
    "name": "Anaphylaxis",
    "url": "https://www.nhs.uk/conditions/anaphylaxis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:anaphylaxis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -1511,8 +1513,10 @@
    "slug": "cancer",
    "name": "Cancer",
    "url": "https://www.nhs.uk/conditions/cancer/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cancer-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "cancer",
@@ -1761,8 +1765,10 @@
    "slug": "chlamydia",
    "name": "Chlamydia",
    "url": "https://www.nhs.uk/conditions/chlamydia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chlamydia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -2022,7 +2028,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:rheumatic-heart-disease-who"
+   ],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -2083,7 +2091,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:acute-coronary-syndromes"
+    "med:acute-coronary-syndromes",
+    "med:rheumatic-heart-disease-who"
    ],
    "safety": "other",
    "body_system": "heart and circulation"
@@ -2688,7 +2697,11 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:ebola-disease-who",
+    "med:marburg-virus-disease-who",
+    "med:oropouche-virus-disease-who"
+   ],
    "safety": "other",
    "body_system": "infection"
   },
@@ -3509,8 +3522,10 @@
    "slug": "guillain-barre-syndrome",
    "name": "Guillain-Barré syndrome",
    "url": "https://www.nhs.uk/conditions/guillain-barre-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:guillain-barre-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3597,8 +3612,10 @@
    "slug": "hantavirus",
    "name": "Hantavirus",
    "url": "https://www.nhs.uk/conditions/hantavirus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hantavirus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3621,14 +3638,14 @@
    "slug": "head-injury-and-concussion",
    "name": "Concussion, see Head injury and concussion",
    "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:concussion-nhs"
+   ],
    "manual_alias_records": [
     "med:head-injury"
    ],
-   "title_candidates": [
-    "med:head-injury"
-   ],
+   "title_candidates": [],
    "safety": "emergency",
    "body_system": "injury and poisoning"
   },
@@ -3665,7 +3682,8 @@
    "url": "https://www.nhs.uk/conditions/heart-attack/",
    "covered": true,
    "cited_by": [
-    "med:acute-coronary-syndromes"
+    "med:acute-coronary-syndromes",
+    "med:heart-attack-medlineplus-nhs"
    ],
    "manual_alias_records": [],
    "title_candidates": [],
@@ -3706,7 +3724,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:rheumatic-heart-disease-who"
+   ],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -4301,8 +4321,10 @@
    "slug": "japanese-encephalitis",
    "name": "Japanese encephalitis",
    "url": "https://www.nhs.uk/conditions/japanese-encephalitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:japanese-encephalitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4695,8 +4717,10 @@
    "slug": "listeriosis",
    "name": "Listeriosis",
    "url": "https://www.nhs.uk/conditions/listeriosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:listeriosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5111,7 +5135,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:mers-who"
+   ],
    "safety": "other",
    "body_system": "lungs and breathing"
   },
@@ -6428,14 +6454,14 @@
    "slug": "pulmonary-embolism",
    "name": "Pulmonary embolism",
    "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pulmonary-embolism-medlineplus-nhs"
+   ],
    "manual_alias_records": [
     "med:pulmonary-embolism"
    ],
-   "title_candidates": [
-    "med:pulmonary-embolism"
-   ],
+   "title_candidates": [],
    "safety": "emergency",
    "body_system": "heart and circulation"
   },
@@ -6544,8 +6570,10 @@
    "slug": "respiratory-syncytial-virus-rsv",
    "name": "Respiratory syncytial virus (RSV)",
    "url": "https://www.nhs.uk/conditions/respiratory-syncytial-virus-rsv/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rsv-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8306,12 +8334,12 @@
    "slug": "ambient-(outdoor)-air-quality-and-health",
    "name": "Ambient (outdoor) air pollution",
    "url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:outdoor-air-quality"
+   "covered": true,
+   "cited_by": [
+    "med:ambient-air-pollution-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -8586,8 +8614,10 @@
    "slug": "buruli-ulcer-(mycobacterium-ulcerans-infection)",
    "name": "Buruli ulcer (Mycobacterium ulcerans infection)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:buruli-ulcer-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8640,8 +8670,10 @@
    "slug": "candidiasis-(yeast-infection)",
    "name": "Candidiasis (yeast infection)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/candidiasis-(yeast-infection)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:candidiasis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8680,8 +8712,10 @@
    "slug": "chagas-disease-(american-trypanosomiasis)",
    "name": "Chagas disease (also known as American trypanosomiasis)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chagas-disease-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8704,8 +8738,10 @@
    "slug": "child-maltreatment",
    "name": "Child maltreatment",
    "url": "https://www.who.int/news-room/fact-sheets/detail/child-maltreatment",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:child-maltreatment-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -8744,8 +8780,10 @@
    "slug": "children-reducing-mortality",
    "name": "Children: improving survival and well-being",
    "url": "https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:children-under-five-mortality-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -8782,8 +8820,10 @@
    "slug": "chromoblastomycosis",
    "name": "Chromoblastomycosis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/chromoblastomycosis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chromoblastomycosis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8808,8 +8848,10 @@
    "slug": "civil-registration-and-vital-statistics",
    "name": "Civil registration and vital statistics",
    "url": "https://www.who.int/news-room/fact-sheets/detail/civil-registration-and-vital-statistics",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:civil-registration-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8823,7 +8865,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:climate-change-medlineplus"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -8832,8 +8876,10 @@
    "slug": "climate-change-heat-and-health",
    "name": "Heat and health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:heat-and-health-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8860,8 +8906,10 @@
    "slug": "commercial-determinants-of-health",
    "name": "Commercial determinants of health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:commercial-determinants-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8872,8 +8920,10 @@
    "slug": "community-based-health-insurance-CBHI",
    "name": "Community-based health insurance",
    "url": "https://www.who.int/news-room/fact-sheets/detail/community-based-health-insurance-CBHI",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:community-based-health-insurance-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8884,8 +8934,10 @@
    "slug": "comprehensive-sexuality-education",
    "name": "Comprehensive sexuality education",
    "url": "https://www.who.int/news-room/fact-sheets/detail/comprehensive-sexuality-education",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:comprehensive-sexuality-education-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8896,8 +8948,10 @@
    "slug": "condoms",
    "name": "Condoms",
    "url": "https://www.who.int/news-room/fact-sheets/detail/condoms",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:condoms-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8964,8 +9018,10 @@
    "slug": "deliberate-events",
    "name": "Deliberate events",
    "url": "https://www.who.int/news-room/fact-sheets/detail/deliberate-events",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:deliberate-events-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9048,8 +9104,10 @@
    "slug": "dioxins-and-their-effects-on-human-health",
    "name": "Dioxins",
    "url": "https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dioxins-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9074,8 +9132,10 @@
    "slug": "disability-and-health",
    "name": "Disability",
    "url": "https://www.who.int/news-room/fact-sheets/detail/disability-and-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:disability-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9086,8 +9146,10 @@
    "slug": "dracunculiasis-(guinea-worm-disease)",
    "name": "Dracunculiasis (Guinea-worm disease)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/dracunculiasis-(guinea-worm-disease)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dracunculiasis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9101,7 +9163,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:drinking-water-medlineplus"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -9124,8 +9188,10 @@
    "slug": "dyslipidaemia",
    "name": "Dyslipidaemia",
    "url": "https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:dyslipidaemia-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9136,8 +9202,10 @@
    "slug": "e-coli",
    "name": "E. coli",
    "url": "https://www.who.int/news-room/fact-sheets/detail/e-coli",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:e-coli-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9148,8 +9216,10 @@
    "slug": "ebola-disease",
    "name": "Ebola disease",
    "url": "https://www.who.int/news-room/fact-sheets/detail/ebola-disease",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ebola-disease-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9160,8 +9230,10 @@
    "slug": "echinococcosis",
    "name": "Echinococcosis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/echinococcosis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:echinococcosis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9172,8 +9244,10 @@
    "slug": "el-nino-southern-oscillation-(enso)",
    "name": "El Niño Southern Oscillation (ENSO)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/el-nino-southern-oscillation-(enso)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:enso-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9184,8 +9258,10 @@
    "slug": "electricity-in-health-care-facilities",
    "name": "Electricity in health-care facilities",
    "url": "https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:electricity-health-facilities-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9196,8 +9272,10 @@
    "slug": "electronic-waste-(e-waste)",
    "name": "Electronic waste (e-waste)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:e-waste-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9262,8 +9340,10 @@
    "slug": "falls",
    "name": "Falls",
    "url": "https://www.who.int/news-room/fact-sheets/detail/falls",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:falls-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9274,8 +9354,10 @@
    "slug": "family-planning-contraception",
    "name": "Family planning/contraception methods",
    "url": "https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:family-planning-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9300,8 +9382,10 @@
    "slug": "food-additives",
    "name": "Food additives",
    "url": "https://www.who.int/news-room/fact-sheets/detail/food-additives",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:food-additives-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9315,7 +9399,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:food-safety-medlineplus"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -9324,8 +9410,10 @@
    "slug": "foodborne-trematode-infections",
    "name": "Foodborne trematode infections",
    "url": "https://www.who.int/news-room/fact-sheets/detail/foodborne-trematode-infections",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:foodborne-trematode-infections-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9336,8 +9424,10 @@
    "slug": "fragility-fractures",
    "name": "Fragility fractures",
    "url": "https://www.who.int/news-room/fact-sheets/detail/fragility-fractures",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fragility-fractures-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9348,8 +9438,10 @@
    "slug": "free-health-care-policies",
    "name": "Free health care policies",
    "url": "https://www.who.int/news-room/fact-sheets/detail/free-health-care-policies",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:free-health-care-policies-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9374,8 +9466,10 @@
    "slug": "gonorrhoea-(neisseria-gonorrhoeae-infection)",
    "name": "Gonorrhoea (Neisseria gonorrhoeae infection)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gonorrhoea-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9386,8 +9480,10 @@
    "slug": "group-b-streptococcus-(gbs)",
    "name": "Group B Streptococcus (GBS)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/group-b-streptococcus-(gbs)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:group-b-streptococcus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9401,7 +9497,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:guillain-barre-nhs"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -9437,14 +9535,12 @@
    "slug": "health-care-waste",
    "name": "Health-care waste",
    "url": "https://www.who.int/news-room/fact-sheets/detail/health-care-waste",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:advance-directives",
-    "med:postnatal-care",
-    "med:pregnancy-overview"
+   "covered": true,
+   "cited_by": [
+    "med:health-care-waste-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -9453,8 +9549,10 @@
    "slug": "health-literacy",
    "name": "Health literacy",
    "url": "https://www.who.int/news-room/fact-sheets/detail/health-literacy",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:health-literacy-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9465,8 +9563,10 @@
    "slug": "healthy-diet",
    "name": "Healthy diet",
    "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:healthy-diet-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9531,8 +9631,10 @@
    "slug": "hepatitis-d",
    "name": "Hepatitis D",
    "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-d",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hepatitis-d-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9543,8 +9645,10 @@
    "slug": "hepatitis-e",
    "name": "Hepatitis E",
    "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-e",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hepatitis-e-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9555,8 +9659,10 @@
    "slug": "herpes-simplex-virus",
    "name": "Herpes simplex virus",
    "url": "https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:herpes-simplex-virus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9623,12 +9729,12 @@
    "slug": "human-rights-and-health",
    "name": "Human rights",
    "url": "https://www.who.int/news-room/fact-sheets/detail/human-rights-and-health",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:female-genital-mutilation"
+   "covered": true,
+   "cited_by": [
+    "med:human-rights-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -9637,12 +9743,12 @@
    "slug": "human-t-lymphotropic-virus-type-1",
    "name": "Human T-lymphotropic virus-1",
    "url": "https://www.who.int/news-room/fact-sheets/detail/human-t-lymphotropic-virus-type-1",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:human-papillomavirus"
+   "covered": true,
+   "cited_by": [
+    "med:htlv-1-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "infection"
   },
@@ -9651,8 +9757,10 @@
    "slug": "hypertension",
    "name": "Hypertension",
    "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hypertension-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9663,8 +9771,10 @@
    "slug": "icd-11",
    "name": "ICD-11",
    "url": "https://www.who.int/news-room/fact-sheets/detail/icd-11",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:icd-11-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9741,8 +9851,10 @@
    "slug": "injuries-and-violence",
    "name": "Injuries and violence",
    "url": "https://www.who.int/news-room/fact-sheets/detail/injuries-and-violence",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:injuries-violence-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9753,8 +9865,10 @@
    "slug": "intrauterine-devices",
    "name": "Intrauterine devices (IUDs)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:intrauterine-devices-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9765,8 +9879,10 @@
    "slug": "ionizing-radiation-and-health-effects",
    "name": "Ionizing radiation and health effects",
    "url": "https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ionizing-radiation-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9780,7 +9896,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:japanese-encephalitis-nhs"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -9789,12 +9907,12 @@
    "slug": "kidney-disease",
    "name": "Kidney disease",
    "url": "https://www.who.int/news-room/fact-sheets/detail/kidney-disease",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:chronic-kidney-disease"
+   "covered": true,
+   "cited_by": [
+    "med:kidney-disease-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"
   },
@@ -9803,8 +9921,10 @@
    "slug": "lassa-fever",
    "name": "Lassa fever",
    "url": "https://www.who.int/news-room/fact-sheets/detail/lassa-fever",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lassa-fever-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9829,8 +9949,10 @@
    "slug": "legionellosis",
    "name": "Legionellosis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/legionellosis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:legionellosis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9853,8 +9975,10 @@
    "slug": "leprosy",
    "name": "Leprosy",
    "url": "https://www.who.int/news-room/fact-sheets/detail/leprosy",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:leprosy-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9905,8 +10029,10 @@
    "slug": "lymphatic-filariasis",
    "name": "Lymphatic filariasis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lymphatic-filariasis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9945,8 +10071,10 @@
    "slug": "marburg-virus-disease",
    "name": "Marburg virus disease",
    "url": "https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:marburg-virus-disease-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10011,8 +10139,10 @@
    "slug": "menstrual-health",
    "name": "Menstrual health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/menstrual-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:menstrual-health-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10080,22 +10210,12 @@
    "slug": "mental-health-strengthening-our-response",
    "name": "Mental health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:adolescent-mental-health-who",
-    "med:child-mental-health",
-    "med:improve-mental-health-medlineplus",
-    "med:mental-health-at-work-who",
-    "med:mental-health-in-emergencies",
-    "med:mental-health-medlineplus-who",
-    "med:older-adult-mental-health-medlineplus",
-    "med:older-adults-mental-health-who",
-    "med:postnatal-care",
-    "med:refugee-migrant-mental-health-who",
-    "med:teen-mental-health-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:mental-health-strengthening-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "mental health",
    "body_system": "mental and behavioural"
   },
@@ -10116,8 +10236,10 @@
    "slug": "middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
    "name": "Middle East respiratory syndrome coronavirus (MERS-CoV)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mers-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10128,8 +10250,10 @@
    "slug": "millennium-development-goals-(mdgs)",
    "name": "Millennium Development Goals (MDGs)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/millennium-development-goals-(mdgs)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:millennium-development-goals-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10195,8 +10319,10 @@
    "slug": "mycetoma",
    "name": "Mycetoma",
    "url": "https://www.who.int/news-room/fact-sheets/detail/mycetoma",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mycetoma-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10207,8 +10333,10 @@
    "slug": "mycotoxins",
    "name": "Mycotoxins",
    "url": "https://www.who.int/news-room/fact-sheets/detail/mycotoxins",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mycotoxins-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10219,8 +10347,10 @@
    "slug": "natural-toxins-in-food",
    "name": "Natural toxins in food",
    "url": "https://www.who.int/news-room/fact-sheets/detail/natural-toxins-in-food",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:natural-toxins-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10245,8 +10375,10 @@
    "slug": "newborns-reducing-mortality",
    "name": "Newborns: improving survival and well-being",
    "url": "https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:newborns-mortality-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -10257,8 +10389,10 @@
    "slug": "nipah-virus",
    "name": "Nipah virus",
    "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:nipah-virus-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10269,8 +10403,10 @@
    "slug": "noma",
    "name": "Noma",
    "url": "https://www.who.int/news-room/fact-sheets/detail/noma",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:noma-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10281,8 +10417,10 @@
    "slug": "noncommunicable-diseases",
    "name": "Noncommunicable diseases",
    "url": "https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:noncommunicable-diseases-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10293,8 +10431,10 @@
    "slug": "nursing-and-midwifery",
    "name": "Nursing and midwifery",
    "url": "https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:nursing-midwifery-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10333,8 +10473,10 @@
    "slug": "onchocerciasis",
    "name": "Onchocerciasis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/onchocerciasis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:onchocerciasis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10345,8 +10487,10 @@
    "slug": "one-health",
    "name": "One Health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/one-health",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:one-health-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10371,8 +10515,10 @@
    "slug": "oral-contraceptives",
    "name": "Oral contraceptives",
    "url": "https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:oral-contraceptives-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10383,12 +10529,12 @@
    "slug": "oral-health",
    "name": "Oral health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/oral-health",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:oral-health-local-approaches"
+   "covered": true,
+   "cited_by": [
+    "med:oral-health-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "mouth and teeth"
   },
@@ -10397,8 +10543,10 @@
    "slug": "oropouche-virus-disease",
    "name": "Oropouche virus disease",
    "url": "https://www.who.int/news-room/fact-sheets/detail/oropouche-virus-disease",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:oropouche-virus-disease-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10409,8 +10557,10 @@
    "slug": "osteoarthritis",
    "name": "Osteoarthritis",
    "url": "https://www.who.int/news-room/fact-sheets/detail/osteoarthritis",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:osteoarthritis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10453,7 +10603,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:acupuncture-chronic-pain"
+    "med:acupuncture-chronic-pain",
+    "med:patient-safety-medlineplus"
    ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
@@ -10463,8 +10614,10 @@
    "slug": "pesticide-residues-in-food",
    "name": "Pesticide residues in food",
    "url": "https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pesticide-residues-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10475,8 +10628,10 @@
    "slug": "physical-activity",
    "name": "Physical activity",
    "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:physical-activity-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10513,8 +10668,10 @@
    "slug": "podoconiosis-(non-filarial-lymphoedema)",
    "name": "Podoconiosis (non-filarial lymphoedema)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/podoconiosis-(non-filarial-lymphoedema)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:podoconiosis-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10553,8 +10710,10 @@
    "slug": "post-covid-19-condition-(long-covid)",
    "name": "Post COVID-19 condition (long COVID)",
    "url": "https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid)",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:post-covid-19-condition-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10593,8 +10752,10 @@
    "slug": "prequalification-of-medicines-by-who",
    "name": "Prequalification of health products",
    "url": "https://www.who.int/news-room/fact-sheets/detail/prequalification-of-medicines-by-who",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:prequalification-health-products-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10619,14 +10780,12 @@
    "slug": "primary-health-care",
    "name": "Primary health care",
    "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:advance-directives",
-    "med:postnatal-care",
-    "med:pregnancy-overview"
+   "covered": true,
+   "cited_by": [
+    "med:primary-health-care-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -10635,12 +10794,12 @@
    "slug": "quality-health-services",
    "name": "Quality health services",
    "url": "https://www.who.int/news-room/fact-sheets/detail/quality-health-services",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:outdoor-air-quality"
+   "covered": true,
+   "cited_by": [
+    "med:quality-health-services-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -10676,12 +10835,12 @@
    "slug": "refugee-and-migrant-health",
    "name": "Refugee and migrant health",
    "url": "https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-health",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:refugee-migrant-mental-health-who"
+   "covered": true,
+   "cited_by": [
+    "med:refugee-migrant-health-who"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -10719,7 +10878,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:rsv-nhs"
+   ],
    "safety": "other",
    "body_system": "infection"
   },
@@ -10728,8 +10889,10 @@
    "slug": "rheumatic-heart-disease",
    "name": "Rheumatic heart disease",
    "url": "https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rheumatic-heart-disease-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10754,8 +10917,10 @@
    "slug": "rift-valley-fever",
    "name": "Rift Valley fever",
    "url": "https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rift-valley-fever-who"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10963,7 +11128,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:commercial-determinants-who"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -11824,8 +11991,10 @@
    "slug": "anaphylaxis",
    "name": "Anaphylaxis",
    "url": "https://medlineplus.gov/anaphylaxis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:anaphylaxis-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -12245,8 +12414,10 @@
    "slug": "asthmainchildren",
    "name": "Asthma in Children",
    "url": "https://medlineplus.gov/asthmainchildren.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:asthma-children-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "infant/child",
@@ -13148,8 +13319,10 @@
    "slug": "burns",
    "name": "Burns",
    "url": "https://medlineplus.gov/burns.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:burns-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -13276,12 +13449,12 @@
    "slug": "cancerinchildren",
    "name": "Cancer in Children",
    "url": "https://medlineplus.gov/cancerinchildren.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:retinoblastoma"
+   "covered": true,
+   "cited_by": [
+    "med:cancer-children-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "infant/child",
    "body_system": "cancer"
   },
@@ -13611,7 +13784,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:chagas-disease-who"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -13698,8 +13873,10 @@
    "slug": "chikungunya",
    "name": "Chikungunya",
    "url": "https://medlineplus.gov/chikungunya.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:chikungunya-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14125,8 +14302,10 @@
    "slug": "climatechange",
    "name": "Climate Change",
    "url": "https://medlineplus.gov/climatechange.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:climate-change-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14900,7 +15079,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:chronic-kidney-disease"
+    "med:chronic-kidney-disease",
+    "med:kidney-disease-who"
    ],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"
@@ -15049,7 +15229,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:rheumatic-heart-disease-who"
+   ],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -15278,8 +15460,10 @@
    "slug": "drinkingwater",
    "name": "Drinking Water",
    "url": "https://medlineplus.gov/drinkingwater.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:drinking-water-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15290,8 +15474,10 @@
    "slug": "drowning",
    "name": "Drowning",
    "url": "https://medlineplus.gov/drowning.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:drowning-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -15694,8 +15880,10 @@
    "slug": "endometriosis",
    "name": "Endometriosis",
    "url": "https://medlineplus.gov/endometriosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:endometriosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16290,8 +16478,10 @@
    "slug": "foodsafety",
    "name": "Food Safety",
    "url": "https://medlineplus.gov/foodsafety.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:food-safety-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16751,7 +16941,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:guillain-barre-nhs"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -16896,8 +17088,10 @@
    "slug": "headinjuries",
    "name": "Head Injuries",
    "url": "https://medlineplus.gov/headinjuries.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:head-injuries-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -16958,13 +17152,12 @@
    "slug": "heartattack",
    "name": "Heart Attack",
    "url": "https://medlineplus.gov/heartattack.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:acute-coronary-syndromes",
-    "med:chest-pain"
+   "covered": true,
+   "cited_by": [
+    "med:heart-attack-medlineplus-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "emergency",
    "body_system": "heart and circulation"
   },
@@ -16988,7 +17181,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:rheumatic-heart-disease-who"
+   ],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -17145,8 +17340,10 @@
    "slug": "hemorrhagicstroke",
    "name": "Hemorrhagic Stroke",
    "url": "https://medlineplus.gov/hemorrhagicstroke.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hemorrhagic-stroke-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -17181,8 +17378,10 @@
    "slug": "hepatitisa",
    "name": "Hepatitis A",
    "url": "https://medlineplus.gov/hepatitisa.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hepatitis-a-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -17270,7 +17469,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:herpes-simplex-virus-who"
+   ],
    "safety": "other",
    "body_system": "infection"
   },
@@ -17636,7 +17837,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:rheumatic-heart-disease-who"
+   ],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -17949,8 +18152,10 @@
    "slug": "infertility",
    "name": "Infertility",
    "url": "https://medlineplus.gov/infertility.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:infertility-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -18449,8 +18654,10 @@
    "slug": "leishmaniasis",
    "name": "Leishmaniasis",
    "url": "https://medlineplus.gov/leishmaniasis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:leishmaniasis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19014,8 +19221,10 @@
    "slug": "menopause",
    "name": "Menopause",
    "url": "https://medlineplus.gov/menopause.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:menopause-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19080,8 +19289,10 @@
    "slug": "mercury",
    "name": "Mercury",
    "url": "https://medlineplus.gov/mercury.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mercury-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19328,8 +19539,10 @@
    "slug": "mpox",
    "name": "Mpox",
    "url": "https://medlineplus.gov/mpox.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mpox-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20311,12 +20524,12 @@
    "slug": "patientsafety",
    "name": "Patient Safety",
    "url": "https://medlineplus.gov/patientsafety.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:acupuncture-chronic-pain"
+   "covered": true,
+   "cited_by": [
+    "med:patient-safety-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -20607,8 +20820,10 @@
    "slug": "plague",
    "name": "Plague",
    "url": "https://medlineplus.gov/plague.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:plague-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21162,14 +21377,14 @@
    "slug": "pulmonaryembolism",
    "name": "Pulmonary Embolism",
    "url": "https://medlineplus.gov/pulmonaryembolism.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pulmonary-embolism-medlineplus-nhs"
+   ],
    "manual_alias_records": [
     "med:pulmonary-embolism"
    ],
-   "title_candidates": [
-    "med:pulmonary-embolism"
-   ],
+   "title_candidates": [],
    "safety": "emergency",
    "body_system": "heart and circulation"
   },
@@ -21276,8 +21491,10 @@
    "slug": "radon",
    "name": "Radon",
    "url": "https://medlineplus.gov/radon.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:radon-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21376,8 +21593,10 @@
    "slug": "rehabilitation",
    "name": "Rehabilitation",
    "url": "https://medlineplus.gov/rehabilitation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rehabilitation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21417,7 +21636,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:rsv-nhs"
+   ],
    "safety": "other",
    "body_system": "infection"
   },
@@ -22462,8 +22683,10 @@
    "slug": "stroke",
    "name": "Stroke",
    "url": "https://medlineplus.gov/stroke.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stroke-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "emergency",
@@ -22474,14 +22697,14 @@
    "slug": "strokerehabilitation",
    "name": "Stroke Rehabilitation",
    "url": "https://medlineplus.gov/strokerehabilitation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stroke-rehabilitation-medlineplus"
+   ],
    "manual_alias_records": [
     "med:stroke-rehabilitation"
    ],
-   "title_candidates": [
-    "med:stroke-rehabilitation"
-   ],
+   "title_candidates": [],
    "safety": "emergency",
    "body_system": "heart and circulation"
   },
@@ -23591,7 +23814,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:rift-valley-fever-who"
+   ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
