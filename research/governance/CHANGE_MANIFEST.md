@@ -173,3 +173,13 @@
 - Coverage: NHS 492 of 640; MedlinePlus 739 of 1005; queue 350 rows; 49 of the 150 earlier block lines now covered.
 - research/batches/B_GAP_NO_BODY.md: 81 items (adds 7 log-only rows from batches 17 to 22).
 
+## Integration of GAP2 batches 23 to 25 (agent A, 2026-12-04; pin c8683f1)
+
+- 19 new records (batches 23 to 25); 1391 committed. Validator: 1391 inspected, exit 0.
+- Citation check: research/sources/CITATION_VALIDATION.md section 42 (19 URLs, HTTP 200, dates recorded).
+- Claims: research/sources/ACCURACY_SAMPLES.md section 34 (15 claims, 0 mismatches, 0 wording items).
+- Duplicates X-338 to X-341 and related X-342 to X-346 in build_indexes.py and CROSS_RECORD_CONTRADICTIONS.md (D-072).
+- CRQ section 4 regenerated for 1391 records; earlier 1372 rows unchanged; 19 added.
+- Coverage: NHS 500 of 640; MedlinePlus 750 of 1005; queue 333 rows.
+- research/batches/B_GAP_NO_BODY.md: 82 items (adds 1 log-only row from batches 23 to 25).
+

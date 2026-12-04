@@ -136,7 +136,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fever-medlineplus` / `fev-c6-medicine`
 - `med:mastitis-nhs` / `mas-n-home`
 
-## insulin (55 claims)
+## insulin (57 claims)
 - `med:diabetes-and-pregnancy` / `dp-c1-def`
 - `med:diabetes-and-pregnancy` / `dp-c2-gdm`
 - `med:diabetes-and-pregnancy` / `diabetes-and-pregnancy-coverage`
@@ -151,6 +151,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-1` / `t1d-c6-treatment-overview`
 - `med:diabetes-type-2` / `t2d-c1-definition`
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
+- `med:prediabetes-medlineplus` / `pre-insulin`
+- `med:prediabetes-medlineplus` / `prediabetes-medlineplus-coverage`
 - `med:blood-glucose-medlineplus` / `bg-c2-insulin`
 - `med:blood-glucose-medlineplus` / `bg-c3-diabetes`
 - `med:diabetes-insipidus-medlineplus-nhs` / `di-m-not-dm`
@@ -193,7 +195,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-tests`
 
-## iron (31 claims)
+## iron (32 claims)
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:haemochromatosis-nhs` / `hae-n-iron`
 - `med:haemochromatosis-nhs` / `hae-n-late`
@@ -211,6 +213,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
 - `med:soil-transmitted-helminth-who` / `sth-c4-children`
 - `med:interstitial-lung-diseases-medlineplus` / `ild-m-types`
+- `med:porphyria-medlineplus` / `por-tx`
 - `med:child-nutrition` / `cn-c3-needs`
 - `med:iron-medlineplus` / `iron-c1-def`
 - `med:iron-medlineplus` / `iron-c2-hb`
@@ -302,8 +305,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## paroxetine (1 claims)
 - `med:ejaculation-problems-nhs` / `ejac-c5-ssri`
 
-## prednisolone (2 claims)
+## prednisolone (3 claims)
 - `med:cushings-syndrome-nhs` / `cush-n-c1-steroid`
+- `med:polymyalgia-rheumatica-nhs` / `pmrn-tx`
 - `med:temporal-arteritis-nhs` / `tar-n-steroid`
 
 ## rituximab (1 claims)

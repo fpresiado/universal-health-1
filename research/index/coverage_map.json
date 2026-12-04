@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "50c951c",
+ "generated_from_commit": "08fe5ae",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -6956,8 +6956,10 @@
    "slug": "polyhydramnios",
    "name": "Polyhydramnios (too much amniotic fluid)",
    "url": "https://www.nhs.uk/conditions/polyhydramnios/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:polyhydramnios-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6968,8 +6970,10 @@
    "slug": "polymorphic-light-eruption",
    "name": "Polymorphic light eruption",
    "url": "https://www.nhs.uk/conditions/polymorphic-light-eruption/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:polymorphic-light-eruption-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6980,8 +6984,10 @@
    "slug": "polymyalgia-rheumatica",
    "name": "Polymyalgia rheumatica",
    "url": "https://www.nhs.uk/conditions/polymyalgia-rheumatica/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:polymyalgia-rheumatica-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6992,8 +6998,10 @@
    "slug": "pompholyx",
    "name": "Pompholyx (dyshidrotic eczema)",
    "url": "https://www.nhs.uk/conditions/pompholyx/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pompholyx-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7004,8 +7012,10 @@
    "slug": "post-herpetic-neuralgia",
    "name": "Post-herpetic neuralgia",
    "url": "https://www.nhs.uk/conditions/post-herpetic-neuralgia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:post-herpetic-neuralgia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7016,8 +7026,10 @@
    "slug": "postural-tachycardia-syndrome",
    "name": "Postural orthostatic tachycardia syndrome, see Postural tachycardia syndrome (PoTS)",
    "url": "https://www.nhs.uk/conditions/postural-tachycardia-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:postural-tachycardia-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7028,8 +7040,10 @@
    "slug": "prader-willi-syndrome",
    "name": "Prader-Willi syndrome",
    "url": "https://www.nhs.uk/conditions/prader-willi-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:prader-willi-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7068,8 +7082,10 @@
    "slug": "pressure-sores",
    "name": "Pressure ulcers (pressure sores)",
    "url": "https://www.nhs.uk/conditions/pressure-sores/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pressure-ulcers-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22725,8 +22741,10 @@
    "slug": "polioandpostpoliosyndrome",
    "name": "Polio and Post-Polio Syndrome",
    "url": "https://medlineplus.gov/polioandpostpoliosyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:polio-and-post-polio-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22753,8 +22771,10 @@
    "slug": "polymyalgiarheumatica",
    "name": "Polymyalgia Rheumatica",
    "url": "https://medlineplus.gov/polymyalgiarheumatica.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:polymyalgia-rheumatica-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22765,8 +22785,10 @@
    "slug": "porphyria",
    "name": "Porphyria",
    "url": "https://medlineplus.gov/porphyria.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:porphyria-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22777,8 +22799,10 @@
    "slug": "postpartumcare",
    "name": "Postpartum Care",
    "url": "https://medlineplus.gov/postpartumcare.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:postpartum-care-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22819,8 +22843,10 @@
    "slug": "potassium",
    "name": "Potassium",
    "url": "https://medlineplus.gov/potassium.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:potassium-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22831,8 +22857,10 @@
    "slug": "praderwillisyndrome",
    "name": "Prader-Willi Syndrome",
    "url": "https://medlineplus.gov/praderwillisyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:prader-willi-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22855,8 +22883,10 @@
    "slug": "prediabetes",
    "name": "Prediabetes",
    "url": "https://medlineplus.gov/prediabetes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:prediabetes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22951,12 +22981,12 @@
    "slug": "premenstrualsyndrome",
    "name": "Premenstrual Syndrome",
    "url": "https://medlineplus.gov/premenstrualsyndrome.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:pms-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:premenstrual-syndrome-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -22965,8 +22995,10 @@
    "slug": "prenatalcare",
    "name": "Prenatal Care",
    "url": "https://medlineplus.gov/prenatalcare.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:prenatal-care-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22977,8 +23009,10 @@
    "slug": "prenataltesting",
    "name": "Prenatal Testing",
    "url": "https://medlineplus.gov/prenataltesting.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:prenatal-testing-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23003,8 +23037,10 @@
    "slug": "pressuresores",
    "name": "Pressure Sores",
    "url": "https://medlineplus.gov/pressuresores.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pressure-sores-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

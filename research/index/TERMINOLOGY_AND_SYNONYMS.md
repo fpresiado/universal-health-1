@@ -41,6 +41,7 @@ Terms in parentheses in record titles (as the record writes them).
 - depressive disorder — `med:depression`
 - difficulty speaking — `med:dysarthria-nhs`
 - DVT — `med:deep-vein-thrombosis`
+- dyshidrotic eczema — `med:pompholyx-nhs`
 - dyspraxia — `med:developmental-coordination-disorder`
 - e-waste — `med:e-waste-who`
 - EDS — `med:ehlers-danlos-syndromes-eds-nhs`
@@ -557,8 +558,19 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:pneumococcal-infections-medlineplus`
 - MedlinePlus — `med:pneumocystis-infections-medlineplus`
 - MedlinePlus — `med:pneumonia-medlineplus`
+- MedlinePlus — `med:polio-and-post-polio-syndrome-medlineplus`
+- MedlinePlus — `med:polymyalgia-rheumatica-medlineplus`
+- MedlinePlus — `med:porphyria-medlineplus`
 - MedlinePlus — `med:post-traumatic-stress-disorder-medlineplus`
+- MedlinePlus — `med:postpartum-care-medlineplus`
 - MedlinePlus — `med:postpartum-depression-medlineplus`
+- MedlinePlus — `med:potassium-medlineplus`
+- MedlinePlus — `med:prader-willi-syndrome-medlineplus`
+- MedlinePlus — `med:prediabetes-medlineplus`
+- MedlinePlus — `med:premenstrual-syndrome-medlineplus`
+- MedlinePlus — `med:prenatal-care-medlineplus`
+- MedlinePlus — `med:prenatal-testing-medlineplus`
+- MedlinePlus — `med:pressure-sores-medlineplus`
 - MedlinePlus — `med:prostate-cancer-screening-medlineplus`
 - MedlinePlus — `med:psychotic-disorders-medlineplus`
 - MedlinePlus — `med:radon-medlineplus`
@@ -972,6 +984,14 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:pmdd-nhs`
 - NHS — `med:pms-nhs`
 - NHS — `med:polyendocrine-metabolic-ovarian-syndrome-nhs`
+- NHS — `med:polyhydramnios-nhs`
+- NHS — `med:polymorphic-light-eruption-nhs`
+- NHS — `med:polymyalgia-rheumatica-nhs`
+- NHS — `med:pompholyx-nhs`
+- NHS — `med:post-herpetic-neuralgia-nhs`
+- NHS — `med:postural-tachycardia-syndrome-nhs`
+- NHS — `med:prader-willi-syndrome-nhs`
+- NHS — `med:pressure-ulcers-nhs`
 - NHS — `med:prostatitis`
 - NHS — `med:restricted-growth-nhs`
 - NHS — `med:retinal-ocular-migraine-nhs`
@@ -1069,8 +1089,10 @@ Terms in parentheses in record titles (as the record writes them).
 - phimosis — `med:tight-foreskin-phimosis-nhs`
 - PMOS — `med:polyendocrine-metabolic-ovarian-syndrome-nhs`
 - polio — `med:poliomyelitis`
+- PoTS — `med:postural-tachycardia-syndrome-nhs`
 - premenstrual dysphoric disorder — `med:pmdd-nhs`
 - premenstrual syndrome — `med:pms-nhs`
+- pressure sores — `med:pressure-ulcers-nhs`
 - prickly heat — `med:heat-rash-prickly-heat-nhs`
 - RSV — `med:rsv-nhs`
 - RSV — `med:rsv-who`
@@ -1088,6 +1110,7 @@ Terms in parentheses in record titles (as the record writes them).
 - systematic review and meta-analysis — `med:amblyopia-optical-treatment`
 - TB — `med:tuberculosis`
 - tinea — `med:ringworm-who`
+- too much amniotic fluid — `med:polyhydramnios-nhs`
 - trisomy 18 — `med:edwards-syndrome-nhs`
 - UHC — `med:universal-health-coverage-who`
 - UK — `med:snake-bites`

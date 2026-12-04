@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1372 committed records at HEAD e3cf8a5)
+## 4. Record review priority (generated 2026-12-04 from the 1391 committed records at HEAD c8683f1)
 
-Priority counts: HIGH 1048, MEDIUM 0, LOW 324 (1372 records). GAP2 batches 17 to 22 (29 records added in this pass): HIGH 21, LOW 8, MEDIUM 0.
+Priority counts: HIGH 1064, MEDIUM 0, LOW 327 (1391 records). GAP2 batches 23 to 25 (19 records added in this pass): HIGH 16, LOW 3, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1034,14 +1034,27 @@ Priority counts: HIGH 1048, MEDIUM 0, LOW 324 (1372 records). GAP2 batches 17 to
 | med:pneumonia | respiratory | HIGH | yes: keywords: 999, antibiotic, babies, child, contraindicat, medicine, pregnan | respiratory physician or GP | none | 1 | - |
 | med:pneumonia-medlineplus | lungs-and-breathing | HIGH | yes: keywords: child, infant, newborn | GP or relevant specialist | none | - | GAP2 batch 22 |
 | med:poison-ivy-oak-sumac | emergency-injury | HIGH | yes: folder; keywords: medicine, poison | emergency medicine physician | none | - | B-GAP 21-37 |
+| med:polio-and-post-polio-syndrome-medlineplus | immunisation | HIGH | yes: folder; keywords: vaccin | public health or immunisation clinician (paediatric) | none | - | GAP2 batch 23 |
 | med:poliomyelitis | immunisation | HIGH | yes: folder; keywords: vaccin | public health or immunisation clinician (paediatric) | none | 1 | - |
 | med:polycystic-ovary-syndrome | womens-health | HIGH | yes: dose text | gynaecologist or GP | none | 1 | - |
 | med:polyendocrine-metabolic-ovarian-syndrome-nhs | womens-health | HIGH | yes: keywords: pregnan | gynaecologist or GP | none | - | GAP2 batch 15 |
+| med:polyhydramnios-nhs | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: 111, baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | GAP2 batch 23 |
+| med:polymyalgia-rheumatica-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 23 |
+| med:polymyalgia-rheumatica-nhs | musculoskeletal | HIGH | yes: keywords: medicine; dose text | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 23 |
+| med:pompholyx-nhs | dermatology | HIGH | yes: keywords: antibiotic, medicine | dermatologist | none | - | GAP2 batch 23 |
+| med:porphyria-medlineplus | metabolic | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 23 |
 | med:post-covid-19-condition-who | infectious-disease | HIGH | yes: keywords: medication | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
+| med:post-herpetic-neuralgia-nhs | neurological | HIGH | yes: keywords: dose, vaccin; dose text | neurologist | none | - | GAP2 batch 24 |
 | med:postnatal-care | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:postpartum-care-medlineplus | womens-health | HIGH | yes: keywords: baby, breastfe | gynaecologist or GP | none | - | GAP2 batch 24 |
 | med:postpartum-depression-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, child | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 21-37 |
+| med:postural-tachycardia-syndrome-nhs | heart-and-circulation | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 24 |
+| med:potassium-medlineplus | nutrition | HIGH | yes: keywords: medicine | dietitian or public health nutritionist | none | - | GAP2 batch 24 |
+| med:prader-willi-syndrome-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: babies | clinical geneticist or paediatrician | none | - | GAP2 batch 24 |
+| med:prader-willi-syndrome-nhs | congenital-genetic | HIGH | yes: folder; keywords: child | clinical geneticist or paediatrician | none | - | GAP2 batch 24 |
 | med:pre-eclampsia | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, breastfe, contraindicat, drug, medicine, paediatric, pregnan; dose text | obstetrician or midwife (neonatal: neonatologist) | 2 conflicting | - | - |
 | med:pre-eclampsia-who-fact-sheet | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: dose; dose text | obstetrician or midwife (neonatal: neonatologist) | none | 1 | B-GAP 1-20 |
+| med:prediabetes-medlineplus | endocrine-metabolic | HIGH | yes: dose text | endocrinologist or GP | none | - | GAP2 batch 25 |
 | med:pregnancy-and-medicines | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: medicine, pregnan; dose text | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
 | med:pregnancy-and-nutrition | nutrition | HIGH | yes: keywords: baby, pregnan, supplement | dietitian or public health nutritionist | none | - | B-GAP 1-20 |
 | med:pregnancy-and-opioids | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, neonat; dose text | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
@@ -1049,6 +1062,9 @@ Priority counts: HIGH 1048, MEDIUM 0, LOW 324 (1372 records). GAP2 batches 17 to
 | med:pregnancy-care-overview | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
 | med:pregnancy-overview | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: dose, medicine, pregnan; dose text | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
 | med:premature-babies | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, baby, neonat, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
+| med:premenstrual-syndrome-medlineplus | womens-health | HIGH | yes: keywords: herbal, medicine | gynaecologist or GP | none | - | GAP2 batch 25 |
+| med:prenatal-care-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, baby, child, drug, medicine, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | GAP2 batch 25 |
+| med:prenatal-testing-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | GAP2 batch 25 |
 | med:prequalification-health-products-who | preventive-screening | HIGH | yes: keywords: medicine, vaccin | public health clinician | none | 1 | B-GAP 38-57 |
 | med:prescription-drug-misuse | mental-health | HIGH | yes: keywords: drug, medicine; dose text | psychiatrist or mental-health clinician | none | - | B-GAP 1-20 |
 | med:preterm-birth | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, drug, infant, paediatric, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | 1 | - |
@@ -1476,7 +1492,10 @@ Priority counts: HIGH 1048, MEDIUM 0, LOW 324 (1372 records). GAP2 batches 17 to
 | med:pmdd-nhs | womens-health | LOW | no | gynaecologist or GP | none | - | GAP2 batch 22 |
 | med:pneumococcal-infections-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | GAP2 batch 22 |
 | med:podoconiosis-who | environmental-occupational | LOW | no | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
+| med:polymorphic-light-eruption-nhs | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 23 |
 | med:post-traumatic-stress-disorder-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
+| med:pressure-sores-medlineplus | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 25 |
+| med:pressure-ulcers-nhs | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 25 |
 | med:pulmonary-embolism | respiratory | LOW | no | respiratory physician or GP | none | - | - |
 | med:quality-health-services-who | preventive-screening | LOW | no | public health clinician | none | 1 | B-GAP 38-57 |
 | med:rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |

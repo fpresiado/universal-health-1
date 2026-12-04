@@ -220,6 +220,10 @@ DUPLICATE_PAIRS = [
     ("med:pneumonia", "med:pneumonia-medlineplus", "X-325"),
     ("med:pink-eye-medlineplus", "med:conjunctivitis-nhs", "X-326"),
     ("med:periods-nhs", "med:menstruation-medlineplus", "X-327"),
+    ("med:prader-willi-syndrome-medlineplus", "med:prader-willi-syndrome-nhs", "X-338"),
+    ("med:polymyalgia-rheumatica-medlineplus", "med:polymyalgia-rheumatica-nhs", "X-339"),
+    ("med:pressure-sores-medlineplus", "med:pressure-ulcers-nhs", "X-340"),
+    ("med:premenstrual-syndrome-medlineplus", "med:pms-nhs", "X-341"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -410,6 +414,11 @@ RELATED_PAIRS = [
     ("med:pleurisy-nhs", "med:pleural-disorders-medlineplus", "X-335"),
     ("med:pneumococcal-infections-medlineplus", "med:pneumonia-medlineplus", "X-336"),
     ("med:pneumocystis-infections-medlineplus", "med:pneumonia-medlineplus", "X-337"),
+    ("med:premenstrual-syndrome-medlineplus", "med:pmdd-nhs", "X-342"),
+    ("med:polio-and-post-polio-syndrome-medlineplus", "med:poliomyelitis", "X-343"),
+    ("med:post-herpetic-neuralgia-nhs", "med:shingles-who", "X-344"),
+    ("med:postpartum-care-medlineplus", "med:postpartum-depression-medlineplus", "X-345"),
+    ("med:prenatal-care-medlineplus", "med:prenatal-testing-medlineplus", "X-346"),
 ]
 
 

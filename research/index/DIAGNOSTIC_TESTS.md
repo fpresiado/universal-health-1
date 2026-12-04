@@ -4,9 +4,11 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## a1c (7 claims)
+## a1c (9 claims)
 - `med:diabetes-children-teens` / `dct-c4-a1c`
 - `med:diabetes-overview` / `dm-c7-testing`
+- `med:prediabetes-medlineplus` / `pre-tests`
+- `med:prediabetes-medlineplus` / `pre-values`
 - `med:a1c-medlineplus` / `a1c-c1-def`
 - `med:a1c-medlineplus` / `a1c-c2-use`
 - `med:a1c-medlineplus` / `a1c-c3-levels`
@@ -102,7 +104,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-tests`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (56 claims)
+## blood tests (59 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -113,6 +115,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-overview` / `dm-c7-testing`
 - `med:diabetes-type-1` / `t1d-c5-diagnosis`
 - `med:diabetes-type-2` / `t2d-c5-diagnosis`
+- `med:prediabetes-medlineplus` / `pre-tests`
+- `med:prediabetes-medlineplus` / `prediabetes-medlineplus-coverage`
 - `med:cushings-syndrome-nhs` / `cush-n-c6-tests`
 - `med:diabetes-insipidus-medlineplus-nhs` / `di-m-tests`
 - `med:acute-pancreatitis-nhs` / `ap-c3-diagnosis`
@@ -124,6 +128,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bleeding-disorders` / `bd-c3-tests`
 - `med:blood-thinners-medlineplus` / `bt-c5-tests`
 - `med:pericarditis-nhs` / `peri-confirm`
+- `med:postural-tachycardia-syndrome-nhs` / `pots-tests`
 - `med:latex-allergy-medlineplus` / `lat-c5-diag`
 - `med:long-covid-medlineplus-nhs` / `lc-n-tests`
 - `med:meningitis-medlineplus` / `men-c6-tests`
@@ -219,7 +224,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## cystoscopy (1 claims)
 - `med:lower-urinary-tract-symptoms-men` / `luts-c1-tests`
 
-## ecg (11 claims)
+## ecg (12 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:brugada-syndrome-nhs` / `brg-c2-symptoms`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -230,6 +235,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:long-qt-syndrome-nhs` / `lqt-n-diag`
 - `med:long-qt-syndrome-nhs` / `long-qt-syndrome-nhs-coverage`
 - `med:pericarditis-nhs` / `peri-confirm`
+- `med:postural-tachycardia-syndrome-nhs` / `pots-tests`
 - `med:epilepsy` / `ep-c4-diagnosis`
 
 ## echocardiogram (4 claims)
@@ -238,7 +244,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:pericarditis-nhs` / `peri-confirm`
 
-## electrocardiogram (9 claims)
+## electrocardiogram (10 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:brugada-syndrome-nhs` / `brg-c2-symptoms`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -247,6 +253,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:long-qt-syndrome-nhs` / `lqt-n-none`
 - `med:long-qt-syndrome-nhs` / `lqt-n-diag`
 - `med:pericarditis-nhs` / `peri-confirm`
+- `med:postural-tachycardia-syndrome-nhs` / `pots-tests`
 - `med:epilepsy` / `ep-c4-diagnosis`
 
 ## endoscopy (7 claims)
@@ -289,10 +296,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mammography-medlineplus` / `mam-m-abnormal`
 - `med:mammography-medlineplus` / `mammography-medlineplus-coverage`
 
-## mri (30 claims)
+## mri (31 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:neurofibromatosis-type-2-nhs` / `nf2-tests`
 - `med:menieres-disease-nhs` / `mn-refer`
+- `med:polio-and-post-polio-syndrome-medlineplus` / `pol-dx`
 - `med:bakers-cyst-nhs` / `bc-c5-tests`
 - `med:kyphosis-nhs` / `kyp-n-tests`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c8-asymptomatic`
@@ -343,7 +351,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lactose-intolerance-medlineplus-nhs` / `li-m-test`
 - `med:stomach-ulcer-nhs` / `su-tests`
 
-## ultrasound (38 claims)
+## ultrasound (39 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
@@ -370,6 +378,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-stones` / `ks-g1-urgent-low-dose-ct`
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 - `med:molar-pregnancy` / `mol-c2-found`
+- `med:polyhydramnios-nhs` / `pyh-dx`
 - `med:pre-eclampsia` / `pe-c5-tests-and-diagnosis`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-tests`

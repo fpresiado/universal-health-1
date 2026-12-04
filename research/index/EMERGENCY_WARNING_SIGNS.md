@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (70 claims)
+## 111 (71 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -69,6 +69,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
 - `med:ectopic-pregnancy` / `ep-c6-advice`
 - `med:miscarriage` / `mc-c4-urgent-advice`
+- `med:polyhydramnios-nhs` / `pyh-urgent`
 - `med:pre-eclampsia` / `pe-c3-urgent-advice`
 - `med:copd` / `copd-c8-emergency`
 - `med:croup` / `cr-c4-nhs`
@@ -265,7 +266,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (72 claims)
+## urgent (74 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -330,6 +331,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-stones` / `ks-g1-urgent-low-dose-ct`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
 - `med:miscarriage` / `mc-c4-urgent-advice`
+- `med:polyhydramnios-nhs` / `pyh-urgent`
+- `med:polyhydramnios-nhs` / `polyhydramnios-nhs-coverage`
 - `med:pre-eclampsia` / `pe-c3-urgent-advice`
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
