@@ -323,3 +323,29 @@ Scope: every unique "sources" URL in research/records/*/*.json (50 records, 323 
 | 104 | https://pubmed.ncbi.nlm.nih.gov/31742659/ | 203 (challenge) | (challenge page) PubMed: Clinical relevance of St. John's wort drug interac | BLOCK, PubMed metadata read (pubdate 2020 Mar) | (none) | - |
 
 Counts: 104 unique URLs; HTTP 200 and labelled date equal to agent B value: 90; bot-challenge (PubMed, read via E-utilities): 14. The PubMed records have "published" = null in the record files; the E-utilities pubdate is listed above for agent B to add. Agent B values were not changed by this file.
+
+## 8. ICD-11 via www.who.int (coordinator instruction, 2026-12-04)
+
+Result: PARTIAL. Chapter names are retrieved from WHO pages; a full chapter listing is NOT retrieved. Status: EXTERNALLY BLOCKED (D-029). No credential was requested and no account was created.
+
+| # | URL | HTTP | Date on the page | What it gives for ICD-11 |
+|---|---|---|---|---|
+| 1 | https://www.who.int/standards/classifications/classification-of-diseases | 200 | no page date; lists news to 16 February 2026 and the ICD-11 Fact Sheet of 30 April 2026 | Core chapters numbered 1 to 24 ("a category from the chapters 1-24 of ICD"); supplementary chapter 'Traditional medicine conditions' (optional; not for mortality reporting). No chapter list. |
+| 2 | .../classification-of-diseases/1 and /2 | 200 | as #1 | Same content as #1. |
+| 3 | .../classification-of-diseases/cause-of-death | 200 | none | No chapter text. |
+| 4 | .../classification-of-diseases/icd-11-for-mortality-and-morbidity-statistics | 404 | none | Not found. |
+| 5 | https://www.who.int/news-room/fact-sheets/detail/ICD-11 | 200 | 10 February 2022 | New core chapters: 'Diseases of the immune system', 'Sleep-wake disorders', 'Conditions related to sexual health'. Supplementary chapters and sections for functioning and traditional medicine diagnoses. No full list. |
+| 6 | https://www.who.int/news/item/16-02-2026-icd-11-2026-release | 200 | 16 February 2026 | 2026 release: refined clinical content, expanded extension codes, DORIS 1.2, CoDEdiT. No chapter list. |
+| 7 | https://www.who.int/publications/m/item/icd-11-fact-sheet | 200 | 30 April 2026 | Overview only. Its PDF link is on cdn.who.int (#8). |
+| 8 | https://cdn.who.int/media/docs/default-source/classification/icd/icd11/icd11_fact_sheet_2026.pdf | 000 | n/a | Not reachable (host not on the list; egress refused). |
+| 9 | https://www.who.int/standards/classifications/frequently-asked-questions/icd-11-implementation | 200 | "last updated 2025-12-02" | Implementation questions. No chapter list. |
+| 10 | https://www.who.int/news/item/14-02-2025-who-releases-2025-update-to-the-international-classification-of-diseases-(icd-11) | 200 | 14 February 2025 | 14 languages; new traditional medicine module (Ayurveda, Siddha, Unani). No chapter list. |
+| 11 | https://www.who.int/news/item/08-02-2024-icd-11-2024-release | 200 | 8 February 2024 | 10 languages. No chapter list. |
+| 12 | https://icd.who.int/icd11refguide/en/index.html | 404 | n/a | Reference guide not found at this URL. |
+
+Earlier attempts (section 6.4, unchanged): id.who.int HTTP 401 (bearer token required); icd.who.int browse pages are JavaScript shells; icdcdn.who.int HTTP 000.
+
+Checklist effect (research/COVERAGE_CHECKLIST.md section G): names sourced for chapters 04 (immune system), 07 (sleep-wake), 17 (sexual health) and the supplementary 26 (traditional medicine conditions). Numbers 04, 07, 17 and 26 are not read on any page. All other rows stay PROPOSED-UNSOURCED.
+
+Classification: EXTERNALLY BLOCKED. The full listing needs a data source that is not reachable without a credential or an allowed host: the cdn.who.int release file, or the id.who.int API with the owner's credential (D-021). No WHO page reached states the chapter list.
+

@@ -32,7 +32,7 @@
   },
   "coverage": {
     "classification_fetch": {
-      "icd11": "NOT RETRIEVED - id.who.int returns HTTP 401 (bearer token required); browser pages are HTML shells; icdcdn not on list; no credential requested (D-025); owner item D-021",
+      "icd11": "PARTIAL, EXTERNALLY BLOCKED - www.who.int pages read (classification page: core chapters 1-24 and supplementary Traditional medicine conditions; fact sheet 10 Feb 2022: three new core chapter names). Full list not retrieved: cdn.who.int PDF HTTP 000; id.who.int HTTP 401; icd reference guide 404. Four names sourced (B4, B7, B17, B26). Owner item D-021 and D-029. Details: research/sources/CITATION_VALIDATION.md section 8.",
       "checklist_basis": "owner brief Phase 2 list plus PROPOSED-UNSOURCED items"
     },
     "measured_completeness": "UNAVAILABLE - no recognised classification fetched"
@@ -106,10 +106,11 @@
     "validated_claim_level_citations": 0
   },
   "last_commit": "see research/CHECKPOINT_LATEST.md and the push receipt in the phase report (no hash is written here before the commit exists)",
-  "next_action": "agent A: commit and push this checkpoint; ICD-11 remains the single open item needing an owner decision (D-021); agent B to answer A-B.1; re-run citation validation and records index when agent B commits more batches",
+  "next_action": "agent B: apply grading lines and two value changes (A-B.3) and answer A-B.2; agent A: rerun counts and validator after the B commit, then report phase complete for Phase 4 and Phase 6 (ICD-11 full list remains externally blocked, D-021/D-029)",
   "clinical_review_queue": {
-    "entries": 50,
-    "reviewers_assigned": 0
+    "entries": 52,
+    "reviewers_assigned": 0,
+    "note": "CRQ-001 to CRQ-052; CRQ-051 and CRQ-052 added 2026-12-04 for grading conflicts"
   },
   "contradictions": {
     "within_file": 35,
@@ -129,7 +130,21 @@
     },
     "validator": "Records inspected: 50, exit 0",
     "contradictions_registered": "UR-24 to UR-31; CRQ-048 to CRQ-050",
-    "uncommitted": "mental-health batch 5 (at this checkpoint)"
+    "uncommitted": "none - mental-health batch (3 records) committed and tracked"
   },
-  "unresolved_register": "UR-01 to UR-31"
+  "unresolved_register": "UR-01 to UR-32",
+  "evidence_grading": {
+    "audit": "research/governance/EVIDENCE_GRADING_AUDIT.md",
+    "proposals": "research/governance/EVIDENCE_GRADING_PROPOSALS.json",
+    "claims": 323,
+    "proposed_values": {
+      "insufficient": 308,
+      "conflicting": 10,
+      "traditional_only": 3,
+      "known_harm": 2
+    },
+    "changes_proposed": 2,
+    "applied_by": "agent B (A-B.3); not yet applied at this checkpoint",
+    "enum_gap": "M-12"
+  }
 }

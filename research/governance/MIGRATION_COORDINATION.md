@@ -17,6 +17,7 @@ Status: coordination only. No migration action has been taken. No file has been 
 | M-9 | Translations are not mirrors of the English files (different doses and thresholds) | PHASE1_FINDINGS C-3 to C-6 | Decide whether translations are kept, retired or re-sourced |
 | M-10 | GuardianNest provenance and licence | OWNER_QUESTIONS 5 | Owner to supply |
 | M-11 | Legacy path for branch merge (governance/MIGRATION.md) | future/medical-governance | Decide only when owner chooses merge (OWNER_QUESTIONS 3) |
+| M-12 | Evidence enum has no value for "no grade stated by the cited source" or for an authoritative agency statement. The schema and governance docs define no enum value. 308 claims therefore use `insufficient` as a fallback, which can be read as a finding that the evidence is insufficient. | schemas/medical-record.schema.json claims[].evidence (origin/future/medical-governance); research/governance/EVIDENCE_GRADING_AUDIT.md sections 1, 4, 6 | Decide: add a value for source-gives-no-grade (or agency statement), or keep `insufficient` with the mandatory grading line that agent A and B apply to every claim. Schema not changed by agent A. |
 
 ## 2. Rules for any future migration (from the brief and lead instructions)
 

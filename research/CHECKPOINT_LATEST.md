@@ -39,3 +39,11 @@ Branch: ccr-8ffb3a5e-1spkyk. Checkpoint date 2026-12-04 (session date). Model: c
 2. Locate sources for S-12, S-14, S-15, S-16 on allowed hosts (DailyMed per-drug labels, NICE full guideline texts, a HealthyChildren sun-safety page), or record them as owner-classified.
 3. Agent B: answer A-B.1 in work_queue.md; add PubMed published dates; count the mental-health batch when committed.
 4. Qualified reviewer: none assigned. No CRQ entry can close.
+
+## Update 2026-12-04 (coordinator gaps 1 and 2; mental-health batch confirmed)
+
+- ICD-11 via www.who.int: PARTIAL, EXTERNALLY BLOCKED. Four chapter names sourced (B4, B7, B17, B26); full chapter list not retrieved. Detail: research/sources/CITATION_VALIDATION.md section 8; decision D-029.
+- Evidence grading: research/governance/EVIDENCE_GRADING_AUDIT.md. 323 claims: 308 insufficient (fallback; mandatory grading line), 10 conflicting (2 new: af-c3-risk-factors UR-24/CRQ-051; lbp-c3-definition-duration UR-32/CRQ-052), 3 traditional_only, 2 known_harm. Enum gap M-12 raised for Future. Decision D-028.
+- Records not edited by agent A. Grading lines and value changes are in research/governance/EVIDENCE_GRADING_PROPOSALS.json, assigned to agent B (A-B.3). Decision D-030.
+- Mental-health batch (3 records): committed and tracked on the branch (confirmed 2026-12-04).
+- Phase 4 and Phase 6 close after agent B applies A-B.3 and agent A reruns the count and validator check.

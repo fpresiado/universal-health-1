@@ -44,3 +44,10 @@ No change has been made to main, future/medical-governance, womens-health or ped
 ## Files in the research branch not owned by agent A
 
 - research/records/ and research/batches/B_*.md: agent B. Not edited by agent A.
+
+## Second pass additions, 2026-12-04 (agent A)
+
+- research/governance/EVIDENCE_GRADING_AUDIT.md: new. Claim-by-claim grading audit, enum meaning, mandatory grading line template.
+- research/governance/EVIDENCE_GRADING_PROPOSALS.json: new. Per-claim proposed value and grading_line for the 323 claims (for agent B to apply).
+- research/governance/UNRESOLVED_REGISTER.md (UR-32), research/governance/CLINICAL_REVIEW_QUEUE.md (CRQ-051, CRQ-052), research/governance/MIGRATION_COORDINATION.md (M-12), research/COVERAGE_CHECKLIST.md (section B name status; section G), research/sources/CITATION_VALIDATION.md (section 8), research/sources/SOURCE_REGISTER.md (SR-18), research/CHECKPOINT_LATEST.md, state.json, .futureai/work_queue.md, .futureai/DECISIONS_AND_BLOCKED.md (D-028 to D-030).
+- Not changed by agent A: research/records/** (agent B owns; A-B.3 assigns the application) and research/batches/**.

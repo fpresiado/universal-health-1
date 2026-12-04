@@ -25,7 +25,7 @@ Each source is named in the existing files. "Named in" uses the inventory row nu
 | SR-15 | ESHRE endometriosis guidance (2022); ESHRE PCOS guidance (2023) | ESHRE | womens-health endometriosis; ovarian | NOT RETRIEVED | none (not in host list; see section 3) |
 | SR-16 | ASCCP screening guidance | ASCCP | womens-health cervical | NOT RETRIEVED | none (see section 3) |
 | SR-17 | FIGO staging (2014, 2018, 2021, 2023; PALM-COEIN) | FIGO | womens-health gyn-onc, uterine, menstrual | NOT RETRIEVED | none (see section 3) |
-| SR-18 | ICD-11 (icd.who.int, release 2024-01 cited) | WHO | research/COVERAGE_CHECKLIST.md section B | NOT RETRIEVED | A-01 |
+| SR-18 | ICD-11 (www.who.int pages: classification page, fact sheet 10 Feb 2022, 2026 release item; full list not retrieved) | WHO | research/COVERAGE_CHECKLIST.md section B and G; research/sources/CITATION_VALIDATION.md section 8 | PARTIAL: four chapter names; full list EXTERNALLY BLOCKED | A-01 |
 | SR-19 | FDA drug labels (ibuprofen, benzocaine, cough and cold OTC) | FDA | pediatric-health; womens-health | NOT RETRIEVED | A-06 |
 | SR-20 | DailyMed drug labels | NLM | womens-health drug doses | NOT RETRIEVED | A-06 |
 | SR-21 | MedlinePlus pages | NLM | multiple | NOT RETRIEVED | A-06 |

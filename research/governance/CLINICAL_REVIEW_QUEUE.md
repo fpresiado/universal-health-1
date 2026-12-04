@@ -90,3 +90,5 @@ Each CRQ entry above stays OPEN (reviewers 0). The retrieved text for each item 
 | CRQ-048 | Miscarriage gestational cut-off | NHS miscarriage page: "before 24 weeks"; MedlinePlus miscarriage page: "before the 20th week". Differ. OPEN, reviewers 0. |
 | CRQ-049 | Pre-eclampsia aspirin timing (in records med:pre-eclampsia, no dose recorded) | NHS: "every day from week 12 ... if at higher risk"; MedlinePlus: "in the second trimester, if at risk and recommended". Wording differs. OPEN, reviewers 0. |
 | CRQ-050 | St John's wort depression evidence (traditional tier) | Agent B evidence "conflicting"; source locator to be given by agent B (UR-31). OPEN, reviewers 0. |
+| CRQ-051 | Atrial fibrillation risk-group age (UR-24; claim af-c3-risk-factors now conflicting) | MedlinePlus "especially over 65" vs NHS "55 or older" (both read 2026-12-04). Reviewer to choose one authority per jurisdiction or record both. OPEN, reviewers 0. |
+| CRQ-052 | Low back pain chronic cut-off (UR-32; claim lbp-c3-definition-duration now conflicting) | WHO "over 12 weeks" vs MedlinePlus "from three months". OPEN, reviewers 0. |

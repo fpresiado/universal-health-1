@@ -49,10 +49,10 @@ Replace with the fetched list from icd.who.int when reachable. Mapping is coarse
 | B1 | 01 Certain infectious or parasitic diseases | immunisation only | PARTIAL |
 | B2 | 02 Neoplasms | gyn-onc, breast | PARTIAL |
 | B3 | 03 Diseases of the blood | none | ABSENT |
-| B4 | 04 Diseases of the immune system | food allergy, lupus (womens mental health mentions) | PARTIAL |
+| B4 | 04 Diseases of the immune system | food allergy, lupus (womens mental health mentions) | NAME SOURCED (WHO fact sheet 10 Feb 2022: new core chapter); number 04 not read; coverage PARTIAL |
 | B5 | 05 Endocrine, nutritional or metabolic | PCOS, menopause, GDM (obstetrics) | PARTIAL |
 | B6 | 06 Mental, behavioural or neurodevelopmental | womens-mental-health; developmental milestones | PARTIAL |
-| B7 | 07 Sleep-wake disorders | safe sleep (infant), not a sleep-disorder section | PARTIAL |
+| B7 | 07 Sleep-wake disorders | safe sleep (infant), not a sleep-disorder section | NAME SOURCED (WHO fact sheet 10 Feb 2022: new core chapter); number 07 not read; coverage PARTIAL |
 | B8 | 08 Diseases of the nervous system | none | ABSENT |
 | B9 | 09 Diseases of the visual system | none | ABSENT |
 | B10 | 10 Diseases of the ear | none (hearing screening mention) | ABSENT |
@@ -62,7 +62,7 @@ Replace with the fetched list from icd.who.int when reachable. Mapping is coarse
 | B14 | 14 Diseases of the skin | diaper rash, infant skin | PARTIAL |
 | B15 | 15 Musculoskeletal or connective tissue | none | ABSENT |
 | B16 | 16 Diseases of the genitourinary system | urogyn, uterine, ovarian, cervical | PARTIAL |
-| B17 | 17 Conditions related to sexual health | none as a section | ABSENT |
+| B17 | 17 Conditions related to sexual health | none as a section | NAME SOURCED (WHO fact sheet 10 Feb 2022: new core chapter); number 17 not read; coverage ABSENT |
 | B18 | 18 Pregnancy, childbirth or puerperium | obstetrics, postpartum | PARTIAL |
 | B19 | 19 Conditions originating in perinatal period | prematurity (Fenton, corrected age) | PARTIAL |
 | B20 | 20 Developmental anomalies | Down syndrome (delays); Mullerian anomalies | PARTIAL |
@@ -71,7 +71,7 @@ Replace with the fetched list from icd.who.int when reachable. Mapping is coarse
 | B23 | 23 External causes | none as a section | ABSENT |
 | B24 | 24 Factors influencing health status | none as a section | ABSENT |
 | B25 | 25 Special purpose codes | none | ABSENT |
-| B26 | 26 Traditional medicine (supplementary chapter) | intl-postpartum and natural remedies (not coded) | PARTIAL |
+| B26 | 26 Traditional medicine (supplementary chapter) | intl-postpartum and natural remedies (not coded) | NAME SOURCED (WHO classification page: supplementary chapter 'Traditional medicine conditions', optional, not for mortality reporting); number 26 not read; coverage PARTIAL |
 
 ## C. Next steps (Phase 1 close and Phase 2 entry)
 
@@ -120,3 +120,10 @@ Effect on the checklist categories in section A:
 - Agent B output (committed through batch 15): 50 records; 323 claims; 104 unique source URLs (all validated, section 7 of CITATION_VALIDATION.md: 90 with the recorded date visible on the page; 14 PubMed pages read through E-utilities). Evidence values across claims: insufficient 310, conflicting 8, traditional_only 3, known_harm 2.
 - Records by system: research/INDEX.md "Records by system".
 - Agent B mental-health batch: uncommitted at this checkpoint; not counted.
+
+## G. ICD-11 via www.who.int and grading status, 2026-12-04 (agent A, coordinator gap 1 and 2)
+
+- ICD-11 section B: four rows now carry a chapter NAME from a WHO page read (B4, B7, B17, B26). The other 21 rows stay PROPOSED-UNSOURCED. Chapter numbers in the table are not confirmed by any page read, except that WHO states core chapters are numbered 1 to 24.
+- Full chapter listing: NOT RETRIEVED. Status: EXTERNALLY BLOCKED (owner decision D-021 and D-029). Details and each URL tried: research/sources/CITATION_VALIDATION.md section 8.
+- Evidence grading: the 323 claims are audited in research/governance/EVIDENCE_GRADING_AUDIT.md. 308 insufficient (fallback, mandatory grading line), 10 conflicting (2 new), 3 traditional_only, 2 known_harm. Enum gap raised as M-12. Records are agent B's files; the line and the two value changes are applied by agent B (A-B.3).
+
