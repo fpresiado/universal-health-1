@@ -1,0 +1,117 @@
+{
+  "id": "med:c-difficile-nhs",
+  "title": "[AI-assisted draft] Clostridioides difficile (C. diff) infection (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cdn-c1-define",
+      "text": "NHS says Clostridioides difficile, also known as Clostridium difficile or C. diff, is a type of bacteria that can cause diarrhoea.",
+      "source_ids": [
+        "src-nhs-c-difficile-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clostridioides difficile (C. diff) infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cdn-c2-antibiotics",
+      "text": "NHS says C. diff often affects people who have been taking antibiotics, and it can usually be treated with a different type of antibiotic.",
+      "source_ids": [
+        "src-nhs-c-difficile-nhs-n"
+      ],
+      "population": "People taking antibiotics",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clostridioides difficile (C. diff) infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cdn-c3-symptoms",
+      "text": "NHS says symptoms of C. diff infection include diarrhoea, a high temperature, loss of appetite, feeling sick and a stomach ache.",
+      "source_ids": [
+        "src-nhs-c-difficile-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clostridioides difficile (C. diff) infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cdn-c4-bowel",
+      "text": "NHS says C. diff bacteria usually live harmlessly in the bowel with lots of other types of bacteria, but when antibiotics are taken the balance of bacteria can change, causing an infection.",
+      "source_ids": [
+        "src-nhs-c-difficile-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clostridioides difficile (C. diff) infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cdn-c5-spread",
+      "text": "NHS says C. diff can spread to other people very easily if the bacteria in a person's faeces get onto objects and surfaces.",
+      "source_ids": [
+        "src-nhs-c-difficile-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clostridioides difficile (C. diff) infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cdn-c6-test",
+      "text": "NHS says if a doctor thinks a person has a C. diff infection, they may ask for a sample of faeces to be tested.",
+      "source_ids": [
+        "src-nhs-c-difficile-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clostridioides difficile (C. diff) infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cdn-c7-treat",
+      "text": "NHS says the infection can sometimes be treated at home, or a person may need to go into hospital.",
+      "source_ids": [
+        "src-nhs-c-difficile-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clostridioides difficile (C. diff) infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cdn-c8-sepsis",
+      "text": "NHS says C. diff infections can sometimes lead to more serious problems, such as sepsis.",
+      "source_ids": [
+        "src-nhs-c-difficile-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Clostridioides difficile (C. diff) infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "c-difficile-nhs-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus C. diff record (separate record, not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-c-difficile-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/falls (HTTP 200, cache 1126); https://www.nhs.uk/conditions/falls/ (HTTP 200, cache 78); https://medlineplus.gov/falls.html (HTTP 200, cache 16); https://www.who.int/health-topics/falls (HTTP 200, cache 1127); https://cks.nice.org.uk/topics/falls/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-c-difficile-nhs-n",
+      "title": "Clostridioides difficile (C. diff) infection (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/c-difficile/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1543).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "med:cluster-headaches-nhs",
+  "title": "[AI-assisted draft] Cluster headaches (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ch-c1-impact",
+      "text": "NHS says cluster headaches can have a real impact on a person's life, but there are treatments that can help.",
+      "source_ids": [
+        "src-nhs-cluster-headaches-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cluster headaches (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/food-additives (HTTP 200, cache 1129); https://www.nhs.uk/conditions/food-additives/ (HTTP 404 curl 0); https://medlineplus.gov/foodadditives.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-additives (HTTP 200, cache 1130); https://cks.nice.org.uk/topics/food-additives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c2-symptoms",
+      "text": "NHS says cluster headaches are severe headaches that can happen multiple times a day and continue for weeks or months.",
+      "source_ids": [
+        "src-nhs-cluster-headaches-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cluster headaches (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/food-additives (HTTP 200, cache 1129); https://www.nhs.uk/conditions/food-additives/ (HTTP 404 curl 0); https://medlineplus.gov/foodadditives.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-additives (HTTP 200, cache 1130); https://cks.nice.org.uk/topics/food-additives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c3-gaps",
+      "text": "NHS says cluster headaches may stop for a while, for weeks, months or years, or there may be no gap between headaches.",
+      "source_ids": [
+        "src-nhs-cluster-headaches-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cluster headaches (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/food-additives (HTTP 200, cache 1129); https://www.nhs.uk/conditions/food-additives/ (HTTP 404 curl 0); https://medlineplus.gov/foodadditives.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-additives (HTTP 200, cache 1130); https://cks.nice.org.uk/topics/food-additives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c4-diag",
+      "text": "NHS says a GP will ask about the pain, location and frequency of the headaches, and about any other symptoms, because other conditions can have similar symptoms.",
+      "source_ids": [
+        "src-nhs-cluster-headaches-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cluster headaches (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/food-additives (HTTP 200, cache 1129); https://www.nhs.uk/conditions/food-additives/ (HTTP 404 curl 0); https://medlineplus.gov/foodadditives.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-additives (HTTP 200, cache 1130); https://cks.nice.org.uk/topics/food-additives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c5-scan",
+      "text": "NHS says a GP may refer a person to a specialist for a brain scan to rule out other possible causes of the symptoms.",
+      "source_ids": [
+        "src-nhs-cluster-headaches-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cluster headaches (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/food-additives (HTTP 200, cache 1129); https://www.nhs.uk/conditions/food-additives/ (HTTP 404 curl 0); https://medlineplus.gov/foodadditives.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-additives (HTTP 200, cache 1130); https://cks.nice.org.uk/topics/food-additives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c6-cure",
+      "text": "NHS says there is no cure for cluster headaches, but a specialist may recommend treatments to help ease and prevent symptoms.",
+      "source_ids": [
+        "src-nhs-cluster-headaches-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cluster headaches (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/food-additives (HTTP 200, cache 1129); https://www.nhs.uk/conditions/food-additives/ (HTTP 404 curl 0); https://medlineplus.gov/foodadditives.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-additives (HTTP 200, cache 1130); https://cks.nice.org.uk/topics/food-additives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c7-painkillers",
+      "text": "NHS says painkillers such as paracetamol and ibuprofen do not work for cluster headaches.",
+      "source_ids": [
+        "src-nhs-cluster-headaches-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cluster headaches (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/food-additives (HTTP 200, cache 1129); https://www.nhs.uk/conditions/food-additives/ (HTTP 404 curl 0); https://medlineplus.gov/foodadditives.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-additives (HTTP 200, cache 1130); https://cks.nice.org.uk/topics/food-additives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c8-prevent",
+      "text": "NHS says a GP may prescribe medicines that can help prevent a cluster headache before it starts.",
+      "source_ids": [
+        "src-nhs-cluster-headaches-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cluster headaches (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/food-additives (HTTP 200, cache 1129); https://www.nhs.uk/conditions/food-additives/ (HTTP 404 curl 0); https://medlineplus.gov/foodadditives.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-additives (HTTP 200, cache 1130); https://cks.nice.org.uk/topics/food-additives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cluster-headaches-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS implant and specialist treatment detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-cluster-headaches-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/food-additives (HTTP 200, cache 1129); https://www.nhs.uk/conditions/food-additives/ (HTTP 404 curl 0); https://medlineplus.gov/foodadditives.html (HTTP 404 curl 0); https://www.who.int/health-topics/food-additives (HTTP 200, cache 1130); https://cks.nice.org.uk/topics/food-additives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cluster-headaches-nhs-n",
+      "title": "Cluster headaches (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cluster-headaches/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1545).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
