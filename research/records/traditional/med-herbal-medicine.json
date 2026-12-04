@@ -1,0 +1,73 @@
+{
+  "id": "med:herbal-medicine",
+  "title": "[AI-assisted draft] Herbal medicine",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hm-c1-def",
+      "text": "MedlinePlus says herbal medicines are one type of dietary supplement, sold as tablets, capsules, powders, teas, extracts, and fresh or dried plants.",
+      "source_ids": [
+        "src-mp-herbal-medicine"
+      ],
+      "population": "People using herbal medicines",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Definition as stated on the page. Not clinically reviewed. Single source (Herbal medicine (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/herbalmedicine.html (HTTP 200, cache 872); https://www.nhs.uk/conditions/herbal-medicine/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/herbal-medicine (HTTP 404 curl 0); https://www.who.int/health-topics/herbal-medicine (HTTP 404 curl 0); https://cks.nice.org.uk/topics/herbal-medicine/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hm-c2-testing",
+      "text": "MedlinePlus says herbal medicines do not have to go through the testing that drugs do, and that many people wrongly believe products labelled natural are always safe.",
+      "source_ids": [
+        "src-mp-herbal-medicine"
+      ],
+      "population": "People using herbal medicines",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Herbal medicine (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/herbalmedicine.html (HTTP 200, cache 872); https://www.nhs.uk/conditions/herbal-medicine/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/herbal-medicine (HTTP 404 curl 0); https://www.who.int/health-topics/herbal-medicine (HTTP 404 curl 0); https://cks.nice.org.uk/topics/herbal-medicine/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hm-c3-harm",
+      "text": "MedlinePlus says some herbs, such as comfrey and ephedra, can cause serious harm, and that some herbs can interact with prescription or over-the-counter medicines.",
+      "source_ids": [
+        "src-mp-herbal-medicine"
+      ],
+      "population": "People using herbal medicines",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Herbal medicine (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/herbalmedicine.html (HTTP 200, cache 872); https://www.nhs.uk/conditions/herbal-medicine/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/herbal-medicine (HTTP 404 curl 0); https://www.who.int/health-topics/herbal-medicine (HTTP 404 curl 0); https://cks.nice.org.uk/topics/herbal-medicine/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hm-c4-advice",
+      "text": "MedlinePlus advises getting information about an herbal medicine from reliable sources before using it.",
+      "source_ids": [
+        "src-mp-herbal-medicine"
+      ],
+      "population": "People using herbal medicines",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Herbal medicine (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/herbalmedicine.html (HTTP 200, cache 872); https://www.nhs.uk/conditions/herbal-medicine/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/herbal-medicine (HTTP 404 curl 0); https://www.who.int/health-topics/herbal-medicine (HTTP 404 curl 0); https://cks.nice.org.uk/topics/herbal-medicine/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "herbal-medicine-coverage",
+      "text": "Not written as claims in this record: named herbs beyond those listed; doses; evidence of benefit; research gaps.",
+      "source_ids": [
+        "src-mp-herbal-medicine"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/herbalmedicine.html (HTTP 200, cache 872); https://www.nhs.uk/conditions/herbal-medicine/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/herbal-medicine (HTTP 404 curl 0); https://www.who.int/health-topics/herbal-medicine (HTTP 404 curl 0); https://cks.nice.org.uk/topics/herbal-medicine/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-herbal-medicine",
+      "title": "Herbal medicine (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/herbalmedicine.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 872).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "med:medicines-safety-and-use",
+  "title": "[AI-assisted draft] Medicines: safety and use",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mu-c1-need",
+      "text": "MedlinePlus says most people need to take medicine at some point in their life, daily or occasionally.",
+      "source_ids": [
+        "src-mp-medicines-safety-and-use"
+      ],
+      "population": "People taking medicines",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Medicines (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/medicines.html (HTTP 200, cache 875); https://www.nhs.uk/conditions/medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines (HTTP 200, cache 876); https://www.who.int/health-topics/medicines (HTTP 200, cache 877); https://cks.nice.org.uk/topics/medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mu-c2-fda",
+      "text": "MedlinePlus says in the United States the Food and Drug Administration is responsible for ensuring that prescription and over-the-counter medicines are safe and effective.",
+      "source_ids": [
+        "src-mp-medicines-safety-and-use"
+      ],
+      "population": "People taking medicines",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; the page is for the United States. Not clinically reviewed. Single source (Medicines (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/medicines.html (HTTP 200, cache 875); https://www.nhs.uk/conditions/medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines (HTTP 200, cache 876); https://www.who.int/health-topics/medicines (HTTP 200, cache 877); https://cks.nice.org.uk/topics/medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mu-c3-risks",
+      "text": "MedlinePlus says even safe medicines can cause unwanted side effects or interactions with food, alcohol or other medicines, and that some medicines may not be safe during pregnancy.",
+      "source_ids": [
+        "src-mp-medicines-safety-and-use"
+      ],
+      "population": "People taking medicines",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Medicines (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/medicines.html (HTTP 200, cache 875); https://www.nhs.uk/conditions/medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines (HTTP 200, cache 876); https://www.who.int/health-topics/medicines (HTTP 200, cache 877); https://cks.nice.org.uk/topics/medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "medicines-safety-and-use-coverage",
+      "text": "Not written as claims in this record: named medicines; regulatory processes; research gaps. The MedlinePlus cached WHO health-topic text duplicates the WHO essential medicines topic and is not used here.",
+      "source_ids": [
+        "src-mp-medicines-safety-and-use"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/medicines.html (HTTP 200, cache 875); https://www.nhs.uk/conditions/medicines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/medicines (HTTP 200, cache 876); https://www.who.int/health-topics/medicines (HTTP 200, cache 877); https://cks.nice.org.uk/topics/medicines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-medicines-safety-and-use",
+      "title": "Medicines (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/medicines.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 875).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
