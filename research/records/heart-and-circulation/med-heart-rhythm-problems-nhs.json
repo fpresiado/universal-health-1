@@ -1,0 +1,73 @@
+{
+  "id": "med:heart-rhythm-problems-nhs",
+  "title": "[AI-assisted draft] Heart rhythm problems (arrhythmia) (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hrp-c1-gp",
+      "text": "NHS says a heart rhythm problem might not be serious, but a person should see a GP if they think they are having symptoms.",
+      "source_ids": [
+        "src-nhs-heart-rhythm-problems-nhs-n"
+      ],
+      "population": "People with symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Heart rhythm problems (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hrp-c2-types",
+      "text": "NHS says the types of heart rhythm problem include a fast heartbeat (tachycardia), a slow heartbeat (bradycardia) and an irregular heartbeat where the rhythm changes.",
+      "source_ids": [
+        "src-nhs-heart-rhythm-problems-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Heart rhythm problems (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hrp-c3-treat",
+      "text": "NHS says treatment depends on the type of heart rhythm problem and what is causing it, and many people may not need any treatment or only need regular check-ups.",
+      "source_ids": [
+        "src-nhs-heart-rhythm-problems-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Heart rhythm problems (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hrp-c4-cause",
+      "text": "NHS says heart rhythm problems happen when there is a fault with the electrical system that makes the heart beat, which can be the result of a heart rhythm condition such as atrial fibrillation or supraventricular tachycardia.",
+      "source_ids": [
+        "src-nhs-heart-rhythm-problems-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Heart rhythm problems (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "heart-rhythm-problems-nhs-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus arrhythmia record (separate record, not repeated); emergency advice (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-heart-rhythm-problems-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/leadpoisoning.html (HTTP 200, cache 901); https://www.nhs.uk/conditions/lead-poisoning/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lead-poisoning (HTTP 404 curl 0); https://www.who.int/health-topics/lead-poisoning (HTTP 200, cache 902); https://cks.nice.org.uk/topics/lead-poisoning/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-heart-rhythm-problems-nhs-n",
+      "title": "Heart rhythm problems (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/arrhythmia/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1374).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

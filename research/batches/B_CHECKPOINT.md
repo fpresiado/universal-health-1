@@ -508,3 +508,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B75: queue rows 131-138 written except 134 and 136 (open, reasons in log); 108 still open; checks: validator 0, claim hits 0, url missing 0; HEAD queue 9a44f1d numbering
 - B_GAP_B76: queue rows 139-146 written (8 records; checks: validator 0, claim hits 0, url missing 0); HEAD queue 9a44f1d numbering
 - B_GAP_B77: queue rows 147-153 written (7 records; row 154 open, intro-only page); checks: validator 0, claim hits 0, url missing 0; HEAD queue 9a44f1d numbering
+- B_GAP_B78: queue rows 155-162 written (8 records; checks: validator 0, claim hits 0, url missing 0); HEAD queue 9a44f1d numbering

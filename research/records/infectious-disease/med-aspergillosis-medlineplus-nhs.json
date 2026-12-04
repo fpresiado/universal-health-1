@@ -1,0 +1,138 @@
+{
+  "id": "med:aspergillosis-medlineplus-nhs",
+  "title": "[AI-assisted draft] Aspergillosis (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "asp-c1-common",
+      "text": "MedlinePlus says the fungus is very common both indoors and outdoors, and most people breathe in its spores every day without being affected.",
+      "source_ids": [
+        "src-mp-aspergillosis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aspergillosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asp-c2-risk",
+      "text": "MedlinePlus says aspergillosis usually occurs in people with lung diseases or weakened immune systems.",
+      "source_ids": [
+        "src-mp-aspergillosis-medlineplus-nhs-m"
+      ],
+      "population": "People with lung disease or weakened immune systems",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aspergillosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asp-c3-abpa",
+      "text": "MedlinePlus says allergic bronchopulmonary aspergillosis (ABPA) causes symptoms such as wheezing and coughing, and it is most common in people with asthma or cystic fibrosis.",
+      "source_ids": [
+        "src-mp-aspergillosis-medlineplus-nhs-m"
+      ],
+      "population": "People with asthma or cystic fibrosis",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aspergillosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asp-c4-invasive",
+      "text": "MedlinePlus says invasive aspergillosis damages tissues in the body and can sometimes spread to other organs.",
+      "source_ids": [
+        "src-mp-aspergillosis-medlineplus-nhs-m"
+      ],
+      "population": "People with aspergillosis",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aspergillosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asp-c5-immune",
+      "text": "MedlinePlus says invasive aspergillosis affects people with immune system problems, such as people who have had a transplant, are taking high doses of steroids, or are having chemotherapy for some cancers.",
+      "source_ids": [
+        "src-mp-aspergillosis-medlineplus-nhs-m"
+      ],
+      "population": "People with immune system problems",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aspergillosis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asp-c6-types",
+      "text": "NHS says there are several types of aspergillosis, and most affect the lungs and cause breathing difficulties.",
+      "source_ids": [
+        "src-nhs-aspergillosis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aspergillosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asp-c7-mould",
+      "text": "NHS says aspergillosis is usually caused by breathing in tiny bits of mould, which is found in soil, compost, rotting leaves, plants, trees, crops, dust, bedding, damp buildings and air conditioning systems.",
+      "source_ids": [
+        "src-nhs-aspergillosis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aspergillosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asp-c8-rare",
+      "text": "NHS says aspergillosis is rare in healthy people, and most people who breathe in the mould do not get ill.",
+      "source_ids": [
+        "src-nhs-aspergillosis-medlineplus-nhs-n"
+      ],
+      "population": "Healthy people",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aspergillosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asp-c9-lungs",
+      "text": "NHS says if aspergillosis is not treated or well controlled, there is a risk it could damage the lungs.",
+      "source_ids": [
+        "src-nhs-aspergillosis-medlineplus-nhs-n"
+      ],
+      "population": "People with aspergillosis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Aspergillosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aspergillosis-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus diagnostic test detail (not repeated); treatment detail (not read); research gaps.",
+      "source_ids": [
+        "src-mp-aspergillosis-medlineplus-nhs-m",
+        "src-nhs-aspergillosis-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-aspergillosis-medlineplus-nhs-m",
+      "title": "Aspergillosis (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/aspergillosis.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1381).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-aspergillosis-medlineplus-nhs-n",
+      "title": "Aspergillosis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/aspergillosis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1382).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

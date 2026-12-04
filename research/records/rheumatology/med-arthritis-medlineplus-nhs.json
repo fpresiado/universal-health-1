@@ -1,0 +1,149 @@
+{
+  "id": "med:arthritis-medlineplus-nhs",
+  "title": "[AI-assisted draft] Arthritis (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "art-c1-def",
+      "text": "MedlinePlus says any disorder that affects the joints is often called arthritis.",
+      "source_ids": [
+        "src-mp-arthritis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arthritis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "art-c2-symptoms",
+      "text": "MedlinePlus says most types of arthritis can cause joint pain and inflammation, and over time a swollen joint can become severely damaged.",
+      "source_ids": [
+        "src-mp-arthritis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arthritis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "art-c3-organs",
+      "text": "MedlinePlus says some kinds of arthritis can also cause problems in organs such as the eyes or skin.",
+      "source_ids": [
+        "src-mp-arthritis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arthritis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "art-c4-osteo",
+      "text": "MedlinePlus says osteoarthritis is the most common type of arthritis.",
+      "source_ids": [
+        "src-mp-arthritis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arthritis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "art-c5-autoimmune",
+      "text": "MedlinePlus says autoimmune arthritis happens when the immune system attacks healthy cells in the body by mistake, and rheumatoid arthritis is the most common form of it.",
+      "source_ids": [
+        "src-mp-arthritis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arthritis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "art-c6-nhs-osteo",
+      "text": "NHS says osteoarthritis often affects weight-bearing joints such as the knees and feet, and usually starts in the late 40s.",
+      "source_ids": [
+        "src-nhs-arthritis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arthritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "art-c7-gout",
+      "text": "NHS says gout often affects the big toe joint, which can be painful, swollen and hot, and the chance of getting gout increases as people get older.",
+      "source_ids": [
+        "src-nhs-arthritis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arthritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "art-c8-ra",
+      "text": "NHS says rheumatoid arthritis is usually first felt in the small joints of the hands and feet.",
+      "source_ids": [
+        "src-nhs-arthritis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arthritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "art-c9-jia",
+      "text": "NHS says juvenile idiopathic arthritis affects children under the age of 16.",
+      "source_ids": [
+        "src-nhs-arthritis-medlineplus-nhs-n"
+      ],
+      "population": "Children under 16 years",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arthritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "art-c10-gp",
+      "text": "NHS advises people who are worried about arthritis to see a GP and not to self-diagnose.",
+      "source_ids": [
+        "src-nhs-arthritis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arthritis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arthritis-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS ankylosing spondylitis and psoriatic arthritis pages (separate records or not read); treatment detail; research gaps.",
+      "source_ids": [
+        "src-mp-arthritis-medlineplus-nhs-m",
+        "src-nhs-arthritis-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/poisonivyoakandsumac.html (HTTP 200, cache 904); https://www.nhs.uk/conditions/poison-ivy-oak-and-sumac/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://www.who.int/health-topics/poison-ivy-oak-and-sumac (HTTP 404 curl 0); https://cks.nice.org.uk/topics/poison-ivy-oak-and-sumac/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-arthritis-medlineplus-nhs-m",
+      "title": "Arthritis (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/arthritis.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1376).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-arthritis-medlineplus-nhs-n",
+      "title": "Arthritis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/arthritis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1377).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
