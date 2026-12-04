@@ -29,13 +29,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
-## aspirin (21 claims)
+## aspirin (22 claims)
 - `med:acute-coronary-syndromes` / `acs-c4-aspirin`
 - `med:atrial-fibrillation` / `af-g2-no-aspirin-monotherapy`
 - `med:stroke-and-tia` / `sat-c4-tia-aspirin`
 - `med:nasal-polyps-nhs` / `np-risk`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
+- `med:peptic-ulcer-medlineplus` / `pu-nsaid`
 - `med:blood-thinners-medlineplus` / `bt-c3-antiplatelet`
 - `med:chickenpox-medlineplus` / `chk-c6-aspirin`
 - `med:influenza-seasonal` / `flu-c8-antibiotics-and-children`
@@ -106,13 +107,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (19 claims)
+## ibuprofen (21 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:laryngitis-nhs` / `lar-n-pharm`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
 - `med:eye-injuries-nhs` / `ei-n-home`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
+- `med:peptic-ulcer-medlineplus` / `pu-nsaid`
 - `med:chickenpox-nhs` / `cp-n-ibu`
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
@@ -124,10 +126,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:pain-relievers-medlineplus` / `pr-nsaid`
+- `med:pelvic-inflammatory-disease-nhs` / `pidn-pain`
 - `med:fever-medlineplus` / `fev-c6-medicine`
 - `med:mastitis-nhs` / `mas-n-home`
 
-## insulin (52 claims)
+## insulin (55 claims)
 - `med:diabetes-and-pregnancy` / `dp-c1-def`
 - `med:diabetes-and-pregnancy` / `dp-c2-gdm`
 - `med:diabetes-and-pregnancy` / `diabetes-and-pregnancy-coverage`
@@ -171,6 +174,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-blood-sugar-hypoglycaemia-nhs` / `lbs-n-sym`
 - `med:acute-pancreatitis-nhs` / `ap-c1-pancreas`
 - `med:chronic-pancreatitis-nhs` / `cpan-c2-define`
+- `med:pancreas-transplantation-medlineplus` / `pt-islet`
+- `med:pancreatitis-medlineplus` / `pan-function`
 - `med:diabetes-and-kidney-disease-medlineplus` / `dkd-c2-insulin`
 - `med:diabetes-and-kidney-disease-medlineplus` / `dkd-c3-types`
 - `med:how-to-prevent-diabetes-medlineplus` / `dia-c4-insulin`
@@ -180,6 +185,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:metabolic-syndrome-medlineplus-nhs` / `mets-n-treat`
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
+- `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-tests`
 
 ## iron (31 claims)
 - `med:thalassaemia` / `thal-c3-complications`
@@ -257,7 +263,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (25 claims)
+## paracetamol (26 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:broken-nose-nhs` / `bn-c3-painkiller`
@@ -281,6 +287,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-g3-tension-acute-analgesia`
 - `med:kidney-stones` / `ks-g3-iv-paracetamol-alternative`
 - `med:miscarriage` / `mc-c7-recovery-recurrence-and-prevention`
+- `med:pelvic-inflammatory-disease-nhs` / `pidn-pain`
 - `med:endometriosis` / `endo-c4-first-line`
 - `med:mastitis-nhs` / `mas-n-home`
 
@@ -290,6 +297,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## prednisolone (2 claims)
 - `med:cushings-syndrome-nhs` / `cush-n-c1-steroid`
 - `med:temporal-arteritis-nhs` / `tar-n-steroid`
+
+## rituximab (1 claims)
+- `med:pemphigus-vulgaris-nhs` / `pvn-tx`
 
 ## salbutamol (1 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`

@@ -5051,6 +5051,11 @@
    "title": "MRI Scans (MedlinePlus)"
   },
   {
+   "file": "research/records/infectious-disease/med-mrsa-nhs.json",
+   "record": "med:mrsa-nhs",
+   "title": "MRSA (NHS)"
+  },
+  {
    "file": "research/records/oncology/med-mucositis-nhs.json",
    "record": "med:mucositis-nhs",
    "title": "Mucositis (NHS)"
@@ -5081,6 +5086,11 @@
    "title": "Mumps (MedlinePlus)"
   },
   {
+   "file": "research/records/infectious-disease/med-mumps-nhs.json",
+   "record": "med:mumps-nhs",
+   "title": "Mumps (NHS)"
+  },
+  {
    "file": "research/records/musculoskeletal/med-muscle-cramps-medlineplus.json",
    "record": "med:muscle-cramps-medlineplus",
    "title": "Muscle Cramps (MedlinePlus)"
@@ -5091,6 +5101,11 @@
    "title": "Muscular Dystrophy (MedlinePlus)"
   },
   {
+   "file": "research/records/musculoskeletal/med-muscular-dystrophy-nhs.json",
+   "record": "med:muscular-dystrophy-nhs",
+   "title": "Muscular dystrophy (NHS)"
+  },
+  {
    "file": "research/records/neurological/med-myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus.json",
    "record": "med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus",
    "title": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (MedlinePlus)"
@@ -5099,6 +5114,11 @@
    "file": "research/records/neurological/med-myasthenia-gravis-medlineplus.json",
    "record": "med:myasthenia-gravis-medlineplus",
    "title": "Myasthenia Gravis (MedlinePlus)"
+  },
+  {
+   "file": "research/records/neurological/med-myasthenia-gravis-nhs.json",
+   "record": "med:myasthenia-gravis-nhs",
+   "title": "Myasthenia gravis (NHS)"
   },
   {
    "file": "research/records/infectious-disease/med-mycetoma-who.json",
@@ -5124,6 +5144,11 @@
    "file": "research/records/musculoskeletal/med-myositis-medlineplus.json",
    "record": "med:myositis-medlineplus",
    "title": "Myositis (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-myositis-nhs.json",
+   "record": "med:myositis-nhs",
+   "title": "Myositis (NHS)"
   },
   {
    "file": "research/records/ear-nose-throat/med-menieres-disease-nhs.json",
@@ -5596,6 +5621,11 @@
    "title": "Paget's disease of bone (MedlinePlus)"
   },
   {
+   "file": "research/records/musculoskeletal/med-pagets-disease-bone-nhs.json",
+   "record": "med:pagets-disease-bone-nhs",
+   "title": "Paget's disease of bone (NHS)"
+  },
+  {
    "file": "research/records/oncology/med-pagets-disease-nipple-nhs.json",
    "record": "med:pagets-disease-nipple-nhs",
    "title": "Paget's disease of the nipple (NHS)"
@@ -5621,9 +5651,19 @@
    "title": "Palliative care overview: global need and access (WHO)"
   },
   {
+   "file": "research/records/gastrointestinal/med-pancreas-transplantation-medlineplus.json",
+   "record": "med:pancreas-transplantation-medlineplus",
+   "title": "Pancreas Transplantation (MedlinePlus)"
+  },
+  {
    "file": "research/records/oncology/med-pancreatic-cancer.json",
    "record": "med:pancreatic-cancer",
    "title": "Pancreatic cancer: definition, late symptoms and treatment types (NHS, MedlinePlus)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-pancreatitis-medlineplus.json",
+   "record": "med:pancreatitis-medlineplus",
+   "title": "Pancreatitis (MedlinePlus)"
   },
   {
    "file": "research/records/mental-health/med-panic-disorder-medlineplus.json",
@@ -5636,9 +5676,34 @@
    "title": "Paracetamol (acetaminophen) overdose: interventions (Cochrane review)"
   },
   {
+   "file": "research/records/neurological/med-paralysis-medlineplus.json",
+   "record": "med:paralysis-medlineplus",
+   "title": "Paralysis (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-parasitic-diseases-medlineplus.json",
+   "record": "med:parasitic-diseases-medlineplus",
+   "title": "Parasitic Diseases (MedlinePlus)"
+  },
+  {
+   "file": "research/records/endocrinology/med-parathyroid-disorders-medlineplus.json",
+   "record": "med:parathyroid-disorders-medlineplus",
+   "title": "Parathyroid Disorders (MedlinePlus)"
+  },
+  {
    "file": "research/records/neurological/med-parkinsons-disease.json",
    "record": "med:parkinsons-disease",
    "title": "Parkinson's disease: definition, burden, onset and sex, symptoms, diagnosis, causes and risk, treatment overview, outlook, support"
+  },
+  {
+   "file": "research/records/congenital-genetic/med-patau-syndrome-nhs.json",
+   "record": "med:patau-syndrome-nhs",
+   "title": "Patau's syndrome (NHS)"
+  },
+  {
+   "file": "research/records/health-systems/med-patient-rights-medlineplus.json",
+   "record": "med:patient-rights-medlineplus",
+   "title": "Patient Rights (MedlinePlus)"
   },
   {
    "file": "research/records/preventive-screening/med-patient-safety-medlineplus.json",
@@ -5649,6 +5714,46 @@
    "file": "research/records/preventive-screening/med-patient-safety-who.json",
    "record": "med:patient-safety-who",
    "title": "Patient safety (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/womens-health/med-pelvic-floor-disorders-medlineplus.json",
+   "record": "med:pelvic-floor-disorders-medlineplus",
+   "title": "Pelvic Floor Disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/sexual-health/med-pelvic-inflammatory-disease-medlineplus.json",
+   "record": "med:pelvic-inflammatory-disease-medlineplus",
+   "title": "Pelvic inflammatory disease (MedlinePlus)"
+  },
+  {
+   "file": "research/records/sexual-health/med-pelvic-inflammatory-disease-nhs.json",
+   "record": "med:pelvic-inflammatory-disease-nhs",
+   "title": "Pelvic inflammatory disease (NHS)"
+  },
+  {
+   "file": "research/records/womens-health/med-pelvic-organ-prolapse-nhs.json",
+   "record": "med:pelvic-organ-prolapse-nhs",
+   "title": "Pelvic organ prolapse (NHS)"
+  },
+  {
+   "file": "research/records/womens-health/med-pelvic-pain-medlineplus.json",
+   "record": "med:pelvic-pain-medlineplus",
+   "title": "Pelvic Pain (MedlinePlus)"
+  },
+  {
+   "file": "research/records/dermatology/med-pemphigus-medlineplus.json",
+   "record": "med:pemphigus-medlineplus",
+   "title": "Pemphigus (MedlinePlus)"
+  },
+  {
+   "file": "research/records/dermatology/med-pemphigus-vulgaris-nhs.json",
+   "record": "med:pemphigus-vulgaris-nhs",
+   "title": "Pemphigus vulgaris (NHS)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-peptic-ulcer-medlineplus.json",
+   "record": "med:peptic-ulcer-medlineplus",
+   "title": "Peptic Ulcer (MedlinePlus)"
   },
   {
    "file": "research/records/mental-health/med-personality-disorders-medlineplus.json",
@@ -5719,6 +5824,11 @@
    "file": "research/records/womens-health/med-polycystic-ovary-syndrome.json",
    "record": "med:polycystic-ovary-syndrome",
    "title": "Polycystic ovary syndrome (PCOS, called PMOS by NHS): definition, prevalence and effect on fertility (WHO, NHS)"
+  },
+  {
+   "file": "research/records/womens-health/med-polyendocrine-metabolic-ovarian-syndrome-nhs.json",
+   "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs",
+   "title": "Polyendocrine metabolic ovarian syndrome (PMOS) (NHS)"
   },
   {
    "file": "research/records/infectious-disease/med-post-covid-19-condition-who.json",
@@ -8268,15 +8378,39 @@
    "shared_sources": []
   },
   {
+   "a": "med:mumps-medlineplus",
+   "b": "med:mumps-nhs",
+   "reason": "duplicate topic; both kept (X-309)",
+   "shared_sources": []
+  },
+  {
    "a": "med:muscle-cramps-medlineplus",
    "b": "med:leg-cramps-nhs",
    "reason": "related topic; cross-reference only (X-280)",
    "shared_sources": []
   },
   {
+   "a": "med:muscular-dystrophy-medlineplus",
+   "b": "med:muscular-dystrophy-nhs",
+   "reason": "duplicate topic; both kept (X-310)",
+   "shared_sources": []
+  },
+  {
    "a": "med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus",
    "b": "med:chronic-fatigue-syndrome-nhs",
    "reason": "duplicate topic; both kept (X-286)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:myasthenia-gravis-medlineplus",
+   "b": "med:myasthenia-gravis-nhs",
+   "reason": "duplicate topic; both kept (X-313)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:myositis-medlineplus",
+   "b": "med:myositis-nhs",
+   "reason": "duplicate topic; both kept (X-311)",
    "shared_sources": []
   },
   {
@@ -8534,6 +8668,12 @@
   },
   {
    "a": "med:pagets-disease-bone-medlineplus",
+   "b": "med:pagets-disease-bone-nhs",
+   "reason": "duplicate topic; both kept (X-312)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pagets-disease-bone-medlineplus",
    "b": "med:pagets-disease-nipple-nhs",
    "reason": "related topic; cross-reference only (X-250)",
    "shared_sources": []
@@ -8557,9 +8697,57 @@
    "shared_sources": []
   },
   {
+   "a": "med:pancreatitis-medlineplus",
+   "b": "med:acute-pancreatitis-nhs",
+   "reason": "related topic; cross-reference only (X-320)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pancreatitis-medlineplus",
+   "b": "med:chronic-pancreatitis-nhs",
+   "reason": "related topic; cross-reference only (X-321)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:parathyroid-disorders-medlineplus",
+   "b": "med:hyperparathyroidism-nhs",
+   "reason": "related topic; cross-reference only (X-318)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:parathyroid-disorders-medlineplus",
+   "b": "med:hypoparathyroidism-nhs",
+   "reason": "related topic; cross-reference only (X-319)",
+   "shared_sources": []
+  },
+  {
    "a": "med:patient-safety-who",
    "b": "med:patient-safety-medlineplus",
    "reason": "duplicate topic; both kept (X-54)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pelvic-inflammatory-disease-medlineplus",
+   "b": "med:pelvic-inflammatory-disease-nhs",
+   "reason": "duplicate topic; both kept (X-314)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pemphigus-medlineplus",
+   "b": "med:bullous-pemphigoid-nhs",
+   "reason": "related topic; cross-reference only (X-316)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pemphigus-medlineplus",
+   "b": "med:pemphigus-vulgaris-nhs",
+   "reason": "related topic; cross-reference only (X-315)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:pemphigus-vulgaris-nhs",
+   "b": "med:bullous-pemphigoid-nhs",
+   "reason": "related topic; cross-reference only (X-317)",
    "shared_sources": []
   },
   {
@@ -8572,6 +8760,12 @@
    "a": "med:plague-who",
    "b": "med:plague-medlineplus",
    "reason": "duplicate topic; both kept (X-55)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:polyendocrine-metabolic-ovarian-syndrome-nhs",
+   "b": "med:polycystic-ovary-syndrome",
+   "reason": "related topic; cross-reference only (X-322)",
    "shared_sources": []
   },
   {
@@ -8796,6 +8990,18 @@
    {
     "claim": "mers-n-urgent",
     "record": "med:mers-nhs"
+   },
+   {
+    "claim": "mrsa-urgent",
+    "record": "med:mrsa-nhs"
+   },
+   {
+    "claim": "mrsa-111",
+    "record": "med:mrsa-nhs"
+   },
+   {
+    "claim": "mrsa-nhs-coverage",
+    "record": "med:mrsa-nhs"
    },
    {
     "claim": "nf-111",
@@ -9792,6 +9998,14 @@
     "record": "med:mers-nhs"
    },
    {
+    "claim": "mrsa-urgent",
+    "record": "med:mrsa-nhs"
+   },
+   {
+    "claim": "mrsa-nhs-coverage",
+    "record": "med:mrsa-nhs"
+   },
+   {
     "claim": "tss-c2-onset",
     "record": "med:toxic-shock-syndrome"
    },
@@ -10051,6 +10265,7 @@
    "med:noonan-syndrome-nhs",
    "med:oesophageal-atresia-nhs",
    "med:osteogenesis-imperfecta-medlineplus",
+   "med:patau-syndrome-nhs",
    "med:restricted-growth-nhs",
    "med:thalassaemia"
   ],
@@ -10113,6 +10328,8 @@
    "med:moles-medlineplus-nhs",
    "med:molluscum-contagiosum-nhs",
    "med:nail-diseases-medlineplus",
+   "med:pemphigus-medlineplus",
+   "med:pemphigus-vulgaris-nhs",
    "med:psoriasis",
    "med:ringworm-who",
    "med:rosacea",
@@ -10240,7 +10457,8 @@
    "med:hypoparathyroidism-nhs",
    "med:hypothyroidism-medlineplus",
    "med:islet-cell-transplantation-medlineplus",
-   "med:low-blood-sugar-hypoglycaemia-nhs"
+   "med:low-blood-sugar-hypoglycaemia-nhs",
+   "med:parathyroid-disorders-medlineplus"
   ],
   "environmental-health": [
    "med:air-pollution-medlineplus",
@@ -10359,6 +10577,9 @@
    "med:nausea-and-vomiting-medlineplus",
    "med:non-alcoholic-fatty-liver-disease-nhs",
    "med:ostomy-medlineplus",
+   "med:pancreas-transplantation-medlineplus",
+   "med:pancreatitis-medlineplus",
+   "med:peptic-ulcer-medlineplus",
    "med:piles-haemorrhoids-nhs",
    "med:reflux-in-children",
    "med:reflux-in-infants",
@@ -10448,6 +10669,7 @@
    "med:nursing-homes-medlineplus",
    "med:organ-donation-medlineplus",
    "med:organ-transplantation-medlineplus",
+   "med:patient-rights-medlineplus",
    "med:universal-health-coverage-who",
    "med:urban-health-who"
   ],
@@ -10637,8 +10859,10 @@
    "med:mers-nhs",
    "med:mpox-medlineplus",
    "med:mpox-nhs-who",
+   "med:mrsa-nhs",
    "med:multidrug-resistant-gonorrhoea",
    "med:mumps-medlineplus",
+   "med:mumps-nhs",
    "med:mycetoma-who",
    "med:necrotising-fasciitis-nhs",
    "med:neglected-tropical-diseases",
@@ -10652,6 +10876,7 @@
    "med:orf-nhs",
    "med:oropouche-virus-disease-who",
    "med:osteomyelitis-nhs",
+   "med:parasitic-diseases-medlineplus",
    "med:plague-medlineplus",
    "med:plague-who",
    "med:post-covid-19-condition-who",
@@ -10877,13 +11102,16 @@
    "med:mortons-neuroma-nhs",
    "med:muscle-cramps-medlineplus",
    "med:muscular-dystrophy-medlineplus",
+   "med:muscular-dystrophy-nhs",
    "med:myositis-medlineplus",
+   "med:myositis-nhs",
    "med:osteoarthritis-who",
    "med:osteoarthritis",
    "med:osteonecrosis-medlineplus",
    "med:osteophyte-nhs",
    "med:osteoporosis",
    "med:pagets-disease-bone-medlineplus",
+   "med:pagets-disease-bone-nhs",
    "med:rheumatoid-arthritis",
    "med:tailbone-coccyx-pain-nhs"
   ],
@@ -10934,10 +11162,12 @@
    "med:multiple-system-atrophy-nhs",
    "med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus",
    "med:myasthenia-gravis-medlineplus",
+   "med:myasthenia-gravis-nhs",
    "med:narcolepsy-nhs",
    "med:neuromuscular-disorders-medlineplus",
    "med:neuromyelitis-optica-nhs",
    "med:night-terrors-nightmares-nhs",
+   "med:paralysis-medlineplus",
    "med:parkinsons-disease",
    "med:seizures",
    "med:subarachnoid-haemorrhage"
@@ -11260,7 +11490,9 @@
    "med:hiv-medlineplus",
    "med:hiv-prep-and-pep-medlineplus",
    "med:hpv-medlineplus",
-   "med:human-papillomavirus-hpv-nhs"
+   "med:human-papillomavirus-hpv-nhs",
+   "med:pelvic-inflammatory-disease-medlineplus",
+   "med:pelvic-inflammatory-disease-nhs"
   ],
   "social-care": [
    "med:assisted-living-medlineplus",
@@ -11364,7 +11596,11 @@
    "med:ovarian-cyst-nhs",
    "med:ovarian-cysts-medlineplus",
    "med:ovarian-disorders-medlineplus",
+   "med:pelvic-floor-disorders-medlineplus",
+   "med:pelvic-organ-prolapse-nhs",
+   "med:pelvic-pain-medlineplus",
    "med:polycystic-ovary-syndrome",
+   "med:polyendocrine-metabolic-ovarian-syndrome-nhs",
    "med:vaginal-bleeding"
   ]
  },
@@ -11463,6 +11699,10 @@
    {
     "claim": "dia-c5-treatment-overview",
     "record": "med:diarrhoea"
+   },
+   {
+    "claim": "pu-nsaid",
+    "record": "med:peptic-ulcer-medlineplus"
    },
    {
     "claim": "bt-c3-antiplatelet",
@@ -11683,6 +11923,10 @@
     "record": "med:gastro-oesophageal-reflux-disease"
    },
    {
+    "claim": "pu-nsaid",
+    "record": "med:peptic-ulcer-medlineplus"
+   },
+   {
     "claim": "cp-n-ibu",
     "record": "med:chickenpox-nhs"
    },
@@ -11725,6 +11969,10 @@
    {
     "claim": "pr-nsaid",
     "record": "med:pain-relievers-medlineplus"
+   },
+   {
+    "claim": "pidn-pain",
+    "record": "med:pelvic-inflammatory-disease-nhs"
    },
    {
     "claim": "fev-c6-medicine",
@@ -11909,6 +12157,14 @@
     "record": "med:chronic-pancreatitis-nhs"
    },
    {
+    "claim": "pt-islet",
+    "record": "med:pancreas-transplantation-medlineplus"
+   },
+   {
+    "claim": "pan-function",
+    "record": "med:pancreatitis-medlineplus"
+   },
+   {
     "claim": "dkd-c2-insulin",
     "record": "med:diabetes-and-kidney-disease-medlineplus"
    },
@@ -11943,6 +12199,10 @@
    {
     "claim": "gdm-c4-treatment-need",
     "record": "med:gestational-diabetes"
+   },
+   {
+    "claim": "pmos-tests",
+    "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
    }
   ],
   "iron": [
@@ -12271,6 +12531,10 @@
     "record": "med:miscarriage"
    },
    {
+    "claim": "pidn-pain",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
     "claim": "endo-c4-first-line",
     "record": "med:endometriosis"
    },
@@ -12293,6 +12557,12 @@
    {
     "claim": "tar-n-steroid",
     "record": "med:temporal-arteritis-nhs"
+   }
+  ],
+  "rituximab": [
+   {
+    "claim": "pvn-tx",
+    "record": "med:pemphigus-vulgaris-nhs"
    }
   ],
   "salbutamol": [
@@ -13277,6 +13547,10 @@
     "record": "med:oesophageal-atresia-nhs"
    },
    {
+    "claim": "pat-survive",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
     "claim": "rg-c3-gp",
     "record": "med:restricted-growth-nhs"
    },
@@ -14117,6 +14391,14 @@
     "record": "med:mumps-medlineplus"
    },
    {
+    "claim": "mn-gp",
+    "record": "med:mumps-nhs"
+   },
+   {
+    "claim": "mn-vacc-avail",
+    "record": "med:mumps-nhs"
+   },
+   {
     "claim": "ntd-c2-rabies",
     "record": "med:neglected-tropical-diseases"
    },
@@ -14383,6 +14665,10 @@
    {
     "claim": "low-g-not-covered-phase3",
     "record": "med:low-back-pain"
+   },
+   {
+    "claim": "mdn-signs",
+    "record": "med:muscular-dystrophy-nhs"
    },
    {
     "claim": "ost-g-not-covered-phase3",
@@ -15067,6 +15353,10 @@
    {
     "claim": "lf-n-gp",
     "record": "med:labial-fusion-nhs"
+   },
+   {
+    "claim": "pop-tx",
+    "record": "med:pelvic-organ-prolapse-nhs"
    }
   ],
   "infants and babies": [
@@ -15413,6 +15703,46 @@
    {
     "claim": "oa-feed",
     "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "pat-extra",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-dev",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-growth",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-age",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-heart",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-trisomy",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-diag",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-tx",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-counsel",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-genetic",
+    "record": "med:patau-syndrome-nhs"
    },
    {
     "claim": "cdh-c1-start",
@@ -16749,6 +17079,10 @@
     "record": "med:myasthenia-gravis-medlineplus"
    },
    {
+    "claim": "mgn-age",
+    "record": "med:myasthenia-gravis-nhs"
+   },
+   {
     "claim": "pd-c3-onset-and-sex",
     "record": "med:parkinsons-disease"
    },
@@ -16923,6 +17257,18 @@
    {
     "claim": "oc2-pcos",
     "record": "med:ovarian-cysts-medlineplus"
+   },
+   {
+    "claim": "pp-men",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-other",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pelvic-pain-medlineplus-coverage",
+    "record": "med:pelvic-pain-medlineplus"
    }
   ],
   "older adults": [
@@ -17303,6 +17649,10 @@
     "record": "med:measles"
    },
    {
+    "claim": "mn-vacc-avail",
+    "record": "med:mumps-nhs"
+   },
+   {
     "claim": "nvi-serious",
     "record": "med:norovirus-infections-medlineplus"
    },
@@ -17443,6 +17793,10 @@
     "record": "med:low-back-pain"
    },
    {
+    "claim": "mdn-weak",
+    "record": "med:muscular-dystrophy-nhs"
+   },
+   {
     "claim": "oa-c3-who",
     "record": "med:osteoarthritis-who"
    },
@@ -17473,6 +17827,10 @@
    {
     "claim": "pb-genes",
     "record": "med:pagets-disease-bone-medlineplus"
+   },
+   {
+    "claim": "pdb-common",
+    "record": "med:pagets-disease-bone-nhs"
    },
    {
     "claim": "ra-c2-burden",
@@ -17709,6 +18067,14 @@
    {
     "claim": "mw-c2-age",
     "record": "med:menopause-who"
+   },
+   {
+    "claim": "pf-causes",
+    "record": "med:pelvic-floor-disorders-medlineplus"
+   },
+   {
+    "claim": "pop-age",
+    "record": "med:pelvic-organ-prolapse-nhs"
    }
   ],
   "pregnancy": [
@@ -17819,6 +18185,14 @@
    {
     "claim": "noo-prenatal",
     "record": "med:noonan-syndrome-nhs"
+   },
+   {
+    "claim": "pat-screen",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-genetic",
+    "record": "med:patau-syndrome-nhs"
    },
    {
     "claim": "ac-c3-causes-and-myths",
@@ -18117,6 +18491,14 @@
     "record": "med:neonatal-herpes"
    },
    {
+    "claim": "pd-toxo",
+    "record": "med:parasitic-diseases-medlineplus"
+   },
+   {
+    "claim": "parasitic-diseases-medlineplus-coverage",
+    "record": "med:parasitic-diseases-medlineplus"
+   },
+   {
     "claim": "rub-c6-pregnancy",
     "record": "med:rubella-medlineplus-who"
    },
@@ -18211,6 +18593,14 @@
    {
     "claim": "low-g-not-covered-phase3",
     "record": "med:low-back-pain"
+   },
+   {
+    "claim": "mdn-test",
+    "record": "med:muscular-dystrophy-nhs"
+   },
+   {
+    "claim": "muscular-dystrophy-nhs-coverage",
+    "record": "med:muscular-dystrophy-nhs"
    },
    {
     "claim": "ost-g-not-covered-phase3",
@@ -18781,6 +19171,18 @@
     "record": "med:hiv-prep-and-pep-medlineplus"
    },
    {
+    "claim": "pidm-complic",
+    "record": "med:pelvic-inflammatory-disease-medlineplus"
+   },
+   {
+    "claim": "pidm-surgery",
+    "record": "med:pelvic-inflammatory-disease-medlineplus"
+   },
+   {
+    "claim": "pidn-tests",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
     "claim": "can-c7-pregnancy",
     "record": "med:cannabis-medlineplus"
    },
@@ -18907,6 +19309,14 @@
    {
     "claim": "od-treat",
     "record": "med:ovarian-disorders-medlineplus"
+   },
+   {
+    "claim": "pmos-pregnancy",
+    "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
+   },
+   {
+    "claim": "polyendocrine-metabolic-ovarian-syndrome-nhs-coverage",
+    "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
    },
    {
     "claim": "vb-c5-coverage",
@@ -19175,6 +19585,10 @@
     "record": "med:long-covid-medlineplus-nhs"
    },
    {
+    "claim": "pd-toxo",
+    "record": "med:parasitic-diseases-medlineplus"
+   },
+   {
     "claim": "sth-c4-children",
     "record": "med:soil-transmitted-helminth-who"
    },
@@ -19321,6 +19735,10 @@
    {
     "claim": "mg-who",
     "record": "med:myasthenia-gravis-medlineplus"
+   },
+   {
+    "claim": "mgn-age",
+    "record": "med:myasthenia-gravis-nhs"
    },
    {
     "claim": "nmo-risk",
@@ -19647,6 +20065,14 @@
     "record": "med:hiv-in-women-medlineplus"
    },
    {
+    "claim": "pidm-def",
+    "record": "med:pelvic-inflammatory-disease-medlineplus"
+   },
+   {
+    "claim": "pidn-exam",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
     "claim": "gi-c1-pregnancy-nausea",
     "record": "med:ginger"
    },
@@ -19867,6 +20293,38 @@
     "record": "med:ovarian-disorders-medlineplus"
    },
    {
+    "claim": "pf-role",
+    "record": "med:pelvic-floor-disorders-medlineplus"
+   },
+   {
+    "claim": "pf-pessary",
+    "record": "med:pelvic-floor-disorders-medlineplus"
+   },
+   {
+    "claim": "pelvic-floor-disorders-medlineplus-coverage",
+    "record": "med:pelvic-floor-disorders-medlineplus"
+   },
+   {
+    "claim": "pop-common",
+    "record": "med:pelvic-organ-prolapse-nhs"
+   },
+   {
+    "claim": "pp-period",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-other",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-multi",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pelvic-pain-medlineplus-coverage",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
     "claim": "pcos-c1-definition",
     "record": "med:polycystic-ovary-syndrome"
    },
@@ -19877,6 +20335,10 @@
    {
     "claim": "pcos-c3-anovulation",
     "record": "med:polycystic-ovary-syndrome"
+   },
+   {
+    "claim": "pmos-start",
+    "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
    }
   ]
  },
@@ -20926,6 +21388,15 @@
    "title": "Osteogenesis Imperfecta (MedlinePlus)"
   },
   {
+   "claims": 18,
+   "file": "research/records/congenital-genetic/med-patau-syndrome-nhs.json",
+   "folder": "congenital-genetic",
+   "id": "med:patau-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Patau's syndrome (NHS)"
+  },
+  {
    "claims": 10,
    "file": "research/records/congenital-genetic/med-restricted-growth-nhs.json",
    "folder": "congenital-genetic",
@@ -21446,6 +21917,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Nail Diseases (MedlinePlus)"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/dermatology/med-pemphigus-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:pemphigus-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pemphigus (MedlinePlus)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/dermatology/med-pemphigus-vulgaris-nhs.json",
+   "folder": "dermatology",
+   "id": "med:pemphigus-vulgaris-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pemphigus vulgaris (NHS)"
   },
   {
    "claims": 11,
@@ -22510,6 +22999,15 @@
    "title": "Low blood sugar (hypoglycaemia) (NHS)"
   },
   {
+   "claims": 10,
+   "file": "research/records/endocrinology/med-parathyroid-disorders-medlineplus.json",
+   "folder": "endocrinology",
+   "id": "med:parathyroid-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Parathyroid Disorders (MedlinePlus)"
+  },
+  {
    "claims": 6,
    "file": "research/records/environmental-health/med-air-pollution-medlineplus.json",
    "folder": "environmental-health",
@@ -23483,6 +23981,33 @@
   },
   {
    "claims": 8,
+   "file": "research/records/gastrointestinal/med-pancreas-transplantation-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:pancreas-transplantation-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pancreas Transplantation (MedlinePlus)"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/gastrointestinal/med-pancreatitis-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:pancreatitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pancreatitis (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/gastrointestinal/med-peptic-ulcer-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:peptic-ulcer-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Peptic Ulcer (MedlinePlus)"
+  },
+  {
+   "claims": 8,
    "file": "research/records/gastrointestinal/med-piles-haemorrhoids-nhs.json",
    "folder": "gastrointestinal",
    "id": "med:piles-haemorrhoids-nhs",
@@ -24191,6 +24716,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Organ Transplantation (MedlinePlus)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/health-systems/med-patient-rights-medlineplus.json",
+   "folder": "health-systems",
+   "id": "med:patient-rights-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Patient Rights (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -25804,6 +26338,15 @@
    "title": "Mpox (NHS, WHO fact sheet)"
   },
   {
+   "claims": 16,
+   "file": "research/records/infectious-disease/med-mrsa-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:mrsa-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "MRSA (NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/infectious-disease/med-multidrug-resistant-gonorrhoea.json",
    "folder": "infectious-disease",
@@ -25820,6 +26363,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Mumps (MedlinePlus)"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/infectious-disease/med-mumps-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:mumps-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mumps (NHS)"
   },
   {
    "claims": 8,
@@ -25937,6 +26489,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Osteomyelitis (NHS)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/infectious-disease/med-parasitic-diseases-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:parasitic-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Parasitic Diseases (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -27820,6 +28381,15 @@
    "title": "Muscular Dystrophy (MedlinePlus)"
   },
   {
+   "claims": 13,
+   "file": "research/records/musculoskeletal/med-muscular-dystrophy-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:muscular-dystrophy-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Muscular dystrophy (NHS)"
+  },
+  {
    "claims": 10,
    "file": "research/records/musculoskeletal/med-myositis-medlineplus.json",
    "folder": "musculoskeletal",
@@ -27827,6 +28397,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Myositis (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-myositis-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:myositis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Myositis (NHS)"
   },
   {
    "claims": 7,
@@ -27881,6 +28460,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Paget's disease of bone (MedlinePlus)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/musculoskeletal/med-pagets-disease-bone-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:pagets-disease-bone-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Paget's disease of bone (NHS)"
   },
   {
    "claims": 12,
@@ -28316,6 +28904,15 @@
   },
   {
    "claims": 13,
+   "file": "research/records/neurological/med-myasthenia-gravis-nhs.json",
+   "folder": "neurological",
+   "id": "med:myasthenia-gravis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Myasthenia gravis (NHS)"
+  },
+  {
+   "claims": 13,
    "file": "research/records/neurological/med-narcolepsy-nhs.json",
    "folder": "neurological",
    "id": "med:narcolepsy-nhs",
@@ -28349,6 +28946,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Night terrors and nightmares (NHS)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/neurological/med-paralysis-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:paralysis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Paralysis (MedlinePlus)"
   },
   {
    "claims": 15,
@@ -30970,6 +31576,24 @@
    "title": "Human papillomavirus (HPV) (NHS)"
   },
   {
+   "claims": 15,
+   "file": "research/records/sexual-health/med-pelvic-inflammatory-disease-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:pelvic-inflammatory-disease-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pelvic inflammatory disease (MedlinePlus)"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/sexual-health/med-pelvic-inflammatory-disease-nhs.json",
+   "folder": "sexual-health",
+   "id": "med:pelvic-inflammatory-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pelvic inflammatory disease (NHS)"
+  },
+  {
    "claims": 7,
    "file": "research/records/social-care/med-assisted-living-medlineplus.json",
    "folder": "social-care",
@@ -31753,6 +32377,33 @@
    "title": "Ovarian Disorders (MedlinePlus)"
   },
   {
+   "claims": 8,
+   "file": "research/records/womens-health/med-pelvic-floor-disorders-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:pelvic-floor-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pelvic Floor Disorders (MedlinePlus)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/womens-health/med-pelvic-organ-prolapse-nhs.json",
+   "folder": "womens-health",
+   "id": "med:pelvic-organ-prolapse-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pelvic organ prolapse (NHS)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/womens-health/med-pelvic-pain-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:pelvic-pain-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Pelvic Pain (MedlinePlus)"
+  },
+  {
    "claims": 4,
    "file": "research/records/womens-health/med-polycystic-ovary-syndrome.json",
    "folder": "womens-health",
@@ -31760,6 +32411,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Polycystic ovary syndrome (PCOS, called PMOS by NHS): definition, prevalence and effect on fertility (WHO, NHS)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/womens-health/med-polyendocrine-metabolic-ovarian-syndrome-nhs.json",
+   "folder": "womens-health",
+   "id": "med:polyendocrine-metabolic-ovarian-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Polyendocrine metabolic ovarian syndrome (PMOS) (NHS)"
   },
   {
    "claims": 5,
@@ -32412,6 +33072,62 @@
    {
     "claim": "em-c4-spots",
     "record": "med:erythema-multiforme-nhs"
+   },
+   {
+    "claim": "pem-blister",
+    "record": "med:pemphigus-medlineplus"
+   },
+   {
+    "claim": "pem-vulgaris",
+    "record": "med:pemphigus-medlineplus"
+   },
+   {
+    "claim": "pem-vulgaris-sites",
+    "record": "med:pemphigus-medlineplus"
+   },
+   {
+    "claim": "pem-foliaceus",
+    "record": "med:pemphigus-medlineplus"
+   },
+   {
+    "claim": "pem-iga",
+    "record": "med:pemphigus-medlineplus"
+   },
+   {
+    "claim": "pem-paraneoplastic",
+    "record": "med:pemphigus-medlineplus"
+   },
+   {
+    "claim": "pem-pemphigoid",
+    "record": "med:pemphigus-medlineplus"
+   },
+   {
+    "claim": "pvn-def",
+    "record": "med:pemphigus-vulgaris-nhs"
+   },
+   {
+    "claim": "pvn-sym",
+    "record": "med:pemphigus-vulgaris-nhs"
+   },
+   {
+    "claim": "pvn-skin",
+    "record": "med:pemphigus-vulgaris-nhs"
+   },
+   {
+    "claim": "pvn-extent",
+    "record": "med:pemphigus-vulgaris-nhs"
+   },
+   {
+    "claim": "pvn-recur",
+    "record": "med:pemphigus-vulgaris-nhs"
+   },
+   {
+    "claim": "pvn-heal",
+    "record": "med:pemphigus-vulgaris-nhs"
+   },
+   {
+    "claim": "pemphigus-vulgaris-nhs-coverage",
+    "record": "med:pemphigus-vulgaris-nhs"
    },
    {
     "claim": "ibs-c6-mites",
@@ -33404,6 +34120,10 @@
     "record": "med:gonorrhea-medlineplus"
    },
    {
+    "claim": "pidn-exam",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
     "claim": "bart-c4-infected",
     "record": "med:bartholins-cyst-nhs"
    },
@@ -34354,6 +35074,10 @@
     "record": "med:mumps-medlineplus"
    },
    {
+    "claim": "mn-other",
+    "record": "med:mumps-nhs"
+   },
+   {
     "claim": "nip-c2-symptoms",
     "record": "med:nipah-virus-who"
    },
@@ -35148,6 +35872,14 @@
     "record": "med:nausea-and-vomiting-medlineplus"
    },
    {
+    "claim": "pan-acute-sym",
+    "record": "med:pancreatitis-medlineplus"
+   },
+   {
+    "claim": "pan-sym",
+    "record": "med:pancreatitis-medlineplus"
+   },
+   {
     "claim": "camp-c3-symptoms",
     "record": "med:campylobacter-infections-medlineplus"
    },
@@ -35630,6 +36362,22 @@
    {
     "claim": "io-pain",
     "record": "med:intestinal-obstruction-medlineplus"
+   },
+   {
+    "claim": "pan-acute-sym",
+    "record": "med:pancreatitis-medlineplus"
+   },
+   {
+    "claim": "pan-acute-tx",
+    "record": "med:pancreatitis-medlineplus"
+   },
+   {
+    "claim": "pan-chronic-tx",
+    "record": "med:pancreatitis-medlineplus"
+   },
+   {
+    "claim": "pu-sym",
+    "record": "med:peptic-ulcer-medlineplus"
    },
    {
     "claim": "rc-c3-diagnosis",
@@ -36200,6 +36948,10 @@
     "record": "med:mortons-neuroma-nhs"
    },
    {
+    "claim": "mdn-signs",
+    "record": "med:muscular-dystrophy-nhs"
+   },
+   {
     "claim": "oa-c1-def",
     "record": "med:osteoarthritis-who"
    },
@@ -36222,6 +36974,14 @@
    {
     "claim": "pb-treat",
     "record": "med:pagets-disease-bone-medlineplus"
+   },
+   {
+    "claim": "pdb-control",
+    "record": "med:pagets-disease-bone-nhs"
+   },
+   {
+    "claim": "pagets-disease-bone-nhs-coverage",
+    "record": "med:pagets-disease-bone-nhs"
    },
    {
     "claim": "ra-c1-definition",
@@ -36636,6 +37396,22 @@
     "record": "med:gonorrhea-medlineplus"
    },
    {
+    "claim": "pidm-complic",
+    "record": "med:pelvic-inflammatory-disease-medlineplus"
+   },
+   {
+    "claim": "pidm-sym",
+    "record": "med:pelvic-inflammatory-disease-medlineplus"
+   },
+   {
+    "claim": "pidn-pain",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
+    "claim": "pelvic-inflammatory-disease-nhs-coverage",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
     "claim": "can-c6-chs",
     "record": "med:cannabis-medlineplus"
    },
@@ -36818,6 +37594,46 @@
    {
     "claim": "od-treat",
     "record": "med:ovarian-disorders-medlineplus"
+   },
+   {
+    "claim": "pp-steady",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-char",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-daily",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-period",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-organ",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-other",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-multi",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-tests",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pp-tx",
+    "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "pelvic-pain-medlineplus-coverage",
+    "record": "med:pelvic-pain-medlineplus"
    }
   ],
   "palpitations": [
@@ -37520,6 +38336,22 @@
     "record": "med:mumps-medlineplus"
    },
    {
+    "claim": "mn-def",
+    "record": "med:mumps-nhs"
+   },
+   {
+    "claim": "mn-main",
+    "record": "med:mumps-nhs"
+   },
+   {
+    "claim": "mn-side",
+    "record": "med:mumps-nhs"
+   },
+   {
+    "claim": "mn-other",
+    "record": "med:mumps-nhs"
+   },
+   {
     "claim": "cbr-c4-mucus",
     "record": "med:chronic-bronchitis-medlineplus"
    },
@@ -37586,6 +38418,10 @@
    {
     "claim": "mt-n-symptoms",
     "record": "med:meniscus-tear-nhs"
+   },
+   {
+    "claim": "myn-autoimm",
+    "record": "med:myositis-nhs"
    },
    {
     "claim": "oa-c1-def",
@@ -37894,6 +38730,14 @@
     "record": "med:nausea-and-vomiting-medlineplus"
    },
    {
+    "claim": "pan-acute-sym",
+    "record": "med:pancreatitis-medlineplus"
+   },
+   {
+    "claim": "pan-sym",
+    "record": "med:pancreatitis-medlineplus"
+   },
+   {
     "claim": "mast-n-episode",
     "record": "med:mastocytosis-nhs"
    },
@@ -38070,6 +38914,10 @@
    {
     "claim": "nafld-weight",
     "record": "med:non-alcoholic-fatty-liver-disease-nhs"
+   },
+   {
+    "claim": "pan-sym",
+    "record": "med:pancreatitis-medlineplus"
    },
    {
     "claim": "hc-c5-sym",
@@ -38531,6 +39379,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:patau-syndrome-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:restricted-growth-nhs",
    "term": "NHS"
   },
@@ -38769,6 +39621,14 @@
   {
    "record": "med:nail-diseases-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:pemphigus-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:pemphigus-vulgaris-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:ringworm-who",
@@ -39181,6 +40041,10 @@
   {
    "record": "med:low-blood-sugar-hypoglycaemia-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:parathyroid-disorders-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:air-pollution-medlineplus",
@@ -39611,6 +40475,18 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:pancreas-transplantation-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:pancreatitis-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:peptic-ulcer-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:piles-haemorrhoids-nhs",
    "term": "haemorrhoids"
   },
@@ -39884,6 +40760,10 @@
   },
   {
    "record": "med:organ-transplantation-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:patient-rights-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -40615,12 +41495,20 @@
    "term": "NHS, WHO fact sheet"
   },
   {
+   "record": "med:mrsa-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:multidrug-resistant-gonorrhoea",
    "term": "WHO"
   },
   {
    "record": "med:mumps-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:mumps-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:mycetoma-who",
@@ -40669,6 +41557,10 @@
   {
    "record": "med:osteomyelitis-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:parasitic-diseases-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:plague-medlineplus",
@@ -41495,8 +42387,16 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:muscular-dystrophy-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:myositis-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:myositis-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:osteoarthritis-who",
@@ -41521,6 +42421,10 @@
   {
    "record": "med:pagets-disease-bone-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:pagets-disease-bone-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:tailbone-coccyx-pain-nhs",
@@ -41727,6 +42631,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:myasthenia-gravis-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:narcolepsy-nhs",
    "term": "NHS"
   },
@@ -41745,6 +42653,10 @@
   {
    "record": "med:night-terrors-nightmares-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:paralysis-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:acoustic-neuroma-medlineplus",
@@ -42731,6 +43643,14 @@
    "term": "NHS"
   },
   {
+   "record": "med:pelvic-inflammatory-disease-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:pelvic-inflammatory-disease-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:assisted-living-medlineplus",
    "term": "MedlinePlus"
   },
@@ -43047,12 +43967,32 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:pelvic-floor-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:pelvic-organ-prolapse-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:pelvic-pain-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:polycystic-ovary-syndrome",
    "term": "PCOS, called PMOS by NHS"
   },
   {
    "record": "med:polycystic-ovary-syndrome",
    "term": "WHO, NHS"
+  },
+  {
+   "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs",
+   "term": "PMOS"
+  },
+  {
+   "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs",
+   "term": "NHS"
   }
  ],
  "tests": {
@@ -43250,6 +44190,14 @@
     "record": "med:noonan-syndrome-nhs"
    },
    {
+    "claim": "pat-screen",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "pat-nipt",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
     "claim": "fn-n-tablets",
     "record": "med:fungal-nail-infection-nhs"
    },
@@ -43338,6 +44286,10 @@
     "record": "med:joint-hypermobility-syndrome-nhs"
    },
    {
+    "claim": "myn-gp",
+    "record": "med:myositis-nhs"
+   },
+   {
     "claim": "pb-diag",
     "record": "med:pagets-disease-bone-medlineplus"
    },
@@ -43348,6 +44300,10 @@
    {
     "claim": "hd-m-test",
     "record": "med:huntingtons-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "mgn-tests",
+    "record": "med:myasthenia-gravis-nhs"
    },
    {
     "claim": "mds-early",
@@ -43396,6 +44352,10 @@
    {
     "claim": "bal-n-c4-tests",
     "record": "med:balanitis-nhs"
+   },
+   {
+    "claim": "pidn-tests",
+    "record": "med:pelvic-inflammatory-disease-nhs"
    },
    {
     "claim": "men-c2-fsh",
@@ -43612,6 +44572,10 @@
     "record": "med:ovarian-cyst-nhs"
    },
    {
+    "claim": "pmos-tests",
+    "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
+   },
+   {
     "claim": "vb-c3-tests",
     "record": "med:vaginal-bleeding"
    }
@@ -43758,6 +44722,10 @@
     "record": "med:migraine"
    },
    {
+    "claim": "mgn-tests",
+    "record": "med:myasthenia-gravis-nhs"
+   },
+   {
     "claim": "nb-diag",
     "record": "med:neuroblastoma-medlineplus"
    },
@@ -43902,6 +44870,14 @@
     "record": "med:indigestion-medlineplus-nhs"
    },
    {
+    "claim": "pu-test",
+    "record": "med:peptic-ulcer-medlineplus"
+   },
+   {
+    "claim": "peptic-ulcer-medlineplus-coverage",
+    "record": "med:peptic-ulcer-medlineplus"
+   },
+   {
     "claim": "stc-c4-diagnose",
     "record": "med:stomach-cancer-medlineplus"
    }
@@ -44030,6 +45006,10 @@
    {
     "claim": "mnd-n-diag",
     "record": "med:motor-neurone-disease-nhs"
+   },
+   {
+    "claim": "mgn-tests",
+    "record": "med:myasthenia-gravis-nhs"
    },
    {
     "claim": "pd-g2-no-structural-mri-diagnosis",
@@ -44198,6 +45178,10 @@
     "record": "med:oesophageal-atresia-nhs"
    },
    {
+    "claim": "pat-screen",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
     "claim": "hpt-n-scans",
     "record": "med:hyperparathyroidism-nhs"
    },
@@ -44278,6 +45262,10 @@
     "record": "med:preterm-birth"
    },
    {
+    "claim": "pidn-tests",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
     "claim": "adeno-c5-tests",
     "record": "med:adenomyosis-nhs"
    },
@@ -44304,6 +45292,10 @@
    {
     "claim": "oc-monitor",
     "record": "med:ovarian-cyst-nhs"
+   },
+   {
+    "claim": "pmos-tests",
+    "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
    }
   ],
   "urine test": [
@@ -44352,6 +45344,14 @@
    {
     "claim": "hir-n-xray",
     "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
+    "claim": "pu-test",
+    "record": "med:peptic-ulcer-medlineplus"
+   },
+   {
+    "claim": "peptic-ulcer-medlineplus-coverage",
+    "record": "med:peptic-ulcer-medlineplus"
    },
    {
     "claim": "bi-c5-tests",
@@ -44544,6 +45544,10 @@
     "record": "med:leptospirosis-nhs"
    },
    {
+    "claim": "mrsa-mild",
+    "record": "med:mrsa-nhs"
+   },
+   {
     "claim": "osteomyelitis-nhs-coverage",
     "record": "med:osteomyelitis-nhs"
    },
@@ -44636,6 +45640,14 @@
     "record": "med:gonorrhoea-nhs"
    },
    {
+    "claim": "pidn-tx",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
+    "claim": "pelvic-inflammatory-disease-nhs-coverage",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
     "claim": "mas-n-ab",
     "record": "med:mastitis-nhs"
    },
@@ -44720,6 +45732,14 @@
    {
     "claim": "gerd-c5-medicines-overview",
     "record": "med:gastro-oesophageal-reflux-disease"
+   },
+   {
+    "claim": "pan-acute-tx",
+    "record": "med:pancreatitis-medlineplus"
+   },
+   {
+    "claim": "pu-surgery",
+    "record": "med:peptic-ulcer-medlineplus"
    },
    {
     "claim": "lwbc-n-treat",
@@ -44898,6 +45918,22 @@
     "record": "med:meningococcal-disease-medlineplus"
    },
    {
+    "claim": "mrsa-tx",
+    "record": "med:mrsa-nhs"
+   },
+   {
+    "claim": "mrsa-hosp",
+    "record": "med:mrsa-nhs"
+   },
+   {
+    "claim": "mrsa-duration",
+    "record": "med:mrsa-nhs"
+   },
+   {
+    "claim": "mrsa-nhs-coverage",
+    "record": "med:mrsa-nhs"
+   },
+   {
     "claim": "nf-tx",
     "record": "med:necrotising-fasciitis-nhs"
    },
@@ -45032,6 +46068,18 @@
    {
     "claim": "go-preg",
     "record": "med:gonorrhoea-nhs"
+   },
+   {
+    "claim": "pidn-early",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
+    "claim": "pidn-tx",
+    "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
+    "claim": "pidn-abstain",
+    "record": "med:pelvic-inflammatory-disease-nhs"
    },
    {
     "claim": "bra-c2-gp",
@@ -45502,6 +46550,14 @@
     "record": "med:noonan-syndrome-nhs"
    },
    {
+    "claim": "pat-counsel",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "patau-syndrome-nhs-coverage",
+    "record": "med:patau-syndrome-nhs"
+   },
+   {
     "claim": "eb-c7-counsel",
     "record": "med:epidermolysis-bullosa-nhs"
    },
@@ -45700,6 +46756,10 @@
    {
     "claim": "ibs-c6-medicine-overview",
     "record": "med:irritable-bowel-syndrome"
+   },
+   {
+    "claim": "pan-chronic-tx",
+    "record": "med:pancreatitis-medlineplus"
    },
    {
     "claim": "kls-n-lifestyle",
@@ -46148,6 +47208,10 @@
     "record": "med:myositis-medlineplus"
    },
    {
+    "claim": "myn-gradual",
+    "record": "med:myositis-nhs"
+   },
+   {
     "claim": "oa-c6-management",
     "record": "med:osteoarthritis-who"
    },
@@ -46222,6 +47286,10 @@
    {
     "claim": "fat2-ask",
     "record": "med:fatigue-medlineplus"
+   },
+   {
+    "claim": "pelvic-floor-disorders-medlineplus-coverage",
+    "record": "med:pelvic-floor-disorders-medlineplus"
    }
   ],
   "herbal": [
@@ -46508,6 +47576,14 @@
     "record": "med:chronic-pancreatitis-nhs"
    },
    {
+    "claim": "pt-islet",
+    "record": "med:pancreas-transplantation-medlineplus"
+   },
+   {
+    "claim": "pan-function",
+    "record": "med:pancreatitis-medlineplus"
+   },
+   {
     "claim": "dkd-c2-insulin",
     "record": "med:diabetes-and-kidney-disease-medlineplus"
    },
@@ -46542,6 +47618,10 @@
    {
     "claim": "gdm-c4-treatment-need",
     "record": "med:gestational-diabetes"
+   },
+   {
+    "claim": "pmos-tests",
+    "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
    }
   ],
   "lifestyle changes": [
@@ -46720,6 +47800,14 @@
    {
     "claim": "pcos-c4-pmos-nhs",
     "record": "med:polycystic-ovary-syndrome"
+   },
+   {
+    "claim": "pmos-cure",
+    "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
+   },
+   {
+    "claim": "pmos-drill",
+    "record": "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
    }
   ],
   "oxygen": [
@@ -47468,6 +48556,18 @@
     "record": "med:non-alcoholic-fatty-liver-disease-nhs"
    },
    {
+    "claim": "pt-def",
+    "record": "med:pancreas-transplantation-medlineplus"
+   },
+   {
+    "claim": "pu-surgery",
+    "record": "med:peptic-ulcer-medlineplus"
+   },
+   {
+    "claim": "peptic-ulcer-medlineplus-coverage",
+    "record": "med:peptic-ulcer-medlineplus"
+   },
+   {
     "claim": "pil-n-surg",
     "record": "med:piles-haemorrhoids-nhs"
    },
@@ -47530,6 +48630,22 @@
    {
     "claim": "hib-n-support",
     "record": "med:haemophilus-influenzae-type-b-hib-nhs"
+   },
+   {
+    "claim": "mrsa-abscess",
+    "record": "med:mrsa-nhs"
+   },
+   {
+    "claim": "mrsa-risk",
+    "record": "med:mrsa-nhs"
+   },
+   {
+    "claim": "mrsa-screen",
+    "record": "med:mrsa-nhs"
+   },
+   {
+    "claim": "mrsa-nhs-coverage",
+    "record": "med:mrsa-nhs"
    },
    {
     "claim": "nf-tx",
@@ -48140,6 +49256,14 @@
     "record": "med:copd"
    },
    {
+    "claim": "pidm-surgery",
+    "record": "med:pelvic-inflammatory-disease-medlineplus"
+   },
+   {
+    "claim": "pelvic-inflammatory-disease-medlineplus-coverage",
+    "record": "med:pelvic-inflammatory-disease-medlineplus"
+   },
+   {
     "claim": "hcs-m-ill",
     "record": "med:home-care-services-medlineplus"
    },
@@ -48224,6 +49348,10 @@
     "record": "med:ovarian-disorders-medlineplus"
    },
    {
+    "claim": "pf-causes",
+    "record": "med:pelvic-floor-disorders-medlineplus"
+   },
+   {
     "claim": "vb-c4-treatment",
     "record": "med:vaginal-bleeding"
    }
@@ -48296,6 +49424,22 @@
    {
     "claim": "non-alcoholic-fatty-liver-disease-nhs-coverage",
     "record": "med:non-alcoholic-fatty-liver-disease-nhs"
+   },
+   {
+    "claim": "pt-def",
+    "record": "med:pancreas-transplantation-medlineplus"
+   },
+   {
+    "claim": "pt-type1",
+    "record": "med:pancreas-transplantation-medlineplus"
+   },
+   {
+    "claim": "pt-risk",
+    "record": "med:pancreas-transplantation-medlineplus"
+   },
+   {
+    "claim": "pancreas-transplantation-medlineplus-coverage",
+    "record": "med:pancreas-transplantation-medlineplus"
    },
    {
     "claim": "bmt-c2-define",
@@ -48772,6 +49916,18 @@
    {
     "claim": "mumps-medlineplus-coverage",
     "record": "med:mumps-medlineplus"
+   },
+   {
+    "claim": "mn-unlikely",
+    "record": "med:mumps-nhs"
+   },
+   {
+    "claim": "mn-vacc",
+    "record": "med:mumps-nhs"
+   },
+   {
+    "claim": "mn-vacc-avail",
+    "record": "med:mumps-nhs"
    },
    {
     "claim": "nip-c5-treatment",

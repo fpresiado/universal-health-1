@@ -153,3 +153,13 @@
 - research/sources/ACCURACY_SAMPLES.md section 31: 64 claims from batches 150 to 185, all source pages re-fetched; 0 statement mismatches; 3 coverage-summary wording items logged as B-ACC-002.
 - .futureai/DECISIONS_AND_BLOCKED.md D-069.
 
+## Integration of GAP2 batches 1 to 16 (agent A, 2026-12-04; pin 2bb1a90)
+
+- 22 new records (batches 11 to 16); 1343 committed. Validator: 1343 inspected, exit 0.
+- Citation check: research/sources/CITATION_VALIDATION.md section 40 (22 URLs, HTTP 200, dates recorded).
+- Claims: research/sources/ACCURACY_SAMPLES.md section 32 (30 claims, 0 statement mismatches, B-ACC-003 wording item).
+- Duplicates X-309 to X-314 and related X-315 to X-322 in build_indexes.py and CROSS_RECORD_CONTRADICTIONS.md (D-070).
+- CRQ section 4 regenerated for 1343 records; the 1321 earlier rows are unchanged.
+- Coverage: NHS 476 of 640; MedlinePlus 726 of 1005; 20 of the 150 earlier block lines now covered.
+- research/batches/B_GAP_NO_BODY.md: 74 items (added GAP2-0080, GAP2-0085, GAP2-0095).
+

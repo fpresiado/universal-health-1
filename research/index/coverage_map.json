@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "e76e3b2",
+ "generated_from_commit": "4537226",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -5916,8 +5916,10 @@
    "slug": "mrsa",
    "name": "MRSA",
    "url": "https://www.nhs.uk/conditions/mrsa/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mrsa-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5970,8 +5972,10 @@
    "slug": "mumps",
    "name": "Mumps",
    "url": "https://www.nhs.uk/conditions/mumps/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mumps-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5982,12 +5986,12 @@
    "slug": "muscular-dystrophy",
    "name": "Muscular dystrophy",
    "url": "https://www.nhs.uk/conditions/muscular-dystrophy/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:muscular-dystrophy-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:muscular-dystrophy-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -5996,12 +6000,12 @@
    "slug": "myasthenia-gravis",
    "name": "Myasthenia gravis",
    "url": "https://www.nhs.uk/conditions/myasthenia-gravis/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:myasthenia-gravis-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:myasthenia-gravis-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -6036,8 +6040,10 @@
    "slug": "myositis",
    "name": "Myositis",
    "url": "https://www.nhs.uk/conditions/myositis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:myositis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6534,13 +6540,12 @@
    "slug": "pagets-disease-bone",
    "name": "Paget's disease of bone",
    "url": "https://www.nhs.uk/conditions/pagets-disease-bone/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:pagets-disease-bone-medlineplus",
-    "med:pagets-disease-nipple-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:pagets-disease-bone-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "bones and joints and muscles"
   },
@@ -6591,8 +6596,10 @@
    "slug": "pataus-syndrome",
    "name": "Patau's syndrome",
    "url": "https://www.nhs.uk/conditions/pataus-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:patau-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6603,12 +6610,12 @@
    "slug": "pelvic-inflammatory-disease-pid",
    "name": "Pelvic inflammatory disease",
    "url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:inflammatory-bowel-disease-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:pelvic-inflammatory-disease-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "reproductive and sexual health"
   },
@@ -6617,8 +6624,10 @@
    "slug": "pelvic-organ-prolapse",
    "name": "Pelvic organ prolapse",
    "url": "https://www.nhs.uk/conditions/pelvic-organ-prolapse/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pelvic-organ-prolapse-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6629,8 +6638,10 @@
    "slug": "pemphigus-vulgaris",
    "name": "Pemphigus vulgaris",
    "url": "https://www.nhs.uk/conditions/pemphigus-vulgaris/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pemphigus-vulgaris-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6903,8 +6914,10 @@
    "slug": "polyendocrine-metabolic-ovarian-syndrome-pmos",
    "name": "PCOS, see Polyendocrine metabolic ovarian syndrome (PMOS)",
    "url": "https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:polyendocrine-metabolic-ovarian-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8014,7 +8027,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:peptic-ulcer-medlineplus"
+   ],
    "safety": "other",
    "body_system": "digestive system"
   },
@@ -22072,8 +22087,10 @@
    "slug": "pancreastransplantation",
    "name": "Pancreas Transplantation",
    "url": "https://medlineplus.gov/pancreastransplantation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pancreas-transplantation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22110,8 +22127,10 @@
    "slug": "pancreatitis",
    "name": "Pancreatitis",
    "url": "https://medlineplus.gov/pancreatitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pancreatitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22136,8 +22155,10 @@
    "slug": "paralysis",
    "name": "Paralysis",
    "url": "https://medlineplus.gov/paralysis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:paralysis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22148,8 +22169,10 @@
    "slug": "parasiticdiseases",
    "name": "Parasitic Diseases",
    "url": "https://medlineplus.gov/parasiticdiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:parasitic-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22160,8 +22183,10 @@
    "slug": "parathyroiddisorders",
    "name": "Parathyroid Disorders",
    "url": "https://medlineplus.gov/parathyroiddisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:parathyroid-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22198,8 +22223,10 @@
    "slug": "patientrights",
    "name": "Patient Rights",
    "url": "https://medlineplus.gov/patientrights.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:patient-rights-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22224,8 +22251,10 @@
    "slug": "pelvicfloordisorders",
    "name": "Pelvic Floor Disorders",
    "url": "https://medlineplus.gov/pelvicfloordisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pelvic-floor-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22236,12 +22265,12 @@
    "slug": "pelvicinflammatorydisease",
    "name": "Pelvic Inflammatory Disease",
    "url": "https://medlineplus.gov/pelvicinflammatorydisease.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:inflammatory-bowel-disease-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:pelvic-inflammatory-disease-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "reproductive and sexual health"
   },
@@ -22250,8 +22279,10 @@
    "slug": "pelvicpain",
    "name": "Pelvic Pain",
    "url": "https://medlineplus.gov/pelvicpain.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pelvic-pain-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22262,8 +22293,10 @@
    "slug": "pemphigus",
    "name": "Pemphigus",
    "url": "https://medlineplus.gov/pemphigus.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:pemphigus-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22286,8 +22319,10 @@
    "slug": "pepticulcer",
    "name": "Peptic Ulcer",
    "url": "https://medlineplus.gov/pepticulcer.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:peptic-ulcer-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

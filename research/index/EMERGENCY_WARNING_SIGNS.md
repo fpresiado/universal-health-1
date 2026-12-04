@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (63 claims)
+## 111 (66 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -33,6 +33,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:legionnaires-disease-medlineplus-nhs` / `leg-n-urgent`
 - `med:mers-nhs` / `mers-n-urgent`
+- `med:mrsa-nhs` / `mrsa-urgent`
+- `med:mrsa-nhs` / `mrsa-111`
+- `med:mrsa-nhs` / `mrsa-nhs-coverage`
 - `med:necrotising-fasciitis-nhs` / `nf-111`
 - `med:necrotising-fasciitis-nhs` / `necrotising-fasciitis-nhs-coverage`
 - `med:tuberculosis` / `tb-c9-emergency`
@@ -253,7 +256,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (68 claims)
+## urgent (70 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -289,6 +292,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mers-nhs` / `mers-n-rare`
 - `med:mers-nhs` / `mers-n-urgent`
 - `med:mers-nhs` / `mers-nhs-coverage`
+- `med:mrsa-nhs` / `mrsa-urgent`
+- `med:mrsa-nhs` / `mrsa-nhs-coverage`
 - `med:toxic-shock-syndrome` / `tss-c2-onset`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c6-urgent`

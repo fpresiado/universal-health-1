@@ -116,7 +116,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 - `med:menstruation-medlineplus` / `menst-m-change`
 
-## children (544 claims)
+## children (549 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -213,6 +213,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:noonan-syndrome-nhs` / `noonan-syndrome-nhs-coverage`
 - `med:oesophageal-atresia-nhs` / `oa-feed`
 - `med:oesophageal-atresia-nhs` / `oa-outlook`
+- `med:patau-syndrome-nhs` / `pat-survive`
 - `med:restricted-growth-nhs` / `rg-c3-gp`
 - `med:restricted-growth-nhs` / `rg-c6-late`
 - `med:restricted-growth-nhs` / `rg-c9-use`
@@ -423,6 +424,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:meningococcal-disease-medlineplus` / `mening-m-groups`
 - `med:meningococcal-disease-medlineplus` / `mening-m-vacc`
 - `med:mumps-medlineplus` / `mu-before`
+- `med:mumps-nhs` / `mn-gp`
+- `med:mumps-nhs` / `mn-vacc-avail`
 - `med:neglected-tropical-diseases` / `ntd-c2-rabies`
 - `med:norovirus-infections-medlineplus` / `nvi-serious`
 - `med:oral-thrush-nhs` / `thrush-n-treat`
@@ -490,6 +493,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:juvenile-arthritis-medlineplus` / `ja-c6-jia`
 - `med:kyphosis-nhs` / `kyp-n-gp`
 - `med:low-back-pain` / `low-g-not-covered-phase3`
+- `med:muscular-dystrophy-nhs` / `mdn-signs`
 - `med:osteoarthritis` / `ost-g-not-covered-phase3`
 - `med:rheumatoid-arthritis` / `rhe-g-not-covered-phase3`
 - `med:cavernoma-nhs` / `cav-c8-children`
@@ -661,8 +665,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:myopia-outdoor-time` / `out-c1-conclusion`
 - `med:fibroids-nhs` / `fib2-children`
 - `med:labial-fusion-nhs` / `lf-n-gp`
+- `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (314 claims)
+## infants and babies (324 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -749,6 +754,16 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:oesophageal-atresia-nhs` / `oa-recur`
 - `med:oesophageal-atresia-nhs` / `oa-surg`
 - `med:oesophageal-atresia-nhs` / `oa-feed`
+- `med:patau-syndrome-nhs` / `pat-extra`
+- `med:patau-syndrome-nhs` / `pat-dev`
+- `med:patau-syndrome-nhs` / `pat-growth`
+- `med:patau-syndrome-nhs` / `pat-age`
+- `med:patau-syndrome-nhs` / `pat-heart`
+- `med:patau-syndrome-nhs` / `pat-trisomy`
+- `med:patau-syndrome-nhs` / `pat-diag`
+- `med:patau-syndrome-nhs` / `pat-tx`
+- `med:patau-syndrome-nhs` / `pat-counsel`
+- `med:patau-syndrome-nhs` / `pat-genetic`
 - `med:child-dental-health` / `cdh-c1-start`
 - `med:child-dental-health` / `cdh-c2-bottle`
 - `med:knocked-out-tooth-nhs` / `kot-n-baby`
@@ -978,7 +993,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-avoid`
 - `med:mastitis-nhs` / `mas-n-ab`
 
-## men (149 claims)
+## men (153 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:endocarditis-medlineplus-nhs` / `end-n-who`
@@ -1084,6 +1099,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c5-women-and-course`
 - `med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus` / `me-who`
 - `med:myasthenia-gravis-medlineplus` / `mg-who`
+- `med:myasthenia-gravis-nhs` / `mgn-age`
 - `med:parkinsons-disease` / `pd-c3-onset-and-sex`
 - `med:amyotrophic-lateral-sclerosis-medlineplus` / `als-c6-risk`
 - `med:bladder-cancer-medlineplus` / `bl-c3-risk`
@@ -1128,8 +1144,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-who` / `if-c3-factors`
 - `med:mastitis-nhs` / `mas-n-who`
 - `med:ovarian-cysts-medlineplus` / `oc2-pcos`
+- `med:pelvic-pain-medlineplus` / `pp-men`
+- `med:pelvic-pain-medlineplus` / `pp-other`
+- `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 
-## older adults (196 claims)
+## older adults (201 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1224,6 +1243,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:listeria-infections-medlineplus` / `lis-m-risk`
 - `med:measles-medlineplus-nhs` / `mea-n-vacc2`
 - `med:measles` / `p3-not-covered-a6`
+- `med:mumps-nhs` / `mn-vacc-avail`
 - `med:norovirus-infections-medlineplus` / `nvi-serious`
 - `med:oral-thrush-nhs` / `thrush-n-common`
 - `med:rsv-nhs` / `rsv-c1-usual`
@@ -1259,6 +1279,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:knee-replacement-medlineplus` / `kr-c3-goal`
 - `med:leg-cramps-nhs` / `lc-n-cause`
 - `med:low-back-pain` / `lbp-p3-geriatric`
+- `med:muscular-dystrophy-nhs` / `mdn-weak`
 - `med:osteoarthritis-who` / `oa-c3-who`
 - `med:osteoarthritis-who` / `oa-c4-ageing`
 - `med:osteoarthritis-who` / `oa-c5-risk`
@@ -1267,6 +1288,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:osteoporosis` / `osp-pm-nogg-2022`
 - `med:osteoporosis` / `osp-pm-nogg-2024`
 - `med:pagets-disease-bone-medlineplus` / `pb-genes`
+- `med:pagets-disease-bone-nhs` / `pdb-common`
 - `med:rheumatoid-arthritis` / `ra-c2-burden`
 - `med:dizziness-and-vertigo-medlineplus` / `dzv-c6-age`
 - `med:epilepsy` / `p3-not-covered-a6`
@@ -1326,8 +1348,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:violence-against-women-who` / `vaw-c7-discrimination`
 - `med:infertility-medlineplus` / `inf-c2-age35`
 - `med:menopause-who` / `mw-c2-age`
+- `med:pelvic-floor-disorders-medlineplus` / `pf-causes`
+- `med:pelvic-organ-prolapse-nhs` / `pop-age`
 
-## pregnancy (300 claims)
+## pregnancy (311 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1355,6 +1379,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:neurofibromatosis-type-1-nhs` / `nf1-preg`
 - `med:neurofibromatosis-type-1-nhs` / `neurofibromatosis-type-1-nhs-coverage`
 - `med:noonan-syndrome-nhs` / `noo-prenatal`
+- `med:patau-syndrome-nhs` / `pat-screen`
+- `med:patau-syndrome-nhs` / `pat-genetic`
 - `med:acne` / `ac-c3-causes-and-myths`
 - `med:acne` / `acn-g-not-covered-phase3`
 - `med:atopic-eczema` / `ae-c3-causes-and-triggers`
@@ -1429,6 +1455,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:measles` / `mea-g-not-covered-phase3`
 - `med:mpox-nhs-who` / `mp2-c8-pregnancy`
 - `med:neonatal-herpes` / `nh-c2-risk`
+- `med:parasitic-diseases-medlineplus` / `pd-toxo`
+- `med:parasitic-diseases-medlineplus` / `parasitic-diseases-medlineplus-coverage`
 - `med:rubella-medlineplus-who` / `rub-c6-pregnancy`
 - `med:rubella-nhs` / `rub-n-better`
 - `med:rubella-nhs` / `rub-n-preg`
@@ -1453,6 +1481,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tobacco-use` / `tob-c3-pregnancy`
 - `med:leg-cramps-nhs` / `lc-n-cause`
 - `med:low-back-pain` / `low-g-not-covered-phase3`
+- `med:muscular-dystrophy-nhs` / `mdn-test`
+- `med:muscular-dystrophy-nhs` / `muscular-dystrophy-nhs-coverage`
 - `med:osteoarthritis` / `ost-g-not-covered-phase3`
 - `med:rheumatoid-arthritis` / `ra-c4-causes-risk`
 - `med:rheumatoid-arthritis` / `rhe-g-not-covered-phase3`
@@ -1595,6 +1625,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gonorrhoea-nhs` / `go-preg`
 - `med:gonorrhoea-nhs` / `gonorrhoea-nhs-coverage`
 - `med:hiv-prep-and-pep-medlineplus` / `prep-c5-preg`
+- `med:pelvic-inflammatory-disease-medlineplus` / `pidm-complic`
+- `med:pelvic-inflammatory-disease-medlineplus` / `pidm-surgery`
+- `med:pelvic-inflammatory-disease-nhs` / `pidn-tests`
 - `med:cannabis-medlineplus` / `can-c7-pregnancy`
 - `med:e-cigarettes-medlineplus` / `ecig-c7-harm`
 - `med:acupuncture-chronic-pain` / `acu-g-not-covered-phase3`
@@ -1627,9 +1660,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ovarian-cyst-nhs` / `oc-fert`
 - `med:ovarian-disorders-medlineplus` / `od-ovu`
 - `med:ovarian-disorders-medlineplus` / `od-treat`
+- `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-pregnancy`
+- `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `polyendocrine-metabolic-ovarian-syndrome-nhs-coverage`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (241 claims)
+## women (254 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
@@ -1695,6 +1730,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:listeria-infections-medlineplus` / `lis-m-risk`
 - `med:listeriosis-who` / `lw-c7-pregnancy`
 - `med:long-covid-medlineplus-nhs` / `lc-m-risk`
+- `med:parasitic-diseases-medlineplus` / `pd-toxo`
 - `med:soil-transmitted-helminth-who` / `sth-c4-children`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c1-spread`
 - `med:trichomoniasis-medlineplus-nhs-who` / `tri-c2-symptoms`
@@ -1732,6 +1768,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c5-women-and-course`
 - `med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus` / `me-who`
 - `med:myasthenia-gravis-medlineplus` / `mg-who`
+- `med:myasthenia-gravis-nhs` / `mgn-age`
 - `med:neuromyelitis-optica-nhs` / `nmo-risk`
 - `med:parkinsons-disease` / `pd-c3-onset-and-sex`
 - `med:pregnancy-and-nutrition` / `pn-c2-needs`
@@ -1813,6 +1850,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gonorrhea-medlineplus` / `gon-m-spread`
 - `med:gonorrhea-medlineplus` / `gon-m-women`
 - `med:hiv-in-women-medlineplus` / `hiv-in-women-medlineplus-coverage`
+- `med:pelvic-inflammatory-disease-medlineplus` / `pidm-def`
+- `med:pelvic-inflammatory-disease-nhs` / `pidn-exam`
 - `med:ginger` / `gi-c1-pregnancy-nausea`
 - `med:violence-against-women-who` / `vaw-c1-prev`
 - `med:violence-against-women-who` / `vaw-c4-nonpartner`
@@ -1868,7 +1907,16 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ovarian-cysts-medlineplus` / `oc2-harm`
 - `med:ovarian-cysts-medlineplus` / `oc2-pcos`
 - `med:ovarian-disorders-medlineplus` / `od-func`
+- `med:pelvic-floor-disorders-medlineplus` / `pf-role`
+- `med:pelvic-floor-disorders-medlineplus` / `pf-pessary`
+- `med:pelvic-floor-disorders-medlineplus` / `pelvic-floor-disorders-medlineplus-coverage`
+- `med:pelvic-organ-prolapse-nhs` / `pop-common`
+- `med:pelvic-pain-medlineplus` / `pp-period`
+- `med:pelvic-pain-medlineplus` / `pp-other`
+- `med:pelvic-pain-medlineplus` / `pp-multi`
+- `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 - `med:polycystic-ovary-syndrome` / `pcos-c1-definition`
 - `med:polycystic-ovary-syndrome` / `pcos-c2-prevalence`
 - `med:polycystic-ovary-syndrome` / `pcos-c3-anovulation`
+- `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-start`
 

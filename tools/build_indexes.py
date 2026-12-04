@@ -209,6 +209,12 @@ DUPLICATE_PAIRS = [
     ("med:menieres-disease-nhs", "med:menieres-disease-medlineplus", "X-285"),
     ("med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus", "med:chronic-fatigue-syndrome-nhs", "X-286"),
     ("med:norovirus-nhs", "med:norovirus-infections-medlineplus", "X-297"),
+    ("med:mumps-medlineplus", "med:mumps-nhs", "X-309"),
+    ("med:muscular-dystrophy-medlineplus", "med:muscular-dystrophy-nhs", "X-310"),
+    ("med:myositis-medlineplus", "med:myositis-nhs", "X-311"),
+    ("med:pagets-disease-bone-medlineplus", "med:pagets-disease-bone-nhs", "X-312"),
+    ("med:myasthenia-gravis-medlineplus", "med:myasthenia-gravis-nhs", "X-313"),
+    ("med:pelvic-inflammatory-disease-medlineplus", "med:pelvic-inflammatory-disease-nhs", "X-314"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -381,6 +387,14 @@ RELATED_PAIRS = [
     ("med:night-terrors-nightmares-nhs", "med:sleep-disorders-medlineplus", "X-306"),
     ("med:night-terrors-nightmares-nhs", "med:sleep-paralysis-nhs", "X-307"),
     ("med:neuromuscular-disorders-medlineplus", "med:muscular-dystrophy-medlineplus", "X-308"),
+    ("med:pemphigus-medlineplus", "med:pemphigus-vulgaris-nhs", "X-315"),
+    ("med:pemphigus-medlineplus", "med:bullous-pemphigoid-nhs", "X-316"),
+    ("med:pemphigus-vulgaris-nhs", "med:bullous-pemphigoid-nhs", "X-317"),
+    ("med:parathyroid-disorders-medlineplus", "med:hyperparathyroidism-nhs", "X-318"),
+    ("med:parathyroid-disorders-medlineplus", "med:hypoparathyroidism-nhs", "X-319"),
+    ("med:pancreatitis-medlineplus", "med:acute-pancreatitis-nhs", "X-320"),
+    ("med:pancreatitis-medlineplus", "med:chronic-pancreatitis-nhs", "X-321"),
+    ("med:polyendocrine-metabolic-ovarian-syndrome-nhs", "med:polycystic-ovary-syndrome", "X-322"),
 ]
 
 
