@@ -1,0 +1,122 @@
+{
+  "id": "med:medication-safety-overview",
+  "title": "[AI-assisted draft] Medication safety overview: side effects, poisoning from medicines and where to find label information (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "medsafe-c1-mp-scope",
+      "text": "MedlinePlus drug information covers side effects, dosage, special precautions and more for prescription and over-the-counter medicines.",
+      "source_ids": [
+        "src-mp-drug-information"
+      ],
+      "population": "People looking up medicines, as described on the page",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the index. No AHFS text is reproduced; the page labels its drug content as copyrighted by ASHP, and this record does not use it. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'medicine safety poisoning' returned NG225, PH30, NG209, NG214; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/essential-medicines; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "medsafe-c2-mp-dailymed",
+      "text": "MedlinePlus says FDA-approved labels included in drug packages are found on DailyMed.",
+      "source_ids": [
+        "src-mp-drug-information"
+      ],
+      "population": "People looking up medicine labels, as described on the page",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the index; no label text is cited here. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'medicine safety poisoning' returned NG225, PH30, NG209, NG214; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/essential-medicines; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "medsafe-c3-mp-supplements",
+      "text": "MedlinePlus says its pages on dietary supplements and herbal remedies describe their effectiveness, usual dosage and drug interactions.",
+      "source_ids": [
+        "src-mp-drug-information"
+      ],
+      "population": "People looking up supplements and herbal remedies, as described on the page",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "Statement about the site's content only; no dose or interaction detail is restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'medicine safety poisoning' returned NG225, PH30, NG209, NG214; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/essential-medicines; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "medsafe-c4-nhs-medicines",
+      "text": "The NHS medicines page says it explains how a medicine works, how to take it and its possible side effects.",
+      "source_ids": [
+        "src-nhs-medicines"
+      ],
+      "population": "People taking medicines, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the index page; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'medicine safety poisoning' returned NG225, PH30, NG209, NG214; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/essential-medicines; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "medsafe-c5-mp-too-much",
+      "text": "MedlinePlus says any substance can be poisonous if too much is taken, and gives medicines taken in doses that are too high as an example.",
+      "source_ids": [
+        "src-mp-poisoning"
+      ],
+      "population": "People taking medicines, as described on the page",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the topic summary; no dose figure is stated or restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'medicine safety poisoning' returned NG225, PH30, NG209, NG214; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/essential-medicines; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "medsafe-c6-mp-effects",
+      "text": "MedlinePlus says the effects of poisoning range from short-term illness to brain damage, coma and death.",
+      "source_ids": [
+        "src-mp-poisoning"
+      ],
+      "population": "People who are poisoned, as described on the page",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the topic summary; single source for this claim. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'medicine safety poisoning' returned NG225, PH30, NG209, NG214; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/essential-medicines; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "medsafe-c7-nhs-advice",
+      "text": "The NHS poisoning page says to get medical advice immediately if you think you or someone else has been poisoned.",
+      "source_ids": [
+        "src-nhs-poisoning"
+      ],
+      "population": "People who may have been poisoned, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'medicine safety poisoning' returned NG225, PH30, NG209, NG214; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/essential-medicines; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-drug-information",
+      "title": "Drug Information",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/druginformation.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic index read directly 2026-12-04: information on prescription and over-the-counter medicines, including side effects, dosage, special precautions and more; FDA-approved labels in drug packages are sent to DailyMed; dietary supplements and herbal remedies are described for effectiveness, usual dosage and drug interactions; the drug content is labelled as from AHFS Consumer Medication Information, copyrighted by ASHP.",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-medicines",
+      "title": "Medicines (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/medicines/",
+      "accessed": "2026-12-04",
+      "locator": "Index page read 2026-12-04: find out how a medicine works, how to take it and possible side effects.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-mp-poisoning",
+      "title": "Poisoning",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/poisoning.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic summary read directly 2026-12-04: a poison is any substance harmful to the body; any substance can be poisonous if too much is taken; examples include prescription or over-the-counter medicines taken in doses that are too high and household products; effects range from short-term illness to brain damage, coma and death.",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-poisoning",
+      "title": "Poisoning (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/poisoning/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: poisoning can happen if you swallow, touch or breathe in substances that are harmful, such as chemicals or medicines; get medical advice immediately if you think you or someone else has been poisoned.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

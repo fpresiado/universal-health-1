@@ -1,0 +1,62 @@
+{
+  "id": "med:angioedema",
+  "title": "[AI-assisted draft] Angioedema: sudden swelling, throat involvement and link with hives (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ang-c1-definition",
+      "text": "The NHS page says angioedema is sudden swelling that is often caused by an allergic reaction.",
+      "source_ids": [
+        "src-nhs-angioedema"
+      ],
+      "population": "People with angioedema, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition sentence read from the overview; MedlinePlus angioedema.html returned HTTP 404, so this claim has a single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'angioedema' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ang-c2-throat",
+      "text": "The NHS page says the throat can swell in angioedema, which can cause breathing difficulties.",
+      "source_ids": [
+        "src-nhs-angioedema"
+      ],
+      "population": "People with angioedema, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'angioedema' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ang-c3-hives",
+      "text": "The NHS page says that if an allergic reaction has caused the swelling, a raised, itchy rash (hives) is usually also present.",
+      "source_ids": [
+        "src-nhs-angioedema"
+      ],
+      "population": "People with allergic angioedema, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'angioedema' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ang-c4-treatment",
+      "text": "The NHS page says treatment can help keep the swelling under control.",
+      "source_ids": [
+        "src-nhs-angioedema"
+      ],
+      "population": "People with angioedema, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the treatments are not named in the text read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'angioedema' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-angioedema",
+      "title": "Angioedema",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/angioedema/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: angioedema is sudden swelling, often caused by an allergic reaction, where part of the body suddenly becomes swollen; the throat can swell, leading to breathing difficulties; if an allergic reaction caused the swelling, a raised, itchy rash (hives) is usually also present; treatment can help keep the swelling under control.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

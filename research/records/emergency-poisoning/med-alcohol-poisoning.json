@@ -1,0 +1,51 @@
+{
+  "id": "med:alcohol-poisoning",
+  "title": "[AI-assisted draft] Alcohol poisoning: definition, caffeine advice and need for hospital monitoring (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "alc-c1-definition",
+      "text": "The NHS page says alcohol poisoning can happen when a person drinks alcohol more quickly than the body can process it.",
+      "source_ids": [
+        "src-nhs-alcohol-poisoning"
+      ],
+      "population": "People who drink heavily, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; MedlinePlus alcoholpoisoning.html returned HTTP 404 so no second authority is cited. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alcohol poisoning' returned PH24, NG135, NG225, CG89; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/alcohol; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alc-c2-caffeine",
+      "text": "The NHS page advises against giving coffee or caffeinated drinks to a person with alcohol poisoning, because this can dehydrate them.",
+      "source_ids": [
+        "src-nhs-alcohol-poisoning"
+      ],
+      "population": "People with alcohol poisoning and those helping them, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alcohol poisoning' returned PH24, NG135, NG225, CG89; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/alcohol; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alc-c3-hospital",
+      "text": "The NHS page says a person with alcohol poisoning will need to go to hospital to be monitored.",
+      "source_ids": [
+        "src-nhs-alcohol-poisoning"
+      ],
+      "population": "People with alcohol poisoning, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alcohol poisoning' returned PH24, NG135, NG225, CG89; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/alcohol; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-alcohol-poisoning",
+      "title": "Alcohol poisoning",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/alcohol-poisoning/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: alcohol poisoning can happen when a person drinks alcohol quicker than the body can process it; the page advises against giving coffee or caffeinated drinks, because they can dehydrate a person with alcohol poisoning; a person with alcohol poisoning needs to go to hospital to be monitored.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

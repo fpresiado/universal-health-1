@@ -1,0 +1,91 @@
+{
+  "id": "med:childhood-immunisation-schedules",
+  "title": "[AI-assisted draft] Childhood immunisation schedules: CDC 2025 schedule (addendum July 2025) and NHS vaccination schedule by date of birth",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "imm-c1-cdc-title",
+      "text": "The CDC child and adolescent schedule page is titled Recommendations for Ages 18 Years or Younger, United States, 2025, and its addendum was updated on July 2, 2025.",
+      "source_ids": [
+        "src-cdc-child-schedule"
+      ],
+      "population": "Children and adolescents up to 18 years, United States",
+      "jurisdiction": "US (CDC)",
+      "evidence": "insufficient",
+      "limitations": "Title and addendum date read from the page. No vaccine dose or interval is restated in this record. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'childhood immunization schedule' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage; CDC https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: CDC topic page (US federal agency page; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "imm-c2-cdc-structure",
+      "text": "The CDC page presents separate schedules for birth to 15 months and for 18 months to 18 years, and refers to a catch-up schedule for minimum intervals between doses.",
+      "source_ids": [
+        "src-cdc-child-schedule"
+      ],
+      "population": "Children and adolescents up to 18 years, United States",
+      "jurisdiction": "US (CDC)",
+      "evidence": "insufficient",
+      "limitations": "Structure read from the page; single source for this claim. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'childhood immunization schedule' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage; CDC https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: CDC topic page (US federal agency page; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "imm-c3-nhs-ontime",
+      "text": "The NHS vaccination page says vaccines should be given on time for the best protection, and that a missed vaccine can be caught up by contacting the GP.",
+      "source_ids": [
+        "src-nhs-vaccination-schedule"
+      ],
+      "population": "Babies, children and adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the page; single source for this claim. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'childhood immunization schedule' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage; CDC https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "imm-c4-nhs-dob",
+      "text": "The NHS vaccination page sets some entries by date of birth; for example, its MMRV first dose applies to children born on or after 1 January 2025.",
+      "source_ids": [
+        "src-nhs-vaccination-schedule"
+      ],
+      "population": "Children by date of birth, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Entry read from the page; the page is not dated in the text read, so the record does not state a publication date for it. Single source for this claim. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'childhood immunization schedule' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage; CDC https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "imm-c5-nhs-overview",
+      "text": "The NHS vaccinations overview says it covers vaccinations for babies, children and adults, including why they are important and how to get them.",
+      "source_ids": [
+        "src-nhs-vaccinations"
+      ],
+      "population": "Babies, children and adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Index-level claim read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'childhood immunization schedule' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/immunization-coverage; CDC https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cdc-child-schedule",
+      "title": "Child and Adolescent Immunization Schedule by Age",
+      "issuer": "Centers for Disease Control and Prevention (cdc.gov)",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+      "accessed": "2026-12-04",
+      "locator": "Schedule page read 2026-12-04: titled Recommendations for Ages 18 Years or Younger, United States, 2025; addendum updated July 2, 2025; separate schedules for birth to 15 months and 18 months to 18 years; catch-up schedule (Table 2) gives minimum intervals between doses.",
+      "license": "CDC reuse terms NOT VERIFIED: the CDC policies page read 2026-12-04 (https://www.cdc.gov/other/policies.html) has no reuse statement, and https://www.cdc.gov/other/copyright.html returned HTTP 404. Treat as non-commercial pending owner decision. Attribution: \"Source: Centers for Disease Control and Prevention, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-vaccinations",
+      "title": "Vaccinations (NHS overview)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/vaccinations/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: vaccinations for babies, children and adults, why they are important, how to get them; links to the NHS vaccination schedule.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nhs-vaccination-schedule",
+      "title": "NHS vaccinations: when to have them",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/vaccinations/nhs-vaccinations-and-when-to-have-them/",
+      "accessed": "2026-12-04",
+      "locator": "Page read 2026-12-04: vaccines should be given on time, and a missed vaccine can be caught up by contacting the GP; entries are set by date of birth, for example the MMRV first dose for children born on or after 1 January 2025; the page carries no publication date in the text read.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

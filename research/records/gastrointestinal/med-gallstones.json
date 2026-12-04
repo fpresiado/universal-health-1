@@ -1,0 +1,82 @@
+{
+  "id": "med:gallstones",
+  "title": "[AI-assisted draft] Gallstones: definition, common silent course, bile duct blockage and surgery (NHS, MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "gall-c1-definition",
+      "text": "The NHS page says gallstones are small stones that form in the gallbladder.",
+      "source_ids": [
+        "src-nhs-gallstones"
+      ],
+      "population": "People with gallstones, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition sentence read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gallstones' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gall-c2-common",
+      "text": "The NHS page says gallstones are common and often do not cause symptoms.",
+      "source_ids": [
+        "src-nhs-gallstones"
+      ],
+      "population": "People with gallstones, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gallstones' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gall-c3-duct",
+      "text": "The NHS page says a gallstone that blocks a bile duct can cause tummy pain.",
+      "source_ids": [
+        "src-nhs-gallstones"
+      ],
+      "population": "People with gallstones, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gallstones' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gall-c4-surgery",
+      "text": "The NHS page says that if gallstones cause tummy pain, surgery to remove the gallbladder may be needed.",
+      "source_ids": [
+        "src-nhs-gallstones"
+      ],
+      "population": "People with gallstones causing tummy pain, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the page does not describe the operation. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gallstones' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gall-c5-mp-attacks",
+      "text": "MedlinePlus says gallstone attacks usually happen after eating, and that the gallbladder is most likely to cause trouble when something blocks the flow of bile.",
+      "source_ids": [
+        "src-mp-gallstones"
+      ],
+      "population": "People with gallstones, as described on the page",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the topic page; single source for this claim. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'gallstones' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-gallstones",
+      "title": "Gallstones",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/gallstones/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: gallstones are small stones that form in the gallbladder; they are common and often do not cause symptoms; a gallstone blocking a bile duct can cause tummy pain; if gallstones cause tummy pain, surgery to remove the gallbladder may be needed.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-mp-gallstones",
+      "title": "Gallstones",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/gallstones.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic page read directly 2026-12-04: the gallbladder is most likely to cause trouble if something blocks the flow of bile, which is usually a gallstone; gallstone attacks usually happen after eating.",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
