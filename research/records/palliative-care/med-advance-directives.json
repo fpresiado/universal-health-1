@@ -1,0 +1,51 @@
+{
+  "id": "med:advance-directives",
+  "title": "[AI-assisted draft] Advance directives: living wills, health care proxy and end-of-life decisions (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ad-c1-definition",
+      "text": "MedlinePlus says advance directives are legal documents that set out a person's decisions about end-of-life care if they are too ill or hurt to express their wishes.",
+      "source_ids": [
+        "src-mp-advance-directives"
+      ],
+      "population": "Adults who may lose capacity, as described on the page",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the topic page; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'advance directives' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/palliative-care; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c2-living-will",
+      "text": "MedlinePlus says a living will tells which treatments a person wants if they are dying or permanently unconscious.",
+      "source_ids": [
+        "src-mp-advance-directives"
+      ],
+      "population": "Adults making a living will, as described on the page",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the topic page; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'advance directives' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/palliative-care; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ad-c3-proxy",
+      "text": "MedlinePlus says a durable power of attorney for health care names a health care proxy, someone trusted to make health decisions if the person cannot.",
+      "source_ids": [
+        "src-mp-advance-directives"
+      ],
+      "population": "Adults who may be unable to make health decisions, as described on the page",
+      "jurisdiction": "US (MedlinePlus topic page)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the topic page; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'advance directives' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/palliative-care; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-advance-directives",
+      "title": "Advance Directives",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/advancedirectives.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic page read directly 2026-12-04: advance directives are legal documents that set out a person's decisions about end-of-life care if they are too ill or hurt to express their wishes; a living will tells which treatments are wanted if the person is dying or permanently unconscious; a durable power of attorney for health care names a health care proxy to make health decisions if the person cannot.",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

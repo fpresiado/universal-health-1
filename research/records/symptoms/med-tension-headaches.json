@@ -1,0 +1,62 @@
+{
+  "id": "med:tension-headaches",
+  "title": "[AI-assisted draft] Tension headaches: commonness, self-care with painkillers, GP referral and duration (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "th-c1-common",
+      "text": "The NHS page says tension headaches are very common and many people get them.",
+      "source_ids": [
+        "src-nhs-tension-headaches"
+      ],
+      "population": "People with tension headaches, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tension headache' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/headache-disorders; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "th-c2-selfcare",
+      "text": "The NHS page says a person can treat tension headaches themselves with painkillers.",
+      "source_ids": [
+        "src-nhs-tension-headaches"
+      ],
+      "population": "People with tension headaches, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the painkillers are not named in the text read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tension headache' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/headache-disorders; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "th-c3-gp",
+      "text": "The NHS page says a person should see a GP if they have several headaches a week or if they are severe.",
+      "source_ids": [
+        "src-nhs-tension-headaches"
+      ],
+      "population": "People with tension headaches, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tension headache' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/headache-disorders; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "th-c4-duration",
+      "text": "The NHS page says tension headaches last at least 30 minutes but can last much longer, sometimes for several days.",
+      "source_ids": [
+        "src-nhs-tension-headaches"
+      ],
+      "population": "People with tension headaches, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tension headache' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/headache-disorders; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-tension-headaches",
+      "title": "Tension headaches",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/tension-headaches/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: tension headaches are very common; a person can treat them with painkillers but should see a GP if they have several headaches a week or they are severe; they last at least 30 minutes but can last much longer, sometimes for several days; a person should be able to continue daily activities without making the headache worse.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

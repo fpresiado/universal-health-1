@@ -1,0 +1,62 @@
+{
+  "id": "med:fainting",
+  "title": "[AI-assisted draft] Fainting: short loss of consciousness, sudden onset, GP advice and standing up too quickly (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "faint-c1-definition",
+      "text": "The NHS page says fainting is when a person passes out for a short time.",
+      "source_ids": [
+        "src-nhs-fainting"
+      ],
+      "population": "People who faint, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition sentence read from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'fainting' returned NG71, NG87, QS9, NG206; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "faint-c2-gp",
+      "text": "The NHS page says fainting is not usually a sign of something serious, but a person who faints should see a GP.",
+      "source_ids": [
+        "src-nhs-fainting"
+      ],
+      "population": "People who faint, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'fainting' returned NG71, NG87, QS9, NG206; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "faint-c3-sudden",
+      "text": "The NHS page says fainting usually happens suddenly.",
+      "source_ids": [
+        "src-nhs-fainting"
+      ],
+      "population": "People who faint, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'fainting' returned NG71, NG87, QS9, NG206; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "faint-c4-standing",
+      "text": "The NHS page lists standing up too quickly as a possible sign of low blood pressure in the context of fainting.",
+      "source_ids": [
+        "src-nhs-fainting"
+      ],
+      "population": "People who faint, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the list on the overview; single source. The page's other listed causes are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'fainting' returned NG71, NG87, QS9, NG206; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-fainting",
+      "title": "Fainting",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/fainting/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: fainting is when a person passes out for a short time; it is not usually a sign of something serious, but a person who faints should see a GP; fainting usually happens suddenly; standing up too quickly is listed as a possible sign of low blood pressure.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "med:detached-retina",
+  "title": "[AI-assisted draft] Detached retina: loose retinal layer, need for quick treatment and hospital referral (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dr-c1-definition",
+      "text": "The NHS page says a detached retina is when the thin layer at the back of the eye, the retina, becomes loose.",
+      "source_ids": [
+        "src-nhs-detached-retina"
+      ],
+      "population": "People with a detached retina, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Definition sentence read from the overview; single source. MedlinePlus was not probed for this topic in this batch. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'detached retina' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dr-c2-urgent",
+      "text": "The NHS page says a detached retina needs to be treated quickly to stop it permanently affecting sight.",
+      "source_ids": [
+        "src-nhs-detached-retina"
+      ],
+      "population": "People with a detached retina, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'detached retina' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dr-c3-referral",
+      "text": "The NHS page says a person is referred to hospital for surgery if tests show the retina may be detached or has started to come away, a retinal tear.",
+      "source_ids": [
+        "src-nhs-detached-retina"
+      ],
+      "population": "People with suspected retinal detachment or tear, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; single source. The surgical steps are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'detached retina' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-detached-retina",
+      "title": "Detached retina",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/detached-retina-retinal-detachment/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read 2026-12-04: a detached retina is when the thin layer at the back of the eye (retina) becomes loose and needs to be treated quickly to stop it permanently affecting sight; a person is referred to hospital for surgery if tests show the retina may be detached or has started to come away (a retinal tear).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
