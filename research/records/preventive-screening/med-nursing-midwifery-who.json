@@ -1,0 +1,106 @@
+{
+  "id": "med:nursing-midwifery-who",
+  "title": "[AI-assisted draft] Nursing and midwifery (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "nm-c1-largest",
+      "text": "WHO says nurses are the largest occupational group in the health workforce.",
+      "source_ids": [
+        "src-who-nursing-midwifery-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Nursing and midwifery (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery (HTTP 200, cache 1213); https://www.nhs.uk/conditions/nursing-and-midwifery/ (HTTP 404 curl 0); https://medlineplus.gov/nursingandmidwifery.html (HTTP 404 curl 0); https://www.who.int/health-topics/nursing-and-midwifery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nursing-and-midwifery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c2-shortage",
+      "text": "WHO says the global nursing shortage fell from 6.2 million in 2020 to 5.8 million in 2023.",
+      "source_ids": [
+        "src-who-nursing-midwifery-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Nursing and midwifery (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery (HTTP 200, cache 1213); https://www.nhs.uk/conditions/nursing-and-midwifery/ (HTTP 404 curl 0); https://medlineplus.gov/nursingandmidwifery.html (HTTP 404 curl 0); https://www.who.int/health-topics/nursing-and-midwifery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nursing-and-midwifery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c3-projection",
+      "text": "WHO says if current trends continue, the nursing shortage is projected to fall to 4.1 million by 2030.",
+      "source_ids": [
+        "src-who-nursing-midwifery-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a projection. Not clinically reviewed. Single source (Nursing and midwifery (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery (HTTP 200, cache 1213); https://www.nhs.uk/conditions/nursing-and-midwifery/ (HTTP 404 curl 0); https://medlineplus.gov/nursingandmidwifery.html (HTTP 404 curl 0); https://www.who.int/health-topics/nursing-and-midwifery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nursing-and-midwifery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c4-distribution",
+      "text": "WHO says high-income countries have 17% of the world's population but 46% of its nurses.",
+      "source_ids": [
+        "src-who-nursing-midwifery-who-w"
+      ],
+      "population": "High-income countries",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Nursing and midwifery (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery (HTTP 200, cache 1213); https://www.nhs.uk/conditions/nursing-and-midwifery/ (HTTP 404 curl 0); https://medlineplus.gov/nursingandmidwifery.html (HTTP 404 curl 0); https://www.who.int/health-topics/nursing-and-midwifery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nursing-and-midwifery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c5-women",
+      "text": "WHO says approximately 85% of nurses are women.",
+      "source_ids": [
+        "src-who-nursing-midwifery-who-w"
+      ],
+      "population": "Nurses",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Nursing and midwifery (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery (HTTP 200, cache 1213); https://www.nhs.uk/conditions/nursing-and-midwifery/ (HTTP 404 curl 0); https://medlineplus.gov/nursingandmidwifery.html (HTTP 404 curl 0); https://www.who.int/health-topics/nursing-and-midwifery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nursing-and-midwifery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c6-midwives",
+      "text": "WHO says there are an estimated 2.2 million midwives worldwide, with a global shortage of around 900 000 midwives.",
+      "source_ids": [
+        "src-who-nursing-midwifery-who-w"
+      ],
+      "population": "Midwives",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Nursing and midwifery (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery (HTTP 200, cache 1213); https://www.nhs.uk/conditions/nursing-and-midwifery/ (HTTP 404 curl 0); https://medlineplus.gov/nursingandmidwifery.html (HTTP 404 curl 0); https://www.who.int/health-topics/nursing-and-midwifery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nursing-and-midwifery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nm-c7-role",
+      "text": "WHO says nurses and midwives provide care throughout the life course, and in some communities they may be the only health professionals available.",
+      "source_ids": [
+        "src-who-nursing-midwifery-who-w"
+      ],
+      "population": "Communities",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Nursing and midwifery (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery (HTTP 200, cache 1213); https://www.nhs.uk/conditions/nursing-and-midwifery/ (HTTP 404 curl 0); https://medlineplus.gov/nursingandmidwifery.html (HTTP 404 curl 0); https://www.who.int/health-topics/nursing-and-midwifery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nursing-and-midwifery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nursing-midwifery-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); advanced practice roles detail; research gaps. Placed in preventive-screening because no workforce folder exists; agent A may move it.",
+      "source_ids": [
+        "src-who-nursing-midwifery-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery (HTTP 200, cache 1213); https://www.nhs.uk/conditions/nursing-and-midwifery/ (HTTP 404 curl 0); https://medlineplus.gov/nursingandmidwifery.html (HTTP 404 curl 0); https://www.who.int/health-topics/nursing-and-midwifery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/nursing-and-midwifery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-nursing-midwifery-who-w",
+      "title": "Nursing and midwifery (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/nursing-and-midwifery",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1213).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Nursing and midwifery (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

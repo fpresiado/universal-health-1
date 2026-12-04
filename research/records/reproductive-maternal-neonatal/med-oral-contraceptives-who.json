@@ -1,0 +1,106 @@
+{
+  "id": "med:oral-contraceptives-who",
+  "title": "[AI-assisted draft] Oral contraceptives (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "oc-c1-def",
+      "text": "WHO says oral contraceptives are pills taken daily to prevent pregnancy, and the pill must be taken every day and on time to be effective.",
+      "source_ids": [
+        "src-who-oral-contraceptives-who-w"
+      ],
+      "population": "People using oral contraceptives",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral contraceptives (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c2-pop",
+      "text": "WHO says progestin-only pills, also called the mini-pill, contain one hormone, a progestin, and no estrogen.",
+      "source_ids": [
+        "src-who-oral-contraceptives-who-w"
+      ],
+      "population": "People using progestin-only pills",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral contraceptives (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c3-typical",
+      "text": "WHO says with typical use, only 4 to 7 pregnancies occur in 100 women using the pill per year.",
+      "source_ids": [
+        "src-who-oral-contraceptives-who-w"
+      ],
+      "population": "Women using the pill",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a typical-use estimate. Not clinically reviewed. Single source (Oral contraceptives (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c4-fertility",
+      "text": "WHO says fertility returns quickly after stopping either the pill or the mini-pill, and there is no delay.",
+      "source_ids": [
+        "src-who-oral-contraceptives-who-w"
+      ],
+      "population": "Women who stop oral contraceptives",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral contraceptives (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c5-sti",
+      "text": "WHO says neither the pill nor the mini-pill protect against sexually transmitted infections, including HIV, and condom use is recommended.",
+      "source_ids": [
+        "src-who-oral-contraceptives-who-w"
+      ],
+      "population": "Women using oral contraceptives",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral contraceptives (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c6-eligibility",
+      "text": "WHO says most women can safely use oral contraceptives, but eligibility may vary depending on individual health conditions and should be assessed by a health-care provider.",
+      "source_ids": [
+        "src-who-oral-contraceptives-who-w"
+      ],
+      "population": "Women considering oral contraceptives",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral contraceptives (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oc-c7-benefits",
+      "text": "WHO says the pill can help reduce cancer of the uterus and ovary, anaemia, and menstrual cramps.",
+      "source_ids": [
+        "src-who-oral-contraceptives-who-w"
+      ],
+      "population": "Women using the pill",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral contraceptives (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oral-contraceptives-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); side effects in detail; research gaps.",
+      "source_ids": [
+        "src-who-oral-contraceptives-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives (HTTP 200, cache 1218); https://www.nhs.uk/conditions/oral-contraceptives/ (HTTP 404 curl 0); https://medlineplus.gov/oralcontraceptives.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-contraceptives (HTTP 404 curl 0); https://cks.nice.org.uk/topics/oral-contraceptives/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-oral-contraceptives-who-w",
+      "title": "Oral contraceptives (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/oral-contraceptives",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1218).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Oral contraceptives (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

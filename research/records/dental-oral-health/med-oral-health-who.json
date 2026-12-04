@@ -1,0 +1,106 @@
+{
+  "id": "med:oral-health-who",
+  "title": "[AI-assisted draft] Oral health (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "oh2-c1-burden",
+      "text": "WHO says oral diseases affect nearly 3.7 billion people.",
+      "source_ids": [
+        "src-who-oral-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Oral health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-health (HTTP 200, cache 1219); https://www.nhs.uk/conditions/oral-health/ (HTTP 404 curl 0); https://medlineplus.gov/oralhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-health (HTTP 200, cache 1220); https://cks.nice.org.uk/topics/oral-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh2-c2-caries",
+      "text": "WHO says untreated dental caries (tooth decay) in permanent teeth is the most common health condition, according to the Global Burden of Disease study.",
+      "source_ids": [
+        "src-who-oral-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-health (HTTP 200, cache 1219); https://www.nhs.uk/conditions/oral-health/ (HTTP 404 curl 0); https://medlineplus.gov/oralhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-health (HTTP 200, cache 1220); https://cks.nice.org.uk/topics/oral-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh2-c3-preventable",
+      "text": "WHO says most oral health conditions are largely preventable and can be treated in their early stages.",
+      "source_ids": [
+        "src-who-oral-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-health (HTTP 200, cache 1219); https://www.nhs.uk/conditions/oral-health/ (HTTP 404 curl 0); https://medlineplus.gov/oralhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-health (HTTP 200, cache 1220); https://cks.nice.org.uk/topics/oral-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh2-c4-lmic",
+      "text": "WHO says most low- and middle-income countries do not have sufficient services available to prevent and treat oral health conditions.",
+      "source_ids": [
+        "src-who-oral-health-who-w"
+      ],
+      "population": "Low- and middle-income countries",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-health (HTTP 200, cache 1219); https://www.nhs.uk/conditions/oral-health/ (HTTP 404 curl 0); https://medlineplus.gov/oralhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-health (HTTP 200, cache 1220); https://cks.nice.org.uk/topics/oral-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh2-c5-risk",
+      "text": "WHO says oral diseases are caused by modifiable risk factors common to many noncommunicable diseases, including sugar, tobacco and alcohol.",
+      "source_ids": [
+        "src-who-oral-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-health (HTTP 200, cache 1219); https://www.nhs.uk/conditions/oral-health/ (HTTP 404 curl 0); https://medlineplus.gov/oralhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-health (HTTP 200, cache 1220); https://cks.nice.org.uk/topics/oral-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh2-c6-periodontal",
+      "text": "WHO says periodontal (gum) disease is characterized by bleeding or swollen gums, pain and sometimes bad breath.",
+      "source_ids": [
+        "src-who-oral-health-who-w"
+      ],
+      "population": "People with gum disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-health (HTTP 200, cache 1219); https://www.nhs.uk/conditions/oral-health/ (HTTP 404 curl 0); https://medlineplus.gov/oralhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-health (HTTP 200, cache 1220); https://cks.nice.org.uk/topics/oral-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oh2-c7-cost",
+      "text": "WHO says prevention and treatment for oral health conditions is expensive and usually not part of national universal health coverage.",
+      "source_ids": [
+        "src-who-oral-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Oral health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-health (HTTP 200, cache 1219); https://www.nhs.uk/conditions/oral-health/ (HTTP 404 curl 0); https://medlineplus.gov/oralhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-health (HTTP 200, cache 1220); https://cks.nice.org.uk/topics/oral-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oral-health-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (read, not used); fluoride and sugar guidance in detail; research gaps.",
+      "source_ids": [
+        "src-who-oral-health-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/oral-health (HTTP 200, cache 1219); https://www.nhs.uk/conditions/oral-health/ (HTTP 404 curl 0); https://medlineplus.gov/oralhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/oral-health (HTTP 200, cache 1220); https://cks.nice.org.uk/topics/oral-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-oral-health-who-w",
+      "title": "Oral health (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/oral-health",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1219).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Oral health (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
