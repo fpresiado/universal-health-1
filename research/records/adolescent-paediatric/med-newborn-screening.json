@@ -1,0 +1,73 @@
+{
+  "id": "med:newborn-screening",
+  "title": "[AI-assisted draft] Newborn screening",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ns-c1-tests",
+      "text": "MedlinePlus says newborn screening tests include tests on a few drops of blood from the baby's heel, a hearing test that measures the baby's response to sound, and a skin test that measures the level of oxygen in the blood, which can show a congenital heart defect.",
+      "source_ids": [
+        "src-mp-newborn-screening"
+      ],
+      "population": "Newborn babies",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Tests as stated on the page. Not clinically reviewed. Single source (Newborn screening (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ns-c2-states",
+      "text": "MedlinePlus says the tests may differ by state, and that all states test for at least 30 of these conditions.",
+      "source_ids": [
+        "src-mp-newborn-screening"
+      ],
+      "population": "Newborn babies",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Figure as stated on the page; the denominator is the conditions covered by state screening programmes. Not clinically reviewed. Single source (Newborn screening (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ns-c3-early",
+      "text": "MedlinePlus says the tests look for serious medical conditions, that some can cause lifelong health problems if not treated, and that early diagnosis allows treatment to begin before serious problems occur or become permanent.",
+      "source_ids": [
+        "src-mp-newborn-screening"
+      ],
+      "population": "Newborn babies",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Newborn screening (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ns-c4-result",
+      "text": "MedlinePlus says that if a screening shows a baby might have a condition, the health care provider or state health department will call the family, and that further testing can confirm whether the baby has the condition.",
+      "source_ids": [
+        "src-mp-newborn-screening"
+      ],
+      "population": "Newborn babies",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Newborn screening (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "newborn-screening-coverage",
+      "text": "Not written as claims in this record: individual conditions screened for; treatment of each condition; state-by-state programme details; research gaps.",
+      "source_ids": [
+        "src-mp-newborn-screening"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-newborn-screening",
+      "title": "Newborn screening (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/newbornscreening.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 809).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "med:newborn-respiratory-distress-syndrome",
+  "title": "[AI-assisted draft] Newborn respiratory distress syndrome",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "nrds-c1-cause",
+      "text": "NHS says newborn respiratory distress syndrome (NRDS) usually occurs when the baby's lungs have not produced enough surfactant, a substance that helps keep the lungs inflated, and that NRDS is not related to acute respiratory distress syndrome.",
+      "source_ids": [
+        "src-nhs-newborn-respiratory-distress-syndrome"
+      ],
+      "population": "Newborn babies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Newborn respiratory distress syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nrds-c2-timing",
+      "text": "NHS says a baby normally begins producing surfactant between weeks 24 and 28 of pregnancy, and most babies produce enough to breathe normally by week 34.",
+      "source_ids": [
+        "src-nhs-newborn-respiratory-distress-syndrome"
+      ],
+      "population": "Newborn babies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Timing as stated on the page. Not clinically reviewed. Single source (Newborn respiratory distress syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nrds-c3-risk",
+      "text": "NHS says around half of all babies born between 28 and 32 weeks of pregnancy develop NRDS, and that it occasionally affects babies not born prematurely, for example when the mother has diabetes or the baby is underweight.",
+      "source_ids": [
+        "src-nhs-newborn-respiratory-distress-syndrome"
+      ],
+      "population": "Newborn babies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Figure as stated on the page; the denominator is babies born between 28 and 32 weeks of pregnancy. Not clinically reviewed. Single source (Newborn respiratory distress syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nrds-c4-steroid",
+      "text": "NHS says that in recent years the number of premature babies born with NRDS has been reduced with steroid injections given to mothers during premature labour, and that treatment before birth can begin if the baby may be born before week 34.",
+      "source_ids": [
+        "src-nhs-newborn-respiratory-distress-syndrome"
+      ],
+      "population": "Newborn babies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; no doses are recorded. Not clinically reviewed. Single source (Newborn respiratory distress syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "newborn-respiratory-distress-syndrome-coverage",
+      "text": "Not written as claims in this record: treatment after birth in full; the tests used for diagnosis; long-term outcomes; research gaps.",
+      "source_ids": [
+        "src-nhs-newborn-respiratory-distress-syndrome"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-newborn-respiratory-distress-syndrome",
+      "title": "Newborn respiratory distress syndrome (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 808).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

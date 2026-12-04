@@ -1,0 +1,105 @@
+{
+  "id": "med:sudden-infant-death-syndrome",
+  "title": "[AI-assisted draft] Sudden infant death syndrome (SIDS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sids-c1-leading",
+      "text": "MedlinePlus says SIDS is the leading cause of death in children between one month and one year old.",
+      "source_ids": [
+        "src-mp-sudden-infant-death-syndrome"
+      ],
+      "population": "Infants aged 1 month to 1 year",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Sudden infant death syndrome (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suddeninfantdeathsyndrome.html (HTTP 200, cache 815); https://www.nhs.uk/conditions/sudden-infant-death-syndrome/ (HTTP 200, cache 816); https://www.who.int/news-room/fact-sheets/detail/sudden-infant-death-syndrome (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-infant-death-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-infant-death-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sids-c2-age",
+      "text": "MedlinePlus says most SIDS deaths occur when babies are between one month and four months old, and that premature babies, boys, African American and American Indian or Alaska Native infants have a higher risk.",
+      "source_ids": [
+        "src-mp-sudden-infant-death-syndrome"
+      ],
+      "population": "Infants",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Sudden infant death syndrome (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suddeninfantdeathsyndrome.html (HTTP 200, cache 815); https://www.nhs.uk/conditions/sudden-infant-death-syndrome/ (HTTP 200, cache 816); https://www.who.int/news-room/fact-sheets/detail/sudden-infant-death-syndrome (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-infant-death-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-infant-death-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sids-c3-rare",
+      "text": "NHS says SIDS is rare, and that exposing a baby to cigarette smoke or sleeping with them on a sofa or chair can increase the risk.",
+      "source_ids": [
+        "src-nhs-sudden-infant-death-syndrome"
+      ],
+      "population": "Infants",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Sudden infant death syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/suddeninfantdeathsyndrome.html (HTTP 200, cache 815); https://www.nhs.uk/conditions/sudden-infant-death-syndrome/ (HTTP 200, cache 816); https://www.who.int/news-room/fact-sheets/detail/sudden-infant-death-syndrome (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-infant-death-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-infant-death-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sids-c4-risk",
+      "text": "NHS says babies born before 37 weeks, or with a low birth weight of less than 2.5 kg (5.5 lb), are more at risk of SIDS, and that twins and multiples are more at risk.",
+      "source_ids": [
+        "src-nhs-sudden-infant-death-syndrome"
+      ],
+      "population": "Infants",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Thresholds as stated on the page. Not clinically reviewed. Single source (Sudden infant death syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/suddeninfantdeathsyndrome.html (HTTP 200, cache 815); https://www.nhs.uk/conditions/sudden-infant-death-syndrome/ (HTTP 200, cache 816); https://www.who.int/news-room/fact-sheets/detail/sudden-infant-death-syndrome (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-infant-death-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-infant-death-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sids-c5-reduce",
+      "text": "MedlinePlus lists steps to reduce the risk of SIDS, including placing the baby on the back to sleep, even for short naps, sleeping in the parent's room for at least the first six months, using a firm sleep surface, keeping soft objects and loose bedding away from the baby, and not smoking during pregnancy or allowing smoking near the baby.",
+      "source_ids": [
+        "src-mp-sudden-infant-death-syndrome"
+      ],
+      "population": "Infants",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Sudden infant death syndrome (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suddeninfantdeathsyndrome.html (HTTP 200, cache 815); https://www.nhs.uk/conditions/sudden-infant-death-syndrome/ (HTTP 200, cache 816); https://www.who.int/news-room/fact-sheets/detail/sudden-infant-death-syndrome (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-infant-death-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-infant-death-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sids-c6-timing",
+      "text": "NHS says SIDS is more likely in the first 6 months of life, can affect babies up to 12 months old, and can happen at any time a baby is asleep.",
+      "source_ids": [
+        "src-nhs-sudden-infant-death-syndrome"
+      ],
+      "population": "Infants",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Sudden infant death syndrome (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/suddeninfantdeathsyndrome.html (HTTP 200, cache 815); https://www.nhs.uk/conditions/sudden-infant-death-syndrome/ (HTTP 200, cache 816); https://www.who.int/news-room/fact-sheets/detail/sudden-infant-death-syndrome (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-infant-death-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-infant-death-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sids-coverage",
+      "text": "Not written as claims in this record: the cause of SIDS; bereavement support; the sleep guidance in full; research gaps.",
+      "source_ids": [
+        "src-mp-sudden-infant-death-syndrome",
+        "src-nhs-sudden-infant-death-syndrome"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/suddeninfantdeathsyndrome.html (HTTP 200, cache 815); https://www.nhs.uk/conditions/sudden-infant-death-syndrome/ (HTTP 200, cache 816); https://www.who.int/news-room/fact-sheets/detail/sudden-infant-death-syndrome (HTTP 404 curl 0); https://www.who.int/health-topics/sudden-infant-death-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/sudden-infant-death-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-sudden-infant-death-syndrome",
+      "title": "Sudden infant death syndrome (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/suddeninfantdeathsyndrome.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 815).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-sudden-infant-death-syndrome",
+      "title": "Sudden infant death syndrome (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/sudden-infant-death-syndrome/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 816).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
