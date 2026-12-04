@@ -1,0 +1,92 @@
+{
+  "id": "med:psoriasis",
+  "title": "[AI-assisted draft] Psoriasis: definition, symptoms and sites, causes and triggers, diagnosis, treatment overview, self-care and pregnancy, when to seek help",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ps-c1-definition",
+      "text": "The NHS page describes psoriasis as a common skin condition that causes itchy and painful patches of dry, flaky skin, that cannot be cured, but for which there are treatments to help manage symptoms. MedlinePlus describes psoriasis as a skin disease that causes itchy or sore patches of thick, red skin with silvery scales, usually on the elbows, knees, scalp, back, face, palms and feet, and says it can last a long time, even a lifetime, with symptoms that come and go. MedlinePlus also says some people with psoriasis develop psoriatic arthritis.",
+      "source_ids": ["src-nhs-psoriasis", "src-medlineplus-psoriasis"],
+      "population": "All ages; the NHS page says it can start at any age",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "ps-c2-symptoms-and-sites",
+      "text": "The NHS page says the main symptom is dry, itchy, sore, flaky patches that look silvery-white, usually 1 to 2 cm in size and oval or irregular in shape; they are pink or red on white skin and grey on brown or black skin, and can leave dark marks after they clear. Most people have a few patches, but some have many or large areas. The NHS page says psoriasis is mostly found on the head and behind the ears, the chest, tummy and back, the bottom, the forearms and elbows, and the lower legs and knees, and can affect the folds of the body and the fingernails. Symptoms often start between the ages of 15 and 25, or between 50 and 60, and some people develop psoriatic arthritis as they get older.",
+      "source_ids": ["src-nhs-psoriasis"],
+      "population": "All ages; the NHS page gives the typical onset ages",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Symptom descriptions from a patient-information page with no evidence grade. Patch sizes are recorded as the NHS page states them. Not clinically reviewed."
+    },
+    {
+      "id": "ps-c3-causes-and-triggers",
+      "text": "The NHS page says psoriasis is caused by the skin making more skin cells than usual, which creates patches, and is thought to be caused by a problem with the immune system although it is not known why. It lists triggers that can make psoriasis worse or cause a flare-up: stress, drinking alcohol or smoking, certain medicines, infections such as strep A and HIV, and sunlight. MedlinePlus says psoriasis is caused by an immune system problem, in which skin cells that normally take about a month to reach the surface do so in days; it says infections, stress, dry skin and certain medicines can make it worse, that it sometimes runs in families, and that it usually occurs in adults.",
+      "source_ids": ["src-nhs-psoriasis", "src-medlineplus-psoriasis"],
+      "population": "All ages; MedlinePlus says it usually occurs in adults",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Causes and triggers from two pages with no evidence grade and no risk ratios. Not clinically reviewed."
+    },
+    {
+      "id": "ps-c4-diagnosis",
+      "text": "MedlinePlus says psoriasis can be hard to diagnose because it can look like other skin diseases, and that a doctor may need to look at a small skin sample under a microscope.",
+      "source_ids": ["src-medlineplus-psoriasis"],
+      "population": "All ages",
+      "jurisdiction": "US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Diagnostic statement from a US patient-information page with no evidence grade. The NHS diagnosis section was not read. Not clinically reviewed."
+    },
+    {
+      "id": "ps-c5-treatment-overview",
+      "text": "The NHS page says treatment depends on the type of psoriasis, how severe it is, and where it is on the body. The main treatments listed are vitamin D creams, lotions, ointments and gels; emollients (moisturisers applied to the skin and used for washing); steroid creams, lotions or gels; and other treatments for the skin or scalp such as coal tar. For more severe psoriasis it lists light therapy and medicines, and says a person may need a combination of treatments; a GP can prescribe some treatments or refer to a skin specialist (dermatologist). MedlinePlus lists creams, medicines and light therapy as treatments.",
+      "source_ids": ["src-nhs-psoriasis", "src-medlineplus-psoriasis"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No medicine names, strengths, doses or durations are recorded; topical and systemic treatment choices are clinical review items. Not clinically reviewed."
+    },
+    {
+      "id": "ps-c6-self-care-and-pregnancy",
+      "text": "The NHS page advises reducing stress if possible, not drinking too much alcohol, stopping smoking if the person smokes, not sharing emollients, not dipping fingers into an emollient pot, and not smoking or going near naked flames when using emollients, because treated clothing and bedding can burn more easily. It says free NHS Better Health tools and support are available to help people get active, quit smoking and drink less. It says a person who is planning a pregnancy or is pregnant may need to change treatment, because some medicines can be harmful.",
+      "source_ids": ["src-nhs-psoriasis"],
+      "population": "Adults; the pregnancy statement concerns people who may become or are pregnant",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Self-care and pregnancy advice from a patient-information page with no evidence grade. Which medicines are harmful is not recorded; that is a clinical review item. Not clinically reviewed."
+    },
+    {
+      "id": "ps-c7-when-to-seek-help",
+      "text": "The NHS page says to see a GP if the person has symptoms of psoriasis, or if treatment is not working or is giving side effects, and also if joint pain, stiffness and swelling keep coming back. It says to call 999 or go to A&E for skin that quickly turns red with white pus-filled bumps that join together, for pus-filled patches on the feet, or for red, scaly pus-filled bumps on the fingers or toes, because these can be signs of a more serious condition or an infection.",
+      "source_ids": ["src-nhs-psoriasis"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Care-seeking advice recorded as the NHS page states it, with the immediate-action signs summarised and flagged for clinical review. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-psoriasis",
+      "title": "Psoriasis",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/psoriasis/",
+      "accessed": "2026-12-04",
+      "published": "2026-08-17",
+      "locator": "Rendered main section read (overview, symptoms, when to get help, treatment, causes, self-care, pregnancy). Page dateModified 2026-08-17; page states 'Page last reviewed: 10 March 2026'. The image-gallery descriptions were not used.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-psoriasis",
+      "title": "Psoriasis",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/psoriasis.html",
+      "accessed": "2026-12-04",
+      "published": "2019-02-20",
+      "locator": "Summary section read. The linked resources were not read. Page states 'Last updated February 20, 2019', which is the oldest page date in this batch and is flagged for checking.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}

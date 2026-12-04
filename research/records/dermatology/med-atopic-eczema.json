@@ -1,0 +1,83 @@
+{
+  "id": "med:atopic-eczema",
+  "title": "[AI-assisted draft] Atopic eczema (atopic dermatitis): definition, symptoms, causes and triggers, self-care, treatment overview, when to seek help",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ae-c1-definition",
+      "text": "The NHS page describes atopic eczema (atopic dermatitis) as a common skin condition that causes itchy skin, affects people of all ages but is most common in young children, and cannot be cured, although treatment can help manage the symptoms. MedlinePlus says eczema is a term for several types of skin swelling, also called dermatitis, and that atopic dermatitis is the most common type; it is most common in babies and children, and may get better as children grow older, although the skin can stay dry and irritated easily. MedlinePlus also says people with eczema may develop hay fever and asthma.",
+      "source_ids": ["src-nhs-atopic-eczema", "src-medlineplus-eczema"],
+      "population": "All ages; most common in young children",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Definitions from two pages with no evidence grade. Not clinically reviewed."
+    },
+    {
+      "id": "ae-c2-symptoms",
+      "text": "The NHS page says atopic eczema can make the skin itchy, dry, cracked, crusty, scaly or thickened, and red, white, purple or grey, or lighter or darker than the surrounding skin depending on skin tone, and can blister or bleed. It is common on the elbows, knees and hands, and in babies and toddlers also on the face. Symptoms usually start in babies and young children and tend to get better with age, with flare-ups and periods of improvement. MedlinePlus says most types of eczema cause dry, itchy skin and rashes on the face, inside the elbows and behind the knees, and on the hands and feet, and that scratching can make the skin turn red and swell and itch more.",
+      "source_ids": ["src-nhs-atopic-eczema", "src-medlineplus-eczema"],
+      "population": "All ages; the NHS page gives face involvement for babies and toddlers",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Symptom descriptions from two pages with no evidence grade. Skin-tone differences are recorded as the NHS page states them. Not clinically reviewed."
+    },
+    {
+      "id": "ae-c3-causes-and-triggers",
+      "text": "The NHS page says it is not always known what causes atopic eczema, and that a person is more likely to have it if one or both parents have atopic eczema, or if they or a close relative has asthma or hay fever. It lists things that can make it worse: contact with an allergen or irritant (such as soap, washing detergent, pets, some fabrics, pollen, house-dust mites or certain foods), heat or changes in temperature, skin infections such as a staph infection, stress, and hormonal changes such as during pregnancy; it says atopic eczema is not contagious. MedlinePlus says the cause of eczema is unknown and is likely both genetic and environmental, and lists irritants, stress and allergens as things to avoid to prevent some types.",
+      "source_ids": ["src-nhs-atopic-eczema", "src-medlineplus-eczema"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Causes and triggers from two pages with no evidence grade and no risk ratios. Not clinically reviewed."
+    },
+    {
+      "id": "ae-c4-self-care",
+      "text": "The NHS page advises avoiding things that make eczema worse (such as soap, washing detergent, some fabrics or pets), applying moisturising treatments (emollients) at least twice a day and continuing even when the eczema improves, washing with an emollient instead of soap, keeping cool, keeping nails short, and using anti-scratch mittens on babies. It advises not to scratch (rubbing gently with a finger instead), not to share emollients, not to dip fingers into the emollient pot, not to use aqueous cream because it can irritate the skin, not to change the diet unless a doctor says so (including when breastfeeding a baby with eczema), and not to smoke or go near naked flames when using emollients, because treated clothing and bedding can catch fire more easily. It says a pharmacist can advise on mild eczema with small dry, slightly itchy areas.",
+      "source_ids": ["src-nhs-atopic-eczema"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Self-care advice from a patient-information page with no evidence grade. The emollient frequency is recorded as the page states it and is a page recommendation, not a prescription. Not clinically reviewed."
+    },
+    {
+      "id": "ae-c5-treatment-overview",
+      "text": "The NHS page says there is currently no cure for atopic eczema, that symptoms tend to get better with age, and that treatments can help manage it. The main treatments listed are emollients (moisturising creams, lotions, ointments and gels applied to the skin and used for washing) and topical corticosteroids (steroid creams, lotions or gels applied to the skin). The NHS page says that, depending on severity, other treatments such as special dressings or medicines may be used, and that a GP can prescribe some treatments or refer to a skin specialist (dermatologist). MedlinePlus says treatments may include medicines, skin creams, light therapy and good skin care.",
+      "source_ids": ["src-nhs-atopic-eczema", "src-medlineplus-eczema"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
+      "evidence": "insufficient",
+      "limitations": "Treatment overview only. No steroid potency, names, doses or durations are recorded; topical steroid choice and use are clinical review items. Not clinically reviewed."
+    },
+    {
+      "id": "ae-c6-when-to-seek-help",
+      "text": "The NHS page says to see a GP if the symptoms of atopic eczema occur, or if treatments are not helping. It says to ask for an urgent GP appointment or call NHS 111 if the eczema is blistered, crusty, leaking fluid or has spots filled with pus, is painful, swollen or feels warm, suddenly gets worse or bigger, or if the person has a high temperature or feels generally unwell; it says these can be signs of infection or of a more serious condition called eczema herpeticum, and that antibiotics may be needed. It says a pharmacist can advise on mild eczema and that more severe eczema is best seen by a GP.",
+      "source_ids": ["src-nhs-atopic-eczema"],
+      "population": "All ages",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "UK urgent-advice wording recorded as the NHS page states it and flagged for clinical review; not a clinical instruction. No US or WHO wording was read. Not clinically reviewed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-atopic-eczema",
+      "title": "Atopic eczema",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/atopic-eczema/",
+      "accessed": "2026-12-04",
+      "published": "2026-09-02",
+      "locator": "Rendered main section read (overview, symptoms, when to get help, causes, things you can do, treatment section read in full). Page dateModified 2026-09-02; page states 'Page last reviewed: 6 September 2024'. The image-gallery descriptions were not used.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    },
+    {
+      "id": "src-medlineplus-eczema",
+      "title": "Eczema",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/eczema.html",
+      "accessed": "2026-12-04",
+      "published": "2025-06-15",
+      "locator": "Summary section read. The linked resources were not read. Page states 'Last updated June 15, 2025'.",
+      "license": "UNVERIFIED: reuse terms for this page were not read in this session. No reuse permission is asserted."
+    }
+  ]
+}
