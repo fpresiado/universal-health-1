@@ -577,3 +577,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_RECHECK_B90_142: B_RECHECK_B90_142: 368 records, 3124 claims; script flags 102 (98 for 90-141 plus 4 for 142), all read; 7 claim fixes in 6 records; 1 revert; validator exit 0, 0 claim-check hits
 - B_GAP_B143: rows 224, 273, 285, 332, 420: missing half of each partial row written from the full page; validator exit 0; claim checks 0 hits; screen 2 supported flags
 - B_GAP_B144: rows 470, 566, 595, 666: missing halves written from full pages; rows 278 and 545 held (URL guard, coordinator decision); validator exit 0; claim checks 0 hits
+- B_GAP_B145: thin rows: 615, 649, 660, 668 written from full pages; 650 partial (WHO topic page); 619, 644, 661 no usable source with URLs tried; validator exit 0; claim checks 0 hits

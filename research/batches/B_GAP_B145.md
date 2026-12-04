@@ -1,0 +1,22 @@
+# B_GAP_B145
+
+Agent B. 2026-12-04. Queue rows: research/batches/B_GAP_QUEUE.md (generated at cef4a4e; rows are queue rows, not B-GAP item numbers). Pages cached in scratchpad/cache.
+
+| Queue row | Title | Result | Record | Pages read (cache) | Failed pages (exact error) |
+|---|---|---|---|---|---|
+| 615 | Home Care Services [MedlinePlus] | Written from the full page (six body statements, so it meets the thin-page rule; the earlier note said under six) | research/records/social-care/med-home-care-services-medlineplus.json | MedlinePlus cache 1865 | none |
+| 619 | Household Products [MedlinePlus] | No usable source. MedlinePlus page read in full: five body statements, under the six-statement rule (left open). Alternatives tried: MedlinePlus poisoning page (cache 567, general poisoning topic; household products appear only as one item in a list); NHS poisoning page (cache 572, general poisoning topic). Neither is on household products. medlineplus.gov/householdchemicals.html returned HTTP 404. | - | MedlinePlus cache 1869 (not written); alternatives: cache 567, cache 572 | https://medlineplus.gov/householdchemicals.html (HTTP 404) |
+| 644 | Impaired Driving [MedlinePlus] | No usable source for a separate record. MedlinePlus page read in full: four body statements, under the rule (left open). Alternative tried: WHO road traffic injuries fact sheet (cache 275), read in full; its impaired-driving statements are already the source of research/records/emergency-injury/med-road-traffic-injuries.json, so a second record on the same page is held by the URL guard. Coordinator decision needed if a separate impaired driving record is wanted. | - | MedlinePlus cache 1896 (not written); WHO cache 275 (read in full, not written) | https://medlineplus.gov/drunkdriving.html (HTTP 404); https://www.nhs.uk/conditions/drink-driving/ (HTTP 404) |
+| 649 | Infected piercings [NHS] | Written from the full page (about eight body statements; the earlier thin count was wrong) | research/records/dermatology/med-infected-piercings-nhs.json | NHS cache 1902 | none |
+| 650 | Infection Control [MedlinePlus] | Partial: written from the WHO infection prevention and control health topic page (cache 1935, read in full, eight body statements); the MedlinePlus infection control page stays open (four body statements) | research/records/infectious-disease/med-infection-control-who.json | WHO cache 1935; MedlinePlus cache 1903 (not written) | none |
+| 660 | Interstitial Lung Diseases [MedlinePlus] | Written from the full page (seven body statements; the earlier count of five was wrong) | research/records/lungs-and-breathing/med-interstitial-lung-diseases-medlineplus.json | MedlinePlus cache 1914 | none |
+| 661 | Intestinal Obstruction [MedlinePlus] | No usable source. MedlinePlus page read in full: three body statements, under the rule (left open). Alternatives tried, none loaded: NHS bowel obstruction, intestinal obstruction and bowel blockage pages; MedlinePlus bowel obstruction, ileus and bowel blockage pages. | - | MedlinePlus cache 1915 (not written) | https://www.nhs.uk/conditions/bowel-obstruction/ (404); https://www.nhs.uk/conditions/intestinal-obstruction/ (404); https://www.nhs.uk/conditions/bowel-blockage/ (404); https://medlineplus.gov/bowelobstruction.html (404); https://medlineplus.gov/ileus.html (404); https://medlineplus.gov/bowelblockage.html (404) |
+| 668 | Jaw pain, see Temporomandibular disorder (TMD) [NHS] | Written from the full page (seven body statements; the earlier count was wrong) | research/records/dental-oral-health/med-temporomandibular-disorder-nhs.json | NHS cache 1923 | none |
+
+## Notes
+
+- Thin-page rows 615, 619, 644, 649, 650, 660, 661 and 668 were re-read in full and recounted. Five were written (615, 649, 650, 660, 668); 650 is a partial write from the WHO page with the MedlinePlus page left open.
+- Rows 619, 644 and 661 have no usable source. Each lists the URLs tried, with the result, in its row entry.
+- URL guard: research/records/emergency-injury/med-road-traffic-injuries.json already cites the WHO road traffic injuries page, so no second record was written from it (row 644).
+- The earlier thin-page counts for these rows were too low. Lists and short statements are counted as one body statement each, and captions, navigation and article links are excluded.
+- Claim screen: one SCOPE flag (row 615, hcs-m-pay, 'many'); read in full, supported: the page says 'You have to pay for many of them.'
