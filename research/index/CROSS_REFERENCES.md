@@ -31,11 +31,22 @@ Two records are listed as related when they cite at least one source in common.
 - `med:benefits-of-exercise-medlineplus` ↔ `med:exercise-for-children` — related topic; cross-reference only (X-84)
 - `med:bird-flu-medlineplus` ↔ `med:bird-flu-nhs` — duplicate topic; both kept (X-76)
 - `med:bladder-stones-nhs` ↔ `med:kidney-stones` — related topic; cross-reference only (X-83)
+- `med:blood-thinners-medlineplus` ↔ `med:blood-clots-medlineplus` — related topic; cross-reference only (X-92)
+- `med:bone-infections-medlineplus` ↔ `med:bacterial-infections-medlineplus` — related topic; cross-reference only (X-90)
 - `med:bowel-cancer` ↔ `med:bowel-cancer-screening` — shared source ids: src-medlineplus-colorectal-cancer, src-nhs-bowel-cancer-screening
 - `med:bowel-cancer` ↔ `med:cancer-overview` — shared source ids: src-nice-ng12
 - `med:bowel-cancer` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
+- `med:bowel-polyps-nhs` ↔ `med:bowel-cancer` — related topic; cross-reference only (X-87)
+- `med:brain-abscess-nhs` ↔ `med:abscess-medlineplus` — related topic; cross-reference only (X-88)
 - `med:brain-aneurysm-nhs` ↔ `med:aneurysms-medlineplus` — related topic; cross-reference only (X-74)
+- `med:brain-malformations-medlineplus` ↔ `med:arteriovenous-malformations-medlineplus` — related topic; cross-reference only (X-89)
+- `med:breast-abscess-nhs` ↔ `med:abscess-medlineplus` — related topic; cross-reference only (X-91)
 - `med:breast-cancer-who-factsheet` ↔ `med:breast-cancer` — duplicate topic; both kept (X-27)
+- `med:breast-diseases-medlineplus` ↔ `med:breast-abscess-nhs` — related topic; cross-reference only (X-96)
+- `med:breast-reconstruction-medlineplus` ↔ `med:breast-cancer` — related topic; cross-reference only (X-97)
+- `med:broken-ankle-nhs` ↔ `med:ankle-injuries-medlineplus` — related topic; cross-reference only (X-95)
+- `med:broken-leg-nhs` ↔ `med:broken-hip` — related topic; cross-reference only (X-94)
+- `med:bronchitis-nhs` ↔ `med:acute-bronchitis-medlineplus` — duplicate topic; both kept (X-93)
 - `med:cancer-overview` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
 - `med:cervical-cancer-screening-medlineplus` ↔ `med:cervical-screening` — duplicate topic; both kept (X-21)
 - `med:chikungunya-who` ↔ `med:chikungunya-medlineplus` — duplicate topic; both kept (X-38)

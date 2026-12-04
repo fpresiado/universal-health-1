@@ -36,12 +36,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (21 claims)
+## blood test (22 claims)
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
 - `med:animal-and-human-bites` / `ah-c4-blood`
 - `med:diabetes-children-teens` / `dct-c4-a1c`
 - `med:diabetes-type-2` / `t2d-c5-diagnosis`
 - `med:adrenal-gland-disorders-medlineplus` / `agd-c5-newborn`
+- `med:bone-infections-medlineplus` / `bi-c5-tests`
 - `med:brucellosis-nhs-who` / `bru-c3-dx`
 - `med:chikungunya-medlineplus` / `chik-c6-test`
 - `med:schistosomiasis-nhs` / `sch-nhs-c6-diag`
@@ -59,7 +60,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:balanitis-nhs` / `bal-n-c4-tests`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (22 claims)
+## blood tests (24 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
 - `med:diabetes-overview` / `dm-c7-testing`
@@ -69,8 +70,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
 - `med:dementia` / `dm-c5-diagnosis`
 - `med:bleeding-disorders` / `bd-c3-tests`
+- `med:blood-thinners-medlineplus` / `bt-c5-tests`
 - `med:meningitis-medlineplus` / `men-c6-tests`
 - `med:osteoarthritis` / `oa-c4-diagnosis`
+- `med:brain-abscess-nhs` / `ba-c5-diag`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:migraine` / `mig-c6-diagnosis`
 - `med:balance-problems-medlineplus` / `bal-c5-tests`
@@ -82,6 +85,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c6-diagnosis`
 - `med:infertility-medlineplus` / `inf-c5-tests`
 - `med:vaginal-bleeding` / `vb-c3-tests`
+
+## bone density (5 claims)
+- `med:bone-density-medlineplus` / `bdn-c1-remodel`
+- `med:bone-density-medlineplus` / `bdn-c2-measure`
+- `med:bone-density-medlineplus` / `bdn-c3-osteopenia`
+- `med:bone-density-medlineplus` / `bdn-c4-scan`
+- `med:bone-density-medlineplus` / `bdn-c5-shows`
 
 ## cervical screening (4 claims)
 - `med:cervical-cancer` / `cc-c4-nhs-prevention`
@@ -95,15 +105,18 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:copd` / `copd-c6-diagnosis`
 
-## colonoscopy (4 claims)
+## colonoscopy (6 claims)
+- `med:bowel-polyps-nhs` / `bp-c3-found`
+- `med:bowel-polyps-nhs` / `bp-c6-colonoscopy`
 - `med:gastrointestinal-bleeding` / `gib-c4-colonoscopy`
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
 - `med:bowel-cancer` / `bo-c5b-us-tests`
 - `med:bowel-cancer` / `bo-c5d-uk-colonoscopy`
 
-## ct scan (4 claims)
+## ct scan (5 claims)
 - `med:acute-pancreatitis-nhs` / `ap-c3-diagnosis`
 - `med:tuberculosis` / `tb-c6-diagnosis`
+- `med:brain-abscess-nhs` / `ba-c6-aspiration`
 - `med:migraine` / `mig-c6-diagnosis`
 - `med:kidney-stones` / `ks-c3-diagnosis`
 
@@ -115,8 +128,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## cystoscopy (1 claims)
 - `med:lower-urinary-tract-symptoms-men` / `luts-c1-tests`
 
-## ecg (4 claims)
+## ecg (5 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
+- `med:brugada-syndrome-nhs` / `brg-c2-symptoms`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:epilepsy` / `ep-c4-diagnosis`
@@ -125,8 +139,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 
-## electrocardiogram (4 claims)
+## electrocardiogram (5 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
+- `med:brugada-syndrome-nhs` / `brg-c2-symptoms`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:epilepsy` / `ep-c4-diagnosis`
@@ -187,7 +202,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c6-diagnosis`
 - `med:copd` / `cp-g3-spirometry-chronic-bronchitis`
 
-## ultrasound (16 claims)
+## ultrasound (17 claims)
 - `med:gallstones` / `gs-nice-investigation`
 - `med:gallstones` / `gs-nice-mrcp-eus`
 - `med:deep-vein-thrombosis` / `dvt-c3-ultrasound`
@@ -203,6 +218,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c5-tests-and-diagnosis`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 - `med:adenomyosis-nhs` / `adeno-c5-tests`
+- `med:breast-abscess-nhs` / `bra-c2-gp`
 - `med:endometriosis` / `endo-c2-ultrasound`
 
 ## urine test (3 claims)
@@ -210,10 +226,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 
-## x-ray (7 claims)
+## x-ray (10 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
+- `med:bone-infections-medlineplus` / `bi-c5-tests`
 - `med:tuberculosis` / `tb-c6-diagnosis`
+- `med:bone-cyst-nhs` / `bcy-c2-found`
+- `med:broken-arm-or-wrist-nhs` / `bar-c4-xray`
 - `med:rheumatoid-arthritis` / `ra-g3-target-remission-high-risk`
 - `med:copd` / `copd-c6-diagnosis`
 - `med:ankylosing-spondylitis-medlineplus-nhs` / `as-c6-xray`

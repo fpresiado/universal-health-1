@@ -24,11 +24,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
-## aspirin (14 claims)
+## aspirin (15 claims)
 - `med:acute-coronary-syndromes` / `acs-c4-aspirin`
 - `med:atrial-fibrillation` / `af-g2-no-aspirin-monotherapy`
 - `med:stroke-and-tia` / `sat-c4-tia-aspirin`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
+- `med:blood-thinners-medlineplus` / `bt-c3-antiplatelet`
 - `med:influenza-seasonal` / `flu-c8-antibiotics-and-children`
 - `med:acute-bronchitis-medlineplus` / `ab-c7-treat`
 - `med:migraine` / `mig-g3-tension-acute-analgesia`
@@ -44,6 +45,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:multidrug-resistant-gonorrhoea` / `mdrg-c2-amr`
 - `med:multidrug-resistant-gonorrhoea` / `mdrg-c3-current`
 - `med:yaws-who` / `yaws-c6-treat`
+
+## botulinum toxin (1 claims)
+- `med:botox-medlineplus` / `bx-c1-define`
 
 ## candesartan (1 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
@@ -163,8 +167,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (11 claims)
+## paracetamol (12 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
+- `med:broken-nose-nhs` / `bn-c3-painkiller`
 - `med:paracetamol-overdose` / `para-c1-background`
 - `med:paracetamol-overdose` / `para-c2-acetylcysteine`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
@@ -194,17 +199,19 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (5 claims)
+## vitamin d (6 claims)
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
 - `med:falls` / `fa-c5-prevention`
+- `med:bone-density-medlineplus` / `bdn-c6-prevent`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`
 
-## warfarin (4 claims)
+## warfarin (5 claims)
 - `med:antiphospholipid-syndrome-nhs` / `aps-c4-treat`
 - `med:antiphospholipid-syndrome-nhs` / `aps-c5-life`
 - `med:antiphospholipid-syndrome-nhs` / `antiphospholipid-syndrome-nhs-coverage`
+- `med:blood-thinners-medlineplus` / `bt-c2-anticoag`
 - `med:st-johns-wort` / `sj-c3-documented-drug-interactions`
 
 ## zinc (4 claims)

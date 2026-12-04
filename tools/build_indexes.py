@@ -130,6 +130,7 @@ DUPLICATE_PAIRS = [
     ("med:sickle-cell-disease-medlineplus-nhs-who", "med:sickle-cell-disease", "X-59"),
     ("med:lazy-eye-nhs", "med:amblyopia-medlineplus", "X-67"),
     ("med:bird-flu-medlineplus", "med:bird-flu-nhs", "X-76"),
+    ("med:bronchitis-nhs", "med:acute-bronchitis-medlineplus", "X-93"),
     ("med:schistosomiasis-nhs", "med:schistosomiasis-who", "X-77"),
     ("med:arrhythmia-medlineplus", "med:heart-rhythm-problems-nhs", "X-78"),
     ("med:behcets-disease-nhs", "med:behcets-syndrome-medlineplus", "X-79"),
@@ -159,6 +160,16 @@ RELATED_PAIRS = [
     ("med:benefits-of-exercise-medlineplus", "med:exercise-for-children", "X-84"),
     ("med:arthritis-medlineplus-nhs", "med:rheumatoid-arthritis", "X-85"),
     ("med:assistive-devices-medlineplus", "med:assistive-technology-who", "X-86"),
+    ("med:bowel-polyps-nhs", "med:bowel-cancer", "X-87"),
+    ("med:brain-abscess-nhs", "med:abscess-medlineplus", "X-88"),
+    ("med:brain-malformations-medlineplus", "med:arteriovenous-malformations-medlineplus", "X-89"),
+    ("med:bone-infections-medlineplus", "med:bacterial-infections-medlineplus", "X-90"),
+    ("med:breast-abscess-nhs", "med:abscess-medlineplus", "X-91"),
+    ("med:blood-thinners-medlineplus", "med:blood-clots-medlineplus", "X-92"),
+    ("med:broken-leg-nhs", "med:broken-hip", "X-94"),
+    ("med:broken-ankle-nhs", "med:ankle-injuries-medlineplus", "X-95"),
+    ("med:breast-diseases-medlineplus", "med:breast-abscess-nhs", "X-96"),
+    ("med:breast-reconstruction-medlineplus", "med:breast-cancer", "X-97"),
 ]
 
 

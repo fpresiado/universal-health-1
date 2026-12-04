@@ -783,3 +783,37 @@ Sampling: five records per batch drawn at random (seed 78084), one factual claim
 | 84 | med:blood-glucose-medlineplus | bg-c1-define | MedlinePlus says blood glucose, or blood sugar, is the main sugar found in the blood, and most food is broken  | faithful |
 
 Result: 35 claims read, 35 faithful, 0 errors, 0 unsupported.
+
+## 11. B-GAP batches 85 to 89: five claims per batch read by agent A (HEAD 86e3aee, 31 new records)
+
+Sampling: five records per batch drawn at random (seed 85087 for batches 85 to 87; seed 88089 for batches 88 and 89), one factual claim per record; coverage notes excluded. Where the best-matching sentence was partial, the full page text was searched; all were supported in full text.
+
+| Batch | Record | Claim id | Claim (short) | Verdict |
+|---|---|---|---|---|
+| 85 | med:body-weight-medlineplus | bw-c4-bmi | MedlinePlus says BMI is a measure of how much a person weighs compared to how tall they are, and the higher th | faithful |
+| 85 | med:blood-thinners-medlineplus | bt-c1-define | MedlinePlus says blood thinners are medicines that prevent blood clots from forming, and they do not break up  | faithful |
+| 85 | med:bone-density-medlineplus | bdn-c1-remodel | MedlinePlus says the body breaks down old bone and replaces it with new bone, and when more bone is broken dow | faithful |
+| 85 | med:body-lice-medlineplus | bl-c3-disease | MedlinePlus says body lice can spread diseases such as typhus, trench fever and relapsing fever. | faithful |
+| 85 | med:bone-cyst-nhs | bcy-c7-cause | NHS says the exact cause of bone cysts is unknown. | faithful |
+| 86 | med:bowel-incontinence-nhs | bin-c5-surgery | NHS says surgery may be considered if other treatments have not helped or the symptoms are severe. | faithful |
+| 86 | med:bone-grafts-medlineplus | bg-c3-framework | MedlinePlus says once the body accepts a bone graft, it provides a framework for the growth of new, living bon | faithful |
+| 86 | med:bowel-movement-medlineplus | bm-c4-incontinence | MedlinePlus says bowel incontinence is a problem controlling bowel movements. | faithful |
+| 86 | med:bowel-polyps-nhs | bp-c6-colonoscopy | NHS says a colonoscopy passes a long, thin, flexible tube with a small camera at the end into the bowel, and i | faithful |
+| 86 | med:bone-marrow-transplantation-medlineplus | bmt-c3-prep | MedlinePlus says the procedure destroys the faulty stem cells in the bone marrow and suppresses the immune sys | faithful |
+| 87 | med:brain-abscess-nhs | ba-c3-symptoms | NHS says symptoms of a brain abscess can include slurred speech, muscle weakness or paralysis, and seizures in | faithful |
+| 87 | med:brain-diseases-medlineplus | bd-c5-degenerative | MedlinePlus says degenerative nerve diseases can affect many of the body's activities, such as balance, moveme | faithful |
+| 87 | med:brain-malformations-medlineplus | bmf-c1-cause | MedlinePlus says brain malformations happen when something damages the developing nervous system or causes it  | faithful |
+| 87 | med:breast-abscess-nhs | bra-c6-breastfeed | NHS says a person can continue feeding with both breasts if they can, which will not harm the baby and can hel | faithful |
+| 87 | med:bowens-disease-nhs | bow-c5-progress | NHS says Bowen's disease can eventually develop into squamous cell skin cancer if it is left undiagnosed or ne | faithful |
+| 88 | med:breast-diseases-medlineplus | bdis-c2-benign | MedlinePlus says most breast changes are benign, meaning they are not cancer, although many women fear cancer. | faithful |
+| 88 | med:broken-finger-nhs | bf-c2-tell | NHS says it can be hard to tell if a finger is broken, dislocated or badly sprained. | faithful |
+| 88 | med:broken-collarbone-nhs | bc-c3-surgery | NHS says surgery to repair a very bad break is rare. | faithful |
+| 88 | med:breast-reconstruction-medlineplus | brc-c1-alt | MedlinePlus says instead of breast reconstruction, a woman could wear a breast form, wear padding inside her b | faithful |
+| 88 | med:broken-leg-nhs | bl-c1-cause | NHS says a broken leg often happens after a serious accident, such as a car crash. | faithful |
+| 89 | med:broken-nose-nhs | bn-c5-manipulation | NHS says a doctor in hospital may be able to make the nose straighter using a procedure called manipulation, w | faithful |
+| 89 | med:bruises-medlineplus | br-c4-treat | MedlinePlus says to reduce bruising, the injured area can be iced and elevated above the heart. | faithful |
+| 89 | med:bronchitis-nhs | bro-c5-vulnerable | NHS says a person who has a health issue that makes them more vulnerable to bronchitis, such as diabetes, shou | faithful |
+| 89 | med:bullous-pemphigoid-nhs | bp-c7-burst | NHS says a person should not burst their blisters unless a nurse has shown them how to do it. | faithful |
+| 89 | med:brugada-syndrome-nhs | brg-c4-arrest | NHS says Brugada syndrome can cause a dangerously fast or irregular heartbeat, which can lead to a cardiac arr | faithful |
+
+Result: 25 claims read, 25 faithful, 0 errors, 0 unsupported. Batches 85 to 89 sampled: 15 and 10 claims.

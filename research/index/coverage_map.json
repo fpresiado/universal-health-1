@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "d8c0d0d",
+ "generated_from_commit": "86e3aee",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -1303,8 +1303,10 @@
    "slug": "bone-cyst",
    "name": "Bone cyst",
    "url": "https://www.nhs.uk/conditions/bone-cyst/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bone-cyst-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1343,8 +1345,10 @@
    "slug": "bowel-incontinence",
    "name": "Bowel incontinence",
    "url": "https://www.nhs.uk/conditions/bowel-incontinence/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bowel-incontinence-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1355,8 +1359,10 @@
    "slug": "bowel-polyps",
    "name": "Bowel polyps",
    "url": "https://www.nhs.uk/conditions/bowel-polyps/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bowel-polyps-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1367,8 +1373,10 @@
    "slug": "bowens-disease",
    "name": "Bowen's disease",
    "url": "https://www.nhs.uk/conditions/bowens-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bowens-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1379,8 +1387,10 @@
    "slug": "brain-abscess",
    "name": "Brain abscess",
    "url": "https://www.nhs.uk/conditions/brain-abscess/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:brain-abscess-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1419,8 +1429,10 @@
    "slug": "breast-abscess",
    "name": "Breast abscess",
    "url": "https://www.nhs.uk/conditions/breast-abscess/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:breast-abscess-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1467,8 +1479,10 @@
    "slug": "broken-ankle",
    "name": "Broken ankle",
    "url": "https://www.nhs.uk/conditions/broken-ankle/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:broken-ankle-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1479,8 +1493,10 @@
    "slug": "broken-arm-or-wrist",
    "name": "Broken arm or wrist",
    "url": "https://www.nhs.uk/conditions/broken-arm-or-wrist/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:broken-arm-or-wrist-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1491,8 +1507,10 @@
    "slug": "broken-collarbone",
    "name": "Broken collarbone",
    "url": "https://www.nhs.uk/conditions/broken-collarbone/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:broken-collarbone-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1503,8 +1521,10 @@
    "slug": "broken-finger",
    "name": "Broken finger or thumb",
    "url": "https://www.nhs.uk/conditions/broken-finger/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:broken-finger-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1529,8 +1549,10 @@
    "slug": "broken-leg",
    "name": "Broken leg",
    "url": "https://www.nhs.uk/conditions/broken-leg/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:broken-leg-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1541,8 +1563,10 @@
    "slug": "broken-nose",
    "name": "Broken nose",
    "url": "https://www.nhs.uk/conditions/broken-nose/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:broken-nose-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1605,8 +1629,10 @@
    "slug": "bronchitis",
    "name": "Bronchitis",
    "url": "https://www.nhs.uk/conditions/bronchitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bronchitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1631,8 +1657,10 @@
    "slug": "brugada-syndrome",
    "name": "Brugada syndrome",
    "url": "https://www.nhs.uk/conditions/brugada-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:brugada-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -1643,8 +1671,10 @@
    "slug": "bullous-pemphigoid",
    "name": "Bullous pemphigoid",
    "url": "https://www.nhs.uk/conditions/bullous-pemphigoid/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bullous-pemphigoid-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -3300,8 +3330,10 @@
    "slug": "flat-head-syndrome-plagiocephaly-brachycephaly",
    "name": "Brachycephaly and plagiocephaly, see Flat head syndrome (plagiocephaly and brachycephaly)",
    "url": "https://www.nhs.uk/conditions/flat-head-syndrome-plagiocephaly-brachycephaly/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:flat-head-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13436,8 +13468,10 @@
    "slug": "bloodthinners",
    "name": "Blood Thinners",
    "url": "https://medlineplus.gov/bloodthinners.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:blood-thinners-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13448,8 +13482,10 @@
    "slug": "bloodtransfusionanddonation",
    "name": "Blood Transfusion and Donation",
    "url": "https://medlineplus.gov/bloodtransfusionanddonation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:blood-transfusion-and-donation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13460,8 +13496,10 @@
    "slug": "bodylice",
    "name": "Body Lice",
    "url": "https://medlineplus.gov/bodylice.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:body-lice-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13472,8 +13510,10 @@
    "slug": "bodyweight",
    "name": "Body Weight",
    "url": "https://medlineplus.gov/bodyweight.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:body-weight-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13498,8 +13538,10 @@
    "slug": "bonedensity",
    "name": "Bone Density",
    "url": "https://medlineplus.gov/bonedensity.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bone-density-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13522,8 +13564,10 @@
    "slug": "bonegrafts",
    "name": "Bone Grafts",
    "url": "https://medlineplus.gov/bonegrafts.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bone-grafts-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13534,8 +13578,10 @@
    "slug": "boneinfections",
    "name": "Bone Infections",
    "url": "https://medlineplus.gov/boneinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bone-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13549,7 +13595,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:bone-marrow-transplantation-medlineplus"
+   ],
    "safety": "other",
    "body_system": "bones and joints and muscles"
   },
@@ -13558,8 +13606,10 @@
    "slug": "bonemarrowtransplantation",
    "name": "Bone Marrow Transplantation",
    "url": "https://medlineplus.gov/bonemarrowtransplantation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bone-marrow-transplantation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13570,8 +13620,10 @@
    "slug": "botox",
    "name": "Botox",
    "url": "https://medlineplus.gov/botox.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:botox-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13599,7 +13651,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:bowel-incontinence-nhs"
+   ],
    "safety": "other",
    "body_system": "digestive system"
   },
@@ -13608,8 +13662,10 @@
    "slug": "bowelmovement",
    "name": "Bowel Movement",
    "url": "https://medlineplus.gov/bowelmovement.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bowel-movement-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13646,8 +13702,10 @@
    "slug": "braindiseases",
    "name": "Brain Diseases",
    "url": "https://medlineplus.gov/braindiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:brain-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13658,8 +13716,10 @@
    "slug": "brainmalformations",
    "name": "Brain Malformations",
    "url": "https://medlineplus.gov/brainmalformations.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:brain-malformations-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13698,8 +13758,10 @@
    "slug": "breastdiseases",
    "name": "Breast Diseases",
    "url": "https://medlineplus.gov/breastdiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:breast-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13724,8 +13786,10 @@
    "slug": "breastreconstruction",
    "name": "Breast Reconstruction",
    "url": "https://medlineplus.gov/breastreconstruction.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:breast-reconstruction-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13760,8 +13824,10 @@
    "slug": "bruises",
    "name": "Bruises",
    "url": "https://medlineplus.gov/bruises.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:bruises-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

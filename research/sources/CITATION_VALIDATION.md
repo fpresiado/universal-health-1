@@ -1582,3 +1582,43 @@ Scope: 52 record files, 60 source URLs (35 MedlinePlus, 25 NHS), all unique. HTT
 | 84 | med:low-blood-pressure-nhs | https://www.nhs.uk/conditions/low-blood-pressure-hypotension/ | 200 | 2025-07-09 (nhs JSON-LD dateModified) |
 
 Result: 60 of 60 HTTP 200; 0 dates NOT FOUND. Records' accessed dates were not compared with page dates in this run.
+
+## 24. Citation run for records added in B-GAP batches 85 to 89 (committed records at 86e3aee, 767 files)
+
+Scope: 31 record files, 31 source entries, 31 unique URLs (15 MedlinePlus, 16 NHS). HTTP status on 2026-12-04: 31 of 31 source entries returned 200 (curl, redirects followed). No source carries a `published` field. Page dates from tools/citation_dates.py are for information.
+
+| Batch | Record | Source URL | HTTP | Page date (method) |
+|---|---|---|---|---|
+| 85 | med:blood-thinners-medlineplus | https://medlineplus.gov/bloodthinners.html | 200 | 2024-06-27 (medlineplus 'Last updated') |
+| 85 | med:blood-transfusion-and-donation-medlineplus | https://medlineplus.gov/bloodtransfusionanddonation.html | 200 | 2026-10-11 (medlineplus 'Last updated') |
+| 85 | med:body-lice-medlineplus | https://medlineplus.gov/bodylice.html | 200 | 2023-11-29 (medlineplus 'Last updated') |
+| 85 | med:body-weight-medlineplus | https://medlineplus.gov/bodyweight.html | 200 | 2025-08-29 (medlineplus 'Last updated') |
+| 85 | med:bone-cyst-nhs | https://www.nhs.uk/conditions/bone-cyst/ | 200 | 2023-07-24 (nhs JSON-LD dateModified) |
+| 85 | med:bone-density-medlineplus | https://medlineplus.gov/bonedensity.html | 200 | 2024-05-14 (medlineplus 'Last updated') |
+| 86 | med:bone-grafts-medlineplus | https://medlineplus.gov/bonegrafts.html | 200 | 2026-06-28 (medlineplus 'Last updated') |
+| 86 | med:bone-infections-medlineplus | https://medlineplus.gov/boneinfections.html | 200 | 2024-09-19 (medlineplus 'Last updated') |
+| 86 | med:bone-marrow-transplantation-medlineplus | https://medlineplus.gov/bonemarrowtransplantation.html | 200 | 2026-09-08 (medlineplus 'Last updated') |
+| 86 | med:botox-medlineplus | https://medlineplus.gov/botox.html | 200 | 2025-08-10 (medlineplus 'Last updated') |
+| 86 | med:bowel-incontinence-nhs | https://www.nhs.uk/conditions/bowel-incontinence/ | 200 | 2025-08-19 (nhs JSON-LD dateModified) |
+| 86 | med:bowel-movement-medlineplus | https://medlineplus.gov/bowelmovement.html | 200 | 2023-05-24 (medlineplus 'Last updated') |
+| 86 | med:bowel-polyps-nhs | https://www.nhs.uk/conditions/bowel-polyps/ | 200 | 2026-08-24 (nhs JSON-LD dateModified) |
+| 87 | med:bowens-disease-nhs | https://www.nhs.uk/conditions/bowens-disease/ | 200 | 2024-09-11 (nhs JSON-LD dateModified) |
+| 87 | med:brain-abscess-nhs | https://www.nhs.uk/conditions/brain-abscess/ | 200 | 2026-06-12 (nhs JSON-LD dateModified) |
+| 87 | med:brain-diseases-medlineplus | https://medlineplus.gov/braindiseases.html | 200 | 2024-02-09 (medlineplus 'Last updated') |
+| 87 | med:brain-malformations-medlineplus | https://medlineplus.gov/brainmalformations.html | 200 | 2026-01-27 (medlineplus 'Last updated') |
+| 87 | med:breast-abscess-nhs | https://www.nhs.uk/conditions/breast-abscess/ | 200 | 2025-05-14 (nhs JSON-LD dateModified) |
+| 87 | med:flat-head-syndrome-nhs | https://www.nhs.uk/conditions/flat-head-syndrome-plagiocephaly-brachycephaly/ | 200 | 2026-01-22 (nhs JSON-LD dateModified) |
+| 88 | med:breast-diseases-medlineplus | https://medlineplus.gov/breastdiseases.html | 200 | 2025-05-02 (medlineplus 'Last updated') |
+| 88 | med:breast-reconstruction-medlineplus | https://medlineplus.gov/breastreconstruction.html | 200 | 2025-03-27 (medlineplus 'Last updated') |
+| 88 | med:broken-ankle-nhs | https://www.nhs.uk/conditions/broken-ankle/ | 200 | 2025-11-13 (nhs JSON-LD dateModified) |
+| 88 | med:broken-arm-or-wrist-nhs | https://www.nhs.uk/conditions/broken-arm-or-wrist/ | 200 | 2026-10-07 (nhs JSON-LD dateModified) |
+| 88 | med:broken-collarbone-nhs | https://www.nhs.uk/conditions/broken-collarbone/ | 200 | 2025-05-14 (nhs JSON-LD dateModified) |
+| 88 | med:broken-finger-nhs | https://www.nhs.uk/conditions/broken-finger/ | 200 | 2026-04-13 (nhs JSON-LD dateModified) |
+| 88 | med:broken-leg-nhs | https://www.nhs.uk/conditions/broken-leg/ | 200 | 2026-11-03 (nhs JSON-LD dateModified) |
+| 89 | med:broken-nose-nhs | https://www.nhs.uk/conditions/broken-nose/ | 200 | 2026-04-13 (nhs JSON-LD dateModified) |
+| 89 | med:bronchitis-nhs | https://www.nhs.uk/conditions/bronchitis/ | 200 | 2026-11-09 (nhs JSON-LD dateModified) |
+| 89 | med:brugada-syndrome-nhs | https://www.nhs.uk/conditions/brugada-syndrome/ | 200 | 2026-07-14 (nhs JSON-LD dateModified) |
+| 89 | med:bruises-medlineplus | https://medlineplus.gov/bruises.html | 200 | 2025-07-24 (medlineplus 'Last updated') |
+| 89 | med:bullous-pemphigoid-nhs | https://www.nhs.uk/conditions/bullous-pemphigoid/ | 200 | 2025-05-14 (nhs JSON-LD dateModified) |
+
+Result: all source entries HTTP 200; 0 dates NOT FOUND. Records' accessed dates were not compared with page dates in this run.
