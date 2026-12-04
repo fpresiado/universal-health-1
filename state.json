@@ -2,149 +2,31 @@
   "project": "universal-health-1 (Universal Medical Knowledge Repository)",
   "owner": "Isko",
   "data_mode": "LOCAL_ONLY",
-  "data_mode_basis": "no owner declaration; kit rule for undeclared mode; lead decision 2026-12-03",
+  "current_phase": "Phase 4 and Phase 6 open until agent B applies A-B.3; Phase 7 in progress",
   "research_branch": "ccr-8ffb3a5e-1spkyk",
-  "kit": {
-    "path": "/home/user/kit-5.3",
-    "branch": "personal",
-    "head": "07d7f13",
-    "installed_in_project": false
+  "schema_source": "origin/future/medical-governance schemas/medical-record.schema.json (not adopted into this branch)",
+  "schema_adopted": false,
+  "records_committed": 50,
+  "claims_committed": 323,
+  "sources_unique_urls": 104,
+  "single_source_claims": 139,
+  "record_folders": 15,
+  "evidence_values": {
+    "conflicting": 8,
+    "insufficient": 310,
+    "known_harm": 2,
+    "traditional_only": 3
   },
-  "current_phase": "Phase 1 - audit and coverage checklist",
-  "phase_1_status": {
-    "branches_fetched_by_name": [
-      "future/medical-governance",
-      "womens-health",
-      "pediatric-health"
-    ],
-    "files_inventoried": 66,
-    "files_by_branch": {
-      "womens-health": 17,
-      "pediatric-health": 39,
-      "future/medical-governance": 10
-    },
-    "index_or_stub_readmes": 11,
-    "scope_of_reading": "all 18 structure-scan files read line by line (prose in full; numeric tables checked by script for structure only); the other 48 files read earlier as stated in PHASE1_INVENTORY.md",
-    "deleted_files": 0,
-    "condition_records_written": 0,
-    "schema_adopted": false,
-    "structure_scan_files_read_line_by_line": "18 of 18 (see research/audit/PHASE1_STRUCTURE_SCAN_READ.md)"
+  "branch_heads_recorded": {
+    "main": "f5fe7ebacf1f09e0c4a152d5f0b4804640f4a0ff",
+    "pediatric-health": "5ca8ade7d3efffe66f81c5459038bd8d7c104967",
+    "womens-health": "46d24c2a3d9ad1bc96882ca77e1809aabcf3f0bf",
+    "future/medical-governance": "6d4f49de35093b9df10ead4a8511ca3da90b05a3",
+    "research": "6ce191e8292aff6c498c0b19a516b1551e81c242"
   },
-  "coverage": {
-    "classification_fetch": {
-      "icd11": "PARTIAL, EXTERNALLY BLOCKED - www.who.int pages read (classification page: core chapters 1-24 and supplementary Traditional medicine conditions; fact sheet 10 Feb 2022: three new core chapter names). Full list not retrieved: cdn.who.int PDF HTTP 000; id.who.int HTTP 401; icd reference guide 404. Four names sourced (B4, B7, B17, B26). Owner item D-021 and D-029. Details: research/sources/CITATION_VALIDATION.md section 8.",
-      "checklist_basis": "owner brief Phase 2 list plus PROPOSED-UNSOURCED items"
-    },
-    "measured_completeness": "UNAVAILABLE - no recognised classification fetched"
-  },
-  "assumptions": [
-    {
-      "id": "A1",
-      "text": "the ccr research branch is the research branch named in the brief",
-      "scope": "git target for commits",
-      "status": "open",
-      "expires": "2026-12-10",
-      "verify_test": "owner confirms branch name",
-      "told_isko": "pending - in OWNER_QUESTIONS.md"
-    }
-  ],
-  "blockers": [
-    {
-      "id": "B1",
-      "item": "Z: backup",
-      "status": "BLOCKED(Z: unreachable)"
-    },
-    {
-      "id": "B2",
-      "item": "PowerShell deploy script",
-      "status": "N/A (PowerShell absent)"
-    },
-    {
-      "id": "B3",
-      "item": "ICD-11 fetch",
-      "status": "BLOCKED(id.who.int not on owner allow-list; API needs bearer token; D-021)"
-    },
-    {
-      "id": "B4",
-      "item": "kit-sync.js push and backup",
-      "status": "replaced by plain git push (lead decision); backup to Z: BLOCKED"
-    }
-  ],
-  "agents": {
-    "A": "governance, safety, sources, checklist, indexes",
-    "B": "condition and traditional-medicine records under research/records/; batch logs research/batches/B_*.md"
-  },
-  "phase_6_status": {
-    "safety_items": 17,
-    "proposed_candidates": 15,
-    "final_status_2026_12_04": {
-      "CONSISTENT": 2,
-      "CONFLICT": 6,
-      "NOT_SUPPORTED": 2,
-      "PARTIAL": 7,
-      "NOT_RESOLVED": 0,
-      "BLOCKED": 0
-    },
-    "clinical_reviewers_assigned": 0,
-    "note": "source-checked is not clinical verification; S-1 to S-17 in research/safety/SAFETY_AUDIT.md section 4"
-  },
-  "source_register": {
-    "entries": 25,
-    "retrieved_used": "see SOURCE_REGISTER section 5 and 7",
-    "validated_citation_urls_a": {
-      "total": 47,
-      "read_http200": 26,
-      "replaced_or_unverified": 21,
-      "not_read_bot_challenge": 2,
-      "refused_proxy": 1
-    },
-    "validated_citation_urls_b": {
-      "total": 104,
-      "http200_date_match": 90,
-      "pubmed_via_eutils": 14
-    },
-    "validated_claim_level_citations": 0
-  },
-  "last_commit": "see research/CHECKPOINT_LATEST.md and the push receipt in the phase report (no hash is written here before the commit exists)",
-  "next_action": "agent B: apply grading lines and two value changes (A-B.3) and answer A-B.2; agent A: rerun counts and validator after the B commit, then report phase complete for Phase 4 and Phase 6 (ICD-11 full list remains externally blocked, D-021/D-029)",
-  "clinical_review_queue": {
-    "entries": 52,
-    "reviewers_assigned": 0,
-    "note": "CRQ-001 to CRQ-052; CRQ-051 and CRQ-052 added 2026-12-04 for grading conflicts"
-  },
-  "contradictions": {
-    "within_file": 35,
-    "cross_file": 17,
-    "correction_made": 0,
-    "file": "research/governance/CORRECTION_NOTES.md"
-  },
-  "agent_b": {
-    "records_committed": 50,
-    "claims_committed": 323,
-    "sources_unique": 104,
-    "evidence_values": {
-      "insufficient": 310,
-      "conflicting": 8,
-      "traditional_only": 3,
-      "known_harm": 2
-    },
-    "validator": "Records inspected: 50, exit 0",
-    "contradictions_registered": "UR-24 to UR-31; CRQ-048 to CRQ-050",
-    "uncommitted": "none - mental-health batch (3 records) committed and tracked"
-  },
-  "unresolved_register": "UR-01 to UR-32",
-  "evidence_grading": {
-    "audit": "research/governance/EVIDENCE_GRADING_AUDIT.md",
-    "proposals": "research/governance/EVIDENCE_GRADING_PROPOSALS.json",
-    "claims": 323,
-    "proposed_values": {
-      "insufficient": 308,
-      "conflicting": 10,
-      "traditional_only": 3,
-      "known_harm": 2
-    },
-    "changes_proposed": 2,
-    "applied_by": "agent B (A-B.3); not yet applied at this checkpoint",
-    "enum_gap": "M-12"
-  }
+  "clinical_reviewers_assigned": 0,
+  "licence_status": "all source licence fields UNVERIFIED in committed records; LICENCE_REGISTER.md gives issuer terms (A-B.4 pending)",
+  "icd11": "PARTIAL, EXTERNALLY BLOCKED: four chapter names from WHO pages; full list not retrieved (D-029, D-021)",
+  "check_command": "python3 tools/state_check.py",
+  "next_action": "agent B: apply A-B.3 (grading lines), A-B.4 (licence terms), A-B.5 (source plan); agent A: rerun tools/state_check.py and the count check after each B commit"
 }
