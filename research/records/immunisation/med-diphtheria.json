@@ -1,0 +1,71 @@
+{
+  "id": "med:diphtheria",
+  "title": "[AI-assisted draft] Diphtheria: infection, vaccine-preventable status and fatality without treatment (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dip-c1-infection",
+      "text": "The NHS diphtheria page says diphtheria is a contagious infection that affects the nose and throat, and sometimes the skin.",
+      "source_ids": [
+        "src-nhs-diphtheria"
+      ],
+      "population": "All ages, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'diphtheria' returned QS145; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/diphtheria (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dip-c2-rare-uk",
+      "text": "The NHS page says diphtheria is rare in the UK, but there is a small risk of catching it when travelling.",
+      "source_ids": [
+        "src-nhs-diphtheria"
+      ],
+      "population": "People in the UK and travellers, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'diphtheria' returned QS145; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/diphtheria (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dip-c3-vaccine",
+      "text": "The WHO diphtheria fact sheet says diphtheria is a vaccine preventable disease, but multiple doses and booster doses are needed to produce and sustain immunity.",
+      "source_ids": [
+        "src-who-diphtheria"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts; the schedule is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'diphtheria' returned QS145; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/diphtheria (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dip-c4-fatal",
+      "text": "The WHO fact sheet says that for unvaccinated individuals, without proper treatment, diphtheria can be fatal in around 30% of cases.",
+      "source_ids": [
+        "src-who-diphtheria"
+      ],
+      "population": "Unvaccinated people without proper treatment, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Percentage is of cases, as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'diphtheria' returned QS145; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/diphtheria (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-diphtheria",
+      "title": "Diphtheria",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diphtheria",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: diphtheria is vaccine preventable, but multiple and booster doses are needed to produce and sustain immunity; for unvaccinated individuals, without proper treatment, it can be fatal in around 30% of cases.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Diphtheria, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-diphtheria",
+      "title": "Diphtheria",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/diphtheria/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: a contagious infection that affects the nose and throat, and sometimes the skin; rare in the UK; vaccination can prevent it.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

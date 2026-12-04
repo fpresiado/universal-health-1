@@ -1,0 +1,51 @@
+{
+  "id": "med:typhoid",
+  "title": "[AI-assisted draft] Typhoid: annual burden, symptoms and conjugate vaccine age (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "typ-c1-burden",
+      "text": "The WHO typhoid fact sheet says that as of 2019, an estimated 9 million people get sick from typhoid and 110 000 people die from it every year.",
+      "source_ids": [
+        "src-who-typhoid"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's estimates as of 2019. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'typhoid' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/salmonella-(non-typhoidal) (not cited; not read); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "typ-c2-symptoms",
+      "text": "The WHO typhoid fact sheet says some patients may have a rash, and severe cases may lead to serious complications or even death.",
+      "source_ids": [
+        "src-who-typhoid"
+      ],
+      "population": "People with typhoid, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts; the full symptom list is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'typhoid' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/salmonella-(non-typhoidal) (not cited; not read); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "typ-c3-vaccine",
+      "text": "The WHO fact sheet says the typhoid conjugate vaccine is recommended for use in children from 6 months of age.",
+      "source_ids": [
+        "src-who-typhoid"
+      ],
+      "population": "Children from 6 months of age, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Age as stated on the page; the adult age limit and schedule are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'typhoid' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/salmonella-(non-typhoidal) (not cited; not read); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-typhoid",
+      "title": "Typhoid",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: as of 2019, an estimated 9 million people get sick from typhoid and 110 000 die each year; some patients may have a rash; the typhoid conjugate vaccine is recommended from 6 months of age.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Typhoid, accessed 2026-12-04.\""
+    }
+  ]
+}

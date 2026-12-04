@@ -1,0 +1,71 @@
+{
+  "id": "med:tetanus",
+  "title": "[AI-assisted draft] Tetanus: wound infection, UK vaccine status and prevention (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "tet-c1-definition",
+      "text": "The NHS tetanus page says tetanus is a serious, life-threatening condition caused by bacteria getting into a wound.",
+      "source_ids": [
+        "src-nhs-tetanus"
+      ],
+      "population": "All ages, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tetanus' returned PH52, QS145, NG184; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/tetanus (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tet-c2-rare-uk",
+      "text": "The NHS page says tetanus is rare in the UK because the tetanus vaccine has been part of the routine vaccination schedule for many years.",
+      "source_ids": [
+        "src-nhs-tetanus"
+      ],
+      "population": "People in the UK, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tetanus' returned PH52, QS145, NG184; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/tetanus (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tet-c3-prevention",
+      "text": "The WHO tetanus fact sheet says tetanus can be prevented through vaccination with tetanus-toxoid-containing vaccines (TTCV).",
+      "source_ids": [
+        "src-who-tetanus"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts; the schedule is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tetanus' returned PH52, QS145, NG184; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/tetanus (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tet-c4-timing",
+      "text": "The WHO fact sheet says most tetanus cases occur within 14 days of infection through a wound with spores of Clostridium tetani.",
+      "source_ids": [
+        "src-who-tetanus"
+      ],
+      "population": "People with a wound, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tetanus' returned PH52, QS145, NG184; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/tetanus (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-tetanus",
+      "title": "Tetanus",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/tetanus",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: tetanus can be prevented through vaccination with tetanus-toxoid-containing vaccines; most cases occur within 14 days of infection through a wound with spores of Clostridium tetani.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Tetanus, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-tetanus",
+      "title": "Tetanus",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/tetanus/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: a serious, life-threatening condition caused by bacteria getting into a wound; rare in the UK because of the routine vaccine schedule.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

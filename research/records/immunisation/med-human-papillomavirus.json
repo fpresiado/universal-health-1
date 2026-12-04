@@ -1,0 +1,62 @@
+{
+  "id": "med:human-papillomavirus",
+  "title": "[AI-assisted draft] Human papillomavirus (HPV): virus group, cervical cancer link, 2019 burden and vaccination (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hpv-c1-group",
+      "text": "The WHO HPV fact sheet says human papillomavirus (HPV) is the name of a group of 200 known viruses.",
+      "source_ids": [
+        "src-who-hpv-cancer"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'human papillomavirus HPV vaccination' returned NG221, NG218; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hpv-c2-cervical",
+      "text": "The WHO fact sheet says persistent infection with high-risk HPV types is the cause of cervical cancer.",
+      "source_ids": [
+        "src-who-hpv-cancer"
+      ],
+      "population": "Women, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'human papillomavirus HPV vaccination' returned NG221, NG218; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hpv-c3-burden",
+      "text": "The WHO fact sheet says that in 2019, HPV caused an estimated 620 000 cancer cases in women and 70 000 cancer cases in men.",
+      "source_ids": [
+        "src-who-hpv-cancer"
+      ],
+      "population": "Women and men, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Counts as stated on the page for 2019. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'human papillomavirus HPV vaccination' returned NG221, NG218; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hpv-c4-vaccine",
+      "text": "The WHO fact sheet says prophylactic vaccination against HPV can prevent these cancers.",
+      "source_ids": [
+        "src-who-hpv-cancer"
+      ],
+      "population": "People eligible for HPV vaccination, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts; the vaccine schedule is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'human papillomavirus HPV vaccination' returned NG221, NG218; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-hpv-cancer",
+      "title": "Human papillomavirus (HPV) and cancer",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: HPV is a group of 200 known viruses; persistent infection with high-risk HPV types causes cervical cancer; in 2019, HPV caused an estimated 620 000 cancer cases in women and 70 000 in men; prophylactic vaccination can prevent these cancers.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Human papillomavirus (HPV) and cancer, accessed 2026-12-04.\""
+    }
+  ]
+}

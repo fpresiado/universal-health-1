@@ -1,0 +1,71 @@
+{
+  "id": "med:poliomyelitis",
+  "title": "[AI-assisted draft] Poliomyelitis (polio): infection, rarity in the UK and vaccination (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pol-c1-definition",
+      "text": "The WHO poliomyelitis fact sheet says polio is a highly infectious disease caused by a virus that invades the nervous system and can cause total paralysis in a matter of hours.",
+      "source_ids": [
+        "src-who-poliomyelitis"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'poliomyelitis polio' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/poliomyelitis (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pol-c2-rarity",
+      "text": "The NHS polio page says polio is now very rare because of the vaccination programme.",
+      "source_ids": [
+        "src-nhs-polio"
+      ],
+      "population": "All ages, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'poliomyelitis polio' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/poliomyelitis (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pol-c3-uk-cases",
+      "text": "The NHS polio page says there have been no confirmed cases of paralysis due to polio caught in the UK since 1984.",
+      "source_ids": [
+        "src-nhs-polio"
+      ],
+      "population": "People in the UK, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview; it refers to cases caught in the UK only. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'poliomyelitis polio' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/poliomyelitis (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pol-c4-vaccination",
+      "text": "The NHS page says the chance of getting ill from polio is higher if a person is not fully vaccinated.",
+      "source_ids": [
+        "src-nhs-polio"
+      ],
+      "population": "All ages, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the vaccine schedule is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'poliomyelitis polio' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/poliomyelitis (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-poliomyelitis",
+      "title": "Poliomyelitis",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: polio is a highly infectious disease caused by a virus that invades the nervous system and can cause total paralysis in a matter of hours.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Poliomyelitis, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-polio",
+      "title": "Polio",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/polio/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: polio is now very rare because of the vaccination programme; no confirmed cases of paralysis due to polio caught in the UK since 1984.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

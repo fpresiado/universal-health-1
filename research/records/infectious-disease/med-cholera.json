@@ -1,0 +1,71 @@
+{
+  "id": "med:cholera",
+  "title": "[AI-assisted draft] Cholera: global burden, treatment for severe cases, UK risk and pandemic history (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cho-c1-burden",
+      "text": "The WHO cholera fact sheet says there are 1.3 to 4.0 million cases and 21 000 to 143 000 deaths from cholera worldwide each year.",
+      "source_ids": [
+        "src-who-cholera"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Ranges are the fact sheet's estimates as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cholera' returned CG84; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cholera (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cho-c2-treatment",
+      "text": "The WHO fact sheet says severe cases need intravenous fluids, oral rehydration solution and antibiotics.",
+      "source_ids": [
+        "src-who-cholera"
+      ],
+      "population": "People with severe cholera",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts; doses are not stated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cholera' returned CG84; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cholera (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cho-c3-uk",
+      "text": "The NHS cholera page says cholera can cause severe diarrhoea, is not found in the UK, and carries a very small risk when travelling in some countries.",
+      "source_ids": [
+        "src-nhs-cholera"
+      ],
+      "population": "Travellers, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cholera' returned CG84; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cholera (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cho-c4-pandemics",
+      "text": "The WHO fact sheet says six cholera pandemics have killed millions of people since the 19th century, and the current, seventh pandemic started in south Asia in 1961.",
+      "source_ids": [
+        "src-who-cholera"
+      ],
+      "population": "Global population",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the history section. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cholera' returned CG84; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cholera (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-cholera",
+      "title": "Cholera",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cholera",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 1.3 to 4.0 million cases and 21 000 to 143 000 deaths worldwide each year; severe cases need intravenous fluids, oral rehydration solution and antibiotics.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Cholera, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-cholera",
+      "title": "Cholera",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cholera/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: an infection that can cause severe diarrhoea; not found in the UK; very small risk when travelling in some countries.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
