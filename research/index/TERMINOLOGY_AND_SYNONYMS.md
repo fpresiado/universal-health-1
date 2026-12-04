@@ -59,11 +59,13 @@ Terms in parentheses in record titles (as the record writes them).
 - high blood pressure — `med:hypertension-adult`
 - high blood pressure in pregnancy — `med:pre-eclampsia`
 - HPV — `med:human-papillomavirus`
+- HPV — `med:human-papillomavirus-hpv-nhs`
 - HS — `med:hidradenitis-suppurativa-nhs`
 - HSP — `med:henoch-schonlein-purpura-nhs`
 - HTLV-1 — `med:htlv-1-who`
 - hyperglycaemia — `med:high-blood-sugar-hyperglycaemia-nhs`
 - hypersomnia — `med:excessive-daytime-sleepiness-hypersomnia-nhs`
+- hypoglycaemia — `med:low-blood-sugar-hypoglycaemia-nhs`
 - hypothyroidism — `med:hypothyroidism`
 - IBS — `med:irritable-bowel-syndrome`
 - impotence — `med:erectile-dysfunction-nhs`
@@ -364,6 +366,16 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:how-much-exercise-do-i-need-medlineplus`
 - MedlinePlus — `med:how-to-lower-cholesterol-medlineplus`
 - MedlinePlus — `med:how-to-lower-cholesterol-with-diet-medlineplus`
+- MedlinePlus — `med:how-to-prevent-diabetes-medlineplus`
+- MedlinePlus — `med:how-to-prevent-heart-disease-medlineplus`
+- MedlinePlus — `med:how-to-prevent-high-blood-pressure-medlineplus`
+- MedlinePlus — `med:hpv-medlineplus`
+- MedlinePlus — `med:hurricanes-medlineplus`
+- MedlinePlus — `med:hyperglycemia-medlineplus`
+- MedlinePlus — `med:hypoglycemia-medlineplus`
+- MedlinePlus — `med:hypothyroidism-medlineplus`
+- MedlinePlus — `med:hysterectomy-medlineplus`
+- MedlinePlus — `med:immune-system-and-disorders-medlineplus`
 - MedlinePlus — `med:improve-mental-health-medlineplus`
 - MedlinePlus — `med:infertility-medlineplus`
 - MedlinePlus — `med:intestinal-cancer-medlineplus`
@@ -423,6 +435,9 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:vulvar-cancer-medlineplus`
 - MedlinePlus — `med:wilms-tumour-medlineplus`
 - MedlinePlus and NHS — `med:eye-cancer-medlineplus-nhs`
+- MedlinePlus and NHS — `med:huntingtons-disease-medlineplus-nhs`
+- MedlinePlus and NHS — `med:hydrocephalus-medlineplus-nhs`
+- MedlinePlus and NHS — `med:impetigo-medlineplus-nhs`
 - MedlinePlus and NHS — `med:vaginal-cancer-medlineplus-nhs`
 - MedlinePlus and WHO fact sheet — `med:mental-health-medlineplus-who`
 - MedlinePlus and WHO health topic — `med:cancer-medlineplus-who-topic`
@@ -669,12 +684,21 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:high-blood-sugar-hyperglycaemia-nhs`
 - NHS — `med:high-cholesterol-nhs`
 - NHS — `med:hirschsprungs-disease-nhs`
+- NHS — `med:human-papillomavirus-hpv-nhs`
+- NHS — `med:hydronephrosis-nhs`
+- NHS — `med:hyperacusis-nhs`
+- NHS — `med:hyperparathyroidism-nhs`
+- NHS — `med:hypoparathyroidism-nhs`
+- NHS — `med:ichthyosis-nhs`
+- NHS — `med:idiopathic-pulmonary-fibrosis-nhs`
 - NHS — `med:infertility`
+- NHS — `med:inflammatory-bowel-disease-nhs`
 - NHS — `med:iron-deficiency-anaemia-adults`
 - NHS — `med:japanese-encephalitis-nhs`
 - NHS — `med:lazy-eye-nhs`
 - NHS — `med:listeriosis-nhs`
 - NHS — `med:low-blood-pressure-nhs`
+- NHS — `med:low-blood-sugar-hypoglycaemia-nhs`
 - NHS — `med:medically-unexplained-symptoms-nhs`
 - NHS — `med:mouth-ulcers`
 - NHS — `med:nasopharyngeal-cancer-nhs`
@@ -695,6 +719,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:thalassaemia`
 - NHS — `med:tight-foreskin-phimosis-nhs`
 - NHS — `med:umbilical-hernia-nhs`
+- NHS — `med:urinary-incontinence-nhs`
 - NHS — `med:varicose-eczema-nhs`
 - NHS — `med:vascular-dementia`
 - NHS — `med:whooping-cough`

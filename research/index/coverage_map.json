@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "78da82e",
+ "generated_from_commit": "cd70aa2",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -4514,14 +4514,14 @@
    "slug": "human-papilloma-virus-hpv",
    "name": "Human papillomavirus (HPV)",
    "url": "https://www.nhs.uk/conditions/human-papilloma-virus-hpv/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:human-papillomavirus-hpv-nhs"
+   ],
    "manual_alias_records": [
     "med:human-papillomavirus"
    ],
-   "title_candidates": [
-    "med:human-papillomavirus"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "reproductive and sexual health"
   },
@@ -4530,8 +4530,10 @@
    "slug": "huntingtons-disease",
    "name": "Huntington's disease",
    "url": "https://www.nhs.uk/conditions/huntingtons-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:huntingtons-disease-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4542,8 +4544,10 @@
    "slug": "hydrocephalus",
    "name": "Hydrocephalus",
    "url": "https://www.nhs.uk/conditions/hydrocephalus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hydrocephalus-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4554,8 +4558,10 @@
    "slug": "hydronephrosis",
    "name": "Hydronephrosis",
    "url": "https://www.nhs.uk/conditions/hydronephrosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hydronephrosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4566,8 +4572,10 @@
    "slug": "hyperacusis",
    "name": "Hyperacusis, see Noise sensitivity (hyperacusis)",
    "url": "https://www.nhs.uk/conditions/hyperacusis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hyperacusis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4578,8 +4586,10 @@
    "slug": "hyperparathyroidism",
    "name": "Hyperparathyroidism",
    "url": "https://www.nhs.uk/conditions/hyperparathyroidism/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hyperparathyroidism-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4590,8 +4600,10 @@
    "slug": "hypoparathyroidism",
    "name": "Hypoparathyroidism",
    "url": "https://www.nhs.uk/conditions/hypoparathyroidism/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hypoparathyroidism-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4616,8 +4628,10 @@
    "slug": "ichthyosis",
    "name": "Ichthyosis",
    "url": "https://www.nhs.uk/conditions/ichthyosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ichthyosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4628,8 +4642,10 @@
    "slug": "idiopathic-pulmonary-fibrosis",
    "name": "Idiopathic pulmonary fibrosis",
    "url": "https://www.nhs.uk/conditions/idiopathic-pulmonary-fibrosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:idiopathic-pulmonary-fibrosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4640,8 +4656,10 @@
    "slug": "impetigo",
    "name": "Impetigo",
    "url": "https://www.nhs.uk/conditions/impetigo/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:impetigo-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4690,8 +4708,10 @@
    "slug": "inflammatory-bowel-disease",
    "name": "IBD, see Inflammatory bowel disease (IBD)",
    "url": "https://www.nhs.uk/conditions/inflammatory-bowel-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:inflammatory-bowel-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5288,12 +5308,12 @@
    "slug": "low-blood-sugar-hypoglycaemia",
    "name": "Hypoglycaemia, see Low blood sugar (hypoglycaemia)",
    "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:high-blood-sugar-hyperglycaemia-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:low-blood-sugar-hypoglycaemia-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "blood and immune system"
   },
@@ -6418,7 +6438,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:inflammatory-bowel-disease-nhs"
+   ],
    "safety": "other",
    "body_system": "reproductive and sexual health"
   },
@@ -8455,8 +8477,10 @@
    "slug": "urinary-incontinence",
    "name": "Incontinence (urinary), see Urinary incontinence",
    "url": "https://www.nhs.uk/conditions/urinary-incontinence/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:urinary-incontinence-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19011,8 +19035,10 @@
    "slug": "howtopreventdiabetes",
    "name": "How to Prevent Diabetes",
    "url": "https://medlineplus.gov/howtopreventdiabetes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:how-to-prevent-diabetes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19023,17 +19049,12 @@
    "slug": "howtopreventheartdisease",
    "name": "How to Prevent Heart Disease",
    "url": "https://medlineplus.gov/howtopreventheartdisease.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:congenital-heart-disease-nhs",
-    "med:coronary-heart-disease-nhs",
-    "med:diabetic-heart-disease-medlineplus",
-    "med:heart-disease-in-women-medlineplus",
-    "med:heart-valve-disease-nhs",
-    "med:rheumatic-heart-disease-who"
+   "covered": true,
+   "cited_by": [
+    "med:how-to-prevent-heart-disease-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -19042,14 +19063,12 @@
    "slug": "howtopreventhighbloodpressure",
    "name": "How to Prevent High Blood Pressure",
    "url": "https://medlineplus.gov/howtopreventhighbloodpressure.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:high-blood-pressure-in-pregnancy",
-    "med:hypertension-adult",
-    "med:pre-eclampsia"
+   "covered": true,
+   "cited_by": [
+    "med:how-to-prevent-high-blood-pressure-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -19058,8 +19077,10 @@
    "slug": "hpv",
    "name": "HPV",
    "url": "https://medlineplus.gov/hpv.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hpv-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19070,8 +19091,10 @@
    "slug": "huntingtonsdisease",
    "name": "Huntington's Disease",
    "url": "https://medlineplus.gov/huntingtonsdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:huntingtons-disease-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19082,8 +19105,10 @@
    "slug": "hurricanes",
    "name": "Hurricanes",
    "url": "https://medlineplus.gov/hurricanes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hurricanes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19094,8 +19119,10 @@
    "slug": "hydrocephalus",
    "name": "Hydrocephalus",
    "url": "https://medlineplus.gov/hydrocephalus.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hydrocephalus-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19106,8 +19133,10 @@
    "slug": "hyperglycemia",
    "name": "Hyperglycemia",
    "url": "https://medlineplus.gov/hyperglycemia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hyperglycemia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19132,8 +19161,10 @@
    "slug": "hypoglycemia",
    "name": "Hypoglycemia",
    "url": "https://medlineplus.gov/hypoglycemia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hypoglycemia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19158,8 +19189,10 @@
    "slug": "hypothyroidism",
    "name": "Hypothyroidism",
    "url": "https://medlineplus.gov/hypothyroidism.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hypothyroidism-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19170,8 +19203,10 @@
    "slug": "hysterectomy",
    "name": "Hysterectomy",
    "url": "https://medlineplus.gov/hysterectomy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hysterectomy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19182,12 +19217,12 @@
    "slug": "immunesystemanddisorders",
    "name": "Immune System and Disorders",
    "url": "https://medlineplus.gov/immunesystemanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:autonomic-nervous-system-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:immune-system-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "blood and immune system"
   },
@@ -19208,8 +19243,10 @@
    "slug": "impetigo",
    "name": "Impetigo",
    "url": "https://medlineplus.gov/impetigo.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:impetigo-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20038,6 +20075,7 @@
    "title_candidates": [
     "med:blood-pressure-medicines",
     "med:high-blood-pressure-in-pregnancy",
+    "med:how-to-prevent-high-blood-pressure-medlineplus",
     "med:hypertension-adult",
     "med:low-blood-pressure-nhs",
     "med:pre-eclampsia"
@@ -21795,7 +21833,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:inflammatory-bowel-disease-nhs"
+   ],
    "safety": "other",
    "body_system": "reproductive and sexual health"
   },
@@ -22638,7 +22678,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:idiopathic-pulmonary-fibrosis-nhs"
+   ],
    "safety": "other",
    "body_system": "lungs and breathing"
   },
@@ -24923,7 +24965,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:urinary-incontinence-nhs"
+   ],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"
   },

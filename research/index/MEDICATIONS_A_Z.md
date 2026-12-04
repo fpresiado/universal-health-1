@@ -111,7 +111,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:fever-medlineplus` / `fev-c6-medicine`
 
-## insulin (36 claims)
+## insulin (45 claims)
 - `med:diabetes-and-pregnancy` / `dp-c1-def`
 - `med:diabetes-and-pregnancy` / `dp-c2-gdm`
 - `med:diabetes-and-pregnancy` / `diabetes-and-pregnancy-coverage`
@@ -142,10 +142,19 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-define`
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-who`
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-treat`
+- `med:hyperglycemia-medlineplus` / `hgl-c2-pancreas`
+- `med:hyperglycemia-medlineplus` / `hgl-c3-insulin`
+- `med:hyperglycemia-medlineplus` / `hgl-c4-diabetes`
+- `med:hypoglycemia-medlineplus` / `hpo-c2-insulin`
+- `med:hypoglycemia-medlineplus` / `hpo-c6-common`
+- `med:hypoglycemia-medlineplus` / `hpo-c7-side`
+- `med:low-blood-sugar-hypoglycaemia-nhs` / `lbs-n-sym`
 - `med:acute-pancreatitis-nhs` / `ap-c1-pancreas`
 - `med:chronic-pancreatitis-nhs` / `cpan-c2-define`
 - `med:diabetes-and-kidney-disease-medlineplus` / `dkd-c2-insulin`
 - `med:diabetes-and-kidney-disease-medlineplus` / `dkd-c3-types`
+- `med:how-to-prevent-diabetes-medlineplus` / `dia-c4-insulin`
+- `med:how-to-prevent-diabetes-medlineplus` / `dia-c6-resist`
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 

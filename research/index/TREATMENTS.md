@@ -20,7 +20,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:complementary-and-integrative-medicine` / `cim-c1-def`
 - `med:who-global-traditional-medicine-centre` / `gtmc-c2-practices`
 
-## antibiotic (31 claims)
+## antibiotic (32 claims)
 - `med:endocarditis-medlineplus-nhs` / `end-n-treat`
 - `med:ear-infections-medlineplus-nhs` / `ei-n-drugs`
 - `med:suspected-sepsis` / `sep-c7-coverage`
@@ -32,6 +32,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bacterial-infections-medlineplus` / `bacterial-infections-medlineplus-coverage`
 - `med:c-difficile-nhs` / `cdn-c2-antibiotics`
 - `med:hiv-and-infections-medlineplus` / `hiv2-treat`
+- `med:impetigo-medlineplus-nhs` / `imp-n-prescribe`
 - `med:plague-who` / `pg-c6-treatment`
 - `med:sepsis` / `sep-c8-coverage`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c8-who-pregnancy`
@@ -149,9 +150,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:shingles-who` / `sh-c7-antiviral`
 - `med:genital-herpes` / `gh-n-antiviral`
 
-## catheter (4 claims)
+## catheter (5 claims)
 - `med:heart-health-tests-medlineplus` / `hht-c4-cath`
 - `med:heart-health-tests-medlineplus` / `hht-c5-angio`
+- `med:hydronephrosis-nhs` / `hyd-n-catheter`
 - `med:urinary-tract-infection` / `uti-c2-symptoms`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
 
@@ -226,13 +228,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dyspraxia-in-adults-nhs` / `dysp-c8-talk`
 - `med:migraine` / `mig-c8-prevention-self-care`
 
-## counselling (12 claims)
+## counselling (13 claims)
 - `med:birth-defects` / `birth-defects-coverage`
 - `med:epidermolysis-bullosa-nhs` / `eb-c7-counsel`
 - `med:dementia` / `dm-c6-treatment-and-care`
 - `med:bereavement-medlineplus` / `ber-c5-support`
 - `med:opioids-and-opioid-use-disorder` / `oou-c2-moud`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `charcot-marie-tooth-disease-medlineplus-nhs-coverage`
+- `med:huntingtons-disease-medlineplus-nhs` / `hd-m-counsel`
 - `med:living-with-cancer-medlineplus` / `living-with-cancer-medlineplus-coverage`
 - `med:hearing-loss` / `hl-c5-treatment-and-rehabilitation`
 - `med:hearing-loss` / `hl-c6-prevention`
@@ -394,7 +397,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:asthma` / `ast-c6-attack-emergency`
 - `med:asthma` / `as-g2-as-needed-icsf`
 
-## insulin (36 claims)
+## insulin (45 claims)
 - `med:diabetes-and-pregnancy` / `dp-c1-def`
 - `med:diabetes-and-pregnancy` / `dp-c2-gdm`
 - `med:diabetes-and-pregnancy` / `diabetes-and-pregnancy-coverage`
@@ -425,14 +428,23 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-define`
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-who`
 - `med:diabetic-ketoacidosis-nhs` / `dka-n-treat`
+- `med:hyperglycemia-medlineplus` / `hgl-c2-pancreas`
+- `med:hyperglycemia-medlineplus` / `hgl-c3-insulin`
+- `med:hyperglycemia-medlineplus` / `hgl-c4-diabetes`
+- `med:hypoglycemia-medlineplus` / `hpo-c2-insulin`
+- `med:hypoglycemia-medlineplus` / `hpo-c6-common`
+- `med:hypoglycemia-medlineplus` / `hpo-c7-side`
+- `med:low-blood-sugar-hypoglycaemia-nhs` / `lbs-n-sym`
 - `med:acute-pancreatitis-nhs` / `ap-c1-pancreas`
 - `med:chronic-pancreatitis-nhs` / `cpan-c2-define`
 - `med:diabetes-and-kidney-disease-medlineplus` / `dkd-c2-insulin`
 - `med:diabetes-and-kidney-disease-medlineplus` / `dkd-c3-types`
+- `med:how-to-prevent-diabetes-medlineplus` / `dia-c4-insulin`
+- `med:how-to-prevent-diabetes-medlineplus` / `dia-c6-resist`
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## lifestyle changes (27 claims)
+## lifestyle changes (29 claims)
 - `med:blood-pressure-medicines` / `bpm-c3-medicine`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
 - `med:cholesterol-medicines` / `cm-c3-lifestyle`
@@ -441,6 +453,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:heart-valve-disease-nhs` / `hvd-n-life`
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
 - `med:high-cholesterol-children-teens` / `hc-c4-medicine`
+- `med:how-to-prevent-high-blood-pressure-medlineplus` / `hbp-c4-early`
 - `med:hypertension-adult` / `htn-c7-treatment-overview`
 - `med:diabetes-type-2` / `t2d-c6-lifestyle`
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
@@ -452,6 +465,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atherosclerosis-medlineplus-nhs` / `ath-c6-nhs-risk`
 - `med:erectile-dysfunction` / `ed-c2-lifestyle`
 - `med:medically-unexplained-symptoms-nhs` / `mus-n-lifestyle`
+- `med:how-to-prevent-diabetes-medlineplus` / `dia-c3-t2`
 - `med:chronic-fatigue-syndrome-nhs` / `mec-c5-living`
 - `med:dash-eating-plan-medlineplus` / `dash-c6-lifestyle`
 - `med:how-to-lower-cholesterol-with-diet-medlineplus` / `ld-c4-main`
@@ -532,7 +546,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hemorrhoids-medlineplus` / `hmr-c6-home`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (193 claims)
+## surgery (200 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -573,6 +587,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:growth-disorders-medlineplus` / `gro-c9-options`
 - `med:gynaecomastia-nhs` / `gyn-n-surg`
 - `med:high-blood-sugar-hyperglycaemia-nhs` / `hbs-n-test`
+- `med:hypoparathyroidism-nhs` / `hpp-n-surgery`
+- `med:hypoparathyroidism-nhs` / `hpp-n-risk`
 - `med:adhesions-medlineplus` / `adh-c4-surgery`
 - `med:adhesions-medlineplus` / `adh-c5-obstruction`
 - `med:anal-fistula-nhs` / `afi-c6-hospital`
@@ -609,6 +625,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:back-injuries-medlineplus` / `bi-c4-treat`
 - `med:bladder-pain-syndrome-nhs` / `bps-c6-surgery`
 - `med:bladder-stones-nhs` / `bs-c5-procedure`
+- `med:hydronephrosis-nhs` / `hyd-n-meds`
 - `med:erectile-dysfunction-nhs` / `ed-c6-clinic`
 - `med:tight-foreskin-phimosis-nhs` / `tf-n-circ`
 - `med:bone-cyst-nhs` / `bcy-c1-serious`
@@ -639,6 +656,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dystonia-nhs` / `dyst-c6-dbs`
 - `med:epilepsy` / `ep-c6-treatment-overview`
 - `med:guillain-barre-syndrome-medlineplus` / `gbs2-trigger`
+- `med:hydrocephalus-medlineplus-nhs` / `hyd-m-shunt`
 - `med:parkinsons-disease` / `pd-c7-treatment-overview`
 - `med:subarachnoid-haemorrhage` / `sah-c4-treatment`
 - `med:acoustic-neuroma-medlineplus` / `ac-c6-treatment`
@@ -723,6 +741,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:endometriosis-medlineplus` / `en-c4-lap`
 - `med:endometriosis` / `endo-c6-fertility`
 - `med:fibroids-nhs` / `fib2-surgery`
+- `med:hysterectomy-medlineplus` / `hys-c1-def`
+- `med:hysterectomy-medlineplus` / `hys-c5-ovaries`
+- `med:hysterectomy-medlineplus` / `hys-c7-recommend`
 - `med:infertility-medlineplus` / `inf-c7-options`
 - `med:menopause-medlineplus` / `men-c6-surgery`
 - `med:vaginal-bleeding` / `vb-c4-treatment`

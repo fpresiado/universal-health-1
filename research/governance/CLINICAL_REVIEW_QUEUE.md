@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1085 committed records at HEAD 78da82e)
+## 4. Record review priority (generated 2026-12-04 from the 1108 committed records at HEAD cd70aa2)
 
-Priority counts: HIGH 836, MEDIUM 0, LOW 249 (1085 records). Records committed before this pass (1033 at 32314cf): HIGH 800, LOW 233. B-GAP batches 129 to 135 (52 records, added since 32314cf): HIGH 36, LOW 16.
+Priority counts: HIGH 850, MEDIUM 0, LOW 258 (1108 records). Records committed before batches 136 to 138 (1085 at 78da82e): HIGH 836, LOW 249. B-GAP batches 136 to 138 (23 records): HIGH 14, LOW 9.
 
 HIGH = safety-priority record. The rule has three parts, any one of which is enough: (a) the record is in the safety folder list; (b) a claim's text matches the keyword list (medicine, dose, drug, overdose, poison, self-harm, pregnancy, breastfeeding, infant, child, newborn, paediatric, emergency, emergency numbers, interaction, contraindication, herbal, supplement, antibiotic, vaccine, cancer, tumour); (c) a claim carries dose text: a number followed by mg, mcg, µg, g, ml, mL, units, IU, mmol or %, or the words dose, dosage or dosing. Rule (c) was added in this pass, so every dose-bearing claim is HIGH; 180 records carry dose text. The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. Open items count conflicting, unverified and not-retrieved claim flags in each record. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). The Added column names the B-GAP batch that added the record (base set: -).
 
@@ -687,11 +687,24 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:household-air-pollution | environmental-occupational | HIGH | yes: keywords: child | occupational physician or public health clinician | none | 1 | - |
 | med:how-to-lower-cholesterol-medlineplus | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | B-GAP batch 135 |
 | med:how-to-lower-cholesterol-with-diet-medlineplus | nutrition | HIGH | yes: keywords: medicine | dietitian or public health nutritionist | none | - | B-GAP batch 135 |
+| med:hpv-medlineplus | sexual-health | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | B-GAP batch 136 |
 | med:htlv-1-who | infectious-disease | HIGH | yes: keywords: breastfe, cancer, child; dose text | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:human-papillomavirus | immunisation | HIGH | yes: folder; keywords: cancer, vaccin | public health or immunisation clinician (paediatric) | none | 1 | - |
+| med:human-papillomavirus-hpv-nhs | sexual-health | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | B-GAP batch 136 |
+| med:huntingtons-disease-medlineplus-nhs | neurological | HIGH | yes: keywords: child, medicine | neurologist | none | - | B-GAP batch 136 |
+| med:hurricanes-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP batch 136 |
+| med:hydrocephalus-medlineplus-nhs | neurological | HIGH | yes: keywords: babies, child, pregnan, tumour | neurologist | none | - | B-GAP batch 136 |
+| med:hydronephrosis-nhs | kidneys-and-urinary | HIGH | yes: keywords: baby, medicine | GP or relevant specialist | none | - | B-GAP batch 137 |
+| med:hyperacusis-nhs | ear-nose-throat | HIGH | yes: keywords: child | GP or relevant specialist | none | - | B-GAP batch 137 |
 | med:hypertension-adult | cardiovascular | HIGH | yes: keywords: contraindicat, drug, medicine, paediatric | cardiologist or GP | 2 conflicting | - | - |
 | med:hypertension-who | cardiovascular | HIGH | yes: keywords: drug; dose text | cardiologist or GP | none | 1 | B-GAP 38-57 |
+| med:hypoglycemia-medlineplus | endocrinology | HIGH | yes: keywords: medicine; dose text | GP or relevant specialist | none | - | B-GAP batch 137 |
+| med:hypoparathyroidism-nhs | endocrinology | HIGH | yes: keywords: cancer, supplement | GP or relevant specialist | none | - | B-GAP batch 137 |
 | med:hypothermia | emergency-injury | HIGH | yes: folder; keywords: emergency | emergency medicine physician | none | - | B-GAP 1-20 |
+| med:hysterectomy-medlineplus | womens-health | HIGH | yes: keywords: cancer, medicine, pregnan | gynaecologist or GP | none | - | B-GAP batch 138 |
+| med:ichthyosis-nhs | dermatology | HIGH | yes: keywords: medicine | dermatologist | none | - | B-GAP batch 138 |
+| med:idiopathic-pulmonary-fibrosis-nhs | respiratory | HIGH | yes: keywords: medicine | respiratory physician or GP | none | - | B-GAP batch 138 |
+| med:impetigo-medlineplus-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, child | infectious diseases physician or GP | none | - | B-GAP batch 138 |
 | med:improve-mental-health-medlineplus | mental-health | HIGH | yes: keywords: child | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:infant-and-newborn-care | adolescent-paediatric | HIGH | yes: folder; keywords: babies, newborn | paediatrician | none | - | B-GAP 1-20 |
 | med:infant-and-newborn-development | adolescent-paediatric | HIGH | yes: folder; keywords: babies, baby | paediatrician | none | - | B-GAP 1-20 |
@@ -733,6 +746,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:liver-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, poison | oncologist | none | - | B-GAP 21-37 |
 | med:living-with-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
 | med:low-back-pain | musculoskeletal | HIGH | yes: keywords: 111, cancer, contraindicat, drug, medicine, pregnan | rheumatologist or orthopaedic clinician | 1 conflicting | 2 | - |
+| med:low-blood-sugar-hypoglycaemia-nhs | endocrinology | HIGH | yes: keywords: medicine; dose text | GP or relevant specialist | none | - | B-GAP batch 137 |
 | med:lower-urinary-tract-symptoms-men | mens-health | HIGH | yes: keywords: drug; dose text | urologist or GP | none | - | - |
 | med:lung-cancer | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | 1 | - |
 | med:lung-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
@@ -1168,10 +1182,18 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:histoplasmosis-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP batch 134 |
 | med:hormone-therapy-for-menopause-medlineplus | womens-health | LOW | no | gynaecologist or GP | none | - | B-GAP batch 135 |
 | med:how-much-exercise-do-i-need-medlineplus | lifestyle | LOW | no | GP or relevant specialist | none | - | B-GAP batch 135 |
+| med:how-to-prevent-diabetes-medlineplus | metabolic | LOW | no | GP or relevant specialist | none | - | B-GAP batch 136 |
+| med:how-to-prevent-heart-disease-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP batch 136 |
+| med:how-to-prevent-high-blood-pressure-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP batch 136 |
 | med:human-rights-who | preventive-screening | LOW | no | public health clinician | none | 1 | B-GAP 38-57 |
+| med:hyperglycemia-medlineplus | endocrinology | LOW | no | GP or relevant specialist | none | - | B-GAP batch 137 |
+| med:hyperparathyroidism-nhs | endocrinology | LOW | no | GP or relevant specialist | none | - | B-GAP batch 137 |
 | med:hyperthyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - | - |
 | med:hypothyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - | - |
+| med:hypothyroidism-medlineplus | endocrinology | LOW | no | GP or relevant specialist | none | - | B-GAP batch 137 |
 | med:icd-11-who | preventive-screening | LOW | no | public health clinician | none | 1 | B-GAP 38-57 |
+| med:immune-system-and-disorders-medlineplus | immunology | LOW | no | GP or relevant specialist | none | - | B-GAP batch 138 |
+| med:inflammatory-bowel-disease-nhs | gastrointestinal | LOW | no | gastroenterologist | none | - | B-GAP batch 138 |
 | med:ischemic-stroke-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 62 |
 | med:kidney-disease-who | renal-urological | LOW | no | nephrologist or urologist | none | 1 | B-GAP 38-57 |
 | med:leprosy-who | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
@@ -1216,6 +1238,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:toddler-nutrition | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 1-20 |
 | med:tungiasis-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 68 |
 | med:universal-health-coverage-who | health-systems | LOW | no | GP or relevant specialist | none | 1 | B-GAP 68 |
+| med:urinary-incontinence-nhs | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | B-GAP batch 138 |
 | med:varicose-eczema-nhs | dermatology | LOW | no | dermatologist | none | - | - |
 | med:vascular-dementia | geriatric | LOW | no | geriatrician | none | - | - |
 | med:vitamin-b12-folate-deficiency-anaemia | haematology | LOW | no | haematologist | none | 1 | - |

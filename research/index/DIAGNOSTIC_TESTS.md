@@ -41,7 +41,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (34 claims)
+## blood test (35 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -64,6 +64,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:schistosomiasis-nhs` / `sch-nhs-c6-diag`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:rheumatoid-arthritis` / `ra-g1-rheumatoid-factor-test`
+- `med:huntingtons-disease-medlineplus-nhs` / `hd-m-test`
 - `med:prostate-cancer` / `pc-c4-psa-test-and-when-to-seek-help`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
 - `med:prostate-cancer-screening-medlineplus` / `pcs-c2-tests`
@@ -77,7 +78,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:balanitis-nhs` / `bal-n-c4-tests`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (35 claims)
+## blood tests (36 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
 - `med:heart-health-tests-medlineplus` / `hht-c2-blood`
@@ -109,12 +110,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 - `med:pre-eclampsia` / `pe-c5-tests-and-diagnosis`
 - `med:copd` / `copd-c6-diagnosis`
+- `med:idiopathic-pulmonary-fibrosis-nhs` / `ipf-n-bloods`
 - `med:granulomatosis-with-polyangiitis-medlineplus` / `gpa-m-dx`
 - `med:temporal-arteritis-nhs` / `tar-n-tests`
 - `med:infertility-medlineplus` / `inf-c5-tests`
 - `med:vaginal-bleeding` / `vb-c3-tests`
 
-## bone density (6 claims)
+## bone density (7 claims)
+- `med:hyperparathyroidism-nhs` / `hpt-n-scans`
 - `med:bone-density-medlineplus` / `bdn-c1-remodel`
 - `med:bone-density-medlineplus` / `bdn-c2-measure`
 - `med:bone-density-medlineplus` / `bdn-c3-osteopenia`
@@ -246,10 +249,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c6-diagnosis`
 - `med:copd` / `cp-g3-spirometry-chronic-bronchitis`
 
-## ultrasound (26 claims)
+## ultrasound (27 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
+- `med:hyperparathyroidism-nhs` / `hpt-n-scans`
 - `med:gallstones` / `gs-nice-investigation`
 - `med:gallstones` / `gs-nice-mrcp-eus`
 - `med:deep-vein-thrombosis` / `dvt-c3-ultrasound`

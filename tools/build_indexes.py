@@ -173,6 +173,11 @@ DUPLICATE_PAIRS = [
     ("med:haemophilia", "med:hemophilia-medlineplus", "X-142"),
     ("med:piles-haemorrhoids-nhs", "med:hemorrhoids-medlineplus", "X-143"),
     ("med:herpes-simplex-virus-who", "med:herpes-simplex-medlineplus", "X-144"),
+    ("med:hypothyroidism-medlineplus", "med:hypothyroidism", "X-160"),
+    ("med:hpv-medlineplus", "med:human-papillomavirus-hpv-nhs", "X-161"),
+    ("med:human-papillomavirus", "med:human-papillomavirus-hpv-nhs", "X-162"),
+    ("med:hyperglycemia-medlineplus", "med:high-blood-sugar-hyperglycaemia-nhs", "X-163"),
+    ("med:hypoglycemia-medlineplus", "med:low-blood-sugar-hypoglycaemia-nhs", "X-164"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -232,6 +237,10 @@ RELATED_PAIRS = [
     ("med:hiv-in-women-medlineplus", "med:hiv-medlineplus", "X-157"),
     ("med:hip-replacement-medlineplus", "med:hip-injuries-and-disorders-medlineplus", "X-158"),
     ("med:hdl-good-cholesterol-medlineplus", "med:cholesterol-medlineplus", "X-159"),
+    ("med:urinary-incontinence-nhs", "med:bowel-incontinence-nhs", "X-165"),
+    ("med:inflammatory-bowel-disease-nhs", "med:irritable-bowel-syndrome", "X-166"),
+    ("med:how-to-prevent-heart-disease-medlineplus", "med:heart-diseases-medlineplus", "X-167"),
+    ("med:hyperparathyroidism-nhs", "med:hypoparathyroidism-nhs", "X-168"),
 ]
 
 
