@@ -1,0 +1,51 @@
+{
+  "id": "med:drowning",
+  "title": "[AI-assisted draft] Drowning: annual global deaths, income-level share and child deaths (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dro-c1-deaths",
+      "text": "The WHO drowning fact sheet says there are around 300 000 annual drowning deaths worldwide.",
+      "source_ids": [
+        "src-who-drowning"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's annual estimate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'drowning' returned PH30, QS107, PH29, CG89; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/drowning (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dro-c2-income",
+      "text": "The WHO fact sheet says 92% of drowning deaths occur in low- and middle-income countries.",
+      "source_ids": [
+        "src-who-drowning"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Low- and middle-income countries",
+      "evidence": "insufficient",
+      "limitations": "Percentage is of drowning deaths, as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'drowning' returned PH30, QS107, PH29, CG89; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/drowning (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dro-c3-children",
+      "text": "The WHO fact sheet says children under 5 years account for nearly a quarter of all drowning deaths.",
+      "source_ids": [
+        "src-who-drowning"
+      ],
+      "population": "Children under 5 years, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'drowning' returned PH30, QS107, PH29, CG89; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/drowning (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-drowning",
+      "title": "Drowning",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/drowning",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: around 300 000 annual drowning deaths worldwide; 92% of drowning deaths occur in low- and middle-income countries; children under 5 years account for nearly a quarter of all drowning deaths.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Drowning, accessed 2026-12-04.\""
+    }
+  ]
+}

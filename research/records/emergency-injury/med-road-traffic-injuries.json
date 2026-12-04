@@ -1,0 +1,51 @@
+{
+  "id": "med:road-traffic-injuries",
+  "title": "[AI-assisted draft] Road traffic injuries: annual deaths, vulnerable road users and the 2030 target (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "rti-c1-deaths",
+      "text": "The WHO road traffic injuries fact sheet says approximately 1.16 million people die each year as a result of road traffic crashes.",
+      "source_ids": [
+        "src-who-road-traffic"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's annual estimate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'road traffic injuries' returned PH31, NG70, PH29, QS158; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rti-c2-vulnerable",
+      "text": "The WHO fact sheet says more than half of all road traffic deaths are among vulnerable road users, including pedestrians, cyclists and motorcyclists.",
+      "source_ids": [
+        "src-who-road-traffic"
+      ],
+      "population": "All road users, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Share is of road traffic deaths, as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'road traffic injuries' returned PH31, NG70, PH29, QS158; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rti-c3-target",
+      "text": "The WHO fact sheet records a UN General Assembly target of halving the global number of deaths and injuries from road traffic crashes by 2030.",
+      "source_ids": [
+        "src-who-road-traffic"
+      ],
+      "population": "All road users, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Target as stated on the page; progress against it is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'road traffic injuries' returned PH31, NG70, PH29, QS158; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-road-traffic",
+      "title": "Road traffic injuries",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: approximately 1.16 million people die each year as a result of road traffic crashes; more than half of road traffic deaths are among vulnerable road users; a UN General Assembly target to halve deaths and injuries by 2030.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Road traffic injuries, accessed 2026-12-04.\""
+    }
+  ]
+}

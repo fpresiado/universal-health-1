@@ -1,0 +1,71 @@
+{
+  "id": "med:burns",
+  "title": "[AI-assisted draft] Burns and scalds: global deaths, children at risk, care and when treatment is needed (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bur-c1-deaths",
+      "text": "The WHO burns fact sheet says an estimated 163 000 people died worldwide in 2023 from exposure to fire, heat and hot substances.",
+      "source_ids": [
+        "src-who-burns"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's 2023 estimate from WHO's Global Health Estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'burns scalds' returned CG89, PH30, NG189; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/burns (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-c2-children",
+      "text": "The WHO fact sheet says many burns occur in homes and workplaces, and children are particularly at risk of scalds.",
+      "source_ids": [
+        "src-who-burns"
+      ],
+      "population": "Children and adults, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'burns scalds' returned CG89, PH30, NG189; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/burns (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-c3-care",
+      "text": "The WHO fact sheet says timely, high-quality burn care and rehabilitation can reduce avoidable deaths and disability.",
+      "source_ids": [
+        "src-who-burns"
+      ],
+      "population": "People with burns, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'burns scalds' returned CG89, PH30, NG189; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/burns (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-c4-hospital",
+      "text": "The NHS burns and scalds page says small burns and scalds can often be treated at home, but if they are severe, a person may need treatment in hospital.",
+      "source_ids": [
+        "src-nhs-burns-and-scalds"
+      ],
+      "population": "Adults and children, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; first-aid steps are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'burns scalds' returned CG89, PH30, NG189; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/burns (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-burns",
+      "title": "Burns",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/burns",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: in 2023 an estimated 163 000 people died worldwide from exposure to fire, heat and hot substances; children are particularly at risk of scalds; timely burn care and rehabilitation can reduce avoidable deaths and disability.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Burns, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-burns-and-scalds",
+      "title": "Burns and scalds",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: small burns and scalds can often be treated at home; if they are severe, treatment in hospital may be needed.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

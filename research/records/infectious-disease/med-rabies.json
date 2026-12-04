@@ -1,0 +1,71 @@
+{
+  "id": "med:rabies",
+  "title": "[AI-assisted draft] Rabies: deaths, fatality once symptoms appear, post-exposure prophylaxis and prevention (WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "rab-c1-deaths",
+      "text": "The WHO rabies fact sheet says rabies causes tens of thousands of deaths annually, and 40% of these deaths are in children under 15.",
+      "source_ids": [
+        "src-who-rabies"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Percentage is of rabies deaths, as stated on the page; figures are approximate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'rabies' returned NG184; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/rabies (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rab-c2-fatal",
+      "text": "The WHO fact sheet says that once the virus reaches the central nervous system and clinical symptoms appear, rabies is fatal in 100% of cases.",
+      "source_ids": [
+        "src-who-rabies"
+      ],
+      "population": "People with clinical rabies",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Percentage is of cases with clinical symptoms, as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'rabies' returned NG184; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/rabies (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rab-c3-pep",
+      "text": "The WHO fact sheet says rabies deaths are preventable with prompt post-exposure prophylaxis (PEP), which consists of thorough wound washing and a course of human rabies vaccine.",
+      "source_ids": [
+        "src-who-rabies"
+      ],
+      "population": "People exposed to rabies",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the PEP description; doses and schedules are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'rabies' returned NG184; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/rabies (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rab-c4-nhs",
+      "text": "The NHS rabies page says rabies is usually caught from a bite or scratch from an infected animal, and that vaccination and early treatment can prevent it.",
+      "source_ids": [
+        "src-nhs-rabies"
+      ],
+      "population": "All ages, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'rabies' returned NG184; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/rabies (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-rabies",
+      "title": "Rabies",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: rabies causes tens of thousands of deaths annually, with 40% in children under 15; once the virus reaches the central nervous system and clinical symptoms appear, rabies is fatal in 100% of cases; rabies deaths are preventable with prompt post-exposure prophylaxis.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Rabies, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-rabies",
+      "title": "Rabies",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/rabies/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: rare but serious infection usually caught from a bite or scratch; almost always fatal once symptoms appear; vaccination and early treatment can prevent it.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

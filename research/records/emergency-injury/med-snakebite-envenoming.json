@@ -1,0 +1,40 @@
+{
+  "id": "med:snakebite-envenoming",
+  "title": "[AI-assisted draft] Snakebite envenoming: annual bites, envenomings and permanent disability (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sna-c1-burden",
+      "text": "The WHO snakebite envenoming fact sheet says an estimated 5.4 million people worldwide are bitten by snakes each year, with 1.8 to 2.7 million cases of envenoming.",
+      "source_ids": [
+        "src-who-snakebite"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's estimates as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'snakebite' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sna-c2-disability",
+      "text": "The WHO fact sheet says snakebites cause amputations and other permanent disabilities each year.",
+      "source_ids": [
+        "src-who-snakebite"
+      ],
+      "population": "People bitten by snakes, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts; the number of cases is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'snakebite' returned no guidance links; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-snakebite",
+      "title": "Snakebite envenoming",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: an estimated 5.4 million people are bitten by snakes each year, with 1.8 to 2.7 million cases of envenoming; snakebites cause amputations and other permanent disabilities annually.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Snakebite envenoming, accessed 2026-12-04.\""
+    }
+  ]
+}
