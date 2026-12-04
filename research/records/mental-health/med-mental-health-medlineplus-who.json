@@ -1,0 +1,116 @@
+{
+  "id": "med:mental-health-medlineplus-who",
+  "title": "[AI-assisted draft] Mental health (MedlinePlus and WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mh-c1-def",
+      "text": "MedlinePlus says mental health includes emotional, psychological and social well-being, and affects how people think, feel and act as they cope with life.",
+      "source_ids": [
+        "src-mp-mental-health-medlineplus-who-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; background only. Not clinically reviewed. Single source (Mental Health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mentalhealth.html (HTTP 200, cache 1003); https://www.nhs.uk/conditions/mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-health (HTTP 200, cache 1004); https://www.who.int/health-topics/mental-health (HTTP 200, cache 1005); https://cks.nice.org.uk/topics/mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mh-c2-stages",
+      "text": "MedlinePlus says mental health is important at every stage of life, from childhood and adolescence through adulthood and ageing.",
+      "source_ids": [
+        "src-mp-mental-health-medlineplus-who-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental Health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mentalhealth.html (HTTP 200, cache 1003); https://www.nhs.uk/conditions/mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-health (HTTP 200, cache 1004); https://www.who.int/health-topics/mental-health (HTTP 200, cache 1005); https://cks.nice.org.uk/topics/mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mh-c3-disorders",
+      "text": "MedlinePlus says mental disorders are serious conditions that can affect thinking, mood and behaviour, and that people with mental disorders can get better, and many recover completely.",
+      "source_ids": [
+        "src-mp-mental-health-medlineplus-who-m"
+      ],
+      "population": "People with mental disorders",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental Health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mentalhealth.html (HTTP 200, cache 1003); https://www.nhs.uk/conditions/mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-health (HTTP 200, cache 1004); https://www.who.int/health-topics/mental-health (HTTP 200, cache 1005); https://cks.nice.org.uk/topics/mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mh-c4-physical",
+      "text": "MedlinePlus says mental disorders can raise the risk of physical health problems such as stroke, type 2 diabetes and heart disease.",
+      "source_ids": [
+        "src-mp-mental-health-medlineplus-who-m"
+      ],
+      "population": "People with mental disorders",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental Health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/mentalhealth.html (HTTP 200, cache 1003); https://www.nhs.uk/conditions/mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-health (HTTP 200, cache 1004); https://www.who.int/health-topics/mental-health (HTTP 200, cache 1005); https://cks.nice.org.uk/topics/mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mh-c5-who-def",
+      "text": "WHO says mental health is a state of mental well-being that enables people to cope with the stresses of life, realize their abilities, and learn and work well.",
+      "source_ids": [
+        "src-who-mental-health-medlineplus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/mentalhealth.html (HTTP 200, cache 1003); https://www.nhs.uk/conditions/mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-health (HTTP 200, cache 1004); https://www.who.int/health-topics/mental-health (HTTP 200, cache 1005); https://cks.nice.org.uk/topics/mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mh-c6-treatable",
+      "text": "WHO says many mental health conditions can be effectively treated at relatively low cost, yet health systems remain significantly under-resourced.",
+      "source_ids": [
+        "src-who-mental-health-medlineplus-who-w"
+      ],
+      "population": "People with mental health conditions",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/mentalhealth.html (HTTP 200, cache 1003); https://www.nhs.uk/conditions/mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-health (HTTP 200, cache 1004); https://www.who.int/health-topics/mental-health (HTTP 200, cache 1005); https://cks.nice.org.uk/topics/mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mh-c8-stigma",
+      "text": "WHO says people with mental health conditions often also experience stigma, discrimination and human rights violations.",
+      "source_ids": [
+        "src-who-mental-health-medlineplus-who-w"
+      ],
+      "population": "People with mental health conditions",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/mentalhealth.html (HTTP 200, cache 1003); https://www.nhs.uk/conditions/mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-health (HTTP 200, cache 1004); https://www.who.int/health-topics/mental-health (HTTP 200, cache 1005); https://cks.nice.org.uk/topics/mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mental-health-medlineplus-who-coverage",
+      "text": "Not written as claims in this record: services; policy; specific disorders (see the separate records); research gaps. The two sources are read separately; the claims are not combined.",
+      "source_ids": [
+        "src-mp-mental-health-medlineplus-who-m",
+        "src-who-mental-health-medlineplus-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, WHO): https://medlineplus.gov/mentalhealth.html (HTTP 200, cache 1003); https://www.nhs.uk/conditions/mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-health (HTTP 200, cache 1004); https://www.who.int/health-topics/mental-health (HTTP 200, cache 1005); https://cks.nice.org.uk/topics/mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-mental-health-medlineplus-who-m",
+      "title": "Mental Health (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/mentalhealth.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1003).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-mental-health-medlineplus-who-w",
+      "title": "Mental health (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1004).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Mental health (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

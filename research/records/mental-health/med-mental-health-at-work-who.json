@@ -1,0 +1,95 @@
+{
+  "id": "med:mental-health-at-work-who",
+  "title": "[AI-assisted draft] Mental health at work (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mhw-c1-risk",
+      "text": "WHO says poor working environments, including discrimination and inequality, excessive workloads, low job control and job insecurity, pose a risk to mental health.",
+      "source_ids": [
+        "src-who-mental-health-at-work-who-w"
+      ],
+      "population": "Workers",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental health at work (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mhw-c2-prevention",
+      "text": "WHO says there are effective actions to prevent mental health risks at work, protect and promote mental health at work, and support workers with mental health conditions.",
+      "source_ids": [
+        "src-who-mental-health-at-work-who-w"
+      ],
+      "population": "Workers",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental health at work (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mhw-c3-prevalence",
+      "text": "WHO says 16% of working-age adults were estimated to have a mental disorder in 2023.",
+      "source_ids": [
+        "src-who-mental-health-at-work-who-w"
+      ],
+      "population": "Working-age adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page. Not clinically reviewed. Single source (Mental health at work (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mhw-c4-cost",
+      "text": "WHO says an estimated 12 billion working days are lost every year to depression and anxiety, at a cost of US$ 1 trillion per year in lost productivity.",
+      "source_ids": [
+        "src-who-mental-health-at-work-who-w"
+      ],
+      "population": "Global workforce",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Estimate as stated on the page. Not clinically reviewed. Single source (Mental health at work (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mhw-c5-informal",
+      "text": "WHO says more than half the global workforce works in the informal economy, where there is no regulatory protection for health and safety.",
+      "source_ids": [
+        "src-who-mental-health-at-work-who-w"
+      ],
+      "population": "Global workforce",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page; the denominator is the global workforce. Not clinically reviewed. Single source (Mental health at work (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mhw-c6-recovery",
+      "text": "WHO says for people with mental health conditions, decent work can contribute to recovery and inclusion, and can improve confidence and social functioning.",
+      "source_ids": [
+        "src-who-mental-health-at-work-who-w"
+      ],
+      "population": "People with mental health conditions who work",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental health at work (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mental-health-at-work-who-coverage",
+      "text": "Not written as claims in this record: occupational health law; workplace programmes in detail; research gaps.",
+      "source_ids": [
+        "src-who-mental-health-at-work-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work (HTTP 200, cache 1006); https://www.nhs.uk/conditions/mental-health-at-work/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthatwork.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-at-work (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-at-work/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-mental-health-at-work-who-w",
+      "title": "Mental health at work (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1006).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Mental health at work (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "med:older-adults-mental-health-who",
+  "title": "[AI-assisted draft] Mental health of older adults (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ol-c1-population",
+      "text": "WHO says in 2023, 1.1 billion people in the world were aged 60 years or over, and that this figure is projected to nearly double to 2.1 billion by 2050.",
+      "source_ids": [
+        "src-who-older-adults-mental-health-who-w"
+      ],
+      "population": "People aged 60 years or over",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page; the page gives the projection. Not clinically reviewed. Single source (Mental health of older adults (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults (HTTP 200, cache 1009); https://www.nhs.uk/conditions/mental-health-of-older-adults/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthofolderadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-of-older-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-of-older-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ol-c2-eighty",
+      "text": "WHO says the number of people aged 80 years or older is expected to more than triple between 2023 and 2060, to reach 545 million.",
+      "source_ids": [
+        "src-who-older-adults-mental-health-who-w"
+      ],
+      "population": "People aged 80 years or over",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Projection as stated on the page. Not clinically reviewed. Single source (Mental health of older adults (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults (HTTP 200, cache 1009); https://www.nhs.uk/conditions/mental-health-of-older-adults/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthofolderadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-of-older-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-of-older-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ol-c3-loneliness",
+      "text": "WHO says loneliness and social isolation are key risk factors for mental health conditions in later life.",
+      "source_ids": [
+        "src-who-older-adults-mental-health-who-w"
+      ],
+      "population": "Older adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental health of older adults (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults (HTTP 200, cache 1009); https://www.nhs.uk/conditions/mental-health-of-older-adults/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthofolderadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-of-older-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-of-older-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ol-c4-abuse",
+      "text": "WHO says one in six older adults experiences abuse, often by their own carers.",
+      "source_ids": [
+        "src-who-older-adults-mental-health-who-w"
+      ],
+      "population": "Older adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page. Not clinically reviewed. Single source (Mental health of older adults (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults (HTTP 200, cache 1009); https://www.nhs.uk/conditions/mental-health-of-older-adults/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthofolderadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-of-older-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-of-older-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ol-c5-70",
+      "text": "WHO says an estimated 14.75% of adults aged 70 and over lived with a mental disorder in 2023, most commonly anxiety or depression.",
+      "source_ids": [
+        "src-who-older-adults-mental-health-who-w"
+      ],
+      "population": "Adults aged 70 and over",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page. Not clinically reviewed. Single source (Mental health of older adults (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults (HTTP 200, cache 1009); https://www.nhs.uk/conditions/mental-health-of-older-adults/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthofolderadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-of-older-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-of-older-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ol-c6-contribution",
+      "text": "WHO says older adults contribute to society as family and community members, and many are volunteers and workers.",
+      "source_ids": [
+        "src-who-older-adults-mental-health-who-w"
+      ],
+      "population": "Older adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Mental health of older adults (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults (HTTP 200, cache 1009); https://www.nhs.uk/conditions/mental-health-of-older-adults/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthofolderadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-of-older-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-of-older-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "older-adults-mental-health-who-coverage",
+      "text": "Not written as claims in this record: long-term care; dementia; research gaps. The page gives several figures; only the ones read are stated here.",
+      "source_ids": [
+        "src-who-older-adults-mental-health-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults (HTTP 200, cache 1009); https://www.nhs.uk/conditions/mental-health-of-older-adults/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthofolderadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-of-older-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/mental-health-of-older-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-older-adults-mental-health-who-w",
+      "title": "Mental health of older adults (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1009).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Mental health of older adults (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

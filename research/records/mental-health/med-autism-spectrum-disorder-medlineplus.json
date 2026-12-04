@@ -1,0 +1,84 @@
+{
+  "id": "med:autism-spectrum-disorder-medlineplus",
+  "title": "[AI-assisted draft] Autism spectrum disorder (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "asd-c1-def",
+      "text": "MedlinePlus says autism spectrum disorder (ASD) affects how a person acts and interacts with others, communicates and learns, and includes what used to be known as Asperger syndrome and pervasive developmental disorders.",
+      "source_ids": [
+        "src-mp-autism-spectrum-disorder-medlineplus-m"
+      ],
+      "population": "People with ASD",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Autism Spectrum Disorder (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/autismspectrumdisorder.html (HTTP 200, cache 1016); https://www.nhs.uk/conditions/autism-spectrum-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/autism-spectrum-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/autism-spectrum-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asd-c2-spectrum",
+      "text": "MedlinePlus says ASD is called a spectrum disorder because people with ASD can have a range of symptoms.",
+      "source_ids": [
+        "src-mp-autism-spectrum-disorder-medlineplus-m"
+      ],
+      "population": "People with ASD",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Autism Spectrum Disorder (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/autismspectrumdisorder.html (HTTP 200, cache 1016); https://www.nhs.uk/conditions/autism-spectrum-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/autism-spectrum-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/autism-spectrum-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asd-c3-symptoms",
+      "text": "MedlinePlus says people with ASD may have problems talking with others, may not look others in the eye, and may have restricted interests and repetitive behaviours.",
+      "source_ids": [
+        "src-mp-autism-spectrum-disorder-medlineplus-m"
+      ],
+      "population": "People with ASD",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Autism Spectrum Disorder (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/autismspectrumdisorder.html (HTTP 200, cache 1016); https://www.nhs.uk/conditions/autism-spectrum-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/autism-spectrum-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/autism-spectrum-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asd-c4-checkup",
+      "text": "MedlinePlus says health care providers should check a child's development at well-child checkups.",
+      "source_ids": [
+        "src-mp-autism-spectrum-disorder-medlineplus-m"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Autism Spectrum Disorder (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/autismspectrumdisorder.html (HTTP 200, cache 1016); https://www.nhs.uk/conditions/autism-spectrum-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/autism-spectrum-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/autism-spectrum-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asd-c5-evaluation",
+      "text": "MedlinePlus says if there are signs of ASD, a child will have a comprehensive evaluation, which may include a team of specialists doing various tests and evaluations to make a diagnosis.",
+      "source_ids": [
+        "src-mp-autism-spectrum-disorder-medlineplus-m"
+      ],
+      "population": "Children with signs of ASD",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Autism Spectrum Disorder (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/autismspectrumdisorder.html (HTTP 200, cache 1016); https://www.nhs.uk/conditions/autism-spectrum-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/autism-spectrum-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/autism-spectrum-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "autism-spectrum-disorder-medlineplus-coverage",
+      "text": "Not written as claims in this record: treatments; causes; adult life; research gaps. The NHS and WHO autism pages (not listed for this item) are not used here. Overlaps the autism children record (adolescent-paediatric/med-autism-children) on the topic; both are kept.",
+      "source_ids": [
+        "src-mp-autism-spectrum-disorder-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/autismspectrumdisorder.html (HTTP 200, cache 1016); https://www.nhs.uk/conditions/autism-spectrum-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorder (HTTP 404 curl 0); https://www.who.int/health-topics/autism-spectrum-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/autism-spectrum-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-autism-spectrum-disorder-medlineplus-m",
+      "title": "Autism Spectrum Disorder (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/autismspectrumdisorder.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1016).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

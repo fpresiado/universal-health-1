@@ -1,0 +1,95 @@
+{
+  "id": "med:adhd-adults-nhs",
+  "title": "[AI-assisted draft] ADHD in adults (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "adhd-c1-symptoms",
+      "text": "NHS says if a person has ADHD, they may have trouble with things like concentrating and sitting still.",
+      "source_ids": [
+        "src-nhs-adhd-adults-nhs-n"
+      ],
+      "population": "Adults with ADHD",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (ADHD in adults (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adhd-c2-onset",
+      "text": "NHS says ADHD symptoms usually start before the age of 12.",
+      "source_ids": [
+        "src-nhs-adhd-adults-nhs-n"
+      ],
+      "population": "Adults with ADHD",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (ADHD in adults (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adhd-c3-women",
+      "text": "NHS says ADHD is thought to be recognised less often in women than in men, possibly because women with ADHD more commonly have inattentive symptoms, which can be harder to recognise.",
+      "source_ids": [
+        "src-nhs-adhd-adults-nhs-n"
+      ],
+      "population": "Women with ADHD",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (ADHD in adults (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adhd-c4-gp",
+      "text": "NHS says a GP will ask about symptoms and how they affect a person's life, and may refer the person for assessment with a mental health professional specialising in ADHD.",
+      "source_ids": [
+        "src-nhs-adhd-adults-nhs-n"
+      ],
+      "population": "Adults being assessed for ADHD",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (ADHD in adults (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adhd-c5-other",
+      "text": "NHS says a GP may also consider other conditions that could be causing symptoms, such as autism, Tourette's or anxiety.",
+      "source_ids": [
+        "src-nhs-adhd-adults-nhs-n"
+      ],
+      "population": "Adults being assessed for ADHD",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (ADHD in adults (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adhd-c6-appointment",
+      "text": "NHS says a person should make an appointment with a GP if ADHD symptoms are affecting their studies, work or relationships.",
+      "source_ids": [
+        "src-nhs-adhd-adults-nhs-n"
+      ],
+      "population": "Adults with ADHD symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (ADHD in adults (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "adhd-adults-nhs-coverage",
+      "text": "Not written as claims in this record: medicines; waiting times; the ADHD in children pages; research gaps. Overlaps the ADHD diagnosis record (adolescent-paediatric/med-adhd-diagnosis-management) on the topic; both are kept.",
+      "source_ids": [
+        "src-nhs-adhd-adults-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/adhd-adults/ (HTTP 200, cache 1011); https://www.nhs.uk/conditions/adhd-in-adults/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adhd-in-adults (HTTP 404 curl 0); https://medlineplus.gov/adhdinadults.html (HTTP 404 curl 0); https://www.who.int/health-topics/adhd-in-adults (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adhd-in-adults/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-adhd-adults-nhs-n",
+      "title": "ADHD in adults (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/adhd-adults/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1011).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
