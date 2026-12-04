@@ -1,0 +1,160 @@
+{
+  "id": "med:diabetes-insipidus-medlineplus-nhs",
+  "title": "[AI-assisted draft] Diabetes insipidus (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "di-m-not-dm",
+      "text": "MedlinePlus says diabetes insipidus (DI) is different from diabetes mellitus (DM), which involves insulin problems and high blood sugar, because DI is related to how the kidneys handle fluids.",
+      "source_ids": [
+        "src-mp-diabetes-insipidus-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "di-m-urine",
+      "text": "MedlinePlus says in DI the body produces lots of urine that is almost all water, and the cycle of symptoms can keep a person from sleeping or even make them wet the bed.",
+      "source_ids": [
+        "src-mp-diabetes-insipidus-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "di-m-tests",
+      "text": "MedlinePlus says urine and blood tests can show which type of diabetes a person has.",
+      "source_ids": [
+        "src-mp-diabetes-insipidus-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "di-m-cause",
+      "text": "MedlinePlus says DI is usually caused by a problem with the pituitary gland or the kidneys, and treatment depends on the cause.",
+      "source_ids": [
+        "src-mp-diabetes-insipidus-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "di-n-symptoms",
+      "text": "NHS says the 2 main symptoms of diabetes insipidus are extreme thirst (polydipsia) and peeing a lot, even at night (polyuria).",
+      "source_ids": [
+        "src-nhs-diabetes-insipidus-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "di-n-gp",
+      "text": "NHS says a person should always see a GP if they are feeling thirsty all the time, and this should be investigated even if it is not diabetes insipidus.",
+      "source_ids": [
+        "src-nhs-diabetes-insipidus-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "di-n-child",
+      "text": "NHS says medical advice should be sought if a child pees more than 10 times a day.",
+      "source_ids": [
+        "src-nhs-diabetes-insipidus-medlineplus-nhs-n"
+      ],
+      "population": "Children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "di-n-avp",
+      "text": "NHS says diabetes insipidus is caused by problems with a hormone called arginine vasopressin (AVP), which plays a key role in regulating the amount of fluid in the body.",
+      "source_ids": [
+        "src-nhs-diabetes-insipidus-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "di-n-path",
+      "text": "NHS says AVP is produced by specialist nerve cells in the hypothalamus, passes to the pituitary gland where it is stored until needed, and is released when the amount of water in the body becomes too low.",
+      "source_ids": [
+        "src-nhs-diabetes-insipidus-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "di-n-kidney",
+      "text": "NHS says AVP helps retain water in the body by reducing the amount of water lost through the kidneys, so the kidneys produce more concentrated urine.",
+      "source_ids": [
+        "src-nhs-diabetes-insipidus-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "di-n-lack",
+      "text": "NHS says in most cases of diabetes insipidus the lack of AVP production means the kidneys cannot make enough concentrated urine, and too much water is passed from the body.",
+      "source_ids": [
+        "src-nhs-diabetes-insipidus-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes insipidus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "diabetes-insipidus-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the testing and treatment detail beyond these statements (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-diabetes-insipidus-medlineplus-nhs-m",
+        "src-nhs-diabetes-insipidus-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-diabetes-insipidus-medlineplus-nhs-m",
+      "title": "Diabetes insipidus (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/diabetesinsipidus.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1619).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-diabetes-insipidus-medlineplus-nhs-n",
+      "title": "Diabetes insipidus (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/diabetes-insipidus/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1620).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

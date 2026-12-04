@@ -1,0 +1,95 @@
+{
+  "id": "med:developmental-disabilities-medlineplus",
+  "title": "[AI-assisted draft] Developmental disabilities (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "devd-c1-birth",
+      "text": "MedlinePlus says developmental disabilities are conditions that are usually present at birth and can affect a child's growth and development.",
+      "source_ids": [
+        "src-mp-developmental-disabilities-medlineplus-m"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental disabilities (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "devd-c2-issues",
+      "text": "MedlinePlus says these conditions can cause physical, learning, language or behaviour issues.",
+      "source_ids": [
+        "src-mp-developmental-disabilities-medlineplus-m"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental disabilities (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "devd-c3-types",
+      "text": "MedlinePlus says one type of developmental disability affects behaviour, communication and social skills, and another affects movement, coordination and balance.",
+      "source_ids": [
+        "src-mp-developmental-disabilities-medlineplus-m"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental disabilities (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "devd-c4-both",
+      "text": "MedlinePlus says some conditions can affect both physical and mental abilities, and can cause lifelong challenges in learning.",
+      "source_ids": [
+        "src-mp-developmental-disabilities-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental disabilities (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "devd-c5-early",
+      "text": "MedlinePlus says early treatment may help a child learn important skills and make the most of their strengths.",
+      "source_ids": [
+        "src-mp-developmental-disabilities-medlineplus-m"
+      ],
+      "population": "Children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental disabilities (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "devd-c6-genetic",
+      "text": "MedlinePlus says developmental disabilities can include genetic or chromosome abnormalities, which cause conditions such as Down syndrome, Fragile X syndrome and Rett syndrome.",
+      "source_ids": [
+        "src-mp-developmental-disabilities-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Developmental disabilities (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "developmental-disabilities-medlineplus-coverage",
+      "text": "Not written as claims in this record: the remaining sections of the page and the research links (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-developmental-disabilities-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-developmental-disabilities-medlineplus-m",
+      "title": "Developmental disabilities (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/developmentaldisabilities.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1615).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

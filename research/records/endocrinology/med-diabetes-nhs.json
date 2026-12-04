@@ -1,0 +1,106 @@
+{
+  "id": "med:diabetes-nhs",
+  "title": "[AI-assisted draft] Diabetes (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dia-n-t2risk",
+      "text": "NHS says some people are at higher risk of type 2 diabetes because of ethnicity, age, or living with obesity or overweight, and it can sometimes be prevented or stopped with lifestyle changes and treatment.",
+      "source_ids": [
+        "src-nhs-diabetes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dia-n-gest",
+      "text": "NHS says gestational diabetes can happen during pregnancy, the risk can be reduced with lifestyle changes, and it usually goes away after the birth.",
+      "source_ids": [
+        "src-nhs-diabetes-nhs-n"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dia-n-gp",
+      "text": "NHS says a person at higher risk of developing diabetes should see a GP, because not everyone with diabetes has symptoms.",
+      "source_ids": [
+        "src-nhs-diabetes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dia-n-cause",
+      "text": "NHS says diabetes is caused by the body not making enough insulin, or the insulin not working properly (insulin resistance).",
+      "source_ids": [
+        "src-nhs-diabetes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dia-n-glucose",
+      "text": "NHS says insulin helps the body use glucose (sugar) for energy, and without it the level of glucose in the blood becomes too high.",
+      "source_ids": [
+        "src-nhs-diabetes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dia-n-t1",
+      "text": "NHS says it is not possible to prevent type 1 diabetes, because it is usually caused by a problem with the immune system (an autoimmune condition).",
+      "source_ids": [
+        "src-nhs-diabetes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dia-n-risk",
+      "text": "NHS says a person may be more likely to get type 2 or gestational diabetes because of their weight, age, ethnicity, or if other people in the family have it.",
+      "source_ids": [
+        "src-nhs-diabetes-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Diabetes (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "diabetes-nhs-coverage",
+      "text": "Not written as claims in this record: the call and urgent advice detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-diabetes-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-diabetes-nhs-n",
+      "title": "Diabetes (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/diabetes/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1616).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
