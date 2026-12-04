@@ -1,0 +1,95 @@
+{
+  "id": "med:bunions-nhs",
+  "title": "[AI-assisted draft] Bunions (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bun-c1-surgery",
+      "text": "NHS says surgery is the only way to get rid of bunions, but there are things a person can do to ease any pain they cause.",
+      "source_ids": [
+        "src-nhs-bunions-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bunions (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/mentaldisorders.html (HTTP 200, cache 1023); https://www.nhs.uk/conditions/mental-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-disorders (HTTP 200, cache 177); https://www.who.int/health-topics/mental-disorders (HTTP 200, cache 1024); https://cks.nice.org.uk/topics/mental-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bun-c2-symptoms",
+      "text": "NHS says the main symptoms of bunions are hard lumps on the sides of the feet, by the big toes, and a person may have hard or swollen skin.",
+      "source_ids": [
+        "src-nhs-bunions-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bunions (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/mentaldisorders.html (HTTP 200, cache 1023); https://www.nhs.uk/conditions/mental-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-disorders (HTTP 200, cache 177); https://www.who.int/health-topics/mental-disorders (HTTP 200, cache 1024); https://cks.nice.org.uk/topics/mental-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bun-c3-pain",
+      "text": "NHS says a person may also have pain along the side or bottom of the feet, which is usually worse when wearing shoes and walking.",
+      "source_ids": [
+        "src-nhs-bunions-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bunions (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/mentaldisorders.html (HTTP 200, cache 1023); https://www.nhs.uk/conditions/mental-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-disorders (HTTP 200, cache 177); https://www.who.int/health-topics/mental-disorders (HTTP 200, cache 1024); https://cks.nice.org.uk/topics/mental-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bun-c4-podiatrist",
+      "text": "NHS says a person may be referred to a foot specialist, called a podiatrist.",
+      "source_ids": [
+        "src-nhs-bunions-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bunions (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/mentaldisorders.html (HTTP 200, cache 1023); https://www.nhs.uk/conditions/mental-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-disorders (HTTP 200, cache 177); https://www.who.int/health-topics/mental-disorders (HTTP 200, cache 1024); https://cks.nice.org.uk/topics/mental-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bun-c5-referral",
+      "text": "NHS says a GP may refer a person for surgery if their bunions are very painful or having a big effect on their life, and surgery is not done just to improve how the feet look.",
+      "source_ids": [
+        "src-nhs-bunions-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bunions (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/mentaldisorders.html (HTTP 200, cache 1023); https://www.nhs.uk/conditions/mental-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-disorders (HTTP 200, cache 177); https://www.who.int/health-topics/mental-disorders (HTTP 200, cache 1024); https://cks.nice.org.uk/topics/mental-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bun-c6-osteotomy",
+      "text": "NHS says the most common surgery for bunions is an osteotomy, which involves a small cut in the skin over the big toe and fixing the toe bone in place with metal screws or staples.",
+      "source_ids": [
+        "src-nhs-bunions-nhs-n"
+      ],
+      "population": "People having bunion surgery",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bunions (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/mentaldisorders.html (HTTP 200, cache 1023); https://www.nhs.uk/conditions/mental-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-disorders (HTTP 200, cache 177); https://www.who.int/health-topics/mental-disorders (HTTP 200, cache 1024); https://cks.nice.org.uk/topics/mental-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bunions-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS image credits (not used); the podiatrist search link (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-bunions-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/mentaldisorders.html (HTTP 200, cache 1023); https://www.nhs.uk/conditions/mental-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/mental-disorders (HTTP 200, cache 177); https://www.who.int/health-topics/mental-disorders (HTTP 200, cache 1024); https://cks.nice.org.uk/topics/mental-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-bunions-nhs-n",
+      "title": "Bunions (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bunions/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1479).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

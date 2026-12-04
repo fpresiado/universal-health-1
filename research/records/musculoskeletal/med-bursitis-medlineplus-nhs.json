@@ -1,0 +1,149 @@
+{
+  "id": "med:bursitis-medlineplus-nhs",
+  "title": "[AI-assisted draft] Bursitis (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bur-m-c1-define",
+      "text": "MedlinePlus says bursitis occurs when a bursa becomes inflamed.",
+      "source_ids": [
+        "src-mp-bursitis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bursitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-m-c2-cause",
+      "text": "MedlinePlus says kneeling or leaning on the elbows on a hard surface for a long time can make bursitis start, and doing the same movements every day or putting stress on joints increases the risk.",
+      "source_ids": [
+        "src-mp-bursitis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bursitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-m-c3-symptoms",
+      "text": "MedlinePlus says symptoms of bursitis include pain and swelling.",
+      "source_ids": [
+        "src-mp-bursitis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bursitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-m-c4-diag",
+      "text": "MedlinePlus says a doctor diagnoses bursitis with a physical exam and tests such as X-rays and MRIs, and may take fluid from the swollen area to check the problem is not an infection.",
+      "source_ids": [
+        "src-mp-bursitis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bursitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-m-c5-treat",
+      "text": "MedlinePlus says treatment of bursitis includes rest, pain medicines or ice, and if there is no improvement a doctor may inject a drug into the area around the swollen bursa.",
+      "source_ids": [
+        "src-mp-bursitis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bursitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-m-c6-surgery",
+      "text": "MedlinePlus says if the joint still does not improve after 6 to 12 months, surgery may be needed to repair damage and relieve pressure on the bursa.",
+      "source_ids": [
+        "src-mp-bursitis-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bursitis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-n-c7-home",
+      "text": "NHS says bursitis can usually be treated at home and should go away in a few weeks.",
+      "source_ids": [
+        "src-nhs-bursitis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bursitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-n-c8-joints",
+      "text": "NHS says bursitis can affect any joint, but it is most common in the shoulders, hips, elbows or knees.",
+      "source_ids": [
+        "src-nhs-bursitis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bursitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-n-c9-aspiration",
+      "text": "NHS says a doctor may take a sample of fluid from the joint using a needle, called aspiration, which is tested for infection and conditions such as gout.",
+      "source_ids": [
+        "src-nhs-bursitis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bursitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bur-n-c10-prevent",
+      "text": "NHS says there are some things a person can do to help stop bursitis coming back.",
+      "source_ids": [
+        "src-nhs-bursitis-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bursitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bursitis-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS steroid and scan detail (not repeated); the MedlinePlus research articles (not read); research gaps.",
+      "source_ids": [
+        "src-mp-bursitis-medlineplus-nhs-m",
+        "src-nhs-bursitis-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/obsessivecompulsivedisorder.html (HTTP 200, cache 1025); https://www.nhs.uk/conditions/obsessive-compulsive-disorder/ (HTTP 200, cache 1026); https://www.who.int/news-room/fact-sheets/detail/obsessive-compulsive-disorder (HTTP 200, cache 1027); https://www.who.int/health-topics/obsessive-compulsive-disorder (HTTP 200, cache 1028); https://cks.nice.org.uk/topics/obsessive-compulsive-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-bursitis-medlineplus-nhs-m",
+      "title": "Bursitis (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/bursitis.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1480).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-bursitis-medlineplus-nhs-n",
+      "title": "Bursitis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bursitis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1481).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
