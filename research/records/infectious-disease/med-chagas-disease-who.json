@@ -1,0 +1,95 @@
+{
+  "id": "med:chagas-disease-who",
+  "title": "[AI-assisted draft] Chagas disease (American trypanosomiasis) (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ch-c1-def",
+      "text": "WHO says Chagas disease, also known as American trypanosomiasis, is caused by infection with the protozoan parasite Trypanosoma cruzi.",
+      "source_ids": [
+        "src-who-chagas-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Chagas disease (American trypanosomiasis) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c2-transmission",
+      "text": "WHO says Trypanosoma cruzi can be transmitted by triatomine bugs, during pregnancy or birth (congenital), and orally (food-borne).",
+      "source_ids": [
+        "src-who-chagas-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Chagas disease (American trypanosomiasis) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c3-curable",
+      "text": "WHO says Chagas disease is curable if antiparasitic treatment is done early, in the acute phase.",
+      "source_ids": [
+        "src-who-chagas-disease-who-w"
+      ],
+      "population": "People with Chagas disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Chagas disease (American trypanosomiasis) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c4-complications",
+      "text": "WHO says without early diagnosis and treatment, up to a third of people with chronic infection develop cardiac alterations.",
+      "source_ids": [
+        "src-who-chagas-disease-who-w"
+      ],
+      "population": "People with chronic Chagas infection",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Chagas disease (American trypanosomiasis) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c5-estimate",
+      "text": "WHO says approximately 8 million people worldwide are estimated to be infected with Trypanosoma cruzi, leading to more than 10 000 deaths every year.",
+      "source_ids": [
+        "src-who-chagas-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Chagas disease (American trypanosomiasis) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ch-c6-congenital",
+      "text": "WHO says in recent years congenital transmission has become the main route of transmission worldwide, with over 10 000 new cases annually.",
+      "source_ids": [
+        "src-who-chagas-disease-who-w"
+      ],
+      "population": "Pregnant women and newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; the page gives this as a recent trend. Not clinically reviewed. Single source (Chagas disease (American trypanosomiasis) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chagas-disease-who-coverage",
+      "text": "Not written as claims in this record: vector control; treatment regimens; the WHO health-topic page and MedlinePlus page (read, not listed indexes, not used); research gaps.",
+      "source_ids": [
+        "src-who-chagas-disease-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis) (HTTP 200, cache 1082); https://www.nhs.uk/conditions/chagas-disease/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/chagas-disease (HTTP 200, cache 1083); https://medlineplus.gov/chagasdisease.html (HTTP 200, cache 1084); https://www.who.int/health-topics/chagas-disease (HTTP 200, cache 1085); https://cks.nice.org.uk/topics/chagas-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-chagas-disease-who-w",
+      "title": "Chagas disease (American trypanosomiasis) (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1082).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Chagas disease (American trypanosomiasis) (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
