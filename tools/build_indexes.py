@@ -199,6 +199,10 @@ DUPLICATE_PAIRS = [
     ("med:measles-medlineplus-nhs", "med:measles", "X-215"),
     ("med:mers-nhs", "med:mers-who", "X-226"),
     ("med:obesity-medlineplus", "med:obesity-adults", "X-249"),
+    ("med:guillain-barre-who", "med:guillain-barre-nhs", "X-259"),
+    ("med:guillain-barre-who", "med:guillain-barre-syndrome-medlineplus", "X-260"),
+    ("med:ovarian-cyst-nhs", "med:ovarian-cysts-medlineplus", "X-261"),
+    ("med:chagas-disease-medlineplus", "med:chagas-disease-who", "X-272"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -331,6 +335,18 @@ RELATED_PAIRS = [
     ("med:pain-medlineplus", "med:chronic-pain", "X-256"),
     ("med:occupational-health-healthcare-providers-medlineplus", "med:occupational-noise-hearing", "X-257"),
     ("med:pagets-disease-bone-medlineplus", "med:osteoporosis", "X-258"),
+    ("med:osteophyte-nhs", "med:osteoarthritis", "X-262"),
+    ("med:overactive-bladder-medlineplus", "med:urinary-incontinence-nhs", "X-263"),
+    ("med:oesophageal-atresia-nhs", "med:esophagus-disorders-medlineplus", "X-264"),
+    ("med:optic-nerve-disorders-medlineplus", "med:glaucoma", "X-265"),
+    ("med:older-adult-health-medlineplus", "med:older-adult-mental-health-medlineplus", "X-266"),
+    ("med:organ-transplantation-medlineplus", "med:kidney-transplantation-medlineplus", "X-267"),
+    ("med:ovarian-disorders-medlineplus", "med:ovarian-cancer", "X-268"),
+    ("med:organ-donation-medlineplus", "med:blood-transfusion-and-donation-medlineplus", "X-269"),
+    ("med:osteogenesis-imperfecta-medlineplus", "med:osteoporosis", "X-270"),
+    ("med:ovarian-cysts-medlineplus", "med:polycystic-ovary-syndrome", "X-271"),
+    ("med:chagas-disease-medlineplus", "med:trypanosomiasis-human-african-who", "X-273"),
+    ("med:meniscus-tear-nhs", "med:cartilage-disorders-medlineplus", "X-274"),
 ]
 
 

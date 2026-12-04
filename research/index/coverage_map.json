@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "eb3775d",
+ "generated_from_commit": "04c2805",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -1275,8 +1275,10 @@
    "slug": "boils",
    "name": "Boils",
    "url": "https://www.nhs.uk/conditions/boils/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:boils-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6314,8 +6316,10 @@
    "slug": "oesophageal-atresia",
    "name": "Oesophageal atresia and tracheo-oesophageal fistula",
    "url": "https://www.nhs.uk/conditions/oesophageal-atresia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:oesophageal-atresia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6354,8 +6358,10 @@
    "slug": "orf",
    "name": "Orf",
    "url": "https://www.nhs.uk/conditions/orf/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:orf-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6380,8 +6386,10 @@
    "slug": "osteomyelitis",
    "name": "Osteomyelitis",
    "url": "https://www.nhs.uk/conditions/osteomyelitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:osteomyelitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6392,8 +6400,10 @@
    "slug": "osteophyte",
    "name": "Osteophyte (bone spur)",
    "url": "https://www.nhs.uk/conditions/osteophyte/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:osteophyte-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6418,8 +6428,10 @@
    "slug": "otosclerosis",
    "name": "Otosclerosis",
    "url": "https://www.nhs.uk/conditions/otosclerosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:otosclerosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6444,8 +6456,10 @@
    "slug": "ovarian-cyst",
    "name": "Ovarian cyst",
    "url": "https://www.nhs.uk/conditions/ovarian-cyst/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ovarian-cyst-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7364,8 +7378,10 @@
    "slug": "rickets-and-osteomalacia",
    "name": "Osteomalacia, see Rickets and osteomalacia",
    "url": "https://www.nhs.uk/conditions/rickets-and-osteomalacia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:rickets-osteomalacia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8098,8 +8114,10 @@
    "slug": "tailbone-coccyx-pain",
    "name": "Coccyx pain, see Tailbone (coccyx) pain",
    "url": "https://www.nhs.uk/conditions/tailbone-coccyx-pain/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tailbone-coccyx-pain-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -10195,7 +10213,8 @@
    "manual_alias_records": [],
    "title_candidates": [
     "med:guillain-barre-nhs",
-    "med:guillain-barre-syndrome-medlineplus"
+    "med:guillain-barre-syndrome-medlineplus",
+    "med:guillain-barre-who"
    ],
    "safety": "other",
    "body_system": "not classified by keyword rules"
@@ -14601,8 +14620,10 @@
    "slug": "cartilagedisorders",
    "name": "Cartilage Disorders",
    "url": "https://medlineplus.gov/cartilagedisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cartilage-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -14763,12 +14784,12 @@
    "slug": "chagasdisease",
    "name": "Chagas Disease",
    "url": "https://medlineplus.gov/chagasdisease.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:chagas-disease-who"
+   "covered": true,
+   "cited_by": [
+    "med:chagas-disease-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -15337,8 +15358,10 @@
    "slug": "cloning",
    "name": "Cloning",
    "url": "https://medlineplus.gov/cloning.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:cloning-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -15417,8 +15440,10 @@
    "slug": "collapsedlung",
    "name": "Collapsed Lung",
    "url": "https://medlineplus.gov/collapsedlung.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:collapsed-lung-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21592,8 +21617,10 @@
    "slug": "oilspills",
    "name": "Oil Spills",
    "url": "https://medlineplus.gov/oilspills.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:oil-spills-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21604,14 +21631,12 @@
    "slug": "olderadulthealth",
    "name": "Older Adult Health",
    "url": "https://medlineplus.gov/olderadulthealth.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:adolescent-young-adult-health-who",
-    "med:older-adult-mental-health-medlineplus",
-    "med:older-adults-mental-health-who"
+   "covered": true,
+   "cited_by": [
+    "med:older-adult-health-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -21676,8 +21701,10 @@
    "slug": "opticnervedisorders",
    "name": "Optic Nerve Disorders",
    "url": "https://medlineplus.gov/opticnervedisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:optic-nerve-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21702,8 +21729,10 @@
    "slug": "organdonation",
    "name": "Organ Donation",
    "url": "https://medlineplus.gov/organdonation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:organ-donation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21714,8 +21743,10 @@
    "slug": "organtransplantation",
    "name": "Organ Transplantation",
    "url": "https://medlineplus.gov/organtransplantation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:organ-transplantation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21752,8 +21783,10 @@
    "slug": "osteogenesisimperfecta",
    "name": "Osteogenesis Imperfecta",
    "url": "https://medlineplus.gov/osteogenesisimperfecta.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:osteogenesis-imperfecta-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21764,8 +21797,10 @@
    "slug": "osteonecrosis",
    "name": "Osteonecrosis",
    "url": "https://medlineplus.gov/osteonecrosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:osteonecrosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21790,8 +21825,10 @@
    "slug": "ostomy",
    "name": "Ostomy",
    "url": "https://medlineplus.gov/ostomy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ostomy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21816,8 +21853,10 @@
    "slug": "ovariancysts",
    "name": "Ovarian Cysts",
    "url": "https://medlineplus.gov/ovariancysts.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ovarian-cysts-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21828,8 +21867,10 @@
    "slug": "ovariandisorders",
    "name": "Ovarian Disorders",
    "url": "https://medlineplus.gov/ovariandisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ovarian-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21840,8 +21881,10 @@
    "slug": "overactivebladder",
    "name": "Overactive Bladder",
    "url": "https://medlineplus.gov/overactivebladder.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:overactive-bladder-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21866,8 +21909,10 @@
    "slug": "oxygentherapy",
    "name": "Oxygen Therapy",
    "url": "https://medlineplus.gov/oxygentherapy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:oxygen-therapy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -22230,7 +22275,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:optic-nerve-disorders-medlineplus"
+   ],
    "safety": "other",
    "body_system": "nervous system"
   },

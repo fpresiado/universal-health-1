@@ -91,7 +91,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:balanitis-nhs` / `bal-n-c4-tests`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (49 claims)
+## blood tests (52 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -129,6 +129,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:motor-neurone-disease-nhs` / `mnd-n-diag`
 - `med:balance-problems-medlineplus` / `bal-c5-tests`
 - `med:malnutrition-medlineplus-nhs` / `mal-m-diag`
+- `med:rickets-osteomalacia-nhs` / `rk-diag`
 - `med:bile-duct-cancer-medlineplus` / `bd-c4-tests`
 - `med:kidney-stones` / `ks-c3-diagnosis`
 - `med:haemolytic-disease-fetus-newborn` / `hdfn-c2-tests`
@@ -140,6 +141,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lupus-medlineplus-nhs` / `lup-n-test`
 - `med:temporal-arteritis-nhs` / `tar-n-tests`
 - `med:infertility-medlineplus` / `inf-c5-tests`
+- `med:ovarian-cyst-nhs` / `oc-diag`
+- `med:ovarian-cyst-nhs` / `oc-monitor`
 - `med:vaginal-bleeding` / `vb-c3-tests`
 
 ## bone density (7 claims)
@@ -309,11 +312,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## stool test (1 claims)
 - `med:lactose-intolerance-medlineplus-nhs` / `li-m-test`
 
-## ultrasound (28 claims)
+## ultrasound (31 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
+- `med:oesophageal-atresia-nhs` / `oa-diag`
 - `med:hyperparathyroidism-nhs` / `hpt-n-scans`
 - `med:gallstones` / `gs-nice-investigation`
 - `med:gallstones` / `gs-nice-mrcp-eus`
@@ -338,6 +342,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:endometriosis` / `endo-c2-ultrasound`
 - `med:fibroids-nhs` / `fib2-exam`
 - `med:fibroids-nhs` / `fib2-scan`
+- `med:ovarian-cyst-nhs` / `oc-diag`
+- `med:ovarian-cyst-nhs` / `oc-monitor`
 
 ## urine test (4 claims)
 - `med:diabetes-type-1` / `t1d-c5-diagnosis`
@@ -345,10 +351,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 
-## x-ray (20 claims)
+## x-ray (22 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:heart-health-tests-medlineplus` / `hht-c6-cad`
+- `med:oesophageal-atresia-nhs` / `oa-diag`
 - `med:knocked-out-tooth-nhs` / `kot-n-treat`
 - `med:hiatal-hernia-medlineplus` / `hia-c7-dx`
 - `med:hirschsprungs-disease-nhs` / `hir-n-xray`
@@ -360,6 +367,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:foot-drop-nhs` / `fd2-refer`
 - `med:joint-hypermobility-syndrome-nhs` / `jhs-n-tests`
 - `med:kyphosis-nhs` / `kyp-n-tests`
+- `med:osteophyte-nhs` / `osp-often`
 - `med:rheumatoid-arthritis` / `ra-g3-target-remission-high-risk`
 - `med:ct-scans-medlineplus` / `ct-c1-define`
 - `med:mammography-medlineplus` / `mam-m-def`

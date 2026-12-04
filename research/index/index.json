@@ -891,6 +891,11 @@
    "title": "Body weight (MedlinePlus)"
   },
   {
+   "file": "research/records/dermatology/med-boils-nhs.json",
+   "record": "med:boils-nhs",
+   "title": "Boils (NHS)"
+  },
+  {
    "file": "research/records/oncology/med-bone-cancer-medlineplus.json",
    "record": "med:bone-cancer-medlineplus",
    "title": "Bone cancer (MedlinePlus)"
@@ -1271,6 +1276,11 @@
    "title": "Carpal tunnel syndrome (MedlinePlus, NHS)"
   },
   {
+   "file": "research/records/musculoskeletal/med-cartilage-disorders-medlineplus.json",
+   "record": "med:cartilage-disorders-medlineplus",
+   "title": "Cartilage Disorders (MedlinePlus)"
+  },
+  {
    "file": "research/records/ophthalmology-ent/med-cataract.json",
    "record": "med:cataract",
    "title": "Cataract: definition, symptoms, causes and risk factors, diagnosis, treatment overview, outlook and driving, prevention"
@@ -1329,6 +1339,11 @@
    "file": "research/records/infectious-disease/med-chagas-disease-who.json",
    "record": "med:chagas-disease-who",
    "title": "Chagas disease (American trypanosomiasis) (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-chagas-disease-medlineplus.json",
+   "record": "med:chagas-disease-medlineplus",
+   "title": "Chagas Disease (MedlinePlus)"
   },
   {
    "file": "research/records/neurological/med-charcot-marie-tooth-disease-medlineplus-nhs.json",
@@ -1651,6 +1666,11 @@
    "title": "Clinical trials (MedlinePlus)"
   },
   {
+   "file": "research/records/genetics/med-cloning-medlineplus.json",
+   "record": "med:cloning-medlineplus",
+   "title": "Cloning (MedlinePlus)"
+  },
+  {
    "file": "research/records/infectious-disease/med-c-difficile-nhs.json",
    "record": "med:c-difficile-nhs",
    "title": "Clostridioides difficile (C. diff) infection (NHS)"
@@ -1694,6 +1714,11 @@
    "file": "research/records/adolescent-paediatric/med-colic-nhs.json",
    "record": "med:colic-nhs",
    "title": "Colic (NHS)"
+  },
+  {
+   "file": "research/records/lungs-and-breathing/med-collapsed-lung-medlineplus.json",
+   "record": "med:collapsed-lung-medlineplus",
+   "title": "Collapsed Lung (MedlinePlus)"
   },
   {
    "file": "research/records/gastroenterology/med-colonic-polyps-medlineplus.json",
@@ -3239,6 +3264,11 @@
    "file": "research/records/neurological/med-guillain-barre-syndrome-medlineplus.json",
    "record": "med:guillain-barre-syndrome-medlineplus",
    "title": "Guillain-Barré syndrome (MedlinePlus)"
+  },
+  {
+   "file": "research/records/neurological/med-guillain-barre-who.json",
+   "record": "med:guillain-barre-who",
+   "title": "Guillain-Barré syndrome (WHO)"
   },
   {
    "file": "research/records/dental-oral-health/med-gum-disease.json",
@@ -5191,6 +5221,21 @@
    "title": "Oedema (swollen ankles, feet and legs) (NHS)"
   },
   {
+   "file": "research/records/congenital-genetic/med-oesophageal-atresia-nhs.json",
+   "record": "med:oesophageal-atresia-nhs",
+   "title": "Oesophageal atresia and tracheo-oesophageal fistula (NHS)"
+  },
+  {
+   "file": "research/records/environmental-health/med-oil-spills-medlineplus.json",
+   "record": "med:oil-spills-medlineplus",
+   "title": "Oil Spills (MedlinePlus)"
+  },
+  {
+   "file": "research/records/geriatric/med-older-adult-health-medlineplus.json",
+   "record": "med:older-adult-health-medlineplus",
+   "title": "Older Adult Health (MedlinePlus)"
+  },
+  {
    "file": "research/records/mental-health/med-older-adult-mental-health-medlineplus.json",
    "record": "med:older-adult-mental-health-medlineplus",
    "title": "Older adult mental health (MedlinePlus)"
@@ -5226,6 +5271,11 @@
    "title": "Opioids and opioid use disorder"
   },
   {
+   "file": "research/records/ophthalmology/med-optic-nerve-disorders-medlineplus.json",
+   "record": "med:optic-nerve-disorders-medlineplus",
+   "title": "Optic Nerve Disorders (MedlinePlus)"
+  },
+  {
    "file": "research/records/oncology/med-oral-cancer-medlineplus.json",
    "record": "med:oral-cancer-medlineplus",
    "title": "Oral cancer (MedlinePlus)"
@@ -5251,6 +5301,21 @@
    "title": "Oral thrush (NHS)"
   },
   {
+   "file": "research/records/infectious-disease/med-orf-nhs.json",
+   "record": "med:orf-nhs",
+   "title": "Orf (NHS)"
+  },
+  {
+   "file": "research/records/health-systems/med-organ-donation-medlineplus.json",
+   "record": "med:organ-donation-medlineplus",
+   "title": "Organ Donation (MedlinePlus)"
+  },
+  {
+   "file": "research/records/health-systems/med-organ-transplantation-medlineplus.json",
+   "record": "med:organ-transplantation-medlineplus",
+   "title": "Organ Transplantation (MedlinePlus)"
+  },
+  {
    "file": "research/records/infectious-disease/med-oropouche-virus-disease-who.json",
    "record": "med:oropouche-virus-disease-who",
    "title": "Oropouche virus disease (WHO fact sheet)"
@@ -5266,9 +5331,39 @@
    "title": "Osteoarthritis: definition, burden, symptoms, diagnosis, risk factors, treatment overview, prevention"
   },
   {
+   "file": "research/records/congenital-genetic/med-osteogenesis-imperfecta-medlineplus.json",
+   "record": "med:osteogenesis-imperfecta-medlineplus",
+   "title": "Osteogenesis Imperfecta (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-osteomyelitis-nhs.json",
+   "record": "med:osteomyelitis-nhs",
+   "title": "Osteomyelitis (NHS)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-osteonecrosis-medlineplus.json",
+   "record": "med:osteonecrosis-medlineplus",
+   "title": "Osteonecrosis (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-osteophyte-nhs.json",
+   "record": "med:osteophyte-nhs",
+   "title": "Osteophyte (bone spur) (NHS)"
+  },
+  {
    "file": "research/records/musculoskeletal/med-osteoporosis.json",
    "record": "med:osteoporosis",
    "title": "Osteoporosis: weak bones, silent course, common fracture sites and risk groups (NHS, MedlinePlus)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-ostomy-medlineplus.json",
+   "record": "med:ostomy-medlineplus",
+   "title": "Ostomy (MedlinePlus)"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-otosclerosis-nhs.json",
+   "record": "med:otosclerosis-nhs",
+   "title": "Otosclerosis (NHS)"
   },
   {
    "file": "research/records/oncology/med-ovarian-cancer.json",
@@ -5276,14 +5371,39 @@
    "title": "Ovarian cancer: symptoms, late diagnosis, types and related cancers (NHS, CDC, MedlinePlus)"
   },
   {
+   "file": "research/records/womens-health/med-ovarian-cyst-nhs.json",
+   "record": "med:ovarian-cyst-nhs",
+   "title": "Ovarian cyst (NHS)"
+  },
+  {
+   "file": "research/records/womens-health/med-ovarian-cysts-medlineplus.json",
+   "record": "med:ovarian-cysts-medlineplus",
+   "title": "Ovarian Cysts (MedlinePlus)"
+  },
+  {
+   "file": "research/records/womens-health/med-ovarian-disorders-medlineplus.json",
+   "record": "med:ovarian-disorders-medlineplus",
+   "title": "Ovarian Disorders (MedlinePlus)"
+  },
+  {
    "file": "research/records/pharmacology-toxicology/med-over-the-counter-medicines.json",
    "record": "med:over-the-counter-medicines",
    "title": "Over-the-counter medicines"
   },
   {
+   "file": "research/records/kidneys-and-urinary/med-overactive-bladder-medlineplus.json",
+   "record": "med:overactive-bladder-medlineplus",
+   "title": "Overactive Bladder (MedlinePlus)"
+  },
+  {
    "file": "research/records/nutrition/med-obesity-children-young-people.json",
    "record": "med:obesity-children-young-people",
    "title": "Overweight and obesity in children and young people: behavioural interventions (NICE NG246)"
+  },
+  {
+   "file": "research/records/lungs-and-breathing/med-oxygen-therapy-medlineplus.json",
+   "record": "med:oxygen-therapy-medlineplus",
+   "title": "Oxygen Therapy (MedlinePlus)"
   },
   {
    "file": "research/records/environmental-health/med-ozone-medlineplus.json",
@@ -5661,6 +5781,11 @@
    "title": "Rheumatoid arthritis: definition, burden, symptoms, causes and risk, prevention, treatment overview, complications"
   },
   {
+   "file": "research/records/nutrition/med-rickets-osteomalacia-nhs.json",
+   "record": "med:rickets-osteomalacia-nhs",
+   "title": "Rickets and osteomalacia (NHS)"
+  },
+  {
    "file": "research/records/infectious-disease/med-rift-valley-fever-who.json",
    "record": "med:rift-valley-fever-who",
    "title": "Rift Valley fever (WHO fact sheet)"
@@ -5964,6 +6089,11 @@
    "file": "research/records/infectious-disease/med-taeniasis-cysticercosis-who.json",
    "record": "med:taeniasis-cysticercosis-who",
    "title": "Taeniasis and cysticercosis (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-tailbone-coccyx-pain-nhs.json",
+   "record": "med:tailbone-coccyx-pain-nhs",
+   "title": "Tailbone (coccyx) pain (NHS)"
   },
   {
    "file": "research/records/mental-health/med-teen-depression-medlineplus.json",
@@ -6593,6 +6723,18 @@
    "shared_sources": []
   },
   {
+   "a": "med:chagas-disease-medlineplus",
+   "b": "med:chagas-disease-who",
+   "reason": "duplicate topic; both kept (X-272)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:chagas-disease-medlineplus",
+   "b": "med:trypanosomiasis-human-african-who",
+   "reason": "related topic; cross-reference only (X-273)",
+   "shared_sources": []
+  },
+  {
    "a": "med:chickenpox-nhs",
    "b": "med:chickenpox-medlineplus",
    "reason": "duplicate topic; both kept (X-169)",
@@ -7052,6 +7194,18 @@
    "a": "med:guillain-barre-syndrome-medlineplus",
    "b": "med:guillain-barre-nhs",
    "reason": "duplicate topic; both kept (X-131)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:guillain-barre-who",
+   "b": "med:guillain-barre-nhs",
+   "reason": "duplicate topic; both kept (X-259)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:guillain-barre-who",
+   "b": "med:guillain-barre-syndrome-medlineplus",
+   "reason": "duplicate topic; both kept (X-260)",
    "shared_sources": []
   },
   {
@@ -7693,6 +7847,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:meniscus-tear-nhs",
+   "b": "med:cartilage-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-274)",
+   "shared_sources": []
+  },
+  {
    "a": "med:menopause",
    "b": "med:menopause-medlineplus",
    "reason": "duplicate topic; both kept (X-51)",
@@ -7914,6 +8074,72 @@
    "a": "med:occupational-health-healthcare-providers-medlineplus",
    "b": "med:occupational-noise-hearing",
    "reason": "related topic; cross-reference only (X-257)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:oesophageal-atresia-nhs",
+   "b": "med:esophagus-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-264)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:older-adult-health-medlineplus",
+   "b": "med:older-adult-mental-health-medlineplus",
+   "reason": "related topic; cross-reference only (X-266)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:optic-nerve-disorders-medlineplus",
+   "b": "med:glaucoma",
+   "reason": "related topic; cross-reference only (X-265)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:organ-donation-medlineplus",
+   "b": "med:blood-transfusion-and-donation-medlineplus",
+   "reason": "related topic; cross-reference only (X-269)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:organ-transplantation-medlineplus",
+   "b": "med:kidney-transplantation-medlineplus",
+   "reason": "related topic; cross-reference only (X-267)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:osteogenesis-imperfecta-medlineplus",
+   "b": "med:osteoporosis",
+   "reason": "related topic; cross-reference only (X-270)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:osteophyte-nhs",
+   "b": "med:osteoarthritis",
+   "reason": "related topic; cross-reference only (X-262)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:ovarian-cyst-nhs",
+   "b": "med:ovarian-cysts-medlineplus",
+   "reason": "duplicate topic; both kept (X-261)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:ovarian-cysts-medlineplus",
+   "b": "med:polycystic-ovary-syndrome",
+   "reason": "related topic; cross-reference only (X-271)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:ovarian-disorders-medlineplus",
+   "b": "med:ovarian-cancer",
+   "reason": "related topic; cross-reference only (X-268)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:overactive-bladder-medlineplus",
+   "b": "med:urinary-incontinence-nhs",
+   "reason": "related topic; cross-reference only (X-263)",
    "shared_sources": []
   },
   {
@@ -9373,6 +9599,8 @@
    "med:gaucher-disease-medlineplus",
    "med:haemophilia",
    "med:hereditary-haemorrhagic-telangiectasia",
+   "med:oesophageal-atresia-nhs",
+   "med:osteogenesis-imperfecta-medlineplus",
    "med:restricted-growth-nhs",
    "med:thalassaemia"
   ],
@@ -9402,6 +9630,7 @@
    "med:atopic-eczema",
    "med:birthmarks-medlineplus-nhs",
    "med:blisters-medlineplus-nhs",
+   "med:boils-nhs",
    "med:bowens-disease-nhs",
    "med:bullous-pemphigoid-nhs",
    "med:chilblains-nhs",
@@ -9459,7 +9688,8 @@
    "med:menieres-disease-medlineplus",
    "med:motion-sickness-medlineplus-nhs",
    "med:nose-injuries-medlineplus",
-   "med:nosebleed-nhs"
+   "med:nosebleed-nhs",
+   "med:otosclerosis-nhs"
   ],
   "emergency-injury": [
    "med:acid-and-chemical-burns",
@@ -9563,6 +9793,7 @@
    "med:electromagnetic-fields-medlineplus",
    "med:indoor-air-pollution-medlineplus",
    "med:molds-medlineplus",
+   "med:oil-spills-medlineplus",
    "med:ozone-medlineplus",
    "med:wildfires-medlineplus-who"
   ],
@@ -9669,6 +9900,7 @@
    "med:irritable-bowel-syndrome",
    "med:mycotoxins-who",
    "med:natural-toxins-who",
+   "med:ostomy-medlineplus",
    "med:piles-haemorrhoids-nhs",
    "med:reflux-in-children",
    "med:reflux-in-infants",
@@ -9681,6 +9913,7 @@
    "med:androgen-insensitivity-syndrome-nhs",
    "med:angelman-syndrome-nhs",
    "med:ataxia-telangiectasia-medlineplus",
+   "med:cloning-medlineplus",
    "med:cystic-fibrosis-medlineplus",
    "med:differences-in-sex-development-nhs",
    "med:ehlers-danlos-syndromes-eds-nhs",
@@ -9704,6 +9937,7 @@
    "med:frontotemporal-dementia",
    "med:lewy-body-dementia-medlineplus",
    "med:nutrition-older-adults-medlineplus",
+   "med:older-adult-health-medlineplus",
    "med:vascular-dementia"
   ],
   "haematology": [
@@ -9754,6 +9988,8 @@
    "med:medical-ethics-medlineplus",
    "med:medicare-medlineplus",
    "med:nursing-homes-medlineplus",
+   "med:organ-donation-medlineplus",
+   "med:organ-transplantation-medlineplus",
    "med:universal-health-coverage-who",
    "med:urban-health-who"
   ],
@@ -9835,6 +10071,7 @@
    "med:candidiasis-who",
    "med:cellulitis-medlineplus",
    "med:cellulitis-nhs",
+   "med:chagas-disease-medlineplus",
    "med:chagas-disease-who",
    "med:chickenpox-medlineplus",
    "med:chickenpox-nhs",
@@ -9949,7 +10186,9 @@
    "med:onchocerciasis-who",
    "med:one-health-who",
    "med:oral-thrush-nhs",
+   "med:orf-nhs",
    "med:oropouche-virus-disease-who",
+   "med:osteomyelitis-nhs",
    "med:plague-medlineplus",
    "med:plague-who",
    "med:post-covid-19-condition-who",
@@ -10003,6 +10242,7 @@
    "med:kidney-infection-nhs",
    "med:kidney-tests-medlineplus",
    "med:kidney-transplantation-medlineplus",
+   "med:overactive-bladder-medlineplus",
    "med:urinary-incontinence-nhs"
   ],
   "lifestyle": [
@@ -10016,10 +10256,12 @@
    "med:bronchitis-nhs",
    "med:chest-infection-nhs",
    "med:chronic-bronchitis-medlineplus",
+   "med:collapsed-lung-medlineplus",
    "med:emphysema-medlineplus",
    "med:interstitial-lung-diseases-medlineplus",
    "med:lung-diseases-medlineplus",
-   "med:lung-transplantation-medlineplus"
+   "med:lung-transplantation-medlineplus",
+   "med:oxygen-therapy-medlineplus"
   ],
   "mens-health": [
    "med:benign-prostatic-hyperplasia-alpha-blockers",
@@ -10128,6 +10370,7 @@
    "med:bunions-nhs",
    "med:bursitis-medlineplus-nhs",
    "med:carpal-tunnel-syndrome-medlineplus-nhs",
+   "med:cartilage-disorders-medlineplus",
    "med:cervical-spondylosis-nhs",
    "med:compartment-syndrome-nhs",
    "med:costochondritis-nhs",
@@ -10169,9 +10412,12 @@
    "med:mortons-neuroma-nhs",
    "med:osteoarthritis-who",
    "med:osteoarthritis",
+   "med:osteonecrosis-medlineplus",
+   "med:osteophyte-nhs",
    "med:osteoporosis",
    "med:pagets-disease-bone-medlineplus",
-   "med:rheumatoid-arthritis"
+   "med:rheumatoid-arthritis",
+   "med:tailbone-coccyx-pain-nhs"
   ],
   "neurological": [
    "med:alzheimers-disease",
@@ -10202,6 +10448,7 @@
    "med:face-blindness-nhs",
    "med:guillain-barre-nhs",
    "med:guillain-barre-syndrome-medlineplus",
+   "med:guillain-barre-who",
    "med:headache-disorders",
    "med:hereditary-spastic-paraplegia-nhs",
    "med:huntingtons-disease-medlineplus-nhs",
@@ -10263,6 +10510,7 @@
    "med:obesity-in-children",
    "med:obesity-medlineplus",
    "med:pregnancy-and-nutrition",
+   "med:rickets-osteomalacia-nhs",
    "med:sodium-reduction-who",
    "med:toddler-nutrition",
    "med:trans-fat-who"
@@ -10357,6 +10605,7 @@
    "med:lazy-eye-nhs",
    "med:long-sightedness-nhs",
    "med:macular-hole-nhs",
+   "med:optic-nerve-disorders-medlineplus",
    "med:retinal-ocular-migraine-nhs"
   ],
   "ophthalmology-ent": [
@@ -10632,6 +10881,9 @@
    "med:menopause",
    "med:menstrual-health-who",
    "med:menstruation-medlineplus",
+   "med:ovarian-cyst-nhs",
+   "med:ovarian-cysts-medlineplus",
+   "med:ovarian-disorders-medlineplus",
    "med:polycystic-ovary-syndrome",
    "med:vaginal-bleeding"
   ]
@@ -10973,6 +11225,10 @@
    {
     "claim": "mort-n-self",
     "record": "med:mortons-neuroma-nhs"
+   },
+   {
+    "claim": "tb-treat",
+    "record": "med:tailbone-coccyx-pain-nhs"
    },
    {
     "claim": "ch-c7-painkillers",
@@ -11639,6 +11895,26 @@
    {
     "claim": "pn-c3-folic",
     "record": "med:pregnancy-and-nutrition"
+   },
+   {
+    "claim": "rk-cause",
+    "record": "med:rickets-osteomalacia-nhs"
+   },
+   {
+    "claim": "rk-sun",
+    "record": "med:rickets-osteomalacia-nhs"
+   },
+   {
+    "claim": "rk-prev",
+    "record": "med:rickets-osteomalacia-nhs"
+   },
+   {
+    "claim": "rk-uk",
+    "record": "med:rickets-osteomalacia-nhs"
+   },
+   {
+    "claim": "rickets-osteomalacia-nhs-coverage",
+    "record": "med:rickets-osteomalacia-nhs"
    },
    {
     "claim": "mc-c5-causes-and-risk-factors",
@@ -12439,6 +12715,14 @@
    {
     "claim": "ds-c2-development",
     "record": "med:down-syndrome"
+   },
+   {
+    "claim": "oa-feed",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "oa-outlook",
+    "record": "med:oesophageal-atresia-nhs"
    },
    {
     "claim": "rg-c3-gp",
@@ -14467,6 +14751,26 @@
     "record": "med:gaucher-disease-medlineplus"
    },
    {
+    "claim": "oa-swallow",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "oa-cause",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "oa-recur",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "oa-surg",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "oa-feed",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
     "claim": "cdh-c1-start",
     "record": "med:child-dental-health"
    },
@@ -14649,6 +14953,10 @@
    {
     "claim": "cand-c4-oral",
     "record": "med:candidiasis-who"
+   },
+   {
+    "claim": "ch-spread",
+    "record": "med:chagas-disease-medlineplus"
    },
    {
     "claim": "chk-c7-serious",
@@ -15753,6 +16061,10 @@
     "record": "med:osteoarthritis"
    },
    {
+    "claim": "on-age",
+    "record": "med:osteonecrosis-medlineplus"
+   },
+   {
     "claim": "osp-pm-nogg-2022",
     "record": "med:osteoporosis"
    },
@@ -15935,6 +16247,10 @@
    {
     "claim": "mas-n-who",
     "record": "med:mastitis-nhs"
+   },
+   {
+    "claim": "oc2-pcos",
+    "record": "med:ovarian-cysts-medlineplus"
    }
   ],
   "older adults": [
@@ -16001,6 +16317,10 @@
    {
     "claim": "cleft-m-c6-later",
     "record": "med:cleft-lip-and-palate-medlineplus-nhs"
+   },
+   {
+    "claim": "oa-outlook",
+    "record": "med:oesophageal-atresia-nhs"
    },
    {
     "claim": "p3-not-covered-a6",
@@ -16195,6 +16515,10 @@
     "record": "med:nutrition-older-adults-medlineplus"
    },
    {
+    "claim": "oah-normal",
+    "record": "med:older-adult-health-medlineplus"
+   },
+   {
     "claim": "amy-c7-attr",
     "record": "med:amyloidosis-medlineplus-nhs"
    },
@@ -16245,6 +16569,10 @@
    {
     "claim": "nh-any",
     "record": "med:nursing-homes-medlineplus"
+   },
+   {
+    "claim": "od-card",
+    "record": "med:organ-donation-medlineplus"
    },
    {
     "claim": "kd-m-age",
@@ -16955,6 +17283,10 @@
    {
     "claim": "fs-c3-risk",
     "record": "med:flu-shot-medlineplus"
+   },
+   {
+    "claim": "ch-spread",
+    "record": "med:chagas-disease-medlineplus"
    },
    {
     "claim": "ch-c2-transmission",
@@ -17845,6 +18177,18 @@
     "record": "med:menstruation-medlineplus"
    },
    {
+    "claim": "oc-fert",
+    "record": "med:ovarian-cyst-nhs"
+   },
+   {
+    "claim": "od-ovu",
+    "record": "med:ovarian-disorders-medlineplus"
+   },
+   {
+    "claim": "od-treat",
+    "record": "med:ovarian-disorders-medlineplus"
+   },
+   {
     "claim": "vb-c5-coverage",
     "record": "med:vaginal-bleeding"
    }
@@ -18205,6 +18549,10 @@
    {
     "claim": "oa-c5-risk-factors",
     "record": "med:osteoarthritis"
+   },
+   {
+    "claim": "on-age",
+    "record": "med:osteonecrosis-medlineplus"
    },
    {
     "claim": "ost-c4-risk",
@@ -18769,6 +19117,18 @@
    {
     "claim": "menst-m-pms",
     "record": "med:menstruation-medlineplus"
+   },
+   {
+    "claim": "oc2-harm",
+    "record": "med:ovarian-cysts-medlineplus"
+   },
+   {
+    "claim": "oc2-pcos",
+    "record": "med:ovarian-cysts-medlineplus"
+   },
+   {
+    "claim": "od-func",
+    "record": "med:ovarian-disorders-medlineplus"
    },
    {
     "claim": "pcos-c1-definition",
@@ -19758,6 +20118,24 @@
    "title": "Hereditary haemorrhagic telangiectasia"
   },
   {
+   "claims": 11,
+   "file": "research/records/congenital-genetic/med-oesophageal-atresia-nhs.json",
+   "folder": "congenital-genetic",
+   "id": "med:oesophageal-atresia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Oesophageal atresia and tracheo-oesophageal fistula (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/congenital-genetic/med-osteogenesis-imperfecta-medlineplus.json",
+   "folder": "congenital-genetic",
+   "id": "med:osteogenesis-imperfecta-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Osteogenesis Imperfecta (MedlinePlus)"
+  },
+  {
    "claims": 10,
    "file": "research/records/congenital-genetic/med-restricted-growth-nhs.json",
    "folder": "congenital-genetic",
@@ -19981,6 +20359,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Blisters (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dermatology/med-boils-nhs.json",
+   "folder": "dermatology",
+   "id": "med:boils-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Boils (NHS)"
   },
   {
    "claims": 8,
@@ -20485,6 +20872,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Nosebleed (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/ear-nose-throat/med-otosclerosis-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:otosclerosis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Otosclerosis (NHS)"
   },
   {
    "claims": 6,
@@ -21322,6 +21718,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Molds (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/environmental-health/med-oil-spills-medlineplus.json",
+   "folder": "environmental-health",
+   "id": "med:oil-spills-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Oil Spills (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -22207,6 +22612,15 @@
   },
   {
    "claims": 8,
+   "file": "research/records/gastrointestinal/med-ostomy-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:ostomy-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ostomy (MedlinePlus)"
+  },
+  {
+   "claims": 8,
    "file": "research/records/gastrointestinal/med-piles-haemorrhoids-nhs.json",
    "folder": "gastrointestinal",
    "id": "med:piles-haemorrhoids-nhs",
@@ -22294,6 +22708,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Ataxia telangiectasia (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/genetics/med-cloning-medlineplus.json",
+   "folder": "genetics",
+   "id": "med:cloning-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Cloning (MedlinePlus)"
   },
   {
    "claims": 9,
@@ -22483,6 +22906,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Nutrition for Older Adults (MedlinePlus)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/geriatric/med-older-adult-health-medlineplus.json",
+   "folder": "geriatric",
+   "id": "med:older-adult-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Older Adult Health (MedlinePlus)"
   },
   {
    "claims": 3,
@@ -22879,6 +23311,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Nursing Homes (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/health-systems/med-organ-donation-medlineplus.json",
+   "folder": "health-systems",
+   "id": "med:organ-donation-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Organ Donation (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/health-systems/med-organ-transplantation-medlineplus.json",
+   "folder": "health-systems",
+   "id": "med:organ-transplantation-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Organ Transplantation (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -23518,6 +23968,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Cellulitis (NHS)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/infectious-disease/med-chagas-disease-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:chagas-disease-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Chagas Disease (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -24546,6 +25005,15 @@
    "title": "Oral thrush (NHS)"
   },
   {
+   "claims": 10,
+   "file": "research/records/infectious-disease/med-orf-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:orf-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Orf (NHS)"
+  },
+  {
    "claims": 8,
    "file": "research/records/infectious-disease/med-oropouche-virus-disease-who.json",
    "folder": "infectious-disease",
@@ -24553,6 +25021,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Oropouche virus disease (WHO fact sheet)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-osteomyelitis-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:osteomyelitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Osteomyelitis (NHS)"
   },
   {
    "claims": 7,
@@ -24996,6 +25473,15 @@
    "title": "Kidney transplantation (MedlinePlus)"
   },
   {
+   "claims": 7,
+   "file": "research/records/kidneys-and-urinary/med-overactive-bladder-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:overactive-bladder-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Overactive Bladder (MedlinePlus)"
+  },
+  {
    "claims": 8,
    "file": "research/records/kidneys-and-urinary/med-urinary-incontinence-nhs.json",
    "folder": "kidneys-and-urinary",
@@ -25077,6 +25563,15 @@
    "title": "Chronic bronchitis (MedlinePlus)"
   },
   {
+   "claims": 9,
+   "file": "research/records/lungs-and-breathing/med-collapsed-lung-medlineplus.json",
+   "folder": "lungs-and-breathing",
+   "id": "med:collapsed-lung-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Collapsed Lung (MedlinePlus)"
+  },
+  {
    "claims": 8,
    "file": "research/records/lungs-and-breathing/med-emphysema-medlineplus.json",
    "folder": "lungs-and-breathing",
@@ -25111,6 +25606,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Lung Transplantation (MedlinePlus)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/lungs-and-breathing/med-oxygen-therapy-medlineplus.json",
+   "folder": "lungs-and-breathing",
+   "id": "med:oxygen-therapy-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Oxygen Therapy (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -26013,6 +26517,15 @@
    "title": "Carpal tunnel syndrome (MedlinePlus, NHS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/musculoskeletal/med-cartilage-disorders-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:cartilage-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Cartilage Disorders (MedlinePlus)"
+  },
+  {
    "claims": 9,
    "file": "research/records/musculoskeletal/med-cervical-spondylosis-nhs.json",
    "folder": "musculoskeletal",
@@ -26382,6 +26895,24 @@
    "title": "Osteoarthritis: definition, burden, symptoms, diagnosis, risk factors, treatment overview, prevention"
   },
   {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-osteonecrosis-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:osteonecrosis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Osteonecrosis (MedlinePlus)"
+  },
+  {
+   "claims": 6,
+   "file": "research/records/musculoskeletal/med-osteophyte-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:osteophyte-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Osteophyte (bone spur) (NHS)"
+  },
+  {
    "claims": 6,
    "file": "research/records/musculoskeletal/med-osteoporosis.json",
    "folder": "musculoskeletal",
@@ -26407,6 +26938,15 @@
    "proposed_folder": null,
    "sources": 4,
    "title": "Rheumatoid arthritis: definition, burden, symptoms, causes and risk, prevention, treatment overview, complications"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-tailbone-coccyx-pain-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:tailbone-coccyx-pain-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tailbone (coccyx) pain (NHS)"
   },
   {
    "claims": 4,
@@ -26659,6 +27199,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Guillain-Barré syndrome (MedlinePlus)"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/neurological/med-guillain-barre-who.json",
+   "folder": "neurological",
+   "id": "med:guillain-barre-who",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Guillain-Barré syndrome (WHO)"
   },
   {
    "claims": 5,
@@ -27172,6 +27721,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Pregnancy and nutrition"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/nutrition/med-rickets-osteomalacia-nhs.json",
+   "folder": "nutrition",
+   "id": "med:rickets-osteomalacia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Rickets and osteomalacia (NHS)"
   },
   {
    "claims": 8,
@@ -28054,6 +28612,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Macular hole (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/ophthalmology/med-optic-nerve-disorders-medlineplus.json",
+   "folder": "ophthalmology",
+   "id": "med:optic-nerve-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Optic Nerve Disorders (MedlinePlus)"
   },
   {
    "claims": 8,
@@ -30099,6 +30666,33 @@
    "title": "Menstruation (MedlinePlus)"
   },
   {
+   "claims": 9,
+   "file": "research/records/womens-health/med-ovarian-cyst-nhs.json",
+   "folder": "womens-health",
+   "id": "med:ovarian-cyst-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ovarian cyst (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/womens-health/med-ovarian-cysts-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:ovarian-cysts-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ovarian Cysts (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/womens-health/med-ovarian-disorders-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:ovarian-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ovarian Disorders (MedlinePlus)"
+  },
+  {
    "claims": 4,
    "file": "research/records/womens-health/med-polycystic-ovary-syndrome.json",
    "folder": "womens-health",
@@ -30394,6 +30988,10 @@
     "record": "med:hereditary-haemorrhagic-telangiectasia"
    },
    {
+    "claim": "oa-risk",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
     "claim": "oh2-c6-periodontal",
     "record": "med:oral-health-who"
    },
@@ -30668,6 +31266,10 @@
    {
     "claim": "menst-m-talk",
     "record": "med:menstruation-medlineplus"
+   },
+   {
+    "claim": "oc2-surg",
+    "record": "med:ovarian-cysts-medlineplus"
    },
    {
     "claim": "vb-c1-def",
@@ -31142,6 +31744,10 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "ob-eyes",
+    "record": "med:overactive-bladder-medlineplus"
+   },
+   {
     "claim": "oou-c1-types",
     "record": "med:opioids-and-opioid-use-disorder"
    },
@@ -31364,6 +31970,10 @@
    {
     "claim": "mal-m-symp",
     "record": "med:malabsorption-syndromes-medlineplus"
+   },
+   {
+    "claim": "ch-early",
+    "record": "med:chagas-disease-medlineplus"
    },
    {
     "claim": "mal-m-symp",
@@ -31924,6 +32534,10 @@
     "record": "med:campylobacter-infections-medlineplus"
    },
    {
+    "claim": "ch-early",
+    "record": "med:chagas-disease-medlineplus"
+   },
+   {
     "claim": "ecoli-c6-symptoms",
     "record": "med:e-coli-infections-medlineplus"
    },
@@ -32152,6 +32766,10 @@
    {
     "claim": "cell-c3-sym",
     "record": "med:cellulitis-medlineplus"
+   },
+   {
+    "claim": "ch-early",
+    "record": "med:chagas-disease-medlineplus"
    },
    {
     "claim": "chk-c4-other",
@@ -32534,6 +33152,10 @@
    {
     "claim": "ei-n-sight",
     "record": "med:eye-injuries-nhs"
+   },
+   {
+    "claim": "ch-early",
+    "record": "med:chagas-disease-medlineplus"
    },
    {
     "claim": "chk-c4-other",
@@ -33602,6 +34224,10 @@
     "record": "med:gaucher-disease-medlineplus"
    },
    {
+    "claim": "oi-treat",
+    "record": "med:osteogenesis-imperfecta-medlineplus"
+   },
+   {
     "claim": "can-c5-relief",
     "record": "med:canker-sores-medlineplus"
    },
@@ -33990,6 +34616,10 @@
     "record": "med:oropouche-virus-disease-who"
    },
    {
+    "claim": "om-sympt",
+    "record": "med:osteomyelitis-nhs"
+   },
+   {
     "claim": "pcc-c3-symptoms",
     "record": "med:post-covid-19-condition-who"
    },
@@ -34116,6 +34746,10 @@
    {
     "claim": "cts-n-c11-painkillers",
     "record": "med:carpal-tunnel-syndrome-medlineplus-nhs"
+   },
+   {
+    "claim": "cd-injured",
+    "record": "med:cartilage-disorders-medlineplus"
    },
    {
     "claim": "cs-c5-medicine",
@@ -34386,6 +35020,14 @@
     "record": "med:osteoarthritis"
    },
    {
+    "claim": "on-prog",
+    "record": "med:osteonecrosis-medlineplus"
+   },
+   {
+    "claim": "osp-sympt",
+    "record": "med:osteophyte-nhs"
+   },
+   {
     "claim": "pb-treat",
     "record": "med:pagets-disease-bone-medlineplus"
    },
@@ -34396,6 +35038,34 @@
    {
     "claim": "ra-c3-symptoms",
     "record": "med:rheumatoid-arthritis"
+   },
+   {
+    "claim": "tb-loc",
+    "record": "med:tailbone-coccyx-pain-nhs"
+   },
+   {
+    "claim": "tb-feel",
+    "record": "med:tailbone-coccyx-pain-nhs"
+   },
+   {
+    "claim": "tb-worse",
+    "record": "med:tailbone-coccyx-pain-nhs"
+   },
+   {
+    "claim": "tb-sleep",
+    "record": "med:tailbone-coccyx-pain-nhs"
+   },
+   {
+    "claim": "tb-self",
+    "record": "med:tailbone-coccyx-pain-nhs"
+   },
+   {
+    "claim": "tb-gp",
+    "record": "med:tailbone-coccyx-pain-nhs"
+   },
+   {
+    "claim": "tailbone-coccyx-pain-nhs-coverage",
+    "record": "med:tailbone-coccyx-pain-nhs"
    },
    {
     "claim": "chi-m-c3-symptoms",
@@ -34440,6 +35110,10 @@
    {
     "claim": "dys-c7-treat",
     "record": "med:dystonia-medlineplus"
+   },
+   {
+    "claim": "gbs-def",
+    "record": "med:guillain-barre-who"
    },
    {
     "claim": "mig-c1-definition",
@@ -34936,6 +35610,18 @@
    {
     "claim": "menst-m-talk",
     "record": "med:menstruation-medlineplus"
+   },
+   {
+    "claim": "oc2-symp",
+    "record": "med:ovarian-cysts-medlineplus"
+   },
+   {
+    "claim": "oc2-surg",
+    "record": "med:ovarian-cysts-medlineplus"
+   },
+   {
+    "claim": "od-treat",
+    "record": "med:ovarian-disorders-medlineplus"
    }
   ],
   "palpitations": [
@@ -35100,6 +35786,10 @@
    {
     "claim": "cell-c3-sym",
     "record": "med:cellulitis-medlineplus"
+   },
+   {
+    "claim": "ch-early",
+    "record": "med:chagas-disease-medlineplus"
    },
    {
     "claim": "chk-c3-rash",
@@ -35760,6 +36450,10 @@
    {
     "claim": "bdis-c4-fibrocystic",
     "record": "med:breast-diseases-medlineplus"
+   },
+   {
+    "claim": "oc2-symp",
+    "record": "med:ovarian-cysts-medlineplus"
    }
   ],
   "tiredness": [
@@ -35822,6 +36516,10 @@
    {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "ot-safe",
+    "record": "med:oxygen-therapy-medlineplus"
    },
    {
     "claim": "ed-c4-occasional",
@@ -35962,6 +36660,10 @@
    {
     "claim": "camp-c3-symptoms",
     "record": "med:campylobacter-infections-medlineplus"
+   },
+   {
+    "claim": "ch-early",
+    "record": "med:chagas-disease-medlineplus"
    },
    {
     "claim": "chol-c4-onset",
@@ -36537,6 +37239,14 @@
    "term": "NHS"
   },
   {
+   "record": "med:oesophageal-atresia-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:osteogenesis-imperfecta-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:restricted-growth-nhs",
    "term": "NHS"
   },
@@ -36631,6 +37341,10 @@
   {
    "record": "med:blisters-medlineplus-nhs",
    "term": "MedlinePlus, NHS"
+  },
+  {
+   "record": "med:boils-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:bowens-disease-nhs",
@@ -36866,6 +37580,10 @@
   },
   {
    "record": "med:nosebleed-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:otosclerosis-nhs",
    "term": "NHS"
   },
   {
@@ -37178,6 +37896,10 @@
   },
   {
    "record": "med:molds-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:oil-spills-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -37565,6 +38287,10 @@
    "term": "WHO fact sheet"
   },
   {
+   "record": "med:ostomy-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:piles-haemorrhoids-nhs",
    "term": "haemorrhoids"
   },
@@ -37602,6 +38328,10 @@
   },
   {
    "record": "med:ataxia-telangiectasia-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:cloning-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -37674,6 +38404,10 @@
   },
   {
    "record": "med:nutrition-older-adults-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:older-adult-health-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -37822,6 +38556,14 @@
   },
   {
    "record": "med:nursing-homes-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:organ-donation-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:organ-transplantation-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -38111,6 +38853,10 @@
   {
    "record": "med:cellulitis-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:chagas-disease-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:chagas-disease-who",
@@ -38573,8 +39319,16 @@
    "term": "NHS"
   },
   {
+   "record": "med:orf-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:oropouche-virus-disease-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:osteomyelitis-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:plague-medlineplus",
@@ -38785,6 +39539,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:overactive-bladder-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:urinary-incontinence-nhs",
    "term": "NHS"
   },
@@ -38821,6 +39579,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:collapsed-lung-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:emphysema-medlineplus",
    "term": "MedlinePlus"
   },
@@ -38834,6 +39596,10 @@
   },
   {
    "record": "med:lung-transplantation-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:oxygen-therapy-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -39213,6 +39979,10 @@
    "term": "MedlinePlus, NHS"
   },
   {
+   "record": "med:cartilage-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:cervical-spondylosis-nhs",
    "term": "NHS"
   },
@@ -39373,12 +40143,32 @@
    "term": "WHO fact sheet"
   },
   {
+   "record": "med:osteonecrosis-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:osteophyte-nhs",
+   "term": "bone spur"
+  },
+  {
+   "record": "med:osteophyte-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:osteoporosis",
    "term": "NHS, MedlinePlus"
   },
   {
    "record": "med:pagets-disease-bone-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:tailbone-coccyx-pain-nhs",
+   "term": "coccyx"
+  },
+  {
+   "record": "med:tailbone-coccyx-pain-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:alzheimers-disease",
@@ -39503,6 +40293,10 @@
   {
    "record": "med:guillain-barre-syndrome-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:guillain-barre-who",
+   "term": "WHO"
   },
   {
    "record": "med:headache-disorders",
@@ -39695,6 +40489,10 @@
   {
    "record": "med:obesity-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:rickets-osteomalacia-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:sodium-reduction-who",
@@ -40047,6 +40845,10 @@
   {
    "record": "med:macular-hole-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:optic-nerve-disorders-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:retinal-ocular-migraine-nhs",
@@ -40813,6 +41615,18 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:ovarian-cyst-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:ovarian-cysts-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:ovarian-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:polycystic-ovary-syndrome",
    "term": "PCOS, called PMOS by NHS"
   },
@@ -41302,6 +42116,10 @@
     "record": "med:malnutrition-medlineplus-nhs"
    },
    {
+    "claim": "rk-diag",
+    "record": "med:rickets-osteomalacia-nhs"
+   },
+   {
     "claim": "bd-c4-tests",
     "record": "med:bile-duct-cancer-medlineplus"
    },
@@ -41344,6 +42162,14 @@
    {
     "claim": "inf-c5-tests",
     "record": "med:infertility-medlineplus"
+   },
+   {
+    "claim": "oc-diag",
+    "record": "med:ovarian-cyst-nhs"
+   },
+   {
+    "claim": "oc-monitor",
+    "record": "med:ovarian-cyst-nhs"
    },
    {
     "claim": "vb-c3-tests",
@@ -41904,6 +42730,10 @@
     "record": "med:edwards-syndrome-nhs"
    },
    {
+    "claim": "oa-diag",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
     "claim": "hpt-n-scans",
     "record": "med:hyperparathyroidism-nhs"
    },
@@ -41998,6 +42828,14 @@
    {
     "claim": "fib2-scan",
     "record": "med:fibroids-nhs"
+   },
+   {
+    "claim": "oc-diag",
+    "record": "med:ovarian-cyst-nhs"
+   },
+   {
+    "claim": "oc-monitor",
+    "record": "med:ovarian-cyst-nhs"
    }
   ],
   "urine test": [
@@ -42030,6 +42868,10 @@
    {
     "claim": "hht-c6-cad",
     "record": "med:heart-health-tests-medlineplus"
+   },
+   {
+    "claim": "oa-diag",
+    "record": "med:oesophageal-atresia-nhs"
    },
    {
     "claim": "kot-n-treat",
@@ -42074,6 +42916,10 @@
    {
     "claim": "kyp-n-tests",
     "record": "med:kyphosis-nhs"
+   },
+   {
+    "claim": "osp-often",
+    "record": "med:osteophyte-nhs"
    },
    {
     "claim": "ra-g3-target-remission-high-risk",
@@ -42230,6 +43076,10 @@
     "record": "med:leptospirosis-nhs"
    },
    {
+    "claim": "osteomyelitis-nhs-coverage",
+    "record": "med:osteomyelitis-nhs"
+   },
+   {
     "claim": "pg-c6-treatment",
     "record": "med:plague-who"
    },
@@ -42342,6 +43192,10 @@
    {
     "claim": "bli-nhs-c8-gp",
     "record": "med:blisters-medlineplus-nhs"
+   },
+   {
+    "claim": "bo-treat",
+    "record": "med:boils-nhs"
    },
    {
     "claim": "bp-c6-treat",
@@ -42570,6 +43424,18 @@
    {
     "claim": "thrush-n-risk",
     "record": "med:oral-thrush-nhs"
+   },
+   {
+    "claim": "orf-treat",
+    "record": "med:orf-nhs"
+   },
+   {
+    "claim": "om-def",
+    "record": "med:osteomyelitis-nhs"
+   },
+   {
+    "claim": "om-abx",
+    "record": "med:osteomyelitis-nhs"
    },
    {
     "claim": "pl-c3-uncommon",
@@ -42860,6 +43726,10 @@
     "record": "med:oral-thrush-nhs"
    },
    {
+    "claim": "orf-immune",
+    "record": "med:orf-nhs"
+   },
+   {
     "claim": "tb-c5-risk-factors",
     "record": "med:tuberculosis"
    },
@@ -43038,6 +43908,10 @@
    {
     "claim": "gi-c3-chemotherapy-nausea-subgroup",
     "record": "med:ginger"
+   },
+   {
+    "claim": "od-cancer",
+    "record": "med:ovarian-disorders-medlineplus"
    }
   ],
   "cognitive behavioural therapy": [
@@ -43424,6 +44298,10 @@
     "record": "med:pregnancy-and-nutrition"
    },
    {
+    "claim": "rk-calcium",
+    "record": "med:rickets-osteomalacia-nhs"
+   },
+   {
     "claim": "tf-c6-limit",
     "record": "med:trans-fat-who"
    },
@@ -43512,6 +44390,10 @@
    {
     "claim": "hc-c4-lower",
     "record": "med:high-cholesterol-nhs"
+   },
+   {
+    "claim": "oi-treat",
+    "record": "med:osteogenesis-imperfecta-medlineplus"
    },
    {
     "claim": "dct-c3-manage",
@@ -43820,6 +44702,14 @@
    {
     "claim": "hf-n-imm2",
     "record": "med:hay-fever-nhs"
+   },
+   {
+    "claim": "gbs-immuno",
+    "record": "med:guillain-barre-who"
+   },
+   {
+    "claim": "guillain-barre-who-coverage",
+    "record": "med:guillain-barre-who"
    },
    {
     "claim": "bo-c6-treatment-overview",
@@ -44220,6 +45110,10 @@
     "record": "med:early-or-premature-menopause-nhs"
    },
    {
+    "claim": "od-treat",
+    "record": "med:ovarian-disorders-medlineplus"
+   },
+   {
     "claim": "pcos-c4-pmos-nhs",
     "record": "med:polycystic-ovary-syndrome"
    }
@@ -44348,6 +45242,42 @@
    {
     "claim": "lung-diseases-medlineplus-coverage",
     "record": "med:lung-diseases-medlineplus"
+   },
+   {
+    "claim": "ot-def",
+    "record": "med:oxygen-therapy-medlineplus"
+   },
+   {
+    "claim": "ot-low",
+    "record": "med:oxygen-therapy-medlineplus"
+   },
+   {
+    "claim": "ot-rx",
+    "record": "med:oxygen-therapy-medlineplus"
+   },
+   {
+    "claim": "ot-devices",
+    "record": "med:oxygen-therapy-medlineplus"
+   },
+   {
+    "claim": "ot-safe",
+    "record": "med:oxygen-therapy-medlineplus"
+   },
+   {
+    "claim": "ot-fire",
+    "record": "med:oxygen-therapy-medlineplus"
+   },
+   {
+    "claim": "ot-tank",
+    "record": "med:oxygen-therapy-medlineplus"
+   },
+   {
+    "claim": "ot-hbot",
+    "record": "med:oxygen-therapy-medlineplus"
+   },
+   {
+    "claim": "oxygen-therapy-medlineplus-coverage",
+    "record": "med:oxygen-therapy-medlineplus"
    },
    {
     "claim": "mito-m-role",
@@ -44650,6 +45580,26 @@
     "record": "med:congenital-heart-disease-nhs"
    },
    {
+    "claim": "oa-swallow",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "oa-risk",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "oa-outlook",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "oesophageal-atresia-nhs-coverage",
+    "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "oi-treat",
+    "record": "med:osteogenesis-imperfecta-medlineplus"
+   },
+   {
     "claim": "rg-c8-surgery",
     "record": "med:restricted-growth-nhs"
    },
@@ -44700,6 +45650,18 @@
    {
     "claim": "men-m-treat",
     "record": "med:menieres-disease-medlineplus"
+   },
+   {
+    "claim": "ot-treat",
+    "record": "med:otosclerosis-nhs"
+   },
+   {
+    "claim": "ot-surg",
+    "record": "med:otosclerosis-nhs"
+   },
+   {
+    "claim": "otosclerosis-nhs-coverage",
+    "record": "med:otosclerosis-nhs"
    },
    {
     "claim": "burns-medlineplus-coverage",
@@ -44910,6 +45872,10 @@
     "record": "med:haemophilus-influenzae-type-b-hib-nhs"
    },
    {
+    "claim": "orf-treat",
+    "record": "med:orf-nhs"
+   },
+   {
     "claim": "bi-c4-treat",
     "record": "med:back-injuries-medlineplus"
    },
@@ -44924,6 +45890,10 @@
    {
     "claim": "hyd-n-meds",
     "record": "med:hydronephrosis-nhs"
+   },
+   {
+    "claim": "cll-surg",
+    "record": "med:collapsed-lung-medlineplus"
    },
    {
     "claim": "ed-c6-clinic",
@@ -45056,6 +46026,10 @@
    {
     "claim": "oa-c6-course-and-treatment",
     "record": "med:osteoarthritis"
+   },
+   {
+    "claim": "on-treat",
+    "record": "med:osteonecrosis-medlineplus"
    },
    {
     "claim": "pb-treat",
@@ -45554,6 +46528,22 @@
     "record": "med:menopause-medlineplus"
    },
    {
+    "claim": "ovarian-cyst-nhs-coverage",
+    "record": "med:ovarian-cyst-nhs"
+   },
+   {
+    "claim": "oc2-surg",
+    "record": "med:ovarian-cysts-medlineplus"
+   },
+   {
+    "claim": "od-treat",
+    "record": "med:ovarian-disorders-medlineplus"
+   },
+   {
+    "claim": "od-cancer",
+    "record": "med:ovarian-disorders-medlineplus"
+   },
+   {
     "claim": "vb-c4-treatment",
     "record": "med:vaginal-bleeding"
    }
@@ -45626,6 +46616,26 @@
    {
     "claim": "bmt-c3-prep",
     "record": "med:bone-marrow-transplantation-medlineplus"
+   },
+   {
+    "claim": "ot-def",
+    "record": "med:organ-transplantation-medlineplus"
+   },
+   {
+    "claim": "ot-wait",
+    "record": "med:organ-transplantation-medlineplus"
+   },
+   {
+    "claim": "ot-match",
+    "record": "med:organ-transplantation-medlineplus"
+   },
+   {
+    "claim": "ot-drugs",
+    "record": "med:organ-transplantation-medlineplus"
+   },
+   {
+    "claim": "organ-transplantation-medlineplus-coverage",
+    "record": "med:organ-transplantation-medlineplus"
    },
    {
     "claim": "asp-c5-immune",
@@ -46110,6 +47120,10 @@
    {
     "claim": "yf-c7-vaccine",
     "record": "med:yellow-fever-nhs-who"
+   },
+   {
+    "claim": "gbs-vacc",
+    "record": "med:guillain-barre-who"
    },
    {
     "claim": "pq-c2-history",

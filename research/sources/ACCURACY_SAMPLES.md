@@ -121,3 +121,62 @@ Sampling: batch 163 has six new records; five were sampled (pain-medlineplus not
 | 164 | pain-relievers-medlineplus | pr-acet | MedlinePlus says acetaminophen (Tylenol) is used in many over-the-counter and prescription medicines and is often considered safer than other pain relievers, but it is common for people to take too much of it accidentally. | "Acetaminophen (Tylenol) is used in many OTC and prescription medicines. It's often considered safer than other pain relievers. Unfortunately, it's common for people to take too much accidentally." | faithful |
 
 Result: 10 claims read manually, 10 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none.
+
+## 26. B-GAP batches 165 to 168: claims read manually by agent A (pin 04c2805, 20 new records)
+
+Sampling: five claims per batch, read against the full cached page text (one record per claim where possible). Batch 165: 6 records, 5 sampled (oesophageal-atresia, oil-spills, optic-nerve, organ-donation, orf). Batch 166: 5 records, all 5 sampled. Batch 167: 6 records, 5 sampled (otosclerosis, ostomy, osteophyte, ovarian-cysts, ovarian-disorders). Batch 168: 3 records, 5 claims (overactive-bladder, oxygen-therapy x2, guillain-barre x2).
+
+| Batch | Record | Claim id | Claim (short) | Page sentence (full cached page text) | Verdict |
+|---|---|---|---|---|---|
+| 165 | oesophageal-atresia-nhs | oa-tef | NHS: oesophageal atresia often happens along with a tracheo-oesophageal fistula (lower oesophagus to windpipe) | It often happens along with another birth defect called a tracheo-oesophageal fistula, which is a connection between the lower part of the oesophagus and the windpipe (trachea). | faithful |
+| 165 | oil-spills-medlineplus | os-clean | MedlinePlus: people who clean up the spill are more at risk | People who clean up the spill are more at risk. | faithful |
+| 165 | optic-nerve-disorders-medlineplus | on-drusen | MedlinePlus: optic nerve head drusen are protein and calcium salt pockets that build up over time | Optic nerve head drusen are pockets of protein and calcium salts that build up in the optic nerve over time. | faithful |
+| 165 | organ-donation-medlineplus | od-u18 | MedlinePlus: under 18, parent or guardian must give permission to become a donor | If you are under age 18, your parent or guardian must give you permission to become a donor. | faithful |
+| 165 | orf-nhs | orf-person | NHS: very rare for orf to pass from one person to another | It's very rare for orf to be passed from one person to another. | faithful |
+| 166 | osteogenesis-imperfecta-medlineplus | oi-cure | MedlinePlus: no cure for OI, symptoms can be managed | There is no cure, but you can manage symptoms. | faithful |
+| 166 | organ-transplantation-medlineplus | ot-drugs | MedlinePlus: transplant recipient must take drugs for the rest of their life | If you have a transplant, you must take drugs the rest of your life to help keep your body from rejecting the new organ. | faithful |
+| 166 | osteomyelitis-nhs | om-early | NHS: treated quickly (within 3 to 5 days) it often clears up completely | If the infection is treated quickly (within 3 to 5 days of it starting), it often clears up completely. | faithful |
+| 166 | rickets-osteomalacia-nhs | rk-sun | NHS: skin makes vitamin D in summer sunlight; not enough from sunlight September to March | But we cannot make enough vitamin D from sunlight between September and March, which can cause low vitamin D levels. | faithful |
+| 166 | osteonecrosis-medlineplus | on-sites | MedlinePlus: other common sites are upper arm, knees, shoulders, ankles | Other common sites are your upper arm and your knees, shoulders and ankles. | faithful |
+| 167 | otosclerosis-nhs | ot-age | NHS: symptoms usually start between the ages of 30 and 50 | Symptoms usually start between the ages of 30 to 50. (Wording differs: 'to' not 'and'; same range.) | faithful (wording note) |
+| 167 | ostomy-medlineplus | os-perm | MedlinePlus: an ostomy can be permanent or temporary | It can be permanent, when an organ must be removed. It can be temporary, when the organ needs time to heal. | faithful |
+| 167 | osteophyte-nhs | osp-often | NHS: osteophytes often do not cause any problems | Osteophytes often do not cause any problems. You may only find out you have one when you have an X-ray for another reason. | faithful |
+| 167 | ovarian-cysts-medlineplus | oc2-bc | MedlinePlus: birth control pills can help prevent new cysts | Birth control pills can help prevent new cysts. | faithful |
+| 167 | ovarian-disorders-medlineplus | od-cancer | MedlinePlus: ovarian cancer may require surgery, chemotherapy or targeted therapy | Ovarian cancer may require surgery, chemotherapy, or other targeted therapy. | faithful |
+| 168 | overactive-bladder-medlineplus | ob-cause | MedlinePlus: nerve problems, too much fluid or too much caffeine can cause it | Nerve problems, too much fluid, or too much caffeine can cause it. | faithful |
+| 168 | oxygen-therapy-medlineplus | ot-tank | MedlinePlus: a cracked or top-broken oxygen tank can fly like a missile | If it falls and cracks or the top breaks off, the tank can fly like a missile. | faithful |
+| 168 | oxygen-therapy-medlineplus | ot-hbot-claim | MedlinePlus: some centres claim HBOT treats almost anything; FDA has not cleared or approved it for these conditions | But some treatment centers claim that HBOT can treat almost anything, including Alzheimer's disease, autism, cancer, and Lyme disease. (FDA has not cleared or approved its use for these.) | faithful |
+| 168 | guillain-barre-who | gbs-recover | WHO: most people recover fully even from the most severe cases of GBS | Most people recover fully from even the most severe cases of Guillain-Barre syndrome. | faithful |
+| 168 | guillain-barre-who | gbs-vacc | WHO: vaccinations may rarely increase GBS risk, extremely low; flu infection is a much likelier cause | In rare instances, vaccinations may increase the risk of people getting GBS, but the chance of this occurring is extremely low. Studies show that people are much more likely to get GBS from infections such as the flu than from the vaccine. | faithful |
+
+Result: 20 claims read manually, 20 faithful, 0 mismatches. Mismatches reported to B: none. Wording note: the otosclerosis claim says '30 and 50' where the page says '30 to 50' (same range); recorded as faithful.
+
+
+## 27. B-GAP batches 170 to 173: claims read manually by agent A (pin 04c2805, 6 new records)
+
+Sampling: five claims per batch, read against the full cached page text. Batch 170: 1 record (boils), 5 claims. Batch 171: 1 record (cartilage-disorders), 5 claims. Batch 172: 2 records (chagas-disease, cloning), 5 claims. Batch 173: 2 records (tailbone-coccyx-pain, collapsed-lung), 5 claims. Batches 169 and 174 wrote no records.
+
+| Batch | Record | Claim id | Claim (short) | Page sentence (full cached page text) | Verdict |
+|---|---|---|---|---|---|
+| 170 | boils-nhs | bo-itch | NHS: a boil often starts as an itchy or tender spot | A boil often starts as an itchy or tender spot. | faithful |
+| 170 | boils-nhs | bo-pus | NHS: boils can sometimes leak pus | Boils can sometimes leak pus. | faithful |
+| 170 | boils-nhs | bo-carb | NHS: lots of boils together is called a carbuncle | When lots of boils form together it's called a carbuncle. | faithful |
+| 170 | boils-nhs | bo-treat | NHS: treatment may be a small procedure to drain the boil, or antibiotics | You may need: a small procedure to drain the boil to get rid of the pus; antibiotics. | faithful |
+| 170 | boils-nhs | bo-cause | NHS: more likely with a long-term condition affecting the immune system, e.g. diabetes or HIV | You may be more likely to get boils if you have a long-term condition that affects your immune system, such as diabetes or HIV. | faithful |
+| 171 | cartilage-disorders-medlineplus | cd-shape | MedlinePlus: cartilage gives shape and support (ears, nose, windpipe) | It also gives shape and support to other parts of your body, such as your ears, nose and windpipe. | faithful |
+| 171 | cartilage-disorders-medlineplus | cd-protect | MedlinePlus: cartilage protects bones by preventing them rubbing together | It also protects bones by preventing them from rubbing against each other. | faithful |
+| 171 | cartilage-disorders-medlineplus | cd-causes | MedlinePlus: causes include tears and injuries, genetic factors, and some arthritis types | Causes of cartilage problems include: Tears and injuries, such as sports injuries; Genetic factors; Other disorders, such as some types of arthritis. | faithful |
+| 171 | cartilage-disorders-medlineplus | cd-oa | MedlinePlus: osteoarthritis results from breakdown of cartilage | Osteoarthritis results from breakdown of cartilage. | faithful |
+| 171 | cartilage-disorders-medlineplus | cd-injured | MedlinePlus: injured cartilage causes pain and limited movement and can lead to joint damage | Injured, inflamed, or damaged cartilage can cause symptoms such as pain and limited movement. It can also lead to joint damage and deformity. | faithful |
+| 172 | chagas-disease-medlineplus | ch-cause | MedlinePlus: caused by Trypanosoma cruzi; spread by triatomine (kissing) bugs | Chagas disease is caused by the Trypanosoma cruzi parasite. It is usually spread by infected blood-sucking bugs called triatomine bugs. | faithful |
+| 172 | chagas-disease-medlineplus | ch-spread | MedlinePlus: infection via bug waste in eyes, nose, bite wound or cut; also food, transfusion, organ, pregnancy | You can become infected if you rub the waste in your eyes or nose, the bite wound, or a cut. Chagas disease can also spread through contaminated food, a blood transfusion, a donated organ, or from the pregnant parent to the baby during pregnancy. | faithful |
+| 172 | chagas-disease-medlineplus | ch-prevent | MedlinePlus: no vaccines or medicines to prevent; use insecticides and food safety | There are no vaccines or medicines to prevent Chagas disease. It is important to use insecticides to prevent bites and practice food safety. | faithful |
+| 172 | cloning-medlineplus | cl-dolly | MedlinePlus: the most famous clone was a Scottish sheep named Dolly | The most famous clone was a Scottish sheep named Dolly. | faithful |
+| 172 | cloning-medlineplus | cl-ther | MedlinePlus: therapeutic cloning creates embryonic stem cells | Therapeutic cloning, which creates embryonic stem cells. | faithful |
+| 173 | collapsed-lung-medlineplus | cll-total | MedlinePlus: a total collapse of the lung is called pneumothorax | If it is a total collapse, it is called pneumothorax. | faithful |
+| 173 | collapsed-lung-medlineplus | cll-machine | MedlinePlus: being on a breathing machine can cause a collapsed lung | Causes of a collapsed lung include: ... Being on a breathing machine ... | faithful |
+| 173 | collapsed-lung-medlineplus | cll-small | MedlinePlus: a small area affected may cause no symptoms | If only a small area of the lung is affected, you may not have symptoms. | faithful |
+| 173 | collapsed-lung-medlineplus | cll-large | MedlinePlus: a large area affected causes shortness of breath and rapid heart rate | If a large area is affected, you may feel short of breath and have a rapid heart rate. | faithful |
+| 173 | tailbone-coccyx-pain-nhs | tb-worse | NHS: pain may be worse sitting, sitting down or standing up, bending forward, or having a poo | The pain may be worse: while you're sitting down; when you sit down or stand up; when you bend forward; when you're having a poo. | faithful |
+
+Result: 20 claims read manually, 20 faithful, 0 mismatches. Mismatches reported to B: none.

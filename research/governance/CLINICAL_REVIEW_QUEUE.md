@@ -128,9 +128,10 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1259 committed records at HEAD eb3775d)
+## 4. Record review priority (generated 2026-12-04 from the 1285 committed records at HEAD 04c2805)
 
-Priority counts: HIGH 969, MEDIUM 0, LOW 290 (1259 records). Records committed before batches 163 and 164 (1249 at d41ce99): HIGH 961, LOW 288. B-GAP batches 163 and 164 (10 records): HIGH 8, LOW 2.
+Priority counts: HIGH 983, MEDIUM 0, LOW 302 (1285 records). Records committed before batches 165 to 173 (1259 at eb3775d): HIGH 969, LOW 290. B-GAP batches 165 to 173 (26 records): HIGH 14, LOW 12.
+
 
 HIGH = safety-priority record. The rule has three parts, any one of which is enough: (a) the record is in the safety folder list; (b) a claim's text matches the keyword list (medicine, dose, drug, overdose, poison, self-harm, pregnancy, breastfeeding, infant, child, newborn, paediatric, emergency, emergency numbers, interaction, contraindication, herbal, supplement, antibiotic, vaccine, cancer, tumour); (c) a claim carries dose text: a number followed by mg, mcg, µg, g, ml, mL, units, IU, mmol or %, or the words dose, dosage or dosing. Rule (c) was added in this pass, so every dose-bearing claim is HIGH; 180 records carry dose text. The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. Open items count conflicting, unverified and not-retrieved claim flags in each record. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). The Added column names the B-GAP batch that added the record (base set: -).
 
@@ -259,6 +260,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:blood-pressure-medicines | cardiovascular | HIGH | yes: keywords: medicine; dose text | cardiologist or GP | none | - | B-GAP 1-20 |
 | med:blood-safety-and-availability-who | haematology | HIGH | yes: dose text | haematologist | none | 1 | B-GAP 21-37 |
 | med:blood-thinners-medlineplus | haematology | HIGH | yes: keywords: drug, medicine; dose text | haematologist | none | - | - |
+| med:boils-nhs | dermatology | HIGH | yes: keywords: antibiotic | dermatologist | none | - | B-GAP batch 170 |
 | med:bone-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
 | med:bone-cyst-nhs | musculoskeletal | HIGH | yes: keywords: child | rheumatologist or orthopaedic clinician | none | - | - |
 | med:bone-grafts-medlineplus | musculoskeletal | HIGH | yes: keywords: cancer | rheumatologist or orthopaedic clinician | none | - | - |
@@ -331,6 +333,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:cervical-screening | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - | - |
 | med:cervical-spondylosis-nhs | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | - |
 | med:cervix-disorders-medlineplus | womens-health | HIGH | yes: keywords: cancer, child, pregnan | gynaecologist or GP | none | - | - |
+| med:chagas-disease-medlineplus | infectious-disease | HIGH | yes: keywords: medicine, pregnan, vaccin | infectious diseases physician or GP | none | - | B-GAP batch 172 |
 | med:chagas-disease-who | infectious-disease | HIGH | yes: keywords: pregnan | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:charles-bonnet-syndrome-nhs | ophthalmology | HIGH | yes: keywords: 111, medicine | GP or relevant specialist | none | - | - |
 | med:chemical-emergencies | environmental-occupational | HIGH | yes: keywords: emergency | occupational physician or public health clinician | none | - | B-GAP 1-20 |
@@ -387,6 +390,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:cold-and-cough-medicines | respiratory | HIGH | yes: keywords: antibiotic, medicine; dose text | respiratory physician or GP | none | - | B-GAP 1-20 |
 | med:cold-sores-medlineplus-nhs | dermatology | HIGH | yes: keywords: medicine | dermatologist | none | - | - |
 | med:colic-nhs | adolescent-paediatric | HIGH | yes: folder; keywords: 111, 999, babies, baby, herbal | paediatrician | none | - | - |
+| med:collapsed-lung-medlineplus | lungs-and-breathing | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | B-GAP batch 173 |
 | med:colonic-polyps-medlineplus | gastroenterology | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | - |
 | med:colonoscopy-medlineplus | gastroenterology | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | - |
 | med:colorectal-cancer-who-factsheet | oncology | HIGH | yes: folder; keywords: cancer, tumour | oncologist | none | 1 | B-GAP 21-37 |
@@ -611,6 +615,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:growth-disorders-medlineplus | endocrinology | HIGH | yes: keywords: child, tumour | GP or relevant specialist | none | - | B-GAP 127 |
 | med:guillain-barre-nhs | neurological | HIGH | yes: keywords: 999 | neurologist | none | - | B-GAP 38-57 |
 | med:guillain-barre-syndrome-medlineplus | neurological | HIGH | yes: keywords: medicine, vaccin | neurologist | none | - | B-GAP 127 |
+| med:guillain-barre-who | neurological | HIGH | yes: keywords: vaccin | neurologist | none | 1 | B-GAP batch 168 |
 | med:gynaecomastia-nhs | endocrinology | HIGH | yes: keywords: newborn | GP or relevant specialist | none | - | B-GAP 127 |
 | med:h1n1-flu-swine-flu-medlineplus | infectious-disease | HIGH | yes: keywords: medicine, vaccin | infectious diseases physician or GP | none | - | B-GAP 127 |
 | med:haemochromatosis-nhs | haematology | HIGH | yes: keywords: child | haematologist | none | - | B-GAP 127 |
@@ -924,6 +929,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:obesity-in-children | nutrition | HIGH | yes: keywords: child, medicine | dietitian or public health nutritionist | none | - | B-GAP 1-20 |
 | med:obesity-medlineplus | nutrition | HIGH | yes: keywords: medicine; dose text | dietitian or public health nutritionist | none | - | B-GAP batch 164 |
 | med:obsessive-compulsive-disorder-medlineplus | mental-health | HIGH | yes: keywords: pregnan | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
+| med:oesophageal-atresia-nhs | congenital-genetic | HIGH | yes: folder; keywords: babies, baby, child | clinical geneticist or paediatrician | none | - | B-GAP batch 165 |
 | med:older-adults-mental-health-who | mental-health | HIGH | yes: dose text | psychiatrist or mental-health clinician | none | 1 | B-GAP 21-37 |
 | med:older-children-young-adolescent-mortality | adolescent-paediatric | HIGH | yes: folder; keywords: child; dose text | paediatrician | none | 1 | B-GAP 1-20 |
 | med:onchocerciasis-who | infectious-disease | HIGH | yes: keywords: drug; dose text | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
@@ -935,12 +941,21 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:oral-contraceptives-who | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: cancer, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | 1 | B-GAP 38-57 |
 | med:oral-health-local-approaches | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - | - |
 | med:oral-thrush-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, babies, baby, child | infectious diseases physician or GP | none | - | B-GAP batch 161 |
+| med:orf-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, vaccin | infectious diseases physician or GP | none | - | B-GAP batch 165 |
+| med:organ-transplantation-medlineplus | health-systems | HIGH | yes: keywords: drug, medicine | GP or relevant specialist | none | - | B-GAP batch 166 |
 | med:oropouche-virus-disease-who | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:osteoarthritis | musculoskeletal | HIGH | yes: keywords: contraindicat, pregnan | rheumatologist or orthopaedic clinician | none | 1 | - |
 | med:osteoarthritis-who | musculoskeletal | HIGH | yes: dose text | rheumatologist or orthopaedic clinician | none | 1 | B-GAP 38-57 |
+| med:osteogenesis-imperfecta-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: medicine | clinical geneticist or paediatrician | none | - | B-GAP batch 166 |
+| med:osteomyelitis-nhs | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | B-GAP batch 166 |
+| med:osteonecrosis-medlineplus | musculoskeletal | HIGH | yes: keywords: cancer, medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 166 |
 | med:otitis-media-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic | ophthalmologist or ENT surgeon | none | - | - |
 | med:ovarian-cancer | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | - |
+| med:ovarian-cyst-nhs | womens-health | HIGH | yes: keywords: cancer, pregnan | gynaecologist or GP | none | - | B-GAP batch 167 |
+| med:ovarian-disorders-medlineplus | womens-health | HIGH | yes: keywords: cancer, pregnan | gynaecologist or GP | none | - | B-GAP batch 167 |
 | med:over-the-counter-medicines | pharmacology-toxicology | HIGH | yes: keywords: drug, medicine; dose text | GP or relevant specialist | none | - | B-GAP 1-20 |
+| med:overactive-bladder-medlineplus | kidneys-and-urinary | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | B-GAP batch 168 |
+| med:oxygen-therapy-medlineplus | lungs-and-breathing | HIGH | yes: keywords: cancer, poison | GP or relevant specialist | none | - | B-GAP batch 168 |
 | med:ozone-medlineplus | environmental-health | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | B-GAP batch 162 |
 | med:pagets-disease-bone-medlineplus | musculoskeletal | HIGH | yes: keywords: cancer, medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 163 |
 | med:pagets-disease-nipple-nhs | oncology | HIGH | yes: folder; keywords: cancer; dose text | oncologist | none | - | B-GAP batch 163 |
@@ -1173,6 +1188,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:cardiac-rehabilitation-heart-failure | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
 | med:carotid-artery-disease-medlineplus | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
 | med:carpal-tunnel-syndrome-medlineplus-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:cartilage-disorders-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 171 |
 | med:charcot-marie-tooth-disease-medlineplus-nhs | neurological | LOW | no | neurologist | none | - | - |
 | med:chilblains-nhs | dermatology | LOW | no | dermatologist | none | - | - |
 | med:chlamydia-nhs | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | B-GAP 38-57 |
@@ -1188,6 +1204,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:climate-change-medlineplus | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - | B-GAP 38-57 |
 | med:climate-change-who | environmental-occupational | LOW | no | occupational physician or public health clinician | none | 1 | B-GAP 62 |
 | med:clinical-trials-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | - |
+| med:cloning-medlineplus | genetics | LOW | no | GP or relevant specialist | none | - | B-GAP batch 172 |
 | med:coeliac-disease | gastrointestinal | LOW | no | gastroenterologist | none | - | - |
 | med:coma-medlineplus | neurological | LOW | no | neurologist | none | - | - |
 | med:commercial-determinants-who | environmental-occupational | LOW | no | occupational physician or public health clinician | none | 1 | B-GAP 38-57 |
@@ -1358,10 +1375,18 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:occupational-health-healthcare-providers-medlineplus | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - | B-GAP batch 164 |
 | med:occupational-noise-hearing | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - | - |
 | med:oedema-nhs | heart-and-circulation | LOW | no | GP or relevant specialist | none | - | - |
+| med:oil-spills-medlineplus | environmental-health | LOW | no | GP or relevant specialist | none | - | B-GAP batch 165 |
+| med:older-adult-health-medlineplus | geriatric | LOW | no | geriatrician | none | - | B-GAP batch 165 |
 | med:older-adult-mental-health-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
+| med:optic-nerve-disorders-medlineplus | ophthalmology | LOW | no | GP or relevant specialist | none | - | B-GAP batch 165 |
 | med:oral-health-who | dental-oral-health | LOW | no | dentist | none | 1 | B-GAP 38-57 |
+| med:organ-donation-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | B-GAP batch 165 |
+| med:osteophyte-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 167 |
 | med:osteoporosis | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:ostomy-medlineplus | gastrointestinal | LOW | no | gastroenterologist | none | - | B-GAP batch 167 |
+| med:otosclerosis-nhs | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | B-GAP batch 167 |
 | med:outdoor-air-quality | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - | - |
+| med:ovarian-cysts-medlineplus | womens-health | LOW | no | gynaecologist or GP | none | - | B-GAP batch 167 |
 | med:pacemakers-icd-medlineplus | heart-and-circulation | LOW | no | GP or relevant specialist | none | - | B-GAP batch 162 |
 | med:panic-disorder-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:personality-disorders-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
@@ -1371,6 +1396,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:pulmonary-embolism | respiratory | LOW | no | respiratory physician or GP | none | - | - |
 | med:quality-health-services-who | preventive-screening | LOW | no | public health clinician | none | 1 | B-GAP 38-57 |
 | med:rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |
+| med:rickets-osteomalacia-nhs | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP batch 166 |
 | med:rosacea | dermatology | LOW | no | dermatologist | none | - | - |
 | med:scabies-medlineplus-nhs-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 66 |
 | med:schistosomiasis-nhs | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
@@ -1383,6 +1409,7 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:stroke-rehabilitation | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
 | med:stroke-rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |
 | med:sudden-cardiac-arrest | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 1-20 |
+| med:tailbone-coccyx-pain-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 173 |
 | med:teen-mental-health-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:temporomandibular-disorder-nhs | dental-oral-health | LOW | no | dentist | none | - | B-GAP batch 145 |
 | med:tension-headaches | symptoms | LOW | no | GP | none | - | - |

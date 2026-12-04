@@ -105,7 +105,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (18 claims)
+## ibuprofen (19 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:laryngitis-nhs` / `lar-n-pharm`
@@ -119,6 +119,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:leg-cramps-nhs` / `lc-n-para`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:mortons-neuroma-nhs` / `mort-n-self`
+- `med:tailbone-coccyx-pain-nhs` / `tb-treat`
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:pain-relievers-medlineplus` / `pr-nsaid`
@@ -310,7 +311,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (10 claims)
+## vitamin d (15 claims)
 - `med:cholesterol-medlineplus` / `chol-m-c2-need`
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
@@ -320,6 +321,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pagets-disease-bone-medlineplus` / `pagets-disease-bone-medlineplus-coverage`
 - `med:malnutrition-medlineplus-nhs` / `mal-m-vit`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
+- `med:rickets-osteomalacia-nhs` / `rk-cause`
+- `med:rickets-osteomalacia-nhs` / `rk-sun`
+- `med:rickets-osteomalacia-nhs` / `rk-prev`
+- `med:rickets-osteomalacia-nhs` / `rk-uk`
+- `med:rickets-osteomalacia-nhs` / `rickets-osteomalacia-nhs-coverage`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`
 
 ## warfarin (6 claims)

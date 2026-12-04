@@ -19,12 +19,14 @@ Terms in parentheses in record titles (as the record writes them).
 - benign — `med:non-cancerous-brain-tumours-nhs`
 - benign prostate enlargement — `med:enlarged-prostate`
 - birth defects — `med:congenital-anomalies`
+- bone spur — `med:osteophyte-nhs`
 - BPH — `med:enlarged-prostate-bph-medlineplus`
 - C-section — `med:caesarean-delivery`
 - C. diff — `med:c-difficile-nhs`
 - CDC pages returned HTTP 404 — `med:infant-safe-sleep`
 - CKD — `med:chronic-kidney-disease`
 - CMV — `med:cytomegalovirus-cmv-nhs`
+- coccyx — `med:tailbone-coccyx-pain-nhs`
 - Cochrane network meta-analysis — `med:childhood-myopia-control`
 - Cochrane review — `med:dental-caries-silver-diamine-fluoride`
 - Cochrane review — `med:myopia-outdoor-time`
@@ -181,9 +183,11 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:caregiver-health-medlineplus`
 - MedlinePlus — `med:caregivers-medlineplus`
 - MedlinePlus — `med:carotid-artery-disease-medlineplus`
+- MedlinePlus — `med:cartilage-disorders-medlineplus`
 - MedlinePlus — `med:cellulitis-medlineplus`
 - MedlinePlus — `med:cervical-cancer-screening-medlineplus`
 - MedlinePlus — `med:cervix-disorders-medlineplus`
+- MedlinePlus — `med:chagas-disease-medlineplus`
 - MedlinePlus — `med:chest-injuries-and-disorders-medlineplus`
 - MedlinePlus — `med:chickenpox-medlineplus`
 - MedlinePlus — `med:chikungunya-medlineplus`
@@ -199,7 +203,9 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:cleaning-disinfecting-sanitizing-medlineplus`
 - MedlinePlus — `med:climate-change-medlineplus`
 - MedlinePlus — `med:clinical-trials-medlineplus`
+- MedlinePlus — `med:cloning-medlineplus`
 - MedlinePlus — `med:cocaine-medlineplus`
+- MedlinePlus — `med:collapsed-lung-medlineplus`
 - MedlinePlus — `med:colonic-polyps-medlineplus`
 - MedlinePlus — `med:colonoscopy-medlineplus`
 - MedlinePlus — `med:coma-medlineplus`
@@ -483,8 +489,20 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:obesity-medlineplus`
 - MedlinePlus — `med:obsessive-compulsive-disorder-medlineplus`
 - MedlinePlus — `med:occupational-health-healthcare-providers-medlineplus`
+- MedlinePlus — `med:oil-spills-medlineplus`
+- MedlinePlus — `med:older-adult-health-medlineplus`
 - MedlinePlus — `med:older-adult-mental-health-medlineplus`
+- MedlinePlus — `med:optic-nerve-disorders-medlineplus`
 - MedlinePlus — `med:oral-cancer-medlineplus`
+- MedlinePlus — `med:organ-donation-medlineplus`
+- MedlinePlus — `med:organ-transplantation-medlineplus`
+- MedlinePlus — `med:osteogenesis-imperfecta-medlineplus`
+- MedlinePlus — `med:osteonecrosis-medlineplus`
+- MedlinePlus — `med:ostomy-medlineplus`
+- MedlinePlus — `med:ovarian-cysts-medlineplus`
+- MedlinePlus — `med:ovarian-disorders-medlineplus`
+- MedlinePlus — `med:overactive-bladder-medlineplus`
+- MedlinePlus — `med:oxygen-therapy-medlineplus`
 - MedlinePlus — `med:ozone-medlineplus`
 - MedlinePlus — `med:pacemakers-icd-medlineplus`
 - MedlinePlus — `med:pagets-disease-bone-medlineplus`
@@ -641,6 +659,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:bladder-pain-syndrome-nhs`
 - NHS — `med:bladder-stones-nhs`
 - NHS — `med:blepharitis-nhs`
+- NHS — `med:boils-nhs`
 - NHS — `med:bone-cyst-nhs`
 - NHS — `med:bowel-cancer-screening`
 - NHS — `med:bowel-incontinence-nhs`
@@ -854,17 +873,25 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:non-cancerous-brain-tumours-nhs`
 - NHS — `med:nosebleed-nhs`
 - NHS — `med:oedema-nhs`
+- NHS — `med:oesophageal-atresia-nhs`
 - NHS — `med:oral-thrush-nhs`
+- NHS — `med:orf-nhs`
+- NHS — `med:osteomyelitis-nhs`
+- NHS — `med:osteophyte-nhs`
+- NHS — `med:otosclerosis-nhs`
+- NHS — `med:ovarian-cyst-nhs`
 - NHS — `med:pagets-disease-nipple-nhs`
 - NHS — `med:piles-haemorrhoids-nhs`
 - NHS — `med:prostatitis`
 - NHS — `med:restricted-growth-nhs`
 - NHS — `med:retinal-ocular-migraine-nhs`
+- NHS — `med:rickets-osteomalacia-nhs`
 - NHS — `med:rsv-nhs`
 - NHS — `med:rubella-nhs`
 - NHS — `med:schistosomiasis-nhs`
 - NHS — `med:sleep-apnoea-nhs`
 - NHS — `med:sleep-paralysis-nhs`
+- NHS — `med:tailbone-coccyx-pain-nhs`
 - NHS — `med:temporal-arteritis-nhs`
 - NHS — `med:temporomandibular-disorder-nhs`
 - NHS — `med:tension-headaches`
@@ -979,6 +1006,7 @@ Terms in parentheses in record titles (as the record writes them).
 - WHO — `med:drowning`
 - WHO — `med:essential-medicines`
 - WHO — `med:female-genital-mutilation`
+- WHO — `med:guillain-barre-who`
 - WHO — `med:hiv-drug-resistance`
 - WHO — `med:household-air-pollution`
 - WHO — `med:human-papillomavirus`

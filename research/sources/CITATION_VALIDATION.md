@@ -121,3 +121,37 @@ Method as section 28. The ten URLs of batches 163 and 164 were fetched at eb3775
 | https://www.nhs.uk/conditions/retinal-ocular-migraine/ | 200 | 2026-11-30 | nhs JSON-LD dateModified |
 | https://medlineplus.gov/painrelievers.html | 200 | 2025-07-30 | medlineplus 'Last updated' |
 | https://medlineplus.gov/pain.html | 200 | 2025-09-21 | medlineplus 'Last updated' |
+
+
+## 36. B-GAP batches 165 to 173: citation dates and HTTP status (pin 04c2805, 26 URLs for 26 new records)
+
+Method as section 28. The 26 URLs of the new records (batches 165 to 168 and 170 to 173) were fetched at 04c2805 and all returned HTTP 200. Dates were extracted per host: NHS JSON-LD dateModified; MedlinePlus 'Last updated'; WHO JSON-LD (dateModified or datePublished). The records carry no published field, so no published-date comparison applies. The WHO Guillain-Barre URL is the corrected URL from B-GAP-317 (batch 168). The 26 URLs do not overlap with the 82 URLs of batches 152 to 164; union now 108 unique URLs across batches 152 to 173.
+
+| URL | HTTP | Extracted date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/cartilagedisorders.html | 200 | December 16, 2025 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/chagasdisease.html | 200 | November 29, 2023 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/cloning.html | 200 | September 17, 2025 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/collapsedlung.html | 200 | June 12, 2025 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/oilspills.html | 200 | July 26, 2026 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/olderadulthealth.html | 200 | September 10, 2021 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/opticnervedisorders.html | 200 | August 3, 2025 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/organdonation.html | 200 | October 11, 2026 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/organtransplantation.html | 200 | December 11, 2024 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/osteogenesisimperfecta.html | 200 | September 19, 2024 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/osteonecrosis.html | 200 | September 19, 2024 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/ostomy.html | 200 | November 23, 2024 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/ovariancysts.html | 200 | August 13, 2024 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/ovariandisorders.html | 200 | March 31, 2025 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/overactivebladder.html | 200 | October 13, 2026 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/oxygentherapy.html | 200 | January 26, 2024 | MedlinePlus "Last updated" |
+| https://www.nhs.uk/conditions/boils/ | 200 | 2026-04-13T09:14:43+00:00 | NHS JSON-LD dateModified |
+| https://www.nhs.uk/conditions/oesophageal-atresia/ | 200 | 2024-08-21T08:29:58+00:00 | NHS JSON-LD dateModified |
+| https://www.nhs.uk/conditions/orf/ | 200 | 2025-08-06T15:18:23+00:00 | NHS JSON-LD dateModified |
+| https://www.nhs.uk/conditions/osteomyelitis/ | 200 | 2025-11-25T16:10:27+00:00 | NHS JSON-LD dateModified |
+| https://www.nhs.uk/conditions/osteophyte/ | 200 | 2026-07-02T08:02:41+00:00 | NHS JSON-LD dateModified |
+| https://www.nhs.uk/conditions/otosclerosis/ | 200 | 2026-08-28T14:29:44+00:00 | NHS JSON-LD dateModified |
+| https://www.nhs.uk/conditions/ovarian-cyst/ | 200 | 2026-04-29T14:47:08+00:00 | NHS JSON-LD dateModified |
+| https://www.nhs.uk/conditions/rickets-and-osteomalacia/ | 200 | 2025-07-11T11:18:26+00:00 | NHS JSON-LD dateModified |
+| https://www.nhs.uk/conditions/tailbone-coccyx-pain/ | 200 | 2026-05-06T21:07:22+00:00 | NHS JSON-LD dateModified |
+| https://www.who.int/news-room/fact-sheets/detail/guillain-barr%C3%A9-syndrome | 200 | 2025-10-24T15:54:56.0000000+00:00 | WHO JSON-LD |
