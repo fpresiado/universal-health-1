@@ -1,0 +1,95 @@
+{
+  "id": "med:lymphoma-medlineplus",
+  "title": "[AI-assisted draft] Lymphoma (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ly-c1-cells",
+      "text": "MedlinePlus says non-Hodgkin lymphomas begin when a type of white blood cell, called a T cell or B cell, becomes abnormal and divides again and again.",
+      "source_ids": [
+        "src-mp-lymphoma-medlineplus-m"
+      ],
+      "population": "People with non-Hodgkin lymphoma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lymphoma.html (HTTP 200, cache 959); https://www.nhs.uk/conditions/lymphoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ly-c2-spread",
+      "text": "MedlinePlus says these abnormal cells can spread to almost any other part of the body.",
+      "source_ids": [
+        "src-mp-lymphoma-medlineplus-m"
+      ],
+      "population": "People with non-Hodgkin lymphoma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lymphoma.html (HTTP 200, cache 959); https://www.nhs.uk/conditions/lymphoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ly-c3-cause",
+      "text": "MedlinePlus says most of the time doctors do not know why a person gets non-Hodgkin lymphoma.",
+      "source_ids": [
+        "src-mp-lymphoma-medlineplus-m"
+      ],
+      "population": "People with non-Hodgkin lymphoma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lymphoma.html (HTTP 200, cache 959); https://www.nhs.uk/conditions/lymphoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ly-c4-risk",
+      "text": "MedlinePlus says a person is at increased risk of non-Hodgkin lymphoma if they have a weakened immune system or certain types of infection.",
+      "source_ids": [
+        "src-mp-lymphoma-medlineplus-m"
+      ],
+      "population": "People at risk of non-Hodgkin lymphoma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lymphoma.html (HTTP 200, cache 959); https://www.nhs.uk/conditions/lymphoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ly-c5-treatment",
+      "text": "MedlinePlus says treatments for non-Hodgkin lymphoma include chemotherapy, radiation therapy, targeted therapy, biological therapy, or therapy to remove proteins from the blood.",
+      "source_ids": [
+        "src-mp-lymphoma-medlineplus-m"
+      ],
+      "population": "People with non-Hodgkin lymphoma",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lymphoma.html (HTTP 200, cache 959); https://www.nhs.uk/conditions/lymphoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ly-c6-observe",
+      "text": "MedlinePlus says if a person does not have symptoms, they may not need treatment right away.",
+      "source_ids": [
+        "src-mp-lymphoma-medlineplus-m"
+      ],
+      "population": "People with lymphoma without symptoms",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lymphoma (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lymphoma.html (HTTP 200, cache 959); https://www.nhs.uk/conditions/lymphoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lymphoma-medlineplus-coverage",
+      "text": "Not written as claims in this record: Hodgkin lymphoma (separate record oncology/med-hodgkin-lymphoma-medlineplus); survival figures; named drugs; research gaps. The page text read is about non-Hodgkin lymphoma. The NHS index for non-Hodgkin lymphoma returned navigation text only and is not used here.",
+      "source_ids": [
+        "src-mp-lymphoma-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lymphoma.html (HTTP 200, cache 959); https://www.nhs.uk/conditions/lymphoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/lymphoma (HTTP 404 curl 0); https://www.who.int/health-topics/lymphoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lymphoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-lymphoma-medlineplus-m",
+      "title": "Lymphoma (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/lymphoma.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 959).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

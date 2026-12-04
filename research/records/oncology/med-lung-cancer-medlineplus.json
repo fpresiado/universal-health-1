@@ -1,0 +1,84 @@
+{
+  "id": "med:lung-cancer-medlineplus",
+  "title": "[AI-assisted draft] Lung cancer (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "lu-c1-def",
+      "text": "MedlinePlus says lung cancer is cancer that forms in the tissues of the lung, usually in the cells that line the air passages, and is the leading cause of cancer death in both men and women.",
+      "source_ids": [
+        "src-mp-lung-cancer-medlineplus-m"
+      ],
+      "population": "People with lung cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lung Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lungcancer.html (HTTP 200, cache 638); https://www.nhs.uk/conditions/lung-cancer/ (HTTP 200, cache 321); https://www.who.int/news-room/fact-sheets/detail/lung-cancer (HTTP 200, cache 241); https://www.who.int/health-topics/lung-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lung-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lu-c2-types",
+      "text": "MedlinePlus says there are two main types of lung cancer, small cell lung cancer and non-small cell lung cancer, and that non-small cell lung cancer is the more common type.",
+      "source_ids": [
+        "src-mp-lung-cancer-medlineplus-m"
+      ],
+      "population": "People with lung cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lung Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lungcancer.html (HTTP 200, cache 638); https://www.nhs.uk/conditions/lung-cancer/ (HTTP 200, cache 321); https://www.who.int/news-room/fact-sheets/detail/lung-cancer (HTTP 200, cache 241); https://www.who.int/health-topics/lung-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lung-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lu-c3-smoking",
+      "text": "MedlinePlus says smoking is the most important risk factor for lung cancer, and that tobacco smoking causes about 9 out of 10 cases of lung cancer in men and about 8 out of 10 cases in women.",
+      "source_ids": [
+        "src-mp-lung-cancer-medlineplus-m"
+      ],
+      "population": "People with lung cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Proportions as stated on the page; the denominators are lung cancer cases in men and women. Not clinically reviewed. Single source (Lung Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lungcancer.html (HTTP 200, cache 638); https://www.nhs.uk/conditions/lung-cancer/ (HTTP 200, cache 321); https://www.who.int/news-room/fact-sheets/detail/lung-cancer (HTTP 200, cache 241); https://www.who.int/health-topics/lung-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lung-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lu-c4-dose",
+      "text": "MedlinePlus says the more years a person smokes and the more cigarettes they smoke each day, the more their risk of lung cancer goes up.",
+      "source_ids": [
+        "src-mp-lung-cancer-medlineplus-m"
+      ],
+      "population": "People who smoke",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lung Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lungcancer.html (HTTP 200, cache 638); https://www.nhs.uk/conditions/lung-cancer/ (HTTP 200, cache 321); https://www.who.int/news-room/fact-sheets/detail/lung-cancer (HTTP 200, cache 241); https://www.who.int/health-topics/lung-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lung-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lu-c5-quit",
+      "text": "MedlinePlus says people who have quit smoking have a lower risk of lung cancer than if they had kept smoking, but still a higher risk than people who never smoked.",
+      "source_ids": [
+        "src-mp-lung-cancer-medlineplus-m"
+      ],
+      "population": "People who have quit smoking",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Lung Cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lungcancer.html (HTTP 200, cache 638); https://www.nhs.uk/conditions/lung-cancer/ (HTTP 200, cache 321); https://www.who.int/news-room/fact-sheets/detail/lung-cancer (HTTP 200, cache 241); https://www.who.int/health-topics/lung-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lung-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lung-cancer-medlineplus-coverage",
+      "text": "Not written as claims in this record: treatment; staging; screening; survival figures; research gaps. Overlaps the existing lung cancer record (oncology/med-lung-cancer, WHO and NHS pages); both are kept.",
+      "source_ids": [
+        "src-mp-lung-cancer-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/lungcancer.html (HTTP 200, cache 638); https://www.nhs.uk/conditions/lung-cancer/ (HTTP 200, cache 321); https://www.who.int/news-room/fact-sheets/detail/lung-cancer (HTTP 200, cache 241); https://www.who.int/health-topics/lung-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/lung-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-lung-cancer-medlineplus-m",
+      "title": "Lung Cancer (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/lungcancer.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 638).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
