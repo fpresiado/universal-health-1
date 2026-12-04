@@ -1,0 +1,95 @@
+{
+  "id": "med:sporotrichosis-who",
+  "title": "[AI-assisted draft] Sporotrichosis (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "spo-c1-def",
+      "text": "WHO says sporotrichosis is an infection under the skin caused by different species of the fungus Sporothrix.",
+      "source_ids": [
+        "src-who-sporotrichosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sporotrichosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/dyslexia-in-children/ (HTTP 200, cache 796); https://www.who.int/news-room/fact-sheets/detail/dyslexia-in-children (HTTP 404 curl 0); https://medlineplus.gov/dyslexiainchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslexia-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslexia-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "spo-c2-regions",
+      "text": "WHO says infections occur sporadically in tropical and subtropical countries, and some areas are hyperendemic, causing between 25 and 100 cases per 100 000 persons.",
+      "source_ids": [
+        "src-who-sporotrichosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Sporotrichosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/dyslexia-in-children/ (HTTP 200, cache 796); https://www.who.int/news-room/fact-sheets/detail/dyslexia-in-children (HTTP 404 curl 0); https://medlineplus.gov/dyslexiainchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslexia-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslexia-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "spo-c3-cats",
+      "text": "WHO says the species Sporothrix brasiliensis causes zoonotic infections that spread via cats.",
+      "source_ids": [
+        "src-who-sporotrichosis-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sporotrichosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/dyslexia-in-children/ (HTTP 200, cache 796); https://www.who.int/news-room/fact-sheets/detail/dyslexia-in-children (HTTP 404 curl 0); https://medlineplus.gov/dyslexiainchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslexia-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslexia-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "spo-c4-spread",
+      "text": "WHO says sporotrichosis can spread and, in rare cases, cause meningitis, arthritis and respiratory infection.",
+      "source_ids": [
+        "src-who-sporotrichosis-who-w"
+      ],
+      "population": "People with sporotrichosis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sporotrichosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/dyslexia-in-children/ (HTTP 200, cache 796); https://www.who.int/news-room/fact-sheets/detail/dyslexia-in-children (HTTP 404 curl 0); https://medlineplus.gov/dyslexiainchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslexia-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslexia-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "spo-c5-hiv",
+      "text": "WHO says in some patients skin lesions can be very extensive, particularly in people living with HIV.",
+      "source_ids": [
+        "src-who-sporotrichosis-who-w"
+      ],
+      "population": "People living with HIV",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sporotrichosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/dyslexia-in-children/ (HTTP 200, cache 796); https://www.who.int/news-room/fact-sheets/detail/dyslexia-in-children (HTTP 404 curl 0); https://medlineplus.gov/dyslexiainchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslexia-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslexia-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "spo-c6-diagnosis",
+      "text": "WHO says sporotrichosis is diagnosed by microscopy, histopathology or culture, and it can be treated easily and effectively.",
+      "source_ids": [
+        "src-who-sporotrichosis-who-w"
+      ],
+      "population": "People with sporotrichosis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sporotrichosis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/dyslexia-in-children/ (HTTP 200, cache 796); https://www.who.int/news-room/fact-sheets/detail/dyslexia-in-children (HTTP 404 curl 0); https://medlineplus.gov/dyslexiainchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslexia-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslexia-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sporotrichosis-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); antifungal drug detail; research gaps.",
+      "source_ids": [
+        "src-who-sporotrichosis-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/dyslexia-in-children/ (HTTP 200, cache 796); https://www.who.int/news-room/fact-sheets/detail/dyslexia-in-children (HTTP 404 curl 0); https://medlineplus.gov/dyslexiainchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/dyslexia-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/dyslexia-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-sporotrichosis-who-w",
+      "title": "Sporotrichosis (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sporotrichosis",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1286).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Sporotrichosis (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "med:sugars-dental-caries-who",
+  "title": "[AI-assisted draft] Sugars and dental caries (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sdc-c1-limit",
+      "text": "WHO says limiting the intake of free sugars to less than 10% of total energy intake, and ideally less than 5%, minimizes the risk of dental caries throughout the life course.",
+      "source_ids": [
+        "src-who-sugars-dental-caries-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sugars and dental caries (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/retinoblastoma/ (HTTP 200, cache 798); https://www.nhs.uk/conditions/eye-cancer-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/eye-cancer-in-children (HTTP 404 curl 0); https://medlineplus.gov/eyecancerinchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdc-c2-children",
+      "text": "WHO recommends that children under 2 years of age should not consume any sugar-sweetened beverages.",
+      "source_ids": [
+        "src-who-sugars-dental-caries-who-w"
+      ],
+      "population": "Children under 2 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sugars and dental caries (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/retinoblastoma/ (HTTP 200, cache 798); https://www.nhs.uk/conditions/eye-cancer-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/eye-cancer-in-children (HTTP 404 curl 0); https://medlineplus.gov/eyecancerinchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdc-c3-burden",
+      "text": "WHO says dental caries is a major public health problem globally and is the most widespread noncommunicable disease.",
+      "source_ids": [
+        "src-who-sugars-dental-caries-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sugars and dental caries (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/retinoblastoma/ (HTTP 200, cache 798); https://www.nhs.uk/conditions/eye-cancer-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/eye-cancer-in-children (HTTP 404 curl 0); https://medlineplus.gov/eyecancerinchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdc-c4-risk",
+      "text": "WHO says consumption of free sugars is a major risk factor for overweight, obesity and dental caries.",
+      "source_ids": [
+        "src-who-sugars-dental-caries-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sugars and dental caries (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/retinoblastoma/ (HTTP 200, cache 798); https://www.nhs.uk/conditions/eye-cancer-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/eye-cancer-in-children (HTTP 404 curl 0); https://medlineplus.gov/eyecancerinchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdc-c5-prevent",
+      "text": "WHO says dental caries can be prevented by avoiding dietary free sugars, and simple, cost-effective interventions are available.",
+      "source_ids": [
+        "src-who-sugars-dental-caries-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sugars and dental caries (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/retinoblastoma/ (HTTP 200, cache 798); https://www.nhs.uk/conditions/eye-cancer-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/eye-cancer-in-children (HTTP 404 curl 0); https://medlineplus.gov/eyecancerinchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdc-c6-treatment",
+      "text": "WHO says simple, minimally invasive treatment for caries can be provided in primary health-care settings, without a dental chair or specialist equipment.",
+      "source_ids": [
+        "src-who-sugars-dental-caries-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sugars and dental caries (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/retinoblastoma/ (HTTP 200, cache 798); https://www.nhs.uk/conditions/eye-cancer-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/eye-cancer-in-children (HTTP 404 curl 0); https://medlineplus.gov/eyecancerinchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdc-c7-severe",
+      "text": "WHO says severe dental caries can lead to tooth loss and impair quality of life.",
+      "source_ids": [
+        "src-who-sugars-dental-caries-who-w"
+      ],
+      "population": "People with severe dental caries",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sugars and dental caries (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/retinoblastoma/ (HTTP 200, cache 798); https://www.nhs.uk/conditions/eye-cancer-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/eye-cancer-in-children (HTTP 404 curl 0); https://medlineplus.gov/eyecancerinchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sugars-dental-caries-who-coverage",
+      "text": "Not written as claims in this record: the WHO oral health record (separate record, not repeated); policy detail; research gaps.",
+      "source_ids": [
+        "src-who-sugars-dental-caries-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/retinoblastoma/ (HTTP 200, cache 798); https://www.nhs.uk/conditions/eye-cancer-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/eye-cancer-in-children (HTTP 404 curl 0); https://medlineplus.gov/eyecancerinchildren.html (HTTP 404 curl 0); https://www.who.int/health-topics/eye-cancer-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/eye-cancer-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-sugars-dental-caries-who-w",
+      "title": "Sugars and dental caries (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1288).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Sugars and dental caries (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

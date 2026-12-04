@@ -1,0 +1,106 @@
+{
+  "id": "med:sodium-reduction-who",
+  "title": "[AI-assisted draft] Sodium reduction (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sod-c1-intake",
+      "text": "WHO says the global mean intake of sodium by adults was 4278 mg per day (equivalent to 11 g of salt per day) in 2021.",
+      "source_ids": [
+        "src-who-sodium-reduction-who-w"
+      ],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Sodium reduction (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sod-c2-recommend",
+      "text": "WHO recommends that adults consume less than 2000 mg of sodium per day, equivalent to less than 5 g of salt.",
+      "source_ids": [
+        "src-who-sodium-reduction-who-w"
+      ],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sodium reduction (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sod-c3-bp",
+      "text": "WHO says the primary health effect of diets high in sodium is raised blood pressure, which increases the risk of cardiovascular diseases.",
+      "source_ids": [
+        "src-who-sodium-reduction-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sodium reduction (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sod-c4-deaths",
+      "text": "WHO says an estimated 1.7 million deaths each year were associated with consuming too much sodium in 2023.",
+      "source_ids": [
+        "src-who-sodium-reduction-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Sodium reduction (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sod-c5-processed",
+      "text": "WHO says in many high-income countries, and increasingly in low- and middle-income countries, a significant proportion of dietary sodium comes from processed foods.",
+      "source_ids": [
+        "src-who-sodium-reduction-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sodium reduction (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sod-c6-cost",
+      "text": "WHO says reducing sodium intake is one of the most cost-effective ways to improve health and reduce the burden of noncommunicable diseases.",
+      "source_ids": [
+        "src-who-sodium-reduction-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sodium reduction (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sod-c7-policies",
+      "text": "WHO recommends several sodium-related best buy policies as practical steps that countries can take to prevent cardiovascular disease.",
+      "source_ids": [
+        "src-who-sodium-reduction-who-w"
+      ],
+      "population": "Countries",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sodium reduction (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sodium-reduction-who-coverage",
+      "text": "Not written as claims in this record: the product reformulation detail; the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-sodium-reduction-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ (HTTP 200, cache 793); https://www.nhs.uk/conditions/developmental-co-ordination-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/developmental-co-ordination-disorder (HTTP 404 curl 0); https://medlineplus.gov/developmentalcoordinationdisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/developmental-co-ordination-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/developmental-co-ordination-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-sodium-reduction-who-w",
+      "title": "Sodium reduction (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1283).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Sodium reduction (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

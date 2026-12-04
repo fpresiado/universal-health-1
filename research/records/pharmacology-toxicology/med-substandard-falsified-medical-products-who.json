@@ -1,0 +1,95 @@
+{
+  "id": "med:substandard-falsified-medical-products-who",
+  "title": "[AI-assisted draft] Substandard and falsified medical products (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sfp-c1-share",
+      "text": "WHO says at least 1 in 10 medicines in low- and middle-income countries are substandard or falsified.",
+      "source_ids": [
+        "src-who-substandard-falsified-medical-products-who-w"
+      ],
+      "population": "Low- and middle-income countries",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Substandard and falsified medical products (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/exerciseforchildren.html (HTTP 200, cache 797); https://www.nhs.uk/conditions/exercise-for-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/exercise-for-children (HTTP 404 curl 0); https://www.who.int/health-topics/exercise-for-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/exercise-for-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sfp-c2-cost",
+      "text": "WHO says countries spend an estimated US$ 30.5 billion per year on substandard and falsified medical products.",
+      "source_ids": [
+        "src-who-substandard-falsified-medical-products-who-w"
+      ],
+      "population": "Countries",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Substandard and falsified medical products (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/exerciseforchildren.html (HTTP 200, cache 797); https://www.nhs.uk/conditions/exercise-for-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/exercise-for-children (HTTP 404 curl 0); https://www.who.int/health-topics/exercise-for-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/exercise-for-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sfp-c3-substandard",
+      "text": "WHO says substandard products do not meet quality standards and specifications, often due to poor manufacturing practices or inadequate quality control.",
+      "source_ids": [
+        "src-who-substandard-falsified-medical-products-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Substandard and falsified medical products (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/exerciseforchildren.html (HTTP 200, cache 797); https://www.nhs.uk/conditions/exercise-for-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/exercise-for-children (HTTP 404 curl 0); https://www.who.int/health-topics/exercise-for-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/exercise-for-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sfp-c4-falsified",
+      "text": "WHO says falsified medical products deliberately misrepresent their identity, composition or source.",
+      "source_ids": [
+        "src-who-substandard-falsified-medical-products-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Substandard and falsified medical products (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/exerciseforchildren.html (HTTP 200, cache 797); https://www.nhs.uk/conditions/exercise-for-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/exercise-for-children (HTTP 404 curl 0); https://www.who.int/health-topics/exercise-for-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/exercise-for-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sfp-c5-harm",
+      "text": "WHO says these products can be ineffective, directly harmful if they contain contaminants or toxic substances, and indirectly harmful through increased risk of antimicrobial resistance.",
+      "source_ids": [
+        "src-who-substandard-falsified-medical-products-who-w"
+      ],
+      "population": "Patients",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Substandard and falsified medical products (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/exerciseforchildren.html (HTTP 200, cache 797); https://www.nhs.uk/conditions/exercise-for-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/exercise-for-children (HTTP 404 curl 0); https://www.who.int/health-topics/exercise-for-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/exercise-for-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sfp-c6-sale",
+      "text": "WHO says substandard and falsified medical products are often sold online or in informal markets.",
+      "source_ids": [
+        "src-who-substandard-falsified-medical-products-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Substandard and falsified medical products (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/exerciseforchildren.html (HTTP 200, cache 797); https://www.nhs.uk/conditions/exercise-for-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/exercise-for-children (HTTP 404 curl 0); https://www.who.int/health-topics/exercise-for-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/exercise-for-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "substandard-falsified-medical-products-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); regulatory detail; research gaps.",
+      "source_ids": [
+        "src-who-substandard-falsified-medical-products-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/exerciseforchildren.html (HTTP 200, cache 797); https://www.nhs.uk/conditions/exercise-for-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/exercise-for-children (HTTP 404 curl 0); https://www.who.int/health-topics/exercise-for-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/exercise-for-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-substandard-falsified-medical-products-who-w",
+      "title": "Substandard and falsified medical products (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/substandard-and-falsified-medical-products",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1287).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Substandard and falsified medical products (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

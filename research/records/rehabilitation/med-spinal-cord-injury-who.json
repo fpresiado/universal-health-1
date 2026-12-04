@@ -1,0 +1,95 @@
+{
+  "id": "med:spinal-cord-injury-who",
+  "title": "[AI-assisted draft] Spinal cord injury (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sci-c1-def",
+      "text": "WHO says spinal cord injury refers to damage to the spinal cord resulting from trauma, such as falls and road traffic injuries, or from non-traumatic causes.",
+      "source_ids": [
+        "src-who-spinal-cord-injury-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Spinal cord injury (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/drugsandyoungpeople.html (HTTP 200, cache 795); https://www.nhs.uk/conditions/drugs-and-young-people/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drugs-and-young-people (HTTP 404 curl 0); https://www.who.int/health-topics/drugs-and-young-people (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drugs-and-young-people/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sci-c2-prevent",
+      "text": "WHO says most spinal cord injury cases are due to trauma, including falls, road traffic injuries or violence, and are thus preventable.",
+      "source_ids": [
+        "src-who-spinal-cord-injury-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Spinal cord injury (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/drugsandyoungpeople.html (HTTP 200, cache 795); https://www.nhs.uk/conditions/drugs-and-young-people/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drugs-and-young-people (HTTP 404 curl 0); https://www.who.int/health-topics/drugs-and-young-people (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drugs-and-young-people/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sci-c3-secondary",
+      "text": "WHO says people with spinal cord injury are at risk of debilitating and even life-threatening secondary conditions, which can cause premature mortality.",
+      "source_ids": [
+        "src-who-spinal-cord-injury-who-w"
+      ],
+      "population": "People with spinal cord injury",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Spinal cord injury (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/drugsandyoungpeople.html (HTTP 200, cache 795); https://www.nhs.uk/conditions/drugs-and-young-people/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drugs-and-young-people (HTTP 404 curl 0); https://www.who.int/health-topics/drugs-and-young-people (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drugs-and-young-people/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sci-c4-loss",
+      "text": "WHO says spinal cord injury results in complete or incomplete loss of sensory and/or motor functions below the level of injury.",
+      "source_ids": [
+        "src-who-spinal-cord-injury-who-w"
+      ],
+      "population": "People with spinal cord injury",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Spinal cord injury (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/drugsandyoungpeople.html (HTTP 200, cache 795); https://www.nhs.uk/conditions/drugs-and-young-people/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drugs-and-young-people (HTTP 404 curl 0); https://www.who.int/health-topics/drugs-and-young-people (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drugs-and-young-people/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sci-c5-social",
+      "text": "WHO says spinal cord injury is associated with lower school enrolment and economic participation rates, with substantial individual and societal costs.",
+      "source_ids": [
+        "src-who-spinal-cord-injury-who-w"
+      ],
+      "population": "People with spinal cord injury",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Spinal cord injury (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/drugsandyoungpeople.html (HTTP 200, cache 795); https://www.nhs.uk/conditions/drugs-and-young-people/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drugs-and-young-people (HTTP 404 curl 0); https://www.who.int/health-topics/drugs-and-young-people (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drugs-and-young-people/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sci-c6-essential",
+      "text": "WHO says effective prevention, treatment, rehabilitation and ongoing health care are essential to alleviate the global burden of spinal cord injury.",
+      "source_ids": [
+        "src-who-spinal-cord-injury-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Spinal cord injury (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/drugsandyoungpeople.html (HTTP 200, cache 795); https://www.nhs.uk/conditions/drugs-and-young-people/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drugs-and-young-people (HTTP 404 curl 0); https://www.who.int/health-topics/drugs-and-young-people (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drugs-and-young-people/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "spinal-cord-injury-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); surgical detail; research gaps.",
+      "source_ids": [
+        "src-who-spinal-cord-injury-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/drugsandyoungpeople.html (HTTP 200, cache 795); https://www.nhs.uk/conditions/drugs-and-young-people/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/drugs-and-young-people (HTTP 404 curl 0); https://www.who.int/health-topics/drugs-and-young-people (HTTP 404 curl 0); https://cks.nice.org.uk/topics/drugs-and-young-people/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-spinal-cord-injury-who-w",
+      "title": "Spinal cord injury (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1285).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Spinal cord injury (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

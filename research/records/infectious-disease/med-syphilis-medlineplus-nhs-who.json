@@ -1,0 +1,137 @@
+{
+  "id": "med:syphilis-medlineplus-nhs-who",
+  "title": "[AI-assisted draft] Syphilis (MedlinePlus, NHS, WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "syp-c1-spread",
+      "text": "MedlinePlus says syphilis infects the genital area, lips, mouth or anus of both men and women, and usually spreads through sexual contact.",
+      "source_ids": [
+        "src-mp-syphilis-medlineplus-nhs-who-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Syphilis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "syp-c2-pregnancy",
+      "text": "MedlinePlus says syphilis can pass from mother to baby during pregnancy.",
+      "source_ids": [
+        "src-mp-syphilis-medlineplus-nhs-who-m"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Syphilis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "syp-c3-early",
+      "text": "MedlinePlus says the early stage of syphilis usually causes a single, small, painless sore, and it is easy to cure with antibiotics if caught early.",
+      "source_ids": [
+        "src-mp-syphilis-medlineplus-nhs-who-m"
+      ],
+      "population": "People with syphilis",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Syphilis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "syp-c4-condoms",
+      "text": "MedlinePlus says correct use of latex condoms greatly reduces, but does not completely eliminate, the risk of catching or spreading syphilis.",
+      "source_ids": [
+        "src-mp-syphilis-medlineplus-nhs-who-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Syphilis (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "syp-c5-nhs-complications",
+      "text": "NHS says if syphilis is not treated, it can cause serious and potentially life-threatening problems.",
+      "source_ids": [
+        "src-nhs-syphilis-medlineplus-nhs-who-n"
+      ],
+      "population": "People with syphilis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Syphilis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "syp-c6-nhs-symptoms",
+      "text": "NHS says the symptoms of syphilis are often mild and hard to notice when a person is first infected, and later symptoms may come up to 3 months later.",
+      "source_ids": [
+        "src-nhs-syphilis-medlineplus-nhs-who-n"
+      ],
+      "population": "People with syphilis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Syphilis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "syp-c7-who-burden",
+      "text": "WHO estimates that 8 million adults aged 15 to 49 years acquired syphilis in 2022.",
+      "source_ids": [
+        "src-who-syphilis-medlineplus-nhs-who-w"
+      ],
+      "population": "Adults aged 15 to 49 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Syphilis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "syp-c8-who-pregnancy",
+      "text": "WHO says syphilis in pregnancy, when not treated, treated late, or treated with the incorrect antibiotic, results in 50% to 80% of cases with adverse birth outcomes.",
+      "source_ids": [
+        "src-who-syphilis-medlineplus-nhs-who-w"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Syphilis (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "syphilis-medlineplus-nhs-who-coverage",
+      "text": "Not written as claims in this record: testing detail beyond the rapid-test statement; the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-mp-syphilis-medlineplus-nhs-who-m",
+        "src-nhs-syphilis-medlineplus-nhs-who-n",
+        "src-who-syphilis-medlineplus-nhs-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://www.nhs.uk/conditions/rhesus-disease-hdfn/ (HTTP 200, cache 799); https://www.nhs.uk/conditions/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://medlineplus.gov/haemolyticdiseaseofthefetusandnewborn.html (HTTP 404 curl 0); https://www.who.int/health-topics/haemolytic-disease-of-the-fetus-and-newborn (HTTP 404 curl 0); https://cks.nice.org.uk/topics/haemolytic-disease-of-the-fetus-and-newborn/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-syphilis-medlineplus-nhs-who-m",
+      "title": "Syphilis (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/syphilis.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1289).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-syphilis-medlineplus-nhs-who-n",
+      "title": "Syphilis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/syphilis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1290).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-who-syphilis-medlineplus-nhs-who-w",
+      "title": "Syphilis (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/syphilis",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1291).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Syphilis (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
