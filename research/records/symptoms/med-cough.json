@@ -1,0 +1,60 @@
+{
+  "id": "med:cough",
+  "title": "[AI-assisted draft] Cough: usual duration, when to see a GP and NICE NG120 scope (NHS, NICE NG120)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cou-c1-duration",
+      "text": "The NHS cough page says a cough will usually clear up on its own within 3 to 4 weeks.",
+      "source_ids": [
+        "src-nhs-cough"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cough' returned NG120, CG163, NG42, NG115; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cou-c2-gp",
+      "text": "The NHS cough page says there is usually no need to see a GP if a person has a cough.",
+      "source_ids": [
+        "src-nhs-cough"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cough' returned NG120, CG163, NG42, NG115; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cou-c3-scope",
+      "text": "NICE NG120 covers acute cough associated with an upper respiratory tract infection.",
+      "source_ids": [
+        "src-nice-ng120"
+      ],
+      "population": "Adults and children with acute cough",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Scope read from the chapter title; recommendations are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cough' returned NG120, CG163, NG42, NG115; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/abortion; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cough",
+      "title": "Cough",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cough/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: a cough will usually clear up on its own within 3 to 4 weeks; usually no need to see a GP for a cough.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng120",
+      "title": "Acute cough associated with an upper respiratory tract infection (NICE NG120)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng120/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Chapter title read on 2026-12-04; recommendations headings only.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

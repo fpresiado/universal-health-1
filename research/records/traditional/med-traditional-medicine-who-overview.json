@@ -1,0 +1,29 @@
+{
+  "id": "med:traditional-medicine-who-overview",
+  "title": "[AI-assisted draft] Traditional medicine: WHO definition and scope (WHO health topic page)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "tm-c1-definition",
+      "text": "The WHO topic page defines traditional medicine as codified or non-codified systems for healthcare and well-being, with practices, skills, knowledge and philosophies from different historical and cultural contexts that are distinct from and pre-date biomedicine.",
+      "source_ids": [
+        "src-who-tcim-topic"
+      ],
+      "population": "Not specific to a population",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Definition read from the topic page; the page is a WHO health topic page, not a fact sheet, and no evidence on any traditional practice is stated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'traditional medicine' returned NG184, NG180, NG141, CG98; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-tcim-topic",
+      "title": "Traditional, Complementary and Integrative Medicine",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/health-topics/traditional-complementary-and-integrative-medicine",
+      "accessed": "2026-12-04",
+      "locator": "Topic page read on 2026-12-04: definition of traditional medicine as codified or non-codified systems for healthcare and well-being.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Traditional, Complementary and Integrative Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
