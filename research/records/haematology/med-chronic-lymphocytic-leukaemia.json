@@ -1,0 +1,29 @@
+{
+  "id": "med:chronic-lymphocytic-leukaemia",
+  "title": "[AI-assisted draft] Chronic lymphocytic leukaemia: definition and affected tissues (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cll-c1-definition",
+      "text": "The NHS chronic lymphocytic leukaemia page describes it as a rare type of cancer that affects the blood and bone marrow.",
+      "source_ids": [
+        "src-nhs-cll"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Single overview sentence; other leukaemia types are not covered by this record. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'chronic lymphocytic leukaemia' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cll",
+      "title": "Chronic lymphocytic leukaemia",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/leukaemia-chronic-lymphocytic/",
+      "accessed": "2026-12-04",
+      "locator": "Overview sentence read on 2026-12-04. The symptom and treatment sections of the page were not extractable from the cached copy.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

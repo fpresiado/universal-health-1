@@ -1,0 +1,102 @@
+{
+  "id": "med:melanoma-skin-cancer",
+  "title": "[AI-assisted draft] Melanoma (skin cancer): ultraviolet cause, global skin cancer burden, dermoscopy and support (NICE NG14, WHO, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mel-c1-cause",
+      "text": "The NHS melanoma skin cancer page says ultraviolet light is the main cause of melanoma.",
+      "source_ids": [
+        "src-nhs-melanoma"
+      ],
+      "population": "Adults and children, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'melanoma skin cancer' returned QS130, NG14, PH32, NG34; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mel-c2-skin-cancer-uv",
+      "text": "The WHO ultraviolet radiation fact sheet says skin cancers are caused primarily by exposure to ultraviolet radiation, from the sun or from artificial sources such as sunbeds.",
+      "source_ids": [
+        "src-who-uv-radiation"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts; it refers to skin cancers in general, not melanoma alone. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'melanoma skin cancer' returned QS130, NG14, PH32, NG34; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mel-c3-burden",
+      "text": "The WHO fact sheet states that in 2020 more than 1.5 million skin cancers were diagnosed globally and more than 120 000 skin cancer-associated deaths were reported.",
+      "source_ids": [
+        "src-who-uv-radiation"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's 2020 counts; the type of skin cancer is not separated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'melanoma skin cancer' returned QS130, NG14, PH32, NG34; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mel-c4-childhood-sun",
+      "text": "The WHO fact sheet says excessive sun exposure in children and adolescents contributes to skin cancer in later life.",
+      "source_ids": [
+        "src-who-uv-radiation"
+      ],
+      "population": "Children and adolescents, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'melanoma skin cancer' returned QS130, NG14, PH32, NG34; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mel-c5-dermoscopy",
+      "text": "NICE NG14 says to assess all pigmented skin lesions that are referred for assessment or identified during follow-up in secondary or tertiary care, using dermoscopy carried out by healthcare professionals trained in the technique.",
+      "source_ids": [
+        "src-nice-ng14"
+      ],
+      "population": "People with pigmented skin lesions in secondary or tertiary care",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'melanoma skin cancer' returned QS130, NG14, PH32, NG34; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mel-c6-holistic",
+      "text": "NICE NG14 says to discuss the psychological and emotional impact of melanoma with the person, ask about support care needs, and offer a holistic needs assessment.",
+      "source_ids": [
+        "src-nice-ng14"
+      ],
+      "population": "People with melanoma",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'melanoma skin cancer' returned QS130, NG14, PH32, NG34; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng14",
+      "title": "Melanoma: assessment and management (NICE NG14)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng14/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: dermoscopy recommendation for pigmented skin lesions; psychological impact and holistic needs assessment recommendation.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-who-uv-radiation",
+      "title": "Ultraviolet radiation",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: skin cancers caused primarily by UV exposure; 2020 skin cancer cases and deaths; childhood sun exposure statement.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Ultraviolet radiation, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-melanoma",
+      "title": "Melanoma skin cancer",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/melanoma-skin-cancer/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: 'Ultraviolet light is the main cause of melanoma.'",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

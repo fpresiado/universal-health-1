@@ -1,0 +1,91 @@
+{
+  "id": "med:schizophrenia",
+  "title": "[AI-assisted draft] Schizophrenia: disability, symptoms, lifestyle, smoking and metabolic care (WHO, NHS, NICE CG178)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "scz-c1-disability",
+      "text": "The WHO schizophrenia fact sheet says schizophrenia causes psychosis and is associated with considerable disability and major disruption to everyday life.",
+      "source_ids": [
+        "src-who-schizophrenia"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'schizophrenia psychosis' returned CG178, CG155, QS80, QS102; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/schizophrenia (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scz-c2-symptoms",
+      "text": "The NHS schizophrenia page describes it as a long-term mental health condition that causes a range of psychological symptoms, including hallucinations, which means hearing or seeing things that do not exist outside the mind.",
+      "source_ids": [
+        "src-nhs-schizophrenia"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview and symptoms list. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'schizophrenia psychosis' returned CG178, CG155, QS80, QS102; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/schizophrenia (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scz-c3-lifestyle",
+      "text": "NICE CG178 says people with psychosis or schizophrenia, especially those taking antipsychotics, should be offered a combined healthy eating and physical activity programme by their mental healthcare provider.",
+      "source_ids": [
+        "src-nice-cg178"
+      ],
+      "population": "Adults with psychosis or schizophrenia, especially those taking antipsychotics",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'schizophrenia psychosis' returned CG178, CG155, QS80, QS102; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/schizophrenia (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scz-c4-smoking",
+      "text": "NICE CG178 recommends offering people with psychosis or schizophrenia who smoke help to stop smoking, even if previous attempts have been unsuccessful.",
+      "source_ids": [
+        "src-nice-cg178"
+      ],
+      "population": "Adults with psychosis or schizophrenia who smoke",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'schizophrenia psychosis' returned CG178, CG155, QS80, QS102; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/schizophrenia (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scz-c5-metabolic",
+      "text": "NICE CG178 says that if a person has rapid or excessive weight gain, abnormal lipid levels or problems with blood glucose management, interventions should be offered in line with relevant NICE guidance.",
+      "source_ids": [
+        "src-nice-cg178"
+      ],
+      "population": "Adults with psychosis or schizophrenia",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the cross-referenced guidance is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'schizophrenia psychosis' returned CG178, CG155, QS80, QS102; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/schizophrenia (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-schizophrenia",
+      "title": "Schizophrenia",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/schizophrenia",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: schizophrenia causes psychosis and is associated with considerable disability and major disruption to everyday life.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Schizophrenia, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-schizophrenia",
+      "title": "Schizophrenia",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/schizophrenia/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptoms read on 2026-12-04: 'Schizophrenia is a long-term mental health condition.'; hallucination definition.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-cg178",
+      "title": "Psychosis and schizophrenia in adults: prevention and management (NICE CG178)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: first episode psychosis section; healthy eating and physical activity; smoking cessation; weight and metabolic monitoring statements.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

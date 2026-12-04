@@ -1,0 +1,89 @@
+{
+  "id": "med:suicide-prevention-overview",
+  "title": "[AI-assisted draft] Suicide and self-harm: global burden, prevention strategies and self-harm assessment (WHO, NICE NG105 and NG225, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sui-c1-deaths",
+      "text": "The WHO suicide fact sheet says more than 740 000 people die due to suicide every year.",
+      "source_ids": [
+        "src-who-suicide"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's estimate; the year is as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'suicide prevention self-harm' returned NG105, NG225, QS189, NG248; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/suicide (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sui-c2-strategies",
+      "text": "NICE NG105 covers suicide prevention partnerships, suicide prevention strategies and suicide prevention action plans in community and custodial settings.",
+      "source_ids": [
+        "src-nice-ng105"
+      ],
+      "population": "Community and custodial settings, England",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Headings read; the recommendations under them are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'suicide prevention self-harm' returned NG105, NG225, QS189, NG248; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/suicide (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sui-c3-self-harm-assessment",
+      "text": "NICE NG225 covers psychosocial assessment and care by mental health professionals, and risk assessment tools and scales, for people who self-harm.",
+      "source_ids": [
+        "src-nice-ng225"
+      ],
+      "population": "People who self-harm",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Headings read; the recommendations are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'suicide prevention self-harm' returned NG105, NG225, QS189, NG248; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/suicide (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sui-c4-nhs-help",
+      "text": "The NHS self-harm page says support is available for anyone who self-harms or thinks about self-harm, and that it is best to speak to a GP about it.",
+      "source_ids": [
+        "src-nhs-self-harm"
+      ],
+      "population": "People who self-harm or think about self-harm, and their families",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'suicide prevention self-harm' returned NG105, NG225, QS189, NG248; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/suicide (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-suicide",
+      "title": "Suicide",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/suicide",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: more than 740 000 people die due to suicide every year.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Suicide, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nice-ng105",
+      "title": "Preventing suicide in community and custodial settings (NICE NG105)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng105/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter headings read on 2026-12-04: suicide prevention partnerships, strategies and action plans.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nice-ng225",
+      "title": "Self-harm: assessment, management and preventing recurrence (NICE NG225)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng225/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter headings read on 2026-12-04: psychosocial assessment and care; risk assessment tools and scales.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nhs-self-harm",
+      "title": "Where to get help for self-harm",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/self-harm/",
+      "accessed": "2026-12-04",
+      "locator": "Page read on 2026-12-04: support statements and advice to speak to a GP.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

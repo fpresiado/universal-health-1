@@ -1,0 +1,80 @@
+{
+  "id": "med:ptsd",
+  "title": "[AI-assisted draft] Post-traumatic stress disorder: definition, symptoms, prevalence and service transitions (NHS, WHO, NICE NG116)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ptsd-c1-definition",
+      "text": "The NHS PTSD page says post-traumatic stress disorder is a mental health condition caused by very stressful, frightening or distressing events.",
+      "source_ids": [
+        "src-nhs-ptsd"
+      ],
+      "population": "Adults and children, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'post-traumatic stress disorder PTSD' returned NG116, CG83, CG192, CG159; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ptsd-c2-symptom",
+      "text": "The NHS PTSD page says the main symptom is repeatedly having distressing thoughts about a traumatic event or experience.",
+      "source_ids": [
+        "src-nhs-ptsd"
+      ],
+      "population": "Adults and children, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the symptoms section. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'post-traumatic stress disorder PTSD' returned NG116, CG83, CG192, CG159; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ptsd-c3-prevalence",
+      "text": "The WHO PTSD fact sheet says an estimated 3.9% of the world population has had PTSD at some stage in their lives.",
+      "source_ids": [
+        "src-who-ptsd"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's estimate; the percentage is of the world population and is stated with its denominator. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'post-traumatic stress disorder PTSD' returned NG116, CG83, CG192, CG159; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ptsd-c4-transition",
+      "text": "NICE NG116 says that during transitions between services for people with PTSD who need ongoing care, the referring team should not discharge the person before a care plan has been agreed in the new service.",
+      "source_ids": [
+        "src-nice-ng116"
+      ],
+      "population": "Adults and young people with PTSD who need ongoing care",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'post-traumatic stress disorder PTSD' returned NG116, CG83, CG192, CG159; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng116",
+      "title": "Post-traumatic stress disorder (NICE NG116)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng116/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: transitions between services; service access and delivery statements.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-who-ptsd",
+      "title": "Post-traumatic stress disorder",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 3.9% of the world population has had PTSD at some stage; most people exposed to potentially traumatic events do not develop PTSD.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Post-traumatic stress disorder, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-ptsd",
+      "title": "PTSD (post-traumatic stress disorder)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/post-traumatic-stress-disorder-ptsd/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptoms read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

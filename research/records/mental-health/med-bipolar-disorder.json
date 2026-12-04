@@ -1,0 +1,91 @@
+{
+  "id": "med:bipolar-disorder",
+  "title": "[AI-assisted draft] Bipolar disorder: definition, mood symptoms, coexisting conditions and practical support (WHO, NHS, NICE CG185)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bp-c1-definition",
+      "text": "The WHO bipolar disorder fact sheet describes bipolar disorder as a mental health condition that affects a person's mood, energy, activity and thought, characterised by manic or hypomanic and depressive episodes.",
+      "source_ids": [
+        "src-who-bipolar"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the definition on the fact sheet. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bipolar disorder' returned CG185, QS95, QS102, CG192; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-c2-mood",
+      "text": "The NHS bipolar disorder page says it is a mental health condition with extreme mood changes, and that the main symptom is extreme changes to mood.",
+      "source_ids": [
+        "src-nhs-bipolar"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the symptom lists are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bipolar disorder' returned CG185, QS95, QS102, CG192; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-c3-coexisting",
+      "text": "NICE CG185 recommends offering people with bipolar disorder and coexisting disorders, such as personality disorder, attention deficit hyperactivity disorder, anxiety disorders or substance misuse, treatment in line with the relevant NICE guideline, in addition to their treatment for bipolar disorder.",
+      "source_ids": [
+        "src-nice-cg185"
+      ],
+      "population": "Adults with bipolar disorder and coexisting disorders",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bipolar disorder' returned CG185, QS95, QS102, CG192; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-c4-rapid-cycling",
+      "text": "NICE CG185 recommends offering people with rapid cycling bipolar disorder the same interventions as people with other types of bipolar disorder, because there is currently no strong evidence that they should be treated differently.",
+      "source_ids": [
+        "src-nice-cg185"
+      ],
+      "population": "Adults with rapid cycling bipolar disorder",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bipolar disorder' returned CG185, QS95, QS102, CG192; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bp-c5-practical-help",
+      "text": "NICE CG185 says to consider identifying and offering help with education, financial and employment problems that may result from behaviour associated with bipolar disorder, such as mania and hypomania.",
+      "source_ids": [
+        "src-nice-cg185"
+      ],
+      "population": "Adults with bipolar disorder",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'bipolar disorder' returned CG185, QS95, QS102, CG192; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-bipolar",
+      "title": "Bipolar disorder",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: definition of bipolar disorder with manic or hypomanic and depressive episodes.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Bipolar disorder, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-bipolar",
+      "title": "Bipolar disorder",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/bipolar-disorder/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptoms read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-cg185",
+      "title": "Bipolar disorder: assessment and management (NICE CG185)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: coexisting disorders; rapid cycling; assistance with education, financial and employment problems.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

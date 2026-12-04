@@ -1,0 +1,71 @@
+{
+  "id": "med:eating-disorders",
+  "title": "[AI-assisted draft] Eating disorders: definition, who is affected, recovery and assessment (NHS, NICE NG69)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ed-c1-definition",
+      "text": "The NHS eating disorders page describes an eating disorder as a mental health condition in which a person uses control of food to cope with feelings and other situations.",
+      "source_ids": [
+        "src-nhs-eating-disorders"
+      ],
+      "population": "Adults and young people, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'eating disorders anorexia bulimia' returned NG69, QS175, NG183, CG192; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ed-c2-who-affected",
+      "text": "The NHS page says anyone can get an eating disorder, but teenagers and young adults are mostly affected.",
+      "source_ids": [
+        "src-nhs-eating-disorders"
+      ],
+      "population": "People of any age",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'eating disorders anorexia bulimia' returned NG69, QS175, NG183, CG192; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ed-c3-recovery",
+      "text": "The NHS page says that with treatment most people can recover from an eating disorder.",
+      "source_ids": [
+        "src-nhs-eating-disorders"
+      ],
+      "population": "People with an eating disorder",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'eating disorders anorexia bulimia' returned NG69, QS175, NG183, CG192; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ed-c4-assessment",
+      "text": "NICE NG69 covers treatment of anorexia nervosa, binge eating disorder and bulimia nervosa, and says that when assessing a person with a suspected eating disorder, clinicians should find out what the person and their family members or carers know and address any misconceptions.",
+      "source_ids": [
+        "src-nice-ng69"
+      ],
+      "population": "People with suspected or diagnosed eating disorders",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Section headings and assessment sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'eating disorders anorexia bulimia' returned NG69, QS175, NG183, CG192; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng69",
+      "title": "Eating disorders: recognition and treatment (NICE NG69)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng69/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: treatment sections for anorexia nervosa, binge eating disorder and bulimia nervosa; family members and misconceptions statement.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nhs-eating-disorders",
+      "title": "Eating disorders",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/eating-disorders/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
