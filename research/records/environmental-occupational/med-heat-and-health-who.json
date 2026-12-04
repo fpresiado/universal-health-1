@@ -1,0 +1,95 @@
+{
+  "id": "med:heat-and-health-who",
+  "title": "[AI-assisted draft] Heat and health (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hh-c1-heatstroke",
+      "text": "WHO says heatstroke is a medical emergency with a high case fatality rate.",
+      "source_ids": [
+        "src-who-heat-and-health-who-w"
+      ],
+      "population": "People with heatstroke",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Climate change, heat and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health (HTTP 200, cache 1155); https://www.nhs.uk/conditions/heat-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/heat-and-health (HTTP 404 curl 0); https://medlineplus.gov/heatandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hh-c2-mortality",
+      "text": "WHO says heat-related mortality for people over 65 years of age increased by approximately 85% between 2000–2004 and 2017–2021.",
+      "source_ids": [
+        "src-who-heat-and-health-who-w"
+      ],
+      "population": "People over 65 years of age",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a comparison of two periods. Not clinically reviewed. Single source (Climate change, heat and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health (HTTP 200, cache 1155); https://www.nhs.uk/conditions/heat-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/heat-and-health (HTTP 404 curl 0); https://medlineplus.gov/heatandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hh-c3-deaths",
+      "text": "WHO says between 2000–2019, studies show approximately 489 000 heat-related deaths occur each year.",
+      "source_ids": [
+        "src-who-heat-and-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a study-based estimate. Not clinically reviewed. Single source (Climate change, heat and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health (HTTP 200, cache 1155); https://www.nhs.uk/conditions/heat-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/heat-and-health (HTTP 404 curl 0); https://medlineplus.gov/heatandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hh-c4-vulnerability",
+      "text": "WHO says vulnerability to heat is shaped by physiological factors such as age and health status, and by exposure factors.",
+      "source_ids": [
+        "src-who-heat-and-health-who-w"
+      ],
+      "population": "Vulnerable people",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Climate change, heat and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health (HTTP 200, cache 1155); https://www.nhs.uk/conditions/heat-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/heat-and-health (HTTP 404 curl 0); https://medlineplus.gov/heatandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hh-c5-preventable",
+      "text": "WHO says the negative health impacts of heat are predictable and largely preventable with specific public health and multi-sectoral policies.",
+      "source_ids": [
+        "src-who-heat-and-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Climate change, heat and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health (HTTP 200, cache 1155); https://www.nhs.uk/conditions/heat-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/heat-and-health (HTTP 404 curl 0); https://medlineplus.gov/heatandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hh-c6-heatwave",
+      "text": "WHO says a heatwave is a period where local excess heat accumulates over a sequence of unusually hot days and nights.",
+      "source_ids": [
+        "src-who-heat-and-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Climate change, heat and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health (HTTP 200, cache 1155); https://www.nhs.uk/conditions/heat-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/heat-and-health (HTTP 404 curl 0); https://medlineplus.gov/heatandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "heat-and-health-who-coverage",
+      "text": "Not written as claims in this record: European and Russian heatwave death tolls (cited in the page, not used); preparedness guidance in detail; the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-heat-and-health-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health (HTTP 200, cache 1155); https://www.nhs.uk/conditions/heat-and-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/heat-and-health (HTTP 404 curl 0); https://medlineplus.gov/heatandhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/heat-and-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heat-and-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-heat-and-health-who-w",
+      "title": "Climate change, heat and health (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1155).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Climate change, heat and health (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

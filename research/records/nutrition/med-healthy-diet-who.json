@@ -1,0 +1,95 @@
+{
+  "id": "med:healthy-diet-who",
+  "title": "[AI-assisted draft] Healthy diet (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hd-c1-protect",
+      "text": "WHO says healthy diets help protect against malnutrition in all its forms, as well as noncommunicable diseases.",
+      "source_ids": [
+        "src-who-healthy-diet-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Healthy diet (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/healthy-diet (HTTP 200, cache 1153); https://www.nhs.uk/conditions/healthy-diet/ (HTTP 404 curl 0); https://medlineplus.gov/healthydiet.html (HTTP 404 curl 0); https://www.who.int/health-topics/healthy-diet (HTTP 200, cache 1154); https://cks.nice.org.uk/topics/healthy-diet/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hd-c2-core",
+      "text": "WHO says the four core principles of a healthy diet are adequacy, balance, moderation and diversity.",
+      "source_ids": [
+        "src-who-healthy-diet-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Healthy diet (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/healthy-diet (HTTP 200, cache 1153); https://www.nhs.uk/conditions/healthy-diet/ (HTTP 404 curl 0); https://medlineplus.gov/healthydiet.html (HTTP 404 curl 0); https://www.who.int/health-topics/healthy-diet (HTTP 200, cache 1154); https://cks.nice.org.uk/topics/healthy-diet/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hd-c3-foundation",
+      "text": "WHO says a variety of minimally processed and unprocessed foods low in unhealthy fats, free sugars and sodium are the foundation of a healthy diet.",
+      "source_ids": [
+        "src-who-healthy-diet-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Healthy diet (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/healthy-diet (HTTP 200, cache 1153); https://www.nhs.uk/conditions/healthy-diet/ (HTTP 404 curl 0); https://medlineplus.gov/healthydiet.html (HTTP 404 curl 0); https://www.who.int/health-topics/healthy-diet (HTTP 200, cache 1154); https://cks.nice.org.uk/topics/healthy-diet/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hd-c4-childhood",
+      "text": "WHO says dietary behaviours and preferences established in childhood and adolescence often extend into adulthood.",
+      "source_ids": [
+        "src-who-healthy-diet-who-w"
+      ],
+      "population": "Children, adolescents and adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Healthy diet (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/healthy-diet (HTTP 200, cache 1153); https://www.nhs.uk/conditions/healthy-diet/ (HTTP 404 curl 0); https://medlineplus.gov/healthydiet.html (HTTP 404 curl 0); https://www.who.int/health-topics/healthy-diet (HTTP 200, cache 1154); https://cks.nice.org.uk/topics/healthy-diet/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hd-c5-carbs",
+      "text": "WHO says carbohydrates in the diet should come primarily from whole grains, vegetables, fruits and pulses.",
+      "source_ids": [
+        "src-who-healthy-diet-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Healthy diet (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/healthy-diet (HTTP 200, cache 1153); https://www.nhs.uk/conditions/healthy-diet/ (HTTP 404 curl 0); https://medlineplus.gov/healthydiet.html (HTTP 404 curl 0); https://www.who.int/health-topics/healthy-diet (HTTP 200, cache 1154); https://cks.nice.org.uk/topics/healthy-diet/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hd-c6-processed",
+      "text": "WHO says people are now consuming more highly processed foods high in unhealthy fats, free sugars and salt/sodium.",
+      "source_ids": [
+        "src-who-healthy-diet-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Healthy diet (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/healthy-diet (HTTP 200, cache 1153); https://www.nhs.uk/conditions/healthy-diet/ (HTTP 404 curl 0); https://medlineplus.gov/healthydiet.html (HTTP 404 curl 0); https://www.who.int/health-topics/healthy-diet (HTTP 200, cache 1154); https://cks.nice.org.uk/topics/healthy-diet/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "healthy-diet-who-coverage",
+      "text": "Not written as claims in this record: individual food groups in full; the WHO health-topic page (read, not a listed index, not used); research gaps.",
+      "source_ids": [
+        "src-who-healthy-diet-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/healthy-diet (HTTP 200, cache 1153); https://www.nhs.uk/conditions/healthy-diet/ (HTTP 404 curl 0); https://medlineplus.gov/healthydiet.html (HTTP 404 curl 0); https://www.who.int/health-topics/healthy-diet (HTTP 200, cache 1154); https://cks.nice.org.uk/topics/healthy-diet/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-healthy-diet-who-w",
+      "title": "Healthy diet (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1153).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Healthy diet (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
