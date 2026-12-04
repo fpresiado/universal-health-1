@@ -135,3 +135,14 @@
 | research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 465 of 640, 497 with aliases; WHO 243 of 244; MedlinePlus 715 of 1005, 722 with aliases) | current |
 | .futureai/work_queue.md | A | integration entry | current |
 | .futureai/DECISIONS_AND_BLOCKED.md | A | D-067 | current |
+
+## GAP2 queue regeneration (agent A, 2026-12-04)
+
+- Pinned at 5f76683 (origin head after B's Medicare correction, which is included in the indexes and state).
+- tools/coverage_measure.py: GAP2-#### id series; ledger reset; ids for every queue row; write_queue prints the ID column.
+- research/batches/B_GAP_QUEUE.md: 397 rows, ids GAP2-0001 to GAP2-0397, all unique. research/batches/B_GAP_ASSIGNED.json: 397 entries.
+- .futureai/work_queue.md B-GAP block: 150 open lines (regenerated).
+- Tick outcome: 0 of 150 previously open block lines covered at 5f76683; no ticks applied.
+- research/batches/B_GAP_NO_BODY.md: 71 items with no usable body text, with reasons from B's batch logs and a cross-source check.
+- D-068 recorded. B is to be told the queue is pushed.
+

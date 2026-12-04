@@ -540,12 +540,16 @@ def write_queue(today, head, summary, queue_items):
     L.append(f"Queue length: {len(queue_items)} rows. Denominators: " + "; ".join(
         f"{INDEXES[k]['name']} {summary[k]['uncovered']} of {summary[k]['denom']} uncovered" for k in INDEXES if summary.get(k)) + ".")
     L.append("")
-    L.append("| # | Item | Indexes listing it | Safety | Body system | Source URL(s) | Title candidates (manual check) |")
-    L.append("|---|---|---|---|---|---|---|")
+    ids = {}
+    if os.path.exists(ASSIGN):
+        for e in json.load(open(ASSIGN, encoding="utf-8")).get("entries", []):
+            ids.setdefault(e["key"], e["id"])
+    L.append("| # | ID | Item | Indexes listing it | Safety | Body system | Source URL(s) | Title candidates (manual check) |")
+    L.append("|---|---|---|---|---|---|---|---|")
     for i, g in enumerate(queue_items, start=1):
         urls = "<br>".join(sorted(set(g["urls"])))
         cands = ", ".join(sorted(g["candidates"])[:5]) or "-"
-        L.append(f"| {i} | {g['name']} | {', '.join(sorted(set(g['indexes'])))} | {g['safety']} | {g['body_system']} | {urls} | {cands} |")
+        L.append(f"| {i} | {ids.get(g['key'], '-')} | {g['name']} | {', '.join(sorted(set(g['indexes'])))} | {g['safety']} | {g['body_system']} | {urls} | {cands} |")
     L.append("")
     open(QUEUE, "w", encoding="utf-8").write("\n".join(L) + "\n")
 
@@ -557,15 +561,11 @@ BATCH_SIZE = 150
 
 def load_assignments(queue_items):
     """Assignment ledger: B-GAP ids handed to agent B. Seeded once from the existing B-GAP lines."""
+    # Unique-id series GAP2-0001 onward. The ledger is never seeded from the old B-GAP-### lines
+    # (those ids repeated across items; see the GAP2 series note in research/batches/B_GAP_ASSIGNED.json).
     if os.path.exists(ASSIGN):
         return json.load(open(ASSIGN, encoding="utf-8"))
-    text = open(WORK_QUEUE, encoding="utf-8").read() if os.path.exists(WORK_QUEUE) else ""
-    by_name = {re.sub(r"[^a-z0-9]", "", g["name"].lower()): g["key"] for g in queue_items}
-    entries = []
-    for m in re.finditer(r"- \[ \] B-GAP-(\d{3}) (.+?) \((?:NHS|WHO|MedlinePlus);", text):
-        nm = re.sub(r"[^a-z0-9]", "", m.group(2).lower())
-        entries.append({"id": f"B-GAP-{m.group(1)}", "name": m.group(2), "key": nm, "source": "seeded from earlier B-GAP lines"})
-    return {"entries": entries}
+    return {"series": "GAP2", "entries": []}
 
 
 def update_work_queue(queue_items):
@@ -577,7 +577,7 @@ def update_work_queue(queue_items):
         if "key" not in e:
             e["key"] = re.sub(r"[^a-z0-9]", "", e["name"].lower())
     open_entries = sorted([e for e in entries if e["key"] in by_key], key=lambda e: e["id"])
-    next_id = max([int(e["id"][-3:]) for e in entries], default=0) + 1
+    next_id = max([int(e["id"].split("-")[-1]) for e in entries], default=0) + 1
     assigned_keys = {e["key"] for e in entries}
     need = BATCH_SIZE - len(open_entries)
     added = []
@@ -586,9 +586,14 @@ def update_work_queue(queue_items):
             break
         if g["key"] in assigned_keys:
             continue
-        e = {"id": f"B-GAP-{next_id:03d}", "key": g["key"], "name": g["name"], "source": "measure run"}
+        e = {"id": f"GAP2-{next_id:04d}", "key": g["key"], "name": g["name"], "source": "measure run"}
         entries.append(e); open_entries.append(e); added.append(e)
         assigned_keys.add(g["key"]); next_id += 1; need -= 1
+    for g in queue_items:
+        if g["key"] in assigned_keys:
+            continue
+        e = {"id": f"GAP2-{next_id:04d}", "key": g["key"], "name": g["name"], "source": "measure run (queue row, not yet handed out)"}
+        entries.append(e); assigned_keys.add(g["key"]); next_id += 1
     open_entries = sorted(open_entries, key=lambda e: e["id"])
     data["entries"] = entries
     with open(ASSIGN, "w", encoding="utf-8") as fh:
