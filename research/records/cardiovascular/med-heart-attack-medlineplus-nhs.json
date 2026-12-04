@@ -1,0 +1,116 @@
+{
+  "id": "med:heart-attack-medlineplus-nhs",
+  "title": "[AI-assisted draft] Heart attack (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ha-c1-def",
+      "text": "MedlinePlus says a heart attack, also called a myocardial infarction, is a type of heart disease that happens when blood flow to the heart suddenly becomes blocked.",
+      "source_ids": [
+        "src-mp-heart-attack-medlineplus-nhs-m"
+      ],
+      "population": "People with a heart attack",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Heart Attack (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/heartattack.html (HTTP 200, cache 732); https://www.nhs.uk/conditions/heart-attack/ (HTTP 200, cache 285); https://www.who.int/news-room/fact-sheets/detail/heart-attack (HTTP 200, cache 248); https://www.who.int/health-topics/heart-attack (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heart-attack/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ha-c2-muscle",
+      "text": "MedlinePlus says if a heart attack is not treated quickly, the heart muscle begins to die.",
+      "source_ids": [
+        "src-mp-heart-attack-medlineplus-nhs-m"
+      ],
+      "population": "People with a heart attack",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Heart Attack (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/heartattack.html (HTTP 200, cache 732); https://www.nhs.uk/conditions/heart-attack/ (HTTP 200, cache 285); https://www.who.int/news-room/fact-sheets/detail/heart-attack (HTTP 200, cache 248); https://www.who.int/health-topics/heart-attack (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heart-attack/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ha-c3-911",
+      "text": "MedlinePlus says a person with symptoms of a heart attack should call 911, even if they are not sure it is a heart attack.",
+      "source_ids": [
+        "src-mp-heart-attack-medlineplus-nhs-m"
+      ],
+      "population": "People with heart attack symptoms",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Heart Attack (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/heartattack.html (HTTP 200, cache 732); https://www.nhs.uk/conditions/heart-attack/ (HTTP 200, cache 285); https://www.who.int/news-room/fact-sheets/detail/heart-attack (HTTP 200, cache 248); https://www.who.int/health-topics/heart-attack (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heart-attack/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ha-c4-arrest",
+      "text": "MedlinePlus says a heart attack is different from sudden cardiac arrest, but a heart attack can trigger a sudden cardiac arrest.",
+      "source_ids": [
+        "src-mp-heart-attack-medlineplus-nhs-m"
+      ],
+      "population": "People with a heart attack",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Heart Attack (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/heartattack.html (HTTP 200, cache 732); https://www.nhs.uk/conditions/heart-attack/ (HTTP 200, cache 285); https://www.who.int/news-room/fact-sheets/detail/heart-attack (HTTP 200, cache 248); https://www.who.int/health-topics/heart-attack (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heart-attack/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ha-c5-def",
+      "text": "NHS says a heart attack happens when blood flow to the heart is blocked, and it can be life-threatening and needs emergency treatment in hospital.",
+      "source_ids": [
+        "src-nhs-heart-attack-medlineplus-nhs-n"
+      ],
+      "population": "People with a heart attack",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Heart attack (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/heartattack.html (HTTP 200, cache 732); https://www.nhs.uk/conditions/heart-attack/ (HTTP 200, cache 285); https://www.who.int/news-room/fact-sheets/detail/heart-attack (HTTP 200, cache 248); https://www.who.int/health-topics/heart-attack (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heart-attack/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ha-c6-dx",
+      "text": "NHS says a heart attack is diagnosed with tests including an electrocardiogram (ECG) and blood tests.",
+      "source_ids": [
+        "src-nhs-heart-attack-medlineplus-nhs-n"
+      ],
+      "population": "People with suspected heart attack",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Heart attack (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/heartattack.html (HTTP 200, cache 732); https://www.nhs.uk/conditions/heart-attack/ (HTTP 200, cache 285); https://www.who.int/news-room/fact-sheets/detail/heart-attack (HTTP 200, cache 248); https://www.who.int/health-topics/heart-attack (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heart-attack/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ha-c7-medicines",
+      "text": "NHS says people are given medicines to take long-term after a heart attack, to treat its causes and help reduce the risk of another one.",
+      "source_ids": [
+        "src-nhs-heart-attack-medlineplus-nhs-n"
+      ],
+      "population": "People after a heart attack",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Heart attack (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/heartattack.html (HTTP 200, cache 732); https://www.nhs.uk/conditions/heart-attack/ (HTTP 200, cache 285); https://www.who.int/news-room/fact-sheets/detail/heart-attack (HTTP 200, cache 248); https://www.who.int/health-topics/heart-attack (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heart-attack/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "heart-attack-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: risk factors in detail; cardiac rehabilitation; research gaps. Overlaps the heart attack topic in other cardiovascular records by subject area only.",
+      "source_ids": [
+        "src-mp-heart-attack-medlineplus-nhs-m",
+        "src-nhs-heart-attack-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/heartattack.html (HTTP 200, cache 732); https://www.nhs.uk/conditions/heart-attack/ (HTTP 200, cache 285); https://www.who.int/news-room/fact-sheets/detail/heart-attack (HTTP 200, cache 248); https://www.who.int/health-topics/heart-attack (HTTP 404 curl 0); https://cks.nice.org.uk/topics/heart-attack/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-heart-attack-medlineplus-nhs-m",
+      "title": "Heart Attack (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/heartattack.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 732).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-heart-attack-medlineplus-nhs-n",
+      "title": "Heart attack (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 285).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
