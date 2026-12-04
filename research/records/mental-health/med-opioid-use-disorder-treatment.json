@@ -1,0 +1,73 @@
+{
+  "id": "med:opioid-use-disorder-treatment",
+  "title": "[AI-assisted draft] Opioid use disorder: treatment",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "oud-c1-def",
+      "text": "MedlinePlus says opioid use disorder (OUD) means having a problematic pattern of using opioids.",
+      "source_ids": [
+        "src-mp-opioid-use-disorder-treatment"
+      ],
+      "population": "People with opioid use disorder",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Definition as stated on the page. Not clinically reviewed. Single source (Opioid use disorder: treatment (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oud-c2-meds",
+      "text": "MedlinePlus says the medicines used in medications for opioid use disorder (MOUD) are methadone, buprenorphine and naltrexone, and that methadone, buprenorphine and lofexidine can decrease withdrawal symptoms and cravings.",
+      "source_ids": [
+        "src-mp-opioid-use-disorder-treatment"
+      ],
+      "population": "People with opioid use disorder",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Medicines and effects as stated on the page; no doses are recorded. Not clinically reviewed. Single source (Opioid use disorder: treatment (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oud-c3-substitute",
+      "text": "MedlinePlus says taking methadone or buprenorphine for OUD is a treatment and not substituting one addiction for another.",
+      "source_ids": [
+        "src-mp-opioid-use-disorder-treatment"
+      ],
+      "population": "People with opioid use disorder",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Opioid use disorder: treatment (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "oud-c4-combo",
+      "text": "MedlinePlus says a combined product of buprenorphine and naloxone exists, and that taking naloxone with buprenorphine makes misuse of buprenorphine less likely.",
+      "source_ids": [
+        "src-mp-opioid-use-disorder-treatment"
+      ],
+      "population": "People with opioid use disorder",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Opioid use disorder: treatment (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "opioid-use-disorder-treatment-coverage",
+      "text": "Not written as claims in this record: doses and schedules; treatment programmes; relapse; research gaps.",
+      "source_ids": [
+        "src-mp-opioid-use-disorder-treatment"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/opioidusedisorderoudtreatment.html (HTTP 200, cache 879); https://www.nhs.uk/conditions/opioid-use-disorder/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/opioid-use-disorder (HTTP 404 curl 0); https://medlineplus.gov/opioidusedisorder.html (HTTP 404 curl 0); https://www.who.int/health-topics/opioid-use-disorder (HTTP 404 curl 0); https://cks.nice.org.uk/topics/opioid-use-disorder/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-opioid-use-disorder-treatment",
+      "title": "Opioid use disorder: treatment (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/opioidusedisorderoudtreatment.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary and main text read. Page read 2026-12-04 (cache 879).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

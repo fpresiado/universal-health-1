@@ -1,0 +1,95 @@
+{
+  "id": "med:safe-opioid-use",
+  "title": "[AI-assisted draft] Safe opioid use",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "so-c1-def",
+      "text": "MedlinePlus says opioids are a type of drug that include strong prescription pain relievers such as oxycodone, hydrocodone, fentanyl and tramadol, given after a major injury or surgery, for severe pain such as from cancer, or for chronic pain.",
+      "source_ids": [
+        "src-mp-safe-opioid-use"
+      ],
+      "population": "People prescribed opioids",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Safe opioid use (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/safeopioiduse.html (HTTP 200, cache 883); https://www.nhs.uk/conditions/safe-opioid-use/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/safe-opioid-use (HTTP 404 curl 0); https://www.who.int/health-topics/safe-opioid-use (HTTP 404 curl 0); https://cks.nice.org.uk/topics/safe-opioid-use/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "so-c2-safe",
+      "text": "MedlinePlus says prescription opioids used for pain relief are generally safe when taken for a short time and as prescribed, but people who take them are at risk of opioid use disorder and overdose, and these risks increase when opioids are misused.",
+      "source_ids": [
+        "src-mp-safe-opioid-use"
+      ],
+      "population": "People prescribed opioids",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Safe opioid use (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/safeopioiduse.html (HTTP 200, cache 883); https://www.nhs.uk/conditions/safe-opioid-use/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/safe-opioid-use (HTTP 404 curl 0); https://www.who.int/health-topics/safe-opioid-use (HTTP 404 curl 0); https://cks.nice.org.uk/topics/safe-opioid-use/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "so-c3-misuse",
+      "text": "MedlinePlus says misuse of opioids can include taking more than the prescribed dose or taking it more often, using it to get high, or taking someone else's opioids.",
+      "source_ids": [
+        "src-mp-safe-opioid-use"
+      ],
+      "population": "People prescribed opioids",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Examples as stated on the page. Not clinically reviewed. Single source (Safe opioid use (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/safeopioiduse.html (HTTP 200, cache 883); https://www.nhs.uk/conditions/safe-opioid-use/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/safe-opioid-use (HTTP 404 curl 0); https://www.who.int/health-topics/safe-opioid-use (HTTP 404 curl 0); https://cks.nice.org.uk/topics/safe-opioid-use/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "so-c4-plan",
+      "text": "MedlinePlus advises that a person and their provider should agree how to take the medicine, how to stop it when no longer needed, and the warning signs of addiction, and that it can be dangerous to stop suddenly after taking opioids for a while.",
+      "source_ids": [
+        "src-mp-safe-opioid-use"
+      ],
+      "population": "People prescribed opioids",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Safe opioid use (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/safeopioiduse.html (HTTP 200, cache 883); https://www.nhs.uk/conditions/safe-opioid-use/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/safe-opioid-use (HTTP 404 curl 0); https://www.who.int/health-topics/safe-opioid-use (HTTP 404 curl 0); https://cks.nice.org.uk/topics/safe-opioid-use/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "so-c5-safety",
+      "text": "MedlinePlus advises taking opioids exactly as prescribed, not breaking, chewing, crushing or dissolving opioid pills, not driving or using machinery that may cause injury when first starting the medicine, and storing opioid medicines in a safe place, such as a lockbox if children are at home.",
+      "source_ids": [
+        "src-mp-safe-opioid-use"
+      ],
+      "population": "People prescribed opioids",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Safe opioid use (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/safeopioiduse.html (HTTP 200, cache 883); https://www.nhs.uk/conditions/safe-opioid-use/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/safe-opioid-use (HTTP 404 curl 0); https://www.who.int/health-topics/safe-opioid-use (HTTP 404 curl 0); https://cks.nice.org.uk/topics/safe-opioid-use/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "so-c6-child",
+      "text": "MedlinePlus says even one accidental dose of an opioid pain medicine meant for an adult can cause a fatal overdose in a child.",
+      "source_ids": [
+        "src-mp-safe-opioid-use"
+      ],
+      "population": "People prescribed opioids",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Safe opioid use (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/safeopioiduse.html (HTTP 200, cache 883); https://www.nhs.uk/conditions/safe-opioid-use/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/safe-opioid-use (HTTP 404 curl 0); https://www.who.int/health-topics/safe-opioid-use (HTTP 404 curl 0); https://cks.nice.org.uk/topics/safe-opioid-use/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "safe-opioid-use-coverage",
+      "text": "Not written as claims in this record: naloxone administration; disposal instructions in full; doses; research gaps.",
+      "source_ids": [
+        "src-mp-safe-opioid-use"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/safeopioiduse.html (HTTP 200, cache 883); https://www.nhs.uk/conditions/safe-opioid-use/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/safe-opioid-use (HTTP 404 curl 0); https://www.who.int/health-topics/safe-opioid-use (HTTP 404 curl 0); https://cks.nice.org.uk/topics/safe-opioid-use/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-safe-opioid-use",
+      "title": "Safe opioid use (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/safeopioiduse.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary and main text read. Page read 2026-12-04 (cache 883).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "med:statins",
+  "title": "[AI-assisted draft] Statins",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "st-c1-def",
+      "text": "MedlinePlus says cholesterol is a waxy, fat-like substance that the body needs, but that too much in the blood can stick to the walls of the arteries, narrow or block them, and put the person at risk of coronary artery disease and other heart diseases.",
+      "source_ids": [
+        "src-mp-statins"
+      ],
+      "population": "Adults",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Statins (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "st-c2-how",
+      "text": "MedlinePlus says statins lower LDL cholesterol by slowing how much cholesterol the liver makes, and increase the liver's ability to remove LDL cholesterol already in the blood.",
+      "source_ids": [
+        "src-mp-statins"
+      ],
+      "population": "Adults",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Statins (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "st-c3-diabetes",
+      "text": "MedlinePlus says statins usually do not cause side effects, but may raise the risk of type 2 diabetes, mainly in people already at high risk of diabetes, such as those who are overweight or have obesity, prediabetes or metabolic syndrome.",
+      "source_ids": [
+        "src-mp-statins"
+      ],
+      "population": "Adults taking statins",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Statins (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "st-c4-use",
+      "text": "NHS says statins are used to lower high cholesterol levels and help stop the body producing too much cholesterol, and that taking statins can help prevent heart problems and stroke.",
+      "source_ids": [
+        "src-nhs-statins"
+      ],
+      "population": "Adults with high cholesterol",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Statins (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "st-c5-alternatives",
+      "text": "NHS says there are other medicines for people who cannot take statins, including tablets such as ezetimibe and bempedoic acid, and injections such as inclisiran, alirocumab and evolocumab.",
+      "source_ids": [
+        "src-nhs-statins"
+      ],
+      "population": "Adults who cannot take statins",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Examples as stated on the page; no doses are recorded. Not clinically reviewed. Single source (Statins (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "st-c6-stop",
+      "text": "NHS advises talking to a doctor or pharmacist before stopping statins, because stopping may affect cholesterol levels.",
+      "source_ids": [
+        "src-nhs-statins"
+      ],
+      "population": "Adults taking statins",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Statins (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "statins-coverage",
+      "text": "Not written as claims in this record: statin doses and types; side effects in full (including rare serious effects); reporting of side effects; research gaps.",
+      "source_ids": [
+        "src-mp-statins",
+        "src-nhs-statins"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/statins.html (HTTP 200, cache 884); https://www.nhs.uk/conditions/statins/ (HTTP 200, cache 885); https://www.who.int/news-room/fact-sheets/detail/statins (HTTP 404 curl 0); https://www.who.int/health-topics/statins (HTTP 404 curl 0); https://cks.nice.org.uk/topics/statins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-statins",
+      "title": "Statins (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/statins.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary and main text read. Page read 2026-12-04 (cache 884).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-statins",
+      "title": "Statins (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/statins/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 885).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
