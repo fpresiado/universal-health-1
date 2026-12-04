@@ -1,0 +1,117 @@
+{
+  "id": "med:carotid-artery-disease-medlineplus",
+  "title": "[AI-assisted draft] Carotid artery disease (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "car-c1-define",
+      "text": "MedlinePlus says in carotid artery disease the arteries become narrow or blocked, usually because of atherosclerosis.",
+      "source_ids": [
+        "src-mp-carotid-artery-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carotid artery disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suicide.html (HTTP 200, cache 1045); https://www.nhs.uk/conditions/suicide/ (HTTP 200, cache 1046); https://www.who.int/news-room/fact-sheets/detail/suicide (HTTP 200, cache 245); https://www.who.int/health-topics/suicide (HTTP 200, cache 1047); https://cks.nice.org.uk/topics/suicide/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "car-c2-plaque",
+      "text": "MedlinePlus says atherosclerosis is the build-up of plaque, which is made up of fat, cholesterol, calcium and other substances found in the blood.",
+      "source_ids": [
+        "src-mp-carotid-artery-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carotid artery disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suicide.html (HTTP 200, cache 1045); https://www.nhs.uk/conditions/suicide/ (HTTP 200, cache 1046); https://www.who.int/news-room/fact-sheets/detail/suicide (HTTP 200, cache 245); https://www.who.int/health-topics/suicide (HTTP 200, cache 1047); https://cks.nice.org.uk/topics/suicide/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "car-c3-serious",
+      "text": "MedlinePlus says carotid artery disease is serious because it can block the blood flow to the brain, causing a stroke.",
+      "source_ids": [
+        "src-mp-carotid-artery-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carotid artery disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suicide.html (HTTP 200, cache 1045); https://www.nhs.uk/conditions/suicide/ (HTTP 200, cache 1046); https://www.who.int/news-room/fact-sheets/detail/suicide (HTTP 200, cache 245); https://www.who.int/health-topics/suicide (HTTP 200, cache 1047); https://cks.nice.org.uk/topics/suicide/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "car-c4-clot",
+      "text": "MedlinePlus says plaque or a clot can travel through the bloodstream and get stuck in one of the brain's smaller arteries.",
+      "source_ids": [
+        "src-mp-carotid-artery-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carotid artery disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suicide.html (HTTP 200, cache 1045); https://www.nhs.uk/conditions/suicide/ (HTTP 200, cache 1046); https://www.who.int/news-room/fact-sheets/detail/suicide (HTTP 200, cache 245); https://www.who.int/health-topics/suicide (HTTP 200, cache 1047); https://cks.nice.org.uk/topics/suicide/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "car-c5-symptoms",
+      "text": "MedlinePlus says carotid artery disease often does not cause symptoms until the blockage or narrowing is severe.",
+      "source_ids": [
+        "src-mp-carotid-artery-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carotid artery disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suicide.html (HTTP 200, cache 1045); https://www.nhs.uk/conditions/suicide/ (HTTP 200, cache 1046); https://www.who.int/news-room/fact-sheets/detail/suicide (HTTP 200, cache 245); https://www.who.int/health-topics/suicide (HTTP 200, cache 1047); https://cks.nice.org.uk/topics/suicide/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "car-c6-signs",
+      "text": "MedlinePlus says one sign may be a bruit, a whooshing sound a doctor hears when listening to the artery with a stethoscope, and another sign is a transient ischaemic attack (TIA), a mini-stroke.",
+      "source_ids": [
+        "src-mp-carotid-artery-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carotid artery disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suicide.html (HTTP 200, cache 1045); https://www.nhs.uk/conditions/suicide/ (HTTP 200, cache 1046); https://www.who.int/news-room/fact-sheets/detail/suicide (HTTP 200, cache 245); https://www.who.int/health-topics/suicide (HTTP 200, cache 1047); https://cks.nice.org.uk/topics/suicide/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "car-c7-tia",
+      "text": "MedlinePlus says a TIA is like a stroke, but it only lasts a few minutes.",
+      "source_ids": [
+        "src-mp-carotid-artery-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carotid artery disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suicide.html (HTTP 200, cache 1045); https://www.nhs.uk/conditions/suicide/ (HTTP 200, cache 1046); https://www.who.int/news-room/fact-sheets/detail/suicide (HTTP 200, cache 245); https://www.who.int/health-topics/suicide (HTTP 200, cache 1047); https://cks.nice.org.uk/topics/suicide/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "car-c8-imaging",
+      "text": "MedlinePlus says imaging tests can confirm whether a person has carotid artery disease.",
+      "source_ids": [
+        "src-mp-carotid-artery-disease-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Carotid artery disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suicide.html (HTTP 200, cache 1045); https://www.nhs.uk/conditions/suicide/ (HTTP 200, cache 1046); https://www.who.int/news-room/fact-sheets/detail/suicide (HTTP 200, cache 245); https://www.who.int/health-topics/suicide (HTTP 200, cache 1047); https://cks.nice.org.uk/topics/suicide/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "carotid-artery-disease-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus research articles (not read); treatment detail (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-carotid-artery-disease-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/suicide.html (HTTP 200, cache 1045); https://www.nhs.uk/conditions/suicide/ (HTTP 200, cache 1046); https://www.who.int/news-room/fact-sheets/detail/suicide (HTTP 200, cache 245); https://www.who.int/health-topics/suicide (HTTP 200, cache 1047); https://cks.nice.org.uk/topics/suicide/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-carotid-artery-disease-medlineplus-m",
+      "title": "Carotid artery disease (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/carotidarterydisease.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1496).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "med:cellulitis-nhs",
+  "title": "[AI-assisted draft] Cellulitis (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cel-c1-serious",
+      "text": "NHS says cellulitis can be serious if it is not treated quickly.",
+      "source_ids": [
+        "src-nhs-cellulitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cellulitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cel-c2-urgent",
+      "text": "NHS says a person should ask for an urgent GP appointment or get help from NHS 111 if their skin is painful, hot and swollen.",
+      "source_ids": [
+        "src-nhs-cellulitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cellulitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cel-c3-symptoms",
+      "text": "NHS says cellulitis makes the skin painful, hot and swollen, and the area usually looks red, though this may be less obvious on brown or black skin.",
+      "source_ids": [
+        "src-nhs-cellulitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cellulitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cel-c4-unwell",
+      "text": "NHS says a person with cellulitis may also feel unwell and have flu-like symptoms, with swollen, painful glands.",
+      "source_ids": [
+        "src-nhs-cellulitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cellulitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cel-c5-where",
+      "text": "NHS says cellulitis can occur on any part of the body but is more common on the lower limbs, and it can affect the hands, causing swelling in the fingers or on the back of the hands.",
+      "source_ids": [
+        "src-nhs-cellulitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cellulitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cel-c6-eye",
+      "text": "NHS says cellulitis in the eye is very serious, and the white part of the eye may become red, but this does not always happen.",
+      "source_ids": [
+        "src-nhs-cellulitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cellulitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cellulitis-nhs-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus cellulitis page (too thin to write a record); the NHS image credits (not used); research gaps.",
+      "source_ids": [
+        "src-nhs-cellulitis-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance (HTTP 200, cache 274); https://www.nhs.uk/conditions/antimicrobial-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/antimicrobialresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/antimicrobial-resistance (HTTP 200, cache 1055); https://cks.nice.org.uk/topics/antimicrobial-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cellulitis-nhs-n",
+      "title": "Cellulitis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cellulitis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1504).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

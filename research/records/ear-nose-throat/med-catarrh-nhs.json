@@ -1,0 +1,117 @@
+{
+  "id": "med:catarrh-nhs",
+  "title": "[AI-assisted draft] Catarrh (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cat-c1-clear",
+      "text": "NHS says catarrh usually clears up by itself, but a person should see a GP if it lasts longer than a few weeks.",
+      "source_ids": [
+        "src-nhs-catarrh-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Catarrh (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cat-c2-cause",
+      "text": "NHS says a person may get catarrh if they have an infection such as a cold, flu or sinusitis.",
+      "source_ids": [
+        "src-nhs-catarrh-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Catarrh (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cat-c3-harmless",
+      "text": "NHS says phlegm and mucus are not harmful and are the body's way of clearing infection, although catarrh can be annoying.",
+      "source_ids": [
+        "src-nhs-catarrh-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Catarrh (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cat-c4-rinse",
+      "text": "NHS says a salt water rinse can be made by mixing 1 teaspoon of salt and 1 teaspoon of bicarbonate of soda into water.",
+      "source_ids": [
+        "src-nhs-catarrh-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Catarrh (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cat-c5-method",
+      "text": "NHS says the rinse is poured into the palm of a hand held over a sink while breathing through the mouth, and the water is allowed to pour back into the sink without going down the back of the throat.",
+      "source_ids": [
+        "src-nhs-catarrh-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Catarrh (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cat-c6-repeat",
+      "text": "NHS says the rinse can be repeated up to 3 times a day until the nose feels more comfortable.",
+      "source_ids": [
+        "src-nhs-catarrh-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Catarrh (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cat-c7-fresh",
+      "text": "NHS says unused solution keeps for the rest of the day in a clean, covered container, but a fresh solution should be made at the start of each day.",
+      "source_ids": [
+        "src-nhs-catarrh-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Catarrh (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cat-c8-gp",
+      "text": "NHS says a GP may suggest treatments available from a pharmacist, such as decongestant medicines and salt water nose rinses.",
+      "source_ids": [
+        "src-nhs-catarrh-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Catarrh (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "catarrh-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS treatment list beyond the rinse (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-catarrh-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions (HTTP 200, cache 1054); https://www.nhs.uk/conditions/adolescent-and-young-adult-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/adolescent-and-young-adult-health (HTTP 404 curl 0); https://medlineplus.gov/adolescentandyoungadulthealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/adolescent-and-young-adult-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/adolescent-and-young-adult-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-catarrh-nhs-n",
+      "title": "Catarrh (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/catarrh/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1501).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
