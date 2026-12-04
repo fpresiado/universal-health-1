@@ -1430,3 +1430,36 @@ Result: 25 of 25 return HTTP 200.
 | https://www.nhs.uk/conditions/zika/ | 200 | 39415 | 2e56eda9428b | 2026-07-14 | med:zika-virus-medlineplus-nhs-who |
 | https://www.who.int/news-room/fact-sheets/detail/zika-virus | 200 | 210500 | 9883605fc1f7 | 2025-11-06 | med:zika-virus-medlineplus-nhs-who |
 | https://www.who.int/news-room/fact-sheets/detail/zoonoses | 200 | 204890 | d5e8f06f4075 | 2026-12-01 | med:zoonoses-who |
+
+## 21. Per-host date check (replaces the generic visible-date pattern of sections 15 to 20)
+
+Sections 15 to 20 used one generic pattern for every host and matched a date on every page, so they are superseded for dates. Tool: tools/citation_dates.py (per-host extraction). Rules: NHS: JSON-LD dateModified (the page's own modification date); if absent, JSON-LD lastReviewed first entry (the list is [last reviewed, next review due], so the later entry is never used). MedlinePlus: visible 'Last updated'. WHO: JSON-LD datePublished, else the date line under the title. NICE: 'Published:' (the guidance date; the 'Last updated:' date is shown as the alternative). PubMed: E-utilities pubdate (no PubMed source carries a published field, so not sampled).
+
+Sample: 20 URLs drawn at random (seed 20261204) from the 161 committed sources that carry a `published` field (committed records at e26e5a3; 998 sources in total). Compared against the source `published` field. Pages cached and read on 2026-12-04.
+
+| # | Record | Source URL | Record published | Extracted | Method | Result |
+|---|---|---|---|---|---|---|
+| 1 | med:chronic-kidney-disease | https://medlineplus.gov/chronickidneydisease.html | 2025-09-21 | 2025-09-21 | medlineplus 'Last updated' | match |
+| 2 | med:fever-under-5s | https://www.nice.org.uk/guidance/ng143/chapter/recommendations | 2019-11-07 | 2019-11-07 | nice 'Published:' | match |
+| 3 | med:migraine | https://www.nice.org.uk/guidance/cg150/chapter/recommendations | 2012-09-19 | 2012-09-19 | nice 'Published:' | match |
+| 4 | med:psoriasis | https://medlineplus.gov/psoriasis.html | 2019-02-20 | 2019-02-20 | medlineplus 'Last updated' | match |
+| 5 | med:falls | https://medlineplus.gov/falls.html | 2026-10-20 | 2026-10-20 | medlineplus 'Last updated' | match |
+| 6 | med:irritable-bowel-syndrome | https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/ | 2025-04-01 | 2025-04-01 | nhs JSON-LD dateModified | match |
+| 7 | med:suspected-sepsis | https://www.nice.org.uk/guidance/ng253/chapter/Antibiotic-therapy-intravenous-fluid-and-oxygen | 2025-11-19 | 2025-11-19 | nice 'Published:' | match |
+| 8 | med:miscarriage | https://www.nice.org.uk/guidance/ng126/chapter/recommendations | 2019-04-17 | 2019-04-17 | nice 'Published:' | match |
+| 9 | med:asthma | https://www.who.int/news-room/fact-sheets/detail/asthma | 2026-04-28 | 2026-04-28 | who JSON-LD datePublished | match |
+| 10 | med:nutrition-support-adults | https://www.nice.org.uk/guidance/cg32/chapter/recommendations | 2006-02-22 | 2006-02-22 | nice 'Published:' | match |
+| 11 | med:irritable-bowel-syndrome | https://medlineplus.gov/irritablebowelsyndrome.html | 2025-11-18 | 2025-11-18 | medlineplus 'Last updated' | match |
+| 12 | med:asthma | https://medlineplus.gov/asthma.html | 2024-01-24 | 2024-01-24 | medlineplus 'Last updated' | match |
+| 13 | med:epilepsy | https://www.nhs.uk/conditions/epilepsy/ | 2026-07-03 | 2026-07-03 | nhs JSON-LD dateModified | match |
+| 14 | med:atrial-fibrillation | https://www.nice.org.uk/guidance/ng196/chapter/recommendations | 2021-06-30 | 2021-04-27 | nice 'Published:' | MISMATCH (record holds NICE Last updated 2021-06-30) |
+| 15 | med:menopause | https://www.nice.org.uk/guidance/ng23/chapter/recommendations | 2015-11-12 | 2015-11-12 | nice 'Published:' | match |
+| 16 | med:atopic-eczema | https://www.nice.org.uk/guidance/cg57/chapter/recommendations | 2025-09-22 | 2007-12-12 | nice 'Published:' | MISMATCH (record holds NICE Last updated 2025-09-22) |
+| 17 | med:pneumonia | https://www.nice.org.uk/guidance/ng250/chapter/recommendations | 2025-09-02 | 2025-09-02 | nice 'Published:' | match |
+| 18 | med:irritable-bowel-syndrome | https://www.nice.org.uk/guidance/cg61/chapter/recommendations | 2017-04-04 | 2008-02-23 | nice 'Published:' | MISMATCH (record holds NICE Last updated 2017-04-04) |
+| 19 | med:obesity-children-young-people | https://www.nice.org.uk/guidance/ng246/chapter/Behavioural-overweight-and-obesity-management-interventions | 2025-01-14 | 2025-01-14 | nice 'Published:' | match |
+| 20 | med:pneumonia | https://www.who.int/news-room/fact-sheets/detail/pneumonia | 2022-11-11 | 2022-11-11 | who JSON-LD datePublished | match |
+
+Result: 17 of 20 match; 3 mismatches, all NICE, all in the same direction: the record `published` holds the 'Last updated' date where the other NICE records hold the 'Published' date (7 of the 10 NICE sources in this sample match 'Published'; the 3 mismatches are the only NICE sources in the sample that hold 'Last updated'). Mismatches: med-atrial-fibrillation (src-nice-ng196; record 2021-06-30, Published 2021-04-27), med-atopic-eczema (src-nice-ng-cg57; record 2025-09-22, Published 2007-12-12), med-irritable-bowel-syndrome (src-nice-cg61; record 2017-04-04, Published 2008-02-23). Corrections requested from B as B-DATE-001 to B-DATE-003 in .futureai/work_queue.md; A has not edited these records. Decision D-046.
+
+Not yet checked: the remaining 141 published-field sources (the sample shows the NICE convention is mixed, so a full NICE pass is needed before the field is treated as verified). Errors in the extractor found and fixed during this check: NHS lastReviewed list read as a maximum returned the next-review date (2028); the rule now uses dateModified, then the first lastReviewed entry.
