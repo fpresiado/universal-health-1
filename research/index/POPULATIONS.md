@@ -108,7 +108,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-abscess-nhs` / `bra-c1-who`
 - `med:breast-diseases-medlineplus` / `bdis-c1-changes`
 
-## children (478 claims)
+## children (481 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -205,6 +205,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:granuloma-annulare-nhs` / `ga-n-who`
 - `med:heat-rash-prickly-heat-nhs` / `hr-n-same`
 - `med:heat-rash-prickly-heat-nhs` / `heat-rash-prickly-heat-nhs-coverage`
+- `med:lichen-sclerosus-nhs` / `ls-n-who`
 - `med:psoriasis` / `pso-g-not-covered-phase3`
 - `med:ringworm-who` / `rw-c6-children`
 - `med:auditory-processing-disorder-nhs` / `apd-c4-gp`
@@ -259,6 +260,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:crohns-disease-medlineplus-nhs` / `crohn-m-c6-family`
 - `med:cyclical-vomiting-syndrome-nhs` / `cvs-c5-children`
 - `med:cyclical-vomiting-syndrome-nhs` / `cvs-c6-adults`
+- `med:liver-transplantation-medlineplus` / `lt-m-child`
+- `med:liver-transplantation-medlineplus` / `liver-transplantation-medlineplus-coverage`
 - `med:diarrhoea` / `dia-c1-definition`
 - `med:diarrhoea` / `dia-c2-burden-children`
 - `med:diarrhoea` / `dia-c3-causes`
@@ -588,7 +591,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fibroids-nhs` / `fib2-children`
 - `med:labial-fusion-nhs` / `lf-n-gp`
 
-## infants and babies (282 claims)
+## infants and babies (284 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -735,6 +738,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hiv-and-pregnancy` / `hiv-and-pregnancy-coverage`
 - `med:impetigo-medlineplus-nhs` / `imp-n-prescribe`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
+- `med:listeria-infections-medlineplus` / `lis-m-risk`
 - `med:listeriosis-nhs` / `lis-c5-serious`
 - `med:listeriosis-who` / `lw-c7-pregnancy`
 - `med:mpox-nhs-who` / `mp2-c8-pregnancy`
@@ -764,6 +768,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tight-foreskin-phimosis-nhs` / `tf-n-normal`
 - `med:insomnia-medlineplus-nhs` / `ins-n-hours`
 - `med:carbohydrate-metabolism-disorders-medlineplus` / `cmd-c4-screen`
+- `med:lipid-metabolism-disorders-medlineplus` / `lmd-m-screen`
 - `med:developmental-dysplasia-of-the-hip-nhs` / `ddh-c1-treat`
 - `med:developmental-dysplasia-of-the-hip-nhs` / `ddh-c2-painless`
 - `med:developmental-dysplasia-of-the-hip-nhs` / `ddh-c3-newborn`
@@ -997,7 +1002,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-who` / `if-c1-def`
 - `med:infertility-who` / `if-c3-factors`
 
-## older adults (173 claims)
+## older adults (174 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1082,6 +1087,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:flu-medlineplus` / `flu-c2-serious`
 - `med:influenza-seasonal` / `flu-c5-complications`
 - `med:influenza-seasonal` / `flu-c6-risk-groups`
+- `med:listeria-infections-medlineplus` / `lis-m-risk`
 - `med:measles` / `p3-not-covered-a6`
 - `med:rsv-nhs` / `rsv-c1-usual`
 - `med:rsv-nhs` / `rsv-c4-pneumonia`
@@ -1172,7 +1178,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-medlineplus` / `inf-c2-age35`
 - `med:menopause-who` / `mw-c2-age`
 
-## pregnancy (273 claims)
+## pregnancy (274 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1252,6 +1258,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infections-and-pregnancy` / `infections-and-pregnancy-coverage`
 - `med:influenza-seasonal` / `flu-c6-risk-groups`
 - `med:influenza-seasonal` / `inf-g-not-covered-phase3`
+- `med:listeria-infections-medlineplus` / `lis-m-risk`
 - `med:listeriosis-nhs` / `lis-c4-pregnancy`
 - `med:listeriosis-nhs` / `lis-c6-higher-risk`
 - `med:listeriosis-who` / `lw-c7-pregnancy`
@@ -1447,7 +1454,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause-who` / `mw-c7-pregnancy`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (212 claims)
+## women (215 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
@@ -1459,6 +1466,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
 - `med:hair-loss-medlineplus` / `hl-c2-men`
 - `med:hidradenitis-suppurativa-nhs` / `hsn-n-sex`
+- `med:lichen-sclerosus-nhs` / `ls-n-who`
 - `med:rosacea` / `ros-c2-nhs-who`
 - `med:tungiasis-who` / `tun-c1-cause`
 - `med:mosquito-bites` / `mb-c2-bite`
@@ -1486,6 +1494,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:female-genital-mutilation` / `fgm-c1-count`
 - `med:female-genital-mutilation` / `fgm-c3-rights`
 - `med:intimate-partner-violence` / `ipv-c4-review`
+- `med:lipoedema-nhs` / `lip-n-who`
 - `med:human-papillomavirus` / `hpv-c3-burden`
 - `med:candidiasis-who` / `cand-c3-vvc`
 - `med:chickenpox-medlineplus` / `chk-c7-serious`
@@ -1505,6 +1514,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infections-and-pregnancy` / `iap-c3-treat`
 - `med:influenza-seasonal` / `flu-c6-risk-groups`
 - `med:leishmaniasis-who` / `ls-c1-cause`
+- `med:listeria-infections-medlineplus` / `lis-m-risk`
 - `med:listeriosis-who` / `lw-c7-pregnancy`
 - `med:soil-transmitted-helminth-who` / `sth-c4-children`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c1-spread`

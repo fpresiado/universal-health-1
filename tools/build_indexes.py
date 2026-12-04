@@ -189,6 +189,7 @@ DUPLICATE_PAIRS = [
     ("med:indoor-air-pollution-medlineplus", "med:household-air-pollution", "X-177"),
     ("med:bowel-incontinence-medlineplus", "med:bowel-incontinence-nhs", "X-178"),
     ("med:eye-injuries-nhs", "med:eye-injuries-medlineplus", "X-179"),
+    ("med:liver-disease-nhs", "med:liver-diseases-medlineplus", "X-190"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -262,6 +263,8 @@ RELATED_PAIRS = [
     ("med:ldl-bad-cholesterol-medlineplus", "med:hdl-good-cholesterol-medlineplus", "X-187"),
     ("med:lactose-intolerance-medlineplus-nhs", "med:food-intolerance-nhs", "X-188"),
     ("med:learning-disabilities-medlineplus-nhs", "med:developmental-disabilities-medlineplus", "X-189"),
+    ("med:lichen-planus-nhs", "med:lichen-sclerosus-nhs", "X-191"),
+    ("med:liver-disease-nhs", "med:alcohol-related-liver-disease-nhs", "X-192"),
 ]
 
 

@@ -191,7 +191,10 @@ Two records are listed as related when they cite at least one source in common.
 - `med:lead-poisoning-medlineplus` ↔ `med:lead-poisoning` — duplicate topic; both kept (X-23)
 - `med:learning-disabilities-medlineplus-nhs` ↔ `med:developmental-disabilities-medlineplus` — related topic; cross-reference only (X-189)
 - `med:leishmaniasis-who` ↔ `med:leishmaniasis-medlineplus` — duplicate topic; both kept (X-48)
+- `med:lichen-planus-nhs` ↔ `med:lichen-sclerosus-nhs` — related topic; cross-reference only (X-191)
 - `med:listeriosis-who` ↔ `med:listeriosis-nhs` — duplicate topic; both kept (X-49)
+- `med:liver-disease-nhs` ↔ `med:alcohol-related-liver-disease-nhs` — related topic; cross-reference only (X-192)
+- `med:liver-disease-nhs` ↔ `med:liver-diseases-medlineplus` — duplicate topic; both kept (X-190)
 - `med:low-back-pain` ↔ `med:osteoarthritis` — shared source ids: src-who-musculoskeletal
 - `med:lung-cancer-medlineplus` ↔ `med:lung-cancer` — duplicate topic; both kept (X-26)
 - `med:medication-safety-overview` ↔ `med:drug-safety` — duplicate topic; both kept (X-15)

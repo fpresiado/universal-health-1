@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "efc846f",
+ "generated_from_commit": "861ad11",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -5210,8 +5210,10 @@
    "slug": "leukoplakia",
    "name": "Leukoplakia",
    "url": "https://www.nhs.uk/conditions/leukoplakia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:leukoplakia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5222,8 +5224,10 @@
    "slug": "lichen-planus",
    "name": "Lichen planus",
    "url": "https://www.nhs.uk/conditions/lichen-planus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lichen-planus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5234,8 +5238,10 @@
    "slug": "lichen-sclerosus",
    "name": "Lichen sclerosus",
    "url": "https://www.nhs.uk/conditions/lichen-sclerosus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lichen-sclerosus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5246,8 +5252,10 @@
    "slug": "lipoedema",
    "name": "Lipoedema",
    "url": "https://www.nhs.uk/conditions/lipoedema/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lipoedema-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5258,8 +5266,10 @@
    "slug": "lipoma",
    "name": "Lipoma",
    "url": "https://www.nhs.uk/conditions/lipoma/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lipoma-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5300,12 +5310,12 @@
    "slug": "liver-disease",
    "name": "Liver disease",
    "url": "https://www.nhs.uk/conditions/liver-disease/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:alcohol-related-liver-disease-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:liver-disease-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"
   },
@@ -20097,8 +20107,10 @@
    "slug": "limbloss",
    "name": "Limb Loss",
    "url": "https://medlineplus.gov/limbloss.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:limb-loss-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20109,13 +20121,12 @@
    "slug": "lipidmetabolismdisorders",
    "name": "Lipid Metabolism Disorders",
    "url": "https://medlineplus.gov/lipidmetabolismdisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:amino-acid-metabolism-disorders-medlineplus",
-    "med:carbohydrate-metabolism-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:lipid-metabolism-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -20124,8 +20135,10 @@
    "slug": "listeriainfections",
    "name": "Listeria Infections",
    "url": "https://medlineplus.gov/listeriainfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:listeria-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20150,8 +20163,10 @@
    "slug": "liverdiseases",
    "name": "Liver Diseases",
    "url": "https://medlineplus.gov/liverdiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:liver-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20162,8 +20177,10 @@
    "slug": "livertransplantation",
    "name": "Liver Transplantation",
    "url": "https://medlineplus.gov/livertransplantation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:liver-transplantation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20174,12 +20191,12 @@
    "slug": "livingwithhiv",
    "name": "Living with HIV",
    "url": "https://medlineplus.gov/livingwithhiv.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:living-with-cancer-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:living-with-hiv-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "blood and immune system"
   },
@@ -24038,7 +24055,8 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
-    "med:alcohol-related-liver-disease-nhs"
+    "med:alcohol-related-liver-disease-nhs",
+    "med:liver-disease-nhs"
    ],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"

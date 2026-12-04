@@ -4381,9 +4381,49 @@
    "title": "Leukodystrophies (MedlinePlus)"
   },
   {
+   "file": "research/records/dental-oral-health/med-leukoplakia-nhs.json",
+   "record": "med:leukoplakia-nhs",
+   "title": "Leukoplakia (NHS)"
+  },
+  {
    "file": "research/records/geriatric/med-lewy-body-dementia-medlineplus.json",
    "record": "med:lewy-body-dementia-medlineplus",
    "title": "Lewy body dementia (MedlinePlus)"
+  },
+  {
+   "file": "research/records/dermatology/med-lichen-planus-nhs.json",
+   "record": "med:lichen-planus-nhs",
+   "title": "Lichen planus (NHS)"
+  },
+  {
+   "file": "research/records/dermatology/med-lichen-sclerosus-nhs.json",
+   "record": "med:lichen-sclerosus-nhs",
+   "title": "Lichen sclerosus (NHS)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-limb-loss-medlineplus.json",
+   "record": "med:limb-loss-medlineplus",
+   "title": "Limb Loss (MedlinePlus)"
+  },
+  {
+   "file": "research/records/metabolic/med-lipid-metabolism-disorders-medlineplus.json",
+   "record": "med:lipid-metabolism-disorders-medlineplus",
+   "title": "Lipid Metabolism Disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/heart-and-circulation/med-lipoedema-nhs.json",
+   "record": "med:lipoedema-nhs",
+   "title": "Lipoedema (NHS)"
+  },
+  {
+   "file": "research/records/dermatology/med-lipoma-nhs.json",
+   "record": "med:lipoma-nhs",
+   "title": "Lipoma (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-listeria-infections-medlineplus.json",
+   "record": "med:listeria-infections-medlineplus",
+   "title": "Listeria Infections (MedlinePlus)"
   },
   {
    "file": "research/records/infectious-disease/med-listeriosis-nhs.json",
@@ -4401,9 +4441,29 @@
    "title": "Liver cancer (MedlinePlus)"
   },
   {
+   "file": "research/records/gastroenterology/med-liver-disease-nhs.json",
+   "record": "med:liver-disease-nhs",
+   "title": "Liver disease (NHS)"
+  },
+  {
+   "file": "research/records/gastroenterology/med-liver-diseases-medlineplus.json",
+   "record": "med:liver-diseases-medlineplus",
+   "title": "Liver Diseases (MedlinePlus)"
+  },
+  {
+   "file": "research/records/gastroenterology/med-liver-transplantation-medlineplus.json",
+   "record": "med:liver-transplantation-medlineplus",
+   "title": "Liver Transplantation (MedlinePlus)"
+  },
+  {
    "file": "research/records/oncology/med-living-with-cancer-medlineplus.json",
    "record": "med:living-with-cancer-medlineplus",
    "title": "Living with cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-living-with-hiv-medlineplus.json",
+   "record": "med:living-with-hiv-medlineplus",
+   "title": "Living with HIV (MedlinePlus)"
   },
   {
    "file": "research/records/musculoskeletal/med-low-back-pain.json",
@@ -7028,9 +7088,27 @@
    "shared_sources": []
   },
   {
+   "a": "med:lichen-planus-nhs",
+   "b": "med:lichen-sclerosus-nhs",
+   "reason": "related topic; cross-reference only (X-191)",
+   "shared_sources": []
+  },
+  {
    "a": "med:listeriosis-who",
    "b": "med:listeriosis-nhs",
    "reason": "duplicate topic; both kept (X-49)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:liver-disease-nhs",
+   "b": "med:alcohol-related-liver-disease-nhs",
+   "reason": "related topic; cross-reference only (X-192)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:liver-disease-nhs",
+   "b": "med:liver-diseases-medlineplus",
+   "reason": "duplicate topic; both kept (X-190)",
    "shared_sources": []
   },
   {
@@ -8463,6 +8541,7 @@
    "med:dry-mouth-medlineplus",
    "med:gum-disease",
    "med:knocked-out-tooth-nhs",
+   "med:leukoplakia-nhs",
    "med:mouth-ulcers",
    "med:noma-who",
    "med:oral-health-local-approaches",
@@ -8504,6 +8583,9 @@
    "med:ingrown-toenail-nhs",
    "med:keloid-scars-nhs",
    "med:keratosis-pilaris-nhs",
+   "med:lichen-planus-nhs",
+   "med:lichen-sclerosus-nhs",
+   "med:lipoma-nhs",
    "med:psoriasis",
    "med:ringworm-who",
    "med:rosacea",
@@ -8696,7 +8778,10 @@
    "med:femoral-hernia-nhs",
    "med:jaundice-medlineplus",
    "med:jaundice-nhs",
-   "med:lactose-intolerance-medlineplus-nhs"
+   "med:lactose-intolerance-medlineplus-nhs",
+   "med:liver-disease-nhs",
+   "med:liver-diseases-medlineplus",
+   "med:liver-transplantation-medlineplus"
   ],
   "gastrointestinal": [
    "med:appendicitis",
@@ -8817,6 +8902,7 @@
    "med:atherosclerosis-medlineplus-nhs",
    "med:heart-rhythm-problems-nhs",
    "med:kawasaki-disease-medlineplus-nhs",
+   "med:lipoedema-nhs",
    "med:oedema-nhs"
   ],
   "immunisation": [
@@ -8964,8 +9050,10 @@
    "med:leishmaniasis-who",
    "med:leprosy-who",
    "med:leptospirosis-nhs",
+   "med:listeria-infections-medlineplus",
    "med:listeriosis-nhs",
    "med:listeriosis-who",
+   "med:living-with-hiv-medlineplus",
    "med:lyme-disease",
    "med:lymphatic-filariasis-who",
    "med:malaria",
@@ -9134,7 +9222,8 @@
    "med:amino-acid-metabolism-disorders-medlineplus",
    "med:carbohydrate-metabolism-disorders-medlineplus",
    "med:fluid-and-electrolyte-balance-medlineplus",
-   "med:how-to-prevent-diabetes-medlineplus"
+   "med:how-to-prevent-diabetes-medlineplus",
+   "med:lipid-metabolism-disorders-medlineplus"
   ],
   "musculoskeletal": [
    "med:bakers-cyst-nhs",
@@ -9183,6 +9272,7 @@
    "med:knee-replacement-medlineplus",
    "med:kyphosis-nhs",
    "med:leg-cramps-nhs",
+   "med:limb-loss-medlineplus",
    "med:low-back-pain",
    "med:meniscus-tear-nhs",
    "med:osteoarthritis-who",
@@ -11395,6 +11485,10 @@
     "record": "med:heat-rash-prickly-heat-nhs"
    },
    {
+    "claim": "ls-n-who",
+    "record": "med:lichen-sclerosus-nhs"
+   },
+   {
     "claim": "pso-g-not-covered-phase3",
     "record": "med:psoriasis"
    },
@@ -11609,6 +11703,14 @@
    {
     "claim": "cvs-c6-adults",
     "record": "med:cyclical-vomiting-syndrome-nhs"
+   },
+   {
+    "claim": "lt-m-child",
+    "record": "med:liver-transplantation-medlineplus"
+   },
+   {
+    "claim": "liver-transplantation-medlineplus-coverage",
+    "record": "med:liver-transplantation-medlineplus"
    },
    {
     "claim": "dia-c1-definition",
@@ -13509,6 +13611,10 @@
     "record": "med:influenza-seasonal"
    },
    {
+    "claim": "lis-m-risk",
+    "record": "med:listeria-infections-medlineplus"
+   },
+   {
     "claim": "lis-c5-serious",
     "record": "med:listeriosis-nhs"
    },
@@ -13623,6 +13729,10 @@
    {
     "claim": "cmd-c4-screen",
     "record": "med:carbohydrate-metabolism-disorders-medlineplus"
+   },
+   {
+    "claim": "lmd-m-screen",
+    "record": "med:lipid-metabolism-disorders-medlineplus"
    },
    {
     "claim": "ddh-c1-treat",
@@ -14885,6 +14995,10 @@
     "record": "med:influenza-seasonal"
    },
    {
+    "claim": "lis-m-risk",
+    "record": "med:listeria-infections-medlineplus"
+   },
+   {
     "claim": "p3-not-covered-a6",
     "record": "med:measles"
    },
@@ -15557,6 +15671,10 @@
    {
     "claim": "inf-g-not-covered-phase3",
     "record": "med:influenza-seasonal"
+   },
+   {
+    "claim": "lis-m-risk",
+    "record": "med:listeria-infections-medlineplus"
    },
    {
     "claim": "lis-c4-pregnancy",
@@ -16381,6 +16499,10 @@
     "record": "med:hidradenitis-suppurativa-nhs"
    },
    {
+    "claim": "ls-n-who",
+    "record": "med:lichen-sclerosus-nhs"
+   },
+   {
     "claim": "ros-c2-nhs-who",
     "record": "med:rosacea"
    },
@@ -16489,6 +16611,10 @@
     "record": "med:intimate-partner-violence"
    },
    {
+    "claim": "lip-n-who",
+    "record": "med:lipoedema-nhs"
+   },
+   {
     "claim": "hpv-c3-burden",
     "record": "med:human-papillomavirus"
    },
@@ -16563,6 +16689,10 @@
    {
     "claim": "ls-c1-cause",
     "record": "med:leishmaniasis-who"
+   },
+   {
+    "claim": "lis-m-risk",
+    "record": "med:listeria-infections-medlineplus"
    },
    {
     "claim": "lw-c7-pregnancy",
@@ -18232,6 +18362,15 @@
    "title": "Knocked-out tooth (NHS)"
   },
   {
+   "claims": 9,
+   "file": "research/records/dental-oral-health/med-leukoplakia-nhs.json",
+   "folder": "dental-oral-health",
+   "id": "med:leukoplakia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Leukoplakia (NHS)"
+  },
+  {
    "claims": 5,
    "file": "research/records/dental-oral-health/med-mouth-ulcers.json",
    "folder": "dental-oral-health",
@@ -18581,6 +18720,33 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Keratosis pilaris (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dermatology/med-lichen-planus-nhs.json",
+   "folder": "dermatology",
+   "id": "med:lichen-planus-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Lichen planus (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/dermatology/med-lichen-sclerosus-nhs.json",
+   "folder": "dermatology",
+   "id": "med:lichen-sclerosus-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Lichen sclerosus (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/dermatology/med-lipoma-nhs.json",
+   "folder": "dermatology",
+   "id": "med:lipoma-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Lipoma (NHS)"
   },
   {
    "claims": 11,
@@ -20158,6 +20324,33 @@
    "title": "Lactose intolerance (MedlinePlus, NHS)"
   },
   {
+   "claims": 9,
+   "file": "research/records/gastroenterology/med-liver-disease-nhs.json",
+   "folder": "gastroenterology",
+   "id": "med:liver-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Liver disease (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/gastroenterology/med-liver-diseases-medlineplus.json",
+   "folder": "gastroenterology",
+   "id": "med:liver-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Liver Diseases (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/gastroenterology/med-liver-transplantation-medlineplus.json",
+   "folder": "gastroenterology",
+   "id": "med:liver-transplantation-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Liver Transplantation (MedlinePlus)"
+  },
+  {
    "claims": 7,
    "file": "research/records/gastrointestinal/med-appendicitis.json",
    "folder": "gastrointestinal",
@@ -21110,6 +21303,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Kawasaki disease (MedlinePlus and NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/heart-and-circulation/med-lipoedema-nhs.json",
+   "folder": "heart-and-circulation",
+   "id": "med:lipoedema-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Lipoedema (NHS)"
   },
   {
    "claims": 5,
@@ -22364,6 +22566,15 @@
   },
   {
    "claims": 7,
+   "file": "research/records/infectious-disease/med-listeria-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:listeria-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Listeria Infections (MedlinePlus)"
+  },
+  {
+   "claims": 7,
    "file": "research/records/infectious-disease/med-listeriosis-nhs.json",
    "folder": "infectious-disease",
    "id": "med:listeriosis-nhs",
@@ -22379,6 +22590,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Listeriosis (WHO fact sheet)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-living-with-hiv-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:living-with-hiv-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Living with HIV (MedlinePlus)"
   },
   {
    "claims": 4,
@@ -23776,6 +23996,15 @@
    "title": "How to prevent diabetes (MedlinePlus)"
   },
   {
+   "claims": 7,
+   "file": "research/records/metabolic/med-lipid-metabolism-disorders-medlineplus.json",
+   "folder": "metabolic",
+   "id": "med:lipid-metabolism-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Lipid Metabolism Disorders (MedlinePlus)"
+  },
+  {
    "claims": 6,
    "file": "research/records/musculoskeletal/med-bakers-cyst-nhs.json",
    "folder": "musculoskeletal",
@@ -24188,6 +24417,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Leg cramps (NHS)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-limb-loss-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:limb-loss-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Limb Loss (MedlinePlus)"
   },
   {
    "claims": 16,
@@ -29548,6 +29786,10 @@
     "record": "med:cardiovascular-diseases-overview"
    },
    {
+    "claim": "leuk-n-hairy",
+    "record": "med:leukoplakia-nhs"
+   },
+   {
     "claim": "ae-c1-definition",
     "record": "med:atopic-eczema"
    },
@@ -29738,6 +29980,10 @@
    {
     "claim": "ls-c5-vl-signs",
     "record": "med:leishmaniasis-who"
+   },
+   {
+    "claim": "lis-m-symp",
+    "record": "med:listeria-infections-medlineplus"
    },
    {
     "claim": "ms-c3-symptoms-timing",
@@ -29978,6 +30224,10 @@
     "record": "med:leptospirosis-nhs"
    },
    {
+    "claim": "lis-m-symp",
+    "record": "med:listeria-infections-medlineplus"
+   },
+   {
     "claim": "men-c5-symptoms",
     "record": "med:meningitis-medlineplus"
    },
@@ -30216,6 +30466,14 @@
     "record": "med:heat-rash-prickly-heat-nhs"
    },
    {
+    "claim": "lp-n-creams",
+    "record": "med:lichen-planus-nhs"
+   },
+   {
+    "claim": "lichen-planus-nhs-coverage",
+    "record": "med:lichen-planus-nhs"
+   },
+   {
     "claim": "rw-c2-symptoms",
     "record": "med:ringworm-who"
    },
@@ -30430,6 +30688,14 @@
     "record": "med:jaundice-nhs"
    },
    {
+    "claim": "lvd-m-symp",
+    "record": "med:liver-diseases-medlineplus"
+   },
+   {
+    "claim": "lvd-m-symp",
+    "record": "med:liver-diseases-medlineplus"
+   },
+   {
     "claim": "gil-n-sym",
     "record": "med:gilberts-syndrome-nhs"
    },
@@ -30564,6 +30830,18 @@
    {
     "claim": "ip-n-treat-lump",
     "record": "med:infected-piercings-nhs"
+   },
+   {
+    "claim": "lipo-n-harmless",
+    "record": "med:lipoma-nhs"
+   },
+   {
+    "claim": "lipo-n-gp",
+    "record": "med:lipoma-nhs"
+   },
+   {
+    "claim": "lipo-n-scan",
+    "record": "med:lipoma-nhs"
    },
    {
     "claim": "ibs-c3-symptoms",
@@ -31168,6 +31446,10 @@
     "record": "med:angioplasty-medlineplus"
    },
    {
+    "claim": "lip-n-skin",
+    "record": "med:lipoedema-nhs"
+   },
+   {
     "claim": "beh-mp-c4-treat",
     "record": "med:behcets-syndrome-medlineplus"
    },
@@ -31554,6 +31836,14 @@
    {
     "claim": "lc-n-self",
     "record": "med:leg-cramps-nhs"
+   },
+   {
+    "claim": "limb-m-phantom",
+    "record": "med:limb-loss-medlineplus"
+   },
+   {
+    "claim": "limb-loss-medlineplus-coverage",
+    "record": "med:limb-loss-medlineplus"
    },
    {
     "claim": "lbp-c1-burden",
@@ -32168,6 +32458,10 @@
     "record": "med:hives"
    },
    {
+    "claim": "lp-n-creams",
+    "record": "med:lichen-planus-nhs"
+   },
+   {
     "claim": "rw-c2-symptoms",
     "record": "med:ringworm-who"
    },
@@ -32572,6 +32866,10 @@
     "record": "med:lactose-intolerance-medlineplus-nhs"
    },
    {
+    "claim": "lvd-m-symp",
+    "record": "med:liver-diseases-medlineplus"
+   },
+   {
     "claim": "fi-n-allergy",
     "record": "med:food-intolerance-nhs"
    },
@@ -32582,6 +32880,14 @@
    {
     "claim": "uh-n-baby",
     "record": "med:umbilical-hernia-nhs"
+   },
+   {
+    "claim": "lip-n-lymph",
+    "record": "med:lipoedema-nhs"
+   },
+   {
+    "claim": "lip-n-gp",
+    "record": "med:lipoedema-nhs"
    },
    {
     "claim": "oed-c1-def",
@@ -32988,6 +33294,10 @@
    {
     "claim": "leg-m-symp",
     "record": "med:legionnaires-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "lis-m-symp",
+    "record": "med:listeria-infections-medlineplus"
    },
    {
     "claim": "men-c5-symptoms",
@@ -33539,6 +33849,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:leukoplakia-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:mouth-ulcers",
    "term": "NHS"
   },
@@ -33704,6 +34018,18 @@
   },
   {
    "record": "med:keratosis-pilaris-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:lichen-planus-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:lichen-sclerosus-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:lipoma-nhs",
    "term": "NHS"
   },
   {
@@ -34347,6 +34673,18 @@
    "term": "MedlinePlus, NHS"
   },
   {
+   "record": "med:liver-disease-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:liver-diseases-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:liver-transplantation-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:coeliac-disease",
    "term": "NHS, MedlinePlus"
   },
@@ -34729,6 +35067,10 @@
   {
    "record": "med:kawasaki-disease-medlineplus-nhs",
    "term": "MedlinePlus and NHS"
+  },
+  {
+   "record": "med:lipoedema-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:oedema-nhs",
@@ -35291,12 +35633,20 @@
    "term": "NHS"
   },
   {
+   "record": "med:listeria-infections-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:listeriosis-nhs",
    "term": "NHS"
   },
   {
    "record": "med:listeriosis-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:living-with-hiv-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:lyme-disease",
@@ -35899,6 +36249,10 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:lipid-metabolism-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:bakers-cyst-nhs",
    "term": "NHS"
   },
@@ -36081,6 +36435,10 @@
   {
    "record": "med:leg-cramps-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:limb-loss-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:meniscus-tear-nhs",
@@ -37840,6 +38198,10 @@
     "record": "med:carbohydrate-metabolism-disorders-medlineplus"
    },
    {
+    "claim": "lmd-m-screen",
+    "record": "med:lipid-metabolism-disorders-medlineplus"
+   },
+   {
     "claim": "oa-c4-diagnosis",
     "record": "med:osteoarthritis"
    },
@@ -39482,6 +39844,10 @@
     "record": "med:opioids-and-opioid-use-disorder"
    },
    {
+    "claim": "limb-m-help",
+    "record": "med:limb-loss-medlineplus"
+   },
+   {
     "claim": "charcot-marie-tooth-disease-medlineplus-nhs-coverage",
     "record": "med:charcot-marie-tooth-disease-medlineplus-nhs"
    },
@@ -39894,6 +40260,10 @@
    {
     "claim": "arr-c5-harmless",
     "record": "med:arrhythmia-medlineplus"
+   },
+   {
+    "claim": "lip-n-treat",
+    "record": "med:lipoedema-nhs"
    },
    {
     "claim": "anaphylaxis-medlineplus-nhs-coverage",
@@ -40410,6 +40780,10 @@
     "record": "med:ldl-bad-cholesterol-medlineplus"
    },
    {
+    "claim": "leukoplakia-nhs-coverage",
+    "record": "med:leukoplakia-nhs"
+   },
+   {
     "claim": "t2d-c6-lifestyle",
     "record": "med:diabetes-type-2"
    },
@@ -40432,6 +40806,10 @@
    {
     "claim": "cir-n-c7-life",
     "record": "med:cirrhosis-medlineplus-nhs"
+   },
+   {
+    "claim": "ld-n-treat",
+    "record": "med:liver-disease-nhs"
    },
    {
     "claim": "gerd-c6-when-to-seek-help",
@@ -40882,6 +41260,14 @@
    {
     "claim": "rg-c8-surgery",
     "record": "med:restricted-growth-nhs"
+   },
+   {
+    "claim": "leuk-n-surgery",
+    "record": "med:leukoplakia-nhs"
+   },
+   {
+    "claim": "leukoplakia-nhs-coverage",
+    "record": "med:leukoplakia-nhs"
    },
    {
     "claim": "noma-who-coverage",
@@ -41712,6 +42098,42 @@
    {
     "claim": "cir-m-c6-treat",
     "record": "med:cirrhosis-medlineplus-nhs"
+   },
+   {
+    "claim": "ld-n-transplant",
+    "record": "med:liver-disease-nhs"
+   },
+   {
+    "claim": "liver-disease-nhs-coverage",
+    "record": "med:liver-disease-nhs"
+   },
+   {
+    "claim": "lt-m-fail",
+    "record": "med:liver-transplantation-medlineplus"
+   },
+   {
+    "claim": "lt-m-proc",
+    "record": "med:liver-transplantation-medlineplus"
+   },
+   {
+    "claim": "lt-m-donor",
+    "record": "med:liver-transplantation-medlineplus"
+   },
+   {
+    "claim": "lt-m-adult",
+    "record": "med:liver-transplantation-medlineplus"
+   },
+   {
+    "claim": "lt-m-child",
+    "record": "med:liver-transplantation-medlineplus"
+   },
+   {
+    "claim": "lt-m-drugs",
+    "record": "med:liver-transplantation-medlineplus"
+   },
+   {
+    "claim": "liver-transplantation-medlineplus-coverage",
+    "record": "med:liver-transplantation-medlineplus"
    },
    {
     "claim": "bmt-c2-define",

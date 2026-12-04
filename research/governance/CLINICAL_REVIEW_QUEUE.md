@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1173 committed records at HEAD efc846f)
+## 4. Record review priority (generated 2026-12-04 from the 1185 committed records at HEAD 861ad11)
 
-Priority counts: HIGH 898, MEDIUM 0, LOW 275 (1173 records). Records committed before batches 148 and 149 (1161 at 02faeec): HIGH 887, LOW 274. B-GAP batches 148 and 149 (12 records): HIGH 11, LOW 1.
+Priority counts: HIGH 907, MEDIUM 0, LOW 278 (1185 records). Records committed before batches 150 and 151 (1173 at efc846f): HIGH 898, LOW 275. B-GAP batches 150 and 151 (12 records): HIGH 9, LOW 3.
 
 HIGH = safety-priority record. The rule has three parts, any one of which is enough: (a) the record is in the safety folder list; (b) a claim's text matches the keyword list (medicine, dose, drug, overdose, poison, self-harm, pregnancy, breastfeeding, infant, child, newborn, paediatric, emergency, emergency numbers, interaction, contraindication, herbal, supplement, antibiotic, vaccine, cancer, tumour); (c) a claim carries dose text: a number followed by mg, mcg, µg, g, ml, mL, units, IU, mmol or %, or the words dose, dosage or dosing. Rule (c) was added in this pass, so every dose-bearing claim is HIGH; 180 records carry dose text. The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. Open items count conflicting, unverified and not-retrieved claim flags in each record. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). The Added column names the B-GAP batch that added the record (base set: -).
 
@@ -789,10 +789,19 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:leptospirosis-nhs | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | B-GAP batch 149 |
 | med:leukaemia-medlineplus | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
 | med:leukodystrophies-medlineplus | neurological | HIGH | yes: keywords: child | neurologist | none | - | B-GAP batch 149 |
+| med:leukoplakia-nhs | dental-oral-health | HIGH | yes: keywords: cancer | dentist | none | - | B-GAP batch 150 |
+| med:lichen-sclerosus-nhs | dermatology | HIGH | yes: keywords: cancer, child | dermatologist | none | - | B-GAP batch 150 |
+| med:limb-loss-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 150 |
+| med:lipid-metabolism-disorders-medlineplus | metabolic | HIGH | yes: keywords: medicine, newborn | GP or relevant specialist | none | - | B-GAP batch 150 |
+| med:listeria-infections-medlineplus | infectious-disease | HIGH | yes: keywords: pregnan | infectious diseases physician or GP | none | - | B-GAP batch 151 |
 | med:listeriosis-nhs | infectious-disease | HIGH | yes: keywords: babies, pregnan | infectious diseases physician or GP | none | - | B-GAP 38-57 |
 | med:listeriosis-who | infectious-disease | HIGH | yes: keywords: pregnan | infectious diseases physician or GP | none | 1 | B-GAP 64 |
 | med:liver-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, poison | oncologist | none | - | B-GAP 21-37 |
+| med:liver-disease-nhs | gastroenterology | HIGH | yes: keywords: vaccin | GP or relevant specialist | none | - | B-GAP batch 151 |
+| med:liver-diseases-medlineplus | gastroenterology | HIGH | yes: keywords: drug, poison | GP or relevant specialist | none | - | B-GAP batch 151 |
+| med:liver-transplantation-medlineplus | gastroenterology | HIGH | yes: keywords: child, drug | GP or relevant specialist | none | - | B-GAP batch 151 |
 | med:living-with-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
+| med:living-with-hiv-medlineplus | infectious-disease | HIGH | yes: keywords: cancer, medicine, vaccin | infectious diseases physician or GP | none | - | B-GAP batch 151 |
 | med:low-back-pain | musculoskeletal | HIGH | yes: keywords: 111, cancer, contraindicat, drug, medicine, pregnan | rheumatologist or orthopaedic clinician | 1 conflicting | 2 | - |
 | med:low-blood-sugar-hypoglycaemia-nhs | endocrinology | HIGH | yes: keywords: medicine; dose text | GP or relevant specialist | none | - | B-GAP batch 137 |
 | med:lower-urinary-tract-symptoms-men | mens-health | HIGH | yes: keywords: drug; dose text | urologist or GP | none | - | - |
@@ -1261,6 +1270,9 @@ HIGH = safety-priority record. The rule has three parts, any one of which is eno
 | med:laser-eye-surgery-medlineplus | ophthalmology | LOW | no | GP or relevant specialist | none | - | B-GAP batch 148 |
 | med:leprosy-who | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | B-GAP 38-57 |
 | med:lewy-body-dementia-medlineplus | geriatric | LOW | no | geriatrician | none | - | B-GAP 21-37 |
+| med:lichen-planus-nhs | dermatology | LOW | no | dermatologist | none | - | B-GAP batch 150 |
+| med:lipoedema-nhs | heart-and-circulation | LOW | no | GP or relevant specialist | none | - | B-GAP batch 150 |
+| med:lipoma-nhs | dermatology | LOW | no | dermatologist | none | - | B-GAP batch 151 |
 | med:low-blood-pressure-nhs | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
 | med:lyme-disease | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
 | med:meniscus-tear-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 146 |

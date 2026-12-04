@@ -84,7 +84,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:balanitis-nhs` / `bal-n-c4-tests`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (41 claims)
+## blood tests (42 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -108,6 +108,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-tests-medlineplus` / `kt-c5-gfr`
 - `med:medically-unexplained-symptoms-nhs` / `mus-n-gp`
 - `med:carbohydrate-metabolism-disorders-medlineplus` / `cmd-c4-screen`
+- `med:lipid-metabolism-disorders-medlineplus` / `lmd-m-screen`
 - `med:osteoarthritis` / `oa-c4-diagnosis`
 - `med:brain-abscess-nhs` / `ba-c5-diag`
 - `med:epilepsy` / `ep-c4-diagnosis`

@@ -242,12 +242,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dyspraxia-in-adults-nhs` / `dysp-c8-talk`
 - `med:migraine` / `mig-c8-prevention-self-care`
 
-## counselling (13 claims)
+## counselling (14 claims)
 - `med:birth-defects` / `birth-defects-coverage`
 - `med:epidermolysis-bullosa-nhs` / `eb-c7-counsel`
 - `med:dementia` / `dm-c6-treatment-and-care`
 - `med:bereavement-medlineplus` / `ber-c5-support`
 - `med:opioids-and-opioid-use-disorder` / `oou-c2-moud`
+- `med:limb-loss-medlineplus` / `limb-m-help`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `charcot-marie-tooth-disease-medlineplus-nhs-coverage`
 - `med:huntingtons-disease-medlineplus-nhs` / `hd-m-counsel`
 - `med:living-with-cancer-medlineplus` / `living-with-cancer-medlineplus-coverage`
@@ -336,7 +337,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (61 claims)
+## exercise (62 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -356,6 +357,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:falls` / `fa-c5-prevention`
 - `med:angina-medlineplus-nhs` / `angi-c6-trigger`
 - `med:arrhythmia-medlineplus` / `arr-c5-harmless`
+- `med:lipoedema-nhs` / `lip-n-treat`
 - `med:anaphylaxis-medlineplus-nhs` / `anaphylaxis-medlineplus-nhs-coverage`
 - `med:benefits-of-exercise-medlineplus` / `ex-c4-weight`
 - `med:benefits-of-exercise-medlineplus` / `ex-c5-heart`
@@ -480,7 +482,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## lifestyle changes (31 claims)
+## lifestyle changes (33 claims)
 - `med:blood-pressure-medicines` / `bpm-c3-medicine`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
 - `med:cholesterol-medicines` / `cm-c3-lifestyle`
@@ -492,12 +494,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:how-to-prevent-high-blood-pressure-medlineplus` / `hbp-c4-early`
 - `med:hypertension-adult` / `htn-c7-treatment-overview`
 - `med:ldl-bad-cholesterol-medlineplus` / `ldl-c11-lower`
+- `med:leukoplakia-nhs` / `leukoplakia-nhs-coverage`
 - `med:diabetes-type-2` / `t2d-c6-lifestyle`
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
 - `med:diabetes-nhs` / `dia-n-t2risk`
 - `med:diabetes-nhs` / `dia-n-gest`
 - `med:bowel-incontinence-nhs` / `bin-c4-lifestyle`
 - `med:cirrhosis-medlineplus-nhs` / `cir-n-c7-life`
+- `med:liver-disease-nhs` / `ld-n-treat`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c6-when-to-seek-help`
 - `med:atherosclerosis-medlineplus-nhs` / `ath-c6-nhs-risk`
 - `med:kidney-cysts-medlineplus` / `kc-c7-treat`
@@ -596,7 +600,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hemorrhoids-medlineplus` / `hmr-c6-home`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (225 claims)
+## surgery (227 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -621,6 +625,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:congenital-heart-disease-nhs` / `chdn-c2-treat`
 - `med:congenital-heart-disease-nhs` / `chdn-c7-surgery`
 - `med:restricted-growth-nhs` / `rg-c8-surgery`
+- `med:leukoplakia-nhs` / `leuk-n-surgery`
+- `med:leukoplakia-nhs` / `leukoplakia-nhs-coverage`
 - `med:noma-who` / `noma-who-coverage`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-specialist`
 - `med:birthmarks-medlineplus-nhs` / `bm-mp-c4-treat`
@@ -823,13 +829,22 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause-medlineplus` / `men-c6-surgery`
 - `med:vaginal-bleeding` / `vb-c4-treatment`
 
-## transplant (22 claims)
+## transplant (31 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
 - `med:heart-transplantation-medlineplus` / `ht-c1-donor`
 - `med:heart-transplantation-medlineplus` / `ht-c4-risks`
 - `med:heart-transplantation-medlineplus` / `ht-c5-activity`
 - `med:heart-transplantation-medlineplus` / `ht-c6-work`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c6-treat`
+- `med:liver-disease-nhs` / `ld-n-transplant`
+- `med:liver-disease-nhs` / `liver-disease-nhs-coverage`
+- `med:liver-transplantation-medlineplus` / `lt-m-fail`
+- `med:liver-transplantation-medlineplus` / `lt-m-proc`
+- `med:liver-transplantation-medlineplus` / `lt-m-donor`
+- `med:liver-transplantation-medlineplus` / `lt-m-adult`
+- `med:liver-transplantation-medlineplus` / `lt-m-child`
+- `med:liver-transplantation-medlineplus` / `lt-m-drugs`
+- `med:liver-transplantation-medlineplus` / `liver-transplantation-medlineplus-coverage`
 - `med:bone-marrow-transplantation-medlineplus` / `bmt-c2-define`
 - `med:bone-marrow-transplantation-medlineplus` / `bmt-c3-prep`
 - `med:aspergillosis-medlineplus-nhs` / `asp-c5-immune`
