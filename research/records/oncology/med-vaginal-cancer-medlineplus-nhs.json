@@ -1,0 +1,138 @@
+{
+  "id": "med:vaginal-cancer-medlineplus-nhs",
+  "title": "[AI-assisted draft] Vaginal cancer (MedlinePlus and NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "vag-c1-def",
+      "text": "MedlinePlus says vaginal cancer is a rare type of cancer that starts in the vagina.",
+      "source_ids": [
+        "src-mp-vaginal-cancer-medlineplus-nhs-m"
+      ],
+      "population": "People with vaginal cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Vaginal cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalcancer.html (HTTP 200, cache 993); https://www.nhs.uk/conditions/vaginal-cancer/ (HTTP 200, cache 994); https://www.who.int/news-room/fact-sheets/detail/vaginal-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vag-c2-risk",
+      "text": "MedlinePlus says a person is more likely to develop vaginal cancer if they are 60 or older, have had certain types of HPV infection, were exposed to the medicine DES before they were born, or have had abnormal cells in the vagina, cervix or uterus.",
+      "source_ids": [
+        "src-mp-vaginal-cancer-medlineplus-nhs-m"
+      ],
+      "population": "People at risk of vaginal cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Vaginal cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalcancer.html (HTTP 200, cache 993); https://www.nhs.uk/conditions/vaginal-cancer/ (HTTP 200, cache 994); https://www.who.int/news-room/fact-sheets/detail/vaginal-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vag-c3-symptoms",
+      "text": "MedlinePlus says vaginal cancer often does not have early symptoms.",
+      "source_ids": [
+        "src-mp-vaginal-cancer-medlineplus-nhs-m"
+      ],
+      "population": "People with vaginal cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Vaginal cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalcancer.html (HTTP 200, cache 993); https://www.nhs.uk/conditions/vaginal-cancer/ (HTTP 200, cache 994); https://www.who.int/news-room/fact-sheets/detail/vaginal-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vag-c4-cure",
+      "text": "MedlinePlus says vaginal cancer can often be cured if it is found early.",
+      "source_ids": [
+        "src-mp-vaginal-cancer-medlineplus-nhs-m"
+      ],
+      "population": "People with vaginal cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Vaginal cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalcancer.html (HTTP 200, cache 993); https://www.nhs.uk/conditions/vaginal-cancer/ (HTTP 200, cache 994); https://www.who.int/news-room/fact-sheets/detail/vaginal-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vag-c5-treat",
+      "text": "MedlinePlus says treatments for vaginal cancer may include surgery, radiation therapy and/or chemotherapy.",
+      "source_ids": [
+        "src-mp-vaginal-cancer-medlineplus-nhs-m"
+      ],
+      "population": "People with vaginal cancer",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Vaginal cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalcancer.html (HTTP 200, cache 993); https://www.nhs.uk/conditions/vaginal-cancer/ (HTTP 200, cache 994); https://www.who.int/news-room/fact-sheets/detail/vaginal-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vag-c6-vaccine",
+      "text": "MedlinePlus says vaccines that protect against HPV infection may reduce the risk of vaginal cancer, and give the most protection if they are given before a person is exposed to HPV.",
+      "source_ids": [
+        "src-mp-vaginal-cancer-medlineplus-nhs-m"
+      ],
+      "population": "People eligible for HPV vaccination",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Vaginal cancer (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/vaginalcancer.html (HTTP 200, cache 993); https://www.nhs.uk/conditions/vaginal-cancer/ (HTTP 200, cache 994); https://www.who.int/news-room/fact-sheets/detail/vaginal-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vag-c7-hpv",
+      "text": "NHS says vaginal cancer is nearly always caused by an infection from certain types of human papillomavirus (HPV).",
+      "source_ids": [
+        "src-nhs-vaginal-cancer-medlineplus-nhs-n"
+      ],
+      "population": "People with vaginal cancer",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Vaginal cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/vaginalcancer.html (HTTP 200, cache 993); https://www.nhs.uk/conditions/vaginal-cancer/ (HTTP 200, cache 994); https://www.who.int/news-room/fact-sheets/detail/vaginal-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vag-c8-screening",
+      "text": "NHS says vaginal cancer is often found and prevented by attending cervical screening, which aims to find and treat abnormalities before they turn into cancer.",
+      "source_ids": [
+        "src-nhs-vaginal-cancer-medlineplus-nhs-n"
+      ],
+      "population": "People attending cervical screening",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Vaginal cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/vaginalcancer.html (HTTP 200, cache 993); https://www.nhs.uk/conditions/vaginal-cancer/ (HTTP 200, cache 994); https://www.who.int/news-room/fact-sheets/detail/vaginal-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vag-c9-course",
+      "text": "NHS says vaginal cancer usually grows very slowly, and how serious it is depends on how big it is, whether it has spread and the person's general health.",
+      "source_ids": [
+        "src-nhs-vaginal-cancer-medlineplus-nhs-n"
+      ],
+      "population": "People with vaginal cancer",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Vaginal cancer (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/vaginalcancer.html (HTTP 200, cache 993); https://www.nhs.uk/conditions/vaginal-cancer/ (HTTP 200, cache 994); https://www.who.int/news-room/fact-sheets/detail/vaginal-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vaginal-cancer-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: staging; survival figures; named tests in full; research gaps.",
+      "source_ids": [
+        "src-mp-vaginal-cancer-medlineplus-nhs-m",
+        "src-nhs-vaginal-cancer-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/vaginalcancer.html (HTTP 200, cache 993); https://www.nhs.uk/conditions/vaginal-cancer/ (HTTP 200, cache 994); https://www.who.int/news-room/fact-sheets/detail/vaginal-cancer (HTTP 404 curl 0); https://www.who.int/health-topics/vaginal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/vaginal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-vaginal-cancer-medlineplus-nhs-m",
+      "title": "Vaginal cancer (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/vaginalcancer.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 993).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-vaginal-cancer-medlineplus-nhs-n",
+      "title": "Vaginal cancer (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/vaginal-cancer/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 994).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "med:gambling-who",
+  "title": "[AI-assisted draft] Gambling (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "gam-c1-def",
+      "text": "WHO says gambling is risking money, or another item of value, on an event of uncertain outcome, with the possibility of gaining an increased return.",
+      "source_ids": [
+        "src-who-gambling-who-w"
+      ],
+      "population": "People who gamble",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Gambling (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/gambling (HTTP 200, cache 1001); https://www.nhs.uk/conditions/gambling/ (HTTP 404 curl 0); https://medlineplus.gov/gambling.html (HTTP 200, cache 1002); https://www.who.int/health-topics/gambling (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gambling/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gam-c2-health",
+      "text": "WHO says gambling can threaten health, leading to increased mental illness and suicide, and can drive poverty by diverting household spending from essential goods and services.",
+      "source_ids": [
+        "src-who-gambling-who-w"
+      ],
+      "population": "People who gamble and their households",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Gambling (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/gambling (HTTP 200, cache 1001); https://www.nhs.uk/conditions/gambling/ (HTTP 404 curl 0); https://medlineplus.gov/gambling.html (HTTP 200, cache 1002); https://www.who.int/health-topics/gambling (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gambling/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gam-c3-others",
+      "text": "WHO says harm from gambling by others is also widespread.",
+      "source_ids": [
+        "src-who-gambling-who-w"
+      ],
+      "population": "People affected by others' gambling",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Gambling (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/gambling (HTTP 200, cache 1001); https://www.nhs.uk/conditions/gambling/ (HTTP 404 curl 0); https://medlineplus.gov/gambling.html (HTTP 200, cache 1002); https://www.who.int/health-topics/gambling (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gambling/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gam-c4-revenue",
+      "text": "WHO says industry analysts estimate global gambling revenue will reach US$ 700 billion by 2028.",
+      "source_ids": [
+        "src-who-gambling-who-w"
+      ],
+      "population": "Global gambling industry",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Estimate as stated on the page; the page attributes it to industry analysts. Not clinically reviewed. Single source (Gambling (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/gambling (HTTP 200, cache 1001); https://www.nhs.uk/conditions/gambling/ (HTTP 404 curl 0); https://medlineplus.gov/gambling.html (HTTP 200, cache 1002); https://www.who.int/health-topics/gambling (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gambling/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gam-c5-losses",
+      "text": "WHO says people gambling at harmful levels generate around 60% of gambling revenue losses.",
+      "source_ids": [
+        "src-who-gambling-who-w"
+      ],
+      "population": "People gambling at harmful levels",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page; the denominator is gambling revenue losses. Not clinically reviewed. Single source (Gambling (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/gambling (HTTP 200, cache 1001); https://www.nhs.uk/conditions/gambling/ (HTTP 404 curl 0); https://medlineplus.gov/gambling.html (HTTP 200, cache 1002); https://www.who.int/health-topics/gambling (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gambling/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gam-c6-prevention",
+      "text": "WHO says population-wide interventions can help prevent and reduce gambling harm, including ending advertising and promotions and requiring binding loss limits.",
+      "source_ids": [
+        "src-who-gambling-who-w"
+      ],
+      "population": "General population",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; the page lists these as examples of interventions. Not clinically reviewed. Single source (Gambling (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/gambling (HTTP 200, cache 1001); https://www.nhs.uk/conditions/gambling/ (HTTP 404 curl 0); https://medlineplus.gov/gambling.html (HTTP 200, cache 1002); https://www.who.int/health-topics/gambling (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gambling/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gambling-who-coverage",
+      "text": "Not written as claims in this record: treatment; regulation by country; online gambling in detail; research gaps.",
+      "source_ids": [
+        "src-who-gambling-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/gambling (HTTP 200, cache 1001); https://www.nhs.uk/conditions/gambling/ (HTTP 404 curl 0); https://medlineplus.gov/gambling.html (HTTP 200, cache 1002); https://www.who.int/health-topics/gambling (HTTP 404 curl 0); https://cks.nice.org.uk/topics/gambling/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-gambling-who-w",
+      "title": "Gambling (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/gambling",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1001).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Gambling (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

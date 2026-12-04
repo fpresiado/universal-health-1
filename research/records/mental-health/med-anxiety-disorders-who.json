@@ -1,0 +1,106 @@
+{
+  "id": "med:anxiety-disorders-who",
+  "title": "[AI-assisted draft] Anxiety disorders (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "anx-c1-def",
+      "text": "WHO says people with anxiety disorders often experience fear and worry that is both intense and excessive, which is difficult to control, causes significant distress and can last a long time if untreated.",
+      "source_ids": [
+        "src-who-anxiety-disorders-who-w"
+      ],
+      "population": "People with anxiety disorders",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anxiety disorders (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders (HTTP 200, cache 998); https://www.nhs.uk/conditions/anxiety-disorders/ (HTTP 404 curl 0); https://medlineplus.gov/anxietydisorders.html (HTTP 404 curl 0); https://www.who.int/health-topics/anxiety-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anxiety-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anx-c2-global",
+      "text": "WHO says an estimated 5.8% of the global population currently experience an anxiety disorder.",
+      "source_ids": [
+        "src-who-anxiety-disorders-who-w"
+      ],
+      "population": "Global population",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page. Not clinically reviewed. Single source (Anxiety disorders (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders (HTTP 200, cache 998); https://www.nhs.uk/conditions/anxiety-disorders/ (HTTP 404 curl 0); https://medlineplus.gov/anxietydisorders.html (HTTP 404 curl 0); https://www.who.int/health-topics/anxiety-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anxiety-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anx-c3-common",
+      "text": "WHO says in 2023, 470 million people in the world had an anxiety disorder, making anxiety disorders the most common of all mental disorders.",
+      "source_ids": [
+        "src-who-anxiety-disorders-who-w"
+      ],
+      "population": "People worldwide with mental disorders",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figure as stated on the page. Not clinically reviewed. Single source (Anxiety disorders (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders (HTTP 200, cache 998); https://www.nhs.uk/conditions/anxiety-disorders/ (HTTP 404 curl 0); https://medlineplus.gov/anxietydisorders.html (HTTP 404 curl 0); https://www.who.int/health-topics/anxiety-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anxiety-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anx-c4-women",
+      "text": "WHO says more women than men are affected by anxiety disorders.",
+      "source_ids": [
+        "src-who-anxiety-disorders-who-w"
+      ],
+      "population": "People with anxiety disorders",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anxiety disorders (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders (HTTP 200, cache 998); https://www.nhs.uk/conditions/anxiety-disorders/ (HTTP 404 curl 0); https://medlineplus.gov/anxietydisorders.html (HTTP 404 curl 0); https://www.who.int/health-topics/anxiety-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anxiety-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anx-c5-treatment",
+      "text": "WHO says highly effective treatments for anxiety disorders exist, but only about 1 in 4 people in need (27.6%) receive any treatment.",
+      "source_ids": [
+        "src-who-anxiety-disorders-who-w"
+      ],
+      "population": "People with anxiety disorders in need of treatment",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page. Not clinically reviewed. Single source (Anxiety disorders (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders (HTTP 200, cache 998); https://www.nhs.uk/conditions/anxiety-disorders/ (HTTP 404 curl 0); https://medlineplus.gov/anxietydisorders.html (HTTP 404 curl 0); https://www.who.int/health-topics/anxiety-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anxiety-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anx-c6-onset",
+      "text": "WHO says symptoms of anxiety disorders often begin during childhood or adolescence.",
+      "source_ids": [
+        "src-who-anxiety-disorders-who-w"
+      ],
+      "population": "People with anxiety disorders",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anxiety disorders (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders (HTTP 200, cache 998); https://www.nhs.uk/conditions/anxiety-disorders/ (HTTP 404 curl 0); https://medlineplus.gov/anxietydisorders.html (HTTP 404 curl 0); https://www.who.int/health-topics/anxiety-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anxiety-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anx-c7-impact",
+      "text": "WHO says anxiety disorders interfere with daily activities and can impair a person's family, social and school or working life.",
+      "source_ids": [
+        "src-who-anxiety-disorders-who-w"
+      ],
+      "population": "People with anxiety disorders",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anxiety disorders (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders (HTTP 200, cache 998); https://www.nhs.uk/conditions/anxiety-disorders/ (HTTP 404 curl 0); https://medlineplus.gov/anxietydisorders.html (HTTP 404 curl 0); https://www.who.int/health-topics/anxiety-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anxiety-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anxiety-disorders-who-coverage",
+      "text": "Not written as claims in this record: treatment types; causes in detail; named therapies; research gaps. Overlaps the generalised anxiety disorder record (mental-health/med-generalised-anxiety-disorder) on the topic; both are kept.",
+      "source_ids": [
+        "src-who-anxiety-disorders-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders (HTTP 200, cache 998); https://www.nhs.uk/conditions/anxiety-disorders/ (HTTP 404 curl 0); https://medlineplus.gov/anxietydisorders.html (HTTP 404 curl 0); https://www.who.int/health-topics/anxiety-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anxiety-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-anxiety-disorders-who-w",
+      "title": "Anxiety disorders (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 998).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Anxiety disorders (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

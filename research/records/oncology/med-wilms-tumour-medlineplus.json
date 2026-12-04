@@ -1,0 +1,95 @@
+{
+  "id": "med:wilms-tumour-medlineplus",
+  "title": "[AI-assisted draft] Wilms tumour (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "wil-c1-age",
+      "text": "MedlinePlus says Wilms tumour usually affects children, but can happen in adults.",
+      "source_ids": [
+        "src-mp-wilms-tumour-medlineplus-m"
+      ],
+      "population": "People with Wilms tumour",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Wilms Tumor (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/wilmstumor.html (HTTP 200, cache 997); https://www.nhs.uk/conditions/wilms-tumor/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/wilms-tumor (HTTP 404 curl 0); https://www.who.int/health-topics/wilms-tumor (HTTP 404 curl 0); https://cks.nice.org.uk/topics/wilms-tumor/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wil-c2-genetic",
+      "text": "MedlinePlus says having certain genetic conditions or birth defects can increase the risk of Wilms tumour.",
+      "source_ids": [
+        "src-mp-wilms-tumour-medlineplus-m"
+      ],
+      "population": "People at risk of Wilms tumour",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Wilms Tumor (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/wilmstumor.html (HTTP 200, cache 997); https://www.nhs.uk/conditions/wilms-tumor/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/wilms-tumor (HTTP 404 curl 0); https://www.who.int/health-topics/wilms-tumor (HTTP 404 curl 0); https://cks.nice.org.uk/topics/wilms-tumor/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wil-c3-screening",
+      "text": "MedlinePlus says children at risk of Wilms tumour should be screened every three months until they turn eight.",
+      "source_ids": [
+        "src-mp-wilms-tumour-medlineplus-m"
+      ],
+      "population": "Children at risk of Wilms tumour",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Wilms Tumor (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/wilmstumor.html (HTTP 200, cache 997); https://www.nhs.uk/conditions/wilms-tumor/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/wilms-tumor (HTTP 404 curl 0); https://www.who.int/health-topics/wilms-tumor (HTTP 404 curl 0); https://cks.nice.org.uk/topics/wilms-tumor/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wil-c4-symptoms",
+      "text": "MedlinePlus says symptoms of Wilms tumour include a lump in the abdomen, blood in the urine and a fever for no reason.",
+      "source_ids": [
+        "src-mp-wilms-tumour-medlineplus-m"
+      ],
+      "population": "Children with Wilms tumour",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Wilms Tumor (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/wilmstumor.html (HTTP 200, cache 997); https://www.nhs.uk/conditions/wilms-tumor/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/wilms-tumor (HTTP 404 curl 0); https://www.who.int/health-topics/wilms-tumor (HTTP 404 curl 0); https://cks.nice.org.uk/topics/wilms-tumor/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wil-c5-diagnose",
+      "text": "MedlinePlus says tests that examine the kidney and the blood are used to find the tumour.",
+      "source_ids": [
+        "src-mp-wilms-tumour-medlineplus-m"
+      ],
+      "population": "Children being assessed for Wilms tumour",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Wilms Tumor (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/wilmstumor.html (HTTP 200, cache 997); https://www.nhs.uk/conditions/wilms-tumor/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/wilms-tumor (HTTP 404 curl 0); https://www.who.int/health-topics/wilms-tumor (HTTP 404 curl 0); https://cks.nice.org.uk/topics/wilms-tumor/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wil-c6-treat",
+      "text": "MedlinePlus says doctors usually diagnose and remove the tumour in surgery, and that other treatments include chemotherapy, radiation and biologic therapies.",
+      "source_ids": [
+        "src-mp-wilms-tumour-medlineplus-m"
+      ],
+      "population": "Children with Wilms tumour",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Wilms Tumor (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/wilmstumor.html (HTTP 200, cache 997); https://www.nhs.uk/conditions/wilms-tumor/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/wilms-tumor (HTTP 404 curl 0); https://www.who.int/health-topics/wilms-tumor (HTTP 404 curl 0); https://cks.nice.org.uk/topics/wilms-tumor/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wilms-tumour-medlineplus-coverage",
+      "text": "Not written as claims in this record: childhood kidney tumour types in full; survival figures; research gaps.",
+      "source_ids": [
+        "src-mp-wilms-tumour-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/wilmstumor.html (HTTP 200, cache 997); https://www.nhs.uk/conditions/wilms-tumor/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/wilms-tumor (HTTP 404 curl 0); https://www.who.int/health-topics/wilms-tumor (HTTP 404 curl 0); https://cks.nice.org.uk/topics/wilms-tumor/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-wilms-tumour-medlineplus-m",
+      "title": "Wilms Tumor (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/wilmstumor.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 997).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
