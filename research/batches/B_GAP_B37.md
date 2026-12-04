@@ -17,5 +17,5 @@ Fetch and build scripts are in the session scratchpad (scratchpad/gap/fetch.py, 
 
 - B-GAP-282 (Buruli ulcer) is open. The WHO fact sheet link in the queue is truncated (buruli-ulcer-), and the full WHO slug, the NHS, MedlinePlus and WHO health-topic URLs all return HTTP 404. No record written.
 - B-GAP-278 uses the WHO fact sheet under its current slug (blindness-and-visual-impairment); the queue slug (blindness-and-vision-impairment) returns HTTP 404.
-- B-GAP-280 and B-GAP-281 MedlinePlus or NHS pages: the brucellosis MedlinePlus URL returns HTTP 404 and is not cited.
+- B-GAP-281 (brucellosis): the MedlinePlus URL in the queue returns HTTP 404 and is not cited.
 - B-GAP-283 Campylobacter: the 550 million and 1 in 10 figures are general foodborne-disease figures from the WHO page; the record labels them as such.
