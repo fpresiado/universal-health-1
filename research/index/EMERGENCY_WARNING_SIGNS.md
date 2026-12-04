@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (54 claims)
+## 111 (57 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -13,6 +13,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infected-piercings-nhs` / `ip-n-gp`
 - `med:labyrinthitis-nhs` / `lab-n-urgent`
 - `med:laryngitis-nhs` / `lar-n-111`
+- `med:mastoiditis-nhs` / `most-n-urgent`
 - `med:concussion-nhs` / `concussion-nhs-coverage`
 - `med:eye-injuries-nhs` / `ei-n-gp`
 - `med:diabetes-type-2` / `t2d-c9-emergency`
@@ -41,6 +42,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:broken-finger-nhs` / `broken-finger-nhs-coverage`
 - `med:costochondritis-nhs` / `cost-c6-urgent`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
+- `med:mallet-finger-nhs` / `mf-n-urgent`
 - `med:epilepsy` / `ep-c8-emergency`
 - `med:migraine` / `mig-c9-urgent-and-emergency`
 - `med:bowel-cancer` / `bo-c3-urgent-advice`
@@ -59,6 +61,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:croup` / `cr-c4-nhs`
 - `med:pneumonia` / `pn-c4-warning-signs`
 - `med:temporal-arteritis-nhs` / `tar-n-serious`
+- `med:mastitis-nhs` / `mas-n-urgent`
 
 ## 911 (6 claims)
 - `med:heart-attack-medlineplus-nhs` / `ha-c3-911`
@@ -68,7 +71,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
 
-## 999 (56 claims)
+## 999 (58 claims)
 - `med:colic-nhs` / `col-c8-emergency`
 - `med:allergies-nhs` / `all-c3-anaphylaxis`
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
@@ -97,6 +100,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:falls` / `fa-c3-urgent-advice`
 - `med:angina-medlineplus-nhs` / `angi-c7-gtn`
 - `med:angina-medlineplus-nhs` / `angina-medlineplus-nhs-coverage`
+- `med:long-qt-syndrome-nhs` / `lqt-n-999`
+- `med:long-qt-syndrome-nhs` / `long-qt-syndrome-nhs-coverage`
 - `med:anaphylaxis-medlineplus-nhs` / `ana-c6-999`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
 - `med:sepsis` / `sep-c5-urgent`
@@ -160,7 +165,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (68 claims)
+## emergency (70 claims)
 - `med:febrile-seizures` / `fs-c3-hospital`
 - `med:heart-attack-medlineplus-nhs` / `ha-c5-def`
 - `med:heart-surgery-medlineplus` / `hs-c2-emerg`
@@ -197,6 +202,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:antiphospholipid-syndrome-nhs` / `antiphospholipid-syndrome-nhs-coverage`
 - `med:erythrocytosis-nhs` / `erythrocytosis-nhs-coverage`
 - `med:elder-abuse` / `ea-c10-response`
+- `med:medical-device-safety-medlineplus` / `mds-m-backup`
+- `med:medical-device-safety-medlineplus` / `medical-device-safety-medlineplus-coverage`
 - `med:angioplasty-medlineplus` / `angp-c5-emergency`
 - `med:aortic-aneurysm-medlineplus` / `aoa-c6-emergency`
 - `med:heart-rhythm-problems-nhs` / `heart-rhythm-problems-nhs-coverage`
@@ -230,7 +237,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (57 claims)
+## urgent (62 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -239,6 +246,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:erythema-multiforme-nhs` / `em-c5-serious`
 - `med:infected-piercings-nhs` / `ip-n-gp`
 - `med:labyrinthitis-nhs` / `lab-n-urgent`
+- `med:mastoiditis-nhs` / `most-n-urgent`
+- `med:mastoiditis-nhs` / `mastoiditis-nhs-coverage`
 - `med:concussion-nhs` / `co-c4-urgent`
 - `med:eye-injuries-nhs` / `ei-n-gp`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
@@ -267,6 +276,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:prostatitis` / `pros-c3-antibiotics`
 - `med:bone-cyst-nhs` / `bone-cyst-nhs-coverage`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
+- `med:mallet-finger-nhs` / `mallet-finger-nhs-coverage`
 - `med:meniscus-tear-nhs` / `meniscus-tear-nhs-coverage`
 - `med:encephalitis-medlineplus-nhs` / `enc-n-life`
 - `med:epilepsy` / `ep-c8-emergency`
@@ -288,4 +298,6 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:granulomatosis-with-polyangiitis-nhs` / `granulomatosis-with-polyangiitis-nhs-coverage`
 - `med:temporal-arteritis-nhs` / `tar-n-serious`
 - `med:headache-medlineplus` / `headache-medlineplus-coverage`
+- `med:mastitis-nhs` / `mas-n-urgent`
+- `med:mastitis-nhs` / `mastitis-nhs-coverage`
 

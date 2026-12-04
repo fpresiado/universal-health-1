@@ -11,13 +11,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## adalimumab (1 claims)
 - `med:behcets-syndrome-medlineplus` / `behcets-syndrome-medlineplus-coverage`
 
-## adrenaline (6 claims)
+## adrenaline (7 claims)
 - `med:allergies-nhs` / `all-c4-autoinjector`
 - `med:allergies-nhs` / `allergies-nhs-coverage`
 - `med:adrenal-gland-disorders-medlineplus` / `agd-c2-hormones`
 - `med:anaphylaxis-medlineplus-nhs` / `ana-c7-discharge`
 - `med:anaphylaxis` / `ana-c2-adrenaline`
 - `med:anaphylaxis` / `ana-c3-autoinjector`
+- `med:mastocytosis-nhs` / `mast-n-anaph`
 
 ## alirocumab (1 claims)
 - `med:statins` / `st-c5-alternatives`
@@ -25,7 +26,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
-## aspirin (18 claims)
+## aspirin (19 claims)
 - `med:acute-coronary-syndromes` / `acs-c4-aspirin`
 - `med:atrial-fibrillation` / `af-g2-no-aspirin-monotherapy`
 - `med:stroke-and-tia` / `sat-c4-tia-aspirin`
@@ -44,6 +45,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-g3-aspirin-moderate-risk-factors`
 - `med:pre-eclampsia` / `pre-g-not-covered-phase3`
 - `med:fever-medlineplus` / `fev-c7-aspirin`
+- `med:mastitis-nhs` / `mas-n-avoid`
 
 ## azithromycin (3 claims)
 - `med:multidrug-resistant-gonorrhoea` / `mdrg-c2-amr`
@@ -99,7 +101,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (15 claims)
+## ibuprofen (16 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:laryngitis-nhs` / `lar-n-pharm`
@@ -115,8 +117,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:fever-medlineplus` / `fev-c6-medicine`
+- `med:mastitis-nhs` / `mas-n-home`
 
-## insulin (49 claims)
+## insulin (52 claims)
 - `med:diabetes-and-pregnancy` / `dp-c1-def`
 - `med:diabetes-and-pregnancy` / `dp-c2-gdm`
 - `med:diabetes-and-pregnancy` / `diabetes-and-pregnancy-coverage`
@@ -164,10 +167,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-and-kidney-disease-medlineplus` / `dkd-c3-types`
 - `med:how-to-prevent-diabetes-medlineplus` / `dia-c4-insulin`
 - `med:how-to-prevent-diabetes-medlineplus` / `dia-c6-resist`
+- `med:metabolic-syndrome-medlineplus-nhs` / `mets-m-causes`
+- `med:metabolic-syndrome-medlineplus-nhs` / `mets-n-link`
+- `med:metabolic-syndrome-medlineplus-nhs` / `mets-n-treat`
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## iron (29 claims)
+## iron (30 claims)
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:haemochromatosis-nhs` / `hae-n-iron`
 - `med:haemochromatosis-nhs` / `hae-n-late`
@@ -194,6 +200,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:iron-medlineplus` / `iron-c6-causes`
 - `med:iron-medlineplus` / `iron-c7-anaemia`
 - `med:iron-medlineplus` / `iron-medlineplus-coverage`
+- `med:malnutrition-medlineplus-nhs` / `mal-m-vit`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:pregnancy-overview` / `po-c3-nutrients`
 - `med:menstrual-health-who` / `mh-c4-bleeding`
@@ -241,7 +248,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (23 claims)
+## paracetamol (24 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:broken-nose-nhs` / `bn-c3-painkiller`
@@ -265,6 +272,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-stones` / `ks-g3-iv-paracetamol-alternative`
 - `med:miscarriage` / `mc-c7-recovery-recurrence-and-prevention`
 - `med:endometriosis` / `endo-c4-first-line`
+- `med:mastitis-nhs` / `mas-n-home`
 
 ## paroxetine (1 claims)
 - `med:ejaculation-problems-nhs` / `ejac-c5-ssri`
@@ -294,12 +302,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (7 claims)
+## vitamin d (8 claims)
 - `med:cholesterol-medlineplus` / `chol-m-c2-need`
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
 - `med:falls` / `fa-c5-prevention`
 - `med:bone-density-medlineplus` / `bdn-c6-prevent`
+- `med:malnutrition-medlineplus-nhs` / `mal-m-vit`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`
 

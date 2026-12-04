@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "861ad11",
+ "generated_from_commit": "2ab628c",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -5324,8 +5324,10 @@
    "slug": "long-covid",
    "name": "Long COVID",
    "url": "https://www.nhs.uk/conditions/long-covid/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:long-covid-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5336,8 +5338,10 @@
    "slug": "long-qt-syndrome",
    "name": "Long QT syndrome",
    "url": "https://www.nhs.uk/conditions/long-qt-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:long-qt-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5348,8 +5352,10 @@
    "slug": "long-sightedness",
    "name": "Long-sightedness",
    "url": "https://www.nhs.uk/conditions/long-sightedness/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:long-sightedness-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5388,8 +5394,10 @@
    "slug": "low-sperm-count",
    "name": "Low sperm count",
    "url": "https://www.nhs.uk/conditions/low-sperm-count/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:low-sperm-count-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5400,8 +5408,10 @@
    "slug": "low-white-blood-cell-count",
    "name": "Low white blood cell count",
    "url": "https://www.nhs.uk/conditions/low-white-blood-cell-count/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:low-white-blood-cell-count-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5426,8 +5436,10 @@
    "slug": "lupus",
    "name": "Lupus",
    "url": "https://www.nhs.uk/conditions/lupus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lupus-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5452,8 +5464,10 @@
    "slug": "lymphoedema",
    "name": "Lymphoedema",
    "url": "https://www.nhs.uk/conditions/lymphoedema/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lymphoedema-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5464,8 +5478,10 @@
    "slug": "macular-hole",
    "name": "Macular hole",
    "url": "https://www.nhs.uk/conditions/macular-hole/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:macular-hole-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5490,8 +5506,10 @@
    "slug": "male-menopause",
    "name": "Male menopause, see The 'male menopause'",
    "url": "https://www.nhs.uk/conditions/male-menopause/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:male-menopause-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5516,8 +5534,10 @@
    "slug": "mallet-finger",
    "name": "Mallet finger",
    "url": "https://www.nhs.uk/conditions/mallet-finger/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mallet-finger-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5528,8 +5548,10 @@
    "slug": "malnutrition",
    "name": "Malnutrition",
    "url": "https://www.nhs.uk/conditions/malnutrition/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:malnutrition-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5540,8 +5562,10 @@
    "slug": "marfan-syndrome",
    "name": "Marfan syndrome",
    "url": "https://www.nhs.uk/conditions/marfan-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:marfan-syndrome-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5552,8 +5576,10 @@
    "slug": "mastitis",
    "name": "Mastitis",
    "url": "https://www.nhs.uk/conditions/mastitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mastitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5564,8 +5590,10 @@
    "slug": "mastocytosis",
    "name": "Mastocytosis",
    "url": "https://www.nhs.uk/conditions/mastocytosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mastocytosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5576,8 +5604,10 @@
    "slug": "mastoiditis",
    "name": "Mastoiditis",
    "url": "https://www.nhs.uk/conditions/mastoiditis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mastoiditis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5588,8 +5618,10 @@
    "slug": "measles",
    "name": "Measles",
    "url": "https://www.nhs.uk/conditions/measles/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:measles-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5694,8 +5726,10 @@
    "slug": "metabolic-syndrome",
    "name": "Metabolic syndrome",
    "url": "https://www.nhs.uk/conditions/metabolic-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:metabolic-syndrome-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13774,6 +13808,7 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:low-white-blood-cell-count-nhs",
     "med:pre-eclampsia"
    ],
    "safety": "other",
@@ -20205,8 +20240,10 @@
    "slug": "longcovid",
    "name": "Long COVID",
    "url": "https://medlineplus.gov/longcovid.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:long-covid-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20217,17 +20254,12 @@
    "slug": "lowbloodpressure",
    "name": "Low Blood Pressure",
    "url": "https://medlineplus.gov/lowbloodpressure.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:blood-pressure-medicines",
-    "med:high-blood-pressure-in-pregnancy",
-    "med:how-to-prevent-high-blood-pressure-medlineplus",
-    "med:hypertension-adult",
-    "med:low-blood-pressure-nhs",
-    "med:pre-eclampsia"
+   "covered": true,
+   "cited_by": [
+    "med:low-blood-pressure-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "heart and circulation"
   },
@@ -20252,12 +20284,12 @@
    "slug": "lungdiseases",
    "name": "Lung Diseases",
    "url": "https://medlineplus.gov/lungdiseases.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:interstitial-lung-diseases-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:lung-diseases-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "lungs and breathing"
   },
@@ -20266,8 +20298,10 @@
    "slug": "lungtransplantation",
    "name": "Lung Transplantation",
    "url": "https://medlineplus.gov/lungtransplantation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lung-transplantation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20278,8 +20312,10 @@
    "slug": "lupus",
    "name": "Lupus",
    "url": "https://medlineplus.gov/lupus.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lupus-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20290,14 +20326,14 @@
    "slug": "lymedisease",
    "name": "Lyme Disease",
    "url": "https://medlineplus.gov/lymedisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lyme-disease-medlineplus"
+   ],
    "manual_alias_records": [
     "med:lyme-disease"
    ],
-   "title_candidates": [
-    "med:lyme-disease"
-   ],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "infection"
   },
@@ -20306,8 +20342,10 @@
    "slug": "lymphaticdiseases",
    "name": "Lymphatic Diseases",
    "url": "https://medlineplus.gov/lymphaticdiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lymphatic-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20318,8 +20356,10 @@
    "slug": "lymphedema",
    "name": "Lymphedema",
    "url": "https://medlineplus.gov/lymphedema.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:lymphedema-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20358,8 +20398,10 @@
    "slug": "malabsorptionsyndromes",
    "name": "Malabsorption Syndromes",
    "url": "https://medlineplus.gov/malabsorptionsyndromes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:malabsorption-syndromes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20370,8 +20412,10 @@
    "slug": "malaria",
    "name": "Malaria",
    "url": "https://medlineplus.gov/malaria.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:malaria-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20396,8 +20440,10 @@
    "slug": "maleinfertility",
    "name": "Male Infertility",
    "url": "https://medlineplus.gov/maleinfertility.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:male-infertility-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20408,8 +20454,10 @@
    "slug": "malnutrition",
    "name": "Malnutrition",
    "url": "https://medlineplus.gov/malnutrition.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:malnutrition-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20420,8 +20468,10 @@
    "slug": "mammography",
    "name": "Mammography",
    "url": "https://medlineplus.gov/mammography.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mammography-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20432,8 +20482,10 @@
    "slug": "managedcare",
    "name": "Managed Care",
    "url": "https://medlineplus.gov/managedcare.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:managed-care-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20444,8 +20496,10 @@
    "slug": "marfansyndrome",
    "name": "Marfan Syndrome",
    "url": "https://medlineplus.gov/marfansyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:marfan-syndrome-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20456,8 +20510,10 @@
    "slug": "mastectomy",
    "name": "Mastectomy",
    "url": "https://medlineplus.gov/mastectomy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mastectomy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20468,8 +20524,10 @@
    "slug": "measles",
    "name": "Measles",
    "url": "https://medlineplus.gov/measles.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:measles-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20480,8 +20538,10 @@
    "slug": "medicaid",
    "name": "Medicaid",
    "url": "https://medlineplus.gov/medicaid.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:medicaid-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20492,8 +20552,10 @@
    "slug": "medicaldevicesafety",
    "name": "Medical Device Safety",
    "url": "https://medlineplus.gov/medicaldevicesafety.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:medical-device-safety-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20504,8 +20566,10 @@
    "slug": "medicalethics",
    "name": "Medical Ethics",
    "url": "https://medlineplus.gov/medicalethics.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:medical-ethics-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20516,8 +20580,10 @@
    "slug": "medicare",
    "name": "Medicare",
    "url": "https://medlineplus.gov/medicare.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:medicare-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20584,8 +20650,10 @@
    "slug": "memory",
    "name": "Memory",
    "url": "https://medlineplus.gov/memory.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:memory-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20596,8 +20664,10 @@
    "slug": "menieresdisease",
    "name": "Meniere's Disease",
    "url": "https://medlineplus.gov/menieresdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:menieres-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20622,8 +20692,10 @@
    "slug": "meningococcaldisease",
    "name": "Meningococcal Disease",
    "url": "https://medlineplus.gov/meningococcaldisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:meningococcal-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20648,8 +20720,10 @@
    "slug": "menshealth",
    "name": "Men's Health",
    "url": "https://medlineplus.gov/menshealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mens-health-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20660,8 +20734,10 @@
    "slug": "menstruation",
    "name": "Menstruation",
    "url": "https://medlineplus.gov/menstruation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:menstruation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20730,8 +20806,10 @@
    "slug": "metabolicdisorders",
    "name": "Metabolic Disorders",
    "url": "https://medlineplus.gov/metabolicdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:metabolic-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20742,8 +20820,10 @@
    "slug": "metabolicsyndrome",
    "name": "Metabolic Syndrome",
    "url": "https://medlineplus.gov/metabolicsyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:metabolic-syndrome-medlineplus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -20754,8 +20834,10 @@
    "slug": "methamphetamine",
    "name": "Methamphetamine",
    "url": "https://medlineplus.gov/methamphetamine.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:methamphetamine-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

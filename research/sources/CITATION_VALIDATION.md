@@ -18,3 +18,56 @@ Method as section 28. All 12 URLs fetched for this pass and returned HTTP 200; a
 | https://medlineplus.gov/livingwithhiv.html | 200 | 2024-07-16 | medlineplus 'Last updated' |
 | https://medlineplus.gov/lipidmetabolismdisorders.html | 200 | 2025-06-22 | medlineplus 'Last updated' |
 | https://medlineplus.gov/limbloss.html | 200 | 2025-03-21 | medlineplus 'Last updated' |
+
+## 33. B-GAP batches 152 to 158: citation dates and HTTP status (pin 2ab628c, 40 new records, 46 unique URLs)
+
+Method as section 28. Batches 152 to 156 were fetched at pins 4a25a8c and 7eaf2ca (records unchanged between pins) and batches 157 and 158 at 2ab628c. All 46 unique URLs returned HTTP 200 and all dates were extracted. The 40 records carry no published field, so no published-date comparison applies (only NICE sources carry one).
+
+| URL | HTTP | Extracted date | Method |
+|---|---|---|---|
+| https://www.nhs.uk/conditions/low-white-blood-cell-count/ | 200 | 2026-09-10 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/long-qt-syndrome/ | 200 | 2026-09-08 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/lowbloodpressure.html | 200 | 2019-01-28 | medlineplus 'Last updated' |
+| https://medlineplus.gov/lymphaticdiseases.html | 200 | 2023-03-22 | medlineplus 'Last updated' |
+| https://medlineplus.gov/lymphedema.html | 200 | 2019-01-22 | medlineplus 'Last updated' |
+| https://medlineplus.gov/longcovid.html | 200 | 2026-10-28 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/long-covid/ | 200 | 2026-07-23 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/lymedisease.html | 200 | 2024-06-25 | medlineplus 'Last updated' |
+| https://medlineplus.gov/lungdiseases.html | 200 | 2024-07-24 | medlineplus 'Last updated' |
+| https://medlineplus.gov/lungtransplantation.html | 200 | 2025-12-04 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/low-sperm-count/ | 200 | 2024-05-23 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/long-sightedness/ | 200 | 2025-05-23 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/lupus.html | 200 | 2026-08-11 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/lupus/ | 200 | 2025-11-03 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/mastoiditis/ | 200 | 2026-08-18 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/malabsorptionsyndromes.html | 200 | 2025-08-16 | medlineplus 'Last updated' |
+| https://medlineplus.gov/marfansyndrome.html | 200 | 2026-09-30 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/marfan-syndrome/ | 200 | 2023-06-29 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/managedcare.html | 200 | 2025-09-21 | medlineplus 'Last updated' |
+| https://medlineplus.gov/medicaid.html | 200 | 2019-08-20 | medlineplus 'Last updated' |
+| https://medlineplus.gov/medicaldevicesafety.html | 200 | 2025-12-04 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/mastocytosis/ | 200 | 2025-07-30 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/lymphoedema/ | 200 | 2026-07-29 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/malaria.html | 200 | 2025-12-05 | medlineplus 'Last updated' |
+| https://medlineplus.gov/measles.html | 200 | 2025-12-20 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/measles/ | 200 | 2026-09-09 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/maleinfertility.html | 200 | 2024-08-07 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/male-menopause/ | 200 | 2026-06-25 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/mallet-finger/ | 200 | 2026-02-26 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/malnutrition.html | 200 | 2026-10-13 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/malnutrition/ | 200 | 2026-06-25 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/mastectomy.html | 200 | 2025-11-30 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/macular-hole/ | 200 | 2024-07-17 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/mammography.html | 200 | 2025-05-02 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/mastitis/ | 200 | 2026-11-20 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/menieresdisease.html | 200 | 2025-08-31 | medlineplus 'Last updated' |
+| https://medlineplus.gov/medicalethics.html | 200 | 2026-07-04 | medlineplus 'Last updated' |
+| https://medlineplus.gov/medicare.html | 200 | 2019-08-21 | medlineplus 'Last updated' |
+| https://medlineplus.gov/meningococcaldisease.html | 200 | 2024-04-16 | medlineplus 'Last updated' |
+| https://medlineplus.gov/menshealth.html | 200 | 2026-09-29 | medlineplus 'Last updated' |
+| https://medlineplus.gov/metabolicdisorders.html | 200 | 2025-06-22 | medlineplus 'Last updated' |
+| https://medlineplus.gov/metabolicsyndrome.html | 200 | 2024-03-25 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/metabolic-syndrome/ | 200 | 2025-02-20 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/memory.html | 200 | 2026-09-29 | medlineplus 'Last updated' |
+| https://medlineplus.gov/methamphetamine.html | 200 | 2024-10-12 | medlineplus 'Last updated' |
+| https://medlineplus.gov/menstruation.html | 200 | 2026-05-28 | medlineplus 'Last updated' |

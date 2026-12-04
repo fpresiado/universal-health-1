@@ -429,15 +429,38 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:liver-transplantation-medlineplus`
 - MedlinePlus — `med:living-with-cancer-medlineplus`
 - MedlinePlus — `med:living-with-hiv-medlineplus`
+- MedlinePlus — `med:low-blood-pressure-medlineplus`
 - MedlinePlus — `med:lung-cancer-medlineplus`
+- MedlinePlus — `med:lung-diseases-medlineplus`
+- MedlinePlus — `med:lung-transplantation-medlineplus`
+- MedlinePlus — `med:lyme-disease-medlineplus`
+- MedlinePlus — `med:lymphatic-diseases-medlineplus`
+- MedlinePlus — `med:lymphedema-medlineplus`
 - MedlinePlus — `med:lymphoma-medlineplus`
+- MedlinePlus — `med:malabsorption-syndromes-medlineplus`
+- MedlinePlus — `med:malaria-medlineplus`
 - MedlinePlus — `med:male-breast-cancer-medlineplus`
+- MedlinePlus — `med:male-infertility-medlineplus`
+- MedlinePlus — `med:mammography-medlineplus`
+- MedlinePlus — `med:managed-care-medlineplus`
+- MedlinePlus — `med:mastectomy-medlineplus`
+- MedlinePlus — `med:medicaid-medlineplus`
+- MedlinePlus — `med:medical-device-safety-medlineplus`
+- MedlinePlus — `med:medical-ethics-medlineplus`
+- MedlinePlus — `med:medicare-medlineplus`
 - MedlinePlus — `med:melanoma-medlineplus`
+- MedlinePlus — `med:memory-medlineplus`
+- MedlinePlus — `med:menieres-disease-medlineplus`
 - MedlinePlus — `med:meningitis-medlineplus`
+- MedlinePlus — `med:meningococcal-disease-medlineplus`
 - MedlinePlus — `med:menopause-medlineplus`
+- MedlinePlus — `med:mens-health-medlineplus`
+- MedlinePlus — `med:menstruation-medlineplus`
 - MedlinePlus — `med:mental-disorders-medlineplus`
 - MedlinePlus — `med:mercury-medlineplus`
 - MedlinePlus — `med:mesothelioma-medlineplus`
+- MedlinePlus — `med:metabolic-disorders-medlineplus`
+- MedlinePlus — `med:methamphetamine-medlineplus`
 - MedlinePlus — `med:mpox-medlineplus`
 - MedlinePlus — `med:multiple-myeloma-medlineplus`
 - MedlinePlus — `med:nasal-cancer-medlineplus`
@@ -529,7 +552,13 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus, NHS — `med:lactose-intolerance-medlineplus-nhs`
 - MedlinePlus, NHS — `med:learning-disabilities-medlineplus-nhs`
 - MedlinePlus, NHS — `med:legionnaires-disease-medlineplus-nhs`
+- MedlinePlus, NHS — `med:long-covid-medlineplus-nhs`
+- MedlinePlus, NHS — `med:lupus-medlineplus-nhs`
+- MedlinePlus, NHS — `med:malnutrition-medlineplus-nhs`
+- MedlinePlus, NHS — `med:marfan-syndrome-medlineplus-nhs`
+- MedlinePlus, NHS — `med:measles-medlineplus-nhs`
 - MedlinePlus, NHS — `med:medication-safety-overview`
+- MedlinePlus, NHS — `med:metabolic-syndrome-medlineplus-nhs`
 - MedlinePlus, NHS — `med:pulmonary-embolism-medlineplus-nhs`
 - MedlinePlus, NHS, WHO — `med:botulism-medlineplus-nhs-who`
 - MedlinePlus, NHS, WHO fact sheet — `med:scabies-medlineplus-nhs-who`
@@ -773,8 +802,19 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:lipoma-nhs`
 - NHS — `med:listeriosis-nhs`
 - NHS — `med:liver-disease-nhs`
+- NHS — `med:long-qt-syndrome-nhs`
+- NHS — `med:long-sightedness-nhs`
 - NHS — `med:low-blood-pressure-nhs`
 - NHS — `med:low-blood-sugar-hypoglycaemia-nhs`
+- NHS — `med:low-sperm-count-nhs`
+- NHS — `med:low-white-blood-cell-count-nhs`
+- NHS — `med:lymphoedema-nhs`
+- NHS — `med:macular-hole-nhs`
+- NHS — `med:male-menopause-nhs`
+- NHS — `med:mallet-finger-nhs`
+- NHS — `med:mastitis-nhs`
+- NHS — `med:mastocytosis-nhs`
+- NHS — `med:mastoiditis-nhs`
 - NHS — `med:medically-unexplained-symptoms-nhs`
 - NHS — `med:meniscus-tear-nhs`
 - NHS — `med:mouth-ulcers`
