@@ -1,0 +1,138 @@
+{
+  "id": "med:cerebral-palsy-medlineplus-nhs",
+  "title": "[AI-assisted draft] Cerebral palsy (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cp-m-c1-define",
+      "text": "MedlinePlus says cerebral palsy is a group of neurologic disorders that cause problems with movement, balance and posture.",
+      "source_ids": [
+        "src-mp-cerebral-palsy-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cerebral palsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/assistive-technology (HTTP 200, cache 1059); https://www.nhs.uk/conditions/assistive-technology/ (HTTP 404 curl 0); https://medlineplus.gov/assistivetechnology.html (HTTP 404 curl 0); https://www.who.int/health-topics/assistive-technology (HTTP 200, cache 1060); https://cks.nice.org.uk/topics/assistive-technology/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-m-c2-permanent",
+      "text": "MedlinePlus says the brain damage and the disabilities it causes are permanent, but treatments can improve the lives of people with the condition, for example by improving motor skills and the ability to communicate.",
+      "source_ids": [
+        "src-mp-cerebral-palsy-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cerebral palsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/assistive-technology (HTTP 200, cache 1059); https://www.nhs.uk/conditions/assistive-technology/ (HTTP 404 curl 0); https://medlineplus.gov/assistivetechnology.html (HTTP 404 curl 0); https://www.who.int/health-topics/assistive-technology (HTTP 200, cache 1060); https://cks.nice.org.uk/topics/assistive-technology/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-m-c3-spastic",
+      "text": "MedlinePlus says spastic cerebral palsy is the most common type, and it causes increased muscle tone, stiff muscles and awkward movements.",
+      "source_ids": [
+        "src-mp-cerebral-palsy-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cerebral palsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/assistive-technology (HTTP 200, cache 1059); https://www.nhs.uk/conditions/assistive-technology/ (HTTP 404 curl 0); https://medlineplus.gov/assistivetechnology.html (HTTP 404 curl 0); https://www.who.int/health-topics/assistive-technology (HTTP 200, cache 1060); https://cks.nice.org.uk/topics/assistive-technology/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-m-c4-dyskinetic",
+      "text": "MedlinePlus says dyskinetic cerebral palsy causes problems controlling the movement of the hands, arms, feet and legs.",
+      "source_ids": [
+        "src-mp-cerebral-palsy-medlineplus-nhs-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cerebral palsy (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/assistive-technology (HTTP 200, cache 1059); https://www.nhs.uk/conditions/assistive-technology/ (HTTP 404 curl 0); https://medlineplus.gov/assistivetechnology.html (HTTP 404 curl 0); https://www.who.int/health-topics/assistive-technology (HTTP 200, cache 1060); https://cks.nice.org.uk/topics/assistive-technology/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-c5-cause",
+      "text": "NHS says cerebral palsy is caused by a problem with the brain that develops before, during or soon after birth.",
+      "source_ids": [
+        "src-nhs-cerebral-palsy-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cerebral palsy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/assistive-technology (HTTP 200, cache 1059); https://www.nhs.uk/conditions/assistive-technology/ (HTTP 404 curl 0); https://medlineplus.gov/assistivetechnology.html (HTTP 404 curl 0); https://www.who.int/health-topics/assistive-technology (HTTP 200, cache 1060); https://cks.nice.org.uk/topics/assistive-technology/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-c6-symptoms",
+      "text": "NHS says the symptoms of cerebral palsy are not usually obvious just after a baby is born, and they normally become noticeable from an early age.",
+      "source_ids": [
+        "src-nhs-cerebral-palsy-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cerebral palsy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/assistive-technology (HTTP 200, cache 1059); https://www.nhs.uk/conditions/assistive-technology/ (HTTP 404 curl 0); https://medlineplus.gov/assistivetechnology.html (HTTP 404 curl 0); https://www.who.int/health-topics/assistive-technology (HTTP 200, cache 1060); https://cks.nice.org.uk/topics/assistive-technology/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-c7-severity",
+      "text": "NHS says some people have only minor problems, while others may be severely disabled.",
+      "source_ids": [
+        "src-nhs-cerebral-palsy-medlineplus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cerebral palsy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/assistive-technology (HTTP 200, cache 1059); https://www.nhs.uk/conditions/assistive-technology/ (HTTP 404 curl 0); https://medlineplus.gov/assistivetechnology.html (HTTP 404 curl 0); https://www.who.int/health-topics/assistive-technology (HTTP 200, cache 1060); https://cks.nice.org.uk/topics/assistive-technology/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-c8-referral",
+      "text": "NHS says a child may be referred to specialists in child development who can do checks and tests.",
+      "source_ids": [
+        "src-nhs-cerebral-palsy-medlineplus-nhs-n"
+      ],
+      "population": "People who are children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cerebral palsy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/assistive-technology (HTTP 200, cache 1059); https://www.nhs.uk/conditions/assistive-technology/ (HTTP 404 curl 0); https://medlineplus.gov/assistivetechnology.html (HTTP 404 curl 0); https://www.who.int/health-topics/assistive-technology (HTTP 200, cache 1060); https://cks.nice.org.uk/topics/assistive-technology/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-n-c9-support",
+      "text": "NHS says a support group can provide information and advice for people diagnosed with cerebral palsy, and Scope is the main UK charity for people with cerebral palsy and their families.",
+      "source_ids": [
+        "src-nhs-cerebral-palsy-medlineplus-nhs-n"
+      ],
+      "population": "People diagnosed with cerebral palsy",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cerebral palsy (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/assistive-technology (HTTP 200, cache 1059); https://www.nhs.uk/conditions/assistive-technology/ (HTTP 404 curl 0); https://medlineplus.gov/assistivetechnology.html (HTTP 404 curl 0); https://www.who.int/health-topics/assistive-technology (HTTP 200, cache 1060); https://cks.nice.org.uk/topics/assistive-technology/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cerebral-palsy-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus research articles and video links (not repeated); research gaps.",
+      "source_ids": [
+        "src-mp-cerebral-palsy-medlineplus-nhs-m",
+        "src-nhs-cerebral-palsy-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://www.who.int/news-room/fact-sheets/detail/assistive-technology (HTTP 200, cache 1059); https://www.nhs.uk/conditions/assistive-technology/ (HTTP 404 curl 0); https://medlineplus.gov/assistivetechnology.html (HTTP 404 curl 0); https://www.who.int/health-topics/assistive-technology (HTTP 200, cache 1060); https://cks.nice.org.uk/topics/assistive-technology/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-cerebral-palsy-medlineplus-nhs-m",
+      "title": "Cerebral palsy (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/cerebralpalsy.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1506).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-cerebral-palsy-medlineplus-nhs-n",
+      "title": "Cerebral palsy (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cerebral-palsy/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1507).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

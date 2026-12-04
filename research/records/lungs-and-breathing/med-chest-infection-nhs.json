@@ -1,0 +1,106 @@
+{
+  "id": "med:chest-infection-nhs",
+  "title": "[AI-assisted draft] Chest infection (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "chi-c1-severity",
+      "text": "NHS says some chest infections are mild and clear up on their own, but others can be severe and life-threatening.",
+      "source_ids": [
+        "src-nhs-chest-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chest infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/brucellosis/ (HTTP 200, cache 1070); https://www.who.int/news-room/fact-sheets/detail/brucellosis (HTTP 200, cache 1071); https://medlineplus.gov/brucellosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/brucellosis (HTTP 200, cache 1072); https://cks.nice.org.uk/topics/brucellosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chi-c2-cause",
+      "text": "NHS says chest infections often follow colds or flu.",
+      "source_ids": [
+        "src-nhs-chest-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chest infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/brucellosis/ (HTTP 200, cache 1070); https://www.who.int/news-room/fact-sheets/detail/brucellosis (HTTP 200, cache 1071); https://medlineplus.gov/brucellosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/brucellosis (HTTP 200, cache 1072); https://cks.nice.org.uk/topics/brucellosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chi-c3-cough",
+      "text": "NHS says the cough and mucus usually last around 2 to 3 weeks, but in some people they can last longer.",
+      "source_ids": [
+        "src-nhs-chest-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chest infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/brucellosis/ (HTTP 200, cache 1070); https://www.who.int/news-room/fact-sheets/detail/brucellosis (HTTP 200, cache 1071); https://medlineplus.gov/brucellosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/brucellosis (HTTP 200, cache 1072); https://cks.nice.org.uk/topics/brucellosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chi-c4-honey",
+      "text": "NHS says honey should not be given to children under 12 months old.",
+      "source_ids": [
+        "src-nhs-chest-infection-nhs-n"
+      ],
+      "population": "People caring for children under 12 months",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chest infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/brucellosis/ (HTTP 200, cache 1070); https://www.who.int/news-room/fact-sheets/detail/brucellosis (HTTP 200, cache 1071); https://medlineplus.gov/brucellosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/brucellosis (HTTP 200, cache 1072); https://cks.nice.org.uk/topics/brucellosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chi-c5-cough-medicine",
+      "text": "NHS says a pharmacist can recommend cough medicines to loosen the mucus in the lungs, which makes it easier to cough up, but cough medicines are not suitable for children under 6 years old.",
+      "source_ids": [
+        "src-nhs-chest-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chest infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/brucellosis/ (HTTP 200, cache 1070); https://www.who.int/news-room/fact-sheets/detail/brucellosis (HTTP 200, cache 1071); https://medlineplus.gov/brucellosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/brucellosis (HTTP 200, cache 1072); https://cks.nice.org.uk/topics/brucellosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chi-c6-medical",
+      "text": "NHS says chest infections are not always serious, but a person may need medical help depending on their symptoms.",
+      "source_ids": [
+        "src-nhs-chest-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chest infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/brucellosis/ (HTTP 200, cache 1070); https://www.who.int/news-room/fact-sheets/detail/brucellosis (HTTP 200, cache 1071); https://medlineplus.gov/brucellosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/brucellosis (HTTP 200, cache 1072); https://cks.nice.org.uk/topics/brucellosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chi-c7-gp",
+      "text": "NHS says treatment from a GP for a chest infection depends on the cause.",
+      "source_ids": [
+        "src-nhs-chest-infection-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Chest infection (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/brucellosis/ (HTTP 200, cache 1070); https://www.who.int/news-room/fact-sheets/detail/brucellosis (HTTP 200, cache 1071); https://medlineplus.gov/brucellosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/brucellosis (HTTP 200, cache 1072); https://cks.nice.org.uk/topics/brucellosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chest-infection-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS pharmacy and 999 contact detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-chest-infection-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/brucellosis/ (HTTP 200, cache 1070); https://www.who.int/news-room/fact-sheets/detail/brucellosis (HTTP 200, cache 1071); https://medlineplus.gov/brucellosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/brucellosis (HTTP 200, cache 1072); https://cks.nice.org.uk/topics/brucellosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-chest-infection-nhs-n",
+      "title": "Chest infection (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/chest-infection/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1513).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

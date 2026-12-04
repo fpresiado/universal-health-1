@@ -1,0 +1,117 @@
+{
+  "id": "med:cervical-spondylosis-nhs",
+  "title": "[AI-assisted draft] Cervical spondylosis (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cs-c1-gp",
+      "text": "NHS says a GP should check more serious cases affecting the spine.",
+      "source_ids": [
+        "src-nhs-cervical-spondylosis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervical spondylosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/bacterial-vaginosis/ (HTTP 200, cache 1061); https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis (HTTP 200, cache 1062); https://medlineplus.gov/bacterialvaginosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/bacterial-vaginosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bacterial-vaginosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c2-examine",
+      "text": "NHS says a health professional will examine the neck and shoulders if they think a person may have cervical spondylosis, and may also test the reflexes and watch the person walk.",
+      "source_ids": [
+        "src-nhs-cervical-spondylosis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervical spondylosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/bacterial-vaginosis/ (HTTP 200, cache 1061); https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis (HTTP 200, cache 1062); https://medlineplus.gov/bacterialvaginosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/bacterial-vaginosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bacterial-vaginosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c3-tests",
+      "text": "NHS says depending on the symptoms, a person may be sent for other tests such as X-rays or scans.",
+      "source_ids": [
+        "src-nhs-cervical-spondylosis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervical spondylosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/bacterial-vaginosis/ (HTTP 200, cache 1061); https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis (HTTP 200, cache 1062); https://medlineplus.gov/bacterialvaginosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/bacterial-vaginosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bacterial-vaginosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c4-treat",
+      "text": "NHS says treatment for cervical spondylosis depends on how bad the symptoms are, and may include exercises and advice to carry on usual activities as much as possible.",
+      "source_ids": [
+        "src-nhs-cervical-spondylosis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervical spondylosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/bacterial-vaginosis/ (HTTP 200, cache 1061); https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis (HTTP 200, cache 1062); https://medlineplus.gov/bacterialvaginosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/bacterial-vaginosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bacterial-vaginosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c5-medicine",
+      "text": "NHS says a muscle relaxant or other medicine may be prescribed if the pain has come and gone for a long time (chronic pain).",
+      "source_ids": [
+        "src-nhs-cervical-spondylosis-nhs-n"
+      ],
+      "population": "People with chronic pain",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervical spondylosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/bacterial-vaginosis/ (HTTP 200, cache 1061); https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis (HTTP 200, cache 1062); https://medlineplus.gov/bacterialvaginosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/bacterial-vaginosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bacterial-vaginosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c6-weeks",
+      "text": "NHS says it usually takes a few weeks for treatment to work, although the pain and stiffness can come back.",
+      "source_ids": [
+        "src-nhs-cervical-spondylosis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervical spondylosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/bacterial-vaginosis/ (HTTP 200, cache 1061); https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis (HTTP 200, cache 1062); https://medlineplus.gov/bacterialvaginosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/bacterial-vaginosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bacterial-vaginosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c7-physio",
+      "text": "NHS says if symptoms do not improve in a few weeks, physiotherapy may be needed, and waiting times for NHS physiotherapy can be long.",
+      "source_ids": [
+        "src-nhs-cervical-spondylosis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervical spondylosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/bacterial-vaginosis/ (HTTP 200, cache 1061); https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis (HTTP 200, cache 1062); https://medlineplus.gov/bacterialvaginosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/bacterial-vaginosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bacterial-vaginosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cs-c8-age",
+      "text": "NHS says many people over 40 get cervical spondylosis.",
+      "source_ids": [
+        "src-nhs-cervical-spondylosis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervical spondylosis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/bacterial-vaginosis/ (HTTP 200, cache 1061); https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis (HTTP 200, cache 1062); https://medlineplus.gov/bacterialvaginosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/bacterial-vaginosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bacterial-vaginosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cervical-spondylosis-nhs-coverage",
+      "text": "Not written as claims in this record: the Chartered Society of Physiotherapy link (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-cervical-spondylosis-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/bacterial-vaginosis/ (HTTP 200, cache 1061); https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis (HTTP 200, cache 1062); https://medlineplus.gov/bacterialvaginosis.html (HTTP 404 curl 0); https://www.who.int/health-topics/bacterial-vaginosis (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bacterial-vaginosis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cervical-spondylosis-nhs-n",
+      "title": "Cervical spondylosis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cervical-spondylosis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1508).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

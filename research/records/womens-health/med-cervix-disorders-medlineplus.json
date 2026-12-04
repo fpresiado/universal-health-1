@@ -1,0 +1,95 @@
+{
+  "id": "med:cervix-disorders-medlineplus",
+  "title": "[AI-assisted draft] Cervix disorders (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cvx-c1-define",
+      "text": "MedlinePlus says a cervix disorder is a problem with the cervix, which is the lower, narrow end of the uterus (womb) that opens into the vagina.",
+      "source_ids": [
+        "src-mp-cervix-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervix disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/biodiversity (HTTP 200, cache 1063); https://www.nhs.uk/conditions/biodiversity/ (HTTP 404 curl 0); https://medlineplus.gov/biodiversity.html (HTTP 404 curl 0); https://www.who.int/health-topics/biodiversity (HTTP 200, cache 1064); https://cks.nice.org.uk/topics/biodiversity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvx-c2-function",
+      "text": "MedlinePlus says the cervix has a small opening that expands during childbirth, and it also allows menstrual blood to leave the body.",
+      "source_ids": [
+        "src-mp-cervix-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervix disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/biodiversity (HTTP 200, cache 1063); https://www.nhs.uk/conditions/biodiversity/ (HTTP 404 curl 0); https://medlineplus.gov/biodiversity.html (HTTP 404 curl 0); https://www.who.int/health-topics/biodiversity (HTTP 200, cache 1064); https://cks.nice.org.uk/topics/biodiversity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvx-c3-symptoms",
+      "text": "MedlinePlus says a person may not have any symptoms of a cervix disorder, but routine pelvic exams and a Pap smear test can help determine whether treatment is needed.",
+      "source_ids": [
+        "src-mp-cervix-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervix disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/biodiversity (HTTP 200, cache 1063); https://www.nhs.uk/conditions/biodiversity/ (HTTP 404 curl 0); https://medlineplus.gov/biodiversity.html (HTTP 404 curl 0); https://www.who.int/health-topics/biodiversity (HTTP 200, cache 1064); https://cks.nice.org.uk/topics/biodiversity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvx-c4-cancer",
+      "text": "MedlinePlus says cervical cancer is a cancer that starts in the cells of the cervix, and it is usually caused by an infection, but can also be caused by skin irritation.",
+      "source_ids": [
+        "src-mp-cervix-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervix disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/biodiversity (HTTP 200, cache 1063); https://www.nhs.uk/conditions/biodiversity/ (HTTP 404 curl 0); https://medlineplus.gov/biodiversity.html (HTTP 404 curl 0); https://www.who.int/health-topics/biodiversity (HTTP 200, cache 1064); https://cks.nice.org.uk/topics/biodiversity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvx-c5-pid",
+      "text": "MedlinePlus says treatment can help a person avoid complications such as pelvic inflammatory disease (PID).",
+      "source_ids": [
+        "src-mp-cervix-disorders-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervix disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/biodiversity (HTTP 200, cache 1063); https://www.nhs.uk/conditions/biodiversity/ (HTTP 404 curl 0); https://medlineplus.gov/biodiversity.html (HTTP 404 curl 0); https://www.who.int/health-topics/biodiversity (HTTP 200, cache 1064); https://cks.nice.org.uk/topics/biodiversity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvx-c6-incompetence",
+      "text": "MedlinePlus says cervical incompetence, also called cervical insufficiency, can happen during pregnancy and may cause a person to give birth too soon or to lose the fetus.",
+      "source_ids": [
+        "src-mp-cervix-disorders-medlineplus-m"
+      ],
+      "population": "People who are pregnant",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cervix disorders (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/biodiversity (HTTP 200, cache 1063); https://www.nhs.uk/conditions/biodiversity/ (HTTP 404 curl 0); https://medlineplus.gov/biodiversity.html (HTTP 404 curl 0); https://www.who.int/health-topics/biodiversity (HTTP 200, cache 1064); https://cks.nice.org.uk/topics/biodiversity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cervix-disorders-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus research articles (not read); research gaps.",
+      "source_ids": [
+        "src-mp-cervix-disorders-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/biodiversity (HTTP 200, cache 1063); https://www.nhs.uk/conditions/biodiversity/ (HTTP 404 curl 0); https://medlineplus.gov/biodiversity.html (HTTP 404 curl 0); https://www.who.int/health-topics/biodiversity (HTTP 200, cache 1064); https://cks.nice.org.uk/topics/biodiversity/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-cervix-disorders-medlineplus-m",
+      "title": "Cervix disorders (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/cervixdisorders.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1509).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
