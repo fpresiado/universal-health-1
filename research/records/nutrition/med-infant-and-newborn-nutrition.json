@@ -1,0 +1,73 @@
+{
+  "id": "med:infant-and-newborn-nutrition",
+  "title": "[AI-assisted draft] Infant and newborn nutrition",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "inn-c1-formula",
+      "text": "MedlinePlus says infant formulas are available for babies whose mothers are not able to or decide not to breastfeed, and that formula has all the necessary vitamins and minerals.",
+      "source_ids": [
+        "src-mp-infant-and-newborn-nutrition"
+      ],
+      "population": "Infants",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Infant and newborn nutrition (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inn-c2-solids",
+      "text": "MedlinePlus says infants are usually ready to eat solid foods at about 6 months of age, and advises checking with the health care provider for the best time to start.",
+      "source_ids": [
+        "src-mp-infant-and-newborn-nutrition"
+      ],
+      "population": "Infants",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Infant and newborn nutrition (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inn-c3-allergy",
+      "text": "MedlinePlus advises introducing one new food at a time so that any food causing allergy can be identified, and lists allergic reactions as including a rash, diarrhoea or vomiting.",
+      "source_ids": [
+        "src-mp-infant-and-newborn-nutrition"
+      ],
+      "population": "Infants",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Infant and newborn nutrition (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "inn-c4-peanut",
+      "text": "MedlinePlus says most babies can have peanut products at about 6 months of age, that babies with mild to moderate eczema have a higher risk of food allergies, and that babies with severe eczema or egg allergy are at high risk for peanut allergy and should check with their provider.",
+      "source_ids": [
+        "src-mp-infant-and-newborn-nutrition"
+      ],
+      "population": "Infants",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Infant and newborn nutrition (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "infant-and-newborn-nutrition-coverage",
+      "text": "Not written as claims in this record: breastfeeding advice in full; specific nutrient amounts; allergy testing; research gaps.",
+      "source_ids": [
+        "src-mp-infant-and-newborn-nutrition"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the page sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/infantandnewbornnutrition.html (HTTP 200, cache 805); https://www.nhs.uk/conditions/infant-and-newborn-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infant-and-newborn-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/infant-and-newborn-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infant-and-newborn-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-infant-and-newborn-nutrition",
+      "title": "Infant and newborn nutrition (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/infantandnewbornnutrition.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary and main text read. Page read 2026-12-04 (cache 805).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
