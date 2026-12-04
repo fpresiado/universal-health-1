@@ -545,3 +545,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B112: rows 431-438 processed: 6 written, rows 434 and 436 left open (thin pages)
 - B_GAP_B113: rows 439-446 processed: 7 written, row 444 left open (thin page)
 - B_GAP_B114: rows 447-454 processed: 5 written, rows 447, 449 and 450 left open (thin pages)
+- B_GAP_B115: rows 456-462 processed: 7 written, row 455 left open (thin page)
