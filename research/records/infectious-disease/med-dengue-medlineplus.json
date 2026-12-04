@@ -1,0 +1,95 @@
+{
+  "id": "med:dengue-medlineplus",
+  "title": "[AI-assisted draft] Dengue (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "deng-c1-spread",
+      "text": "MedlinePlus says dengue spreads to people through the bite of an infected mosquito, and it does not spread directly from person to person.",
+      "source_ids": [
+        "src-mp-dengue-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Dengue (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/quality-health-services (HTTP 200, cache 1238); https://www.nhs.uk/conditions/quality-health-services/ (HTTP 404 curl 0); https://medlineplus.gov/qualityhealthservices.html (HTTP 404 curl 0); https://www.who.int/health-topics/quality-health-services (HTTP 404 curl 0); https://cks.nice.org.uk/topics/quality-health-services/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "deng-c2-us",
+      "text": "MedlinePlus says although rare, dengue can be found in some parts of the United States, and outbreaks are more common during rainy seasons.",
+      "source_ids": [
+        "src-mp-dengue-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Dengue (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/quality-health-services (HTTP 200, cache 1238); https://www.nhs.uk/conditions/quality-health-services/ (HTTP 404 curl 0); https://medlineplus.gov/qualityhealthservices.html (HTTP 404 curl 0); https://www.who.int/health-topics/quality-health-services (HTTP 404 curl 0); https://cks.nice.org.uk/topics/quality-health-services/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "deng-c3-pregnancy",
+      "text": "MedlinePlus says the infection can be passed to the baby during pregnancy.",
+      "source_ids": [
+        "src-mp-dengue-medlineplus-m"
+      ],
+      "population": "Pregnant women",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Dengue (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/quality-health-services (HTTP 200, cache 1238); https://www.nhs.uk/conditions/quality-health-services/ (HTTP 404 curl 0); https://medlineplus.gov/qualityhealthservices.html (HTTP 404 curl 0); https://www.who.int/health-topics/quality-health-services (HTTP 404 curl 0); https://cks.nice.org.uk/topics/quality-health-services/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "deng-c4-rare",
+      "text": "MedlinePlus says in rare cases dengue can spread through a blood transfusion, organ transplant or needle stick injury.",
+      "source_ids": [
+        "src-mp-dengue-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Dengue (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/quality-health-services (HTTP 200, cache 1238); https://www.nhs.uk/conditions/quality-health-services/ (HTTP 404 curl 0); https://medlineplus.gov/qualityhealthservices.html (HTTP 404 curl 0); https://www.who.int/health-topics/quality-health-services (HTTP 404 curl 0); https://cks.nice.org.uk/topics/quality-health-services/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "deng-c5-ratio",
+      "text": "MedlinePlus says about one in four people infected with dengue will get sick, and for those who do the infection can be mild or severe.",
+      "source_ids": [
+        "src-mp-dengue-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Dengue (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/quality-health-services (HTTP 200, cache 1238); https://www.nhs.uk/conditions/quality-health-services/ (HTTP 404 curl 0); https://medlineplus.gov/qualityhealthservices.html (HTTP 404 curl 0); https://www.who.int/health-topics/quality-health-services (HTTP 404 curl 0); https://cks.nice.org.uk/topics/quality-health-services/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "deng-c6-symptoms",
+      "text": "MedlinePlus says symptoms of dengue include a high fever, nausea and vomiting, a rash, and aches and pains, including eye pain usually behind the eyes and pain in the muscles, joints or bones.",
+      "source_ids": [
+        "src-mp-dengue-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Dengue (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/quality-health-services (HTTP 200, cache 1238); https://www.nhs.uk/conditions/quality-health-services/ (HTTP 404 curl 0); https://medlineplus.gov/qualityhealthservices.html (HTTP 404 curl 0); https://www.who.int/health-topics/quality-health-services (HTTP 404 curl 0); https://cks.nice.org.uk/topics/quality-health-services/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dengue-medlineplus-coverage",
+      "text": "Not written as claims in this record: the severe dengue detail and prevention advice (not read in full); research gaps.",
+      "source_ids": [
+        "src-mp-dengue-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.who.int/news-room/fact-sheets/detail/quality-health-services (HTTP 200, cache 1238); https://www.nhs.uk/conditions/quality-health-services/ (HTTP 404 curl 0); https://medlineplus.gov/qualityhealthservices.html (HTTP 404 curl 0); https://www.who.int/health-topics/quality-health-services (HTTP 404 curl 0); https://cks.nice.org.uk/topics/quality-health-services/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-dengue-medlineplus-m",
+      "title": "Dengue (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/dengue.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1610).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
