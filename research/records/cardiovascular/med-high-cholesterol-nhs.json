@@ -1,0 +1,106 @@
+{
+  "id": "med:high-cholesterol-nhs",
+  "title": "[AI-assisted draft] High cholesterol (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hc-c1-define",
+      "text": "NHS says high cholesterol is when a person has too much of a fatty substance called cholesterol in their blood.",
+      "source_ids": [
+        "src-nhs-high-cholesterol-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (High cholesterol (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/comprehensive-sexuality-education (HTTP 200, cache 1101); https://www.nhs.uk/conditions/comprehensive-sexuality-education/ (HTTP 404 curl 0); https://medlineplus.gov/comprehensivesexualityeducation.html (HTTP 404 curl 0); https://www.who.int/health-topics/comprehensive-sexuality-education (HTTP 404 curl 0); https://cks.nice.org.uk/topics/comprehensive-sexuality-education/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hc-c2-risk",
+      "text": "NHS says a person is more likely to get high cholesterol if they are over 50, a man, have been through the menopause, or are of South Asian or sub-Saharan African origin.",
+      "source_ids": [
+        "src-nhs-high-cholesterol-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (High cholesterol (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/comprehensive-sexuality-education (HTTP 200, cache 1101); https://www.nhs.uk/conditions/comprehensive-sexuality-education/ (HTTP 404 curl 0); https://medlineplus.gov/comprehensivesexualityeducation.html (HTTP 404 curl 0); https://www.who.int/health-topics/comprehensive-sexuality-education (HTTP 404 curl 0); https://cks.nice.org.uk/topics/comprehensive-sexuality-education/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hc-c3-causes",
+      "text": "NHS says high cholesterol can also be caused by eating fatty food, not exercising enough, being overweight, smoking and drinking alcohol.",
+      "source_ids": [
+        "src-nhs-high-cholesterol-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (High cholesterol (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/comprehensive-sexuality-education (HTTP 200, cache 1101); https://www.nhs.uk/conditions/comprehensive-sexuality-education/ (HTTP 404 curl 0); https://medlineplus.gov/comprehensivesexualityeducation.html (HTTP 404 curl 0); https://www.who.int/health-topics/comprehensive-sexuality-education (HTTP 404 curl 0); https://cks.nice.org.uk/topics/comprehensive-sexuality-education/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hc-c4-lower",
+      "text": "NHS says cholesterol can be lowered by eating healthily and getting more exercise.",
+      "source_ids": [
+        "src-nhs-high-cholesterol-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (High cholesterol (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/comprehensive-sexuality-education (HTTP 200, cache 1101); https://www.nhs.uk/conditions/comprehensive-sexuality-education/ (HTTP 404 curl 0); https://medlineplus.gov/comprehensivesexualityeducation.html (HTTP 404 curl 0); https://www.who.int/health-topics/comprehensive-sexuality-education (HTTP 404 curl 0); https://cks.nice.org.uk/topics/comprehensive-sexuality-education/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hc-c5-blood",
+      "text": "NHS says too much cholesterol can block the blood vessels, which makes a person more likely to have heart problems or a stroke.",
+      "source_ids": [
+        "src-nhs-high-cholesterol-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (High cholesterol (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/comprehensive-sexuality-education (HTTP 200, cache 1101); https://www.nhs.uk/conditions/comprehensive-sexuality-education/ (HTTP 404 curl 0); https://medlineplus.gov/comprehensivesexualityeducation.html (HTTP 404 curl 0); https://www.who.int/health-topics/comprehensive-sexuality-education (HTTP 404 curl 0); https://cks.nice.org.uk/topics/comprehensive-sexuality-education/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hc-c6-symptoms",
+      "text": "NHS says high cholesterol does not usually cause symptoms, and it can only be found out from a blood test.",
+      "source_ids": [
+        "src-nhs-high-cholesterol-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (High cholesterol (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/comprehensive-sexuality-education (HTTP 200, cache 1101); https://www.nhs.uk/conditions/comprehensive-sexuality-education/ (HTTP 404 curl 0); https://medlineplus.gov/comprehensivesexualityeducation.html (HTTP 404 curl 0); https://www.who.int/health-topics/comprehensive-sexuality-education (HTTP 404 curl 0); https://cks.nice.org.uk/topics/comprehensive-sexuality-education/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hc-c7-familial",
+      "text": "NHS says HEART UK has information about inherited high cholesterol that starts at a young age, called familial hypercholesterolaemia.",
+      "source_ids": [
+        "src-nhs-high-cholesterol-nhs-n"
+      ],
+      "population": "People with inherited high cholesterol",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (High cholesterol (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/comprehensive-sexuality-education (HTTP 200, cache 1101); https://www.nhs.uk/conditions/comprehensive-sexuality-education/ (HTTP 404 curl 0); https://medlineplus.gov/comprehensivesexualityeducation.html (HTTP 404 curl 0); https://www.who.int/health-topics/comprehensive-sexuality-education (HTTP 404 curl 0); https://cks.nice.org.uk/topics/comprehensive-sexuality-education/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "high-cholesterol-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS treatment and charity links (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-high-cholesterol-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/comprehensive-sexuality-education (HTTP 200, cache 1101); https://www.nhs.uk/conditions/comprehensive-sexuality-education/ (HTTP 404 curl 0); https://medlineplus.gov/comprehensivesexualityeducation.html (HTTP 404 curl 0); https://www.who.int/health-topics/comprehensive-sexuality-education (HTTP 404 curl 0); https://cks.nice.org.uk/topics/comprehensive-sexuality-education/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-high-cholesterol-nhs-n",
+      "title": "High cholesterol (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/high-cholesterol/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1526).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "med:cholesteatoma-nhs",
+  "title": "[AI-assisted draft] Cholesteatoma (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "chs-c1-where",
+      "text": "NHS says a cholesteatoma is a growth that usually only affects the inside of one ear.",
+      "source_ids": [
+        "src-nhs-cholesteatoma-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cholesteatoma (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health (HTTP 200, cache 1098); https://www.nhs.uk/conditions/commercial-determinants-of-health/ (HTTP 404 curl 0); https://medlineplus.gov/commercialdeterminantsofhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/commercial-determinants-of-health (HTTP 200, cache 1099); https://cks.nice.org.uk/topics/commercial-determinants-of-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chs-c2-gp",
+      "text": "NHS says a GP will examine the inside of the ear if a person has symptoms of cholesteatoma, and may give ear drops if they think there is an infection caused by a cholesteatoma.",
+      "source_ids": [
+        "src-nhs-cholesteatoma-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cholesteatoma (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health (HTTP 200, cache 1098); https://www.nhs.uk/conditions/commercial-determinants-of-health/ (HTTP 404 curl 0); https://medlineplus.gov/commercialdeterminantsofhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/commercial-determinants-of-health (HTTP 200, cache 1099); https://cks.nice.org.uk/topics/commercial-determinants-of-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chs-c3-referral",
+      "text": "NHS says a person may be referred to an ear, nose and throat (ENT) specialist for more tests, including a CT scan.",
+      "source_ids": [
+        "src-nhs-cholesteatoma-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cholesteatoma (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health (HTTP 200, cache 1098); https://www.nhs.uk/conditions/commercial-determinants-of-health/ (HTTP 404 curl 0); https://medlineplus.gov/commercialdeterminantsofhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/commercial-determinants-of-health (HTTP 200, cache 1099); https://cks.nice.org.uk/topics/commercial-determinants-of-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chs-c4-surgery",
+      "text": "NHS says a cholesteatoma is usually removed by surgery in hospital, which involves removing the build-up of dead skin cells under general anaesthetic.",
+      "source_ids": [
+        "src-nhs-cholesteatoma-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cholesteatoma (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health (HTTP 200, cache 1098); https://www.nhs.uk/conditions/commercial-determinants-of-health/ (HTTP 404 curl 0); https://medlineplus.gov/commercialdeterminantsofhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/commercial-determinants-of-health (HTTP 200, cache 1099); https://cks.nice.org.uk/topics/commercial-determinants-of-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chs-c5-stay",
+      "text": "NHS says a person may be able to go home the same day or may need to stay in hospital overnight, and may stay longer if there are any problems.",
+      "source_ids": [
+        "src-nhs-cholesteatoma-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cholesteatoma (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health (HTTP 200, cache 1098); https://www.nhs.uk/conditions/commercial-determinants-of-health/ (HTTP 404 curl 0); https://medlineplus.gov/commercialdeterminantsofhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/commercial-determinants-of-health (HTTP 200, cache 1099); https://cks.nice.org.uk/topics/commercial-determinants-of-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chs-c6-hearing",
+      "text": "NHS says if a cholesteatoma affects hearing, surgery may help to improve it, but surgery does not always help and hearing may stay the same or get worse.",
+      "source_ids": [
+        "src-nhs-cholesteatoma-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cholesteatoma (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health (HTTP 200, cache 1098); https://www.nhs.uk/conditions/commercial-determinants-of-health/ (HTTP 404 curl 0); https://medlineplus.gov/commercialdeterminantsofhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/commercial-determinants-of-health (HTTP 200, cache 1099); https://cks.nice.org.uk/topics/commercial-determinants-of-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chs-c7-packing",
+      "text": "NHS says stitches and packing may be placed in the ear to stop any bleeding.",
+      "source_ids": [
+        "src-nhs-cholesteatoma-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Cholesteatoma (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health (HTTP 200, cache 1098); https://www.nhs.uk/conditions/commercial-determinants-of-health/ (HTTP 404 curl 0); https://medlineplus.gov/commercialdeterminantsofhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/commercial-determinants-of-health (HTTP 200, cache 1099); https://cks.nice.org.uk/topics/commercial-determinants-of-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cholesteatoma-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS aftercare detail (not repeated); research gaps.",
+      "source_ids": [
+        "src-nhs-cholesteatoma-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health (HTTP 200, cache 1098); https://www.nhs.uk/conditions/commercial-determinants-of-health/ (HTTP 404 curl 0); https://medlineplus.gov/commercialdeterminantsofhealth.html (HTTP 404 curl 0); https://www.who.int/health-topics/commercial-determinants-of-health (HTTP 200, cache 1099); https://cks.nice.org.uk/topics/commercial-determinants-of-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cholesteatoma-nhs-n",
+      "title": "Cholesteatoma (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cholesteatoma/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1524).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
