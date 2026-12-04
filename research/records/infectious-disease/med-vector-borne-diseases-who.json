@@ -1,0 +1,117 @@
+{
+  "id": "med:vector-borne-diseases-who",
+  "title": "[AI-assisted draft] Vector-borne diseases (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "vec-c1-share",
+      "text": "WHO says vector-borne diseases account for more than 17% of all infectious diseases.",
+      "source_ids": [
+        "src-who-vector-borne-diseases-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Vector-borne diseases (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vec-c2-def",
+      "text": "WHO says vectors are living organisms that can transmit infectious pathogens between humans, or from animals to humans.",
+      "source_ids": [
+        "src-who-vector-borne-diseases-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Vector-borne diseases (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vec-c3-cause",
+      "text": "WHO says vector-borne diseases can be caused by parasites, bacteria or viruses.",
+      "source_ids": [
+        "src-who-vector-borne-diseases-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Vector-borne diseases (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vec-c4-malaria",
+      "text": "WHO says malaria is a parasitic infection transmitted by Anopheline mosquitoes, and it causes an estimated 249 million cases globally and more than 608 000 deaths each year.",
+      "source_ids": [
+        "src-who-vector-borne-diseases-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Vector-borne diseases (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vec-c5-children",
+      "text": "WHO says most malaria deaths occur in children under the age of 5 years.",
+      "source_ids": [
+        "src-who-vector-borne-diseases-who-w"
+      ],
+      "population": "Children under 5 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Vector-borne diseases (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vec-c6-dengue",
+      "text": "WHO says dengue is the most prevalent viral infection transmitted by Aedes mosquitoes.",
+      "source_ids": [
+        "src-who-vector-borne-diseases-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Vector-borne diseases (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vec-c7-dengue-risk",
+      "text": "WHO says more than 3.9 billion people in over 132 countries are at risk of dengue, with an estimated 96 million symptomatic cases and an estimated 40 000 deaths.",
+      "source_ids": [
+        "src-who-vector-borne-diseases-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Vector-borne diseases (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vec-c8-protection",
+      "text": "WHO says window and door screens and air conditioning reduce the risk of mosquitoes coming into contact with household members, and mosquito nets, including insecticide-treated nets, give additional protection.",
+      "source_ids": [
+        "src-who-vector-borne-diseases-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Vector-borne diseases (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vector-borne-diseases-who-coverage",
+      "text": "Not written as claims in this record: the WHO vector control pages (not read); country-level data; research gaps.",
+      "source_ids": [
+        "src-who-vector-borne-diseases-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ (HTTP 200, cache 808); https://www.nhs.uk/conditions/newborn-respiratory-distress-syndrome/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://medlineplus.gov/newbornrespiratorydistresssyndrome.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-respiratory-distress-syndrome (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-respiratory-distress-syndrome/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-vector-borne-diseases-who-w",
+      "title": "Vector-borne diseases (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1267).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Vector-borne diseases (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

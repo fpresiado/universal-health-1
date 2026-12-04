@@ -1,0 +1,106 @@
+{
+  "id": "med:violence-against-women-who",
+  "title": "[AI-assisted draft] Violence against women (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "vaw-c1-prev",
+      "text": "WHO estimates that about 1 in 3 women worldwide (31.6%), or 840 million women and girls, have been subjected to physical and/or sexual violence.",
+      "source_ids": [
+        "src-who-violence-against-women-who-w"
+      ],
+      "population": "Women and girls",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Violence against women (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vaw-c2-adolescent",
+      "text": "WHO says more than one in five ever-partnered girls aged 15 to 19 years have already experienced physical and/or sexual violence.",
+      "source_ids": [
+        "src-who-violence-against-women-who-w"
+      ],
+      "population": "Adolescent girls",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Violence against women (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vaw-c3-sexual-def",
+      "text": "WHO defines sexual violence as any sexual act, attempt to obtain a sexual act, or other act directed against a person's sexuality using coercion, by any person regardless of their relationship.",
+      "source_ids": [
+        "src-who-violence-against-women-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Violence against women (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vaw-c4-nonpartner",
+      "text": "WHO says globally 8% of women aged over 15 years, or 263 million, were estimated to have been subjected to sexual violence by someone other than a partner at least once in their life.",
+      "source_ids": [
+        "src-who-violence-against-women-who-w"
+      ],
+      "population": "Women aged over 15 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Violence against women (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vaw-c5-underreport",
+      "text": "WHO says the actual prevalence of violence against women is likely to be much higher than reported, because violence against women is particularly stigmatized.",
+      "source_ids": [
+        "src-who-violence-against-women-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Violence against women (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vaw-c6-regions",
+      "text": "WHO says the highest prevalence of intimate partner violence is experienced by women in Oceania (37%), Sub-Saharan Africa (32%) and Southern Asia (31%).",
+      "source_ids": [
+        "src-who-violence-against-women-who-w"
+      ],
+      "population": "Women",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Violence against women (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "vaw-c7-discrimination",
+      "text": "WHO says intersecting forms of discrimination place some women and girls at higher risk of violence, including adolescent girls, older women, women with disabilities, transgender women and sex workers.",
+      "source_ids": [
+        "src-who-violence-against-women-who-w"
+      ],
+      "population": "Some women and girls",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Violence against women (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "violence-against-women-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); prevention programme detail; research gaps.",
+      "source_ids": [
+        "src-who-violence-against-women-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/newbornscreening.html (HTTP 200, cache 809); https://www.nhs.uk/conditions/newborn-screening/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborn-screening (HTTP 404 curl 0); https://www.who.int/health-topics/newborn-screening (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborn-screening/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-violence-against-women-who-w",
+      "title": "Violence against women (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-women",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1268).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Violence against women (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

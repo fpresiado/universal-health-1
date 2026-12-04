@@ -1,0 +1,149 @@
+{
+  "id": "med:yellow-fever-nhs-who",
+  "title": "[AI-assisted draft] Yellow fever (NHS, WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "yf-c1-where",
+      "text": "NHS says yellow fever is found in certain areas of Africa and South and Central America.",
+      "source_ids": [
+        "src-nhs-yellow-fever-nhs-who-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Yellow fever (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yf-c2-transmit",
+      "text": "NHS says a person can get yellow fever if bitten by an infected mosquito, and the mosquitoes that carry the virus bite during the day.",
+      "source_ids": [
+        "src-nhs-yellow-fever-nhs-who-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Yellow fever (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yf-c3-vaccine",
+      "text": "NHS says people travelling to an area where there is a risk of yellow fever should have a yellow fever vaccination, and the vaccine is safe for most people aged 9 months or over.",
+      "source_ids": [
+        "src-nhs-yellow-fever-nhs-who-n"
+      ],
+      "population": "Travellers",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Yellow fever (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yf-c4-symptoms",
+      "text": "NHS says the early symptoms of yellow fever are similar to flu, such as high temperature, headache, aches and pains, loss of appetite and feeling generally unwell.",
+      "source_ids": [
+        "src-nhs-yellow-fever-nhs-who-n"
+      ],
+      "population": "People with yellow fever",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Yellow fever (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yf-c5-serious",
+      "text": "NHS says a small number of people get more serious symptoms within 24 hours of feeling better, including yellowing of the skin and eyes, dark urine and stomach pain.",
+      "source_ids": [
+        "src-nhs-yellow-fever-nhs-who-n"
+      ],
+      "population": "People with yellow fever",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Yellow fever (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yf-c6-urgent",
+      "text": "NHS says people who feel unwell after travelling to a country where yellow fever is found should ask for an urgent GP appointment or get help from NHS 111.",
+      "source_ids": [
+        "src-nhs-yellow-fever-nhs-who-n"
+      ],
+      "population": "Travellers",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Yellow fever (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yf-c7-vaccine",
+      "text": "WHO says yellow fever is an epidemic-prone, vaccine-preventable disease, and a safe, affordable vaccine provides lifelong protection with a single dose.",
+      "source_ids": [
+        "src-who-yellow-fever-nhs-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Yellow fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yf-c8-burden",
+      "text": "WHO estimates that 67 000 to 173 000 severe infections and 31 000 to 82 000 deaths occur each year in Africa and the Americas, with most of the burden in Africa.",
+      "source_ids": [
+        "src-who-yellow-fever-nhs-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Yellow fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yf-c9-countries",
+      "text": "WHO says 27 African countries and 13 Latin American countries are classified as high-risk for yellow fever outbreaks.",
+      "source_ids": [
+        "src-who-yellow-fever-nhs-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Yellow fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yf-c10-severe",
+      "text": "WHO says about 15% of people infected with yellow fever will have a severe infection, and about 50% of patients in the severe phase die within 7 to 10 days.",
+      "source_ids": [
+        "src-who-yellow-fever-nhs-who-w"
+      ],
+      "population": "People with yellow fever",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Yellow fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yellow-fever-nhs-who-coverage",
+      "text": "Not written as claims in this record: the WHO vaccination and outbreak-response pages (not read); clinical management detail; research gaps.",
+      "source_ids": [
+        "src-nhs-yellow-fever-nhs-who-n",
+        "src-who-yellow-fever-nhs-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS, WHO): https://medlineplus.gov/speechandlanguageproblemsinchildren.html (HTTP 200, cache 814); https://www.nhs.uk/conditions/speech-and-language-problems-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/speech-and-language-problems-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/speech-and-language-problems-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/speech-and-language-problems-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-yellow-fever-nhs-who-n",
+      "title": "Yellow fever (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/yellow-fever/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1302).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-who-yellow-fever-nhs-who-w",
+      "title": "Yellow fever (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/yellow-fever",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 270).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Yellow fever (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

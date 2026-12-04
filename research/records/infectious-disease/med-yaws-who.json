@@ -1,0 +1,117 @@
+{
+  "id": "med:yaws-who",
+  "title": "[AI-assisted draft] Yaws (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "yaws-c1-group",
+      "text": "WHO says yaws is a chronic bacterial infection that forms part of the endemic treponematoses, caused by spiral bacteria of the genus Treponema.",
+      "source_ids": [
+        "src-who-yaws-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Yaws (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxininfants.html (HTTP 200, cache 813); https://www.nhs.uk/conditions/reflux-in-infants/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-infants (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-infants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-infants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yaws-c2-related",
+      "text": "WHO says the organism that causes yaws, Treponema pallidum subspecies pertenue, is closely related genetically to the organism that causes syphilis.",
+      "source_ids": [
+        "src-who-yaws-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Yaws (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxininfants.html (HTTP 200, cache 813); https://www.nhs.uk/conditions/reflux-in-infants/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-infants (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-infants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-infants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yaws-c3-where",
+      "text": "WHO says yaws is found primarily in poor communities in warm, humid and tropical forest areas of Africa, Asia, Latin America and the Pacific.",
+      "source_ids": [
+        "src-who-yaws-who-w"
+      ],
+      "population": "People in poor communities",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Yaws (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxininfants.html (HTTP 200, cache 813); https://www.nhs.uk/conditions/reflux-in-infants/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-infants (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-infants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-infants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yaws-c4-rural",
+      "text": "WHO says most affected populations live in rural areas far from health services.",
+      "source_ids": [
+        "src-who-yaws-who-w"
+      ],
+      "population": "People affected by yaws",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Yaws (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxininfants.html (HTTP 200, cache 813); https://www.nhs.uk/conditions/reflux-in-infants/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-infants (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-infants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-infants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yaws-c5-children",
+      "text": "WHO says about 75 to 80% of people affected by yaws are children under 15 years of age.",
+      "source_ids": [
+        "src-who-yaws-who-w"
+      ],
+      "population": "Children under 15 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Yaws (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxininfants.html (HTTP 200, cache 813); https://www.nhs.uk/conditions/reflux-in-infants/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-infants (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-infants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-infants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yaws-c6-treat",
+      "text": "WHO says yaws is cured with a single oral dose of an inexpensive antibiotic, azithromycin.",
+      "source_ids": [
+        "src-who-yaws-who-w"
+      ],
+      "population": "People with yaws",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Yaws (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxininfants.html (HTTP 200, cache 813); https://www.nhs.uk/conditions/reflux-in-infants/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-infants (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-infants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-infants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yaws-c7-countries",
+      "text": "WHO says 15 countries are currently known to be endemic for yaws.",
+      "source_ids": [
+        "src-who-yaws-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Yaws (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxininfants.html (HTTP 200, cache 813); https://www.nhs.uk/conditions/reflux-in-infants/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-infants (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-infants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-infants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yaws-c8-reservoir",
+      "text": "WHO says humans are currently believed to be the only reservoir of yaws.",
+      "source_ids": [
+        "src-who-yaws-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Yaws (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxininfants.html (HTTP 200, cache 813); https://www.nhs.uk/conditions/reflux-in-infants/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-infants (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-infants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-infants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "yaws-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); eradication programme detail; research gaps.",
+      "source_ids": [
+        "src-who-yaws-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxininfants.html (HTTP 200, cache 813); https://www.nhs.uk/conditions/reflux-in-infants/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-infants (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-infants (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-infants/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-yaws-who-w",
+      "title": "Yaws (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/yaws",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1301).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Yaws (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

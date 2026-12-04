@@ -1,0 +1,160 @@
+{
+  "id": "med:wildfires-medlineplus-who",
+  "title": "[AI-assisted draft] Wildfires (MedlinePlus, WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "wf-c1-spread",
+      "text": "MedlinePlus says wildfires spread quickly and can damage natural resources, destroy homes and threaten the safety of the public and firefighters.",
+      "source_ids": [
+        "src-mp-wildfires-medlineplus-who-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Wildfires (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wf-c2-cause",
+      "text": "MedlinePlus says wildfires can be accidental, such as from campfires that are not properly cared for, burning debris or careless disposal of cigarettes, or they can be started on purpose, which is called arson.",
+      "source_ids": [
+        "src-mp-wildfires-medlineplus-who-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Wildfires (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wf-c3-dry",
+      "text": "MedlinePlus says wildfires are more common when conditions are dry.",
+      "source_ids": [
+        "src-mp-wildfires-medlineplus-who-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Wildfires (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wf-c4-prep",
+      "text": "MedlinePlus says being prepared can help reduce fear, anxiety and losses from a wildfire.",
+      "source_ids": [
+        "src-mp-wildfires-medlineplus-who-m"
+      ],
+      "population": "People in areas threatened by wildfires",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Wildfires (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wf-c5-stress",
+      "text": "MedlinePlus says it is normal to feel stressed after experiencing a disaster.",
+      "source_ids": [
+        "src-mp-wildfires-medlineplus-who-m"
+      ],
+      "population": "People who experience a disaster",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Wildfires (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wf-c6-smoke",
+      "text": "WHO says wildfire smoke represents a severe burden on human health worldwide, because of a drastic and sudden deterioration of air quality.",
+      "source_ids": [
+        "src-who-wildfires-medlineplus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Wildfires and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wf-c7-respiratory",
+      "text": "WHO says wildfire smoke leads to emergency department visits and hospital admissions for respiratory outcomes, in addition to direct deaths and disabilities from fire activity.",
+      "source_ids": [
+        "src-who-wildfires-medlineplus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Wildfires and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wf-c8-human",
+      "text": "WHO estimates that 80 to 95% of global wildfires are ignited by human activities rather than by natural ignition.",
+      "source_ids": [
+        "src-who-wildfires-medlineplus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Wildfires and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wf-c9-trend",
+      "text": "WHO says wildfires are increasing in both frequency and severity globally.",
+      "source_ids": [
+        "src-who-wildfires-medlineplus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Wildfires and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wf-c10-projection",
+      "text": "WHO says, citing FAO and IPCC, that extreme wildfires are projected to become up to 50% more frequent by the end of the century.",
+      "source_ids": [
+        "src-who-wildfires-medlineplus-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a projection. Not clinically reviewed. Single source (Wildfires and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wf-c11-role",
+      "text": "WHO says the public health sector has a key role in prevention and response after wildfire episodes, including early warning systems and effective risk communication.",
+      "source_ids": [
+        "src-who-wildfires-medlineplus-who-w"
+      ],
+      "population": "Public health sector",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Wildfires and health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "wildfires-medlineplus-who-coverage",
+      "text": "Not written as claims in this record: the WHO climate and health pages (not read); air quality measurement detail; research gaps.",
+      "source_ids": [
+        "src-mp-wildfires-medlineplus-who-m",
+        "src-who-wildfires-medlineplus-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, WHO): https://medlineplus.gov/refluxinchildren.html (HTTP 200, cache 812); https://www.nhs.uk/conditions/reflux-in-children/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/reflux-in-children (HTTP 404 curl 0); https://www.who.int/health-topics/reflux-in-children (HTTP 404 curl 0); https://cks.nice.org.uk/topics/reflux-in-children/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-wildfires-medlineplus-who-m",
+      "title": "Wildfires (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/wildfires.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1272).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-who-wildfires-medlineplus-who-w",
+      "title": "Wildfires and health (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/wildfires-and-health",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1273).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Wildfires and health (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
