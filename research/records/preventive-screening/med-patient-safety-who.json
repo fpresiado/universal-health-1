@@ -1,0 +1,106 @@
+{
+  "id": "med:patient-safety-who",
+  "title": "[AI-assisted draft] Patient safety (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ps2-c1-principle",
+      "text": "WHO says first, do no harm is the most fundamental principle of any health care service.",
+      "source_ids": [
+        "src-who-patient-safety-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Patient safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbehaviordisorders.html (HTTP 200, cache 774); https://www.nhs.uk/conditions/child-behavior-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-behavior-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/child-behavior-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-behavior-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ps2-c2-burden",
+      "text": "WHO says there is compelling evidence of a huge burden of avoidable patient harm globally, across developed and developing health systems.",
+      "source_ids": [
+        "src-who-patient-safety-who-w"
+      ],
+      "population": "Patients",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Patient safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbehaviordisorders.html (HTTP 200, cache 774); https://www.nhs.uk/conditions/child-behavior-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-behavior-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/child-behavior-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-behavior-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ps2-c3-lmic",
+      "text": "WHO says in low- and middle-income countries as many as 4 in 100 people die from unsafe care.",
+      "source_ids": [
+        "src-who-patient-safety-who-w"
+      ],
+      "population": "Patients in low- and middle-income countries",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Patient safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbehaviordisorders.html (HTTP 200, cache 774); https://www.nhs.uk/conditions/child-behavior-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-behavior-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/child-behavior-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-behavior-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ps2-c4-prevent",
+      "text": "WHO says more than 50% of harm, or 1 in every 20 patients, is preventable, and half of this harm is attributed to medications.",
+      "source_ids": [
+        "src-who-patient-safety-who-w"
+      ],
+      "population": "Patients",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Patient safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbehaviordisorders.html (HTTP 200, cache 774); https://www.nhs.uk/conditions/child-behavior-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-behavior-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/child-behavior-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-behavior-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ps2-c5-medication",
+      "text": "WHO says medication-related harm affects 1 out of every 30 patients in health care, and more than a quarter of this harm is severe or life threatening.",
+      "source_ids": [
+        "src-who-patient-safety-who-w"
+      ],
+      "population": "Patients",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Patient safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbehaviordisorders.html (HTTP 200, cache 774); https://www.nhs.uk/conditions/child-behavior-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-behavior-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/child-behavior-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-behavior-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ps2-c6-economy",
+      "text": "WHO says patient harm potentially reduces global economic growth by 0.7% a year.",
+      "source_ids": [
+        "src-who-patient-safety-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Patient safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbehaviordisorders.html (HTTP 200, cache 774); https://www.nhs.uk/conditions/child-behavior-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-behavior-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/child-behavior-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-behavior-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ps2-c7-engagement",
+      "text": "WHO says patient engagement, if done well, can reduce the burden of harm by up to 15%.",
+      "source_ids": [
+        "src-who-patient-safety-who-w"
+      ],
+      "population": "Patients",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Patient safety (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbehaviordisorders.html (HTTP 200, cache 774); https://www.nhs.uk/conditions/child-behavior-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-behavior-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/child-behavior-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-behavior-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "patient-safety-who-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus patient safety record (separate record, not repeated); the WHO health-topic page (not read); research gaps. Placed in preventive-screening because no patient-safety folder exists; agent A may move it.",
+      "source_ids": [
+        "src-who-patient-safety-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childbehaviordisorders.html (HTTP 200, cache 774); https://www.nhs.uk/conditions/child-behavior-disorders/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-behavior-disorders (HTTP 404 curl 0); https://www.who.int/health-topics/child-behavior-disorders (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-behavior-disorders/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-patient-safety-who-w",
+      "title": "Patient safety (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1224).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Patient safety (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

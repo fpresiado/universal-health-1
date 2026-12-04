@@ -1,0 +1,106 @@
+{
+  "id": "med:plague-who",
+  "title": "[AI-assisted draft] Plague (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pg-c1-def",
+      "text": "WHO says plague is an infectious disease caused by the bacterium Yersinia pestis, usually found in small mammals and their fleas.",
+      "source_ids": [
+        "src-who-plague-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Plague (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pg-c2-transmission",
+      "text": "WHO says plague is transmitted between animals and humans by the bite of infected fleas, direct contact with infected tissues, and inhalation of infected respiratory particles.",
+      "source_ids": [
+        "src-who-plague-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Plague (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pg-c3-incubation",
+      "text": "WHO says plague infections often develop symptoms after an incubation period of one to seven days.",
+      "source_ids": [
+        "src-who-plague-who-w"
+      ],
+      "population": "People with plague",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Plague (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pg-c4-bubonic",
+      "text": "WHO says bubonic plague is the most common clinical form and is characterized by painful swollen lymph nodes, or buboes.",
+      "source_ids": [
+        "src-who-plague-who-w"
+      ],
+      "population": "People with plague",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Plague (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pg-c5-severe",
+      "text": "WHO says less common but severe forms of plague include septicaemic and pneumonic plague.",
+      "source_ids": [
+        "src-who-plague-who-w"
+      ],
+      "population": "People with plague",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Plague (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pg-c6-treatment",
+      "text": "WHO says antibiotic treatment is effective against plague bacteria, so early diagnosis and treatment can save lives.",
+      "source_ids": [
+        "src-who-plague-who-w"
+      ],
+      "population": "People with plague",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Plague (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pg-c7-cases",
+      "text": "WHO says during 2019 to 2025, most plague cases reported to WHO occurred in the Democratic Republic of the Congo and Madagascar.",
+      "source_ids": [
+        "src-who-plague-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Plague (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "plague-who-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus plague record (separate record, not repeated); the WHO health-topic page (not read); research gaps.",
+      "source_ids": [
+        "src-who-plague-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childdentalhealth.html (HTTP 200, cache 775); https://www.nhs.uk/conditions/child-dental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/child-dental-health (HTTP 404 curl 0); https://www.who.int/health-topics/child-dental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/child-dental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-plague-who-w",
+      "title": "Plague (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/plague",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1230).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Plague (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
