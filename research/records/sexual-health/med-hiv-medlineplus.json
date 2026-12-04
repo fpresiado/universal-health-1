@@ -1,0 +1,95 @@
+{
+  "id": "med:hiv-medlineplus",
+  "title": "[AI-assisted draft] HIV (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hiv-c1-harm",
+      "text": "MedlinePlus says HIV harms the immune system by destroying a type of white blood cell that helps the body fight infection, which puts a person at risk of other infections and diseases.",
+      "source_ids": [
+        "src-mp-hiv-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (HIV (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-c2-aids",
+      "text": "MedlinePlus says AIDS stands for acquired immunodeficiency syndrome, which happens when the body's immune system is badly damaged because of the virus.",
+      "source_ids": [
+        "src-mp-hiv-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (HIV (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-c3-spread",
+      "text": "MedlinePlus says HIV is spread through certain body fluids from a person who has HIV.",
+      "source_ids": [
+        "src-mp-hiv-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (HIV (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-c4-sex",
+      "text": "MedlinePlus says HIV can be spread by having unprotected vaginal or anal sex with a person who has HIV, and unprotected means not using condoms or medicine to treat or prevent HIV.",
+      "source_ids": [
+        "src-mp-hiv-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (HIV (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-c5-blood",
+      "text": "MedlinePlus says HIV can be spread through contact with the blood of a person with HIV, and from mother to baby during childbirth or breastfeeding.",
+      "source_ids": [
+        "src-mp-hiv-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (HIV (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-c6-risk",
+      "text": "MedlinePlus says anyone can get HIV, but certain groups have a higher risk, including people who have another sexually transmitted infection (STI), because having an STI can increase the risk of getting or spreading HIV.",
+      "source_ids": [
+        "src-mp-hiv-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (HIV (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-medlineplus-coverage",
+      "text": "Coverage: the MedlinePlus HIV page; the remaining risk groups and the testing and treatment sections are not repeated; research gaps.",
+      "source_ids": [
+        "src-mp-hiv-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): . MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-hiv-medlineplus-m",
+      "title": "HIV (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/hiv.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1861).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
