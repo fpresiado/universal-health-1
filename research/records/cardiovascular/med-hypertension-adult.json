@@ -82,6 +82,74 @@
       "jurisdiction": "US (MedlinePlus) and UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Treatment overview only. No drug names, doses or thresholds for starting medicine are recorded, because none were stated in a form this record can cite. Medicine choice depends on the page's stated factors (blood pressure level, age, ethnicity), and this record does not rank them. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ht-g1-scope-adults-18",
+      "text": "NICE states that the guideline covers identifying and treating primary hypertension in people aged 18 and over, including people with type 2 diabetes.",
+      "source_ids": [
+        "src-nice-ng136"
+      ],
+      "population": "Adults aged 18 and over, including people with type 2 diabetes",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Scope statement from the NICE overview page (read 2026-12-04). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ht-g2-clinic-bp-confirm",
+      "text": "NICE recommends that if clinic blood pressure is 140/90 mmHg or higher, a second measurement is taken during the consultation and, if it is substantially different, a third. If clinic blood pressure is between 140/90 mmHg and 180/120 mmHg, NICE recommends offering ambulatory blood pressure monitoring to confirm the diagnosis of hypertension, and offering home blood pressure monitoring if ambulatory monitoring is unsuitable.",
+      "source_ids": [
+        "src-nice-ng136"
+      ],
+      "population": "Adults with suspected hypertension",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation 1.2 (diagnosing hypertension) as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ht-g3-healthy-living-raised-bp",
+      "text": "NICE recommends offering advice on healthy living, in line with NHS information on healthy living, to people who have raised blood pressure but have not been diagnosed with hypertension.",
+      "source_ids": [
+        "src-nice-ng136"
+      ],
+      "population": "Adults with raised blood pressure not diagnosed with hypertension",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (added in the 2026 update). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ht-g4-stage2-treatment",
+      "text": "NICE recommends offering antihypertensive drug treatment in addition to lifestyle advice to adults of any age with persistent stage 2 hypertension, and asks for clinical judgement for people of any age with frailty or multimorbidity.",
+      "source_ids": [
+        "src-nice-ng136"
+      ],
+      "population": "Adults with persistent stage 2 hypertension",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it; the page tags it 2019. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ht-g5-stage1-under-60",
+      "text": "NICE says to consider antihypertensive drug treatment in addition to lifestyle advice for adults aged under 60 with stage 1 hypertension and a low estimated 10-year cardiovascular risk, as the recommendation defines it. The recommendation gives the risk figure; it is not recorded here.",
+      "source_ids": [
+        "src-nice-ng136"
+      ],
+      "population": "Adults aged under 60 with stage 1 hypertension",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it; NICE adds that 10-year cardiovascular risk may underestimate lifetime risk. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hyp-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: paediatric notes; pregnancy and breastfeeding (NICE refers to a separate pregnancy guideline, not read); global variation; prognosis; research gaps.",
+      "source_ids": [
+        "src-medlineplus-hbp",
+        "src-nhs-hbp",
+        "src-nice-ng136"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-medlineplus-hbp, src-nhs-hbp, src-nice-ng136. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -104,6 +172,16 @@
       "published": "2024-07-19",
       "locator": "Page sections: 'Symptoms of high blood pressure', 'What your blood pressure reading means', 'Risks of having high blood pressure', 'Medicines for high blood pressure'. Page states 'Page last reviewed: 19 July 2024'.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2024-07-19. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng136",
+      "title": "Hypertension in adults: diagnosis and management (NICE guideline NG136)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2026-02-26",
+      "locator": "NICE guideline NG136: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

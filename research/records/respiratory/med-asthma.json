@@ -99,6 +99,53 @@
       "jurisdiction": "UK (NHS England), global (WHO) and US (MedlinePlus)",
       "evidence": "insufficient",
       "limitations": "Treatment overview only. No drug doses, puff counts, durations or step thresholds are recorded (medication dosing is a clinical review item). Inhaler technique and disposal are not recorded. The MedlinePlus page also describes bronchial thermoplasty for some adults with uncontrolled asthma; this is recorded as an option named on that page only. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read); WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-g1-diagnosis-confirm",
+      "text": "NICE recommends not confirming a diagnosis of asthma without a suggestive clinical history and a supporting objective test, and coding suspected asthma until the diagnosis is confirmed.",
+      "source_ids": [
+        "src-nice-ng245"
+      ],
+      "population": "People suspected of having asthma",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (BTS/NICE/SIGN 2024 tag). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-g2-as-needed-icsf",
+      "text": "NICE recommends offering a low-dose inhaled corticosteroid and formoterol combination inhaler, to be taken as needed for symptom relief (as-needed AIR therapy), to people aged 12 and over with newly diagnosed asthma.",
+      "source_ids": [
+        "src-nice-ng245"
+      ],
+      "population": "People aged 12 and over with newly diagnosed asthma",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "as-g3-no-saba-alone",
+      "text": "NICE recommends not prescribing short-acting beta-2 agonists to people of any age with asthma without a concomitant prescription of an inhaled corticosteroid.",
+      "source_ids": [
+        "src-nice-ng245"
+      ],
+      "population": "People of any age with asthma",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ast-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; global variation; prognosis; research gaps.",
+      "source_ids": [
+        "src-medlineplus-asthma",
+        "src-nhs-asthma",
+        "src-who-asthma",
+        "src-nice-ng245"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-medlineplus-asthma, src-nhs-asthma, src-who-asthma, src-nice-ng245. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -131,6 +178,16 @@
       "published": "2026-04-28",
       "locator": "Fact sheet sections: 'Key facts', 'Overview', 'Impact', 'Symptoms', 'Causes', 'Treatment'. Page dated 28 April 2026.",
       "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Asthma, fact sheet, accessed 2026-12-04. WHO copyright notice applies; not for commercial use or substantial reproduction without permission.\""
+    },
+    {
+      "id": "src-nice-ng245",
+      "title": "Asthma: diagnosis, monitoring and chronic asthma management (BTS, NICE, SIGN) (NICE guideline NG245)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng245/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2024-11-27",
+      "locator": "NICE guideline NG245: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

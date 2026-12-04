@@ -101,6 +101,53 @@
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
       "limitations": "UK emergency wording (999, 111). The US emergency number was not read in this session and is not recorded. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-g1-no-bode",
+      "text": "NICE recommends not using a multidimensional index such as BODE to assess prognosis in people with stable COPD.",
+      "source_ids": [
+        "src-nice-ng115"
+      ],
+      "population": "People with stable COPD",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (tagged 2018). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-g2-smoking-support",
+      "text": "NICE recommends offering stop-smoking interventions, as appropriate, to people with COPD who want to stop smoking, combined with an appropriate support programme.",
+      "source_ids": [
+        "src-nice-ng115"
+      ],
+      "population": "People with COPD who smoke",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (tagged 2010). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-g3-spirometry-chronic-bronchitis",
+      "text": "NICE recommends considering spirometry in people with chronic bronchitis, and notes that a significant proportion of these people will go on to develop airflow limitation.",
+      "source_ids": [
+        "src-nice-ng115"
+      ],
+      "population": "People with chronic bronchitis",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (tagged 2004). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cop-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes; global variation; research gaps.",
+      "source_ids": [
+        "src-medlineplus-copd",
+        "src-nhs-copd",
+        "src-who-copd",
+        "src-nice-ng115"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-medlineplus-copd, src-nhs-copd, src-who-copd, src-nice-ng115. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -133,6 +180,16 @@
       "published": "2026-06-10",
       "locator": "Fact sheet sections: 'Key facts', 'Overview', 'Symptoms', 'Causes', 'Treatment'. Page dated 10 June 2026.",
       "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Chronic obstructive pulmonary disease (COPD), fact sheet, accessed 2026-12-04. WHO copyright notice applies; not for commercial use or substantial reproduction without permission.\""
+    },
+    {
+      "id": "src-nice-ng115",
+      "title": "Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NICE guideline NG115)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng115/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2019-07-26",
+      "locator": "NICE guideline NG115: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

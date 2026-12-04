@@ -68,6 +68,29 @@
       "jurisdiction": "Global (WHO)",
       "evidence": "insufficient",
       "limitations": "Description from a WHO fact sheet with no evidence grade. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cvd-g1-whoish-risk-charts",
+      "text": "The 2007 WHO/ISH risk prediction charts and accompanying guideline were presented to predict the future risk of heart attacks and strokes in people living in low- and middle-income countries, using simple variables that can be applied in low-resource settings.",
+      "source_ids": [
+        "src-pubmed-17620952"
+      ],
+      "population": "People living in low- and middle-income countries",
+      "jurisdiction": "International (WHO and ISH charts for low- and middle-income countries; the charts were not read)",
+      "evidence": "insufficient",
+      "limitations": "Statement from the journal abstract (2007); the charts themselves were not read and the abstract gives no evidence grade. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "car-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes; contraindications; research gaps.",
+      "source_ids": [
+        "src-who-cvd",
+        "src-pubmed-17620952"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-who-cvd, src-pubmed-17620952. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -80,6 +103,15 @@
       "published": "2025-07-31",
       "locator": "Fact sheet sections: 'Key facts', 'Overview', 'Risk factors for cardiovascular disease', 'Common symptoms of cardiovascular diseases', 'Characteristics of rheumatic heart disease'. Page date 31 July 2025.",
       "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Cardiovascular diseases (CVDs), fact sheet, accessed 2026-12-04. WHO copyright notice applies; not for commercial use or substantial reproduction without permission.\""
+    },
+    {
+      "id": "src-pubmed-17620952",
+      "title": "World Health Organization (WHO) and International Society of Hypertension (ISH) risk prediction charts: assessment of cardiovascular risk for prevention and control of cardiovascular disease in low and middle-income countries",
+      "issuer": "Journal of hypertension (PubMed PMID 17620952)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17620952/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 17620952; year 2007). The PubMed page was not fetched. Full text not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

@@ -83,6 +83,52 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "UK emergency wording (999). The page lists one-sided weakness and confusion among these symptoms; the US emergency number was not read in this session and is not recorded. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "af-g1-doac-anticoagulation",
+      "text": "NICE recommends offering anticoagulation with a direct-acting oral anticoagulant to people with atrial fibrillation and a CHA2DS2-VASc score of 2 or above, taking into account the risk of bleeding. If direct-acting oral anticoagulants are contraindicated, not tolerated or not suitable, NICE recommends offering a vitamin K antagonist.",
+      "source_ids": [
+        "src-nice-ng196"
+      ],
+      "population": "Adults with atrial fibrillation",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation 1.6 (stroke prevention) as NICE states it; NG196 last updated 30 June 2021. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "af-g2-no-aspirin-monotherapy",
+      "text": "NICE recommends not offering aspirin monotherapy solely for stroke prevention to people with atrial fibrillation.",
+      "source_ids": [
+        "src-nice-ng196"
+      ],
+      "population": "Adults with atrial fibrillation",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation 1.6 as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "af-g3-rate-control-first-line",
+      "text": "NICE recommends offering rate control as the first-line treatment strategy for atrial fibrillation, except in the groups the recommendation lists (one listed group is people with atrial flutter whose condition is considered suitable for an ablation strategy).",
+      "source_ids": [
+        "src-nice-ng196"
+      ],
+      "population": "Adults with atrial fibrillation",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation 1.7 as NICE states it; the full exception list is in the chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "atr-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes; global variation; prognosis; research gaps (the research recommendations were not read).",
+      "source_ids": [
+        "src-medlineplus-af",
+        "src-nhs-af",
+        "src-nice-ng196"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-medlineplus-af, src-nhs-af, src-nice-ng196. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -105,6 +151,16 @@
       "published": "2025-01-13",
       "locator": "Page sections: 'Symptoms of atrial fibrillation', 'Tests for atrial fibrillation', 'Treatment for atrial fibrillation', 'Causes of atrial fibrillation', 'How atrial fibrillation affects your life'. Page states 'Page last reviewed: 13 January 2025'.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2025-01-13. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng196",
+      "title": "Atrial fibrillation: diagnosis and management (NICE guideline NG196)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng196/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2021-06-30",
+      "locator": "NICE guideline NG196: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

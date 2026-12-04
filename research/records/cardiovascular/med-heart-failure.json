@@ -85,6 +85,52 @@
       "jurisdiction": "UK (NHS England) and US (MedlinePlus, NLM)",
       "evidence": "insufficient",
       "limitations": "Emergency triage wording from the NHS page, which is UK-specific (999 and 111). The US emergency number is not recorded because it was not stated on the MedlinePlus page read. Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read); NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-g1-core-drugs-hfref",
+      "text": "NICE recommends offering an angiotensin-converting enzyme (ACE) inhibitor, a beta-blocker, a mineralocorticoid receptor antagonist (MRA) and a sodium-glucose cotransporter-2 (SGLT2) inhibitor to people with heart failure with reduced ejection fraction.",
+      "source_ids": [
+        "src-nice-ng106"
+      ],
+      "population": "Adults with heart failure with reduced ejection fraction",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (NG106 last updated 3 September 2025). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-g2-beta-blocker-not-withheld",
+      "text": "NICE recommends not withholding treatment with a beta-blocker solely because of age or the presence of peripheral vascular disease, erectile dysfunction, diabetes, interstitial pulmonary disease or chronic obstructive pulmonary disease.",
+      "source_ids": [
+        "src-nice-ng106"
+      ],
+      "population": "Adults with heart failure",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it; the page tags the recommendation 2010. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hf-g3-hfpef-consider",
+      "text": "NICE recommends considering an MRA and an SGLT2 inhibitor for treating heart failure with preserved ejection fraction.",
+      "source_ids": [
+        "src-nice-ng106"
+      ],
+      "population": "Adults with heart failure with preserved ejection fraction",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Consider wording as NICE states it; the chapter refers to related technology appraisal guidance. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hea-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes; global variation; prognosis; research gaps (the research recommendations were not read).",
+      "source_ids": [
+        "src-medlineplus-hf",
+        "src-nhs-hf",
+        "src-nice-ng106"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-medlineplus-hf, src-nhs-hf, src-nice-ng106. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -107,6 +153,16 @@
       "published": "2026-06-26",
       "locator": "Page sections: 'Symptoms of heart failure', 'When and where to get medical help', 'Causes of heart failure', 'Who's most at risk', 'Tests for heart failure', 'Treatments for heart failure'. Page states 'Page last reviewed: 26 June 2026'.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-06-26. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng106",
+      "title": "Chronic heart failure in adults: diagnosis and management (NICE guideline NG106)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng106/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2025-09-03",
+      "locator": "NICE guideline NG106: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }
