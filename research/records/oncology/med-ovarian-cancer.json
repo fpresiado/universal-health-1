@@ -46,6 +46,50 @@
       "jurisdiction": "US (MedlinePlus topic page)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the topic summary. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'ovarian cancer' returned CG122, NG241, QS18, NG12; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/ovarian-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ova-pm-evaluation",
+      "text": "The ASCO guideline update says patients with suspected stage III to IV epithelial ovarian cancer should be evaluated by a gynecologic oncologist, with cancer antigen 125, computed tomography of the abdomen and pelvis, and chest imaging included.",
+      "source_ids": [
+        "src-pubmed-39841949"
+      ],
+      "population": "Adults with suspected stage III to IV epithelial ovarian cancer",
+      "jurisdiction": "United States (ASCO guideline; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Guideline abstract only; the guideline's full recommendations and grades were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ova-pm-genetic",
+      "text": "The ASCO guideline update says all patients with epithelial ovarian cancer should be offered germline genetic and somatic testing at diagnosis.",
+      "source_ids": [
+        "src-pubmed-39841949"
+      ],
+      "population": "Adults with epithelial ovarian cancer",
+      "jurisdiction": "United States (ASCO guideline; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Guideline abstract only; the guideline's full recommendations and grades were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ova-pm-pcs-nact",
+      "text": "For patients with newly diagnosed advanced epithelial ovarian cancer who are fit for surgery, the ASCO guideline update recommends primary cytoreductive surgery when complete cytoreduction is highly likely, and neoadjuvant chemotherapy when it is unlikely.",
+      "source_ids": [
+        "src-pubmed-39841949"
+      ],
+      "population": "Adults fit for surgery with newly diagnosed advanced epithelial ovarian cancer",
+      "jurisdiction": "United States (ASCO guideline; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Guideline abstract only; the guideline's full recommendations and grades were not read. The abstract gives no detail of the regimens beyond the platinum-taxane doublet named. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ova-pm-esmo-scope",
+      "text": "The ESMO Clinical Practice Guideline on newly diagnosed and relapsed epithelial ovarian cancer covers diagnosis, treatment and follow-up.",
+      "source_ids": [
+        "src-pubmed-37597580"
+      ],
+      "population": "Adults with epithelial ovarian cancer",
+      "jurisdiction": "Europe (ESMO Clinical Practice Guideline; title read)",
+      "evidence": "insufficient",
+      "limitations": "Title only: the PubMed record for this guideline has no abstract, so the claim rests on the title and the guideline was not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the title read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -66,6 +110,24 @@
       "accessed": "2026-12-04",
       "locator": "Topic summary read directly 2026-12-04: cancerous tumour in an ovary; epithelial cancer the most common type; fallopian tube and primary peritoneal cancers treated like ovarian cancer.",
       "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-pubmed-39841949",
+      "title": "Neoadjuvant Chemotherapy for Newly Diagnosed, Advanced Ovarian Cancer: ASCO Guideline Update",
+      "issuer": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology (PubMed PMID 39841949)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39841949/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 39841949). The PubMed page was not fetched. Full text not read. Year 2025. Guideline: ASCO guideline update on neoadjuvant chemotherapy and primary cytoreductive surgery for advanced epithelial ovarian cancer (2025). Abstract read; full guideline not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    },
+    {
+      "id": "src-pubmed-37597580",
+      "title": "Newly diagnosed and relapsed epithelial ovarian cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+      "issuer": "Annals of oncology : official journal of the European Society for Medical Oncology (PubMed PMID 37597580)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37597580/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 37597580). The PubMed page was not fetched. Full text not read. Year 2023. Guideline: ESMO Clinical Practice Guideline on newly diagnosed and relapsed epithelial ovarian cancer (2023). Title read; the PubMed abstract is empty; the guideline was not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

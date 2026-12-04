@@ -79,6 +79,28 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the overview; single source. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'medicine safety poisoning' returned NG225, PH30, NG209, NG214; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/essential-medicines; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "msm-pm-harm",
+      "text": "The Cochrane review states that medication errors in hospitalised adults may cause harm, additional costs, and even death.",
+      "source_ids": [
+        "src-pubmed-34822165"
+      ],
+      "population": "Hospitalised adults",
+      "jurisdiction": "International (Cochrane systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract background only; the review's results were not transcribed. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "msm-pm-designs",
+      "text": "The Cochrane review included randomised controlled trials and interrupted time series studies of interventions to reduce medication errors in hospitalised adults.",
+      "source_ids": [
+        "src-pubmed-34822165"
+      ],
+      "population": "Hospitalised adults",
+      "jurisdiction": "International (Cochrane systematic review)",
+      "evidence": "insufficient",
+      "limitations": "Abstract methods only; the review's results were not transcribed. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -117,6 +139,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview read 2026-12-04: poisoning can happen if you swallow, touch or breathe in substances that are harmful, such as chemicals or medicines; get medical advice immediately if you think you or someone else has been poisoned.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-34822165",
+      "title": "Reducing medication errors for adults in hospital settings",
+      "issuer": "The Cochrane database of systematic reviews (PubMed PMID 34822165)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34822165/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 34822165). The PubMed page was not fetched. Full text not read. Year 2021. Cochrane systematic review: reducing medication errors for adults in hospital settings. Abstract read for scope and included designs; the results section and full review were not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

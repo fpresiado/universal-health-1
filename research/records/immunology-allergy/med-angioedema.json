@@ -46,6 +46,17 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the overview; the treatments are not named in the text read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'angioedema' returned no guidance links; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ang-pm-hae-scope",
+      "text": "The WAO/EAACI hereditary angioedema guideline (2021 revision) covers diagnosis and management of hereditary angioedema with deficient C1 inhibitor (type 1) and with dysfunctional C1 inhibitor (type 2), and developed 28 recommendations.",
+      "source_ids": [
+        "src-pubmed-35006617"
+      ],
+      "population": "People with hereditary angioedema",
+      "jurisdiction": "International (WAO/EAACI guideline; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "This claim covers hereditary angioedema only, not angioedema in general. Guideline abstract only; the individual recommendations and grades were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -57,6 +68,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview read 2026-12-04: angioedema is sudden swelling, often caused by an allergic reaction, where part of the body suddenly becomes swollen; the throat can swell, leading to breathing difficulties; if an allergic reaction caused the swelling, a raised, itchy rash (hives) is usually also present; treatment can help keep the swelling under control.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-35006617",
+      "title": "The international WAO/EAACI guideline for the management of hereditary angioedema-The 2021 revision and update",
+      "issuer": "Allergy (PubMed PMID 35006617)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35006617/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 35006617). The PubMed page was not fetched. Full text not read. Year 2022. Guideline: WAO/EAACI guideline for the management of hereditary angioedema, 2021 revision and update (Allergy, 2022). Abstract read; full guideline not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

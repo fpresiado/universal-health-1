@@ -112,6 +112,17 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the advice list; the page states this is based on some research. Not clinically reviewed. Single source (NHS page read 2026-12-04, cache 556). Second-authority search on 2026-12-04 for this record's topic: NICE search for 'sudden infant death syndrome' returned NG1, QS37, NG133, CG192; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/sids/index.html returned HTTP 404 (not read for these claims); https://www.cdc.gov/safe-sleep/index.html returned HTTP 404 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ism-pm-prenatal-drug",
+      "text": "An umbrella review of meta-analyses graded prenatal drug exposure as a highly suggestive risk factor for sudden infant death syndrome (SIDS).",
+      "source_ids": [
+        "src-pubmed-38684567"
+      ],
+      "population": "Infants with prenatal drug exposure",
+      "jurisdiction": "International (umbrella review of eight meta-analyses including 152 original articles; abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the other risk and protective factors in the review were not transcribed, and the grading of each is taken from the abstract read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: class of evidence 'highly suggestive' for prenatal drug exposure, as stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -123,6 +134,15 @@
       "accessed": "2026-12-04",
       "locator": "Overview read 2026-12-04: SIDS is the sudden and unexplained death of an apparently healthy baby aged up to 12 months; it is rare; exposure to cigarette smoke and sleeping on a sofa or chair can increase risk; babies born before 37 weeks or under 2.5 kg are more at risk; most likely in the first 6 months.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-38684567",
+      "title": "Prenatal and postnatal factors associated with sudden infant death syndrome: an umbrella review of meta-analyses",
+      "issuer": "World journal of pediatrics : WJP (PubMed PMID 38684567)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38684567/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 38684567). The PubMed page was not fetched. Full text not read. Year 2024. Systematic review: umbrella review of meta-analyses of prenatal and postnatal factors associated with SIDS (World J Pediatr, 2024). Abstract read; full text not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }

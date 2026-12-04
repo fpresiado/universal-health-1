@@ -24,6 +24,28 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Paraphrased from the index; the page's advice under each topic is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'pregnancy care' returned NG126, NG201, CG192, NG3; WHO fact-sheet index no matching fact sheet; CDC https://www.cdc.gov/pregnancy/index.html returned HTTP 200 (read and cited as the CDC source for this record); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "preg-pm-anc-components",
+      "text": "A systematic review of antenatal care identified 28 essential components of antenatal care and developed 15 signal functions to guide monitoring and evaluation.",
+      "source_ids": [
+        "src-pubmed-34839568"
+      ],
+      "population": "Pregnant women receiving antenatal care",
+      "jurisdiction": "International (systematic review of 221 papers and reports, with stakeholder workshops)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the signal functions themselves were not transcribed. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "preg-pm-universal-screening",
+      "text": "The systematic review recommends universal screening and management of pre-eclampsia, gestational diabetes, anaemia, and mental and social health including intimate partner violence, in antenatal care.",
+      "source_ids": [
+        "src-pubmed-34839568"
+      ],
+      "population": "Pregnant women receiving antenatal care",
+      "jurisdiction": "International (systematic review, per the abstract)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the abstract gives no thresholds or regimens for these conditions. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     }
   ],
   "sources": [
@@ -35,6 +57,15 @@
       "accessed": "2026-12-04",
       "locator": "Guide index read 2026-12-04: includes all you need to know about trying for a baby, pregnancy, labour and birth; topics include planning a pregnancy, looking after yourself and your baby while pregnant, and mental health, depression and anxiety in pregnancy.",
       "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-34839568",
+      "title": "What are the essential components of antenatal care? A systematic review of the literature and development of signal functions to guide monitoring and evaluation",
+      "issuer": "BJOG : an international journal of obstetrics and gynaecology (PubMed PMID 34839568)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34839568/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 34839568). The PubMed page was not fetched. Full text not read. Year 2022. Systematic review and stakeholder workshops: essential components of antenatal care and signal functions (BJOG, 2022). Abstract read; full text not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
     }
   ]
 }
