@@ -1,0 +1,106 @@
+{
+  "id": "med:breast-cancer-who-factsheet",
+  "title": "[AI-assisted draft] Breast cancer (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bc-c1-burden",
+      "text": "WHO says breast cancer caused an estimated 694 000 deaths globally in 2024, and was the most common cancer in women in 164 of 186 countries in that year.",
+      "source_ids": [
+        "src-who-breast-cancer-who-factsheet-w"
+      ],
+      "population": "Women and people with breast cancer globally",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page; the denominator is the global population for 2024. Not clinically reviewed. Single source (Breast cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c2-men",
+      "text": "WHO says approximately 0.5 to 1 per cent of breast cancers occur in men.",
+      "source_ids": [
+        "src-who-breast-cancer-who-factsheet-w"
+      ],
+      "population": "Men with breast cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page; the denominator is all breast cancers. Not clinically reviewed. Single source (Breast cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c3-risk",
+      "text": "WHO says approximately 80 per cent of breast cancers develop in women who have no modifiable breast cancer risk factor other than sex and age (over 40 years).",
+      "source_ids": [
+        "src-who-breast-cancer-who-factsheet-w"
+      ],
+      "population": "Women with breast cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Proportion as stated on the page. Not clinically reviewed. Single source (Breast cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c4-genes",
+      "text": "WHO says certain inherited high-penetrance gene mutations greatly increase breast cancer risk, the most dominant being mutations in the genes BRCA1, BRCA2 and PALB-2.",
+      "source_ids": [
+        "src-who-breast-cancer-who-factsheet-w"
+      ],
+      "population": "Women with inherited gene mutations",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Breast cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c5-lump",
+      "text": "WHO says people with an abnormal breast lump should seek medical care, even if the lump does not hurt.",
+      "source_ids": [
+        "src-who-breast-cancer-who-factsheet-w"
+      ],
+      "population": "People with an abnormal breast lump",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Breast cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c6-early",
+      "text": "WHO says mortality is reduced when breast cancer is detected and treated early, and that treatments are more effective and better tolerated when started early and taken to completion.",
+      "source_ids": [
+        "src-who-breast-cancer-who-factsheet-w"
+      ],
+      "population": "People with breast cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page. Not clinically reviewed. Single source (Breast cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-c7-treatment",
+      "text": "WHO says breast cancer treatment combines surgery, radiation therapy and medications, and is based on the person, the type of cancer and its spread.",
+      "source_ids": [
+        "src-who-breast-cancer-who-factsheet-w"
+      ],
+      "population": "People with breast cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Breast cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "breast-cancer-who-factsheet-coverage",
+      "text": "Not written as claims in this record: staging; screening recommendations; treatment choices in detail; regional and national data; research gaps. Overlaps the existing breast cancer record (oncology/med-breast-cancer, NHS and MedlinePlus); both are kept.",
+      "source_ids": [
+        "src-who-breast-cancer-who-factsheet-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/breast-cancer (HTTP 200, cache 908); https://www.nhs.uk/conditions/breast-cancer/ (HTTP 200, cache 73); https://medlineplus.gov/breastcancer.html (HTTP 200, cache 5); https://www.who.int/health-topics/breast-cancer (HTTP 200, cache 909); https://cks.nice.org.uk/topics/breast-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-breast-cancer-who-factsheet-w",
+      "title": "Breast cancer (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 908).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Breast cancer (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

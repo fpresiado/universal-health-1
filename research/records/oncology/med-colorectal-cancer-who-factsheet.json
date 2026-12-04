@@ -1,0 +1,95 @@
+{
+  "id": "med:colorectal-cancer-who-factsheet",
+  "title": "[AI-assisted draft] Colorectal cancer (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cr-c1-burden",
+      "text": "WHO says an estimated 1.9 million new cases of colorectal cancer and more than 900 000 deaths occurred worldwide in 2022, making it the second leading cause of cancer-related death.",
+      "source_ids": [
+        "src-who-colorectal-cancer-who-factsheet-w"
+      ],
+      "population": "People with colorectal cancer globally",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page. Not clinically reviewed. Single source (Colorectal cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer (HTTP 200, cache 910); https://www.nhs.uk/conditions/colorectal-cancer/ (HTTP 404 curl 0); https://medlineplus.gov/colorectalcancer.html (HTTP 200, cache 8); https://www.who.int/health-topics/colorectal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/colorectal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c2-age",
+      "text": "WHO says most cases of colorectal cancer occur in people over 50 years, although several countries report rising incidence among younger adults.",
+      "source_ids": [
+        "src-who-colorectal-cancer-who-factsheet-w"
+      ],
+      "population": "People with colorectal cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colorectal cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer (HTTP 200, cache 910); https://www.nhs.uk/conditions/colorectal-cancer/ (HTTP 404 curl 0); https://medlineplus.gov/colorectalcancer.html (HTTP 200, cache 8); https://www.who.int/health-topics/colorectal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/colorectal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c3-symptoms",
+      "text": "WHO says common symptoms include diarrhoea or constipation, blood in the stool, abdominal pain, unexplained weight loss and fatigue, and that many people have no symptoms in the early stages.",
+      "source_ids": [
+        "src-who-colorectal-cancer-who-factsheet-w"
+      ],
+      "population": "People with colorectal cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colorectal cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer (HTTP 200, cache 910); https://www.nhs.uk/conditions/colorectal-cancer/ (HTTP 404 curl 0); https://medlineplus.gov/colorectalcancer.html (HTTP 200, cache 8); https://www.who.int/health-topics/colorectal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/colorectal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c4-screening",
+      "text": "WHO says that in settings with organised screening programmes, regular screening is the most effective way to detect colorectal cancer early and prevent it by identifying and removing precancerous lesions.",
+      "source_ids": [
+        "src-who-colorectal-cancer-who-factsheet-w"
+      ],
+      "population": "People in settings with organised screening",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colorectal cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer (HTTP 200, cache 910); https://www.nhs.uk/conditions/colorectal-cancer/ (HTTP 404 curl 0); https://medlineplus.gov/colorectalcancer.html (HTTP 200, cache 8); https://www.who.int/health-topics/colorectal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/colorectal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c5-treatment",
+      "text": "WHO says treatment depends on the stage of disease, tumour characteristics and the person's overall health, and that options include surgery, radiotherapy, chemotherapy, targeted therapy and immunotherapy.",
+      "source_ids": [
+        "src-who-colorectal-cancer-who-factsheet-w"
+      ],
+      "population": "People with colorectal cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colorectal cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer (HTTP 200, cache 910); https://www.nhs.uk/conditions/colorectal-cancer/ (HTTP 404 curl 0); https://medlineplus.gov/colorectalcancer.html (HTTP 200, cache 8); https://www.who.int/health-topics/colorectal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/colorectal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c6-prognosis",
+      "text": "WHO says prognosis strongly depends on the stage at diagnosis, with substantially higher survival for cancers detected early.",
+      "source_ids": [
+        "src-who-colorectal-cancer-who-factsheet-w"
+      ],
+      "population": "People with colorectal cancer",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Colorectal cancer (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer (HTTP 200, cache 910); https://www.nhs.uk/conditions/colorectal-cancer/ (HTTP 404 curl 0); https://medlineplus.gov/colorectalcancer.html (HTTP 200, cache 8); https://www.who.int/health-topics/colorectal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/colorectal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "colorectal-cancer-who-factsheet-coverage",
+      "text": "Not written as claims in this record: staging and treatment details; screening age ranges; regional incidence data; research gaps. Overlaps the existing bowel cancer records (oncology/med-bowel-cancer, preventive-screening/med-bowel-cancer-screening); both are kept.",
+      "source_ids": [
+        "src-who-colorectal-cancer-who-factsheet-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer (HTTP 200, cache 910); https://www.nhs.uk/conditions/colorectal-cancer/ (HTTP 404 curl 0); https://medlineplus.gov/colorectalcancer.html (HTTP 200, cache 8); https://www.who.int/health-topics/colorectal-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/colorectal-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-colorectal-cancer-who-factsheet-w",
+      "title": "Colorectal cancer (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 910).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Colorectal cancer (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
