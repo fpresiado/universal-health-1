@@ -36,8 +36,11 @@ Key: `[ ]` open, `[x]` done with proof (file or commit), `[!]` needs owner or is
 - [x] A-I.4 research/INDEX.md (Phase 7 index).
 
 ## Agent B (owned by agent B; A integrates)
-- B-2 Draft condition records under research/records/<system>/.
-- B-5 Traditional-medicine records under research/records/traditional/.
+- B-2 Draft condition records under research/records/<system>/. [!] BLOCKED(external): 0 of 11 authoritative hosts reachable (proxy 403 CONNECT tunnel failed, all candidates). 0 records written. Proof: research/batches/B_SOURCE_ACCESS.md; research/batches/B_CHECKPOINT.md. recommendation: owner allows the 11 hosts listed in B_SOURCE_ACCESS.md (OWNER_QUESTIONS item 9).
+- B-5 Traditional-medicine records under research/records/traditional/. [x] TIER_MAPPING.md written (research/records/traditional/TIER_MAPPING.md). Records BLOCKED by the same external cause as B-2.
+- B-6 Tier mapping question for Future: is the schema evidence enum sufficient for owner tiers 3 (preliminary research) and 5 (unsupported claims)? Proposed mapping in TIER_MAPPING.md. Raised for MIGRATION_COORDINATION.md. [!] owner/Future decision.
+- B-7 Attribution: lead asked for a Sonnet 5.5 co-author trailer; this worker is Haiku 5.5 and uses the Haiku trailer. Matches UR-12 / D-001. [!] lead to confirm.
+- B-8 Counts for A to integrate (batch 0, no records): records 0; sources retrieved 0 of 11 hosts; claims validated 0; scratch validator on empty records = "Records inspected: 0", exit 0 (vacuous).
 
 ## Validation (agent A, every commit)
 - [x] A-V.1 Validator on scratch copy (empty records/): "Records inspected: 0 / No structured records; coverage and release readiness NOT established." exit 0. Vacuous pass, labelled.
