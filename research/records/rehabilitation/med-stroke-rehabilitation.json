@@ -1,0 +1,74 @@
+{
+  "id": "med:stroke-rehabilitation",
+  "title": "[AI-assisted draft] Stroke rehabilitation in adults (NICE NG236)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "str-c1-needs",
+      "text": "The guideline says to offer needs-based rehabilitation to people after stroke, for at least 3 hours a day on at least 5 days of the week, covering a range of multidisciplinary therapy including physiotherapy and occupational therapy.",
+      "source_ids": [
+        "src-nice-ng236"
+      ],
+      "population": "Adults after stroke",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "str-c2-esd",
+      "text": "The guideline says to offer early supported discharge to people after stroke who can move from a bed to a chair independently or with assistance, as long as a safe and secure environment can be provided.",
+      "source_ids": [
+        "src-nice-ng236"
+      ],
+      "population": "Adults after stroke who can move from bed to chair",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "str-c3-telerehab",
+      "text": "The guideline says to consider telerehabilitation instead of, or as well as, face-to-face therapy, only if the conditions listed in the guideline are met. The conditions are not transcribed in this record.",
+      "source_ids": [
+        "src-nice-ng236"
+      ],
+      "population": "Adults after stroke",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the conditions list was not read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "str-c4-carers",
+      "text": "The guideline says to offer training in care, for example in how to move people and to help with dressing, to family members and carers who are willing and able to be involved in supporting the person after stroke.",
+      "source_ids": [
+        "src-nice-ng236"
+      ],
+      "population": "Family members and carers of adults after stroke",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "str-c5-coverage",
+      "text": "Specific rehabilitation interventions for motor, communication and cognitive problems are not covered by the recommendation sentences read. The predecessor guideline CG162 page states it has been replaced by NG236.",
+      "source_ids": [
+        "src-nice-ng236"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Replacement statement read on the CG162 guidance page (2026-12-04 curl of https://www.nice.org.uk/guidance/cg162). Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng236",
+      "title": "Stroke rehabilitation in adults (NICE guideline NG236)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng236/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2023-10-18",
+      "locator": "NICE NG236 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

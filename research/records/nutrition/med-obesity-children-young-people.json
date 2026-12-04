@@ -1,0 +1,95 @@
+{
+  "id": "med:obesity-children-young-people",
+  "title": "[AI-assisted draft] Overweight and obesity in children and young people: behavioural interventions (NICE NG246)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ob-c1-maintenance",
+      "text": "The guideline says to ensure behavioural interventions for children and young people include maintenance advice for those who have completed the intervention.",
+      "source_ids": [
+        "src-nice-ng246-beh"
+      ],
+      "population": "Children and young people with overweight or obesity",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ob-c2-multicomponent",
+      "text": "The guideline says to ensure interventions are multicomponent, tailored to individual needs, and take into account the wider determinants and context of overweight and obesity.",
+      "source_ids": [
+        "src-nice-ng246-beh"
+      ],
+      "population": "Children and young people with overweight or obesity",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ob-c3-family",
+      "text": "The guideline says to ensure behavioural interventions encourage all family members to eat healthily and to be physically active, regardless of their weight.",
+      "source_ids": [
+        "src-nice-ng246-beh"
+      ],
+      "population": "Children and young people and their families",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ob-c4-activity",
+      "text": "The guideline says to consider including a physical activity component in interventions, and to consider increasing the amount and types of moderate-to-vigorous physical activity during the intervention.",
+      "source_ids": [
+        "src-nice-ng246-beh"
+      ],
+      "population": "Children and young people with overweight or obesity",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ob-c5-mental-health",
+      "text": "The guideline says to refer to the local mental health pathway if there are concerns at any stage that a child's or young person's mental wellbeing is affected by their weight.",
+      "source_ids": [
+        "src-nice-ng246-beh"
+      ],
+      "population": "Children and young people with overweight or obesity",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ob-c6-coverage",
+      "text": "Adult weight management, medicines and surgery are not covered by the recommendation sentences read for this record. The predecessor guideline CG189 page states it has been replaced by NG246.",
+      "source_ids": [
+        "src-nice-ng246-gen"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Replacement statement read on the CG189 guidance page (https://www.nice.org.uk/guidance/cg189). Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng246-beh",
+      "title": "Overweight and obesity management: behavioural interventions (NICE guideline NG246, chapter 'Behavioural overweight and obesity management interventions')",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/Behavioural-overweight-and-obesity-management-interventions",
+      "accessed": "2026-12-04",
+      "published": "2025-01-14",
+      "locator": "NICE NG246 chapter 'Behavioural overweight and obesity management interventions': only the recommendation sentences quoted in this record were read. Published date as shown on the overview page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nice-ng246-gen",
+      "title": "Overweight and obesity management: general principles of care (NICE guideline NG246, chapter 'General principles of care')",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/General-principles-of-care",
+      "accessed": "2026-12-04",
+      "published": "2025-01-14",
+      "locator": "NICE NG246 chapter 'General principles of care': only the recommendation sentences quoted in this record were read.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

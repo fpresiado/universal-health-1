@@ -1,0 +1,74 @@
+{
+  "id": "med:end-of-life-care-adults",
+  "title": "[AI-assisted draft] Care of dying adults in the last days of life (NICE NG31)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "eol-c1-recognise",
+      "text": "The guideline says to assess for changes in signs and symptoms, and to review investigation results already reported, that may suggest a person is entering the last days of life.",
+      "source_ids": [
+        "src-nice-ng31"
+      ],
+      "population": "Adults in the last days of life",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eol-c2-stabilise",
+      "text": "The guideline says to be aware that improvement in signs and symptoms or functional observations could indicate that the person may be stabilising or recovering.",
+      "source_ids": [
+        "src-nice-ng31"
+      ],
+      "population": "Adults in the last days of life",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eol-c3-prognosis",
+      "text": "The guideline says to discuss the dying person's prognosis with them, unless they do not wish to be informed, as soon as it is recognised that they may be entering the last days of life, and to include those important to them.",
+      "source_ids": [
+        "src-nice-ng31"
+      ],
+      "population": "Adults in the last days of life",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eol-c4-info",
+      "text": "The guideline says to provide the dying person, and those important to them, with information and support. The list of items is not transcribed in this record.",
+      "source_ids": [
+        "src-nice-ng31"
+      ],
+      "population": "Adults in the last days of life and those important to them",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the list of items was not read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "eol-c5-coverage",
+      "text": "Symptom management drugs, anticipatory prescribing and bereavement support are not covered by the recommendation sentences read for this record.",
+      "source_ids": [
+        "src-nice-ng31"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng31",
+      "title": "Care of dying adults in the last days of life (NICE guideline NG31)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng31/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2015-12-16",
+      "locator": "NICE NG31 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

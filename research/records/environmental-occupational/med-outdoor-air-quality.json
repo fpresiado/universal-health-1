@@ -1,0 +1,63 @@
+{
+  "id": "med:outdoor-air-quality",
+  "title": "[AI-assisted draft] Air pollution: outdoor air quality and health (NICE NG70)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "aq-c1-traffic",
+      "text": "The guideline says to consider ways to mitigate road-traffic-related air pollution.",
+      "source_ids": [
+        "src-nice-ng70"
+      ],
+      "population": "Local authorities and partners (population level)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aq-c2-zone",
+      "text": "The guideline says to consider introducing a clean air zone, and to consider support for zero- and low-emission travel.",
+      "source_ids": [
+        "src-nice-ng70"
+      ],
+      "population": "Local authorities and partners (population level)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read; the items listed under each recommendation were not transcribed. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aq-c3-monitoring",
+      "text": "The guideline says to consider monitoring outside a clean air zone, to identify whether its implementation is causing problems in traffic composition and flow, and to address any problems identified.",
+      "source_ids": [
+        "src-nice-ng70"
+      ],
+      "population": "Local authorities and partners (population level)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aq-c4-coverage",
+      "text": "Health effects, exposure levels and the evidence for each action are not covered by the recommendation sentences read for this record.",
+      "source_ids": [
+        "src-nice-ng70"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng70",
+      "title": "Air pollution: outdoor air quality and health (NICE guideline NG70)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng70/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2017-06-30",
+      "locator": "NICE NG70 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

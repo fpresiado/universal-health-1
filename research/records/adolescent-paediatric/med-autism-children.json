@@ -1,0 +1,74 @@
+{
+  "id": "med:autism-children",
+  "title": "[AI-assisted draft] Autism in under 19s: recognition, referral and diagnosis (NICE CG128)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "aut-c1-consider",
+      "text": "The guideline says to consider the possibility of autism if there are concerns about development or behaviour, while being aware that there may be other explanations for individual signs and symptoms.",
+      "source_ids": [
+        "src-nice-cg128"
+      ],
+      "population": "Children and young people under 19 with concerns about development or behaviour",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aut-c2-single-point",
+      "text": "The guideline says to provide a single point of referral for access to the autism team.",
+      "source_ids": [
+        "src-nice-cg128"
+      ],
+      "population": "Children and young people referred for autism assessment",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aut-c3-team",
+      "text": "The guideline says to consider including other relevant professionals in the autism team, or arranging access for the team to them, to contribute to the diagnostic assessment.",
+      "source_ids": [
+        "src-nice-cg128"
+      ],
+      "population": "Children and young people undergoing autism diagnostic assessment",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aut-c4-advice",
+      "text": "The guideline says to provide advice to professionals about whether to refer children and young people for autism diagnostic assessment, and to offer information to children, young people and their parents and carers about appropriate services and support.",
+      "source_ids": [
+        "src-nice-cg128"
+      ],
+      "population": "Children and young people with possible autism; their parents and carers",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aut-c5-coverage",
+      "text": "The diagnostic criteria, assessment tools and the management of autism beyond referral and diagnosis are not covered by the recommendation sentences read for this record.",
+      "source_ids": [
+        "src-nice-cg128"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-cg128",
+      "title": "Autism spectrum disorder in under 19s: recognition, referral and diagnosis (NICE clinical guideline CG128)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2011-09-28",
+      "locator": "NICE CG128 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

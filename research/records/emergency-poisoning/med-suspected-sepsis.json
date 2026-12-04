@@ -1,0 +1,106 @@
+{
+  "id": "med:suspected-sepsis",
+  "title": "[AI-assisted draft] Suspected sepsis in people aged 16 or over (NICE NG253)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sep-c1-observations",
+      "text": "The guideline says to use a structured set of observations to assess people face to face when sepsis is suspected, to stratify risk.",
+      "source_ids": [
+        "src-nice-ng253-could"
+      ],
+      "population": "People aged 16 or over with suspected sepsis",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c2-news2",
+      "text": "The guideline says to use the National Early Warning Score (NEWS2) to assess people aged 16 or over with suspected sepsis who are in an acute hospital setting.",
+      "source_ids": [
+        "src-nice-ng253-could"
+      ],
+      "population": "People aged 16 or over with suspected sepsis in an acute hospital setting",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Other settings named in the sentence were cut off in the text retrieved, so they are not reproduced. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c3-community",
+      "text": "The guideline says to consider using an early warning score to assess people aged 16 or over with suspected sepsis in a community or custodial setting.",
+      "source_ids": [
+        "src-nice-ng253-could"
+      ],
+      "population": "People aged 16 or over with suspected sepsis in a community or custodial setting",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c4-oxygen",
+      "text": "The guideline gives separate oxygen saturation target ranges for people aged 18 or over and for people at risk of hypercapnic respiratory failure. The ranges are not transcribed in this record.",
+      "source_ids": [
+        "src-nice-ng253-ant"
+      ],
+      "population": "Adults with suspected sepsis who need oxygen",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the target ranges were not transcribed. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c5-antimicrobial",
+      "text": "Because of the lack of direct evidence, the committee decided by consensus to recommend adopting the initial antimicrobial treatment of sepsis outlined in a 2022 statement from the Academy of Medical Royal Colleges (AoMRC).",
+      "source_ids": [
+        "src-nice-ng253-ant"
+      ],
+      "population": "People aged 16 or over with suspected sepsis",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Committee consensus statement read. No evidence grade is given in the text read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c6-neutropenic",
+      "text": "The guideline says to refer people with suspected neutropenic sepsis immediately for assessment in secondary or tertiary care. The sentence is quoted from another NICE guideline on neutropenic sepsis.",
+      "source_ids": [
+        "src-nice-ng253-could"
+      ],
+      "population": "People with suspected neutropenic sepsis",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the source note in the guideline gives the origin. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c7-coverage",
+      "text": "Antibiotic choice and doses, and the pathways for under 16s and for pregnant people, are not covered by the sentences read for this record. The predecessor guideline NG51 page states it has been replaced by NG253, NG254 and NG255.",
+      "source_ids": [
+        "src-nice-ng253-ant"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Replacement statement read on the NG51 guidance page (https://www.nice.org.uk/guidance/ng51). Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng253-could",
+      "title": "Suspected sepsis in people aged 16 or over: recognition, assessment and early management (NICE guideline NG253, chapter 'Could this be sepsis?')",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/Could-this-be-sepsis",
+      "accessed": "2026-12-04",
+      "published": "2025-11-19",
+      "locator": "NICE NG253 chapter 'Could this be sepsis?': only the recommendation sentences quoted in this record were read. Published date as shown on the overview page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nice-ng253-ant",
+      "title": "Suspected sepsis in people aged 16 or over: recognition, assessment and early management (NICE guideline NG253, chapter 'Antibiotic therapy, intravenous fluid and oxygen')",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng253/chapter/Antibiotic-therapy-intravenous-fluid-and-oxygen",
+      "accessed": "2026-12-04",
+      "published": "2025-11-19",
+      "locator": "NICE NG253 chapter 'Antibiotic therapy, intravenous fluid and oxygen': only the recommendation sentences quoted in this record were read.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

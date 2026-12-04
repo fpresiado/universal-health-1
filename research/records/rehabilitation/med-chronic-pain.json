@@ -1,0 +1,63 @@
+{
+  "id": "med:chronic-pain",
+  "title": "[AI-assisted draft] Chronic pain in over 16s: assessment and self-management (NICE NG193)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cp-c1-assess",
+      "text": "The guideline says to offer a person-centred assessment to people presenting with chronic pain (chronic primary pain, chronic secondary pain, or both), to identify the factors contributing to the pain and how it affects the person.",
+      "source_ids": [
+        "src-nice-ng193"
+      ],
+      "population": "Adults over 16 presenting with chronic pain",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-c2-plan",
+      "text": "The guideline says to discuss a care and support plan with the person with chronic pain, and to explain the evidence for possible benefits, risks and uncertainties of all management options when first developing the plan and at all stages of care.",
+      "source_ids": [
+        "src-nice-ng193"
+      ],
+      "population": "Adults over 16 with chronic pain",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-c3-info",
+      "text": "The guideline says to provide advice and information relevant to the person's individual preferences at all stages of care, including self-management, to help them make decisions about managing their condition.",
+      "source_ids": [
+        "src-nice-ng193"
+      ],
+      "population": "Adults over 16 with chronic pain",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cp-c4-coverage",
+      "text": "Specific drug, psychological and interventional treatments for chronic pain are not covered by the recommendation sentences read for this record.",
+      "source_ids": [
+        "src-nice-ng193"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng193",
+      "title": "Chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management of chronic primary pain (NICE guideline NG193)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng193/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2021-04-07",
+      "locator": "NICE NG193 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

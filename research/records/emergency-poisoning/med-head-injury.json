@@ -1,0 +1,63 @@
+{
+  "id": "med:head-injury",
+  "title": "[AI-assisted draft] Head injury: assessment and early management (NICE NG232)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hi-c1-no-direct",
+      "text": "The guideline says not to refer people who have had a head injury for neuroimaging by direct access from the community.",
+      "source_ids": [
+        "src-nice-ng232"
+      ],
+      "population": "People with head injury in the community",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hi-c2-abc",
+      "text": "The guideline says the priority for all people admitted to an emergency department is to stabilise the airway, breathing and circulation before attending to other injuries.",
+      "source_ids": [
+        "src-nice-ng232"
+      ],
+      "population": "People admitted to an emergency department with injuries",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hi-c3-ct-assess",
+      "text": "The guideline says all emergency department clinicians assessing people with a head injury should be able to assess the presence or absence of the risk factors for CT head imaging listed in the guideline. The list is not transcribed here.",
+      "source_ids": [
+        "src-nice-ng232"
+      ],
+      "population": "People with head injury in emergency departments",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the risk factor list was not read. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hi-c4-coverage",
+      "text": "The CT imaging criteria, the management of intracranial bleeding and the guidance on discharge advice are not covered by the recommendation sentences read for this record.",
+      "source_ids": [
+        "src-nice-ng232"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng232",
+      "title": "Head injury: assessment and early management (NICE guideline NG232)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng232/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2023-05-18",
+      "locator": "NICE NG232 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

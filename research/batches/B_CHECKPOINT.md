@@ -128,3 +128,21 @@ NOT RETRIEVED (this round):
 - WHO fact sheet on blindness and visual impairment (https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment): curl exit 28, "Operation timed out after 60001 milliseconds with 0 bytes received" (HTTP code 000). Not retried and not routed around. The vision records use Cochrane abstracts instead.
 
 Still open from the taxonomy list after round 2: a third dental record, a second men's health record, and rounds 3 and 4 (adolescent and paediatric, rehabilitation, nutrition, emergency and poisoning, palliative care, environmental and occupational, plus the remaining categories). A-B.7 single-source pass not yet started.
+
+### Taxonomy round 3 (update 2026-12-04)
+
+New records (9), validated in a scratch copy (Records inspected 76, exit 0). GRADING line on every claim; "Not clinically reviewed." in every limitation; one coverage claim per record; no percentage signs in claim fields.
+
+- adolescent-paediatric/med-fever-under-5s.json: NICE NG143 (published 2019-11-07).
+- adolescent-paediatric/med-autism-children.json: NICE CG128 (published 2011-09-28; last updated 2017-12-20 as shown on the page).
+- rehabilitation/med-stroke-rehabilitation.json: NICE NG236 (published 2023-10-18). It replaces CG162; the CG162 guidance page (read 2026-12-04) says it "has been updated and replaced by NICE guideline NG236". The CG162 recommendations chapter URL returned HTTP 302 to /guidance/cg162, so the replacement was used.
+- rehabilitation/med-chronic-pain.json: NICE NG193 (published 2021-04-07).
+- nutrition/med-obesity-children-young-people.json: NICE NG246, behavioural chapter and general principles chapter (published 2025-01-14 as shown on the overview page). It replaces CG189 (the CG189 page says so). The NG246 recommendations chapter URL returned HTTP 302 to a differently named chapter; the named chapters were used.
+- emergency-poisoning/med-suspected-sepsis.json: NICE NG253, two chapters (published 2025-11-19 as shown on the overview page). It replaces NG51 (the NG51 page says so). The NG253 recommendations chapter URL returned HTTP 302; the named chapters were used. The NEWS2 sentence's setting list was cut off in the text retrieved and is not reproduced.
+- emergency-poisoning/med-head-injury.json: NICE NG232 (published 2023-05-18).
+- palliative-care/med-end-of-life-care-adults.json: NICE NG31 (published 2015-12-16).
+- environmental-occupational/med-outdoor-air-quality.json: NICE NG70 (published 2017-06-30). The record covers local action recommendations only, not health effects.
+
+NOT RETRIEVED in round 3: none from NICE. The chapter URLs noted above returned HTTP 302 and were not routed around; named chapters were fetched instead.
+
+Still open after round 3: about 13 further records to reach the ~36 planned (one more dental, one more vision, two more men's health, one more adolescent or paediatric, one more rehabilitation, two more nutrition, one more emergency or poisoning, two more palliative care, two more environmental and occupational). The A-B.7 single-source pass not yet started.
