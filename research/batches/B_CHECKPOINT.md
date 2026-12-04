@@ -490,3 +490,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B56: items 368-374, 7 records, checks passed
 - B_GAP_B57: items 375-377, 3 records, checks passed
 - B_GAP_B58: items 169,173,174,175,178,179,232,236: aliases to existing MedlinePlus records; NHS pages intro-only; validator 0, claim hits 0
+- B_GAP_B59: items 194,196,199,200,202,205,207,209: aliases to existing MedlinePlus records; NHS pages intro-only; validator 0, claim hits 0
