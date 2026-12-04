@@ -24,13 +24,24 @@ WATCHED = {
 }
 
 
+
+def record_files(root):
+    """Committed record files (git ls-files, so uncommitted work is not counted); falls back to the working tree outside git."""
+    import subprocess
+    try:
+        out = subprocess.run(["git", "-C", root, "ls-files", "--", "research/records"], capture_output=True, text=True, check=True).stdout.split()
+        return sorted(os.path.join(root, p) for p in out if p.endswith(".json"))
+    except Exception:
+        return sorted(glob.glob(os.path.join(root, "research", "records", "**", "*.json"), recursive=True))
+
+
 def git(*args):
     return subprocess.run(["git", "-C", ROOT, *args], capture_output=True, text=True).stdout.strip()
 
 
 def computed():
     recs = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "research", "records", "**", "*.json"), recursive=True)):
+    for f in record_files(ROOT):
         with open(f, encoding="utf-8") as fh:
             recs.append((os.path.relpath(f, ROOT), json.load(fh)))
     claims = 0

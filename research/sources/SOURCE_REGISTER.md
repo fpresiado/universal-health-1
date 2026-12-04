@@ -112,7 +112,7 @@ Totals for section 6 (batches 1 to 4): 24 unique URLs, all HTTP 200; 13 page dat
 
 ## 4. Full URL run, 2026-12-04 (all records at 9c8d908)
 
-- The 317 unique URLs cited by the 164 committed records were each fetched on 2026-12-04. All 317 returned HTTP 200. None was a bot-challenge page.
-- Page dates were visible on 316 of 317 pages. The one without a visible date is https://www.who.int/initiatives/who-global-centre-for-traditional-medicine. Its date is recorded as "not visible".
+- The 328 unique URLs cited by the 170 records on the branch (Batch Q14 included) were each fetched on 2026-12-04. All 328 returned HTTP 200. None was a bot-challenge page.
+- Page dates were visible on 326 of 328 pages. The two without a visible date are https://www.who.int/initiatives/who-global-centre-for-traditional-medicine and https://www.cdc.gov/ovarian-cancer/about/index.html; both are recorded as "not visible".
 - Per-URL status, page date, body length and content hash are in research/sources/CITATION_VALIDATION.md, section 9.
 - A source being retrievable does not mean every claim was checked against its text. Claim-level checks are in research/sources/ACCURACY_SAMPLES.md.

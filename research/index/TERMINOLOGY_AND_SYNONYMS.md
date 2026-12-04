@@ -7,6 +7,7 @@ Terms in parentheses in record titles (as the record writes them).
 - acetaminophen — `med:paracetamol-overdose`
 - AFib — `med:atrial-fibrillation`
 - atopic dermatitis — `med:atopic-eczema`
+- benign prostate enlargement — `med:enlarged-prostate`
 - birth defects — `med:congenital-anomalies`
 - CKD — `med:chronic-kidney-disease`
 - Cochrane network meta-analysis — `med:childhood-myopia-control`
@@ -30,6 +31,7 @@ Terms in parentheses in record titles (as the record writes them).
 - HPV — `med:human-papillomavirus`
 - hypothyroidism — `med:hypothyroidism`
 - IBS — `med:irritable-bowel-syndrome`
+- MedlinePlus; NHS pages not found — `med:choking`
 - network meta-analysis — `med:allergic-rhinitis`
 - network meta-analysis — `med:benign-prostatic-hyperplasia-alpha-blockers`
 - NHS — `med:abdominal-pain-adults`
@@ -40,6 +42,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:complementary-and-alternative-medicine`
 - NHS — `med:cystic-fibrosis`
 - NHS — `med:down-syndrome`
+- NHS — `med:enlarged-prostate`
 - NHS — `med:fever-adults`
 - NHS — `med:haemophilia`
 - NHS — `med:herbal-medicines-safety`
@@ -49,6 +52,10 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:thalassaemia`
 - NHS — `med:vascular-dementia`
 - NHS — `med:whooping-cough`
+- NHS, CDC, MedlinePlus — `med:ovarian-cancer`
+- NHS, MedlinePlus — `med:erectile-dysfunction`
+- NHS, MedlinePlus — `med:osteoporosis`
+- NHS, MedlinePlus — `med:pancreatic-cancer`
 - NHS, NICE CG31 — `med:obsessive-compulsive-disorder`
 - NHS, NICE CG95 — `med:chest-pain`
 - NHS, NICE CG98 — `med:neonatal-jaundice`

@@ -39,8 +39,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:atopic-eczema`
 - `med:psoriasis`
 
-## emergency-injury (4)
+## emergency-injury (5)
 - `med:burns`
+- `med:choking`
 - `med:drowning`
 - `med:road-traffic-injuries`
 - `med:snakebite-envenoming`
@@ -116,8 +117,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:typhoid`
 - `med:whooping-cough`
 
-## mens-health (2)
+## mens-health (4)
 - `med:benign-prostatic-hyperplasia-alpha-blockers`
+- `med:enlarged-prostate`
+- `med:erectile-dysfunction`
 - `med:lower-urinary-tract-symptoms-men`
 
 ## mental-health (11)
@@ -133,9 +136,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:suicide-prevention-overview`
 - `med:tobacco-use`
 
-## musculoskeletal (3)
+## musculoskeletal (4)
 - `med:low-back-pain`
 - `med:osteoarthritis`
+- `med:osteoporosis`
 - `med:rheumatoid-arthritis`
 
 ## neurological (6)
@@ -152,13 +156,15 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:nutrition-support-adults`
 - `med:obesity-children-young-people`
 
-## oncology (7)
+## oncology (9)
 - `med:bowel-cancer`
 - `med:breast-cancer`
 - `med:cancer-overview`
 - `med:cervical-cancer`
 - `med:lung-cancer`
 - `med:melanoma-skin-cancer`
+- `med:ovarian-cancer`
+- `med:pancreatic-cancer`
 - `med:prostate-cancer`
 
 ## ophthalmology-ent (6)

@@ -196,6 +196,11 @@
    "title": "Childhood myopia: interventions to slow progression (Cochrane network meta-analysis)"
   },
   {
+   "file": "research/records/emergency-injury/med-choking.json",
+   "record": "med:choking",
+   "title": "Choking: risk groups, quick action and first-aid techniques (MedlinePlus; NHS pages not found)"
+  },
+  {
    "file": "research/records/infectious-disease/med-cholera.json",
    "record": "med:cholera",
    "title": "Cholera: global burden, treatment for severe cases, UK risk and pandemic history (WHO, NHS)"
@@ -311,9 +316,19 @@
    "title": "Endometriosis: diagnosis, pain management and surgery (NICE NG73)"
   },
   {
+   "file": "research/records/mens-health/med-enlarged-prostate.json",
+   "record": "med:enlarged-prostate",
+   "title": "Enlarged prostate (benign prostate enlargement): definition, age group and main symptoms (NHS)"
+  },
+  {
    "file": "research/records/neurological/med-epilepsy.json",
    "record": "med:epilepsy",
    "title": "Epilepsy: definition, burden, symptoms, diagnosis, causes, treatment overview, emergency guidance"
+  },
+  {
+   "file": "research/records/mens-health/med-erectile-dysfunction.json",
+   "record": "med:erectile-dysfunction",
+   "title": "Erectile dysfunction: prevalence, lifestyle, definition and links to health problems (NHS, MedlinePlus)"
   },
   {
    "file": "research/records/rehabilitation/med-cardiac-rehabilitation-heart-failure.json",
@@ -601,6 +616,16 @@
    "title": "Osteoarthritis: definition, burden, symptoms, diagnosis, risk factors, treatment overview, prevention"
   },
   {
+   "file": "research/records/musculoskeletal/med-osteoporosis.json",
+   "record": "med:osteoporosis",
+   "title": "Osteoporosis: weak bones, silent course, common fracture sites and risk groups (NHS, MedlinePlus)"
+  },
+  {
+   "file": "research/records/oncology/med-ovarian-cancer.json",
+   "record": "med:ovarian-cancer",
+   "title": "Ovarian cancer: symptoms, late diagnosis, types and related cancers (NHS, CDC, MedlinePlus)"
+  },
+  {
    "file": "research/records/nutrition/med-obesity-children-young-people.json",
    "record": "med:obesity-children-young-people",
    "title": "Overweight and obesity in children and young people: behavioural interventions (NICE NG246)"
@@ -614,6 +639,11 @@
    "file": "research/records/palliative-care/med-palliative-care-overview.json",
    "record": "med:palliative-care-overview",
    "title": "Palliative care overview: global need and access (WHO)"
+  },
+  {
+   "file": "research/records/oncology/med-pancreatic-cancer.json",
+   "record": "med:pancreatic-cancer",
+   "title": "Pancreatic cancer: definition, late symptoms and treatment types (NHS, MedlinePlus)"
   },
   {
    "file": "research/records/emergency-poisoning/med-paracetamol-overdose.json",
@@ -1397,6 +1427,7 @@
   ],
   "emergency-injury": [
    "med:burns",
+   "med:choking",
    "med:drowning",
    "med:road-traffic-injuries",
    "med:snakebite-envenoming"
@@ -1474,6 +1505,8 @@
   ],
   "mens-health": [
    "med:benign-prostatic-hyperplasia-alpha-blockers",
+   "med:enlarged-prostate",
+   "med:erectile-dysfunction",
    "med:lower-urinary-tract-symptoms-men"
   ],
   "mental-health": [
@@ -1492,6 +1525,7 @@
   "musculoskeletal": [
    "med:low-back-pain",
    "med:osteoarthritis",
+   "med:osteoporosis",
    "med:rheumatoid-arthritis"
   ],
   "neurological": [
@@ -1515,6 +1549,8 @@
    "med:cervical-cancer",
    "med:lung-cancer",
    "med:melanoma-skin-cancer",
+   "med:ovarian-cancer",
+   "med:pancreatic-cancer",
    "med:prostate-cancer"
   ],
   "ophthalmology-ent": [
@@ -2310,6 +2346,10 @@
     "record": "med:burns"
    },
    {
+    "claim": "cho-c1-children",
+    "record": "med:choking"
+   },
+   {
     "claim": "dro-c3-children",
     "record": "med:drowning"
    },
@@ -2916,6 +2956,18 @@
    {
     "claim": "hpv-c3-burden",
     "record": "med:human-papillomavirus"
+   },
+   {
+    "claim": "bph-c2-age",
+    "record": "med:enlarged-prostate"
+   },
+   {
+    "claim": "ed-c1-common",
+    "record": "med:erectile-dysfunction"
+   },
+   {
+    "claim": "ed-c3-definition",
+    "record": "med:erectile-dysfunction"
    },
    {
     "claim": "luts-c1-tests",
@@ -3624,6 +3676,10 @@
     "record": "med:osteoarthritis"
    },
    {
+    "claim": "ost-c4-risk",
+    "record": "med:osteoporosis"
+   },
+   {
     "claim": "ra-c2-burden",
     "record": "med:rheumatoid-arthritis"
    },
@@ -4013,6 +4069,14 @@
    "id": "med:burns",
    "sources": 2,
    "title": "Burns and scalds: global deaths, children at risk, care and when treatment is needed (WHO, NHS)"
+  },
+  {
+   "claims": 2,
+   "file": "research/records/emergency-injury/med-choking.json",
+   "folder": "emergency-injury",
+   "id": "med:choking",
+   "sources": 1,
+   "title": "Choking: risk groups, quick action and first-aid techniques (MedlinePlus; NHS pages not found)"
   },
   {
    "claims": 3,
@@ -4455,6 +4519,22 @@
    "title": "Benign prostatic hyperplasia: alpha-blockers (network meta-analysis)"
   },
   {
+   "claims": 3,
+   "file": "research/records/mens-health/med-enlarged-prostate.json",
+   "folder": "mens-health",
+   "id": "med:enlarged-prostate",
+   "sources": 1,
+   "title": "Enlarged prostate (benign prostate enlargement): definition, age group and main symptoms (NHS)"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/mens-health/med-erectile-dysfunction.json",
+   "folder": "mens-health",
+   "id": "med:erectile-dysfunction",
+   "sources": 2,
+   "title": "Erectile dysfunction: prevalence, lifestyle, definition and links to health problems (NHS, MedlinePlus)"
+  },
+  {
    "claims": 7,
    "file": "research/records/mens-health/med-lower-urinary-tract-symptoms-men.json",
    "folder": "mens-health",
@@ -4565,6 +4645,14 @@
    "id": "med:osteoarthritis",
    "sources": 4,
    "title": "Osteoarthritis: definition, burden, symptoms, diagnosis, risk factors, treatment overview, prevention"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/musculoskeletal/med-osteoporosis.json",
+   "folder": "musculoskeletal",
+   "id": "med:osteoporosis",
+   "sources": 2,
+   "title": "Osteoporosis: weak bones, silent course, common fracture sites and risk groups (NHS, MedlinePlus)"
   },
   {
    "claims": 11,
@@ -4701,6 +4789,22 @@
    "id": "med:melanoma-skin-cancer",
    "sources": 3,
    "title": "Melanoma (skin cancer): ultraviolet cause, global skin cancer burden, dermoscopy and support (NICE NG14, WHO, NHS)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/oncology/med-ovarian-cancer.json",
+   "folder": "oncology",
+   "id": "med:ovarian-cancer",
+   "sources": 3,
+   "title": "Ovarian cancer: symptoms, late diagnosis, types and related cancers (NHS, CDC, MedlinePlus)"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/oncology/med-pancreatic-cancer.json",
+   "folder": "oncology",
+   "id": "med:pancreatic-cancer",
+   "sources": 2,
+   "title": "Pancreatic cancer: definition, late symptoms and treatment types (NHS, MedlinePlus)"
   },
   {
    "claims": 10,
@@ -5630,6 +5734,10 @@
     "record": "med:bowel-cancer"
    },
    {
+    "claim": "pan-c3-symptoms",
+    "record": "med:pancreatic-cancer"
+   },
+   {
     "claim": "pe-c2-symptoms",
     "record": "med:pre-eclampsia"
    }
@@ -6076,6 +6184,10 @@
    {
     "claim": "bc-c7-when-to-seek-help",
     "record": "med:breast-cancer"
+   },
+   {
+    "claim": "pan-c3-symptoms",
+    "record": "med:pancreatic-cancer"
    },
    {
     "claim": "pc-c2-symptoms",
@@ -6534,6 +6646,10 @@
     "record": "med:bowel-cancer"
    },
    {
+    "claim": "pan-c3-symptoms",
+    "record": "med:pancreatic-cancer"
+   },
+   {
     "claim": "pc-c2-symptoms",
     "record": "med:prostate-cancer"
    }
@@ -6635,6 +6751,10 @@
   {
    "record": "med:burns",
    "term": "WHO, NHS"
+  },
+  {
+   "record": "med:choking",
+   "term": "MedlinePlus; NHS pages not found"
   },
   {
    "record": "med:drowning",
@@ -6853,6 +6973,18 @@
    "term": "network meta-analysis"
   },
   {
+   "record": "med:enlarged-prostate",
+   "term": "benign prostate enlargement"
+  },
+  {
+   "record": "med:enlarged-prostate",
+   "term": "NHS"
+  },
+  {
+   "record": "med:erectile-dysfunction",
+   "term": "NHS, MedlinePlus"
+  },
+  {
    "record": "med:lower-urinary-tract-symptoms-men",
    "term": "NICE CG97"
   },
@@ -6895,6 +7027,10 @@
   {
    "record": "med:tobacco-use",
    "term": "WHO, NICE NG209"
+  },
+  {
+   "record": "med:osteoporosis",
+   "term": "NHS, MedlinePlus"
   },
   {
    "record": "med:alzheimers-disease",
@@ -6947,6 +7083,14 @@
   {
    "record": "med:melanoma-skin-cancer",
    "term": "NICE NG14, WHO, NHS"
+  },
+  {
+   "record": "med:ovarian-cancer",
+   "term": "NHS, CDC, MedlinePlus"
+  },
+  {
+   "record": "med:pancreatic-cancer",
+   "term": "NHS, MedlinePlus"
   },
   {
    "record": "med:otitis-media-acute",
@@ -7732,6 +7876,10 @@
     "record": "med:lung-cancer"
    },
    {
+    "claim": "pan-c4-treatment",
+    "record": "med:pancreatic-cancer"
+   },
+   {
     "claim": "pc-c6-treatment-overview",
     "record": "med:prostate-cancer"
    },
@@ -8044,6 +8192,10 @@
     "record": "med:gastro-oesophageal-reflux-disease"
    },
    {
+    "claim": "ed-c2-lifestyle",
+    "record": "med:erectile-dysfunction"
+   },
+   {
     "claim": "ckd-c5-treatment-overview",
     "record": "med:chronic-kidney-disease"
    },
@@ -8216,6 +8368,10 @@
    {
     "claim": "lc-c4-treatment",
     "record": "med:lung-cancer"
+   },
+   {
+    "claim": "pan-c4-treatment",
+    "record": "med:pancreatic-cancer"
    },
    {
     "claim": "pc-c6-treatment-overview",

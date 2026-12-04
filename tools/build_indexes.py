@@ -47,6 +47,16 @@ MED_SUFFIX = re.compile(r"\b[a-z]+(?:mab|pril|sartan|statin|prazole|oxetine|cill
                         r"gliptin|glutide|xaban|tinib|platin|rubicin|profen|codone)\b", re.I)
 
 
+def record_files(root):
+    """Committed record files (git ls-files, so uncommitted work is not counted); falls back to the working tree outside git."""
+    import subprocess
+    try:
+        out = subprocess.run(["git", "-C", root, "ls-files", "--", "research/records"], capture_output=True, text=True, check=True).stdout.split()
+        return sorted(os.path.join(root, p) for p in out if p.endswith(".json"))
+    except Exception:
+        return sorted(glob.glob(os.path.join(root, "research", "records", "**", "*.json"), recursive=True))
+
+
 def clean_title(t):
     return re.sub(r"^\[AI-assisted draft\]\s*", "", t).strip()
 
@@ -60,7 +70,7 @@ def synonyms_from_title(t):
 
 def load():
     recs = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "research", "records", "**", "*.json"), recursive=True)):
+    for f in record_files(ROOT):
         with open(f, encoding="utf-8") as fh:
             r = json.load(fh)
         rel = os.path.relpath(f, ROOT)

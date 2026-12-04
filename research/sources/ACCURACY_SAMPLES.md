@@ -249,3 +249,21 @@ Generated table:
 - bph-c3-safety | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 0.91 (10/11)
 - opi-c4-patch | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (16/16)
 - amb-c4-coverage | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.29 (2/7)
+
+## 3. Batch Q14 (6 records, 22 claims), sampled 2026-12-04
+
+Scope: the six records added in Batch Q14 (commit 3a1b2a5, found on the branch during the integration pass): med-choking, med-ovarian-cancer, med-pancreatic-cancer, med-osteoporosis, med-erectile-dysfunction, med-enlarged-prostate. Five claims at even positions across the 22 claims. Pages from the 2026-12-04 full run (CITATION_VALIDATION section 9). Same two checks as section 2.
+
+Automatic check: numbers 0 missing; word overlap 0.88 to 1.00.
+
+Hand reads (page text read):
+- cho-c1-children (MedlinePlus choking): "Young children are at an especially high risk of choking. They can choke on foods like hot dogs, nuts and grapes, and on small objects like toy pieces and coins." Consistent with the claim.
+- ova-c4-epithelial (MedlinePlus ovarian cancer): "The most common type is epithelial cancer. It begins in the cells that cover the ovary." Consistent.
+
+Result: 0 confirmed claim errors in the five sampled claims. Limit: as in section 2, the automatic check tests word presence, not meaning; the other 17 claims of Batch Q14 were not sampled.
+
+- cho-c1-children | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (7/7) | med:choking
+- ova-c4-epithelial | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 0.88 (7/8) | med:ovarian-cancer
+- pan-c4-treatment | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (11/11) | med:pancreatic-cancer
+- bph-c2-age | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 1.00 (3/3) | med:enlarged-prostate
+- ed-c4-health | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (9/9) | med:erectile-dysfunction

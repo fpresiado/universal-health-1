@@ -367,9 +367,9 @@ Result: the full chapter list is NOT retrieved from any allowed source. The 2026
 
 ## 9. Full run: all unique source URLs cited by records (2026-12-04)
 
-Scope: 317 unique URLs, cited by 335 source entries across the records committed at 9c8d908 (164 records). Method: curl -s -L --max-redirs 5 -m 60 for each URL; PubMed articles via https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=<PMID>&retmode=xml. Each response was checked for a bot-challenge page (none found) and for a page date. The page date is the first of: NICE "Last updated" or "Published" datetime attribute; PubMed PubDate; JSON-LD dateModified or datePublished; or a "last updated/reviewed" date in the page text. "sha256-12" is the first 12 hex digits of the SHA-256 of the body as received, so a later re-check can show whether the page changed. Cached bodies are in the agent A scratchpad (not in the repository).
+Scope: 328 unique URLs, cited by 346 source entries across the 170 records committed on the branch at 3a1b2a5 (Batch Q14 included). Method: curl -s -L --max-redirs 5 -m 60 for each URL; PubMed articles via https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=<PMID>&retmode=xml. Each response was checked for a bot-challenge page (none found) and for a page date. The page date is the first of: NICE "Last updated" or "Published" datetime attribute; PubMed PubDate; JSON-LD dateModified or datePublished; or a "last updated/reviewed" date in the page text. "sha256-12" is the first 12 hex digits of the SHA-256 of the body as received, so a later re-check can show whether the page changed. Cached bodies are in the agent A scratchpad (not in the repository).
 
-HTTP status counts: 200: 317. Pages with a visible date: 316 of 317. Undated: 1 (see the last row note).
+HTTP status counts: 200: 328. Pages with a visible date: 326 of 328. Undated: 2 (see the last row note).
 
 | # | URL | HTTP | Page date | Date field | Bytes | sha256-12 | Records citing |
 |---|---|---|---|---|---|---|---|
@@ -379,319 +379,332 @@ HTTP status counts: 200: 317. Pages with a visible date: 316 of 317. Undated: 1 
 | 4 | https://medlineplus.gov/backpain.html | 200 | June 29, 2025 | page text "last updated/reviewed" | 121982 | 46b741c530ac | 1 |
 | 5 | https://medlineplus.gov/breastcancer.html | 200 | August 3, 2026 | page text "last updated/reviewed" | 233417 | 766276c2f393 | 1 |
 | 6 | https://medlineplus.gov/cataract.html | 200 | November 25, 2025 | page text "last updated/reviewed" | 115338 | 8d9314789805 | 1 |
-| 7 | https://medlineplus.gov/chronickidneydisease.html | 200 | September 21, 2025 | page text "last updated/reviewed" | 132022 | 8f82362b8763 | 1 |
-| 8 | https://medlineplus.gov/colorectalcancer.html | 200 | March 5, 2024 | page text "last updated/reviewed" | 184387 | f4109a8a5980 | 1 |
-| 9 | https://medlineplus.gov/copd.html | 200 | September 18, 2026 | page text "last updated/reviewed" | 166799 | 02e2111fc7e9 | 1 |
-| 10 | https://medlineplus.gov/dementia.html | 200 | March 19, 2025 | page text "last updated/reviewed" | 159745 | 30abc1da565d | 1 |
-| 11 | https://medlineplus.gov/depression.html | 200 | June 30, 2025 | page text "last updated/reviewed" | 171904 | 9f514d4e82b0 | 1 |
-| 12 | https://medlineplus.gov/diabetes.html | 200 | February 3, 2025 | page text "last updated/reviewed" | 183854 | ca1178464fa1 | 3 |
-| 13 | https://medlineplus.gov/diarrhea.html | 200 | June 1, 2025 | page text "last updated/reviewed" | 134534 | 57cd100b04f9 | 1 |
-| 14 | https://medlineplus.gov/eczema.html | 200 | June 15, 2025 | page text "last updated/reviewed" | 107469 | 8584e186d523 | 1 |
-| 15 | https://medlineplus.gov/epilepsy.html | 200 | January 9, 2026 | page text "last updated/reviewed" | 146883 | f7935c1af424 | 1 |
-| 16 | https://medlineplus.gov/falls.html | 200 | October 20, 2026 | page text "last updated/reviewed" | 87006 | b86774d93417 | 1 |
-| 17 | https://medlineplus.gov/gerd.html | 200 | November 24, 2025 | page text "last updated/reviewed" | 113737 | 540010e28098 | 1 |
-| 18 | https://medlineplus.gov/glaucoma.html | 200 | January 13, 2025 | page text "last updated/reviewed" | 120605 | 653552da1c7b | 1 |
-| 19 | https://medlineplus.gov/heartfailure.html | 200 | March 11, 2025 | page text "last updated/reviewed" | 158300 | 5542054c7cec | 1 |
-| 20 | https://medlineplus.gov/highbloodpressure.html | 200 | January 22, 2026 | page text "last updated/reviewed" | 178573 | 163f67722832 | 1 |
-| 21 | https://medlineplus.gov/irritablebowelsyndrome.html | 200 | November 18, 2025 | page text "last updated/reviewed" | 117109 | 1b3f61f9aa1b | 1 |
-| 22 | https://medlineplus.gov/kidneystones.html | 200 | July 25, 2025 | page text "last updated/reviewed" | 115798 | 9b01a16152fc | 1 |
-| 23 | https://medlineplus.gov/migraine.html | 200 | November 20, 2025 | page text "last updated/reviewed" | 123808 | f43a58a24ac7 | 1 |
-| 24 | https://medlineplus.gov/miscarriage.html | 200 | July 2, 2025 | page text "last updated/reviewed" | 107909 | 1a9d97932143 | 1 |
-| 25 | https://medlineplus.gov/osteoarthritis.html | 200 | January 8, 2024 | page text "last updated/reviewed" | 110712 | 38e3a6b0a32f | 1 |
-| 26 | https://medlineplus.gov/parkinsonsdisease.html | 200 | September 29, 2025 | page text "last updated/reviewed" | 129111 | 6062a819b538 | 1 |
-| 27 | https://medlineplus.gov/preeclampsia.html | 200 | May 29, 2024 | page text "last updated/reviewed" | 104043 | b7ad35392774 | 1 |
-| 28 | https://medlineplus.gov/prostatecancer.html | 200 | March 28, 2024 | page text "last updated/reviewed" | 160042 | 81162170dfda | 1 |
-| 29 | https://medlineplus.gov/psoriasis.html | 200 | February 20, 2019 | page text "last updated/reviewed" | 80322 | f0f2cc2c400a | 1 |
-| 30 | https://medlineplus.gov/rheumatoidarthritis.html | 200 | September 13, 2025 | page text "last updated/reviewed" | 143364 | 7d6579e4998a | 1 |
-| 31 | https://medlineplus.gov/urinarytractinfections.html | 200 | June 7, 2025 | page text "last updated/reviewed" | 117702 | e8b9a6712c82 | 1 |
-| 32 | https://pubmed.ncbi.nlm.nih.gov/12392581/ | 200 | Oct 2002 | PubMed PubDate (article publication) | 19764 | 500208105cac | 1 |
-| 33 | https://pubmed.ncbi.nlm.nih.gov/15684231/ | 200 | Feb 2005 | PubMed PubDate (article publication) | 6018 | 41682174140e | 1 |
-| 34 | https://pubmed.ncbi.nlm.nih.gov/15846605/ | 200 | 18 Apr 2005 | PubMed PubDate (article publication) | 7970 | 38a7e4044678 | 1 |
-| 35 | https://pubmed.ncbi.nlm.nih.gov/17620952/ | 200 | Aug 2007 | PubMed PubDate (article publication) | 5315 | 89fd366cb046 | 1 |
-| 36 | https://pubmed.ncbi.nlm.nih.gov/19017911/ | 200 | 19 Nov 2008 | PubMed PubDate (article publication) | 31744 | a1ccb0adb8d8 | 1 |
-| 37 | https://pubmed.ncbi.nlm.nih.gov/20720265/ | 200 | 2010 | PubMed PubDate (article publication) | 5490 | f2ec4d4f64e5 | 1 |
-| 38 | https://pubmed.ncbi.nlm.nih.gov/22965186/ | 200 | 22 Oct 2012 | PubMed PubDate (article publication) | 49273 | 0774d3ca4135 | 1 |
-| 39 | https://pubmed.ncbi.nlm.nih.gov/24564685/ | 200 | 2013 | PubMed PubDate (article publication) | 30713 | 889bced120bd | 1 |
-| 40 | https://pubmed.ncbi.nlm.nih.gov/24642205/ | 200 | 19 Mar 2014 | PubMed PubDate (article publication) | 18719 | 3462ea7e46f0 | 1 |
-| 41 | https://pubmed.ncbi.nlm.nih.gov/26058281/ | 200 | May 2015 | PubMed PubDate (article publication) | 4947 | d10c4936c566 | 1 |
-| 42 | https://pubmed.ncbi.nlm.nih.gov/26249711/ | 200 | Apr 2016 | PubMed PubDate (article publication) | 79919 | a9f38a4e47ae | 1 |
-| 43 | https://pubmed.ncbi.nlm.nih.gov/29198932/ | 200 | May 2018 | PubMed PubDate (article publication) | 56007 | 57bbbb923be2 | 1 |
-| 44 | https://pubmed.ncbi.nlm.nih.gov/29392811/ | 200 | Jul 2018 | PubMed PubDate (article publication) | 7401 | 94281366ae65 | 1 |
-| 45 | https://pubmed.ncbi.nlm.nih.gov/29473717/ | 200 | 23 Feb 2018 | PubMed PubDate (article publication) | 71808 | 1f5ba053d7e4 | 1 |
-| 46 | https://pubmed.ncbi.nlm.nih.gov/31742659/ | 200 | Mar 2020 | PubMed PubDate (article publication) | 80796 | 315b7723f913 | 1 |
-| 47 | https://pubmed.ncbi.nlm.nih.gov/32880997/ | 200 | May 2021 | PubMed PubDate (article publication) | 32565 | 7f2c4496ff01 | 1 |
-| 48 | https://pubmed.ncbi.nlm.nih.gov/34307603/ | 200 | 16 Jul 2021 | PubMed PubDate (article publication) | 43631 | 3aa6e8d6ed2e | 1 |
-| 49 | https://pubmed.ncbi.nlm.nih.gov/34700009/ | 200 | Dec 2021 | PubMed PubDate (article publication) | 31832 | 773c3d94e59a | 1 |
-| 50 | https://pubmed.ncbi.nlm.nih.gov/35026139/ | 200 | Feb 2022 | PubMed PubDate (article publication) | 24182 | 70e0d53b021c | 1 |
-| 51 | https://pubmed.ncbi.nlm.nih.gov/36263239/ | 200 | 2022 | PubMed PubDate (article publication) | 23158 | 6cf17aa4cc22 | 1 |
-| 52 | https://pubmed.ncbi.nlm.nih.gov/36501010/ | 200 | 23 Nov 2022 | PubMed PubDate (article publication) | 35200 | eedf4228ac27 | 1 |
-| 53 | https://pubmed.ncbi.nlm.nih.gov/37271114/ | 200 | 2023 | PubMed PubDate (article publication) | 19676 | b99c6f5f9ace | 1 |
-| 54 | https://pubmed.ncbi.nlm.nih.gov/37306992/ | 200 | 01 Jan 2024 | PubMed PubDate (article publication) | 28375 | c7452312fcd9 | 1 |
-| 55 | https://pubmed.ncbi.nlm.nih.gov/37378757/ | 200 | Oct 2023 | PubMed PubDate (article publication) | 36581 | 425d0981b7e8 | 1 |
-| 56 | https://pubmed.ncbi.nlm.nih.gov/37850321/ | 200 | Dec 2023 | PubMed PubDate (article publication) | 27391 | 2c51b5dc5cf5 | 1 |
-| 57 | https://pubmed.ncbi.nlm.nih.gov/37965923/ | 200 | 15 Nov 2023 | PubMed PubDate (article publication) | 43917 | 4ab09eb6bc8e | 1 |
-| 58 | https://pubmed.ncbi.nlm.nih.gov/38036015/ | 200 | 01 Mar 2024 | PubMed PubDate (article publication) | 10946 | 8da405cc84cb | 1 |
-| 59 | https://pubmed.ncbi.nlm.nih.gov/38576215/ | 200 | Jun 2024 | PubMed PubDate (article publication) | 25635 | 8e1dd8f49393 | 1 |
-| 60 | https://pubmed.ncbi.nlm.nih.gov/38750153/ | 200 | 15 May 2024 | PubMed PubDate (article publication) | 34882 | ae79a5ba2217 | 1 |
-| 61 | https://pubmed.ncbi.nlm.nih.gov/38864362/ | 200 | 12 Jun 2024 | PubMed PubDate (article publication) | 37303 | 52105638f2e9 | 1 |
-| 62 | https://pubmed.ncbi.nlm.nih.gov/39286637/ | 200 | 2024 | PubMed PubDate (article publication) | 31754 | acbf02193a51 | 1 |
-| 63 | https://pubmed.ncbi.nlm.nih.gov/39508296/ | 200 | 07 Nov 2024 | PubMed PubDate (article publication) | 97441 | b3073757278c | 1 |
-| 64 | https://pubmed.ncbi.nlm.nih.gov/39574018/ | 200 | 21 Nov 2024 | PubMed PubDate (article publication) | 28308 | 6ffb17629561 | 1 |
-| 65 | https://pubmed.ncbi.nlm.nih.gov/39945354/ | 200 | 13 Feb 2025 | PubMed PubDate (article publication) | 149368 | 2f3f0b68b64e | 1 |
-| 66 | https://pubmed.ncbi.nlm.nih.gov/39951396/ | 200 | 2025 | PubMed PubDate (article publication) | 51604 | 4e207a4d6c66 | 1 |
-| 67 | https://www.nhs.uk/conditions/acne/ | 200 | 2026-10-13T10:08:54+00:00 | JSON-LD dateModified | 55068 | 572dfd884020 | 1 |
-| 68 | https://www.nhs.uk/conditions/acute-kidney-injury/ | 200 | 2026-09-29T13:19:22+00:00 | JSON-LD dateModified | 39722 | 008b985fb4f3 | 1 |
-| 69 | https://www.nhs.uk/conditions/alcohol-use-disorder/ | 200 | 2026-07-21T10:33:29+00:00 | JSON-LD dateModified | 50435 | 6e0f5f39cf18 | 1 |
-| 70 | https://www.nhs.uk/conditions/alzheimers-disease/ | 200 | 2025-06-18T10:27:32+00:00 | JSON-LD dateModified | 33712 | eb094c53c485 | 1 |
-| 71 | https://www.nhs.uk/conditions/asthma/ | 200 | 2025-04-10T16:00:15+00:00 | JSON-LD dateModified | 56913 | 9b5e9c19ffe5 | 1 |
-| 72 | https://www.nhs.uk/conditions/atopic-eczema/ | 200 | 2026-09-02T09:39:32+00:00 | JSON-LD dateModified | 61279 | dcb1b91179f3 | 1 |
-| 73 | https://www.nhs.uk/conditions/atrial-fibrillation/ | 200 | 2026-09-08T14:07:49+00:00 | JSON-LD dateModified | 49057 | bc70b2f24caf | 1 |
-| 74 | https://www.nhs.uk/conditions/back-pain/ | 200 | 2026-09-22T08:32:52+00:00 | JSON-LD dateModified | 41066 | 92caafc8cbc4 | 1 |
-| 75 | https://www.nhs.uk/conditions/bipolar-disorder/ | 200 | 2025-11-12T16:33:02+00:00 | JSON-LD dateModified | 49552 | 1cc270dcfb79 | 1 |
-| 76 | https://www.nhs.uk/conditions/bowel-cancer-screening/ | 200 | 2026-10-06T15:59:37+00:00 | JSON-LD dateModified | 41190 | 84226afba577 | 1 |
-| 77 | https://www.nhs.uk/conditions/bowel-cancer/ | 200 | 2026-09-08T10:58:07+00:00 | JSON-LD dateModified | 29578 | b35f696ed2b9 | 1 |
-| 78 | https://www.nhs.uk/conditions/breast-cancer/ | 200 | 2024-03-15T12:06:08+00:00 | JSON-LD dateModified | 32735 | 2ac51df2e25c | 1 |
-| 79 | https://www.nhs.uk/conditions/bronchiectasis/ | 200 | 2026-12-01T10:53:51+00:00 | JSON-LD dateModified | 51870 | 64377bde7f97 | 1 |
-| 80 | https://www.nhs.uk/conditions/bronchiolitis/ | 200 | 2026-09-09T13:45:55+00:00 | JSON-LD dateModified | 40287 | 1b07708fbedc | 1 |
-| 81 | https://www.nhs.uk/conditions/burns-and-scalds/ | 200 | 2026-08-27T15:31:09+00:00 | JSON-LD dateModified | 33878 | a1b569c14e4a | 1 |
-| 82 | https://www.nhs.uk/conditions/cataracts/ | 200 | 2025-07-21T08:24:57+00:00 | JSON-LD dateModified | 30905 | 69841f027445 | 1 |
-| 83 | https://www.nhs.uk/conditions/cervical-cancer/ | 200 | 2024-09-18T10:19:11+00:00 | JSON-LD dateModified | 31499 | c1642a5eb834 | 1 |
-| 84 | https://www.nhs.uk/conditions/cervical-screening/ | 200 | 2026-01-26T11:01:20+00:00 | JSON-LD dateModified | 35983 | 4c36290a0ea7 | 1 |
-| 85 | https://www.nhs.uk/conditions/chest-pain/ | 200 | 2026-06-25T15:06:02+00:00 | JSON-LD dateModified | 28580 | c9374a7cc4cd | 1 |
-| 86 | https://www.nhs.uk/conditions/cholera/ | 200 | 2024-06-14T15:25:32+00:00 | JSON-LD dateModified | 33800 | 714dd31a404d | 1 |
-| 87 | https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/ | 200 | 2026-11-06T15:38:08+00:00 | JSON-LD dateModified | 47557 | f88774e54be8 | 1 |
-| 88 | https://www.nhs.uk/conditions/complementary-and-alternative-medicine/ | 200 | 2026-08-11T09:18:12+00:00 | JSON-LD dateModified | 30766 | 31c0086d7c17 | 1 |
-| 89 | https://www.nhs.uk/conditions/coronavirus-covid-19/ | 200 | 2026-11-30T15:46:54+00:00 | JSON-LD dateModified | 52270 | 32118c15d8a6 | 1 |
-| 90 | https://www.nhs.uk/conditions/cough/ | 200 | 2026-07-23T12:52:31+00:00 | JSON-LD dateModified | 34807 | 2a43c0383a2c | 1 |
-| 91 | https://www.nhs.uk/conditions/cystic-fibrosis/ | 200 | 2025-03-14T11:41:32+00:00 | JSON-LD dateModified | 49125 | 234af9ee2c14 | 1 |
-| 92 | https://www.nhs.uk/conditions/dengue/ | 200 | 2026-08-14T13:33:10+00:00 | JSON-LD dateModified | 39000 | cc06b73e472a | 1 |
-| 93 | https://www.nhs.uk/conditions/diarrhoea-and-vomiting/ | 200 | 2026-07-09T14:49:00+00:00 | JSON-LD dateModified | 48472 | 0c98414860d5 | 1 |
-| 94 | https://www.nhs.uk/conditions/diphtheria/ | 200 | 2026-01-01T13:11:54+00:00 | JSON-LD dateModified | 33101 | bc6efd23af7e | 1 |
-| 95 | https://www.nhs.uk/conditions/downs-syndrome/ | 200 | 2026-10-28T13:36:40+00:00 | JSON-LD dateModified | 28290 | 6146e2c77dab | 1 |
-| 96 | https://www.nhs.uk/conditions/eating-disorders/ | 200 | 2024-11-12T16:29:03+00:00 | JSON-LD dateModified | 38233 | 1c7b40a060ba | 1 |
-| 97 | https://www.nhs.uk/conditions/epilepsy/ | 200 | 2026-07-03T08:03:24+00:00 | JSON-LD dateModified | 63245 | ab132ccb4d74 | 1 |
-| 98 | https://www.nhs.uk/conditions/falls/ | 200 | 2025-03-19T16:53:14+00:00 | JSON-LD dateModified | 43616 | 46c64f6a8236 | 1 |
-| 99 | https://www.nhs.uk/conditions/fever-in-adults/ | 200 | 2026-10-21T10:53:28+00:00 | JSON-LD dateModified | 32353 | 9df5ec458319 | 1 |
-| 100 | https://www.nhs.uk/conditions/flu/ | 200 | 2026-09-15T09:49:06+00:00 | JSON-LD dateModified | 43214 | 36867ea944ed | 1 |
-| 101 | https://www.nhs.uk/conditions/gestational-diabetes/ | 200 | 2026-06-25T15:32:38+00:00 | JSON-LD dateModified | 31659 | f6cb2fcd56de | 1 |
-| 102 | https://www.nhs.uk/conditions/glaucoma/ | 200 | 2026-08-27T09:39:58+00:00 | JSON-LD dateModified | 46029 | f4d6fdd9b63a | 1 |
-| 103 | https://www.nhs.uk/conditions/haemophilia/ | 200 | 2026-11-03T10:24:40+00:00 | JSON-LD dateModified | 54509 | 6cc04f2bf84b | 1 |
-| 104 | https://www.nhs.uk/conditions/headaches/ | 200 | 2026-07-09T14:38:45+00:00 | JSON-LD dateModified | 36962 | 7234d20a0919 | 1 |
-| 105 | https://www.nhs.uk/conditions/hearing-loss/ | 200 | 2026-10-23T09:55:25+00:00 | JSON-LD dateModified | 39846 | 1aaf085844cf | 1 |
-| 106 | https://www.nhs.uk/conditions/heart-attack/ | 200 | 2026-11-18T11:35:42+00:00 | JSON-LD dateModified | 45810 | e16acc2f899e | 1 |
-| 107 | https://www.nhs.uk/conditions/heart-failure/ | 200 | 2026-09-08T14:47:34+00:00 | JSON-LD dateModified | 56349 | 4cda5da9cb4b | 1 |
-| 108 | https://www.nhs.uk/conditions/heartburn-and-acid-reflux/ | 200 | 2026-08-17T15:00:55+00:00 | JSON-LD dateModified | 41223 | 50802a54251a | 1 |
-| 109 | https://www.nhs.uk/conditions/hepatitis-b/ | 200 | 2026-07-21T09:45:21+00:00 | JSON-LD dateModified | 40292 | 8864f81ce30a | 1 |
-| 110 | https://www.nhs.uk/conditions/hepatitis-c/ | 200 | 2026-08-17T15:15:25+00:00 | JSON-LD dateModified | 42104 | 57019088d9ee | 1 |
-| 111 | https://www.nhs.uk/conditions/herbal-medicines/ | 200 | 2026-08-11T09:18:12+00:00 | JSON-LD dateModified | 30766 | 31c0086d7c17 | 1 |
-| 112 | https://www.nhs.uk/conditions/high-blood-pressure/ | 200 | 2026-08-13T14:03:39+00:00 | JSON-LD dateModified | 45965 | 5fd43e0e57e6 | 1 |
-| 113 | https://www.nhs.uk/conditions/hiv-and-aids/ | 200 | 2026-11-26T17:53:19+00:00 | JSON-LD dateModified | 54332 | 366f201fa465 | 1 |
-| 114 | https://www.nhs.uk/conditions/infertility/ | 200 | 2026-05-19T14:32:30+00:00 | JSON-LD dateModified | 27319 | 336a3a9a24b0 | 1 |
-| 115 | https://www.nhs.uk/conditions/iron-deficiency-anaemia/ | 200 | 2026-10-23T09:47:47+00:00 | JSON-LD dateModified | 38529 | 97f578195147 | 1 |
-| 116 | https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/ | 200 | 2025-04-01T11:15:43+00:00 | JSON-LD dateModified | 24822 | ff4266ba9370 | 1 |
-| 117 | https://www.nhs.uk/conditions/jaundice-newborn/ | 200 | 2026-07-14T10:36:20+00:00 | JSON-LD dateModified | 38027 | a19dad3877b6 | 1 |
-| 118 | https://www.nhs.uk/conditions/kidney-disease/ | 200 | 2026-09-29T13:22:15+00:00 | JSON-LD dateModified | 29884 | bb0d1e38137c | 1 |
-| 119 | https://www.nhs.uk/conditions/kidney-stones/ | 200 | 2026-09-29T09:17:47+00:00 | JSON-LD dateModified | 38607 | 00adea66a835 | 1 |
-| 120 | https://www.nhs.uk/conditions/leukaemia-chronic-lymphocytic/ | 200 | 2026-09-15T12:31:32+00:00 | JSON-LD dateModified | 27698 | 27e735d9ecea | 1 |
-| 121 | https://www.nhs.uk/conditions/lung-cancer/ | 200 | 2026-09-03T11:15:05+00:00 | JSON-LD dateModified | 28164 | 58b29bd8b732 | 1 |
-| 122 | https://www.nhs.uk/conditions/lyme-disease/ | 200 | 2025-11-27T09:52:51+00:00 | JSON-LD dateModified | 50941 | c41b812633ae | 1 |
-| 123 | https://www.nhs.uk/conditions/malaria/ | 200 | 2025-12-19T10:36:55+00:00 | JSON-LD dateModified | 34022 | ad050798f425 | 1 |
-| 124 | https://www.nhs.uk/conditions/melanoma-skin-cancer/ | 200 | 2026-09-15T09:29:37+00:00 | JSON-LD dateModified | 36195 | eba47f663310 | 1 |
-| 125 | https://www.nhs.uk/conditions/meningitis/ | 200 | 2026-08-27T08:02:00+00:00 | JSON-LD dateModified | 56144 | 5ed4f0260c6e | 1 |
-| 126 | https://www.nhs.uk/conditions/migraine/ | 200 | 2026-06-12T14:08:52+00:00 | JSON-LD dateModified | 45984 | 1cde72ca4f5c | 1 |
-| 127 | https://www.nhs.uk/conditions/miscarriage/ | 200 | 2026-08-19T11:35:29+00:00 | JSON-LD dateModified | 47350 | fe34126a42c1 | 1 |
-| 128 | https://www.nhs.uk/conditions/multiple-sclerosis/ | 200 | 2026-09-30T07:11:14+00:00 | JSON-LD dateModified | 49437 | 5f4012d5b16b | 1 |
-| 129 | https://www.nhs.uk/conditions/nhs-health-check/ | 200 | 2026-06-09T13:36:58+00:00 | JSON-LD dateModified | 28305 | 7e6634062d6a | 1 |
-| 130 | https://www.nhs.uk/conditions/obsessive-compulsive-disorder-ocd/ | 200 | 2025-11-12T16:09:22+00:00 | JSON-LD dateModified | 32893 | 0d4d06eb1464 | 1 |
-| 131 | https://www.nhs.uk/conditions/osteoarthritis/ | 200 | 2026-06-25T14:49:38+00:00 | JSON-LD dateModified | 30147 | 4b0adce8b626 | 1 |
-| 132 | https://www.nhs.uk/conditions/parkinsons-disease/ | 200 | 2024-04-17T11:48:55+00:00 | JSON-LD dateModified | 35293 | 4d588bc94d92 | 1 |
-| 133 | https://www.nhs.uk/conditions/pneumonia/ | 200 | 2026-12-01T10:55:34+00:00 | JSON-LD dateModified | 41229 | f1651a8af5c4 | 1 |
-| 134 | https://www.nhs.uk/conditions/polio/ | 200 | 2026-01-22T15:57:23+00:00 | JSON-LD dateModified | 40889 | d61ef0202c59 | 1 |
-| 135 | https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/ | 200 | 2026-11-05T09:41:15+00:00 | JSON-LD dateModified | 45858 | bb3dcc5a49e7 | 1 |
-| 136 | https://www.nhs.uk/conditions/post-traumatic-stress-disorder-ptsd/ | 200 | 2026-11-12T14:57:18+00:00 | JSON-LD dateModified | 53840 | cb324db8a95c | 1 |
-| 137 | https://www.nhs.uk/conditions/pre-eclampsia/ | 200 | 2026-08-11T07:25:23+00:00 | JSON-LD dateModified | 41234 | 28fd18cc3bbd | 1 |
-| 138 | https://www.nhs.uk/conditions/prostate-cancer/ | 200 | 2025-08-08T14:25:28+00:00 | JSON-LD dateModified | 29720 | 2f20e7315675 | 1 |
-| 139 | https://www.nhs.uk/conditions/psoriasis/ | 200 | 2026-08-17T09:58:40+00:00 | JSON-LD dateModified | 59737 | f2626b369093 | 1 |
-| 140 | https://www.nhs.uk/conditions/rabies/ | 200 | 2026-08-05T12:55:44+00:00 | JSON-LD dateModified | 47770 | 8c327fb6c2d6 | 1 |
-| 141 | https://www.nhs.uk/conditions/rheumatoid-arthritis/ | 200 | 2026-05-13T09:45:59+00:00 | JSON-LD dateModified | 28692 | 5926f6d49af5 | 1 |
-| 142 | https://www.nhs.uk/conditions/schizophrenia/ | 200 | 2025-11-12T15:48:06+00:00 | JSON-LD dateModified | 29000 | 35eba83f76af | 1 |
-| 143 | https://www.nhs.uk/conditions/self-harm/ | 200 | 2026-09-10T11:26:14+00:00 | JSON-LD dateModified | 30271 | 7ba23e505833 | 1 |
-| 144 | https://www.nhs.uk/conditions/sexually-transmitted-infections-stis/ | 200 | 2026-08-19T09:52:24+00:00 | JSON-LD dateModified | 35169 | 3dacf2f8c43e | 1 |
-| 145 | https://www.nhs.uk/conditions/stomach-ache/ | 200 | 2026-10-23T16:41:34+00:00 | JSON-LD dateModified | 33807 | 1afe6d8b3c02 | 1 |
-| 146 | https://www.nhs.uk/conditions/stroke/ | 200 | 2024-09-19T14:04:54+00:00 | JSON-LD dateModified | 31464 | 022be79a49ab | 1 |
-| 147 | https://www.nhs.uk/conditions/tetanus/ | 200 | 2026-09-04T09:06:20+00:00 | JSON-LD dateModified | 36989 | e7d05877fd8a | 1 |
-| 148 | https://www.nhs.uk/conditions/thalassaemia/ | 200 | 2026-11-03T15:03:27+00:00 | JSON-LD dateModified | 30459 | 3b6dcb79dde8 | 1 |
-| 149 | https://www.nhs.uk/conditions/tuberculosis-tb/ | 200 | 2026-09-14T07:27:50+00:00 | JSON-LD dateModified | 41245 | 2f56ec8a519e | 1 |
-| 150 | https://www.nhs.uk/conditions/type-1-diabetes/ | 200 | 2024-11-12T10:57:42+00:00 | JSON-LD dateModified | 40837 | 7afe6d08e304 | 1 |
-| 151 | https://www.nhs.uk/conditions/type-2-diabetes/ | 200 | 2026-10-23T09:52:13+00:00 | JSON-LD dateModified | 34180 | 9863290436cf | 1 |
-| 152 | https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/ | 200 | 2026-11-03T17:59:34+00:00 | JSON-LD dateModified | 39432 | e315ead3295d | 1 |
-| 153 | https://www.nhs.uk/conditions/urinary-tract-infections-utis/ | 200 | 2026-09-29T13:20:13+00:00 | JSON-LD dateModified | 55142 | 18ce1f479b88 | 1 |
-| 154 | https://www.nhs.uk/conditions/vaccinations/ | 200 | 2026-12-01T09:08:25+00:00 | JSON-LD dateModified | 50204 | a3a250ef7d38 | 1 |
-| 155 | https://www.nhs.uk/conditions/vascular-dementia/ | 200 | 2025-07-09T20:56:25+00:00 | JSON-LD dateModified | 37907 | a549074f3e4b | 1 |
-| 156 | https://www.nhs.uk/conditions/whooping-cough/ | 200 | 2026-12-01T09:13:47+00:00 | JSON-LD dateModified | 43884 | 8b7f00944bef | 1 |
-| 157 | https://www.nhs.uk/mental-health/conditions/depression-in-adults/ | 200 | 2026-04-09T13:56:28+00:00 | JSON-LD dateModified | 27344 | 1d7bad0b04dc | 1 |
-| 158 | https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/ | 200 | 2026-05-19T12:48:43+00:00 | JSON-LD dateModified | 49277 | 8bc5a3ec0687 | 1 |
-| 159 | https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/ | 200 | 2026-08-11T09:18:12+00:00 | JSON-LD dateModified | 30766 | 31c0086d7c17 | 6 |
-| 160 | https://www.nice.org.uk/guidance/cg113/chapter/recommendations | 200 | 2020-06-15 | NICE "Last updated" (datetime attribute) | 101401 | 27a98a823c77 | 1 |
-| 161 | https://www.nice.org.uk/guidance/cg115/chapter/recommendations | 200 | 2014-10-21 | NICE "Last updated" (datetime attribute) | 101643 | f5eba56b53b6 | 1 |
-| 162 | https://www.nice.org.uk/guidance/cg128/chapter/recommendations | 200 | 2017-12-20 | NICE "Last updated" (datetime attribute) | 85533 | 501b7e2aa765 | 1 |
-| 163 | https://www.nice.org.uk/guidance/cg140/chapter/recommendations | 200 | 2016-08-03 | NICE "Last updated" (datetime attribute) | 35866 | ce4fe3f97ebe | 1 |
-| 164 | https://www.nice.org.uk/guidance/cg150/chapter/recommendations | 200 | 2025-06-03 | NICE "Last updated" (datetime attribute) | 77967 | 27b69acd3dfe | 2 |
-| 165 | https://www.nice.org.uk/guidance/cg153/chapter/recommendations | 200 | 2017-09-01 | NICE "Last updated" (datetime attribute) | 130169 | 133462636c3a | 1 |
-| 166 | https://www.nice.org.uk/guidance/cg162 | 200 | 2013-06-12 | NICE "Published" (datetime attribute) | 9909 | 1c22e24d8f06 | 1 |
-| 167 | https://www.nice.org.uk/guidance/cg178/chapter/recommendations | 200 | 2026-09-04 | NICE "Last updated" (datetime attribute) | 104779 | 8072fb2ce0af | 1 |
-| 168 | https://www.nice.org.uk/guidance/cg183/chapter/recommendations | 200 | 2014-09-03 | NICE "Published" (datetime attribute) | 51521 | ca8aa5dfaa42 | 1 |
-| 169 | https://www.nice.org.uk/guidance/cg184/chapter/recommendations | 200 | 2019-10-18 | NICE "Last updated" (datetime attribute) | 66845 | 89be01dc912b | 1 |
-| 170 | https://www.nice.org.uk/guidance/cg185/chapter/recommendations | 200 | 2025-09-02 | NICE "Last updated" (datetime attribute) | 158792 | 78fcb72a1f16 | 1 |
-| 171 | https://www.nice.org.uk/guidance/cg189 | 200 | 2023-07-26 | NICE "Last updated" (datetime attribute) | 11272 | fe54c394d8be | 1 |
-| 172 | https://www.nice.org.uk/guidance/cg31/chapter/recommendations | 200 | 2005-11-29 | NICE "Published" (datetime attribute) | 107022 | 080fa817c3de | 1 |
-| 173 | https://www.nice.org.uk/guidance/cg32/chapter/recommendations | 200 | 2017-08-04 | NICE "Last updated" (datetime attribute) | 107258 | 0e970eb28f38 | 1 |
-| 174 | https://www.nice.org.uk/guidance/cg57/chapter/recommendations | 200 | 2025-09-22 | NICE "Last updated" (datetime attribute) | 83302 | 2dc8e086b6c8 | 1 |
-| 175 | https://www.nice.org.uk/guidance/cg61/chapter/recommendations | 200 | 2017-04-04 | NICE "Last updated" (datetime attribute) | 41040 | e5978c3233d2 | 1 |
-| 176 | https://www.nice.org.uk/guidance/cg95/chapter/recommendations | 200 | 2016-11-30 | NICE "Last updated" (datetime attribute) | 87063 | 090f39d21476 | 1 |
-| 177 | https://www.nice.org.uk/guidance/cg97/chapter/recommendations | 200 | 2015-06-03 | NICE "Last updated" (datetime attribute) | 63214 | 2d54dfd1aa10 | 1 |
-| 178 | https://www.nice.org.uk/guidance/cg98 | 200 | 2023-10-31 | NICE "Last updated" (datetime attribute) | 22211 | ca3f6edc73d0 | 1 |
-| 179 | https://www.nice.org.uk/guidance/ng100/chapter/recommendations | 200 | 2020-10-12 | NICE "Last updated" (datetime attribute) | 97893 | 1e3475ea7386 | 1 |
-| 180 | https://www.nice.org.uk/guidance/ng101/chapter/recommendations | 200 | 2025-04-14 | NICE "Last updated" (datetime attribute) | 280516 | 6c65cf1f8f82 | 1 |
-| 181 | https://www.nice.org.uk/guidance/ng105/chapter/recommendations | 200 | 2018-09-10 | NICE "Published" (datetime attribute) | 98116 | 18d0bc0084a1 | 1 |
-| 182 | https://www.nice.org.uk/guidance/ng106/chapter/recommendations | 200 | 2025-09-03 | NICE "Last updated" (datetime attribute) | 108661 | 9141e54968f0 | 1 |
-| 183 | https://www.nice.org.uk/guidance/ng109/chapter/recommendations | 200 | 2018-10-31 | NICE "Published" (datetime attribute) | 58208 | 6d9a05b4a2ad | 1 |
-| 184 | https://www.nice.org.uk/guidance/ng115/chapter/recommendations | 200 | 2019-07-26 | NICE "Last updated" (datetime attribute) | 240569 | 6a6fe45891e8 | 1 |
-| 185 | https://www.nice.org.uk/guidance/ng116/chapter/recommendations | 200 | 2018-12-05 | NICE "Published" (datetime attribute) | 93483 | f85081b4af2e | 1 |
-| 186 | https://www.nice.org.uk/guidance/ng118/chapter/recommendations | 200 | 2019-01-08 | NICE "Published" (datetime attribute) | 92559 | 7f39bcb9ab52 | 1 |
-| 187 | https://www.nice.org.uk/guidance/ng12/chapter/recommendations | 200 | 2026-04-15 | NICE "Last updated" (datetime attribute) | 144790 | a9a224f6e869 | 3 |
-| 188 | https://www.nice.org.uk/guidance/ng120/chapter/recommendations | 200 | 2019-02-07 | NICE "Published" (datetime attribute) | 44924 | 5e9440ea0229 | 1 |
-| 189 | https://www.nice.org.uk/guidance/ng122/chapter/recommendations | 200 | 2024-03-08 | NICE "Last updated" (datetime attribute) | 28160 | c5822d11ca84 | 1 |
-| 190 | https://www.nice.org.uk/guidance/ng126/chapter/recommendations | 200 | 2026-06-17 | NICE "Last updated" (datetime attribute) | 34292 | 3f0058d4530c | 1 |
-| 191 | https://www.nice.org.uk/guidance/ng128/chapter/recommendations | 200 | 2022-04-13 | NICE "Last updated" (datetime attribute) | 115659 | 868171c6fadc | 1 |
-| 192 | https://www.nice.org.uk/guidance/ng131/chapter/recommendations | 200 | 2021-12-15 | NICE "Last updated" (datetime attribute) | 162147 | 68d8710a5f63 | 1 |
-| 193 | https://www.nice.org.uk/guidance/ng133/chapter/recommendations | 200 | 2023-04-17 | NICE "Last updated" (datetime attribute) | 171001 | 6517c89d16a0 | 1 |
-| 194 | https://www.nice.org.uk/guidance/ng136/chapter/recommendations | 200 | 2026-02-26 | NICE "Last updated" (datetime attribute) | 142586 | 8b502c24277f | 1 |
-| 195 | https://www.nice.org.uk/guidance/ng14/chapter/recommendations | 200 | 2022-07-27 | NICE "Last updated" (datetime attribute) | 95688 | 0b4ee95affa1 | 1 |
-| 196 | https://www.nice.org.uk/guidance/ng143/chapter/recommendations | 200 | 2021-11-26 | NICE "Last updated" (datetime attribute) | 113618 | a2eeac346cfa | 1 |
-| 197 | https://www.nice.org.uk/guidance/ng145/chapter/recommendations | 200 | 2023-10-12 | NICE "Last updated" (datetime attribute) | 108502 | 615e4ce6bc7c | 1 |
-| 198 | https://www.nice.org.uk/guidance/ng148/chapter/recommendations | 200 | 2024-10-16 | NICE "Last updated" (datetime attribute) | 75992 | d83673a181b6 | 1 |
-| 199 | https://www.nice.org.uk/guidance/ng158/chapter/recommendations | 200 | 2023-08-02 | NICE "Last updated" (datetime attribute) | 161251 | 5b2a1aa26af1 | 2 |
-| 200 | https://www.nice.org.uk/guidance/ng17/chapter/recommendations | 200 | 2022-08-17 | NICE "Last updated" (datetime attribute) | 194572 | 6c7182cdbd5d | 1 |
-| 201 | https://www.nice.org.uk/guidance/ng185/chapter/recommendations | 200 | 2020-11-18 | NICE "Published" (datetime attribute) | 167666 | 8820d7995de7 | 1 |
-| 202 | https://www.nice.org.uk/guidance/ng193/chapter/recommendations | 200 | 2021-04-07 | NICE "Published" (datetime attribute) | 62065 | b8f45c1d4c0a | 1 |
-| 203 | https://www.nice.org.uk/guidance/ng194/chapter/recommendations | 200 | 2026-06-09 | NICE "Last updated" (datetime attribute) | 140894 | fd7e5ba21cc5 | 1 |
-| 204 | https://www.nice.org.uk/guidance/ng196/chapter/recommendations | 200 | 2021-06-30 | NICE "Last updated" (datetime attribute) | 130176 | 00c14b7092db | 1 |
-| 205 | https://www.nice.org.uk/guidance/ng198/chapter/recommendations | 200 | 2026-08-03 | NICE "Last updated" (datetime attribute) | 108535 | d6aec77de4dd | 1 |
-| 206 | https://www.nice.org.uk/guidance/ng201/chapter/recommendations | 200 | 2021-08-19 | NICE "Published" (datetime attribute) | 176208 | 5df552cdbaa0 | 1 |
-| 207 | https://www.nice.org.uk/guidance/ng203/chapter/recommendations | 200 | 2021-11-24 | NICE "Last updated" (datetime attribute) | 235124 | b3dedaad89ca | 1 |
-| 208 | https://www.nice.org.uk/guidance/ng209/chapter/recommendations | 200 | 2025-02-04 | NICE "Last updated" (datetime attribute) | 39562 | 18c265c10a3c | 1 |
-| 209 | https://www.nice.org.uk/guidance/ng220/chapter/recommendations | 200 | 2026-08-26 | NICE "Last updated" (datetime attribute) | 131387 | 6de1ae140cd1 | 1 |
-| 210 | https://www.nice.org.uk/guidance/ng222/chapter/recommendations | 200 | 2022-06-29 | NICE "Published" (datetime attribute) | 262544 | bd9f822c7619 | 1 |
-| 211 | https://www.nice.org.uk/guidance/ng225/chapter/recommendations | 200 | 2022-09-07 | NICE "Published" (datetime attribute) | 144166 | aed918b3160a | 1 |
-| 212 | https://www.nice.org.uk/guidance/ng226/chapter/recommendations | 200 | 2022-10-19 | NICE "Published" (datetime attribute) | 61317 | b9509b882d63 | 1 |
-| 213 | https://www.nice.org.uk/guidance/ng23/chapter/recommendations | 200 | 2026-04-15 | NICE "Last updated" (datetime attribute) | 155489 | 8509d03701e9 | 1 |
-| 214 | https://www.nice.org.uk/guidance/ng232/chapter/recommendations | 200 | 2023-05-18 | NICE "Published" (datetime attribute) | 162963 | 8f71526f8f8c | 1 |
-| 215 | https://www.nice.org.uk/guidance/ng236/chapter/recommendations | 200 | 2023-10-18 | NICE "Published" (datetime attribute) | 190022 | 07ee3c64df4f | 1 |
-| 216 | https://www.nice.org.uk/guidance/ng238/chapter/recommendations | 200 | 2023-12-14 | NICE "Published" (datetime attribute) | 151740 | ae2cf01ec828 | 1 |
-| 217 | https://www.nice.org.uk/guidance/ng240/chapter/recommendations | 200 | 2024-03-19 | NICE "Published" (datetime attribute) | 220004 | 262898f9e3fe | 1 |
-| 218 | https://www.nice.org.uk/guidance/ng245/chapter/recommendations | 200 | 2024-11-27 | NICE "Published" (datetime attribute) | 129293 | e3b39dcbbf9d | 1 |
-| 219 | https://www.nice.org.uk/guidance/ng246/chapter/Behavioural-overweight-and-obesity-management-interventions | 200 | 2026-01-08 | NICE "Last updated" (datetime attribute) | 72350 | 041fa58ea9ee | 1 |
-| 220 | https://www.nice.org.uk/guidance/ng246/chapter/General-principles-of-care | 200 | 2026-01-08 | NICE "Last updated" (datetime attribute) | 45696 | 4beed5410e52 | 1 |
-| 221 | https://www.nice.org.uk/guidance/ng246/chapter/recommendations | 200 | 2026-01-08 | NICE "Last updated" (datetime attribute) | 68058 | d16ec99295cb | 1 |
-| 222 | https://www.nice.org.uk/guidance/ng249/chapter/recommendations | 200 | 2025-04-29 | NICE "Published" (datetime attribute) | 89255 | da9ab9d07e14 | 1 |
-| 223 | https://www.nice.org.uk/guidance/ng25/chapter/recommendations | 200 | 2022-06-10 | NICE "Last updated" (datetime attribute) | 89278 | ea13f10d240d | 1 |
-| 224 | https://www.nice.org.uk/guidance/ng250/chapter/recommendations | 200 | 2025-09-02 | NICE "Published" (datetime attribute) | 133154 | 3fb6ebb35c1a | 1 |
-| 225 | https://www.nice.org.uk/guidance/ng253/chapter/Antibiotic-therapy-intravenous-fluid-and-oxygen | 200 | 2026-09-23 | NICE "Last updated" (datetime attribute) | 34880 | 48bf61691a31 | 1 |
-| 226 | https://www.nice.org.uk/guidance/ng253/chapter/Could-this-be-sepsis | 200 | 2026-09-23 | NICE "Last updated" (datetime attribute) | 45001 | 14eee4c63790 | 1 |
-| 227 | https://www.nice.org.uk/guidance/ng28 | 200 | 2026-02-18 | NICE "Last updated" (datetime attribute) | 26812 | 7e123c4ae4b4 | 1 |
-| 228 | https://www.nice.org.uk/guidance/ng28/chapter/Further-medication | 200 | 2026-02-18 | NICE "Last updated" (datetime attribute) | 86349 | 321bc7097975 | 1 |
-| 229 | https://www.nice.org.uk/guidance/ng3/chapter/recommendations | 200 | 2020-12-16 | NICE "Last updated" (datetime attribute) | 121475 | eb5c0db7cf82 | 1 |
-| 230 | https://www.nice.org.uk/guidance/ng31/chapter/recommendations | 200 | 2015-12-16 | NICE "Published" (datetime attribute) | 68345 | 2cc3671dda07 | 1 |
-| 231 | https://www.nice.org.uk/guidance/ng33/chapter/recommendations | 200 | 2024-02-16 | NICE "Last updated" (datetime attribute) | 364445 | ddce6ee2b890 | 1 |
-| 232 | https://www.nice.org.uk/guidance/ng51 | 200 | 2024-03-19 | NICE "Last updated" (datetime attribute) | 10568 | 07123b9e43d8 | 1 |
-| 233 | https://www.nice.org.uk/guidance/ng59/chapter/recommendations | 200 | 2026-07-29 | NICE "Last updated" (datetime attribute) | 51960 | 977555a89c9e | 1 |
-| 234 | https://www.nice.org.uk/guidance/ng69/chapter/recommendations | 200 | 2020-12-16 | NICE "Last updated" (datetime attribute) | 133972 | bbf46e326e56 | 1 |
-| 235 | https://www.nice.org.uk/guidance/ng70/chapter/recommendations | 200 | 2017-06-30 | NICE "Published" (datetime attribute) | 57152 | 29ff705e432f | 1 |
-| 236 | https://www.nice.org.uk/guidance/ng71/chapter/recommendations | 200 | 2017-07-19 | NICE "Published" (datetime attribute) | 91679 | 2bbba7cecdc6 | 1 |
-| 237 | https://www.nice.org.uk/guidance/ng73/chapter/recommendations | 200 | 2024-11-11 | NICE "Last updated" (datetime attribute) | 72734 | 8cd8543e110d | 1 |
-| 238 | https://www.nice.org.uk/guidance/ng77/chapter/recommendations | 200 | 2017-10-26 | NICE "Published" (datetime attribute) | 63006 | b87c2fe5f13f | 1 |
-| 239 | https://www.nice.org.uk/guidance/ng79/chapter/recommendations | 200 | 2017-10-27 | NICE "Published" (datetime attribute) | 42227 | 86c7aa1a6220 | 1 |
-| 240 | https://www.nice.org.uk/guidance/ng81/chapter/recommendations | 200 | 2022-01-26 | NICE "Last updated" (datetime attribute) | 103353 | c993489d0192 | 1 |
-| 241 | https://www.nice.org.uk/guidance/ng84/chapter/recommendations | 200 | 2018-01-26 | NICE "Published" (datetime attribute) | 42953 | a3b5af78805e | 1 |
-| 242 | https://www.nice.org.uk/guidance/ng87/chapter/recommendations | 200 | 2026-11-24 | NICE "Last updated" (datetime attribute) | 135458 | c2935c781737 | 1 |
-| 243 | https://www.nice.org.uk/guidance/ng88/chapter/recommendations | 200 | 2026-07-07 | NICE "Last updated" (datetime attribute) | 70748 | 94cee3bf6253 | 1 |
-| 244 | https://www.nice.org.uk/guidance/ng9/chapter/recommendations | 200 | 2021-08-09 | NICE "Last updated" (datetime attribute) | 65050 | 745548503a78 | 1 |
-| 245 | https://www.nice.org.uk/guidance/ng95/chapter/recommendations | 200 | 2018-10-17 | NICE "Last updated" (datetime attribute) | 87701 | 0460cdfc1279 | 1 |
-| 246 | https://www.nice.org.uk/guidance/ng97/chapter/recommendations | 200 | 2018-06-20 | NICE "Published" (datetime attribute) | 127043 | 936d7390d56a | 2 |
-| 247 | https://www.nice.org.uk/guidance/ng98/chapter/recommendations | 200 | 2023-10-02 | NICE "Last updated" (datetime attribute) | 56548 | 3d59bf4d25d4 | 1 |
-| 248 | https://www.nice.org.uk/guidance/ph55/chapter/recommendations | 200 | 2014-10-22 | NICE "Published" (datetime attribute) | 97455 | ab11bf0fe5fe | 1 |
-| 249 | https://www.who.int/health-topics/neglected-tropical-diseases | 200 | 2021-07-27T08:40:14.0000000+00:00 | JSON-LD dateModified | 235257 | c2945425391c | 1 |
-| 250 | https://www.who.int/health-topics/traditional-complementary-and-integrative-medicine | 200 | 2019-11-25T11:09:19.0000000+00:00 | JSON-LD dateModified | 212879 | 59605aa7ff48 | 1 |
-| 251 | https://www.who.int/initiatives/who-global-centre-for-traditional-medicine | 200 | not visible | - | 426048 | 11f2434a0f30 | 1 |
-| 252 | https://www.who.int/news-room/fact-sheets/detail/ageing-and-health | 200 | 2025-10-01T14:32:18.0000000+00:00 | JSON-LD dateModified | 211950 | 3f3804522784 | 1 |
-| 253 | https://www.who.int/news-room/fact-sheets/detail/alcohol | 200 | 2024-06-28T20:16:24.0000000+00:00 | JSON-LD dateModified | 206222 | a4b71831f6ea | 1 |
-| 254 | https://www.who.int/news-room/fact-sheets/detail/asbestos | 200 | 2026-08-11T13:24:00.0000000+00:00 | JSON-LD dateModified | 209457 | 24505f86ad79 | 1 |
-| 255 | https://www.who.int/news-room/fact-sheets/detail/asthma | 200 | 2026-04-28T11:41:49.0000000+00:00 | JSON-LD dateModified | 212577 | c7367f2dad88 | 1 |
-| 256 | https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder | 200 | 2026-09-11T14:02:34.0000000+00:00 | JSON-LD dateModified | 211253 | 773ed3b6f671 | 1 |
-| 257 | https://www.who.int/news-room/fact-sheets/detail/burns | 200 | 2026-10-21T09:28:00.0000000+00:00 | JSON-LD dateModified | 203643 | e6f54651a1a7 | 1 |
-| 258 | https://www.who.int/news-room/fact-sheets/detail/cancer | 200 | 2026-07-03T07:41:17.0000000+00:00 | JSON-LD dateModified | 216816 | 369943d065ce | 1 |
-| 259 | https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds) | 200 | 2025-07-31T14:30:04.0000000+00:00 | JSON-LD dateModified | 210755 | c6cae70c8b73 | 1 |
-| 260 | https://www.who.int/news-room/fact-sheets/detail/cervical-cancer | 200 | 2026-11-10T15:08:43.0000000+00:00 | JSON-LD dateModified | 214843 | 6d295d59ad02 | 1 |
-| 261 | https://www.who.int/news-room/fact-sheets/detail/child-mortality-under-5-years | 200 | 2026-05-01T14:24:42.0000000+00:00 | JSON-LD dateModified | 193584 | 99b9fcd38e4a | 1 |
-| 262 | https://www.who.int/news-room/fact-sheets/detail/cholera | 200 | 2026-09-29T21:12:00.0000000+00:00 | JSON-LD dateModified | 220303 | de14f7960161 | 1 |
-| 263 | https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd) | 200 | 2026-06-10T10:16:14.0000000+00:00 | JSON-LD dateModified | 217186 | 6e48ee19be5d | 1 |
-| 264 | https://www.who.int/news-room/fact-sheets/detail/congenital-anomalies | 200 | 2023-02-27T22:00:00.0000000+00:00 | JSON-LD dateModified | 205832 | 4fb4cb18dd1d | 1 |
-| 265 | https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19) | 200 | 2025-11-27T13:40:03.0000000+00:00 | JSON-LD dateModified | 215928 | 1f3381b3d209 | 1 |
-| 266 | https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss | 200 | 2026-03-03T10:31:51.0000000+00:00 | JSON-LD dateModified | 208623 | d292bcf4cf5c | 1 |
-| 267 | https://www.who.int/news-room/fact-sheets/detail/dementia | 200 | 2026-10-26T09:29:48.0000000+00:00 | JSON-LD dateModified | 219660 | 346ac3f06099 | 1 |
-| 268 | https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue | 200 | 2025-08-21T11:43:34.0000000+00:00 | JSON-LD dateModified | 228557 | 3d83b706d23d | 1 |
-| 269 | https://www.who.int/news-room/fact-sheets/detail/depression | 200 | 2026-09-11T15:48:43.0000000+00:00 | JSON-LD dateModified | 212208 | c309da570299 | 1 |
-| 270 | https://www.who.int/news-room/fact-sheets/detail/diabetes | 200 | 2026-11-11T15:25:32.0000000+00:00 | JSON-LD dateModified | 215558 | e7dd1b0352cc | 3 |
-| 271 | https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease | 200 | 2024-03-07T13:44:00.0000000+00:00 | JSON-LD dateModified | 211405 | 3aaecc539f2a | 1 |
-| 272 | https://www.who.int/news-room/fact-sheets/detail/diphtheria | 200 | 2026-07-15T00:00:00.0000000+00:00 | JSON-LD dateModified | 205974 | 43849125f3ba | 1 |
-| 273 | https://www.who.int/news-room/fact-sheets/detail/drowning | 200 | 2026-05-01T16:23:16.0000000+00:00 | JSON-LD dateModified | 201864 | e60bbc325cc6 | 1 |
-| 274 | https://www.who.int/news-room/fact-sheets/detail/epilepsy | 200 | 2024-02-07T15:04:00.0000000+00:00 | JSON-LD dateModified | 206971 | 78283fb6f612 | 1 |
-| 275 | https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation | 200 | 2025-01-31T14:44:00.0000000+00:00 | JSON-LD dateModified | 206648 | aefe811dd86d | 1 |
-| 276 | https://www.who.int/news-room/fact-sheets/detail/headache-disorders | 200 | 2025-10-24T15:40:59.0000000+00:00 | JSON-LD dateModified | 201994 | fc88a11a4b5f | 2 |
-| 277 | https://www.who.int/news-room/fact-sheets/detail/heart-attack | 200 | 2026-09-10T04:00:00.0000000+00:00 | JSON-LD dateModified | 208215 | 7e1d68963e09 | 1 |
-| 278 | https://www.who.int/news-room/fact-sheets/detail/hepatitis-b | 200 | 2026-07-28T15:55:59.0000000+00:00 | JSON-LD dateModified | 218559 | 96daa05c046d | 1 |
-| 279 | https://www.who.int/news-room/fact-sheets/detail/hepatitis-c | 200 | 2026-07-28T14:05:12.0000000+00:00 | JSON-LD dateModified | 223116 | 2ba23e353335 | 1 |
-| 280 | https://www.who.int/news-room/fact-sheets/detail/hiv-aids | 200 | 2026-07-27T17:01:00.0000000+00:00 | JSON-LD dateModified | 212067 | 93b23809b47e | 1 |
-| 281 | https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health | 200 | 2025-12-16T16:26:47.0000000+00:00 | JSON-LD dateModified | 221746 | 66ea2df6d25b | 1 |
-| 282 | https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer | 200 | 2024-03-05T05:00:00.0000000+00:00 | JSON-LD dateModified | 216859 | 48b5dbfdd0fa | 1 |
-| 283 | https://www.who.int/news-room/fact-sheets/detail/immunization-coverage | 200 | 2026-07-15T00:00:00.0000000+00:00 | JSON-LD dateModified | 208738 | c1a157a599ff | 1 |
-| 284 | https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding | 200 | 2026-08-04T09:32:11.0000000+00:00 | JSON-LD dateModified | 220776 | ffc18ef572c3 | 1 |
-| 285 | https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal) | 200 | 2025-02-28T10:36:00.0000000+00:00 | JSON-LD dateModified | 217043 | 18a88eaf8b2a | 1 |
-| 286 | https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health | 200 | 2026-06-10T09:00:41.0000000+00:00 | JSON-LD dateModified | 201190 | 23a97a86044b | 1 |
-| 287 | https://www.who.int/news-room/fact-sheets/detail/low-back-pain | 200 | 2023-06-19T04:00:00.0000000+00:00 | JSON-LD dateModified | 211136 | 62470cd1ced9 | 1 |
-| 288 | https://www.who.int/news-room/fact-sheets/detail/lung-cancer | 200 | 2026-04-16T07:11:46.0000000+00:00 | JSON-LD dateModified | 197613 | c1f5e554fc4d | 1 |
-| 289 | https://www.who.int/news-room/fact-sheets/detail/malaria | 200 | 2025-12-04T09:00:00.0000000+00:00 | JSON-LD dateModified | 223750 | cad5907973c6 | 1 |
-| 290 | https://www.who.int/news-room/fact-sheets/detail/malnutrition | 200 | 2024-03-01T00:00:00.0000000+00:00 | JSON-LD dateModified | 210722 | cb88f13cc8e2 | 1 |
-| 291 | https://www.who.int/news-room/fact-sheets/detail/measles | 200 | 2026-11-27T17:00:00.0000000+00:00 | JSON-LD dateModified | 210605 | 165e9f34ee22 | 1 |
-| 292 | https://www.who.int/news-room/fact-sheets/detail/meningitis | 200 | 2026-09-29T21:00:00.0000000+00:00 | JSON-LD dateModified | 228673 | dd65f2909118 | 1 |
-| 293 | https://www.who.int/news-room/fact-sheets/detail/mental-disorders | 200 | 2026-09-11T15:00:56.0000000+00:00 | JSON-LD dateModified | 222387 | 276853d4c8c7 | 2 |
-| 294 | https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis | 200 | 2023-08-07T04:00:00.0000000+00:00 | JSON-LD dateModified | 205107 | 14ad5c286a61 | 1 |
-| 295 | https://www.who.int/news-room/fact-sheets/detail/musculoskeletal-conditions | 200 | 2022-07-14T19:04:29.0000000+00:00 | JSON-LD dateModified | 210733 | 377dba0e8a34 | 2 |
-| 296 | https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight | 200 | 2026-10-07T07:00:00.0000000+00:00 | JSON-LD dateModified | 224594 | 27a91ac2d0d7 | 1 |
-| 297 | https://www.who.int/news-room/fact-sheets/detail/palliative-care | 200 | 2020-08-05T10:56:35.0000000+00:00 | JSON-LD dateModified | 206905 | 4b5b98e004fa | 1 |
-| 298 | https://www.who.int/news-room/fact-sheets/detail/parkinson-disease | 200 | 2023-08-09T18:00:00.0000000+00:00 | JSON-LD dateModified | 201973 | 883ee2783510 | 1 |
-| 299 | https://www.who.int/news-room/fact-sheets/detail/pneumonia | 200 | 2022-11-11T14:00:00.0000000+00:00 | JSON-LD dateModified | 202975 | 16c911edeaee | 1 |
-| 300 | https://www.who.int/news-room/fact-sheets/detail/poliomyelitis | 200 | 2025-04-02T13:17:00.0000000+00:00 | JSON-LD dateModified | 206612 | 680275af632e | 1 |
-| 301 | https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome | 200 | 2026-01-22T13:13:56.0000000+00:00 | JSON-LD dateModified | 207148 | 9a741139ca22 | 1 |
-| 302 | https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder | 200 | 2026-09-11T19:37:42.0000000+00:00 | JSON-LD dateModified | 211358 | b6fcc36390da | 1 |
-| 303 | https://www.who.int/news-room/fact-sheets/detail/preterm-birth | 200 | 2023-05-10T22:01:00.0000000+00:00 | JSON-LD dateModified | 286118 | e2d221516767 | 1 |
-| 304 | https://www.who.int/news-room/fact-sheets/detail/rabies | 200 | 2026-09-17T21:00:00.0000000+00:00 | JSON-LD dateModified | 217298 | 09244c9b894c | 2 |
-| 305 | https://www.who.int/news-room/fact-sheets/detail/rheumatoid-arthritis | 200 | 2023-06-28T04:00:00.0000000+00:00 | JSON-LD dateModified | 207792 | 1ace044d9299 | 1 |
-| 306 | https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries | 200 | 2026-07-20T00:00:00.0000000+00:00 | JSON-LD dateModified | 204508 | 4e3ffd105e21 | 1 |
-| 307 | https://www.who.int/news-room/fact-sheets/detail/schizophrenia | 200 | 2026-09-11T16:59:13.0000000+00:00 | JSON-LD dateModified | 204244 | 4ca64d27e380 | 1 |
-| 308 | https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis) | 200 | 2026-11-19T18:00:24.0000000+00:00 | JSON-LD dateModified | 224284 | 3da24ec4f987 | 1 |
-| 309 | https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming | 200 | 2026-09-17T21:45:00.0000000+00:00 | JSON-LD dateModified | 221376 | e28e36105e80 | 1 |
-| 310 | https://www.who.int/news-room/fact-sheets/detail/stroke | 200 | 2025-12-19T08:32:02.0000000+00:00 | JSON-LD dateModified | 217664 | ba1c83b1146f | 1 |
-| 311 | https://www.who.int/news-room/fact-sheets/detail/suicide | 200 | 2026-11-03T14:40:12.0000000+00:00 | JSON-LD dateModified | 213182 | 659511435e39 | 1 |
-| 312 | https://www.who.int/news-room/fact-sheets/detail/tetanus | 200 | 2026-07-15T00:00:00.0000000+00:00 | JSON-LD dateModified | 200244 | dabc2b4014f7 | 1 |
-| 313 | https://www.who.int/news-room/fact-sheets/detail/tobacco | 200 | 2026-06-26T09:06:13.0000000+00:00 | JSON-LD dateModified | 216347 | 7eeffff36fbd | 1 |
-| 314 | https://www.who.int/news-room/fact-sheets/detail/trachoma | 200 | 2026-12-02T16:13:19.0000000+00:00 | JSON-LD dateModified | 200045 | d42ace1692d4 | 1 |
-| 315 | https://www.who.int/news-room/fact-sheets/detail/tuberculosis | 200 | 2026-11-12T13:00:00.0000000+00:00 | JSON-LD dateModified | 212576 | 8ead3037c002 | 1 |
-| 316 | https://www.who.int/news-room/fact-sheets/detail/typhoid | 200 | 2023-03-30T06:00:00.0000000+00:00 | JSON-LD dateModified | 196641 | 91b58b8601ee | 1 |
-| 317 | https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation | 200 | 2022-06-21T22:00:00.0000000+00:00 | JSON-LD dateModified | 197890 | 2d1d172ee364 | 1 |
+| 7 | https://medlineplus.gov/choking.html | 200 | October 16, 2024 | page text "last updated/reviewed" | 70254 | 0721e4d32041 | 1 |
+| 8 | https://medlineplus.gov/chronickidneydisease.html | 200 | September 21, 2025 | page text "last updated/reviewed" | 132022 | 8f82362b8763 | 1 |
+| 9 | https://medlineplus.gov/colorectalcancer.html | 200 | March 5, 2024 | page text "last updated/reviewed" | 184387 | f4109a8a5980 | 1 |
+| 10 | https://medlineplus.gov/copd.html | 200 | September 18, 2026 | page text "last updated/reviewed" | 166799 | 02e2111fc7e9 | 1 |
+| 11 | https://medlineplus.gov/dementia.html | 200 | March 19, 2025 | page text "last updated/reviewed" | 159745 | 30abc1da565d | 1 |
+| 12 | https://medlineplus.gov/depression.html | 200 | June 30, 2025 | page text "last updated/reviewed" | 171904 | 9f514d4e82b0 | 1 |
+| 13 | https://medlineplus.gov/diabetes.html | 200 | February 3, 2025 | page text "last updated/reviewed" | 183854 | ca1178464fa1 | 3 |
+| 14 | https://medlineplus.gov/diarrhea.html | 200 | June 1, 2025 | page text "last updated/reviewed" | 134534 | 57cd100b04f9 | 1 |
+| 15 | https://medlineplus.gov/eczema.html | 200 | June 15, 2025 | page text "last updated/reviewed" | 107469 | 8584e186d523 | 1 |
+| 16 | https://medlineplus.gov/epilepsy.html | 200 | January 9, 2026 | page text "last updated/reviewed" | 146883 | f7935c1af424 | 1 |
+| 17 | https://medlineplus.gov/erectiledysfunction.html | 200 | September 28, 2025 | page text "last updated/reviewed" | 90538 | 767a424bd234 | 1 |
+| 18 | https://medlineplus.gov/falls.html | 200 | October 20, 2026 | page text "last updated/reviewed" | 87006 | b86774d93417 | 1 |
+| 19 | https://medlineplus.gov/gerd.html | 200 | November 24, 2025 | page text "last updated/reviewed" | 113737 | 540010e28098 | 1 |
+| 20 | https://medlineplus.gov/glaucoma.html | 200 | January 13, 2025 | page text "last updated/reviewed" | 120605 | 653552da1c7b | 1 |
+| 21 | https://medlineplus.gov/heartfailure.html | 200 | March 11, 2025 | page text "last updated/reviewed" | 158300 | 5542054c7cec | 1 |
+| 22 | https://medlineplus.gov/highbloodpressure.html | 200 | January 22, 2026 | page text "last updated/reviewed" | 178573 | 163f67722832 | 1 |
+| 23 | https://medlineplus.gov/irritablebowelsyndrome.html | 200 | November 18, 2025 | page text "last updated/reviewed" | 117109 | 1b3f61f9aa1b | 1 |
+| 24 | https://medlineplus.gov/kidneystones.html | 200 | July 25, 2025 | page text "last updated/reviewed" | 115798 | 9b01a16152fc | 1 |
+| 25 | https://medlineplus.gov/migraine.html | 200 | November 20, 2025 | page text "last updated/reviewed" | 123808 | f43a58a24ac7 | 1 |
+| 26 | https://medlineplus.gov/miscarriage.html | 200 | July 2, 2025 | page text "last updated/reviewed" | 107909 | 1a9d97932143 | 1 |
+| 27 | https://medlineplus.gov/osteoarthritis.html | 200 | January 8, 2024 | page text "last updated/reviewed" | 110712 | 38e3a6b0a32f | 1 |
+| 28 | https://medlineplus.gov/osteoporosis.html | 200 | September 30, 2025 | page text "last updated/reviewed" | 140272 | 9161fba53865 | 1 |
+| 29 | https://medlineplus.gov/ovariancancer.html | 200 | August 3, 2026 | page text "last updated/reviewed" | 146464 | 86a633af80c8 | 1 |
+| 30 | https://medlineplus.gov/pancreaticcancer.html | 200 | September 27, 2025 | page text "last updated/reviewed" | 138643 | 38bb69eca025 | 1 |
+| 31 | https://medlineplus.gov/parkinsonsdisease.html | 200 | September 29, 2025 | page text "last updated/reviewed" | 129111 | 6062a819b538 | 1 |
+| 32 | https://medlineplus.gov/preeclampsia.html | 200 | May 29, 2024 | page text "last updated/reviewed" | 104043 | b7ad35392774 | 1 |
+| 33 | https://medlineplus.gov/prostatecancer.html | 200 | March 28, 2024 | page text "last updated/reviewed" | 160042 | 81162170dfda | 1 |
+| 34 | https://medlineplus.gov/psoriasis.html | 200 | February 20, 2019 | page text "last updated/reviewed" | 80322 | f0f2cc2c400a | 1 |
+| 35 | https://medlineplus.gov/rheumatoidarthritis.html | 200 | September 13, 2025 | page text "last updated/reviewed" | 143364 | 7d6579e4998a | 1 |
+| 36 | https://medlineplus.gov/urinarytractinfections.html | 200 | June 7, 2025 | page text "last updated/reviewed" | 117702 | e8b9a6712c82 | 1 |
+| 37 | https://pubmed.ncbi.nlm.nih.gov/12392581/ | 200 | Oct 2002 | PubMed PubDate (article publication) | 19764 | 500208105cac | 1 |
+| 38 | https://pubmed.ncbi.nlm.nih.gov/15684231/ | 200 | Feb 2005 | PubMed PubDate (article publication) | 6018 | 41682174140e | 1 |
+| 39 | https://pubmed.ncbi.nlm.nih.gov/15846605/ | 200 | 18 Apr 2005 | PubMed PubDate (article publication) | 7970 | 38a7e4044678 | 1 |
+| 40 | https://pubmed.ncbi.nlm.nih.gov/17620952/ | 200 | Aug 2007 | PubMed PubDate (article publication) | 5315 | 89fd366cb046 | 1 |
+| 41 | https://pubmed.ncbi.nlm.nih.gov/19017911/ | 200 | 19 Nov 2008 | PubMed PubDate (article publication) | 31744 | a1ccb0adb8d8 | 1 |
+| 42 | https://pubmed.ncbi.nlm.nih.gov/20720265/ | 200 | 2010 | PubMed PubDate (article publication) | 5490 | f2ec4d4f64e5 | 1 |
+| 43 | https://pubmed.ncbi.nlm.nih.gov/22965186/ | 200 | 22 Oct 2012 | PubMed PubDate (article publication) | 49273 | 0774d3ca4135 | 1 |
+| 44 | https://pubmed.ncbi.nlm.nih.gov/24564685/ | 200 | 2013 | PubMed PubDate (article publication) | 30713 | 889bced120bd | 1 |
+| 45 | https://pubmed.ncbi.nlm.nih.gov/24642205/ | 200 | 19 Mar 2014 | PubMed PubDate (article publication) | 18719 | 3462ea7e46f0 | 1 |
+| 46 | https://pubmed.ncbi.nlm.nih.gov/26058281/ | 200 | May 2015 | PubMed PubDate (article publication) | 4947 | d10c4936c566 | 1 |
+| 47 | https://pubmed.ncbi.nlm.nih.gov/26249711/ | 200 | Apr 2016 | PubMed PubDate (article publication) | 79919 | a9f38a4e47ae | 1 |
+| 48 | https://pubmed.ncbi.nlm.nih.gov/29198932/ | 200 | May 2018 | PubMed PubDate (article publication) | 56007 | 57bbbb923be2 | 1 |
+| 49 | https://pubmed.ncbi.nlm.nih.gov/29392811/ | 200 | Jul 2018 | PubMed PubDate (article publication) | 7401 | 94281366ae65 | 1 |
+| 50 | https://pubmed.ncbi.nlm.nih.gov/29473717/ | 200 | 23 Feb 2018 | PubMed PubDate (article publication) | 71808 | 1f5ba053d7e4 | 1 |
+| 51 | https://pubmed.ncbi.nlm.nih.gov/31742659/ | 200 | Mar 2020 | PubMed PubDate (article publication) | 80796 | 315b7723f913 | 1 |
+| 52 | https://pubmed.ncbi.nlm.nih.gov/32880997/ | 200 | May 2021 | PubMed PubDate (article publication) | 32565 | 7f2c4496ff01 | 1 |
+| 53 | https://pubmed.ncbi.nlm.nih.gov/34307603/ | 200 | 16 Jul 2021 | PubMed PubDate (article publication) | 43631 | 3aa6e8d6ed2e | 1 |
+| 54 | https://pubmed.ncbi.nlm.nih.gov/34700009/ | 200 | Dec 2021 | PubMed PubDate (article publication) | 31832 | 773c3d94e59a | 1 |
+| 55 | https://pubmed.ncbi.nlm.nih.gov/35026139/ | 200 | Feb 2022 | PubMed PubDate (article publication) | 24182 | 70e0d53b021c | 1 |
+| 56 | https://pubmed.ncbi.nlm.nih.gov/36263239/ | 200 | 2022 | PubMed PubDate (article publication) | 23158 | 6cf17aa4cc22 | 1 |
+| 57 | https://pubmed.ncbi.nlm.nih.gov/36501010/ | 200 | 23 Nov 2022 | PubMed PubDate (article publication) | 35200 | eedf4228ac27 | 1 |
+| 58 | https://pubmed.ncbi.nlm.nih.gov/37271114/ | 200 | 2023 | PubMed PubDate (article publication) | 19676 | b99c6f5f9ace | 1 |
+| 59 | https://pubmed.ncbi.nlm.nih.gov/37306992/ | 200 | 01 Jan 2024 | PubMed PubDate (article publication) | 28375 | c7452312fcd9 | 1 |
+| 60 | https://pubmed.ncbi.nlm.nih.gov/37378757/ | 200 | Oct 2023 | PubMed PubDate (article publication) | 36581 | 425d0981b7e8 | 1 |
+| 61 | https://pubmed.ncbi.nlm.nih.gov/37850321/ | 200 | Dec 2023 | PubMed PubDate (article publication) | 27391 | 2c51b5dc5cf5 | 1 |
+| 62 | https://pubmed.ncbi.nlm.nih.gov/37965923/ | 200 | 15 Nov 2023 | PubMed PubDate (article publication) | 43917 | 4ab09eb6bc8e | 1 |
+| 63 | https://pubmed.ncbi.nlm.nih.gov/38036015/ | 200 | 01 Mar 2024 | PubMed PubDate (article publication) | 10946 | 8da405cc84cb | 1 |
+| 64 | https://pubmed.ncbi.nlm.nih.gov/38576215/ | 200 | Jun 2024 | PubMed PubDate (article publication) | 25635 | 8e1dd8f49393 | 1 |
+| 65 | https://pubmed.ncbi.nlm.nih.gov/38750153/ | 200 | 15 May 2024 | PubMed PubDate (article publication) | 34882 | ae79a5ba2217 | 1 |
+| 66 | https://pubmed.ncbi.nlm.nih.gov/38864362/ | 200 | 12 Jun 2024 | PubMed PubDate (article publication) | 37303 | 52105638f2e9 | 1 |
+| 67 | https://pubmed.ncbi.nlm.nih.gov/39286637/ | 200 | 2024 | PubMed PubDate (article publication) | 31754 | acbf02193a51 | 1 |
+| 68 | https://pubmed.ncbi.nlm.nih.gov/39508296/ | 200 | 07 Nov 2024 | PubMed PubDate (article publication) | 97441 | b3073757278c | 1 |
+| 69 | https://pubmed.ncbi.nlm.nih.gov/39574018/ | 200 | 21 Nov 2024 | PubMed PubDate (article publication) | 28308 | 6ffb17629561 | 1 |
+| 70 | https://pubmed.ncbi.nlm.nih.gov/39945354/ | 200 | 13 Feb 2025 | PubMed PubDate (article publication) | 149368 | 2f3f0b68b64e | 1 |
+| 71 | https://pubmed.ncbi.nlm.nih.gov/39951396/ | 200 | 2025 | PubMed PubDate (article publication) | 51604 | 4e207a4d6c66 | 1 |
+| 72 | https://www.cdc.gov/ovarian-cancer/about/index.html | 200 | not visible | - | 50561 | 1ca08b85dc2d | 1 |
+| 73 | https://www.nhs.uk/conditions/acne/ | 200 | 2026-10-13T10:08:54+00:00 | JSON-LD dateModified | 55068 | 572dfd884020 | 1 |
+| 74 | https://www.nhs.uk/conditions/acute-kidney-injury/ | 200 | 2026-09-29T13:19:22+00:00 | JSON-LD dateModified | 39722 | 008b985fb4f3 | 1 |
+| 75 | https://www.nhs.uk/conditions/alcohol-use-disorder/ | 200 | 2026-07-21T10:33:29+00:00 | JSON-LD dateModified | 50435 | 6e0f5f39cf18 | 1 |
+| 76 | https://www.nhs.uk/conditions/alzheimers-disease/ | 200 | 2025-06-18T10:27:32+00:00 | JSON-LD dateModified | 33712 | eb094c53c485 | 1 |
+| 77 | https://www.nhs.uk/conditions/asthma/ | 200 | 2025-04-10T16:00:15+00:00 | JSON-LD dateModified | 56913 | 9b5e9c19ffe5 | 1 |
+| 78 | https://www.nhs.uk/conditions/atopic-eczema/ | 200 | 2026-09-02T09:39:32+00:00 | JSON-LD dateModified | 61279 | dcb1b91179f3 | 1 |
+| 79 | https://www.nhs.uk/conditions/atrial-fibrillation/ | 200 | 2026-09-08T14:07:49+00:00 | JSON-LD dateModified | 49057 | bc70b2f24caf | 1 |
+| 80 | https://www.nhs.uk/conditions/back-pain/ | 200 | 2026-09-22T08:32:52+00:00 | JSON-LD dateModified | 41066 | 92caafc8cbc4 | 1 |
+| 81 | https://www.nhs.uk/conditions/bipolar-disorder/ | 200 | 2025-11-12T16:33:02+00:00 | JSON-LD dateModified | 49552 | 1cc270dcfb79 | 1 |
+| 82 | https://www.nhs.uk/conditions/bowel-cancer-screening/ | 200 | 2026-10-06T15:59:37+00:00 | JSON-LD dateModified | 41190 | 84226afba577 | 1 |
+| 83 | https://www.nhs.uk/conditions/bowel-cancer/ | 200 | 2026-09-08T10:58:07+00:00 | JSON-LD dateModified | 29578 | b35f696ed2b9 | 1 |
+| 84 | https://www.nhs.uk/conditions/breast-cancer/ | 200 | 2024-03-15T12:06:08+00:00 | JSON-LD dateModified | 32735 | 2ac51df2e25c | 1 |
+| 85 | https://www.nhs.uk/conditions/bronchiectasis/ | 200 | 2026-12-01T10:53:51+00:00 | JSON-LD dateModified | 51870 | 64377bde7f97 | 1 |
+| 86 | https://www.nhs.uk/conditions/bronchiolitis/ | 200 | 2026-09-09T13:45:55+00:00 | JSON-LD dateModified | 40287 | 1b07708fbedc | 1 |
+| 87 | https://www.nhs.uk/conditions/burns-and-scalds/ | 200 | 2026-08-27T15:31:09+00:00 | JSON-LD dateModified | 33878 | a1b569c14e4a | 1 |
+| 88 | https://www.nhs.uk/conditions/cataracts/ | 200 | 2025-07-21T08:24:57+00:00 | JSON-LD dateModified | 30905 | 69841f027445 | 1 |
+| 89 | https://www.nhs.uk/conditions/cervical-cancer/ | 200 | 2024-09-18T10:19:11+00:00 | JSON-LD dateModified | 31499 | c1642a5eb834 | 1 |
+| 90 | https://www.nhs.uk/conditions/cervical-screening/ | 200 | 2026-01-26T11:01:20+00:00 | JSON-LD dateModified | 35983 | 4c36290a0ea7 | 1 |
+| 91 | https://www.nhs.uk/conditions/chest-pain/ | 200 | 2026-06-25T15:06:02+00:00 | JSON-LD dateModified | 28580 | c9374a7cc4cd | 1 |
+| 92 | https://www.nhs.uk/conditions/cholera/ | 200 | 2024-06-14T15:25:32+00:00 | JSON-LD dateModified | 33800 | 714dd31a404d | 1 |
+| 93 | https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/ | 200 | 2026-11-06T15:38:08+00:00 | JSON-LD dateModified | 47557 | f88774e54be8 | 1 |
+| 94 | https://www.nhs.uk/conditions/complementary-and-alternative-medicine/ | 200 | 2026-08-11T09:18:12+00:00 | JSON-LD dateModified | 30766 | 31c0086d7c17 | 1 |
+| 95 | https://www.nhs.uk/conditions/coronavirus-covid-19/ | 200 | 2026-11-30T15:46:54+00:00 | JSON-LD dateModified | 52270 | 32118c15d8a6 | 1 |
+| 96 | https://www.nhs.uk/conditions/cough/ | 200 | 2026-07-23T12:52:31+00:00 | JSON-LD dateModified | 34807 | 2a43c0383a2c | 1 |
+| 97 | https://www.nhs.uk/conditions/cystic-fibrosis/ | 200 | 2025-03-14T11:41:32+00:00 | JSON-LD dateModified | 49125 | 234af9ee2c14 | 1 |
+| 98 | https://www.nhs.uk/conditions/dengue/ | 200 | 2026-08-14T13:33:10+00:00 | JSON-LD dateModified | 39000 | cc06b73e472a | 1 |
+| 99 | https://www.nhs.uk/conditions/diarrhoea-and-vomiting/ | 200 | 2026-07-09T14:49:00+00:00 | JSON-LD dateModified | 48472 | 0c98414860d5 | 1 |
+| 100 | https://www.nhs.uk/conditions/diphtheria/ | 200 | 2026-01-01T13:11:54+00:00 | JSON-LD dateModified | 33101 | bc6efd23af7e | 1 |
+| 101 | https://www.nhs.uk/conditions/downs-syndrome/ | 200 | 2026-10-28T13:36:40+00:00 | JSON-LD dateModified | 28290 | 6146e2c77dab | 1 |
+| 102 | https://www.nhs.uk/conditions/eating-disorders/ | 200 | 2024-11-12T16:29:03+00:00 | JSON-LD dateModified | 38233 | 1c7b40a060ba | 1 |
+| 103 | https://www.nhs.uk/conditions/enlarged-prostate/ | 200 | 2026-11-06T11:57:36+00:00 | JSON-LD dateModified | 49838 | 39b0b4c8b7eb | 1 |
+| 104 | https://www.nhs.uk/conditions/epilepsy/ | 200 | 2026-07-03T08:03:24+00:00 | JSON-LD dateModified | 63245 | ab132ccb4d74 | 1 |
+| 105 | https://www.nhs.uk/conditions/erectile-dysfunction/ | 200 | 2026-08-06T08:33:48+00:00 | JSON-LD dateModified | 40779 | cd6d3f328f76 | 1 |
+| 106 | https://www.nhs.uk/conditions/falls/ | 200 | 2025-03-19T16:53:14+00:00 | JSON-LD dateModified | 43616 | 46c64f6a8236 | 1 |
+| 107 | https://www.nhs.uk/conditions/fever-in-adults/ | 200 | 2026-10-21T10:53:28+00:00 | JSON-LD dateModified | 32353 | 9df5ec458319 | 1 |
+| 108 | https://www.nhs.uk/conditions/flu/ | 200 | 2026-09-15T09:49:06+00:00 | JSON-LD dateModified | 43214 | 36867ea944ed | 1 |
+| 109 | https://www.nhs.uk/conditions/gestational-diabetes/ | 200 | 2026-06-25T15:32:38+00:00 | JSON-LD dateModified | 31659 | f6cb2fcd56de | 1 |
+| 110 | https://www.nhs.uk/conditions/glaucoma/ | 200 | 2026-08-27T09:39:58+00:00 | JSON-LD dateModified | 46029 | f4d6fdd9b63a | 1 |
+| 111 | https://www.nhs.uk/conditions/haemophilia/ | 200 | 2026-11-03T10:24:40+00:00 | JSON-LD dateModified | 54509 | 6cc04f2bf84b | 1 |
+| 112 | https://www.nhs.uk/conditions/headaches/ | 200 | 2026-07-09T14:38:45+00:00 | JSON-LD dateModified | 36962 | 7234d20a0919 | 1 |
+| 113 | https://www.nhs.uk/conditions/hearing-loss/ | 200 | 2026-10-23T09:55:25+00:00 | JSON-LD dateModified | 39846 | 1aaf085844cf | 1 |
+| 114 | https://www.nhs.uk/conditions/heart-attack/ | 200 | 2026-11-18T11:35:42+00:00 | JSON-LD dateModified | 45810 | e16acc2f899e | 1 |
+| 115 | https://www.nhs.uk/conditions/heart-failure/ | 200 | 2026-09-08T14:47:34+00:00 | JSON-LD dateModified | 56349 | 4cda5da9cb4b | 1 |
+| 116 | https://www.nhs.uk/conditions/heartburn-and-acid-reflux/ | 200 | 2026-08-17T15:00:55+00:00 | JSON-LD dateModified | 41223 | 50802a54251a | 1 |
+| 117 | https://www.nhs.uk/conditions/hepatitis-b/ | 200 | 2026-07-21T09:45:21+00:00 | JSON-LD dateModified | 40292 | 8864f81ce30a | 1 |
+| 118 | https://www.nhs.uk/conditions/hepatitis-c/ | 200 | 2026-08-17T15:15:25+00:00 | JSON-LD dateModified | 42104 | 57019088d9ee | 1 |
+| 119 | https://www.nhs.uk/conditions/herbal-medicines/ | 200 | 2026-08-11T09:18:12+00:00 | JSON-LD dateModified | 30766 | 31c0086d7c17 | 1 |
+| 120 | https://www.nhs.uk/conditions/high-blood-pressure/ | 200 | 2026-08-13T14:03:39+00:00 | JSON-LD dateModified | 45965 | 5fd43e0e57e6 | 1 |
+| 121 | https://www.nhs.uk/conditions/hiv-and-aids/ | 200 | 2026-11-26T17:53:19+00:00 | JSON-LD dateModified | 54332 | 366f201fa465 | 1 |
+| 122 | https://www.nhs.uk/conditions/infertility/ | 200 | 2026-05-19T14:32:30+00:00 | JSON-LD dateModified | 27319 | 336a3a9a24b0 | 1 |
+| 123 | https://www.nhs.uk/conditions/iron-deficiency-anaemia/ | 200 | 2026-10-23T09:47:47+00:00 | JSON-LD dateModified | 38529 | 97f578195147 | 1 |
+| 124 | https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/ | 200 | 2025-04-01T11:15:43+00:00 | JSON-LD dateModified | 24822 | ff4266ba9370 | 1 |
+| 125 | https://www.nhs.uk/conditions/jaundice-newborn/ | 200 | 2026-07-14T10:36:20+00:00 | JSON-LD dateModified | 38027 | a19dad3877b6 | 1 |
+| 126 | https://www.nhs.uk/conditions/kidney-disease/ | 200 | 2026-09-29T13:22:15+00:00 | JSON-LD dateModified | 29884 | bb0d1e38137c | 1 |
+| 127 | https://www.nhs.uk/conditions/kidney-stones/ | 200 | 2026-09-29T09:17:47+00:00 | JSON-LD dateModified | 38607 | 00adea66a835 | 1 |
+| 128 | https://www.nhs.uk/conditions/leukaemia-chronic-lymphocytic/ | 200 | 2026-09-15T12:31:32+00:00 | JSON-LD dateModified | 27698 | 27e735d9ecea | 1 |
+| 129 | https://www.nhs.uk/conditions/lung-cancer/ | 200 | 2026-09-03T11:15:05+00:00 | JSON-LD dateModified | 28164 | 58b29bd8b732 | 1 |
+| 130 | https://www.nhs.uk/conditions/lyme-disease/ | 200 | 2025-11-27T09:52:51+00:00 | JSON-LD dateModified | 50941 | c41b812633ae | 1 |
+| 131 | https://www.nhs.uk/conditions/malaria/ | 200 | 2025-12-19T10:36:55+00:00 | JSON-LD dateModified | 34022 | ad050798f425 | 1 |
+| 132 | https://www.nhs.uk/conditions/melanoma-skin-cancer/ | 200 | 2026-09-15T09:29:37+00:00 | JSON-LD dateModified | 36195 | eba47f663310 | 1 |
+| 133 | https://www.nhs.uk/conditions/meningitis/ | 200 | 2026-08-27T08:02:00+00:00 | JSON-LD dateModified | 56144 | 5ed4f0260c6e | 1 |
+| 134 | https://www.nhs.uk/conditions/migraine/ | 200 | 2026-06-12T14:08:52+00:00 | JSON-LD dateModified | 45984 | 1cde72ca4f5c | 1 |
+| 135 | https://www.nhs.uk/conditions/miscarriage/ | 200 | 2026-08-19T11:35:29+00:00 | JSON-LD dateModified | 47350 | fe34126a42c1 | 1 |
+| 136 | https://www.nhs.uk/conditions/multiple-sclerosis/ | 200 | 2026-09-30T07:11:14+00:00 | JSON-LD dateModified | 49437 | 5f4012d5b16b | 1 |
+| 137 | https://www.nhs.uk/conditions/nhs-health-check/ | 200 | 2026-06-09T13:36:58+00:00 | JSON-LD dateModified | 28305 | 7e6634062d6a | 1 |
+| 138 | https://www.nhs.uk/conditions/obsessive-compulsive-disorder-ocd/ | 200 | 2025-11-12T16:09:22+00:00 | JSON-LD dateModified | 32893 | 0d4d06eb1464 | 1 |
+| 139 | https://www.nhs.uk/conditions/osteoarthritis/ | 200 | 2026-06-25T14:49:38+00:00 | JSON-LD dateModified | 30147 | 4b0adce8b626 | 1 |
+| 140 | https://www.nhs.uk/conditions/osteoporosis/ | 200 | 2026-11-03T12:44:47+00:00 | JSON-LD dateModified | 45124 | 8287d17a7fbb | 1 |
+| 141 | https://www.nhs.uk/conditions/ovarian-cancer/ | 200 | 2025-11-24T13:54:03+00:00 | JSON-LD dateModified | 38735 | 45756e565080 | 1 |
+| 142 | https://www.nhs.uk/conditions/pancreatic-cancer/ | 200 | 2026-11-25T13:01:50+00:00 | JSON-LD dateModified | 29500 | cbd02872c632 | 1 |
+| 143 | https://www.nhs.uk/conditions/parkinsons-disease/ | 200 | 2024-04-17T11:48:55+00:00 | JSON-LD dateModified | 35293 | 4d588bc94d92 | 1 |
+| 144 | https://www.nhs.uk/conditions/pneumonia/ | 200 | 2026-12-01T10:55:34+00:00 | JSON-LD dateModified | 41229 | f1651a8af5c4 | 1 |
+| 145 | https://www.nhs.uk/conditions/polio/ | 200 | 2026-01-22T15:57:23+00:00 | JSON-LD dateModified | 40889 | d61ef0202c59 | 1 |
+| 146 | https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/ | 200 | 2026-11-05T09:41:15+00:00 | JSON-LD dateModified | 45858 | bb3dcc5a49e7 | 1 |
+| 147 | https://www.nhs.uk/conditions/post-traumatic-stress-disorder-ptsd/ | 200 | 2026-11-12T14:57:18+00:00 | JSON-LD dateModified | 53840 | cb324db8a95c | 1 |
+| 148 | https://www.nhs.uk/conditions/pre-eclampsia/ | 200 | 2026-08-11T07:25:23+00:00 | JSON-LD dateModified | 41234 | 28fd18cc3bbd | 1 |
+| 149 | https://www.nhs.uk/conditions/prostate-cancer/ | 200 | 2025-08-08T14:25:28+00:00 | JSON-LD dateModified | 29720 | 2f20e7315675 | 1 |
+| 150 | https://www.nhs.uk/conditions/psoriasis/ | 200 | 2026-08-17T09:58:40+00:00 | JSON-LD dateModified | 59737 | f2626b369093 | 1 |
+| 151 | https://www.nhs.uk/conditions/rabies/ | 200 | 2026-08-05T12:55:44+00:00 | JSON-LD dateModified | 47770 | 8c327fb6c2d6 | 1 |
+| 152 | https://www.nhs.uk/conditions/rheumatoid-arthritis/ | 200 | 2026-05-13T09:45:59+00:00 | JSON-LD dateModified | 28692 | 5926f6d49af5 | 1 |
+| 153 | https://www.nhs.uk/conditions/schizophrenia/ | 200 | 2025-11-12T15:48:06+00:00 | JSON-LD dateModified | 29000 | 35eba83f76af | 1 |
+| 154 | https://www.nhs.uk/conditions/self-harm/ | 200 | 2026-09-10T11:26:14+00:00 | JSON-LD dateModified | 30271 | 7ba23e505833 | 1 |
+| 155 | https://www.nhs.uk/conditions/sexually-transmitted-infections-stis/ | 200 | 2026-08-19T09:52:24+00:00 | JSON-LD dateModified | 35169 | 3dacf2f8c43e | 1 |
+| 156 | https://www.nhs.uk/conditions/stomach-ache/ | 200 | 2026-10-23T16:41:34+00:00 | JSON-LD dateModified | 33807 | 1afe6d8b3c02 | 1 |
+| 157 | https://www.nhs.uk/conditions/stroke/ | 200 | 2024-09-19T14:04:54+00:00 | JSON-LD dateModified | 31464 | 022be79a49ab | 1 |
+| 158 | https://www.nhs.uk/conditions/tetanus/ | 200 | 2026-09-04T09:06:20+00:00 | JSON-LD dateModified | 36989 | e7d05877fd8a | 1 |
+| 159 | https://www.nhs.uk/conditions/thalassaemia/ | 200 | 2026-11-03T15:03:27+00:00 | JSON-LD dateModified | 30459 | 3b6dcb79dde8 | 1 |
+| 160 | https://www.nhs.uk/conditions/tuberculosis-tb/ | 200 | 2026-09-14T07:27:50+00:00 | JSON-LD dateModified | 41245 | 2f56ec8a519e | 1 |
+| 161 | https://www.nhs.uk/conditions/type-1-diabetes/ | 200 | 2024-11-12T10:57:42+00:00 | JSON-LD dateModified | 40837 | 7afe6d08e304 | 1 |
+| 162 | https://www.nhs.uk/conditions/type-2-diabetes/ | 200 | 2026-10-23T09:52:13+00:00 | JSON-LD dateModified | 34180 | 9863290436cf | 1 |
+| 163 | https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/ | 200 | 2026-11-03T17:59:34+00:00 | JSON-LD dateModified | 39432 | e315ead3295d | 1 |
+| 164 | https://www.nhs.uk/conditions/urinary-tract-infections-utis/ | 200 | 2026-09-29T13:20:13+00:00 | JSON-LD dateModified | 55142 | 18ce1f479b88 | 1 |
+| 165 | https://www.nhs.uk/conditions/vaccinations/ | 200 | 2026-12-01T09:08:25+00:00 | JSON-LD dateModified | 50204 | a3a250ef7d38 | 1 |
+| 166 | https://www.nhs.uk/conditions/vascular-dementia/ | 200 | 2025-07-09T20:56:25+00:00 | JSON-LD dateModified | 37907 | a549074f3e4b | 1 |
+| 167 | https://www.nhs.uk/conditions/whooping-cough/ | 200 | 2026-12-01T09:13:47+00:00 | JSON-LD dateModified | 43884 | 8b7f00944bef | 1 |
+| 168 | https://www.nhs.uk/mental-health/conditions/depression-in-adults/ | 200 | 2026-04-09T13:56:28+00:00 | JSON-LD dateModified | 27344 | 1d7bad0b04dc | 1 |
+| 169 | https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/ | 200 | 2026-05-19T12:48:43+00:00 | JSON-LD dateModified | 49277 | 8bc5a3ec0687 | 1 |
+| 170 | https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/ | 200 | 2026-08-11T09:18:12+00:00 | JSON-LD dateModified | 30766 | 31c0086d7c17 | 6 |
+| 171 | https://www.nice.org.uk/guidance/cg113/chapter/recommendations | 200 | 2020-06-15 | NICE "Last updated" (datetime attribute) | 101401 | 27a98a823c77 | 1 |
+| 172 | https://www.nice.org.uk/guidance/cg115/chapter/recommendations | 200 | 2014-10-21 | NICE "Last updated" (datetime attribute) | 101643 | f5eba56b53b6 | 1 |
+| 173 | https://www.nice.org.uk/guidance/cg128/chapter/recommendations | 200 | 2017-12-20 | NICE "Last updated" (datetime attribute) | 85533 | 501b7e2aa765 | 1 |
+| 174 | https://www.nice.org.uk/guidance/cg140/chapter/recommendations | 200 | 2016-08-03 | NICE "Last updated" (datetime attribute) | 35866 | ce4fe3f97ebe | 1 |
+| 175 | https://www.nice.org.uk/guidance/cg150/chapter/recommendations | 200 | 2025-06-03 | NICE "Last updated" (datetime attribute) | 77967 | 27b69acd3dfe | 2 |
+| 176 | https://www.nice.org.uk/guidance/cg153/chapter/recommendations | 200 | 2017-09-01 | NICE "Last updated" (datetime attribute) | 130169 | 133462636c3a | 1 |
+| 177 | https://www.nice.org.uk/guidance/cg162 | 200 | 2013-06-12 | NICE "Published" (datetime attribute) | 9909 | 1c22e24d8f06 | 1 |
+| 178 | https://www.nice.org.uk/guidance/cg178/chapter/recommendations | 200 | 2026-09-04 | NICE "Last updated" (datetime attribute) | 104779 | 8072fb2ce0af | 1 |
+| 179 | https://www.nice.org.uk/guidance/cg183/chapter/recommendations | 200 | 2014-09-03 | NICE "Published" (datetime attribute) | 51521 | ca8aa5dfaa42 | 1 |
+| 180 | https://www.nice.org.uk/guidance/cg184/chapter/recommendations | 200 | 2019-10-18 | NICE "Last updated" (datetime attribute) | 66845 | 89be01dc912b | 1 |
+| 181 | https://www.nice.org.uk/guidance/cg185/chapter/recommendations | 200 | 2025-09-02 | NICE "Last updated" (datetime attribute) | 158792 | 78fcb72a1f16 | 1 |
+| 182 | https://www.nice.org.uk/guidance/cg189 | 200 | 2023-07-26 | NICE "Last updated" (datetime attribute) | 11272 | fe54c394d8be | 1 |
+| 183 | https://www.nice.org.uk/guidance/cg31/chapter/recommendations | 200 | 2005-11-29 | NICE "Published" (datetime attribute) | 107022 | 080fa817c3de | 1 |
+| 184 | https://www.nice.org.uk/guidance/cg32/chapter/recommendations | 200 | 2017-08-04 | NICE "Last updated" (datetime attribute) | 107258 | 0e970eb28f38 | 1 |
+| 185 | https://www.nice.org.uk/guidance/cg57/chapter/recommendations | 200 | 2025-09-22 | NICE "Last updated" (datetime attribute) | 83302 | 2dc8e086b6c8 | 1 |
+| 186 | https://www.nice.org.uk/guidance/cg61/chapter/recommendations | 200 | 2017-04-04 | NICE "Last updated" (datetime attribute) | 41040 | e5978c3233d2 | 1 |
+| 187 | https://www.nice.org.uk/guidance/cg95/chapter/recommendations | 200 | 2016-11-30 | NICE "Last updated" (datetime attribute) | 87063 | 090f39d21476 | 1 |
+| 188 | https://www.nice.org.uk/guidance/cg97/chapter/recommendations | 200 | 2015-06-03 | NICE "Last updated" (datetime attribute) | 63214 | 2d54dfd1aa10 | 1 |
+| 189 | https://www.nice.org.uk/guidance/cg98 | 200 | 2023-10-31 | NICE "Last updated" (datetime attribute) | 22211 | ca3f6edc73d0 | 1 |
+| 190 | https://www.nice.org.uk/guidance/ng100/chapter/recommendations | 200 | 2020-10-12 | NICE "Last updated" (datetime attribute) | 97893 | 1e3475ea7386 | 1 |
+| 191 | https://www.nice.org.uk/guidance/ng101/chapter/recommendations | 200 | 2025-04-14 | NICE "Last updated" (datetime attribute) | 280516 | 6c65cf1f8f82 | 1 |
+| 192 | https://www.nice.org.uk/guidance/ng105/chapter/recommendations | 200 | 2018-09-10 | NICE "Published" (datetime attribute) | 98116 | 18d0bc0084a1 | 1 |
+| 193 | https://www.nice.org.uk/guidance/ng106/chapter/recommendations | 200 | 2025-09-03 | NICE "Last updated" (datetime attribute) | 108661 | 9141e54968f0 | 1 |
+| 194 | https://www.nice.org.uk/guidance/ng109/chapter/recommendations | 200 | 2018-10-31 | NICE "Published" (datetime attribute) | 58208 | 6d9a05b4a2ad | 1 |
+| 195 | https://www.nice.org.uk/guidance/ng115/chapter/recommendations | 200 | 2019-07-26 | NICE "Last updated" (datetime attribute) | 240569 | 6a6fe45891e8 | 1 |
+| 196 | https://www.nice.org.uk/guidance/ng116/chapter/recommendations | 200 | 2018-12-05 | NICE "Published" (datetime attribute) | 93483 | f85081b4af2e | 1 |
+| 197 | https://www.nice.org.uk/guidance/ng118/chapter/recommendations | 200 | 2019-01-08 | NICE "Published" (datetime attribute) | 92559 | 7f39bcb9ab52 | 1 |
+| 198 | https://www.nice.org.uk/guidance/ng12/chapter/recommendations | 200 | 2026-04-15 | NICE "Last updated" (datetime attribute) | 144790 | a9a224f6e869 | 3 |
+| 199 | https://www.nice.org.uk/guidance/ng120/chapter/recommendations | 200 | 2019-02-07 | NICE "Published" (datetime attribute) | 44924 | 5e9440ea0229 | 1 |
+| 200 | https://www.nice.org.uk/guidance/ng122/chapter/recommendations | 200 | 2024-03-08 | NICE "Last updated" (datetime attribute) | 28160 | c5822d11ca84 | 1 |
+| 201 | https://www.nice.org.uk/guidance/ng126/chapter/recommendations | 200 | 2026-06-17 | NICE "Last updated" (datetime attribute) | 34292 | 3f0058d4530c | 1 |
+| 202 | https://www.nice.org.uk/guidance/ng128/chapter/recommendations | 200 | 2022-04-13 | NICE "Last updated" (datetime attribute) | 115659 | 868171c6fadc | 1 |
+| 203 | https://www.nice.org.uk/guidance/ng131/chapter/recommendations | 200 | 2021-12-15 | NICE "Last updated" (datetime attribute) | 162147 | 68d8710a5f63 | 1 |
+| 204 | https://www.nice.org.uk/guidance/ng133/chapter/recommendations | 200 | 2023-04-17 | NICE "Last updated" (datetime attribute) | 171001 | 6517c89d16a0 | 1 |
+| 205 | https://www.nice.org.uk/guidance/ng136/chapter/recommendations | 200 | 2026-02-26 | NICE "Last updated" (datetime attribute) | 142586 | 8b502c24277f | 1 |
+| 206 | https://www.nice.org.uk/guidance/ng14/chapter/recommendations | 200 | 2022-07-27 | NICE "Last updated" (datetime attribute) | 95688 | 0b4ee95affa1 | 1 |
+| 207 | https://www.nice.org.uk/guidance/ng143/chapter/recommendations | 200 | 2021-11-26 | NICE "Last updated" (datetime attribute) | 113618 | a2eeac346cfa | 1 |
+| 208 | https://www.nice.org.uk/guidance/ng145/chapter/recommendations | 200 | 2023-10-12 | NICE "Last updated" (datetime attribute) | 108502 | 615e4ce6bc7c | 1 |
+| 209 | https://www.nice.org.uk/guidance/ng148/chapter/recommendations | 200 | 2024-10-16 | NICE "Last updated" (datetime attribute) | 75992 | d83673a181b6 | 1 |
+| 210 | https://www.nice.org.uk/guidance/ng158/chapter/recommendations | 200 | 2023-08-02 | NICE "Last updated" (datetime attribute) | 161251 | 5b2a1aa26af1 | 2 |
+| 211 | https://www.nice.org.uk/guidance/ng17/chapter/recommendations | 200 | 2022-08-17 | NICE "Last updated" (datetime attribute) | 194572 | 6c7182cdbd5d | 1 |
+| 212 | https://www.nice.org.uk/guidance/ng185/chapter/recommendations | 200 | 2020-11-18 | NICE "Published" (datetime attribute) | 167666 | 8820d7995de7 | 1 |
+| 213 | https://www.nice.org.uk/guidance/ng193/chapter/recommendations | 200 | 2021-04-07 | NICE "Published" (datetime attribute) | 62065 | b8f45c1d4c0a | 1 |
+| 214 | https://www.nice.org.uk/guidance/ng194/chapter/recommendations | 200 | 2026-06-09 | NICE "Last updated" (datetime attribute) | 140894 | fd7e5ba21cc5 | 1 |
+| 215 | https://www.nice.org.uk/guidance/ng196/chapter/recommendations | 200 | 2021-06-30 | NICE "Last updated" (datetime attribute) | 130176 | 00c14b7092db | 1 |
+| 216 | https://www.nice.org.uk/guidance/ng198/chapter/recommendations | 200 | 2026-08-03 | NICE "Last updated" (datetime attribute) | 108535 | d6aec77de4dd | 1 |
+| 217 | https://www.nice.org.uk/guidance/ng201/chapter/recommendations | 200 | 2021-08-19 | NICE "Published" (datetime attribute) | 176208 | 5df552cdbaa0 | 1 |
+| 218 | https://www.nice.org.uk/guidance/ng203/chapter/recommendations | 200 | 2021-11-24 | NICE "Last updated" (datetime attribute) | 235124 | b3dedaad89ca | 1 |
+| 219 | https://www.nice.org.uk/guidance/ng209/chapter/recommendations | 200 | 2025-02-04 | NICE "Last updated" (datetime attribute) | 39562 | 18c265c10a3c | 1 |
+| 220 | https://www.nice.org.uk/guidance/ng220/chapter/recommendations | 200 | 2026-08-26 | NICE "Last updated" (datetime attribute) | 131387 | 6de1ae140cd1 | 1 |
+| 221 | https://www.nice.org.uk/guidance/ng222/chapter/recommendations | 200 | 2022-06-29 | NICE "Published" (datetime attribute) | 262544 | bd9f822c7619 | 1 |
+| 222 | https://www.nice.org.uk/guidance/ng225/chapter/recommendations | 200 | 2022-09-07 | NICE "Published" (datetime attribute) | 144166 | aed918b3160a | 1 |
+| 223 | https://www.nice.org.uk/guidance/ng226/chapter/recommendations | 200 | 2022-10-19 | NICE "Published" (datetime attribute) | 61317 | b9509b882d63 | 1 |
+| 224 | https://www.nice.org.uk/guidance/ng23/chapter/recommendations | 200 | 2026-04-15 | NICE "Last updated" (datetime attribute) | 155489 | 8509d03701e9 | 1 |
+| 225 | https://www.nice.org.uk/guidance/ng232/chapter/recommendations | 200 | 2023-05-18 | NICE "Published" (datetime attribute) | 162963 | 8f71526f8f8c | 1 |
+| 226 | https://www.nice.org.uk/guidance/ng236/chapter/recommendations | 200 | 2023-10-18 | NICE "Published" (datetime attribute) | 190022 | 07ee3c64df4f | 1 |
+| 227 | https://www.nice.org.uk/guidance/ng238/chapter/recommendations | 200 | 2023-12-14 | NICE "Published" (datetime attribute) | 151740 | ae2cf01ec828 | 1 |
+| 228 | https://www.nice.org.uk/guidance/ng240/chapter/recommendations | 200 | 2024-03-19 | NICE "Published" (datetime attribute) | 220004 | 262898f9e3fe | 1 |
+| 229 | https://www.nice.org.uk/guidance/ng245/chapter/recommendations | 200 | 2024-11-27 | NICE "Published" (datetime attribute) | 129293 | e3b39dcbbf9d | 1 |
+| 230 | https://www.nice.org.uk/guidance/ng246/chapter/Behavioural-overweight-and-obesity-management-interventions | 200 | 2026-01-08 | NICE "Last updated" (datetime attribute) | 72350 | 041fa58ea9ee | 1 |
+| 231 | https://www.nice.org.uk/guidance/ng246/chapter/General-principles-of-care | 200 | 2026-01-08 | NICE "Last updated" (datetime attribute) | 45696 | 4beed5410e52 | 1 |
+| 232 | https://www.nice.org.uk/guidance/ng246/chapter/recommendations | 200 | 2026-01-08 | NICE "Last updated" (datetime attribute) | 68058 | d16ec99295cb | 1 |
+| 233 | https://www.nice.org.uk/guidance/ng249/chapter/recommendations | 200 | 2025-04-29 | NICE "Published" (datetime attribute) | 89255 | da9ab9d07e14 | 1 |
+| 234 | https://www.nice.org.uk/guidance/ng25/chapter/recommendations | 200 | 2022-06-10 | NICE "Last updated" (datetime attribute) | 89278 | ea13f10d240d | 1 |
+| 235 | https://www.nice.org.uk/guidance/ng250/chapter/recommendations | 200 | 2025-09-02 | NICE "Published" (datetime attribute) | 133154 | 3fb6ebb35c1a | 1 |
+| 236 | https://www.nice.org.uk/guidance/ng253/chapter/Antibiotic-therapy-intravenous-fluid-and-oxygen | 200 | 2026-09-23 | NICE "Last updated" (datetime attribute) | 34880 | 48bf61691a31 | 1 |
+| 237 | https://www.nice.org.uk/guidance/ng253/chapter/Could-this-be-sepsis | 200 | 2026-09-23 | NICE "Last updated" (datetime attribute) | 45001 | 14eee4c63790 | 1 |
+| 238 | https://www.nice.org.uk/guidance/ng28 | 200 | 2026-02-18 | NICE "Last updated" (datetime attribute) | 26812 | 7e123c4ae4b4 | 1 |
+| 239 | https://www.nice.org.uk/guidance/ng28/chapter/Further-medication | 200 | 2026-02-18 | NICE "Last updated" (datetime attribute) | 86349 | 321bc7097975 | 1 |
+| 240 | https://www.nice.org.uk/guidance/ng3/chapter/recommendations | 200 | 2020-12-16 | NICE "Last updated" (datetime attribute) | 121475 | eb5c0db7cf82 | 1 |
+| 241 | https://www.nice.org.uk/guidance/ng31/chapter/recommendations | 200 | 2015-12-16 | NICE "Published" (datetime attribute) | 68345 | 2cc3671dda07 | 1 |
+| 242 | https://www.nice.org.uk/guidance/ng33/chapter/recommendations | 200 | 2024-02-16 | NICE "Last updated" (datetime attribute) | 364445 | ddce6ee2b890 | 1 |
+| 243 | https://www.nice.org.uk/guidance/ng51 | 200 | 2024-03-19 | NICE "Last updated" (datetime attribute) | 10568 | 07123b9e43d8 | 1 |
+| 244 | https://www.nice.org.uk/guidance/ng59/chapter/recommendations | 200 | 2026-07-29 | NICE "Last updated" (datetime attribute) | 51960 | 977555a89c9e | 1 |
+| 245 | https://www.nice.org.uk/guidance/ng69/chapter/recommendations | 200 | 2020-12-16 | NICE "Last updated" (datetime attribute) | 133972 | bbf46e326e56 | 1 |
+| 246 | https://www.nice.org.uk/guidance/ng70/chapter/recommendations | 200 | 2017-06-30 | NICE "Published" (datetime attribute) | 57152 | 29ff705e432f | 1 |
+| 247 | https://www.nice.org.uk/guidance/ng71/chapter/recommendations | 200 | 2017-07-19 | NICE "Published" (datetime attribute) | 91679 | 2bbba7cecdc6 | 1 |
+| 248 | https://www.nice.org.uk/guidance/ng73/chapter/recommendations | 200 | 2024-11-11 | NICE "Last updated" (datetime attribute) | 72734 | 8cd8543e110d | 1 |
+| 249 | https://www.nice.org.uk/guidance/ng77/chapter/recommendations | 200 | 2017-10-26 | NICE "Published" (datetime attribute) | 63006 | b87c2fe5f13f | 1 |
+| 250 | https://www.nice.org.uk/guidance/ng79/chapter/recommendations | 200 | 2017-10-27 | NICE "Published" (datetime attribute) | 42227 | 86c7aa1a6220 | 1 |
+| 251 | https://www.nice.org.uk/guidance/ng81/chapter/recommendations | 200 | 2022-01-26 | NICE "Last updated" (datetime attribute) | 103353 | c993489d0192 | 1 |
+| 252 | https://www.nice.org.uk/guidance/ng84/chapter/recommendations | 200 | 2018-01-26 | NICE "Published" (datetime attribute) | 42953 | a3b5af78805e | 1 |
+| 253 | https://www.nice.org.uk/guidance/ng87/chapter/recommendations | 200 | 2026-11-24 | NICE "Last updated" (datetime attribute) | 135458 | c2935c781737 | 1 |
+| 254 | https://www.nice.org.uk/guidance/ng88/chapter/recommendations | 200 | 2026-07-07 | NICE "Last updated" (datetime attribute) | 70748 | 94cee3bf6253 | 1 |
+| 255 | https://www.nice.org.uk/guidance/ng9/chapter/recommendations | 200 | 2021-08-09 | NICE "Last updated" (datetime attribute) | 65050 | 745548503a78 | 1 |
+| 256 | https://www.nice.org.uk/guidance/ng95/chapter/recommendations | 200 | 2018-10-17 | NICE "Last updated" (datetime attribute) | 87701 | 0460cdfc1279 | 1 |
+| 257 | https://www.nice.org.uk/guidance/ng97/chapter/recommendations | 200 | 2018-06-20 | NICE "Published" (datetime attribute) | 127043 | 936d7390d56a | 2 |
+| 258 | https://www.nice.org.uk/guidance/ng98/chapter/recommendations | 200 | 2023-10-02 | NICE "Last updated" (datetime attribute) | 56548 | 3d59bf4d25d4 | 1 |
+| 259 | https://www.nice.org.uk/guidance/ph55/chapter/recommendations | 200 | 2014-10-22 | NICE "Published" (datetime attribute) | 97455 | ab11bf0fe5fe | 1 |
+| 260 | https://www.who.int/health-topics/neglected-tropical-diseases | 200 | 2021-07-27T08:40:14.0000000+00:00 | JSON-LD dateModified | 235257 | c2945425391c | 1 |
+| 261 | https://www.who.int/health-topics/traditional-complementary-and-integrative-medicine | 200 | 2019-11-25T11:09:19.0000000+00:00 | JSON-LD dateModified | 212879 | 45651443b47a | 1 |
+| 262 | https://www.who.int/initiatives/who-global-centre-for-traditional-medicine | 200 | not visible | - | 426048 | 8f6f26164a50 | 1 |
+| 263 | https://www.who.int/news-room/fact-sheets/detail/ageing-and-health | 200 | 2025-10-01T14:32:18.0000000+00:00 | JSON-LD dateModified | 211950 | 3f3804522784 | 1 |
+| 264 | https://www.who.int/news-room/fact-sheets/detail/alcohol | 200 | 2024-06-28T20:16:24.0000000+00:00 | JSON-LD dateModified | 206222 | a4b71831f6ea | 1 |
+| 265 | https://www.who.int/news-room/fact-sheets/detail/asbestos | 200 | 2026-08-11T13:24:00.0000000+00:00 | JSON-LD dateModified | 209457 | 24505f86ad79 | 1 |
+| 266 | https://www.who.int/news-room/fact-sheets/detail/asthma | 200 | 2026-04-28T11:41:49.0000000+00:00 | JSON-LD dateModified | 212577 | c7367f2dad88 | 1 |
+| 267 | https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder | 200 | 2026-09-11T14:02:34.0000000+00:00 | JSON-LD dateModified | 211253 | 773ed3b6f671 | 1 |
+| 268 | https://www.who.int/news-room/fact-sheets/detail/burns | 200 | 2026-10-21T09:28:00.0000000+00:00 | JSON-LD dateModified | 203643 | e6f54651a1a7 | 1 |
+| 269 | https://www.who.int/news-room/fact-sheets/detail/cancer | 200 | 2026-07-03T07:41:17.0000000+00:00 | JSON-LD dateModified | 216816 | 369943d065ce | 1 |
+| 270 | https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds) | 200 | 2025-07-31T14:30:04.0000000+00:00 | JSON-LD dateModified | 210755 | c6cae70c8b73 | 1 |
+| 271 | https://www.who.int/news-room/fact-sheets/detail/cervical-cancer | 200 | 2026-11-10T15:08:43.0000000+00:00 | JSON-LD dateModified | 214843 | 6d295d59ad02 | 1 |
+| 272 | https://www.who.int/news-room/fact-sheets/detail/child-mortality-under-5-years | 200 | 2026-05-01T14:24:42.0000000+00:00 | JSON-LD dateModified | 193584 | 99b9fcd38e4a | 1 |
+| 273 | https://www.who.int/news-room/fact-sheets/detail/cholera | 200 | 2026-09-29T21:12:00.0000000+00:00 | JSON-LD dateModified | 220303 | de14f7960161 | 1 |
+| 274 | https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd) | 200 | 2026-06-10T10:16:14.0000000+00:00 | JSON-LD dateModified | 217186 | 6e48ee19be5d | 1 |
+| 275 | https://www.who.int/news-room/fact-sheets/detail/congenital-anomalies | 200 | 2023-02-27T22:00:00.0000000+00:00 | JSON-LD dateModified | 205832 | 4fb4cb18dd1d | 1 |
+| 276 | https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19) | 200 | 2025-11-27T13:40:03.0000000+00:00 | JSON-LD dateModified | 215928 | 1f3381b3d209 | 1 |
+| 277 | https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss | 200 | 2026-03-03T10:31:51.0000000+00:00 | JSON-LD dateModified | 208623 | d292bcf4cf5c | 1 |
+| 278 | https://www.who.int/news-room/fact-sheets/detail/dementia | 200 | 2026-10-26T09:29:48.0000000+00:00 | JSON-LD dateModified | 219660 | 346ac3f06099 | 1 |
+| 279 | https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue | 200 | 2025-08-21T11:43:34.0000000+00:00 | JSON-LD dateModified | 228557 | 3d83b706d23d | 1 |
+| 280 | https://www.who.int/news-room/fact-sheets/detail/depression | 200 | 2026-09-11T15:48:43.0000000+00:00 | JSON-LD dateModified | 212208 | c309da570299 | 1 |
+| 281 | https://www.who.int/news-room/fact-sheets/detail/diabetes | 200 | 2026-11-11T15:25:32.0000000+00:00 | JSON-LD dateModified | 215558 | e7dd1b0352cc | 3 |
+| 282 | https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease | 200 | 2024-03-07T13:44:00.0000000+00:00 | JSON-LD dateModified | 211405 | 3aaecc539f2a | 1 |
+| 283 | https://www.who.int/news-room/fact-sheets/detail/diphtheria | 200 | 2026-07-15T00:00:00.0000000+00:00 | JSON-LD dateModified | 205974 | 43849125f3ba | 1 |
+| 284 | https://www.who.int/news-room/fact-sheets/detail/drowning | 200 | 2026-05-01T16:23:16.0000000+00:00 | JSON-LD dateModified | 201864 | e60bbc325cc6 | 1 |
+| 285 | https://www.who.int/news-room/fact-sheets/detail/epilepsy | 200 | 2024-02-07T15:04:00.0000000+00:00 | JSON-LD dateModified | 206971 | 78283fb6f612 | 1 |
+| 286 | https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation | 200 | 2025-01-31T14:44:00.0000000+00:00 | JSON-LD dateModified | 206648 | aefe811dd86d | 1 |
+| 287 | https://www.who.int/news-room/fact-sheets/detail/headache-disorders | 200 | 2025-10-24T15:40:59.0000000+00:00 | JSON-LD dateModified | 201994 | fc88a11a4b5f | 2 |
+| 288 | https://www.who.int/news-room/fact-sheets/detail/heart-attack | 200 | 2026-09-10T04:00:00.0000000+00:00 | JSON-LD dateModified | 208215 | 7e1d68963e09 | 1 |
+| 289 | https://www.who.int/news-room/fact-sheets/detail/hepatitis-b | 200 | 2026-07-28T15:55:59.0000000+00:00 | JSON-LD dateModified | 218559 | 96daa05c046d | 1 |
+| 290 | https://www.who.int/news-room/fact-sheets/detail/hepatitis-c | 200 | 2026-07-28T14:05:12.0000000+00:00 | JSON-LD dateModified | 223116 | 2ba23e353335 | 1 |
+| 291 | https://www.who.int/news-room/fact-sheets/detail/hiv-aids | 200 | 2026-07-27T17:01:00.0000000+00:00 | JSON-LD dateModified | 212067 | 93b23809b47e | 1 |
+| 292 | https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health | 200 | 2025-12-16T16:26:47.0000000+00:00 | JSON-LD dateModified | 221746 | 66ea2df6d25b | 1 |
+| 293 | https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer | 200 | 2024-03-05T05:00:00.0000000+00:00 | JSON-LD dateModified | 216859 | 48b5dbfdd0fa | 1 |
+| 294 | https://www.who.int/news-room/fact-sheets/detail/immunization-coverage | 200 | 2026-07-15T00:00:00.0000000+00:00 | JSON-LD dateModified | 208738 | c1a157a599ff | 1 |
+| 295 | https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding | 200 | 2026-08-04T09:32:11.0000000+00:00 | JSON-LD dateModified | 220776 | ffc18ef572c3 | 1 |
+| 296 | https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal) | 200 | 2025-02-28T10:36:00.0000000+00:00 | JSON-LD dateModified | 217043 | 18a88eaf8b2a | 1 |
+| 297 | https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health | 200 | 2026-06-10T09:00:41.0000000+00:00 | JSON-LD dateModified | 201190 | 23a97a86044b | 1 |
+| 298 | https://www.who.int/news-room/fact-sheets/detail/low-back-pain | 200 | 2023-06-19T04:00:00.0000000+00:00 | JSON-LD dateModified | 211136 | 62470cd1ced9 | 1 |
+| 299 | https://www.who.int/news-room/fact-sheets/detail/lung-cancer | 200 | 2026-04-16T07:11:46.0000000+00:00 | JSON-LD dateModified | 197613 | c1f5e554fc4d | 1 |
+| 300 | https://www.who.int/news-room/fact-sheets/detail/malaria | 200 | 2025-12-04T09:00:00.0000000+00:00 | JSON-LD dateModified | 223750 | cad5907973c6 | 1 |
+| 301 | https://www.who.int/news-room/fact-sheets/detail/malnutrition | 200 | 2024-03-01T00:00:00.0000000+00:00 | JSON-LD dateModified | 210722 | cb88f13cc8e2 | 1 |
+| 302 | https://www.who.int/news-room/fact-sheets/detail/measles | 200 | 2026-11-27T17:00:00.0000000+00:00 | JSON-LD dateModified | 210605 | 165e9f34ee22 | 1 |
+| 303 | https://www.who.int/news-room/fact-sheets/detail/meningitis | 200 | 2026-09-29T21:00:00.0000000+00:00 | JSON-LD dateModified | 228673 | dd65f2909118 | 1 |
+| 304 | https://www.who.int/news-room/fact-sheets/detail/mental-disorders | 200 | 2026-09-11T15:00:56.0000000+00:00 | JSON-LD dateModified | 222387 | 276853d4c8c7 | 2 |
+| 305 | https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis | 200 | 2023-08-07T04:00:00.0000000+00:00 | JSON-LD dateModified | 205107 | 14ad5c286a61 | 1 |
+| 306 | https://www.who.int/news-room/fact-sheets/detail/musculoskeletal-conditions | 200 | 2022-07-14T19:04:29.0000000+00:00 | JSON-LD dateModified | 210733 | 377dba0e8a34 | 2 |
+| 307 | https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight | 200 | 2026-10-07T07:00:00.0000000+00:00 | JSON-LD dateModified | 224594 | 27a91ac2d0d7 | 1 |
+| 308 | https://www.who.int/news-room/fact-sheets/detail/palliative-care | 200 | 2020-08-05T10:56:35.0000000+00:00 | JSON-LD dateModified | 206905 | 4b5b98e004fa | 1 |
+| 309 | https://www.who.int/news-room/fact-sheets/detail/parkinson-disease | 200 | 2023-08-09T18:00:00.0000000+00:00 | JSON-LD dateModified | 201973 | 883ee2783510 | 1 |
+| 310 | https://www.who.int/news-room/fact-sheets/detail/pneumonia | 200 | 2022-11-11T14:00:00.0000000+00:00 | JSON-LD dateModified | 202975 | 16c911edeaee | 1 |
+| 311 | https://www.who.int/news-room/fact-sheets/detail/poliomyelitis | 200 | 2025-04-02T13:17:00.0000000+00:00 | JSON-LD dateModified | 206612 | 680275af632e | 1 |
+| 312 | https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome | 200 | 2026-01-22T13:13:56.0000000+00:00 | JSON-LD dateModified | 207148 | 9a741139ca22 | 1 |
+| 313 | https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder | 200 | 2026-09-11T19:37:42.0000000+00:00 | JSON-LD dateModified | 211358 | b6fcc36390da | 1 |
+| 314 | https://www.who.int/news-room/fact-sheets/detail/preterm-birth | 200 | 2023-05-10T22:01:00.0000000+00:00 | JSON-LD dateModified | 286118 | e2d221516767 | 1 |
+| 315 | https://www.who.int/news-room/fact-sheets/detail/rabies | 200 | 2026-09-17T21:00:00.0000000+00:00 | JSON-LD dateModified | 217298 | 09244c9b894c | 2 |
+| 316 | https://www.who.int/news-room/fact-sheets/detail/rheumatoid-arthritis | 200 | 2023-06-28T04:00:00.0000000+00:00 | JSON-LD dateModified | 207792 | 1ace044d9299 | 1 |
+| 317 | https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries | 200 | 2026-07-20T00:00:00.0000000+00:00 | JSON-LD dateModified | 204508 | 4e3ffd105e21 | 1 |
+| 318 | https://www.who.int/news-room/fact-sheets/detail/schizophrenia | 200 | 2026-09-11T16:59:13.0000000+00:00 | JSON-LD dateModified | 204244 | 4ca64d27e380 | 1 |
+| 319 | https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis) | 200 | 2026-11-19T18:00:24.0000000+00:00 | JSON-LD dateModified | 224284 | 3da24ec4f987 | 1 |
+| 320 | https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming | 200 | 2026-09-17T21:45:00.0000000+00:00 | JSON-LD dateModified | 221376 | e28e36105e80 | 1 |
+| 321 | https://www.who.int/news-room/fact-sheets/detail/stroke | 200 | 2025-12-19T08:32:02.0000000+00:00 | JSON-LD dateModified | 217664 | ba1c83b1146f | 1 |
+| 322 | https://www.who.int/news-room/fact-sheets/detail/suicide | 200 | 2026-11-03T14:40:12.0000000+00:00 | JSON-LD dateModified | 213182 | 659511435e39 | 1 |
+| 323 | https://www.who.int/news-room/fact-sheets/detail/tetanus | 200 | 2026-07-15T00:00:00.0000000+00:00 | JSON-LD dateModified | 200244 | dabc2b4014f7 | 1 |
+| 324 | https://www.who.int/news-room/fact-sheets/detail/tobacco | 200 | 2026-06-26T09:06:13.0000000+00:00 | JSON-LD dateModified | 216347 | 7eeffff36fbd | 1 |
+| 325 | https://www.who.int/news-room/fact-sheets/detail/trachoma | 200 | 2026-12-02T16:13:19.0000000+00:00 | JSON-LD dateModified | 200045 | d42ace1692d4 | 1 |
+| 326 | https://www.who.int/news-room/fact-sheets/detail/tuberculosis | 200 | 2026-11-12T13:00:00.0000000+00:00 | JSON-LD dateModified | 212576 | 8ead3037c002 | 1 |
+| 327 | https://www.who.int/news-room/fact-sheets/detail/typhoid | 200 | 2023-03-30T06:00:00.0000000+00:00 | JSON-LD dateModified | 196641 | 91b58b8601ee | 1 |
+| 328 | https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation | 200 | 2022-06-21T22:00:00.0000000+00:00 | JSON-LD dateModified | 197890 | 2d1d172ee364 | 1 |
 
 Note: https://www.who.int/initiatives/who-global-centre-for-traditional-medicine has no visible date in the page text read (HTTP 200). It is recorded as "not visible", not as a date.
+
+Note: https://www.cdc.gov/ovarian-cancer/about/index.html (HTTP 200) has no visible date in the text read; recorded as "not visible". This run is the 2026-12-04 integration run; it supersedes the 317-URL count of the earlier run, which covered 164 records.
 
 ## 10. Added 2026-12-04: NICE NG126 miscarriage chapter (retrieval for UR-33)
 

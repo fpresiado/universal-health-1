@@ -144,12 +144,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 
-## fatigue (6 claims)
+## fatigue (7 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:heart-failure` / `hf-c4-symptoms`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:rheumatoid-arthritis` / `ra-c3-symptoms`
 - `med:bowel-cancer` / `bo-c2-symptoms`
+- `med:pancreatic-cancer` / `pan-c3-symptoms`
 - `med:pre-eclampsia` / `pe-c2-symptoms`
 
 ## fever (15 claims)
@@ -235,7 +236,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:migraine` / `mig-c3-symptoms-phases`
 
-## pain (74 claims)
+## pain (75 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -277,6 +278,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bowel-cancer` / `bo-c2-symptoms`
 - `med:breast-cancer` / `bc-c2-symptoms`
 - `med:breast-cancer` / `bc-c7-when-to-seek-help`
+- `med:pancreatic-cancer` / `pan-c3-symptoms`
 - `med:prostate-cancer` / `pc-c2-symptoms`
 - `med:glaucoma` / `gl-c2-symptoms`
 - `med:glaucoma` / `gl-c3-urgent-advice`
@@ -400,11 +402,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginger` / `gi-c1-pregnancy-nausea`
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 
-## weight loss (6 claims)
+## weight loss (7 claims)
 - `med:diabetes-type-2` / `t2d-c6-lifestyle`
 - `med:obesity-adults` / `obA-c3-surgery-threshold`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:bowel-cancer` / `bo-c2-symptoms`
+- `med:pancreatic-cancer` / `pan-c3-symptoms`
 - `med:prostate-cancer` / `pc-c2-symptoms`
 

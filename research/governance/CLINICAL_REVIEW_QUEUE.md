@@ -92,12 +92,12 @@ Each CRQ entry above stays OPEN (reviewers 0). The retrieved text for each item 
 | CRQ-050 | St John's wort depression evidence (traditional tier) | Agent B evidence "conflicting"; source locator to be given by agent B (UR-31). OPEN, reviewers 0. |
 | CRQ-051 | Atrial fibrillation risk-group age (UR-24; claim af-c3-risk-factors now conflicting) | MedlinePlus "especially over 65" vs NHS "55 or older" (both read 2026-12-04). Reviewer to choose one authority per jurisdiction or record both. OPEN, reviewers 0. |
 | CRQ-052 | Low back pain chronic cut-off (UR-32; claim lbp-c3-definition-duration now conflicting) | WHO "over 12 weeks" vs MedlinePlus "from three months". OPEN, reviewers 0. |
-| CRQ-053 | Licence restriction: WHO website terms (LEGAL, not clinical). WHO source entries (75 of 335 source entries at 9c8d908) carry the website copyright notice: non-commercial, prior written authorisation for substantial reproduction. CC BY-NC-SA 3.0 IGO status of each fact sheet not verified. | research/governance/LICENCE_REGISTER.md section 1; LEGAL_RISK_REGISTER LR-03. Decision for the owner and a lawyer. OPEN, reviewers 0. |
+| CRQ-053 | Licence restriction: WHO website terms (LEGAL, not clinical). WHO source entries (75 of 346 source entries at 3a1b2a5) carry the website copyright notice: non-commercial use; "explicit, prior authorization" for reproduction or translation of substantial portions (WHO copyright-notice page, read 2026-12-04). CC BY-NC-SA 3.0 IGO status of each fact sheet not verified. | research/governance/LICENCE_REGISTER.md section 1; LEGAL_RISK_REGISTER LR-03. Decision for the owner and a lawyer. OPEN, reviewers 0. |
 | CRQ-054 | Licence restriction: publisher copyright on journal abstracts (LEGAL, not clinical). 8 of 14 PubMed records have no copyright field in the efetch record; 6 state publisher copyright. | research/governance/LICENCE_REGISTER.md section 1; LEGAL_RISK_REGISTER LR-03. Decision for the owner and a lawyer. OPEN, reviewers 0. |
 
 ## 3. Claim-level entries from the 2026-12-04 integration pass (CRQ-055 onward)
 
-Every conflicting claim, every claim-level UNVERIFIED item and every item recorded as NOT RETRIEVED in the 164 committed records (9c8d908), with priority. Priority HIGH = safety-priority record (folder in the safety list, or claim text on medicines, doses, pregnancy, infants or children, emergencies, poisoning, self-harm, cancer or vaccines). The reviewer type is the clinician type a reviewer needs. No reviewer is assigned. Nothing here is clinically approved.
+Every conflicting claim, every claim-level UNVERIFIED item and every item recorded as NOT RETRIEVED in the 170 committed records (branch at 3a1b2a5, Batch Q14 included), with priority. Priority HIGH = safety-priority record (folder in the safety list, or claim text on medicines, doses, pregnancy, infants or children, emergencies, poisoning, self-harm, cancer or vaccines). The reviewer type is the clinician type a reviewer needs. No reviewer is assigned. Nothing here is clinically approved.
 
 | CRQ | Claim (record / claim id) | Priority and finding | Question for reviewer | Source status | Reviewer type | Status |
 |---|---|---|---|---|---|---|
@@ -127,9 +127,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-079 | med:miscarriage / mis-g-not-covered-phase3 | HIGH: NOT RETRIEVED: NICE NG126 (ectopic pregnancy and miscarriage) recommendations not extracted | Recommendations 1.9 to 1.12 are now retrieved (chapter management-of-miscarriage, HTTP 200, last updated 17 June 2026). Reviewer: do the doses in 1.9.2 (progesterone 400 mg twice daily), 1.11.1 (mifepristone 200 mg then misoprostol 800 micrograms) and 1.11.3 (misoprostol 600 micrograms) match the intended use and jurisdiction? Not recorded as clinical guidance by the worker. | NICE NG126 chapter management-of-miscarriage retrieved 2026-12-04 (HTTP 200; CITATION_VALIDATION section 10). Record text routed to agent B (B-NG126). | obstetrician or midwife (neonatal: neonatologist) | open, reviewers 0 |
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
-## 4. Record review priority (generated 2026-12-04 from the 164 committed records)
+## 4. Record review priority (generated 2026-12-04 from the 170 committed records)
 
-Priority counts: HIGH 131, MEDIUM 0, LOW 33. HIGH = safety-priority record (rule: folder in the safety list, or claim text on medicines, doses, pregnancy, infants or children, emergencies, poisoning, self-harm, cancer or vaccines). The rule is broad and deliberately conservative: 131 of 164 records match it, so HIGH does not rank records against each other. Reviewer type is a placeholder for the clinician type needed; no reviewer is assigned. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item).
+Priority counts: HIGH 134, MEDIUM 0, LOW 36. HIGH = safety-priority record (rule: folder in the safety list, or claim text on medicines, doses, pregnancy, infants or children, emergencies, poisoning, self-harm, cancer or vaccines). The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). Batch Q14 (6 records) added no conflicting, UNVERIFIED or NOT RETRIEVED claims.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries |
 |---|---|---|---|---|---|---|
@@ -159,6 +159,7 @@ Priority counts: HIGH 131, MEDIUM 0, LOW 33. HIGH = safety-priority record (rule
 | med:atopic-eczema | dermatology | HIGH | yes: keywords: 111, babies, child, medicine, pregnan | dermatologist | none | - |
 | med:psoriasis | dermatology | HIGH | yes: keywords: 999, medicine, pregnan | dermatologist | none | - |
 | med:burns | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
+| med:choking | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - |
 | med:drowning | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
 | med:road-traffic-injuries | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
 | med:snakebite-envenoming | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
@@ -214,6 +215,8 @@ Priority counts: HIGH 131, MEDIUM 0, LOW 33. HIGH = safety-priority record (rule
 | med:typhoid | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 |
 | med:whooping-cough | infectious-disease | HIGH | yes: keywords: babies | infectious diseases physician or GP | none | - |
 | med:benign-prostatic-hyperplasia-alpha-blockers | mens-health | LOW | no | urologist or GP | none | - |
+| med:enlarged-prostate | mens-health | LOW | no | urologist or GP | none | - |
+| med:erectile-dysfunction | mens-health | LOW | no | urologist or GP | none | - |
 | med:lower-urinary-tract-symptoms-men | mens-health | HIGH | yes: keywords: drug | urologist or GP | none | - |
 | med:alcohol-use-disorders | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
 | med:bipolar-disorder | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
@@ -228,6 +231,7 @@ Priority counts: HIGH 131, MEDIUM 0, LOW 33. HIGH = safety-priority record (rule
 | med:tobacco-use | mental-health | HIGH | yes: keywords: pregnan | psychiatrist or mental-health clinician | none | 1 |
 | med:low-back-pain | musculoskeletal | HIGH | yes: keywords: 111, cancer, medicine, pregnan | rheumatologist or orthopaedic clinician | conflicting 1 | 2 |
 | med:osteoarthritis | musculoskeletal | HIGH | yes: keywords: pregnan | rheumatologist or orthopaedic clinician | none | 1 |
+| med:osteoporosis | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - |
 | med:rheumatoid-arthritis | musculoskeletal | HIGH | yes: keywords: breastfe, medicine, pregnan | rheumatologist or orthopaedic clinician | none | 1 |
 | med:alzheimers-disease | neurological | LOW | no | neurologist | none | - |
 | med:epilepsy | neurological | HIGH | yes: keywords: 999, child, medication, medicine, pregnan, tumour | neurologist | none | 1 |
@@ -245,6 +249,8 @@ Priority counts: HIGH 131, MEDIUM 0, LOW 33. HIGH = safety-priority record (rule
 | med:cervical-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 |
 | med:lung-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 |
 | med:melanoma-skin-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 |
+| med:ovarian-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
+| med:pancreatic-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
 | med:prostate-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
 | med:cataract | ophthalmology-ent | HIGH | yes: keywords: medicine, pregnan | ophthalmologist or ENT surgeon | none | - |
 | med:glaucoma | ophthalmology-ent | HIGH | yes: keywords: 999, child, medicine, pregnan | ophthalmologist or ENT surgeon | none | - |

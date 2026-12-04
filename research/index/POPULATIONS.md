@@ -60,7 +60,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginkgo-biloba` / `gin-g-not-covered-phase3`
 - `med:kava` / `kav-g-not-covered-phase3`
 
-## children (134 claims)
+## children (135 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -87,6 +87,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atopic-eczema` / `ae-g3-food-allergy-features`
 - `med:psoriasis` / `pso-g-not-covered-phase3`
 - `med:burns` / `bur-c2-children`
+- `med:choking` / `cho-c1-children`
 - `med:drowning` / `dro-c3-children`
 - `med:diabetes-overview` / `dia-g-not-covered-phase3`
 - `med:diabetes-type-2` / `dia-g-not-covered-phase3`
@@ -237,11 +238,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia` / `pn-c3-at-risk-and-prevention`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## men (21 claims)
+## men (24 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:irritable-bowel-syndrome` / `ibs-c2-who-is-affected`
 - `med:human-papillomavirus` / `hpv-c3-burden`
+- `med:enlarged-prostate` / `bph-c2-age`
+- `med:erectile-dysfunction` / `ed-c1-common`
+- `med:erectile-dysfunction` / `ed-c3-definition`
 - `med:lower-urinary-tract-symptoms-men` / `luts-c1-tests`
 - `med:lower-urinary-tract-symptoms-men` / `luts-c2-baseline`
 - `med:lower-urinary-tract-symptoms-men` / `luts-c3-referral`
@@ -412,7 +416,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:endometriosis` / `endo-c7-surgery`
 - `med:infertility` / `inf-c2-three-years`
 
-## women (55 claims)
+## women (56 claims)
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:lead-poisoning` / `lead-c2-groups`
 - `med:irritable-bowel-syndrome` / `ibs-c2-who-is-affected`
@@ -423,6 +427,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:depression` / `dep-c2-burden`
 - `med:low-back-pain` / `lbp-c1-burden`
 - `med:osteoarthritis` / `oa-c5-risk-factors`
+- `med:osteoporosis` / `ost-c4-risk`
 - `med:rheumatoid-arthritis` / `ra-c2-burden`
 - `med:rheumatoid-arthritis` / `ra-c4-causes-risk`
 - `med:migraine` / `mig-c2-burden`

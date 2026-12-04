@@ -61,11 +61,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:obsessive-compulsive-disorder` / `ocd-c4-cbt-erp`
 - `med:migraine` / `mig-c8-prevention-self-care`
 
-## chemotherapy (6 claims)
+## chemotherapy (7 claims)
 - `med:tuberculosis` / `tb-c5-risk-factors`
 - `med:bowel-cancer` / `bo-c6-treatment-overview`
 - `med:breast-cancer` / `bc-c6-treatment-overview`
 - `med:lung-cancer` / `lc-c4-treatment`
+- `med:pancreatic-cancer` / `pan-c4-treatment`
 - `med:prostate-cancer` / `pc-c6-treatment-overview`
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 
@@ -154,11 +155,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## lifestyle changes (7 claims)
+## lifestyle changes (8 claims)
 - `med:hypertension-adult` / `htn-c7-treatment-overview`
 - `med:diabetes-type-2` / `t2d-c6-lifestyle`
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c6-when-to-seek-help`
+- `med:erectile-dysfunction` / `ed-c2-lifestyle`
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:chronic-kidney-disease` / `ckd-c6-prevention-lifestyle`
 - `med:polycystic-ovary-syndrome` / `pcos-c4-pmos-nhs`
@@ -193,7 +195,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diarrhoea` / `dia-g-not-covered-phase3`
 - `med:cholera` / `cho-c2-treatment`
 
-## surgery (28 claims)
+## surgery (29 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:heart-failure` / `hf-c6-treatment-overview`
 - `med:obesity-adults` / `obA-c3-surgery-threshold`
@@ -210,6 +212,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bowel-cancer` / `bo-c6-treatment-overview`
 - `med:breast-cancer` / `bc-c6-treatment-overview`
 - `med:lung-cancer` / `lc-c4-treatment`
+- `med:pancreatic-cancer` / `pan-c4-treatment`
 - `med:prostate-cancer` / `pc-c6-treatment-overview`
 - `med:cataract` / `ca-c1-definition`
 - `med:cataract` / `ca-c3-causes-and-risk-factors`
