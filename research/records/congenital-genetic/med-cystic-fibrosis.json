@@ -1,0 +1,62 @@
+{
+  "id": "med:cystic-fibrosis",
+  "title": "[AI-assisted draft] Cystic fibrosis: inherited cause, newborn screening and lung symptoms (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cf-c1-definition",
+      "text": "The NHS cystic fibrosis page describes cystic fibrosis as a rare inherited genetic condition that causes breathing and digestive problems.",
+      "source_ids": [
+        "src-nhs-cystic-fibrosis"
+      ],
+      "population": "People with cystic fibrosis",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cystic fibrosis' returned NG78, QS168, NG117; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cf-c2-cure",
+      "text": "The NHS page says there is currently no cure for cystic fibrosis, but medicines and supportive treatments can help.",
+      "source_ids": [
+        "src-nhs-cystic-fibrosis"
+      ],
+      "population": "People with cystic fibrosis",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cystic fibrosis' returned NG78, QS168, NG117; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cf-c3-newborn-screening",
+      "text": "The NHS page says cystic fibrosis is usually found shortly after birth through the NHS newborn screening programme.",
+      "source_ids": [
+        "src-nhs-cystic-fibrosis"
+      ],
+      "population": "Newborn babies in England",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview; the screening programme's details are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cystic fibrosis' returned NG78, QS168, NG117; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cf-c4-lung-symptom",
+      "text": "The NHS page lists a cough that does not go away and brings up mucus among the symptoms affecting the lungs in cystic fibrosis.",
+      "source_ids": [
+        "src-nhs-cystic-fibrosis"
+      ],
+      "population": "People with cystic fibrosis",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Symptom list read; other symptoms are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cystic fibrosis' returned NG78, QS168, NG117; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-cystic-fibrosis",
+      "title": "Cystic fibrosis",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cystic-fibrosis/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and newborn screening statements read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

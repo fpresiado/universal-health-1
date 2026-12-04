@@ -1,0 +1,62 @@
+{
+  "id": "med:infant-young-child-feeding",
+  "title": "[AI-assisted draft] Infant and young child feeding: burden of child malnutrition and breastfeeding recommendations (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "iycf-c1-counts",
+      "text": "The WHO infant and young child feeding fact sheet states that in 2024 an estimated 150 million children under 5 were stunted, 43 million were wasted and 36 million were living with overweight.",
+      "source_ids": [
+        "src-who-iycf"
+      ],
+      "population": "Children under 5, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's 2024 estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'infant and young child feeding breastfeeding' returned NG75, NG1, QS112, NG247; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "iycf-c2-malnutrition",
+      "text": "The WHO fact sheet says that half of all child deaths are associated with malnutrition.",
+      "source_ids": [
+        "src-who-iycf"
+      ],
+      "population": "Children, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts; the fact sheet's reference for it is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'infant and young child feeding breastfeeding' returned NG75, NG1, QS112, NG247; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "iycf-c3-recommendation",
+      "text": "WHO and UNICEF recommend that all infants start breastfeeding within 1 hour of birth, breastfeed exclusively for the first 6 months, and then continue breastfeeding up to 2 years of age or beyond while complementary foods are introduced from 6 months.",
+      "source_ids": [
+        "src-who-iycf"
+      ],
+      "population": "Infants and young children, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Recommendation paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'infant and young child feeding breastfeeding' returned NG75, NG1, QS112, NG247; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "iycf-c4-deaths-preventable",
+      "text": "The WHO fact sheet says nearly 400 000 deaths among children under 5 could be prevented every year if all infants were exclusively breastfed for the first 6 months and breastfeeding continued to 2 years or beyond.",
+      "source_ids": [
+        "src-who-iycf"
+      ],
+      "population": "Children under 5, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Estimate read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'infant and young child feeding breastfeeding' returned NG75, NG1, QS112, NG247; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-iycf",
+      "title": "Infant and young child feeding",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: stunting, wasting and overweight counts for 2024; malnutrition and child deaths statement; breastfeeding recommendations; 400 000 deaths statement.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Infant and young child feeding, accessed 2026-12-04.\""
+    }
+  ]
+}

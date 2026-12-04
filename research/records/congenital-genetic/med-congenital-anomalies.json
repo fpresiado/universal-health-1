@@ -1,0 +1,62 @@
+{
+  "id": "med:congenital-anomalies",
+  "title": "[AI-assisted draft] Congenital anomalies (birth defects): deaths in children, prevention and rising share of child deaths (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ca-c1-deaths",
+      "text": "The WHO congenital anomalies fact sheet says congenital disorders cause a further 170 000 deaths of children aged 1 month to 5 years.",
+      "source_ids": [
+        "src-who-congenital-anomalies"
+      ],
+      "population": "Children aged 1 month to 5 years, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's estimate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'congenital anomalies birth defects' returned QS109, CG128, CG71; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ca-c2-prevention",
+      "text": "The WHO congenital anomalies fact sheet says some congenital disorders can be prevented, for example by vaccination, adequate folic acid or iodine intake, and adequate care before and during pregnancy.",
+      "source_ids": [
+        "src-who-congenital-anomalies"
+      ],
+      "population": "Pregnant women and children, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Examples read from the prevention paragraph. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'congenital anomalies birth defects' returned QS109, CG128, CG71; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ca-c3-names",
+      "text": "The WHO congenital anomalies fact sheet says congenital disorders are also known as congenital abnormalities, congenital malformations or birth defects.",
+      "source_ids": [
+        "src-who-congenital-anomalies"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'congenital anomalies birth defects' returned QS109, CG128, CG71; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ca-c4-proportion",
+      "text": "The WHO fact sheet says that as neonatal and under-5 mortality rates decline, congenital disorders become a larger proportion of neonatal and under-5 deaths.",
+      "source_ids": [
+        "src-who-congenital-anomalies"
+      ],
+      "population": "Neonates and children under 5, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts; figures are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'congenital anomalies birth defects' returned QS109, CG128, CG71; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-congenital-anomalies",
+      "title": "Congenital anomalies",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/congenital-anomalies",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: 170 000 deaths of children aged 1 month to 5 years; prevention examples; other names for congenital disorders.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Congenital anomalies, accessed 2026-12-04.\""
+    }
+  ]
+}

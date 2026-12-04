@@ -1,0 +1,51 @@
+{
+  "id": "med:down-syndrome",
+  "title": "[AI-assisted draft] Down syndrome: genetic cause, developmental effects and associated health needs (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ds-c1-definition",
+      "text": "The NHS Down's syndrome page says Down's syndrome is a genetic condition in which a person is born with an extra chromosome.",
+      "source_ids": [
+        "src-nhs-downs-syndrome"
+      ],
+      "population": "People with Down's syndrome",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'Down syndrome' returned NG54, NG202, CG143, NG137; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ds-c2-development",
+      "text": "The NHS page says Down's syndrome affects how the body and brain develop, and that children with Down's syndrome are likely to have a learning disability.",
+      "source_ids": [
+        "src-nhs-downs-syndrome"
+      ],
+      "population": "Children and adults with Down's syndrome",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview; the degree of disability is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'Down syndrome' returned NG54, NG202, CG143, NG137; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ds-c3-health-needs",
+      "text": "The NHS page says people with Down's syndrome may need medical help with their heart, hearing and vision, and may benefit from physiotherapy and speech therapy.",
+      "source_ids": [
+        "src-nhs-downs-syndrome"
+      ],
+      "population": "People with Down's syndrome",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the health sections. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'Down syndrome' returned NG54, NG202, CG143, NG137; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-downs-syndrome",
+      "title": "Down's syndrome",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/downs-syndrome/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and self-care sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

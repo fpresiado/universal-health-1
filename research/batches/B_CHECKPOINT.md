@@ -407,3 +407,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - Search statement rule: WHO index matches are worded "(cited)" only when the record cites that page; otherwise "(not cited; not read)". The suffix pass is applied to new records only.
 - Batch Q3 done: research/batches/B_QUEUE_Q3.md. 7 records. Validator 106 records exit 0; claim checker 748 claims 0 hits. NICE NG191 read, no treatment claim written.
 - Batch Q4 done: research/batches/B_QUEUE_Q4.md. 7 records. Validator 113 exit 0; claim checker 772 claims 0 hits.
+- Batch Q5 done: research/batches/B_QUEUE_Q5.md. 6 records; rare-disease overview blocked (WHO rare-diseases pages HTTP 404; NHS genetic-disorders and rare-diseases pages HTTP 404).

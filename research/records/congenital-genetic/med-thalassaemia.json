@@ -1,0 +1,51 @@
+{
+  "id": "med:thalassaemia",
+  "title": "[AI-assisted draft] Thalassaemia: inherited haemoglobin conditions, severity and transfusion-related iron (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "thal-c1-definition",
+      "text": "The NHS thalassaemia page describes thalassaemia as a group of inherited conditions that affect haemoglobin, which red blood cells use to carry oxygen around the body.",
+      "source_ids": [
+        "src-nhs-thalassaemia"
+      ],
+      "population": "People with thalassaemia",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'thalassaemia' returned CG143, NG203, NG247, NG201; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "thal-c2-severity",
+      "text": "The NHS page says beta thalassaemia major is the most severe type.",
+      "source_ids": [
+        "src-nhs-thalassaemia"
+      ],
+      "population": "People with beta thalassaemia",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'thalassaemia' returned CG143, NG203, NG247, NG201; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "thal-c3-complications",
+      "text": "The NHS page says the anaemia of thalassaemia can cause severe tiredness, weakness and shortness of breath, and that regular blood transfusions used to treat it can cause too much iron in the body.",
+      "source_ids": [
+        "src-nhs-thalassaemia"
+      ],
+      "population": "People with thalassaemia who need transfusions",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the complications list; the heart, liver and hormone effects are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'thalassaemia' returned CG143, NG203, NG247, NG201; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-thalassaemia",
+      "title": "Thalassaemia",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/thalassaemia/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and treatment sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

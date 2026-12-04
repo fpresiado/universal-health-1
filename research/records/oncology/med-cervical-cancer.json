@@ -1,0 +1,91 @@
+{
+  "id": "med:cervical-cancer",
+  "title": "[AI-assisted draft] Cervical cancer: HPV cause, prevention by vaccination and screening, global burden and referral (WHO, NHS, NICE NG12)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cc-c1-preventable",
+      "text": "The WHO cervical cancer fact sheet says cervical cancer is largely preventable through HPV vaccination and regular screening, and can be cured if detected early and treated promptly.",
+      "source_ids": [
+        "src-who-cervical-cancer"
+      ],
+      "population": "Women, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical cancer' returned QS146, NG36, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cervical-cancer (cited); CDC https://www.cdc.gov/cervical-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c2-burden",
+      "text": "The WHO cervical cancer fact sheet says cervical cancer is the fifth most commonly diagnosed cancer in women globally, with around 604 000 new cases and around 280 000 deaths in 2024.",
+      "source_ids": [
+        "src-who-cervical-cancer"
+      ],
+      "population": "Women, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's 2024 estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical cancer' returned QS146, NG36, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cervical-cancer (cited); CDC https://www.cdc.gov/cervical-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c3-hpv",
+      "text": "The WHO cervical cancer fact sheet says cervical cancer is caused by persistent infection with human papillomavirus (HPV).",
+      "source_ids": [
+        "src-who-cervical-cancer"
+      ],
+      "population": "Women, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical cancer' returned QS146, NG36, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cervical-cancer (cited); CDC https://www.cdc.gov/cervical-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c4-nhs-prevention",
+      "text": "The NHS cervical cancer page says the cause is nearly always an infection with certain types of HPV, and that cervical screening and the HPV vaccination are the best ways to prevent cervical cancer.",
+      "source_ids": [
+        "src-nhs-cervical-cancer"
+      ],
+      "population": "Women in the UK",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the prevention and cause sections. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical cancer' returned QS146, NG36, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cervical-cancer (cited); CDC https://www.cdc.gov/cervical-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cc-c5-referral",
+      "text": "NICE NG12 says to consider a suspected cancer pathway referral for women if, on examination, the appearance of the cervix is consistent with cervical cancer.",
+      "source_ids": [
+        "src-nice-ng12"
+      ],
+      "population": "Women with an abnormal cervix on examination",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; referral thresholds for other symptoms are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'cervical cancer' returned QS146, NG36, NG140, NG232; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/cervical-cancer (cited); CDC https://www.cdc.gov/cervical-cancer/about/index.html returned HTTP 200 (not read for these claims); MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-cervical-cancer",
+      "title": "Cervical cancer",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: largely preventable through HPV vaccination and screening; 604 000 new cases and 280 000 deaths in 2024; HPV cause statement.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Cervical cancer, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-cervical-cancer",
+      "title": "Cervical cancer",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/cervical-cancer/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and prevention sections read on 2026-12-04.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-ng12",
+      "title": "Suspected cancer: recognition and referral (NICE NG12)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: cervical cancer section (suspected cancer pathway referral when cervix appearance is consistent with cervical cancer).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}
