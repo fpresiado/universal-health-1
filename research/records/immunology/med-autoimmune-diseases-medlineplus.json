@@ -1,0 +1,84 @@
+{
+  "id": "med:autoimmune-diseases-medlineplus",
+  "title": "[AI-assisted draft] Autoimmune diseases (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "aid-c1-immune",
+      "text": "MedlinePlus says the immune system protects the body from disease and infection by attacking germs such as viruses and bacteria.",
+      "source_ids": [
+        "src-mp-autoimmune-diseases-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Autoimmune diseases (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/bile-duct-cancer/ (HTTP 200, cache 921); https://www.nhs.uk/conditions/bile-duct-cancer-cholangiocarcinoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://medlineplus.gov/bileductcancercholangiocarcinoma.html (HTTP 404 curl 0); https://www.who.int/health-topics/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer-cholangiocarcinoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer (HTTP 404 curl 0); https://medlineplus.gov/bileductcancer.html (HTTP 200, cache 920); https://www.who.int/health-topics/bile-duct-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aid-c2-def",
+      "text": "MedlinePlus says in an autoimmune disease the immune system attacks the healthy cells of organs and tissues by mistake.",
+      "source_ids": [
+        "src-mp-autoimmune-diseases-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Autoimmune diseases (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/bile-duct-cancer/ (HTTP 200, cache 921); https://www.nhs.uk/conditions/bile-duct-cancer-cholangiocarcinoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://medlineplus.gov/bileductcancercholangiocarcinoma.html (HTTP 404 curl 0); https://www.who.int/health-topics/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer-cholangiocarcinoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer (HTTP 404 curl 0); https://medlineplus.gov/bileductcancer.html (HTTP 200, cache 920); https://www.who.int/health-topics/bile-duct-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aid-c3-count",
+      "text": "MedlinePlus says there are more than 80 types of autoimmune disease.",
+      "source_ids": [
+        "src-mp-autoimmune-diseases-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Autoimmune diseases (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/bile-duct-cancer/ (HTTP 200, cache 921); https://www.nhs.uk/conditions/bile-duct-cancer-cholangiocarcinoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://medlineplus.gov/bileductcancercholangiocarcinoma.html (HTTP 404 curl 0); https://www.who.int/health-topics/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer-cholangiocarcinoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer (HTTP 404 curl 0); https://medlineplus.gov/bileductcancer.html (HTTP 200, cache 920); https://www.who.int/health-topics/bile-duct-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aid-c4-examples",
+      "text": "MedlinePlus says alopecia areata causes hair loss, type 1 diabetes involves the immune system attacking the pancreas, and rheumatoid arthritis can affect the joints, lungs and eyes.",
+      "source_ids": [
+        "src-mp-autoimmune-diseases-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Autoimmune diseases (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/bile-duct-cancer/ (HTTP 200, cache 921); https://www.nhs.uk/conditions/bile-duct-cancer-cholangiocarcinoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://medlineplus.gov/bileductcancercholangiocarcinoma.html (HTTP 404 curl 0); https://www.who.int/health-topics/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer-cholangiocarcinoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer (HTTP 404 curl 0); https://medlineplus.gov/bileductcancer.html (HTTP 200, cache 920); https://www.who.int/health-topics/bile-duct-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aid-c5-cause",
+      "text": "MedlinePlus says no one is sure why autoimmune diseases happen, but they tend to run in families, and viruses or chemicals may trigger them in people who already have the genes for them.",
+      "source_ids": [
+        "src-mp-autoimmune-diseases-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Autoimmune diseases (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/bile-duct-cancer/ (HTTP 200, cache 921); https://www.nhs.uk/conditions/bile-duct-cancer-cholangiocarcinoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://medlineplus.gov/bileductcancercholangiocarcinoma.html (HTTP 404 curl 0); https://www.who.int/health-topics/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer-cholangiocarcinoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer (HTTP 404 curl 0); https://medlineplus.gov/bileductcancer.html (HTTP 200, cache 920); https://www.who.int/health-topics/bile-duct-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "autoimmune-diseases-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus specific disease records (separate records, not repeated); research gaps.",
+      "source_ids": [
+        "src-mp-autoimmune-diseases-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/bile-duct-cancer/ (HTTP 200, cache 921); https://www.nhs.uk/conditions/bile-duct-cancer-cholangiocarcinoma/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://medlineplus.gov/bileductcancercholangiocarcinoma.html (HTTP 404 curl 0); https://www.who.int/health-topics/bile-duct-cancer-cholangiocarcinoma (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer-cholangiocarcinoma/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403); https://www.who.int/news-room/fact-sheets/detail/bile-duct-cancer (HTTP 404 curl 0); https://medlineplus.gov/bileductcancer.html (HTTP 200, cache 920); https://www.who.int/health-topics/bile-duct-cancer (HTTP 404 curl 0); https://cks.nice.org.uk/topics/bile-duct-cancer/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-autoimmune-diseases-medlineplus-m",
+      "title": "Autoimmune diseases (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/autoimmunediseases.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1395).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
