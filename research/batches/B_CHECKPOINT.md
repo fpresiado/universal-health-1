@@ -488,3 +488,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B54: items 354-360, 7 records, checks passed
 - B_GAP_B55: items 361-367, 7 records, checks passed
 - B_GAP_B56: items 368-374, 7 records, checks passed
+- B_GAP_B57: items 375-377, 3 records, checks passed

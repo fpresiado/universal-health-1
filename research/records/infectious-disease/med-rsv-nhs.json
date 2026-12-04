@@ -1,0 +1,95 @@
+{
+  "id": "med:rsv-nhs",
+  "title": "[AI-assisted draft] Respiratory syncytial virus (RSV) (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "rsv-c1-usual",
+      "text": "NHS says RSV infections usually get better by themselves, but can sometimes be serious for babies and older adults.",
+      "source_ids": [
+        "src-nhs-rsv-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Respiratory syncytial virus (RSV) (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/respiratory-syncytial-virus-rsv/ (HTTP 200, cache 1247); https://www.nhs.uk/conditions/respiratory-syncytial-virus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus (HTTP 200, cache 1248); https://medlineplus.gov/respiratorysyncytialvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/respiratory-syncytial-virus (HTTP 200, cache 1249); https://cks.nice.org.uk/topics/respiratory-syncytial-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rsv-c2-children",
+      "text": "NHS says almost all children get RSV at least once before they are 2 years old.",
+      "source_ids": [
+        "src-nhs-rsv-nhs-n"
+      ],
+      "population": "Children under 2 years",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Respiratory syncytial virus (RSV) (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/respiratory-syncytial-virus-rsv/ (HTTP 200, cache 1247); https://www.nhs.uk/conditions/respiratory-syncytial-virus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus (HTTP 200, cache 1248); https://medlineplus.gov/respiratorysyncytialvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/respiratory-syncytial-virus (HTTP 200, cache 1249); https://cks.nice.org.uk/topics/respiratory-syncytial-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rsv-c3-breathing",
+      "text": "NHS says RSV in children can cause breathing problems and may need to be treated in hospital.",
+      "source_ids": [
+        "src-nhs-rsv-nhs-n"
+      ],
+      "population": "Children with RSV",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Respiratory syncytial virus (RSV) (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/respiratory-syncytial-virus-rsv/ (HTTP 200, cache 1247); https://www.nhs.uk/conditions/respiratory-syncytial-virus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus (HTTP 200, cache 1248); https://medlineplus.gov/respiratorysyncytialvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/respiratory-syncytial-virus (HTTP 200, cache 1249); https://cks.nice.org.uk/topics/respiratory-syncytial-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rsv-c4-pneumonia",
+      "text": "NHS says RSV can also cause a serious lung infection (pneumonia) in babies and older adults.",
+      "source_ids": [
+        "src-nhs-rsv-nhs-n"
+      ],
+      "population": "Babies and older adults",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Respiratory syncytial virus (RSV) (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/respiratory-syncytial-virus-rsv/ (HTTP 200, cache 1247); https://www.nhs.uk/conditions/respiratory-syncytial-virus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus (HTTP 200, cache 1248); https://medlineplus.gov/respiratorysyncytialvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/respiratory-syncytial-virus (HTTP 200, cache 1249); https://cks.nice.org.uk/topics/respiratory-syncytial-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rsv-c5-spread",
+      "text": "NHS says RSV is spread in the coughs and sneezes of someone who has the virus.",
+      "source_ids": [
+        "src-nhs-rsv-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Respiratory syncytial virus (RSV) (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/respiratory-syncytial-virus-rsv/ (HTTP 200, cache 1247); https://www.nhs.uk/conditions/respiratory-syncytial-virus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus (HTTP 200, cache 1248); https://medlineplus.gov/respiratorysyncytialvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/respiratory-syncytial-virus (HTTP 200, cache 1249); https://cks.nice.org.uk/topics/respiratory-syncytial-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rsv-c6-symptoms",
+      "text": "NHS says RSV symptoms are usually not a sign of anything serious and should get better within a few days, but medical help should be sought if a child is seriously ill.",
+      "source_ids": [
+        "src-nhs-rsv-nhs-n"
+      ],
+      "population": "People with RSV symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Respiratory syncytial virus (RSV) (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/respiratory-syncytial-virus-rsv/ (HTTP 200, cache 1247); https://www.nhs.uk/conditions/respiratory-syncytial-virus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus (HTTP 200, cache 1248); https://medlineplus.gov/respiratorysyncytialvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/respiratory-syncytial-virus (HTTP 200, cache 1249); https://cks.nice.org.uk/topics/respiratory-syncytial-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rsv-nhs-coverage",
+      "text": "Not written as claims in this record: the RSV vaccine and immunisation schedule; the WHO health-topic page (read, not used, because the NHS page is the listed index); research gaps.",
+      "source_ids": [
+        "src-nhs-rsv-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/respiratory-syncytial-virus-rsv/ (HTTP 200, cache 1247); https://www.nhs.uk/conditions/respiratory-syncytial-virus/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus (HTTP 200, cache 1248); https://medlineplus.gov/respiratorysyncytialvirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/respiratory-syncytial-virus (HTTP 200, cache 1249); https://cks.nice.org.uk/topics/respiratory-syncytial-virus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-rsv-nhs-n",
+      "title": "Respiratory syncytial virus (RSV) (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/respiratory-syncytial-virus-rsv/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1247).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "med:rift-valley-fever-who",
+  "title": "[AI-assisted draft] Rift Valley fever (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "rvf-c1-def",
+      "text": "WHO says Rift Valley fever is a viral zoonosis that primarily affects animals but can also infect humans.",
+      "source_ids": [
+        "src-who-rift-valley-fever-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rift Valley fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rvf-c2-transmission",
+      "text": "WHO says most human infections result from contact with the blood or organs of infected animals, and some have resulted from the bites of infected mosquitoes.",
+      "source_ids": [
+        "src-who-rift-valley-fever-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rift Valley fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rvf-c3-human",
+      "text": "WHO says no human-to-human transmission of the Rift Valley fever virus has been documented to date.",
+      "source_ids": [
+        "src-who-rift-valley-fever-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rift Valley fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rvf-c4-incubation",
+      "text": "WHO says the incubation period for Rift Valley fever varies from 2 to 6 days.",
+      "source_ids": [
+        "src-who-rift-valley-fever-who-w"
+      ],
+      "population": "People with Rift Valley fever",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rift Valley fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rvf-c5-severity",
+      "text": "WHO says infection can cause severe disease in both animals and humans, and the disease causes significant economic losses from death and abortion in livestock.",
+      "source_ids": [
+        "src-who-rift-valley-fever-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rift Valley fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rvf-c6-prevention",
+      "text": "WHO says outbreaks in animals can be prevented by a sustained programme of animal vaccination.",
+      "source_ids": [
+        "src-who-rift-valley-fever-who-w"
+      ],
+      "population": "Livestock",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rift Valley fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rvf-c7-history",
+      "text": "WHO says the virus was first identified in 1931 during an investigation into an epidemic among sheep in the Rift Valley of Kenya.",
+      "source_ids": [
+        "src-who-rift-valley-fever-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rift Valley fever (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rift-valley-fever-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (read, not used); mosquito vector ecology in detail; research gaps.",
+      "source_ids": [
+        "src-who-rift-valley-fever-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever (HTTP 200, cache 1252); https://www.nhs.uk/conditions/rift-valley-fever/ (HTTP 404 curl 0); https://medlineplus.gov/riftvalleyfever.html (HTTP 404 curl 0); https://www.who.int/health-topics/rift-valley-fever (HTTP 200, cache 1253); https://cks.nice.org.uk/topics/rift-valley-fever/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-rift-valley-fever-who-w",
+      "title": "Rift Valley fever (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1252).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Rift Valley fever (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

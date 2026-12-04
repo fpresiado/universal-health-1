@@ -1,0 +1,106 @@
+{
+  "id": "med:rheumatic-heart-disease-who",
+  "title": "[AI-assisted draft] Rheumatic heart disease (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "rhd-c1-burden",
+      "text": "WHO says rheumatic heart disease affects an estimated 55 million people worldwide and claims approximately 360 000 lives each year.",
+      "source_ids": [
+        "src-who-rheumatic-heart-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Rheumatic heart disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhd-c2-cause",
+      "text": "WHO says rheumatic heart disease results from damage to heart valves caused by one or several episodes of rheumatic fever.",
+      "source_ids": [
+        "src-who-rheumatic-heart-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rheumatic heart disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhd-c3-start",
+      "text": "WHO says the disease starts as a sore throat or skin infections caused by Streptococcus pyogenes, also called group A strep.",
+      "source_ids": [
+        "src-who-rheumatic-heart-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rheumatic heart disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhd-c4-childhood",
+      "text": "WHO says rheumatic heart disease most commonly occurs in childhood and can lead to death or life-long disability.",
+      "source_ids": [
+        "src-who-rheumatic-heart-disease-who-w"
+      ],
+      "population": "Children and young people",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rheumatic heart disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhd-c5-risk",
+      "text": "WHO says people who live in overcrowded and poor living conditions are at greatest risk of developing the disease.",
+      "source_ids": [
+        "src-who-rheumatic-heart-disease-who-w"
+      ],
+      "population": "People in overcrowded and poor living conditions",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rheumatic heart disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhd-c6-prevent",
+      "text": "WHO says rheumatic heart disease can be prevented by preventing streptococcal infections.",
+      "source_ids": [
+        "src-who-rheumatic-heart-disease-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rheumatic heart disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rhd-c7-pregnancy",
+      "text": "WHO says pregnant women with rheumatic heart disease are at risk of adverse outcomes, including heart arrhythmias and heart failure.",
+      "source_ids": [
+        "src-who-rheumatic-heart-disease-who-w"
+      ],
+      "population": "Pregnant women with rheumatic heart disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Rheumatic heart disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "rheumatic-heart-disease-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (read, no usable text, not used); treatment and secondary prophylaxis detail; research gaps.",
+      "source_ids": [
+        "src-who-rheumatic-heart-disease-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease (HTTP 200, cache 1250); https://www.nhs.uk/conditions/rheumatic-heart-disease/ (HTTP 404 curl 0); https://medlineplus.gov/rheumaticheartdisease.html (HTTP 404 curl 0); https://www.who.int/health-topics/rheumatic-heart-disease (HTTP 200, cache 1251); https://cks.nice.org.uk/topics/rheumatic-heart-disease/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-rheumatic-heart-disease-who-w",
+      "title": "Rheumatic heart disease (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1250).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Rheumatic heart disease (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
