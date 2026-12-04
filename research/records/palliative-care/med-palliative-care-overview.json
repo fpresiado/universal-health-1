@@ -1,0 +1,40 @@
+{
+  "id": "med:palliative-care-overview",
+  "title": "[AI-assisted draft] Palliative care overview: global need and access (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pal-c1-need",
+      "text": "The WHO palliative care fact sheet says an estimated 56.8 million people need palliative care each year, including 25.7 million in the last year of life.",
+      "source_ids": [
+        "src-who-palliative-care"
+      ],
+      "population": "People who need palliative care, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'palliative care' returned CG140, NG142, NG61, QS160; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/palliative-care (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pal-c2-access",
+      "text": "The WHO fact sheet says only about 14% of people who need palliative care currently receive it worldwide.",
+      "source_ids": [
+        "src-who-palliative-care"
+      ],
+      "population": "People who need palliative care, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Percentage is of people who need palliative care, as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'palliative care' returned CG140, NG142, NG61, QS160; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/palliative-care (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-palliative-care",
+      "title": "Palliative care",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/palliative-care",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: an estimated 56.8 million people, including 25.7 million in the last year of life, need palliative care each year; only about 14% of people who need palliative care currently receive it.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Palliative care, accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "med:household-air-pollution",
+  "title": "[AI-assisted draft] Household air pollution: 2021 global deaths and child deaths from cooking fuels (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hap-c1-deaths",
+      "text": "The WHO household air pollution fact sheet says 2.9 million people die prematurely each year (estimate for 2021) from illnesses attributable to household air pollution from incomplete combustion of solid fuels and kerosene used for cooking.",
+      "source_ids": [
+        "src-who-household-air-pollution"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's 2021 estimate, as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'household air pollution' returned NG149, NG6, NG90; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hap-c2-children",
+      "text": "The WHO fact sheet says the 2021 estimate includes over 309 000 deaths of children under the age of 5.",
+      "source_ids": [
+        "src-who-household-air-pollution"
+      ],
+      "population": "Children under 5, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Count as stated on the page, within the 2021 estimate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'household air pollution' returned NG149, NG6, NG90; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-household-air-pollution",
+      "title": "Household air pollution and health",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: an estimated 2.9 million deaths per year in 2021, including over 309 000 deaths of children under the age of 5, attributed to household air pollution from solid fuels and kerosene used for cooking.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Household air pollution and health, accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "med:asbestos-related-disease",
+  "title": "[AI-assisted draft] Asbestos-related disease: occupational deaths and share of work-related cancer deaths (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "asb-c1-deaths",
+      "text": "The WHO asbestos fact sheet says more than 200 000 deaths globally are estimated to be caused by occupational exposure to asbestos each year.",
+      "source_ids": [
+        "src-who-asbestos"
+      ],
+      "population": "Workers and others exposed to asbestos, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's estimate, as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'asbestos' returned NG12; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/asbestos (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asb-c2-work-cancers",
+      "text": "The WHO fact sheet says occupational exposure to asbestos accounts for more than 70% of all deaths from work-related cancers.",
+      "source_ids": [
+        "src-who-asbestos"
+      ],
+      "population": "Deaths from work-related cancers, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Percentage is of deaths from work-related cancers, as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'asbestos' returned NG12; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/asbestos (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-asbestos",
+      "title": "Asbestos",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/asbestos",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: more than 200 000 deaths estimated to be caused by occupational exposure to asbestos; occupational exposure accounts for more than 70% of all deaths from work-related cancers.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Asbestos, accessed 2026-12-04.\""
+    }
+  ]
+}

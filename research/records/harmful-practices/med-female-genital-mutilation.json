@@ -1,0 +1,51 @@
+{
+  "id": "med:female-genital-mutilation",
+  "title": "[AI-assisted draft] Female genital mutilation: number affected, age at practice and human rights (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "fgm-c1-count",
+      "text": "The WHO female genital mutilation fact sheet says more than 230 million girls and women alive today have been subjected to the practice.",
+      "source_ids": [
+        "src-who-fgm"
+      ],
+      "population": "Girls and women alive today, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure as stated on the page; the geographic breakdown is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'female genital mutilation' returned NG76, CG110, QS178, NG4; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fgm-c2-age",
+      "text": "The WHO fact sheet says FGM is mostly carried out on young girls between infancy and age 15.",
+      "source_ids": [
+        "src-who-fgm"
+      ],
+      "population": "Girls from infancy to age 15",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'female genital mutilation' returned NG76, CG110, QS178, NG4; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "fgm-c3-rights",
+      "text": "The WHO fact sheet says FGM is a violation of the human rights of girls and women.",
+      "source_ids": [
+        "src-who-fgm"
+      ],
+      "population": "Girls and women",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Statement read from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'female genital mutilation' returned NG76, CG110, QS178, NG4; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-fgm",
+      "title": "Female genital mutilation",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: more than 230 million girls and women alive today have been subjected to the practice; mostly carried out on young girls between infancy and age 15; a violation of human rights.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Female genital mutilation, accessed 2026-12-04.\""
+    }
+  ]
+}

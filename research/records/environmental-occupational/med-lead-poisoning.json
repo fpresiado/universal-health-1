@@ -1,0 +1,51 @@
+{
+  "id": "med:lead-poisoning",
+  "title": "[AI-assisted draft] Lead poisoning: global deaths, body systems and children at risk (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "lead-c1-deaths",
+      "text": "The WHO lead poisoning fact sheet says lead exposure was attributed to more than 3.5 million deaths globally in 2023, primarily due to cardiovascular effects.",
+      "source_ids": [
+        "src-who-lead"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's 2023 estimate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'lead poisoning' returned QS107, NG225, PH30, CG89; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lead-c2-groups",
+      "text": "The WHO fact sheet says lead can affect multiple body systems and is particularly harmful to young children and women of child-bearing age.",
+      "source_ids": [
+        "src-who-lead"
+      ],
+      "population": "Young children and women of child-bearing age, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'lead poisoning' returned QS107, NG225, PH30, CG89; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "lead-c3-children",
+      "text": "The WHO fact sheet says young children are particularly vulnerable to the toxic effects of lead and can suffer permanent adverse health impacts.",
+      "source_ids": [
+        "src-who-lead"
+      ],
+      "population": "Young children, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts; the amount absorbed is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'lead poisoning' returned QS107, NG225, PH30, CG89; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-lead",
+      "title": "Lead poisoning and health",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: lead exposure attributed to more than 3.5 million deaths globally in 2023, primarily due to cardiovascular effects; young children are particularly vulnerable.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Lead poisoning and health, accessed 2026-12-04.\""
+    }
+  ]
+}
