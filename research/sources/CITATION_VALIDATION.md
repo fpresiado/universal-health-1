@@ -866,3 +866,162 @@ Scope: every unique source URL in committed records at HEAD 2fa616f that was not
 
 Result: 80 of 80 URLs OK (42 HTTP 200 by curl; 38 PubMed PMIDs present in efetch). None failed.
 
+
+## 13. Citation run for records added in B-GAP batches 1 to 20 (HEAD 8e35199, 342 records)
+
+Scope: 150 source URLs in the 342 committed records that were not in sections 9 to 12. Method as in sections 9 and 12: curl -L, up to 4 attempts on 5xx or 000. Page bodies were kept outside the repository and read for the accuracy samples (ACCURACY_SAMPLES.md section 5). Dates: first visible date matching last updated, reviewed, published or dateModified; 'not visible' where none is shown.
+
+| URL | HTTP | Bytes | sha256 (12) | Visible date | Records citing |
+|---|---|---|---|---|---|
+| https://medlineplus.gov/anabolicsteroids.html | 200 | 51609 | 9a2c7f139551 | May 19, 2025 | med:anabolic-steroids |
+| https://medlineplus.gov/animalbites.html | 200 | 72003 | 2b1928605aa2 | September 8, 2021 | med:animal-bites |
+| https://medlineplus.gov/antibioticresistance.html | 200 | 102939 | f12a5ecf5a34 | September 27, 2024 | med:antibiotic-resistance |
+| https://medlineplus.gov/antibiotics.html | 200 | 95096 | dfa5c364496b | April 17, 2023 | med:antibiotics |
+| https://medlineplus.gov/antidepressants.html | 200 | 112479 | 3b4f660f2093 | March 17, 2025 | med:antidepressants |
+| https://medlineplus.gov/appendicitis.html | 200 | 81092 | c9fc0dfb70df | December 2, 2025 | med:appendicitis |
+| https://medlineplus.gov/babyhealthcheckup.html | 200 | 67802 | 86fb723a563b | October 7, 2024 | med:baby-health-checkup |
+| https://medlineplus.gov/birthdefects.html | 200 | 151827 | 083727828a0f | January 26, 2024 | med:birth-defects |
+| https://medlineplus.gov/birthweight.html | 200 | 76388 | d406af8f2061 | February 29, 2024 | med:birth-weight |
+| https://medlineplus.gov/bleeding.html | 200 | 100301 | cca46a01dc5e | February 9, 2024 | med:bleeding |
+| https://medlineplus.gov/bleedingdisorders.html | 200 | 119346 | 666951d9c813 | November 4, 2025 | med:bleeding-disorders |
+| https://medlineplus.gov/bloodpressuremedicines.html | 200 | 90062 | 564197088578 | December 29, 2023 | med:blood-pressure-medicines |
+| https://medlineplus.gov/cesareandelivery.html | 200 | 86843 | 17c2e50687a0 | April 20, 2023 | med:caesarean-delivery |
+| https://medlineplus.gov/chemicalemergencies.html | 200 | 48572 | 29f4b319ad39 | May 25, 2026 | med:chemical-emergencies |
+| https://medlineplus.gov/childbehaviordisorders.html | 200 | 96058 | 42cda943434f | July 30, 2024 | med:child-behaviour-disorders |
+| https://medlineplus.gov/childbirth.html | 200 | 118473 | 57054d0bdaff | June 16, 2025 | med:childbirth |
+| https://medlineplus.gov/childbirthproblems.html | 200 | 94801 | 7dd7a19aeeb5 | February 29, 2024 | med:childbirth-problems |
+| https://medlineplus.gov/childdentalhealth.html | 200 | 106674 | 38b73cac2223 | November 12, 2024 | med:child-dental-health |
+| https://medlineplus.gov/childdevelopment.html | 200 | 105940 | 3174b733da15 | November 30, 2025 | med:child-development |
+| https://medlineplus.gov/childhoodbraintumors.html | 200 | 103820 | 7c9d1185cad4 | January 14, 2026 | med:childhood-brain-tumours |
+| https://medlineplus.gov/childhoodleukemia.html | 200 | 132924 | 93e89248d669 | November 28, 2023 | med:childhood-leukaemia |
+| https://medlineplus.gov/childhoodvaccines.html | 200 | 109749 | 367632ade230 | February 21, 2024 | med:childhood-vaccines |
+| https://medlineplus.gov/childmentalhealth.html | 200 | 125369 | 985df3350e82 | April 10, 2024 | med:child-mental-health |
+| https://medlineplus.gov/childnutrition.html | 200 | 106450 | b8ab95dfe4ed | January 7, 2019 | med:child-nutrition |
+| https://medlineplus.gov/childrenshealth.html | 200 | 121352 | ed2202cae9be | July 30, 2024 | med:childrens-health |
+| https://medlineplus.gov/childsafety.html | 200 | 67101 | c3d15f10e077 | August 14, 2018 | med:child-safety |
+| https://medlineplus.gov/childsexualabuse.html | 200 | 52068 | 1841e0bc10ae | March 18, 2025 | med:child-sexual-abuse |
+| https://medlineplus.gov/cholesterolmedicines.html | 200 | 62912 | e00e832d8cb7 | August 17, 2026 | med:cholesterol-medicines |
+| https://medlineplus.gov/clubdrugs.html | 200 | 80779 | 491d3f0c005a | December 6, 2023 | med:club-drugs |
+| https://medlineplus.gov/coldandcoughmedicines.html | 200 | 76663 | 336293386b32 | March 18, 2025 | med:cold-and-cough-medicines |
+| https://medlineplus.gov/commoninfantandnewbornproblems.html | 200 | 127307 | 22276703f300 | June 28, 2025 | med:common-infant-and-newborn-problems |
+| https://medlineplus.gov/complementaryandintegrativemedicine.html | 200 | 115637 | 095a7a9aefd6 | November 23, 2025 | med:complementary-and-integrative-medicine |
+| https://medlineplus.gov/concussion.html | 200 | 109252 | 9a336f2e6a21 | November 24, 2025 | med:concussion |
+| https://medlineplus.gov/covid19vaccines.html | 200 | 88985 | 2cb14970e942 | June 26, 2026 | med:covid-19-vaccines |
+| https://medlineplus.gov/croup.html | 200 | 47035 | 5c342a02807d | June 28, 2026 | med:croup |
+| https://medlineplus.gov/diabetesandpregnancy.html | 200 | 93715 | 5e901d421dc1 | October 29, 2024 | med:diabetes-and-pregnancy |
+| https://medlineplus.gov/diabetesinchildrenandteens.html | 200 | 103835 | 6ee9b91f29ce | March 19, 2025 | med:diabetes-children-teens |
+| https://medlineplus.gov/diabetesmedicines.html | 200 | 93908 | a95a58214d37 | March 7, 2024 | med:diabetes-medicines |
+| https://medlineplus.gov/drugreactions.html | 200 | 124874 | c8ae32923d7a | March 16, 2023 | med:drug-reactions |
+| https://medlineplus.gov/drugsafety.html | 200 | 58465 | 270140327636 | December 13, 2023 | med:drug-safety |
+| https://medlineplus.gov/drugsandyoungpeople.html | 200 | 98695 | e774951f8cce | December 18, 2023 | med:drugs-and-young-people |
+| https://medlineplus.gov/druguseandaddiction.html | 200 | 163453 | 6a134522cefb | September 1, 2026 | med:drug-use-and-addiction-overview |
+| https://medlineplus.gov/ectopicpregnancy.html | 200 | 79526 | c3f37996897d | June 17, 2025 | med:ectopic-pregnancy |
+| https://medlineplus.gov/emergencymedicalservices.html | 200 | 50664 | 4b2f81b55882 | May 24, 2026 | med:emergency-medical-services |
+| https://medlineplus.gov/exerciseforchildren.html | 200 | 77662 | 9e6978dec457 | June 10, 2019 | med:exercise-for-children |
+| https://medlineplus.gov/gastrointestinalbleeding.html | 200 | 97754 | 7dc56ef8e32c | November 13, 2024 | med:gastrointestinal-bleeding |
+| https://medlineplus.gov/hearingproblemsinchildren.html | 200 | 108152 | 66f0e72c1c2a | April 6, 2023 | med:hearing-problems-children |
+| https://medlineplus.gov/hemorrhagicfevers.html | 200 | 72809 | ab89f085d585 | December 4, 2025 | med:haemorrhagic-fevers |
+| https://medlineplus.gov/herbalmedicine.html | 200 | 142968 | 0632bd265d1a | August 24, 2025 | med:herbal-medicine |
+| https://medlineplus.gov/highbloodpressureinpregnancy.html | 200 | 104051 | b7ad35392774 | May 29, 2024 | med:high-blood-pressure-in-pregnancy |
+| https://medlineplus.gov/highcholesterolinchildrenandteens.html | 200 | 61954 | d2a63686b36c | July 10, 2024 | med:high-cholesterol-children-teens |
+| https://medlineplus.gov/hivandpregnancy.html | 200 | 75507 | b90536d0247e | March 5, 2024 | med:hiv-and-pregnancy |
+| https://medlineplus.gov/hivmedicines.html | 200 | 109508 | d2644e208b1a | March 14, 2024 | med:hiv-medicines |
+| https://medlineplus.gov/hypothermia.html | 200 | 74644 | 5a1f02c6b09d | August 8, 2024 | med:hypothermia |
+| https://medlineplus.gov/infantandnewborncare.html | 200 | 113448 | 0530225cb162 | July 30, 2024 | med:infant-and-newborn-care |
+| https://medlineplus.gov/infantandnewborndevelopment.html | 200 | 90866 | daa666e39ddc | March 30, 2023 | med:infant-and-newborn-development |
+| https://medlineplus.gov/infantandnewbornnutrition.html | 200 | 90511 | 4b77700eedb8 | September 13, 2023 | med:infant-and-newborn-nutrition |
+| https://medlineplus.gov/infectionsandpregnancy.html | 200 | 107325 | ad502bf0bbd4 | June 30, 2025 | med:infections-and-pregnancy |
+| https://medlineplus.gov/medicationerrors.html | 200 | 68954 | c45465d14edf | March 22, 2023 | med:medication-errors |
+| https://medlineplus.gov/medicines.html | 200 | 110456 | 2a75b4c1d99c | September 30, 2025 | med:medicines-safety-and-use |
+| https://medlineplus.gov/medicinesandchildren.html | 200 | 76662 | fc18f0b39ad7 | July 18, 2024 | med:medicines-and-children |
+| https://medlineplus.gov/newbornscreening.html | 200 | 152750 | 34d2d78d29f9 | November 15, 2026 | med:newborn-screening |
+| https://medlineplus.gov/nondrugpainmanagement.html | 200 | 89165 | 24fa9c5a10e3 | November 22, 2025 | med:non-drug-pain-management |
+| https://medlineplus.gov/obesityinchildren.html | 200 | 101732 | 3a2003c328a1 | January 23, 2026 | med:obesity-in-children |
+| https://medlineplus.gov/opioidoverdose.html | 200 | 93921 | f1287a2e4c3d | March 25, 2024 | med:opioid-overdose |
+| https://medlineplus.gov/opioidsandopioidusedisorderoud.html | 200 | 133974 | f0095656f60f | March 27, 2024 | med:opioids-and-opioid-use-disorder |
+| https://medlineplus.gov/opioidusedisorderoudtreatment.html | 200 | 79109 | 6f84248c7779 | March 27, 2024 | med:opioid-use-disorder-treatment |
+| https://medlineplus.gov/overthecountermedicines.html | 200 | 78624 | cc883596431f | December 11, 2024 | med:over-the-counter-medicines |
+| https://medlineplus.gov/pregnancy.html | 200 | 166904 | 0df08f839d79 | June 9, 2025 | med:pregnancy-overview |
+| https://medlineplus.gov/pregnancyandmedicines.html | 200 | 109498 | ad9d180834bf | July 2, 2025 | med:pregnancy-and-medicines |
+| https://medlineplus.gov/pregnancyandnutrition.html | 200 | 90645 | 9407a730d239 | April 30, 2024 | med:pregnancy-and-nutrition |
+| https://medlineplus.gov/pregnancyandopioids.html | 200 | 70437 | 3c386da0fca0 | April 20, 2024 | med:pregnancy-and-opioids |
+| https://medlineplus.gov/pregnancyandsubstanceuse.html | 200 | 92676 | c9503b1c6e6f | January 20, 2024 | med:pregnancy-and-substance-use |
+| https://medlineplus.gov/prematurebabies.html | 200 | 114524 | 26c08b46cdb5 | July 18, 2024 | med:premature-babies |
+| https://medlineplus.gov/prescriptiondrugmisuse.html | 200 | 89197 | f675a88d8040 | May 30, 2025 | med:prescription-drug-misuse |
+| https://medlineplus.gov/pretermlabor.html | 200 | 42194 | cc9d347d48b3 | June 1, 2026 | med:preterm-labour |
+| https://medlineplus.gov/radiationemergencies.html | 200 | 37779 | 47596aaf6b6d | July 4, 2026 | med:radiation-emergencies |
+| https://medlineplus.gov/refluxinchildren.html | 200 | 51889 | eaef04d52343 | January 2, 2026 | med:reflux-in-children |
+| https://medlineplus.gov/refluxininfants.html | 200 | 58303 | 76d0e9206183 | December 16, 2025 | med:reflux-in-infants |
+| https://medlineplus.gov/safeopioiduse.html | 200 | 43706 | d2f20f2b39fb | March 27, 2024 | med:safe-opioid-use |
+| https://medlineplus.gov/seizures.html | 200 | 114113 | 16b7c11ca8b2 | September 26, 2026 | med:seizures |
+| https://medlineplus.gov/sepsis.html | 200 | 92574 | 628d6548df3c | November 13, 2023 | med:sepsis |
+| https://medlineplus.gov/shock.html | 200 | 79092 | 5c3f23828b22 | September 3, 2025 | med:shock |
+| https://medlineplus.gov/speechandlanguageproblemsinchildren.html | 200 | 87459 | 7d5db3f91c24 | November 29, 2025 | med:speech-and-language-problems-children |
+| https://medlineplus.gov/statins.html | 200 | 71544 | 73f1a3494b01 | May 5, 2025 | med:statins |
+| https://medlineplus.gov/steroids.html | 200 | 75476 | 87b42e0e1935 | May 29, 2025 | med:steroids |
+| https://medlineplus.gov/suddencardiacarrest.html | 200 | 108137 | 5e610c677f34 | August 5, 2026 | med:sudden-cardiac-arrest |
+| https://medlineplus.gov/suddeninfantdeathsyndrome.html | 200 | 74844 | e0e3a3a8cb4d | October 26, 2026 | med:sudden-infant-death-syndrome |
+| https://medlineplus.gov/teenagepregnancy.html | 200 | 86837 | be8d1c82de29 | September 6, 2024 | med:teenage-pregnancy |
+| https://medlineplus.gov/tetanusdiphtheriaandpertussisvaccines.html | 200 | 74523 | 10b0bea55aa3 | August 13, 2024 | med:tetanus-diphtheria-pertussis-vaccines |
+| https://medlineplus.gov/toddlerdevelopment.html | 200 | 107896 | 3a81fd57a014 | November 20, 2025 | med:toddler-development |
+| https://medlineplus.gov/toddlerhealth.html | 200 | 101981 | 9bf68ce040f6 | May 1, 2023 | med:toddler-health |
+| https://medlineplus.gov/toddlernutrition.html | 200 | 67944 | d1c698fbaff4 | November 23, 2024 | med:toddler-nutrition |
+| https://medlineplus.gov/tumorsandpregnancy.html | 200 | 79215 | b2e948d3d760 | April 7, 2025 | med:tumours-and-pregnancy |
+| https://medlineplus.gov/uncommoninfantandnewbornproblems.html | 200 | 102488 | 0bd244d8ac97 | June 6, 2026 | med:uncommon-infant-and-newborn-problems |
+| https://medlineplus.gov/vaccines.html | 200 | 116717 | 252bd35a861a | June 27, 2024 | med:vaccines-overview |
+| https://medlineplus.gov/vaccinesafety.html | 200 | 79835 | f7a01aa3e60b | March 3, 2021 | med:vaccine-safety |
+| https://medlineplus.gov/vaginalbleeding.html | 200 | 72560 | 461f2c26193f | August 3, 2026 | med:vaginal-bleeding |
+| https://medlineplus.gov/winterweatheremergencies.html | 200 | 41976 | dbe8247baca1 | January 19, 2024 | med:winter-weather-emergencies |
+| https://www.nhs.uk/conditions/acid-and-chemical-burns/ | 200 | 27790 | 74f48eb9073b | 2024-06-10 | med:acid-and-chemical-burns |
+| https://www.nhs.uk/conditions/anabolic-steroid-misuse/ | 200 | 29407 | 4fc48fdd31bb | 2026-10-19 | med:anabolic-steroid-misuse |
+| https://www.nhs.uk/conditions/animal-and-human-bites/ | 200 | 33666 | c82b1be16f97 | 2026-04-13 | med:animal-and-human-bites |
+| https://www.nhs.uk/conditions/antibiotics/ | 200 | 31252 | 9bce9c4ee69b | 2026-11-30 | med:antibiotics |
+| https://www.nhs.uk/conditions/antidepressants/ | 200 | 48663 | 9661b6577e49 | 2026-11-30 | med:antidepressants |
+| https://www.nhs.uk/conditions/appendicitis/ | 200 | 55091 | 901ad6a0c835 | 2026-09-29 | med:appendicitis |
+| https://www.nhs.uk/conditions/childhood-cataracts/ | 200 | 32533 | 29439b2512af | 2026-10-28 | med:childhood-cataracts |
+| https://www.nhs.uk/conditions/croup/ | 200 | 34623 | ba380fcfff5d | 2026-09-09 | med:croup |
+| https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/ | 200 | 29389 | 7cb4b54e57f5 | 2026-04-13 | med:developmental-coordination-disorder |
+| https://www.nhs.uk/conditions/dyslexia-in-children/ | 200 | 35779 | b8bb38ab3acc | 2026-04-13 | med:dyslexia-children |
+| https://www.nhs.uk/conditions/ectopic-pregnancy/ | 200 | 31970 | 2cb06475bb1c | 2026-08-19 | med:ectopic-pregnancy |
+| https://www.nhs.uk/conditions/febrile-seizures/ | 200 | 35847 | c296dc89d683 | 2026-12-01 | med:febrile-seizures |
+| https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/ | 200 | 34190 | a53bf752b435 | 2026-08-07 | med:heat-exhaustion-and-heatstroke |
+| https://www.nhs.uk/conditions/hereditary-haemorrahagic-telangiectasia/ | 200 | 27912 | 81c1ccf0ff1f | 2023-05-16 | med:hereditary-haemorrhagic-telangiectasia |
+| https://www.nhs.uk/conditions/hypothermia/ | 200 | 33595 | 7f958c0d1e14 | 2025-05-22 | med:hypothermia |
+| https://www.nhs.uk/conditions/jaundice-in-babies/ | 200 | 38066 | a19dad3877b6 | 2026-07-14 | med:jaundice-babies |
+| https://www.nhs.uk/conditions/molar-pregnancy/ | 200 | 34705 | cd149c20a725 | 2026-07-07 | med:molar-pregnancy |
+| https://www.nhs.uk/conditions/neonatal-herpes/ | 200 | 28281 | 486d85a86861 | 2025-07-31 | med:neonatal-herpes |
+| https://www.nhs.uk/conditions/neonatal-respiratory-distress-syndrome/ | 200 | 28294 | b2f1dc3a0b6c | 2025-07-09 | med:newborn-respiratory-distress-syndrome |
+| https://www.nhs.uk/conditions/reflux-in-babies/ | 200 | 35298 | 5136484a38c0 | 2025-12-09 | med:reflux-in-babies |
+| https://www.nhs.uk/conditions/retinoblastoma/ | 200 | 28587 | c77766f3db3c | 2026-09-21 | med:retinoblastoma |
+| https://www.nhs.uk/conditions/rhesus-disease-hdfn/ | 200 | 32411 | e00623d8cf5f | 2026-10-14 | med:haemolytic-disease-fetus-newborn |
+| https://www.nhs.uk/conditions/sepsis/ | 200 | 53538 | 93b0453f9926 | 2026-07-06 | med:sepsis |
+| https://www.nhs.uk/conditions/statins/ | 200 | 39109 | efb49b7b71e9 | 2026-10-13 | med:statins |
+| https://www.nhs.uk/conditions/steroids/ | 200 | 35404 | 0175fbe9f2dd | 2026-11-27 | med:steroids |
+| https://www.nhs.uk/conditions/subarachnoid-haemorrhage/ | 200 | 41347 | e40c462b8b61 | 2026-01-19 | med:subarachnoid-haemorrhage |
+| https://www.nhs.uk/conditions/sudden-infant-death-syndrome/ | 200 | 41623 | 5a7fa28074bc | 2025-12-10 | med:sudden-infant-death-syndrome |
+| https://www.nhs.uk/conditions/toxic-shock-syndrome/ | 200 | 38833 | adc390bd371a | 2026-06-12 | med:toxic-shock-syndrome |
+| https://www.who.int/health-topics/childhood-cancer | 200 | 234811 | 15d1c6c9dd08 | 2025-05-21 | med:childhood-cancer |
+| https://www.who.int/health-topics/essential-medicines | 200 | 245705 | 0e87f3d4ca3e | 2020-04-08 | med:essential-medicines |
+| https://www.who.int/health-topics/radiation-emergencies | 200 | 244037 | 5ceb7a5752ab | 2019-12-04 | med:radiation-emergencies |
+| https://www.who.int/health-topics/violence-against-children | 200 | 273039 | 3157ac945eca | 2019-10-10 | med:violence-against-children |
+| https://www.who.int/news-room/fact-sheets/detail/adolescent-pregnancy | 200 | 216188 | 151eb51bb5a6 | 2024-04-10 | med:adolescent-pregnancy |
+| https://www.who.int/news-room/fact-sheets/detail/animal-bites | 200 | 217757 | 4cf4b1ffa8cb | 2024-01-12 | med:animal-bites |
+| https://www.who.int/news-room/fact-sheets/detail/antibiotic-resistance | 200 | 225348 | 52fe4a6dedd6 | 2026-07-16 | med:antibiotic-resistance |
+| https://www.who.int/news-room/fact-sheets/detail/birth-defects | 200 | 209471 | e0aa5c222b4c | 2023-02-27 | med:birth-defects |
+| https://www.who.int/news-room/fact-sheets/detail/cancer-in-children | 200 | 216106 | 520bd1cac307 | 2026-03-10 | med:childhood-cancer |
+| https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health | 200 | 213295 | 7015647dbcc0 | 2026-05-11 | med:corporal-punishment-of-children |
+| https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever | 200 | 210170 | c1e0755d2a54 | 2025-02-20 | med:crimean-congo-haemorrhagic-fever |
+| https://www.who.int/news-room/fact-sheets/detail/emergency-contraception | 200 | 215734 | 5c86b38f8274 | 2021-11-09 | med:emergency-contraception |
+| https://www.who.int/news-room/fact-sheets/detail/essential-medicines | 200 | 214274 | 3dbd985fed3b | 2026-01-26 | med:essential-medicines |
+| https://www.who.int/news-room/fact-sheets/detail/hiv-drug-resistance | 200 | 223693 | 8bf31df4415f | 2026-07-27 | med:hiv-drug-resistance |
+| https://www.who.int/news-room/fact-sheets/detail/maternal-mortality | 200 | 213800 | c5c260dfdf07 | 2025-04-07 | med:maternal-mortality |
+| https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies | 200 | 215614 | e193ac1d1f61 | 2025-05-06 | med:mental-health-in-emergencies |
+| https://www.who.int/news-room/fact-sheets/detail/multi-drug-resistant-gonorrhoea | 200 | 247200 | 010f3259081a | 2025-10-22 | med:multidrug-resistant-gonorrhoea |
+| https://www.who.int/news-room/fact-sheets/detail/newborn-mortality | 200 | 215605 | 71eb6998e1f9 | 2024-03-14 | med:newborn-mortality |
+| https://www.who.int/news-room/fact-sheets/detail/older-children-and-young-adolescent-mortality-(5-to-14-years) | 200 | 195672 | 2ee4f61621ca | 2022-01-28 | med:older-children-young-adolescent-mortality |
+| https://www.who.int/news-room/fact-sheets/detail/opioid-overdose | 200 | 215849 | af113ad0acb1 | 2025-08-29 | med:opioid-overdose |
+| https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia | 200 | 206006 | 199f97205e29 | 2026-10-06 | med:pre-eclampsia-who-fact-sheet |
+| https://www.who.int/news-room/fact-sheets/detail/sepsis | 200 | 213976 | 632ed978a203 | 2024-05-03 | med:sepsis |
+| https://www.who.int/news-room/fact-sheets/detail/violence-against-children | 200 | 211594 | 476d1910638a | 2026-05-07 | med:violence-against-children |
+
+Result: 150 of 150 URLs HTTP 200. None failed.

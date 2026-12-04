@@ -298,3 +298,112 @@ Generated table:
 - ros-c4-mp-features | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (6/6) | med:rosacea
 - pros-c3-antibiotics | evidence insufficient | sources 1 | numbers 1 missing none | word overlap 0.71 (5/7) | med:prostatitis
 - gout-c5-mp-uric-acid | evidence insufficient | sources 1 | numbers 0 missing none | word overlap 1.00 (3/3) | med:gout
+
+## 5. B-GAP batches 1 to 20: five claims per batch read by agent A (HEAD 8e35199, 131 new records)
+
+Method: for each batch, five claims were taken round-robin from the batch's new records (first claim of each record, then second claim, and so on). Each claim was checked against the source page cached on 2026-12-04 (the URL in the claim's sources, HTTP 200). The best-matching passage was read; where it did not show the detail, the full text was searched for the detail. PubMed sources were not in the sample. Verdicts: faithful = the source supports the claim as worded or as a faithful paraphrase; error = the source does not support it. No claim was judged an error.
+
+| Batch | Record | Claim | Evidence (as recorded) | Verdict | Note |
+|---|---|---|---|---|---|
+| B-GAP 1 | med:acid-and-chemical-burns | acb-c1-cause | insufficient | faithful | passage read |
+| B-GAP 1 | med:crimean-congo-haemorrhagic-fever | cchf-c1-cause | insufficient | faithful | passage read |
+| B-GAP 1 | med:sepsis | sep-c1-definition | insufficient | faithful | WHO and NHS passages read; the MedlinePlus source (sepsis.html) was present but its passage was not read |
+| B-GAP 1 | med:mental-health-in-emergencies | mhe-c1-prevalence | insufficient | faithful | passage read |
+| B-GAP 1 | med:emergency-contraception | ec-c1-effect | insufficient | faithful | WHO key facts: 'up to over 95% of pregnancies' (full text) |
+| B-GAP 2 | med:chemical-emergencies | che-c1-release | insufficient | faithful | full text: planned release as a terrorist attack (claim paraphrase accurate) |
+| B-GAP 2 | med:appendicitis | app-c1-cause | insufficient | faithful | passage read |
+| B-GAP 2 | med:bleeding-disorders | bd-c1-definition | insufficient | faithful | passage read |
+| B-GAP 2 | med:subarachnoid-haemorrhage | sah-c1-cause | insufficient | faithful | full text: 'burst' wording (NHS) |
+| B-GAP 2 | med:bleeding | ble-c1-types | insufficient | faithful | full text: external (cut or wound) and internal |
+| B-GAP 3 | med:febrile-seizures | fs-c1-definition | insufficient | faithful | full text: 6 months to 5 years; rare over 10 minutes |
+| B-GAP 3 | med:concussion | con-c1-definition | insufficient | faithful | passage read |
+| B-GAP 3 | med:emergency-medical-services | ems-c1-services | insufficient | faithful | passage read |
+| B-GAP 3 | med:gastrointestinal-bleeding | gib-c1-small | insufficient | faithful | passage read |
+| B-GAP 3 | med:febrile-seizures | fs-c2-outlook | insufficient | faithful | full text: 'rare for them to last more than 10 minutes' |
+| B-GAP 4 | med:hereditary-haemorrhagic-telangiectasia | hht-c1-def | insufficient | faithful | passage read |
+| B-GAP 4 | med:heat-exhaustion-and-heatstroke | heat-c1-emergency | insufficient | faithful | NHS: immediate medical help for heatstroke (passage close to claim wording) |
+| B-GAP 4 | med:hypothermia | hyp-c1-def | insufficient | faithful | passage read |
+| B-GAP 4 | med:radiation-emergencies | rad-c1-def | insufficient | faithful | full text: radiological emergency defined as radioactive-source exposure |
+| B-GAP 4 | med:haemorrhagic-fevers | hf-c1-viruses | insufficient | faithful | passage read |
+| B-GAP 5 | med:sudden-cardiac-arrest | sca-c1-def | insufficient | faithful | passage read |
+| B-GAP 5 | med:shock | shk-c1-def | insufficient | faithful | passage read |
+| B-GAP 5 | med:toxic-shock-syndrome | tss-c1-cause | insufficient | faithful | full text: tampon or menstrual cup |
+| B-GAP 5 | med:vaginal-bleeding | vb-c1-def | insufficient | faithful | full text: before puberty or after menopause |
+| B-GAP 5 | med:sudden-cardiac-arrest | sca-c2-outcome | insufficient | faithful | passage read |
+| B-GAP 6 | med:winter-weather-emergencies | wwe-c1-storms | insufficient | faithful | passage read |
+| B-GAP 6 | med:corporal-punishment-of-children | cp-c1-harm | insufficient | faithful | passage read |
+| B-GAP 6 | med:childhood-cancer | cc-c1-leading | insufficient | faithful | passage read |
+| B-GAP 6 | med:winter-weather-emergencies | wwe-c2-problems | insufficient | faithful | passage read |
+| B-GAP 6 | med:corporal-punishment-of-children | cp-c2-escalation | insufficient | faithful | passage read |
+| B-GAP 7 | med:baby-health-checkup | bhc-c1-purpose | insufficient | faithful | passage read |
+| B-GAP 7 | med:newborn-mortality | nm-c1-decline | insufficient | faithful | WHO 44 per cent decrease since 2000 |
+| B-GAP 7 | med:older-children-young-adolescent-mortality | ocm-c1-risk | insufficient | faithful | full text: 'Globally the risk of death is lower than for children under 5' |
+| B-GAP 7 | med:reflux-in-babies | rib-c1-timing | insufficient | faithful | passage read |
+| B-GAP 7 | med:violence-against-children | vac-c1-scale | insufficient | faithful | passage read |
+| B-GAP 8 | med:child-development | cdev-c1-domains | insufficient | faithful | passage read |
+| B-GAP 8 | med:child-dental-health | cdh-c1-start | insufficient | faithful | full text: 'From the time your child is born' |
+| B-GAP 8 | med:child-safety | cs-c1-seat | insufficient | faithful | passage read |
+| B-GAP 8 | med:child-sexual-abuse | csa-c1-def | insufficient | faithful | full text: 'Often these involve body contact, but not always' |
+| B-GAP 8 | med:child-behaviour-disorders | cbd-c1-pattern | insufficient | faithful | passage read |
+| B-GAP 9 | med:childrens-health | ch-c1-basics | insufficient | faithful | passage read |
+| B-GAP 9 | med:common-infant-and-newborn-problems | cin-c1-common | insufficient | faithful | full text: diaper rash and cradle cap |
+| B-GAP 9 | med:childhood-vaccines | cv-c1-type | insufficient | faithful | passage read |
+| B-GAP 9 | med:childhood-brain-tumours | cbt-c1-common | insufficient | faithful | passage read |
+| B-GAP 9 | med:childhood-leukaemia | cl-c1-def | insufficient | faithful | passage read |
+| B-GAP 10 | med:developmental-coordination-disorder | dcd-c1-def | insufficient | faithful | passage read |
+| B-GAP 10 | med:drugs-and-young-people | dyp-c1-misuse | insufficient | faithful | passage read |
+| B-GAP 10 | med:dyslexia-children | dys-c1-signs | insufficient | faithful | passage read |
+| B-GAP 10 | med:exercise-for-children | efc-c1-hour | insufficient | faithful | passage read |
+| B-GAP 10 | med:diabetes-children-teens | dct-c1-t1 | insufficient | faithful | passage read |
+| B-GAP 11 | med:infant-and-newborn-care | inc-c1-needs | insufficient | faithful | passage read |
+| B-GAP 11 | med:infant-and-newborn-development | ind-c1-skills | insufficient | faithful | passage read |
+| B-GAP 11 | med:medicines-and-children | mc-c1-dose | insufficient | faithful | passage read |
+| B-GAP 11 | med:high-cholesterol-children-teens | hc-c1-risk | insufficient | faithful | passage read |
+| B-GAP 11 | med:neonatal-herpes | nh-c1-cause | insufficient | faithful | passage read |
+| B-GAP 12 | med:newborn-screening | ns-c1-tests | insufficient | faithful | full text: heel-prick tests |
+| B-GAP 12 | med:speech-and-language-problems-children | sl-c1-milestones | insufficient | faithful | passage read |
+| B-GAP 12 | med:sudden-infant-death-syndrome | sids-c1-leading | insufficient | faithful | passage read |
+| B-GAP 12 | med:reflux-in-children | rc-c1-def | insufficient | faithful | passage read |
+| B-GAP 12 | med:reflux-in-infants | ri-c1-def | insufficient | faithful | passage read |
+| B-GAP 13 | med:toddler-development | td-c1-range | insufficient | faithful | passage read |
+| B-GAP 13 | med:toddler-health | th-c1-serious | insufficient | faithful | full text: 'It is hard for parents to know what is serious' |
+| B-GAP 13 | med:uncommon-infant-and-newborn-problems | uin-c1-serious | insufficient | faithful | passage read |
+| B-GAP 13 | med:birth-defects | bd-c1-def | insufficient | faithful | full text: first 3 months of pregnancy |
+| B-GAP 13 | med:toddler-nutrition | tn-c1-feed | insufficient | faithful | passage read |
+| B-GAP 14 | med:diabetes-and-pregnancy | dp-c1-def | insufficient | faithful | passage read |
+| B-GAP 14 | med:hiv-and-pregnancy | hiv-c1-transmit | insufficient | faithful | passage read |
+| B-GAP 14 | med:infections-and-pregnancy | iap-c1-mild | insufficient | faithful | full text: flu can be more severe in pregnancy |
+| B-GAP 14 | med:birth-weight | bw-c1-def | insufficient | faithful | passage read |
+| B-GAP 14 | med:caesarean-delivery | cd-c1-def | insufficient | faithful | full text: 'taken out through your abdomen' |
+| B-GAP 15 | med:pregnancy-and-nutrition | pn-c1-def | insufficient | faithful | full text: carbohydrates, fats, proteins, vitamins |
+| B-GAP 15 | med:tumours-and-pregnancy | tu-c1-def | insufficient | faithful | passage read |
+| B-GAP 15 | med:pregnancy-and-medicines | pm-c1-safe | insufficient | faithful | passage read |
+| B-GAP 15 | med:pregnancy-and-opioids | po2-c1-risk | insufficient | faithful | full text: 'problems for you and your baby' |
+| B-GAP 15 | med:pregnancy-and-substance-use | psu-c1-avoid | insufficient | faithful | passage read |
+| B-GAP 16 | med:opioid-overdose | oo-c1-risk | insufficient | faithful | passage read |
+| B-GAP 16 | med:antibiotic-resistance | ar-c1-def | insufficient | faithful | passage read |
+| B-GAP 16 | med:antibiotics | ab-c1-def | insufficient | faithful | passage read |
+| B-GAP 16 | med:hiv-drug-resistance | hdr-c1-def | insufficient | faithful | passage read |
+| B-GAP 16 | med:multidrug-resistant-gonorrhoea | mdrg-c1-cases | insufficient | faithful | full text: 'Eighty-two million new cases ... in 2020' |
+| B-GAP 17 | med:blood-pressure-medicines | bpm-c1-def | insufficient | faithful | passage read |
+| B-GAP 17 | med:cholesterol-medicines | cm-c1-def | insufficient | faithful | passage read |
+| B-GAP 17 | med:diabetes-medicines | dm-c1-def | insufficient | faithful | passage read |
+| B-GAP 17 | med:covid-19-vaccines | cv19-c1-virus | insufficient | faithful | full text: SARS-CoV-2 |
+| B-GAP 17 | med:antidepressants | ad-c1-def | insufficient | faithful | passage read |
+| B-GAP 18 | med:hiv-medicines | hm2-c1-cd4 | insufficient | faithful | passage read |
+| B-GAP 18 | med:drug-use-and-addiction-overview | du-c1-def | insufficient | faithful | passage read |
+| B-GAP 18 | med:non-drug-pain-management | np-c1-def | insufficient | faithful | passage read |
+| B-GAP 18 | med:drug-reactions | dr-c1-types | insufficient | faithful | passage read |
+| B-GAP 18 | med:drug-safety | ds-c1-report | insufficient | faithful | passage read |
+| B-GAP 19 | med:statins | st-c1-def | insufficient | faithful | passage read |
+| B-GAP 19 | med:opioid-use-disorder-treatment | oud-c1-def | insufficient | faithful | passage read |
+| B-GAP 19 | med:opioids-and-opioid-use-disorder | oou-c1-types | insufficient | faithful | passage read |
+| B-GAP 19 | med:prescription-drug-misuse | pdm-c1-def | insufficient | faithful | passage read |
+| B-GAP 19 | med:safe-opioid-use | so-c1-def | insufficient | faithful | full text: severe pain from cancer |
+| B-GAP 20 | med:animal-and-human-bites | ah-c1-scope | insufficient | faithful | passage read |
+| B-GAP 20 | med:animal-bites | ab2-c1-mp | insufficient | faithful | passage read |
+| B-GAP 20 | med:tetanus-diphtheria-pertussis-vaccines | tdp-c1-diseases | insufficient | faithful | full text: nose and throat; weeks or months |
+| B-GAP 20 | med:vaccine-safety | vs-c1-side | insufficient | faithful | passage read |
+| B-GAP 20 | med:vaccines-overview | vo-c1-def | insufficient | faithful | passage read |
+
+Result: 100 claims sampled across 20 batches; 0 errors. Full-text searches were needed for 24 claims because the best passage did not show the detail. The samples test wording and figures only; they are not clinical review.

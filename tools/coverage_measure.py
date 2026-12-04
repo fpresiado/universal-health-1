@@ -360,6 +360,13 @@ def main():
         json.dump(map_out, f, indent=1, ensure_ascii=False)
         f.write("\n")
 
+    tot = single = 0
+    for _, r in recs:
+        for c in r.get("claims", []):
+            tot += 1
+            single += len(c.get("source_ids", [])) == 1
+    global SINGLE
+    SINGLE = (single, tot)
     write_measured(today, head, len(recs), fetch_log, summary, who_note, rows, queue_items)
     write_state(today, head, len(recs), summary, fetch_log)
     if not args.no_queue:
@@ -477,7 +484,13 @@ def write_measured(today, head, nrec, fetch_log, summary, who_note, rows, queue_
              "(same name, UK/US spelling, abbreviation or redirect wording). Subsets, population-limited records and related topics were rejected. "
              "Accepted pairs are in `manual_aliases` in `research/index/coverage_map.json`; the 'including accepted aliases' column counts them.")
     L.append("")
-    L.append("## 6. Gap queue")
+    L.append("## 6. Single-source claims (documented limitation)")
+    L.append("")
+    sg, tt = SINGLE
+    L.append(f"{sg} of {tt} claims in the committed records cite exactly one source. This is a documented limitation of the current evidence base, "
+             "not a gap that can be closed claim by claim; coverage counts above do not measure source depth.")
+    L.append("")
+    L.append("## 7. Gap queue")
     L.append("")
     L.append(f"{len(queue_items)} uncovered item rows (merged by name) are in `research/batches/B_GAP_QUEUE.md`. "
              "The first 150 are given to agent B as B-GAP lines in `.futureai/work_queue.md`.")
@@ -510,6 +523,7 @@ def write_queue(today, head, summary, queue_items):
 
 
 ASSIGN = os.path.join(ROOT, "research", "batches", "B_GAP_ASSIGNED.json")
+SINGLE = (0, 0)
 BATCH_SIZE = 150
 
 

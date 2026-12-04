@@ -128,202 +128,352 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 193 committed records, branch head e01d7c4)
+## 4. Record review priority (generated 2026-12-04 from the 342 committed records, branch head 8e35199)
 
-Priority counts: HIGH 146, MEDIUM 0, LOW 47. HIGH = safety-priority record (rule: folder in the safety list, or claim text on medicines, doses, pregnancy, infants or children, emergencies, poisoning, self-harm, cancer or vaccines). The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). Batches Q14 to Q17 (16 records) added no conflicting, UNVERIFIED or NOT RETRIEVED claims.
+Priority counts: HIGH 288, MEDIUM 0, LOW 54. Of the 131 records added by B-GAP batches 1 to 20, HIGH 128, LOW 3 (rows marked 'new'). HIGH = safety-priority record (rule: folder in the safety list, or claim text on medicines, doses, pregnancy, infants or children, emergencies, poisoning, self-harm, cancer or vaccines). The rule is broad and deliberately conservative, so HIGH does not rank records against each other. Reviewer type is the clinician type needed; no reviewer is assigned. The last column counts WHO copyright-notice licence fields (a licence question, not a clinical item). The earlier table at e01d7c4 (193 records) is replaced by this one; the same rules were applied.
 
-| Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries |
-|---|---|---|---|---|---|---|
-| med:adhd-diagnosis-management | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
-| med:autism-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
-| med:bronchiolitis-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
-| med:child-mortality-under-5 | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | 1 |
-| med:fever-under-5s | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
-| med:infant-safe-sleep | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
-| med:neonatal-jaundice | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - |
-| med:acute-coronary-syndromes | cardiovascular | HIGH | yes: keywords: 999, dose | cardiologist or GP | none | 1 |
-| med:atrial-fibrillation | cardiovascular | HIGH | yes: keywords: 999, contraindicat, medicine, pregnan | cardiologist or GP | conflicting 1 | - |
-| med:chest-pain | cardiovascular | HIGH | yes: keywords: 999 | cardiologist or GP | none | - |
-| med:cvd-prevention-risk-assessment | cardiovascular | LOW | no | cardiologist or GP | none | - |
-| med:heart-failure | cardiovascular | HIGH | yes: keywords: 999, drug, medicine, pregnan | cardiologist or GP | none | - |
-| med:hypertension-adult | cardiovascular | HIGH | yes: keywords: drug, medicine, paediatric | cardiologist or GP | conflicting 2 | - |
-| med:stroke-and-tia | cardiovascular | HIGH | yes: keywords: 999, contraindicat, emergency | cardiologist or GP | none | 1 |
-| med:cardiovascular-diseases-overview | cardiovascular | HIGH | yes: keywords: child, pregnan | cardiologist or GP | none | 1 |
-| med:congenital-anomalies | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | 1 |
-| med:cystic-fibrosis | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - |
-| med:down-syndrome | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - |
-| med:haemophilia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - |
-| med:thalassaemia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - |
-| med:dental-caries-silver-diamine-fluoride | dental-oral-health | LOW | no | dentist | none | - |
-| med:gum-disease | dental-oral-health | LOW | no | dentist | none | - |
-| med:mouth-ulcers | dental-oral-health | LOW | no | dentist | none | - |
-| med:oral-health-local-approaches | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - |
-| med:sealant-versus-fluoride-varnish | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - |
-| med:acne | dermatology | HIGH | yes: keywords: pregnan, supplement | dermatologist | none | - |
-| med:atopic-eczema | dermatology | HIGH | yes: keywords: 111, babies, child, medicine, pregnan | dermatologist | none | - |
-| med:hives | dermatology | HIGH | yes: keywords: drug | dermatologist | none | - |
-| med:psoriasis | dermatology | HIGH | yes: keywords: 999, medicine, pregnan | dermatologist | none | - |
-| med:rosacea | dermatology | LOW | no | dermatologist | none | - |
-| med:burns | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
-| med:choking | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - |
-| med:drowning | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
-| med:road-traffic-injuries | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
-| med:snakebite-envenoming | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 |
-| med:alcohol-poisoning | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
-| med:carbon-monoxide-poisoning | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
-| med:head-injury | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
-| med:medication-safety-overview | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
-| med:paracetamol-overdose | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
-| med:suspected-sepsis | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - |
-| med:diabetes-overview | endocrine-metabolic | HIGH | yes: keywords: pregnan | endocrinologist or GP | none | 1 |
-| med:diabetes-type-1 | endocrine-metabolic | HIGH | yes: keywords: 999, medicine, pregnan | endocrinologist or GP | conflicting 1 | 1 |
-| med:diabetes-type-2 | endocrine-metabolic | HIGH | yes: keywords: 111, medication, medicine, pregnan | endocrinologist or GP | none | 1 |
-| med:hyperthyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - |
-| med:hypothyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - |
-| med:obesity-adults | endocrine-metabolic | HIGH | yes: keywords: cancer | endocrinologist or GP | none | 1 |
-| med:asbestos-related-disease | environmental-occupational | HIGH | yes: keywords: cancer | occupational physician or public health clinician | none | 1 |
-| med:household-air-pollution | environmental-occupational | HIGH | yes: keywords: child | occupational physician or public health clinician | none | 1 |
-| med:lead-poisoning | environmental-occupational | HIGH | yes: keywords: child, poison | occupational physician or public health clinician | none | 1 |
-| med:occupational-noise-hearing | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - |
-| med:outdoor-air-quality | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - |
-| med:coeliac-disease | gastrointestinal | LOW | no | gastroenterologist | none | - |
-| med:diarrhoea | gastrointestinal | HIGH | yes: keywords: breastfe, child, pregnan, supplement | gastroenterologist | none | 1 |
-| med:gallstones | gastrointestinal | LOW | no | gastroenterologist | none | - |
-| med:gastro-oesophageal-reflux-disease | gastrointestinal | HIGH | yes: keywords: dose, medicine, pregnan | gastroenterologist | none | - |
-| med:irritable-bowel-syndrome | gastrointestinal | HIGH | yes: keywords: dose, medicine, pregnan | gastroenterologist | none | - |
-| med:ageing-and-health | geriatric | HIGH | yes: keywords: child, pregnan | geriatrician | none | 1 |
-| med:dementia | geriatric | HIGH | yes: keywords: medicine, paediatric | geriatrician | none | 1 |
-| med:falls | geriatric | HIGH | yes: keywords: 999, medication, medicine, pregnan | geriatrician | none | - |
-| med:vascular-dementia | geriatric | LOW | no | geriatrician | none | - |
-| med:chronic-lymphocytic-leukaemia | haematology | HIGH | yes: keywords: cancer | haematologist | none | - |
-| med:deep-vein-thrombosis | haematology | HIGH | yes: keywords: dose | haematologist | none | - |
-| med:iron-deficiency-anaemia-adults | haematology | HIGH | yes: keywords: pregnan | haematologist | none | - |
-| med:iron-deficiency-anaemia-children | haematology | HIGH | yes: keywords: child, dose, supplement | haematologist | none | - |
-| med:sickle-cell-disease | haematology | LOW | no | haematologist | none | - |
-| med:vitamin-b12-folate-deficiency-anaemia | haematology | LOW | no | haematologist | none | 1 |
-| med:female-genital-mutilation | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | 1 |
-| med:childhood-immunisation-schedules | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | - |
-| med:diphtheria | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
-| med:human-papillomavirus | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
-| med:poliomyelitis | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
-| med:tetanus | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
-| med:vaccine-preventable-diseases-overview | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 |
-| med:allergic-rhinitis | immunology-allergy | HIGH | yes: keywords: drug, paediatric | immunologist or allergist | none | - |
-| med:anaphylaxis | immunology-allergy | HIGH | yes: keywords: drug, emergency | immunologist or allergist | none | - |
-| med:angioedema | immunology-allergy | LOW | no | immunologist or allergist | none | - |
-| med:drug-allergy | immunology-allergy | HIGH | yes: keywords: drug | immunologist or allergist | none | - |
-| med:food-allergy | immunology-allergy | LOW | no | immunologist or allergist | none | - |
-| med:cholera | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | 1 |
-| med:covid-19 | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 |
-| med:dengue | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 |
-| med:hepatitis-b | infectious-disease | HIGH | yes: keywords: child, vaccin | infectious diseases physician or GP | none | 1 |
-| med:hepatitis-c | infectious-disease | HIGH | yes: keywords: drug | infectious diseases physician or GP | none | 1 |
-| med:hiv | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 |
-| med:influenza-seasonal | infectious-disease | HIGH | yes: keywords: 111, antibiotic, child, pregnan, vaccin | infectious diseases physician or GP | none | 1 |
-| med:lyme-disease | infectious-disease | LOW | no | infectious diseases physician or GP | none | - |
-| med:malaria | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | 1 |
-| med:measles | infectious-disease | HIGH | yes: keywords: child, pregnan, vaccin | infectious diseases physician or GP | none | 1 |
-| med:meningitis | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 |
-| med:neglected-tropical-diseases | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | 3 |
-| med:rabies | infectious-disease | HIGH | yes: keywords: child, vaccin | infectious diseases physician or GP | none | 1 |
-| med:sexually-transmitted-infections | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 |
-| med:tuberculosis | infectious-disease | HIGH | yes: keywords: 999, antibiotic, child, drug, medicine, pregnan, vaccin | infectious diseases physician or GP | none | 1 |
-| med:typhoid | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 |
-| med:whooping-cough | infectious-disease | HIGH | yes: keywords: babies | infectious diseases physician or GP | none | - |
-| med:benign-prostatic-hyperplasia-alpha-blockers | mens-health | LOW | no | urologist or GP | none | - |
-| med:enlarged-prostate | mens-health | LOW | no | urologist or GP | none | - |
-| med:epididymitis | mens-health | HIGH | yes: keywords: antibiotic | urologist or GP | none | - |
-| med:erectile-dysfunction | mens-health | LOW | no | urologist or GP | none | - |
-| med:lower-urinary-tract-symptoms-men | mens-health | HIGH | yes: keywords: drug | urologist or GP | none | - |
-| med:prostatitis | mens-health | HIGH | yes: keywords: antibiotic | urologist or GP | none | - |
-| med:alcohol-use-disorders | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
-| med:bipolar-disorder | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
-| med:depression | mental-health | HIGH | yes: keywords: interaction, medicine, pregnan, suicid | psychiatrist or mental-health clinician | none | 1 |
-| med:drug-use-and-addiction | mental-health | HIGH | yes: keywords: drug | psychiatrist or mental-health clinician | none | - |
-| med:eating-disorders | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - |
-| med:generalised-anxiety-disorder | mental-health | HIGH | yes: keywords: child, drug, medicine, pregnan | psychiatrist or mental-health clinician | none | 1 |
-| med:mental-disorders-overview | mental-health | HIGH | yes: keywords: pregnan, self-harm | psychiatrist or mental-health clinician | none | 1 |
-| med:obsessive-compulsive-disorder | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - |
-| med:ptsd | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
-| med:schizophrenia | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 |
-| med:suicide-prevention-overview | mental-health | HIGH | yes: keywords: self-harm, suicid | psychiatrist or mental-health clinician | none | 1 |
-| med:tobacco-use | mental-health | HIGH | yes: keywords: pregnan | psychiatrist or mental-health clinician | none | 1 |
-| med:frozen-shoulder | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - |
-| med:gout | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - |
-| med:low-back-pain | musculoskeletal | HIGH | yes: keywords: 111, cancer, medicine, pregnan | rheumatologist or orthopaedic clinician | conflicting 1 | 2 |
-| med:osteoarthritis | musculoskeletal | HIGH | yes: keywords: pregnan | rheumatologist or orthopaedic clinician | none | 1 |
-| med:osteoporosis | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - |
-| med:rheumatoid-arthritis | musculoskeletal | HIGH | yes: keywords: breastfe, medicine, pregnan | rheumatologist or orthopaedic clinician | none | 1 |
-| med:alzheimers-disease | neurological | LOW | no | neurologist | none | - |
-| med:epilepsy | neurological | HIGH | yes: keywords: 999, child, medication, medicine, pregnan, tumour | neurologist | none | 1 |
-| med:headache-disorders | neurological | HIGH | yes: keywords: 999 | neurologist | none | 1 |
-| med:migraine | neurological | HIGH | yes: keywords: 111, medication, medicine, neonat, pregnan | neurologist | none | 1 |
-| med:multiple-sclerosis | neurological | LOW | no | neurologist | none | 1 |
-| med:parkinsons-disease | neurological | HIGH | yes: keywords: medicine, pregnan | neurologist | none | 1 |
-| med:infant-young-child-feeding | nutrition | HIGH | yes: keywords: child, infant | dietitian or public health nutritionist | none | 1 |
-| med:malnutrition | nutrition | HIGH | yes: keywords: child | dietitian or public health nutritionist | none | 1 |
-| med:nutrition-support-adults | nutrition | LOW | no | dietitian or public health nutritionist | none | - |
-| med:obesity-children-young-people | nutrition | HIGH | yes: keywords: child, medicine | dietitian or public health nutritionist | none | - |
-| med:bowel-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
-| med:breast-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
-| med:cancer-overview | oncology | HIGH | yes: folder | oncologist | none | 1 |
-| med:cervical-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 |
-| med:lung-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 |
-| med:melanoma-skin-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 |
-| med:ovarian-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
-| med:pancreatic-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
-| med:prostate-cancer | oncology | HIGH | yes: folder | oncologist | none | - |
-| med:cataract | ophthalmology-ent | HIGH | yes: keywords: medicine, pregnan | ophthalmologist or ENT surgeon | none | - |
-| med:glaucoma | ophthalmology-ent | HIGH | yes: keywords: 999, child, medicine, pregnan | ophthalmologist or ENT surgeon | none | - |
-| med:hearing-loss | ophthalmology-ent | HIGH | yes: keywords: 111, antibiotic, child, medicine, pregnan | ophthalmologist or ENT surgeon | none | 1 |
-| med:otitis-media-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic | ophthalmologist or ENT surgeon | none | - |
-| med:sinusitis-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic, dose | ophthalmologist or ENT surgeon | none | - |
-| med:sore-throat-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic | ophthalmologist or ENT surgeon | none | - |
-| med:end-of-life-care-adults | palliative-care | HIGH | yes: folder | palliative care physician | none | - |
-| med:palliative-care-overview | palliative-care | HIGH | yes: folder | palliative care physician | none | 1 |
-| med:strong-opioids-palliative | palliative-care | HIGH | yes: folder | palliative care physician | none | - |
-| med:bowel-cancer-screening | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - |
-| med:cervical-screening | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - |
-| med:nhs-health-check | preventive-screening | LOW | no | public health clinician | none | - |
-| med:cardiac-rehabilitation-heart-failure | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - |
-| med:chronic-pain | rehabilitation | HIGH | yes: keywords: drug | rehabilitation physician or physiotherapist | none | - |
-| med:stroke-rehabilitation | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - |
-| med:acute-kidney-injury | renal-urological | HIGH | yes: keywords: child, tumour | nephrologist or urologist | none | - |
-| med:chronic-kidney-disease | renal-urological | HIGH | yes: keywords: medicine, pregnan | nephrologist or urologist | none | - |
-| med:kidney-stones | renal-urological | HIGH | yes: keywords: 111, child, dose, medicine, pregnan | nephrologist or urologist | none | - |
-| med:urinary-tract-infection | renal-urological | HIGH | yes: keywords: 111, antibiotic, child, pregnan | nephrologist or urologist | none | - |
-| med:antenatal-care | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
-| med:breastfeeding | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
-| med:contraception-overview | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
-| med:gestational-diabetes | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
-| med:miscarriage | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | conflicting 2; NOT RETRIEVED 2 | - |
-| med:postnatal-care | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
-| med:pre-eclampsia | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | conflicting 2 | - |
-| med:pregnancy-care-overview | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - |
-| med:preterm-birth | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | 1 |
-| med:asthma | respiratory | HIGH | yes: keywords: 999, child, dose, medicine, pregnan | respiratory physician or GP | none | 1 |
-| med:bronchiectasis | respiratory | LOW | no | respiratory physician or GP | none | - |
-| med:copd | respiratory | HIGH | yes: keywords: 999, cancer, child, pregnan, vaccin | respiratory physician or GP | none | 1 |
-| med:pneumonia | respiratory | HIGH | yes: keywords: 999, antibiotic, babies, child, medicine, pregnan | respiratory physician or GP | none | 1 |
-| med:pulmonary-embolism | respiratory | LOW | no | respiratory physician or GP | none | - |
-| med:abdominal-pain-adults | symptoms | LOW | no | GP | none | - |
-| med:cough | symptoms | LOW | no | GP | none | - |
-| med:fever-adults | symptoms | LOW | no | GP | none | - |
-| med:acupuncture-chronic-pain | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 3 | - |
-| med:complementary-and-alternative-medicine | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - |
-| med:curcumin-turmeric | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 2 | - |
-| med:ginger | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 3 | - |
-| med:ginkgo-biloba | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 2 | - |
-| med:herbal-medicines-safety | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - |
-| med:kava | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - |
-| med:st-johns-wort | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | conflicting 1; UNVERIFIED 2 | - |
-| med:traditional-medicine-who-overview | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | 1 |
-| med:who-global-traditional-medicine-centre | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | 1 |
-| med:amblyopia-optical-treatment | vision | LOW | no | optometrist or ophthalmologist | none | - |
-| med:childhood-myopia-control | vision | HIGH | yes: keywords: child | optometrist or ophthalmologist | none | - |
-| med:myopia-outdoor-time | vision | HIGH | yes: keywords: child | optometrist or ophthalmologist | none | - |
-| med:endometriosis | womens-health | HIGH | yes: keywords: medicine, pregnan | gynaecologist or GP | none | - |
-| med:heavy-menstrual-bleeding | womens-health | LOW | no | gynaecologist or GP | none | - |
-| med:infertility | womens-health | HIGH | yes: keywords: pregnan | gynaecologist or GP | none | - |
-| med:menopause | womens-health | HIGH | yes: keywords: contraindicat, dose | gynaecologist or GP | none | - |
-| med:polycystic-ovary-syndrome | womens-health | LOW | no | gynaecologist or GP | none | 1 |
+| Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
+|---|---|---|---|---|---|---|---|
+| med:adhd-diagnosis-management | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | - |
+| med:autism-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | - |
+| med:baby-health-checkup | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:bronchiolitis-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | - |
+| med:child-development | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:child-mortality-under-5 | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | 1 | - |
+| med:childrens-health | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:common-infant-and-newborn-problems | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:developmental-coordination-disorder | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:drugs-and-young-people | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:dyslexia-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:exercise-for-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:febrile-seizures | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:fever-under-5s | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | - |
+| med:infant-and-newborn-care | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:infant-and-newborn-development | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:infant-safe-sleep | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | - |
+| med:medicines-and-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:neonatal-jaundice | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | - |
+| med:newborn-mortality | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | 1 | new |
+| med:newborn-screening | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:older-children-young-adolescent-mortality | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | 1 | new |
+| med:reflux-in-babies | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:speech-and-language-problems-children | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:sudden-infant-death-syndrome | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:toddler-development | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:toddler-health | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:uncommon-infant-and-newborn-problems | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | new |
+| med:acute-coronary-syndromes | cardiovascular | HIGH | yes: keywords: 999, dose | cardiologist or GP | none | 1 | - |
+| med:atrial-fibrillation | cardiovascular | HIGH | yes: keywords: 999, contraindicat, medicine, pregnan | cardiologist or GP | conflicting 1 | - | - |
+| med:blood-pressure-medicines | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | new |
+| med:chest-pain | cardiovascular | HIGH | yes: keywords: 999 | cardiologist or GP | none | - | - |
+| med:cholesterol-medicines | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | new |
+| med:cvd-prevention-risk-assessment | cardiovascular | LOW | no | cardiologist or GP | none | - | - |
+| med:heart-failure | cardiovascular | HIGH | yes: keywords: 999, contraindicat, drug, medicine, pregnan | cardiologist or GP | none | - | - |
+| med:high-cholesterol-children-teens | cardiovascular | HIGH | yes: keywords: child, medicine | cardiologist or GP | none | - | new |
+| med:hypertension-adult | cardiovascular | HIGH | yes: keywords: contraindicat, drug, medicine, paediatric | cardiologist or GP | conflicting 2 | - | - |
+| med:statins | cardiovascular | HIGH | yes: keywords: dose, medicine | cardiologist or GP | none | - | new |
+| med:stroke-and-tia | cardiovascular | HIGH | yes: keywords: 999, contraindicat, emergency | cardiologist or GP | none | 1 | - |
+| med:sudden-cardiac-arrest | cardiovascular | LOW | no | cardiologist or GP | none | - | new |
+| med:cardiovascular-diseases-overview | cardiovascular | HIGH | yes: keywords: child, drug, pregnan | cardiologist or GP | none | 1 | - |
+| med:birth-defects | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | 1 | new |
+| med:congenital-anomalies | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | 1 | - |
+| med:cystic-fibrosis | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - | - |
+| med:down-syndrome | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - | - |
+| med:haemophilia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - | - |
+| med:hereditary-haemorrhagic-telangiectasia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - | new |
+| med:thalassaemia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - | - |
+| med:child-dental-health | dental-oral-health | HIGH | yes: keywords: baby, child, supplement | dentist | none | - | new |
+| med:dental-caries-silver-diamine-fluoride | dental-oral-health | LOW | no | dentist | none | - | - |
+| med:gum-disease | dental-oral-health | LOW | no | dentist | none | - | - |
+| med:mouth-ulcers | dental-oral-health | HIGH | yes: keywords: antibiotic | dentist | none | - | - |
+| med:oral-health-local-approaches | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - | - |
+| med:sealant-versus-fluoride-varnish | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - | - |
+| med:acne | dermatology | HIGH | yes: keywords: contraindicat, pregnan, supplement | dermatologist | none | - | - |
+| med:atopic-eczema | dermatology | HIGH | yes: keywords: 111, babies, child, contraindicat, medicine, pregnan | dermatologist | none | - | - |
+| med:hives | dermatology | HIGH | yes: keywords: drug | dermatologist | none | - | - |
+| med:psoriasis | dermatology | HIGH | yes: keywords: 999, contraindicat, medicine, pregnan | dermatologist | none | - | - |
+| med:rosacea | dermatology | LOW | no | dermatologist | none | - | - |
+| med:acid-and-chemical-burns | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | new |
+| med:animal-and-human-bites | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | new |
+| med:animal-bites | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 | new |
+| med:burns | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 | - |
+| med:child-safety | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | new |
+| med:choking | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | - |
+| med:concussion | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | new |
+| med:drowning | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 | - |
+| med:emergency-medical-services | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | new |
+| med:heat-exhaustion-and-heatstroke | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | new |
+| med:hypothermia | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | new |
+| med:road-traffic-injuries | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 | - |
+| med:shock | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | new |
+| med:snakebite-envenoming | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 | - |
+| med:winter-weather-emergencies | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | new |
+| med:alcohol-poisoning | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - | - |
+| med:carbon-monoxide-poisoning | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - | - |
+| med:head-injury | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - | - |
+| med:medication-safety-overview | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - | - |
+| med:opioid-overdose | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | 1 | new |
+| med:paracetamol-overdose | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - | - |
+| med:suspected-sepsis | emergency-poisoning | HIGH | yes: folder | medical toxicologist or emergency physician | none | - | - |
+| med:diabetes-and-pregnancy | endocrine-metabolic | HIGH | yes: keywords: medicine, pregnan | endocrinologist or GP | none | - | new |
+| med:diabetes-children-teens | endocrine-metabolic | HIGH | yes: keywords: child, dose, medicine | endocrinologist or GP | none | - | new |
+| med:diabetes-medicines | endocrine-metabolic | HIGH | yes: keywords: medicine | endocrinologist or GP | none | - | new |
+| med:diabetes-overview | endocrine-metabolic | HIGH | yes: keywords: contraindicat, pregnan | endocrinologist or GP | none | 1 | - |
+| med:diabetes-type-1 | endocrine-metabolic | HIGH | yes: keywords: 999, contraindicat, medicine, paediatric, pregnan | endocrinologist or GP | conflicting 1 | 1 | - |
+| med:diabetes-type-2 | endocrine-metabolic | HIGH | yes: keywords: 111, drug, medication, medicine, pregnan | endocrinologist or GP | none | 1 | - |
+| med:hyperthyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - | - |
+| med:hypothyroidism | endocrine-metabolic | LOW | no | endocrinologist or GP | none | - | - |
+| med:obesity-adults | endocrine-metabolic | HIGH | yes: keywords: cancer | endocrinologist or GP | none | 1 | - |
+| med:asbestos-related-disease | environmental-occupational | HIGH | yes: keywords: cancer | occupational physician or public health clinician | none | 1 | - |
+| med:chemical-emergencies | environmental-occupational | HIGH | yes: keywords: emergency | occupational physician or public health clinician | none | - | new |
+| med:household-air-pollution | environmental-occupational | HIGH | yes: keywords: child | occupational physician or public health clinician | none | 1 | - |
+| med:lead-poisoning | environmental-occupational | HIGH | yes: keywords: child, poison | occupational physician or public health clinician | none | 1 | - |
+| med:occupational-noise-hearing | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - | - |
+| med:outdoor-air-quality | environmental-occupational | LOW | no | occupational physician or public health clinician | none | - | - |
+| med:radiation-emergencies | environmental-occupational | HIGH | yes: keywords: dose, emergency | occupational physician or public health clinician | none | 1 | new |
+| med:appendicitis | gastrointestinal | HIGH | yes: keywords: 999, antibiotic | gastroenterologist | none | - | new |
+| med:coeliac-disease | gastrointestinal | LOW | no | gastroenterologist | none | - | - |
+| med:diarrhoea | gastrointestinal | HIGH | yes: keywords: breastfe, child, drug, pregnan, supplement | gastroenterologist | none | 1 | - |
+| med:gallstones | gastrointestinal | LOW | no | gastroenterologist | none | - | - |
+| med:gastro-oesophageal-reflux-disease | gastrointestinal | HIGH | yes: keywords: contraindicat, dose, medicine, pregnan | gastroenterologist | none | - | - |
+| med:gastrointestinal-bleeding | gastrointestinal | HIGH | yes: keywords: emergency | gastroenterologist | none | - | new |
+| med:irritable-bowel-syndrome | gastrointestinal | HIGH | yes: keywords: contraindicat, dose, medicine, pregnan | gastroenterologist | none | - | - |
+| med:reflux-in-children | gastrointestinal | HIGH | yes: keywords: child, medicine | gastroenterologist | none | - | new |
+| med:reflux-in-infants | gastrointestinal | HIGH | yes: keywords: babies, baby, medicine | gastroenterologist | none | - | new |
+| med:ageing-and-health | geriatric | HIGH | yes: keywords: child, drug, pregnan | geriatrician | none | 1 | - |
+| med:dementia-with-lewy-bodies | geriatric | LOW | no | geriatrician | none | - | - |
+| med:dementia | geriatric | HIGH | yes: keywords: contraindicat, medicine, paediatric | geriatrician | none | 1 | - |
+| med:falls | geriatric | HIGH | yes: keywords: 999, medication, medicine, pregnan | geriatrician | none | - | - |
+| med:frontotemporal-dementia | geriatric | LOW | no | geriatrician | none | - | - |
+| med:vascular-dementia | geriatric | LOW | no | geriatrician | none | - | - |
+| med:bleeding-disorders | haematology | HIGH | yes: keywords: dose, medicine | haematologist | none | - | new |
+| med:chronic-lymphocytic-leukaemia | haematology | HIGH | yes: keywords: cancer | haematologist | none | - | - |
+| med:deep-vein-thrombosis | haematology | HIGH | yes: keywords: dose | haematologist | none | - | - |
+| med:iron-deficiency-anaemia-adults | haematology | HIGH | yes: keywords: pregnan | haematologist | none | - | - |
+| med:iron-deficiency-anaemia-children | haematology | HIGH | yes: keywords: child, dose, supplement | haematologist | none | - | - |
+| med:sickle-cell-disease | haematology | LOW | no | haematologist | none | - | - |
+| med:vitamin-b12-folate-deficiency-anaemia | haematology | LOW | no | haematologist | none | 1 | - |
+| med:child-abuse | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | - | - |
+| med:child-sexual-abuse | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | - | new |
+| med:corporal-punishment-of-children | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | 1 | new |
+| med:elder-abuse | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | 1 | - |
+| med:female-genital-mutilation | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | 1 | - |
+| med:intimate-partner-violence | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | - | - |
+| med:violence-against-children | harmful-practices | HIGH | yes: folder | safeguarding or FGM specialist clinician | none | 2 | new |
+| med:childhood-immunisation-schedules | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | - | - |
+| med:childhood-vaccines | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | - | new |
+| med:covid-19-vaccines | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | - | new |
+| med:diphtheria | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 | - |
+| med:human-papillomavirus | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 | - |
+| med:poliomyelitis | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 | - |
+| med:tetanus-diphtheria-pertussis-vaccines | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | - | new |
+| med:tetanus | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 | - |
+| med:vaccine-preventable-diseases-overview | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | 1 | - |
+| med:vaccine-safety | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | - | new |
+| med:vaccines-overview | immunisation | HIGH | yes: folder | public health or immunisation clinician (paediatric) | none | - | new |
+| med:allergic-rhinitis | immunology-allergy | HIGH | yes: keywords: drug, paediatric | immunologist or allergist | none | - | - |
+| med:anaphylaxis | immunology-allergy | HIGH | yes: keywords: drug, emergency | immunologist or allergist | none | - | - |
+| med:angioedema | immunology-allergy | LOW | no | immunologist or allergist | none | - | - |
+| med:drug-allergy | immunology-allergy | HIGH | yes: keywords: drug | immunologist or allergist | none | - | - |
+| med:food-allergy | immunology-allergy | HIGH | yes: keywords: infant, supplement | immunologist or allergist | none | - | - |
+| med:steroids | immunology-allergy | HIGH | yes: keywords: dose | immunologist or allergist | none | - | new |
+| med:antibiotic-resistance | infectious-disease | HIGH | yes: keywords: antibiotic, drug | infectious diseases physician or GP | none | 1 | new |
+| med:antibiotics | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | new |
+| med:cholera | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | 1 | - |
+| med:covid-19 | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:crimean-congo-haemorrhagic-fever | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 | new |
+| med:dengue | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | - |
+| med:haemorrhagic-fevers | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | new |
+| med:hepatitis-b | infectious-disease | HIGH | yes: keywords: child, vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:hepatitis-c | infectious-disease | HIGH | yes: keywords: drug | infectious diseases physician or GP | none | 1 | - |
+| med:hiv-and-pregnancy | infectious-disease | HIGH | yes: keywords: medicine, pregnan | infectious diseases physician or GP | none | - | new |
+| med:hiv-drug-resistance | infectious-disease | HIGH | yes: keywords: drug | infectious diseases physician or GP | none | 1 | new |
+| med:hiv-medicines | infectious-disease | HIGH | yes: keywords: medicine | infectious diseases physician or GP | none | - | new |
+| med:hiv | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | - |
+| med:infections-and-pregnancy | infectious-disease | HIGH | yes: keywords: medicine, pregnan, vaccin | infectious diseases physician or GP | none | - | new |
+| med:influenza-seasonal | infectious-disease | HIGH | yes: keywords: 111, antibiotic, child, drug, pregnan, vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:lyme-disease | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
+| med:malaria | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | 1 | - |
+| med:measles | infectious-disease | HIGH | yes: keywords: child, drug, pregnan, vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:meningitis | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | - |
+| med:multidrug-resistant-gonorrhoea | infectious-disease | HIGH | yes: keywords: dose, medicine | infectious diseases physician or GP | none | 1 | new |
+| med:neglected-tropical-diseases | infectious-disease | HIGH | yes: keywords: child | infectious diseases physician or GP | none | 3 | - |
+| med:neonatal-herpes | infectious-disease | HIGH | yes: keywords: baby, dose, neonat, newborn | infectious diseases physician or GP | none | - | new |
+| med:rabies | infectious-disease | HIGH | yes: keywords: child, vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:sepsis | infectious-disease | HIGH | yes: keywords: 999, antibiotic, child | infectious diseases physician or GP | none | 1 | new |
+| med:sexually-transmitted-infections | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | - |
+| med:toxic-shock-syndrome | infectious-disease | HIGH | yes: keywords: 999, antibiotic | infectious diseases physician or GP | none | - | new |
+| med:tuberculosis | infectious-disease | HIGH | yes: keywords: 999, antibiotic, child, contraindicat, drug, medicine, pregnan, vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:typhoid | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:whooping-cough | infectious-disease | HIGH | yes: keywords: babies | infectious diseases physician or GP | none | - | - |
+| med:benign-prostatic-hyperplasia-alpha-blockers | mens-health | LOW | no | urologist or GP | none | - | - |
+| med:enlarged-prostate | mens-health | LOW | no | urologist or GP | none | - | - |
+| med:epididymitis | mens-health | HIGH | yes: keywords: antibiotic | urologist or GP | none | - | - |
+| med:erectile-dysfunction | mens-health | LOW | no | urologist or GP | none | - | - |
+| med:lower-urinary-tract-symptoms-men | mens-health | HIGH | yes: keywords: drug | urologist or GP | none | - | - |
+| med:prostatitis | mens-health | HIGH | yes: keywords: antibiotic | urologist or GP | none | - | - |
+| med:alcohol-use-disorders | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 | - |
+| med:anabolic-steroid-misuse | mental-health | HIGH | yes: keywords: medicine | psychiatrist or mental-health clinician | none | - | new |
+| med:anabolic-steroids | mental-health | HIGH | yes: keywords: dose | psychiatrist or mental-health clinician | none | - | new |
+| med:antidepressants | mental-health | HIGH | yes: keywords: dose, medicine | psychiatrist or mental-health clinician | none | - | new |
+| med:bipolar-disorder | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 | - |
+| med:child-behaviour-disorders | mental-health | HIGH | yes: keywords: child | psychiatrist or mental-health clinician | none | - | new |
+| med:child-mental-health | mental-health | HIGH | yes: keywords: child, medicine | psychiatrist or mental-health clinician | none | - | new |
+| med:club-drugs | mental-health | HIGH | yes: keywords: drug | psychiatrist or mental-health clinician | none | - | new |
+| med:depression | mental-health | HIGH | yes: keywords: contraindicat, interaction, medicine, pregnan, suicid | psychiatrist or mental-health clinician | none | 1 | - |
+| med:drug-use-and-addiction-overview | mental-health | HIGH | yes: keywords: drug | psychiatrist or mental-health clinician | none | - | new |
+| med:drug-use-and-addiction | mental-health | HIGH | yes: keywords: drug | psychiatrist or mental-health clinician | none | - | - |
+| med:eating-disorders | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | - |
+| med:generalised-anxiety-disorder | mental-health | HIGH | yes: keywords: child, contraindicat, drug, medicine, pregnan | psychiatrist or mental-health clinician | none | 1 | - |
+| med:mental-disorders-overview | mental-health | HIGH | yes: keywords: drug, pregnan, self-harm | psychiatrist or mental-health clinician | none | 1 | - |
+| med:mental-health-in-emergencies | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 | new |
+| med:obsessive-compulsive-disorder | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | - |
+| med:opioid-use-disorder-treatment | mental-health | HIGH | yes: keywords: dose, medicine | psychiatrist or mental-health clinician | none | - | new |
+| med:opioids-and-opioid-use-disorder | mental-health | HIGH | yes: keywords: dose, medicine | psychiatrist or mental-health clinician | none | - | new |
+| med:prescription-drug-misuse | mental-health | HIGH | yes: keywords: drug, medicine | psychiatrist or mental-health clinician | none | - | new |
+| med:ptsd | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 | - |
+| med:schizophrenia | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 | - |
+| med:suicide-prevention-overview | mental-health | HIGH | yes: keywords: self-harm, suicid | psychiatrist or mental-health clinician | none | 1 | - |
+| med:tobacco-use | mental-health | HIGH | yes: keywords: pregnan | psychiatrist or mental-health clinician | none | 1 | - |
+| med:frozen-shoulder | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:gout | musculoskeletal | HIGH | yes: keywords: contraindicat, drug | rheumatologist or orthopaedic clinician | none | - | - |
+| med:low-back-pain | musculoskeletal | HIGH | yes: keywords: 111, cancer, contraindicat, drug, medicine, pregnan | rheumatologist or orthopaedic clinician | conflicting 1 | 2 | - |
+| med:osteoarthritis | musculoskeletal | HIGH | yes: keywords: contraindicat, pregnan | rheumatologist or orthopaedic clinician | none | 1 | - |
+| med:osteoporosis | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | - |
+| med:rheumatoid-arthritis | musculoskeletal | HIGH | yes: keywords: breastfe, contraindicat, medicine, pregnan | rheumatologist or orthopaedic clinician | none | 1 | - |
+| med:alzheimers-disease | neurological | LOW | no | neurologist | none | - | - |
+| med:epilepsy | neurological | HIGH | yes: keywords: 999, child, contraindicat, medication, medicine, pregnan, tumour | neurologist | none | 1 | - |
+| med:headache-disorders | neurological | HIGH | yes: keywords: 999 | neurologist | none | 1 | - |
+| med:migraine | neurological | HIGH | yes: keywords: 111, contraindicat, medication, medicine, neonat, pregnan | neurologist | none | 1 | - |
+| med:multiple-sclerosis | neurological | LOW | no | neurologist | none | 1 | - |
+| med:parkinsons-disease | neurological | HIGH | yes: keywords: contraindicat, interaction, medicine, pregnan | neurologist | none | 1 | - |
+| med:seizures | neurological | HIGH | yes: keywords: emergency, medicine | neurologist | none | - | new |
+| med:subarachnoid-haemorrhage | neurological | HIGH | yes: keywords: emergency | neurologist | none | - | new |
+| med:child-nutrition | nutrition | HIGH | yes: keywords: child | dietitian or public health nutritionist | none | - | new |
+| med:dehydration | nutrition | HIGH | yes: keywords: babies | dietitian or public health nutritionist | none | - | - |
+| med:infant-and-newborn-nutrition | nutrition | HIGH | yes: keywords: babies, breastfe, infant | dietitian or public health nutritionist | none | - | new |
+| med:infant-young-child-feeding | nutrition | HIGH | yes: keywords: child, infant | dietitian or public health nutritionist | none | 1 | - |
+| med:malnutrition | nutrition | HIGH | yes: keywords: child | dietitian or public health nutritionist | none | 1 | - |
+| med:nutrition-support-adults | nutrition | LOW | no | dietitian or public health nutritionist | none | - | - |
+| med:obesity-children-young-people | nutrition | HIGH | yes: keywords: child, medicine | dietitian or public health nutritionist | none | - | - |
+| med:obesity-in-children | nutrition | HIGH | yes: keywords: child, medicine | dietitian or public health nutritionist | none | - | new |
+| med:pregnancy-and-nutrition | nutrition | HIGH | yes: keywords: baby, pregnan, supplement | dietitian or public health nutritionist | none | - | new |
+| med:toddler-nutrition | nutrition | LOW | no | dietitian or public health nutritionist | none | - | new |
+| med:bowel-cancer | oncology | HIGH | yes: folder | oncologist | none | - | - |
+| med:breast-cancer | oncology | HIGH | yes: folder | oncologist | none | - | - |
+| med:cancer-overview | oncology | HIGH | yes: folder | oncologist | none | 1 | - |
+| med:cervical-cancer | oncology | HIGH | yes: folder | oncologist | none | 2 | - |
+| med:childhood-brain-tumours | oncology | HIGH | yes: folder | oncologist | none | - | new |
+| med:childhood-cancer | oncology | HIGH | yes: folder | oncologist | none | 2 | new |
+| med:childhood-leukaemia | oncology | HIGH | yes: folder | oncologist | none | - | new |
+| med:lung-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 | - |
+| med:melanoma-skin-cancer | oncology | HIGH | yes: folder | oncologist | none | 1 | - |
+| med:ovarian-cancer | oncology | HIGH | yes: folder | oncologist | none | - | - |
+| med:pancreatic-cancer | oncology | HIGH | yes: folder | oncologist | none | - | - |
+| med:prostate-cancer | oncology | HIGH | yes: folder | oncologist | none | - | - |
+| med:retinoblastoma | oncology | HIGH | yes: folder | oncologist | none | - | new |
+| med:tumours-and-pregnancy | oncology | HIGH | yes: folder | oncologist | none | - | new |
+| med:cataract | ophthalmology-ent | HIGH | yes: keywords: drug, medicine, pregnan | ophthalmologist or ENT surgeon | none | - | - |
+| med:childhood-cataracts | ophthalmology-ent | HIGH | yes: keywords: child | ophthalmologist or ENT surgeon | none | - | new |
+| med:glaucoma | ophthalmology-ent | HIGH | yes: keywords: 999, child, contraindicat, drug, medicine, pregnan | ophthalmologist or ENT surgeon | none | - | - |
+| med:hearing-loss | ophthalmology-ent | HIGH | yes: keywords: 111, antibiotic, child, contraindicat, medicine, pregnan | ophthalmologist or ENT surgeon | none | 1 | - |
+| med:hearing-problems-children | ophthalmology-ent | HIGH | yes: keywords: babies, child | ophthalmologist or ENT surgeon | none | - | new |
+| med:otitis-media-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic | ophthalmologist or ENT surgeon | none | - | - |
+| med:sinusitis-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic, dose | ophthalmologist or ENT surgeon | none | - | - |
+| med:sore-throat-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic | ophthalmologist or ENT surgeon | none | - | - |
+| med:advance-directives | palliative-care | HIGH | yes: folder | palliative care physician | none | - | - |
+| med:end-of-life-care-adults | palliative-care | HIGH | yes: folder | palliative care physician | none | - | - |
+| med:hospice-care | palliative-care | HIGH | yes: folder | palliative care physician | none | - | - |
+| med:palliative-care-overview | palliative-care | HIGH | yes: folder | palliative care physician | none | 1 | - |
+| med:safe-opioid-use | palliative-care | HIGH | yes: folder | palliative care physician | none | - | new |
+| med:strong-opioids-palliative | palliative-care | HIGH | yes: folder | palliative care physician | none | - | - |
+| med:abdominal-aortic-aneurysm | preventive-screening | HIGH | yes: keywords: emergency | public health clinician | none | - | - |
+| med:bowel-cancer-screening | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - | - |
+| med:cervical-screening | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - | - |
+| med:nhs-health-check | preventive-screening | LOW | no | public health clinician | none | - | - |
+| med:prostate-cancer-screening | preventive-screening | HIGH | yes: keywords: cancer | public health clinician | none | - | - |
+| med:broken-hip | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
+| med:cardiac-rehabilitation-heart-failure | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
+| med:chronic-pain | rehabilitation | HIGH | yes: keywords: drug | rehabilitation physician or physiotherapist | none | - | - |
+| med:spinal-cord-injury | rehabilitation | HIGH | yes: keywords: medicine | rehabilitation physician or physiotherapist | none | - | - |
+| med:stroke-rehabilitation | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
+| med:acute-kidney-injury | renal-urological | HIGH | yes: keywords: child, tumour | nephrologist or urologist | none | - | - |
+| med:chronic-kidney-disease | renal-urological | HIGH | yes: keywords: contraindicat, medicine, pregnan | nephrologist or urologist | none | - | - |
+| med:glomerulonephritis | renal-urological | LOW | no | nephrologist or urologist | none | - | - |
+| med:kidney-stones | renal-urological | HIGH | yes: keywords: 111, child, dose, drug, medicine, pregnan | nephrologist or urologist | none | - | - |
+| med:nephrotic-syndrome | renal-urological | HIGH | yes: keywords: child, medication, paediatric | nephrologist or urologist | none | - | - |
+| med:urinary-tract-infection | renal-urological | HIGH | yes: keywords: 111, antibiotic, child, contraindicat, pregnan | nephrologist or urologist | none | - | - |
+| med:adolescent-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | 1 | new |
+| med:antenatal-care | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:birth-weight | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:breastfeeding | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:caesarean-delivery | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:childbirth-problems | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:childbirth | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:contraception-overview | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:ectopic-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:gestational-diabetes | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:haemolytic-disease-fetus-newborn | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:high-blood-pressure-in-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:jaundice-babies | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:maternal-mortality | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | 1 | new |
+| med:miscarriage | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | conflicting 2, NOT RETRIEVED 2 | - | - |
+| med:molar-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:newborn-respiratory-distress-syndrome | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:postnatal-care | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:pre-eclampsia-who-fact-sheet | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | 1 | new |
+| med:pre-eclampsia | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | conflicting 2 | - | - |
+| med:pregnancy-and-medicines | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:pregnancy-and-opioids | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:pregnancy-and-substance-use | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:pregnancy-care-overview | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | - |
+| med:pregnancy-overview | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:premature-babies | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:preterm-birth | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | 1 | - |
+| med:preterm-labour | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:teenage-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder | obstetrician or midwife (neonatal: neonatologist) | none | - | new |
+| med:asthma | respiratory | HIGH | yes: keywords: 999, child, contraindicat, dose, medicine, pregnan | respiratory physician or GP | none | 1 | - |
+| med:bronchiectasis | respiratory | HIGH | yes: keywords: antibiotic | respiratory physician or GP | none | - | - |
+| med:cold-and-cough-medicines | respiratory | HIGH | yes: keywords: antibiotic, medicine | respiratory physician or GP | none | - | new |
+| med:copd | respiratory | HIGH | yes: keywords: 999, cancer, child, contraindicat, pregnan, vaccin | respiratory physician or GP | none | 1 | - |
+| med:croup | respiratory | HIGH | yes: keywords: 111, child, medicine | respiratory physician or GP | none | - | new |
+| med:pneumonia | respiratory | HIGH | yes: keywords: 999, antibiotic, babies, child, contraindicat, medicine, pregnan | respiratory physician or GP | none | 1 | - |
+| med:pulmonary-embolism | respiratory | LOW | no | respiratory physician or GP | none | - | - |
+| med:abdominal-pain-adults | symptoms | LOW | no | GP | none | - | - |
+| med:bleeding | symptoms | HIGH | yes: keywords: emergency | GP | none | - | new |
+| med:cough | symptoms | LOW | no | GP | none | - | - |
+| med:fainting | symptoms | LOW | no | GP | none | - | - |
+| med:fever-adults | symptoms | LOW | no | GP | none | - | - |
+| med:non-drug-pain-management | symptoms | HIGH | yes: keywords: drug, overdos | GP | none | - | new |
+| med:tension-headaches | symptoms | LOW | no | GP | none | - | - |
+| med:acupuncture-chronic-pain | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 3 | - | - |
+| med:complementary-and-alternative-medicine | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | - |
+| med:complementary-and-integrative-medicine | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | new |
+| med:curcumin-turmeric | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | - |
+| med:drug-reactions | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | new |
+| med:drug-safety | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | new |
+| med:essential-medicines | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | 2 | new |
+| med:ginger | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 1 | - | - |
+| med:ginkgo-biloba | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | UNVERIFIED 1 | - | - |
+| med:herbal-medicine | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | new |
+| med:herbal-medicines-safety | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | - |
+| med:kava | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | - |
+| med:medication-errors | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | new |
+| med:medicines-safety-and-use | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | new |
+| med:over-the-counter-medicines | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | - | new |
+| med:st-johns-wort | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | conflicting 1 | - | - |
+| med:traditional-medicine-who-overview | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | 1 | - |
+| med:who-global-traditional-medicine-centre | traditional | HIGH | yes: folder | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | 1 | - |
+| med:age-related-macular-degeneration | vision | LOW | no | optometrist or ophthalmologist | none | - | - |
+| med:amblyopia-optical-treatment | vision | LOW | no | optometrist or ophthalmologist | none | - | - |
+| med:childhood-myopia-control | vision | HIGH | yes: keywords: child | optometrist or ophthalmologist | none | - | - |
+| med:detached-retina | vision | LOW | no | optometrist or ophthalmologist | none | - | - |
+| med:myopia-outdoor-time | vision | HIGH | yes: keywords: child | optometrist or ophthalmologist | none | - | - |
+| med:emergency-contraception | womens-health | HIGH | yes: keywords: contraindicat, emergency | gynaecologist or GP | none | 1 | new |
+| med:endometriosis | womens-health | HIGH | yes: keywords: medicine, pregnan | gynaecologist or GP | none | - | - |
+| med:heavy-menstrual-bleeding | womens-health | LOW | no | gynaecologist or GP | none | - | - |
+| med:infertility | womens-health | HIGH | yes: keywords: pregnan | gynaecologist or GP | none | - | - |
+| med:menopause | womens-health | HIGH | yes: keywords: contraindicat, dose | gynaecologist or GP | none | - | - |
+| med:polycystic-ovary-syndrome | womens-health | LOW | no | gynaecologist or GP | none | 1 | - |
+| med:vaginal-bleeding | womens-health | HIGH | yes: keywords: medicine, pregnan | gynaecologist or GP | none | - | new |
+

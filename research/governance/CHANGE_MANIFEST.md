@@ -91,3 +91,22 @@ Preservation check (2026-12-04, commands and output):
 Validation: tools/state_check.py exit 0 ("state.json agrees with records and branch heads: OK"); tools/check_indexes.py exit 0 ("OK: every index entry points to an existing record and claim; every record is listed once; no stale index files"); all 969 claims carry a GRADING line.
 
 Update at branch head e01d7c4 (the pass was extended because agent B committed Batches Q14 to Q17 during the pass). Records 193; source entries 391; unique URLs 372 (all HTTP 200 on 2026-12-04; 19 NICE URLs needed a retry on the first pass). Claims 1,076 (see state.json). Changes in this update: research/sources/CITATION_VALIDATION.md section 9 (372 URLs), research/sources/ACCURACY_SAMPLES.md section 4 (Batches Q15 to Q17, 15 claims), research/governance/CLINICAL_REVIEW_QUEUE.md section 4 (193 records), LICENCE_REGISTER section 6 (116 unverified licence fields), LEGAL_RISK_REGISTER update, UNRESOLVED_REGISTER UR-35, research/INDEX.md and COVERAGE_CHECKLIST counts, state.json (state_check OK). No new conflicts, UNVERIFIED or NOT RETRIEVED claims were found in Batches Q15 to Q17.
+
+## Integration of B-GAP batches 1 to 20 (agent A, 2026-12-04; HEAD 8e35199, 342 records)
+
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| tools/coverage_measure.py | A | assignment ledger; single-source figure; state coverage block | current |
+| research/batches/B_GAP_QUEUE.md, B_GAP_ASSIGNED.json | A | queue regenerated; 152 open B-GAP lines | current |
+| research/COVERAGE_MEASURED.md | A | measured at 8e35199: NHS 122 of 640; WHO 85 of 243; MedlinePlus 157 of 1005; single-source 1681 of 1945 | current |
+| tools/build_indexes.py | A | proposed folders (index only); duplicate pairs X-12 to X-16 as cross-references | current |
+| research/index/* | A | regenerated for 342 records | current |
+| research/sources/CITATION_VALIDATION.md | A | section 13: 150 new URLs, all HTTP 200 | current |
+| research/sources/ACCURACY_SAMPLES.md | A | section 5: 100 claims from batches 1 to 20, 0 errors | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 342 records (HIGH 288, LOW 54) | current |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | X-12 to X-16 (duplicates; no claim conflicts found in the scan) | current |
+| .futureai/DECISIONS_AND_BLOCKED.md | A | D-039 (placement), D-040 and D-041 (duplicates) | current |
+| research/records/traditional/ (six files) | B | to be moved to research/records/pharmacology-toxicology/ (B-PLACE.1) | open, agent B |
+
+Records were not edited by agent A. Limits: the duplicate scan compared titles; the accuracy samples test wording and figures (not clinical correctness); all 655 new claims are graded 'insufficient' (M-12); single-source claims 1681 of 1945 (documented limitation).
+

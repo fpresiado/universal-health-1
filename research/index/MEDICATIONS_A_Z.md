@@ -8,6 +8,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:anaphylaxis` / `ana-c2-adrenaline`
 - `med:anaphylaxis` / `ana-c3-autoinjector`
 
+## alirocumab (1 claims)
+- `med:statins` / `st-c5-alternatives`
+
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
@@ -26,8 +29,15 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-g3-aspirin-moderate-risk-factors`
 - `med:pre-eclampsia` / `pre-g-not-covered-phase3`
 
+## azithromycin (2 claims)
+- `med:multidrug-resistant-gonorrhoea` / `mdrg-c2-amr`
+- `med:multidrug-resistant-gonorrhoea` / `mdrg-c3-current`
+
 ## candesartan (1 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
+
+## ciprofloxacin (1 claims)
+- `med:multidrug-resistant-gonorrhoea` / `mdrg-c3-current`
 
 ## crizanlizumab (1 claims)
 - `med:sickle-cell-disease` / `scd-c2-therapies`
@@ -40,9 +50,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## enalapril (1 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
 
-## folic acid (2 claims)
+## evolocumab (1 claims)
+- `med:statins` / `st-c5-alternatives`
+
+## folic acid (4 claims)
 - `med:congenital-anomalies` / `ca-c2-prevention`
 - `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
+- `med:pregnancy-and-nutrition` / `pn-c3-folic`
+- `med:pregnancy-overview` / `po-c3-nutrients`
 
 ## ginger (3 claims)
 - `med:ginger` / `gi-c1-pregnancy-nausea`
@@ -54,12 +69,25 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginkgo-biloba` / `gk-c2-dementia-prevention-meta-analysis`
 - `med:ginkgo-biloba` / `gin-g-not-covered-phase3`
 
-## ibuprofen (3 claims)
+## hydrocodone (2 claims)
+- `med:safe-opioid-use` / `so-c1-def`
+- `med:pregnancy-and-opioids` / `po2-c2-examples`
+
+## ibuprofen (4 claims)
+- `med:febrile-seizures` / `fs-c4-treatment`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 
-## insulin (8 claims)
+## insulin (16 claims)
+- `med:diabetes-and-pregnancy` / `dp-c1-def`
+- `med:diabetes-and-pregnancy` / `dp-c2-gdm`
+- `med:diabetes-and-pregnancy` / `diabetes-and-pregnancy-coverage`
+- `med:diabetes-children-teens` / `dct-c1-t1`
+- `med:diabetes-children-teens` / `dct-c3-manage`
+- `med:diabetes-children-teens` / `diabetes-children-teens-coverage`
+- `med:diabetes-medicines` / `dm-c1-def`
+- `med:diabetes-medicines` / `dm-c3-t1`
 - `med:diabetes-overview` / `dm-c1-definition`
 - `med:diabetes-overview` / `dm-c2-types`
 - `med:diabetes-type-1` / `t1d-c1-definition`
@@ -69,7 +97,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## iron (9 claims)
+## iron (12 claims)
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:iron-deficiency-anaemia-adults` / `ida-c1-cause`
 - `med:iron-deficiency-anaemia-adults` / `ida-c2-symptoms`
@@ -79,6 +107,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:iron-deficiency-anaemia-children` / `ida-c1-pooled`
 - `med:iron-deficiency-anaemia-children` / `ida-c4-coverage`
 - `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
+- `med:child-nutrition` / `cn-c3-needs`
+- `med:pregnancy-and-nutrition` / `pn-c3-folic`
+- `med:pregnancy-overview` / `po-c3-nutrients`
 
 ## kava (2 claims)
 - `med:kava` / `kv-c1-hepatotoxicity`
@@ -90,6 +121,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## lithium (2 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:chronic-kidney-disease` / `ckd-c3-causes`
+
+## magnesium sulfate (1 claims)
+- `med:pre-eclampsia-who-fact-sheet` / `pe-c4-mgso4`
 
 ## metformin (2 claims)
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
@@ -108,7 +142,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diarrhoea` / `dia-g-not-covered-phase3`
 - `med:cholera` / `cho-c2-treatment`
 
-## paracetamol (9 claims)
+## oxycodone (2 claims)
+- `med:safe-opioid-use` / `so-c1-def`
+- `med:pregnancy-and-opioids` / `po2-c2-examples`
+
+## paracetamol (10 claims)
+- `med:febrile-seizures` / `fs-c4-treatment`
 - `med:paracetamol-overdose` / `para-c1-background`
 - `med:paracetamol-overdose` / `para-c2-acetylcysteine`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
@@ -137,9 +176,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (3 claims)
+## vitamin d (4 claims)
 - `med:psoriasis` / `ps-c5-treatment-overview`
 - `med:falls` / `fa-c5-prevention`
+- `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`
 
 ## warfarin (1 claims)

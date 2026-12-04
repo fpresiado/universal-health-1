@@ -4,33 +4,62 @@
 
 Folders are the classification used by the records. Each folder is listed with its records.
 
-## adolescent-paediatric (7)
+## adolescent-paediatric (28)
 - `med:adhd-diagnosis-management`
 - `med:autism-children`
+- `med:baby-health-checkup`
 - `med:bronchiolitis-children`
+- `med:child-development`
 - `med:child-mortality-under-5`
+- `med:childrens-health`
+- `med:common-infant-and-newborn-problems`
+- `med:developmental-coordination-disorder`
+- `med:drugs-and-young-people`
+- `med:dyslexia-children`
+- `med:exercise-for-children`
+- `med:febrile-seizures`
 - `med:fever-under-5s`
+- `med:infant-and-newborn-care`
+- `med:infant-and-newborn-development`
 - `med:infant-safe-sleep`
+- `med:medicines-and-children`
 - `med:neonatal-jaundice`
+- `med:newborn-mortality`
+- `med:newborn-screening`
+- `med:older-children-young-adolescent-mortality`
+- `med:reflux-in-babies`
+- `med:speech-and-language-problems-children`
+- `med:sudden-infant-death-syndrome`
+- `med:toddler-development`
+- `med:toddler-health`
+- `med:uncommon-infant-and-newborn-problems`
 
-## cardiovascular (8)
+## cardiovascular (13)
 - `med:acute-coronary-syndromes`
 - `med:atrial-fibrillation`
+- `med:blood-pressure-medicines`
 - `med:cardiovascular-diseases-overview`
 - `med:chest-pain`
+- `med:cholesterol-medicines`
 - `med:cvd-prevention-risk-assessment`
 - `med:heart-failure`
+- `med:high-cholesterol-children-teens`
 - `med:hypertension-adult`
+- `med:statins`
 - `med:stroke-and-tia`
+- `med:sudden-cardiac-arrest`
 
-## congenital-genetic (5)
+## congenital-genetic (7)
+- `med:birth-defects`
 - `med:congenital-anomalies`
 - `med:cystic-fibrosis`
 - `med:down-syndrome`
 - `med:haemophilia`
+- `med:hereditary-haemorrhagic-telangiectasia`
 - `med:thalassaemia`
 
-## dental-oral-health (5)
+## dental-oral-health (6)
+- `med:child-dental-health`
 - `med:dental-caries-silver-diamine-fluoride`
 - `med:gum-disease`
 - `med:mouth-ulcers`
@@ -44,22 +73,36 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:psoriasis`
 - `med:rosacea`
 
-## emergency-injury (5)
+## emergency-injury (15)
+- `med:acid-and-chemical-burns`
+- `med:animal-and-human-bites`
+- `med:animal-bites`
 - `med:burns`
+- `med:child-safety`
 - `med:choking`
+- `med:concussion`
 - `med:drowning`
+- `med:emergency-medical-services`
+- `med:heat-exhaustion-and-heatstroke`
+- `med:hypothermia`
 - `med:road-traffic-injuries`
+- `med:shock`
 - `med:snakebite-envenoming`
+- `med:winter-weather-emergencies`
 
-## emergency-poisoning (6)
+## emergency-poisoning (7)
 - `med:alcohol-poisoning`
 - `med:carbon-monoxide-poisoning`
 - `med:head-injury`
 - `med:medication-safety-overview`
+- `med:opioid-overdose`
 - `med:paracetamol-overdose`
 - `med:suspected-sepsis`
 
-## endocrine-metabolic (6)
+## endocrine-metabolic (9)
+- `med:diabetes-and-pregnancy`
+- `med:diabetes-children-teens`
+- `med:diabetes-medicines`
 - `med:diabetes-overview`
 - `med:diabetes-type-1`
 - `med:diabetes-type-2`
@@ -67,19 +110,25 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:hypothyroidism`
 - `med:obesity-adults`
 
-## environmental-occupational (5)
+## environmental-occupational (7)
 - `med:asbestos-related-disease`
+- `med:chemical-emergencies`
 - `med:household-air-pollution`
 - `med:lead-poisoning`
 - `med:occupational-noise-hearing`
 - `med:outdoor-air-quality`
+- `med:radiation-emergencies`
 
-## gastrointestinal (5)
+## gastrointestinal (9)
+- `med:appendicitis`
 - `med:coeliac-disease`
 - `med:diarrhoea`
 - `med:gallstones`
 - `med:gastro-oesophageal-reflux-disease`
+- `med:gastrointestinal-bleeding`
 - `med:irritable-bowel-syndrome`
+- `med:reflux-in-children`
+- `med:reflux-in-infants`
 
 ## geriatric (6)
 - `med:ageing-and-health`
@@ -89,7 +138,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:frontotemporal-dementia`
 - `med:vascular-dementia`
 
-## haematology (6)
+## haematology (7)
+- `med:bleeding-disorders`
 - `med:chronic-lymphocytic-leukaemia`
 - `med:deep-vein-thrombosis`
 - `med:iron-deficiency-anaemia-adults`
@@ -97,42 +147,63 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sickle-cell-disease`
 - `med:vitamin-b12-folate-deficiency-anaemia`
 
-## harmful-practices (4)
+## harmful-practices (7)
 - `med:child-abuse`
+- `med:child-sexual-abuse`
+- `med:corporal-punishment-of-children`
 - `med:elder-abuse`
 - `med:female-genital-mutilation`
 - `med:intimate-partner-violence`
+- `med:violence-against-children`
 
-## immunisation (6)
+## immunisation (11)
 - `med:childhood-immunisation-schedules`
+- `med:childhood-vaccines`
+- `med:covid-19-vaccines`
 - `med:diphtheria`
 - `med:human-papillomavirus`
 - `med:poliomyelitis`
 - `med:tetanus`
+- `med:tetanus-diphtheria-pertussis-vaccines`
 - `med:vaccine-preventable-diseases-overview`
+- `med:vaccine-safety`
+- `med:vaccines-overview`
 
-## immunology-allergy (5)
+## immunology-allergy (6)
 - `med:allergic-rhinitis`
 - `med:anaphylaxis`
 - `med:angioedema`
 - `med:drug-allergy`
 - `med:food-allergy`
+- `med:steroids`
 
-## infectious-disease (17)
+## infectious-disease (29)
+- `med:antibiotic-resistance`
+- `med:antibiotics`
 - `med:cholera`
 - `med:covid-19`
+- `med:crimean-congo-haemorrhagic-fever`
 - `med:dengue`
+- `med:haemorrhagic-fevers`
 - `med:hepatitis-b`
 - `med:hepatitis-c`
 - `med:hiv`
+- `med:hiv-and-pregnancy`
+- `med:hiv-drug-resistance`
+- `med:hiv-medicines`
+- `med:infections-and-pregnancy`
 - `med:influenza-seasonal`
 - `med:lyme-disease`
 - `med:malaria`
 - `med:measles`
 - `med:meningitis`
+- `med:multidrug-resistant-gonorrhoea`
 - `med:neglected-tropical-diseases`
+- `med:neonatal-herpes`
 - `med:rabies`
+- `med:sepsis`
 - `med:sexually-transmitted-infections`
+- `med:toxic-shock-syndrome`
 - `med:tuberculosis`
 - `med:typhoid`
 - `med:whooping-cough`
@@ -145,15 +216,26 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:lower-urinary-tract-symptoms-men`
 - `med:prostatitis`
 
-## mental-health (12)
+## mental-health (23)
 - `med:alcohol-use-disorders`
+- `med:anabolic-steroid-misuse`
+- `med:anabolic-steroids`
+- `med:antidepressants`
 - `med:bipolar-disorder`
+- `med:child-behaviour-disorders`
+- `med:child-mental-health`
+- `med:club-drugs`
 - `med:depression`
 - `med:drug-use-and-addiction`
+- `med:drug-use-and-addiction-overview`
 - `med:eating-disorders`
 - `med:generalised-anxiety-disorder`
 - `med:mental-disorders-overview`
+- `med:mental-health-in-emergencies`
 - `med:obsessive-compulsive-disorder`
+- `med:opioid-use-disorder-treatment`
+- `med:opioids-and-opioid-use-disorder`
+- `med:prescription-drug-misuse`
 - `med:ptsd`
 - `med:schizophrenia`
 - `med:suicide-prevention-overview`
@@ -167,45 +249,60 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:osteoporosis`
 - `med:rheumatoid-arthritis`
 
-## neurological (6)
+## neurological (8)
 - `med:alzheimers-disease`
 - `med:epilepsy`
 - `med:headache-disorders`
 - `med:migraine`
 - `med:multiple-sclerosis`
 - `med:parkinsons-disease`
+- `med:seizures`
+- `med:subarachnoid-haemorrhage`
 
-## nutrition (5)
+## nutrition (10)
+- `med:child-nutrition`
 - `med:dehydration`
+- `med:infant-and-newborn-nutrition`
 - `med:infant-young-child-feeding`
 - `med:malnutrition`
 - `med:nutrition-support-adults`
 - `med:obesity-children-young-people`
+- `med:obesity-in-children`
+- `med:pregnancy-and-nutrition`
+- `med:toddler-nutrition`
 
-## oncology (9)
+## oncology (14)
 - `med:bowel-cancer`
 - `med:breast-cancer`
 - `med:cancer-overview`
 - `med:cervical-cancer`
+- `med:childhood-brain-tumours`
+- `med:childhood-cancer`
+- `med:childhood-leukaemia`
 - `med:lung-cancer`
 - `med:melanoma-skin-cancer`
 - `med:ovarian-cancer`
 - `med:pancreatic-cancer`
 - `med:prostate-cancer`
+- `med:retinoblastoma`
+- `med:tumours-and-pregnancy`
 
-## ophthalmology-ent (6)
+## ophthalmology-ent (8)
 - `med:cataract`
+- `med:childhood-cataracts`
 - `med:glaucoma`
 - `med:hearing-loss`
+- `med:hearing-problems-children`
 - `med:otitis-media-acute`
 - `med:sinusitis-acute`
 - `med:sore-throat-acute`
 
-## palliative-care (5)
+## palliative-care (6)
 - `med:advance-directives`
 - `med:end-of-life-care-adults`
 - `med:hospice-care`
 - `med:palliative-care-overview`
+- `med:safe-opioid-use`
 - `med:strong-opioids-palliative`
 
 ## preventive-screening (5)
@@ -230,39 +327,71 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:nephrotic-syndrome`
 - `med:urinary-tract-infection`
 
-## reproductive-maternal-neonatal (9)
+## reproductive-maternal-neonatal (29)
+- `med:adolescent-pregnancy`
 - `med:antenatal-care`
+- `med:birth-weight`
 - `med:breastfeeding`
+- `med:caesarean-delivery`
+- `med:childbirth`
+- `med:childbirth-problems`
 - `med:contraception-overview`
+- `med:ectopic-pregnancy`
 - `med:gestational-diabetes`
+- `med:haemolytic-disease-fetus-newborn`
+- `med:high-blood-pressure-in-pregnancy`
+- `med:jaundice-babies`
+- `med:maternal-mortality`
 - `med:miscarriage`
+- `med:molar-pregnancy`
+- `med:newborn-respiratory-distress-syndrome`
 - `med:postnatal-care`
 - `med:pre-eclampsia`
+- `med:pre-eclampsia-who-fact-sheet`
+- `med:pregnancy-and-medicines`
+- `med:pregnancy-and-opioids`
+- `med:pregnancy-and-substance-use`
 - `med:pregnancy-care-overview`
+- `med:pregnancy-overview`
+- `med:premature-babies`
 - `med:preterm-birth`
+- `med:preterm-labour`
+- `med:teenage-pregnancy`
 
-## respiratory (5)
+## respiratory (7)
 - `med:asthma`
 - `med:bronchiectasis`
+- `med:cold-and-cough-medicines`
 - `med:copd`
+- `med:croup`
 - `med:pneumonia`
 - `med:pulmonary-embolism`
 
-## symptoms (5)
+## symptoms (7)
 - `med:abdominal-pain-adults`
+- `med:bleeding`
 - `med:cough`
 - `med:fainting`
 - `med:fever-adults`
+- `med:non-drug-pain-management`
 - `med:tension-headaches`
 
-## traditional (10)
+## traditional (18)
 - `med:acupuncture-chronic-pain`
 - `med:complementary-and-alternative-medicine`
+- `med:complementary-and-integrative-medicine`
 - `med:curcumin-turmeric`
+- `med:drug-reactions`
+- `med:drug-safety`
+- `med:essential-medicines`
 - `med:ginger`
 - `med:ginkgo-biloba`
+- `med:herbal-medicine`
 - `med:herbal-medicines-safety`
 - `med:kava`
+- `med:medication-errors`
+- `med:medicines-safety-and-use`
+- `med:over-the-counter-medicines`
 - `med:st-johns-wort`
 - `med:traditional-medicine-who-overview`
 - `med:who-global-traditional-medicine-centre`
@@ -274,10 +403,24 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:detached-retina`
 - `med:myopia-outdoor-time`
 
-## womens-health (5)
+## womens-health (7)
+- `med:emergency-contraception`
 - `med:endometriosis`
 - `med:heavy-menstrual-bleeding`
 - `med:infertility`
 - `med:menopause`
 - `med:polycystic-ovary-syndrome`
+- `med:vaginal-bleeding`
+
+## Proposed folders (index only; no file has been moved)
+
+## pharmacology-toxicology (proposed; 6 records to place; general medicines, drug safety and medication pages (future placement; see D-039))
+- `med:drug-reactions` (currently research/records/traditional/med-drug-reactions.json)
+- `med:drug-safety` (currently research/records/traditional/med-drug-safety.json)
+- `med:essential-medicines` (currently research/records/traditional/med-essential-medicines.json)
+- `med:medication-errors` (currently research/records/traditional/med-medication-errors.json)
+- `med:medicines-safety-and-use` (currently research/records/traditional/med-medicines-safety-and-use.json)
+- `med:over-the-counter-medicines` (currently research/records/traditional/med-over-the-counter-medicines.json)
+
+## substance-use (proposed; 0 records to place; drug and substance use pages (future placement; no committed record yet))
 

@@ -57,6 +57,31 @@ def record_files(root):
         return sorted(glob.glob(os.path.join(root, "research", "records", "**", "*.json"), recursive=True))
 
 
+# Folder placement and duplicates, decided by agent A (D-039, D-040). Index only: no file is moved here.
+# Six general medicines pages sit in traditional/ but belong in pharmacology-toxicology/ (B to git-mv them).
+PROPOSED_FOLDERS = {
+    "pharmacology-toxicology": "general medicines, drug safety and medication pages (future placement; see D-039)",
+    "substance-use": "drug and substance use pages (future placement; no committed record yet)",
+}
+PROPOSED_PLACEMENT = {
+    "med:drug-reactions": "pharmacology-toxicology",
+    "med:drug-safety": "pharmacology-toxicology",
+    "med:essential-medicines": "pharmacology-toxicology",
+    "med:medication-errors": "pharmacology-toxicology",
+    "med:medicines-safety-and-use": "pharmacology-toxicology",
+    "med:over-the-counter-medicines": "pharmacology-toxicology",
+}
+# Duplicate topics: both records kept, cross-referenced, noted in research/governance/CROSS_RECORD_CONTRADICTIONS.md
+DUPLICATE_PAIRS = [
+    ("med:drug-use-and-addiction", "med:drug-use-and-addiction-overview", "X-12"),
+    ("med:herbal-medicine", "med:herbal-medicines-safety", "X-13"),
+    ("med:statins", "med:cholesterol-medicines", "X-14"),
+    ("med:medication-safety-overview", "med:medicines-safety-and-use", "X-15"),
+    ("med:medication-safety-overview", "med:drug-safety", "X-15"),
+    ("med:complementary-and-alternative-medicine", "med:complementary-and-integrative-medicine", "X-16"),
+]
+
+
 def clean_title(t):
     return re.sub(r"^\[AI-assisted draft\]\s*", "", t).strip()
 
@@ -99,7 +124,8 @@ def build():
         rid = r["id"]
         title = clean_title(r["title"])
         idx["records"].append({"id": rid, "file": rec["file"], "folder": rec["folder"], "title": title,
-                               "claims": len(r["claims"]), "sources": len(r["sources"])})
+                               "claims": len(r["claims"]), "sources": len(r["sources"]),
+                               "proposed_folder": PROPOSED_PLACEMENT.get(rid)})
         idx["folders"][rec["folder"]].append(rid)
         for syn in synonyms_from_title(r["title"]):
             idx["synonyms"].append({"record": rid, "term": syn})
@@ -135,6 +161,11 @@ def build():
                 seen.add(key)
                 shared = sorted(s for s, r2 in by_source.items() if rl[i] in r2 and rl[j] in r2)
                 idx["cross_references"].append({"a": rl[i], "b": rl[j], "shared_sources": shared})
+    known = {r["id"] for r in idx["records"]}
+    for a, b, ref in DUPLICATE_PAIRS:
+        assert a in known and b in known, f"duplicate pair not found: {a} {b}"
+        idx["cross_references"].append({"a": a, "b": b, "shared_sources": [], "reason": f"duplicate topic; both kept ({ref})"})
+    idx["cross_references"].sort(key=lambda x: (x["a"], x["b"]))
     return idx
 
 
@@ -168,6 +199,15 @@ def write_md(idx):
         for rid in sorted(idx["folders"][folder]):
             lines.append(f"- `{rid}`")
         lines.append("")
+    lines.append("## Proposed folders (index only; no file has been moved)")
+    lines.append("")
+    for pf, why in PROPOSED_FOLDERS.items():
+        members = sorted(r for r, f in PROPOSED_PLACEMENT.items() if f == pf and r in {x["id"] for x in idx["records"]})
+        lines.append(f"## {pf} (proposed; {len(members)} records to place; {why})")
+        for rid in members:
+            where = next(x["file"] for x in idx["records"] if x["id"] == rid)
+            lines.append(f"- `{rid}` (currently {where})")
+        lines.append("")
     w("BODY_SYSTEMS_AND_SPECIALTIES.md", lines)
     # keyword indexes
     def term_index(fname, title, data):
@@ -195,7 +235,10 @@ def write_md(idx):
     # cross references
     lines = header + ["# Cross-references between records", "", "Two records are listed as related when they cite at least one source in common.", ""]
     for x in idx["cross_references"]:
-        lines.append(f"- `{x['a']}` ↔ `{x['b']}` — shared source ids: {', '.join(x['shared_sources'])}")
+        if x.get("reason"):
+            lines.append(f"- `{x['a']}` ↔ `{x['b']}` — {x['reason']}")
+        else:
+            lines.append(f"- `{x['a']}` ↔ `{x['b']}` — shared source ids: {', '.join(x['shared_sources'])}")
     w("CROSS_REFERENCES.md", lines)
 
 

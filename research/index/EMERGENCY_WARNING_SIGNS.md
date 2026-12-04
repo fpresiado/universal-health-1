@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (19 claims)
+## 111 (21 claims)
 - `med:heart-failure` / `hf-c7-emergency`
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:diabetes-type-2` / `t2d-c9-emergency`
@@ -20,26 +20,35 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hearing-loss` / `hl-c4-when-to-seek-help`
 - `med:kidney-stones` / `ks-c7-urgent-advice`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
+- `med:ectopic-pregnancy` / `ep-c6-advice`
 - `med:miscarriage` / `mc-c4-urgent-advice`
 - `med:pre-eclampsia` / `pe-c3-urgent-advice`
 - `med:copd` / `copd-c8-emergency`
+- `med:croup` / `cr-c4-nhs`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## 911 (2 claims)
+## 911 (3 claims)
+- `med:emergency-medical-services` / `ems-c4-911`
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
 
-## 999 (22 claims)
+## 999 (28 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:chest-pain` / `cp-c3-999`
 - `med:heart-failure` / `hf-c7-emergency`
 - `med:stroke-and-tia` / `sat-c3-emergency`
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
+- `med:acid-and-chemical-burns` / `acb-c2-999`
+- `med:animal-and-human-bites` / `ah-c2-advice`
+- `med:hypothermia` / `hyp-c2-emergency`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
+- `med:appendicitis` / `app-c6-help`
 - `med:diarrhoea` / `dia-c7-when-to-seek-help`
 - `med:falls` / `fa-c3-urgent-advice`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
+- `med:sepsis` / `sep-c5-urgent`
+- `med:toxic-shock-syndrome` / `tss-c3-action`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:epilepsy` / `ep-c8-emergency`
@@ -53,11 +62,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## a&e (14 claims)
+## a&e (16 claims)
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
+- `med:animal-and-human-bites` / `ah-c2-advice`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:diarrhoea` / `dia-c7-when-to-seek-help`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
+- `med:toxic-shock-syndrome` / `tss-c3-action`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:headache-disorders` / `hd-c5-when-to-seek`
@@ -69,25 +80,47 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (10 claims)
+## emergency (31 claims)
+- `med:febrile-seizures` / `fs-c3-hospital`
 - `med:stroke-and-tia` / `sat-c5-rosier`
+- `med:emergency-medical-services` / `ems-c1-services`
+- `med:emergency-medical-services` / `ems-c2-er`
+- `med:emergency-medical-services` / `ems-c3-emt`
+- `med:heat-exhaustion-and-heatstroke` / `heat-c1-emergency`
+- `med:hypothermia` / `hyp-c2-emergency`
 - `med:head-injury` / `hi-c2-abc`
 - `med:head-injury` / `hi-c3-ct-assess`
+- `med:chemical-emergencies` / `che-c4-protect`
+- `med:radiation-emergencies` / `rad-c1-def`
+- `med:radiation-emergencies` / `rad-c3-protect`
+- `med:gastrointestinal-bleeding` / `gib-c5-coverage`
 - `med:elder-abuse` / `ea-c10-response`
 - `med:anaphylaxis` / `ana-c2-adrenaline`
 - `med:depression` / `dep-c9-crisis`
+- `med:seizures` / `sz-c3-duration`
+- `med:subarachnoid-haemorrhage` / `sah-c3-urgent`
 - `med:glaucoma` / `gl-c3-urgent-advice`
 - `med:abdominal-aortic-aneurysm` / `aaa-c4-rupture`
+- `med:caesarean-delivery` / `cd-c3-anaesth`
+- `med:ectopic-pregnancy` / `ep-c2-burst`
 - `med:asthma` / `ast-c6-attack-emergency`
 - `med:copd` / `copd-c8-emergency`
+- `med:croup` / `croup-coverage`
+- `med:bleeding` / `ble-c4-firstaid`
+- `med:emergency-contraception` / `ec-c1-effect`
+- `med:emergency-contraception` / `ec-c2-situations`
+- `med:emergency-contraception` / `ec-c3-methods`
+- `med:emergency-contraception` / `ec-c4-pills`
+- `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (21 claims)
+## urgent (22 claims)
 - `med:heart-failure` / `hf-c7-emergency`
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:diabetes-type-1` / `t1d-c7-ketoacidosis-emergency`
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:influenza-seasonal` / `flu-c6-risk-groups`
 - `med:influenza-seasonal` / `flu-c7-when-to-get-help`
+- `med:toxic-shock-syndrome` / `tss-c2-onset`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:prostatitis` / `pros-c2-urgent`
 - `med:prostatitis` / `pros-c3-antibiotics`

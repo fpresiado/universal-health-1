@@ -4,31 +4,27 @@
 
 Two records are listed as related when they cite at least one source in common.
 
-- `med:diabetes-overview` ↔ `med:diabetes-type-1` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
-- `med:diabetes-overview` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-nice-ng28, src-who-diabetes
-- `med:diabetes-type-1` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
-- `med:hyperthyroidism` ↔ `med:hypothyroidism` — shared source ids: src-nice-ng145
 - `med:alzheimers-disease` ↔ `med:dementia` — shared source ids: src-nice-ng97
 - `med:alzheimers-disease` ↔ `med:vascular-dementia` — shared source ids: src-nice-ng97
-- `med:dementia` ↔ `med:vascular-dementia` — shared source ids: src-nice-ng97
-- `med:deep-vein-thrombosis` ↔ `med:pulmonary-embolism` — shared source ids: src-nice-ng158
-- `med:childhood-immunisation-schedules` ↔ `med:vaccine-preventable-diseases-overview` — shared source ids: src-nhs-vaccinations
-- `med:neglected-tropical-diseases` ↔ `med:rabies` — shared source ids: src-who-rabies
-- `med:enlarged-prostate` ↔ `med:lower-urinary-tract-symptoms-men` — shared source ids: src-nice-cg97
-- `med:generalised-anxiety-disorder` ↔ `med:mental-disorders-overview` — shared source ids: src-who-mental-disorders
-- `med:low-back-pain` ↔ `med:osteoarthritis` — shared source ids: src-who-musculoskeletal
-- `med:headache-disorders` ↔ `med:migraine` — shared source ids: src-nice-cg150, src-who-headache
-- `med:headache-disorders` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
-- `med:migraine` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
 - `med:bowel-cancer` ↔ `med:bowel-cancer-screening` — shared source ids: src-medlineplus-colorectal-cancer, src-nhs-bowel-cancer-screening
 - `med:bowel-cancer` ↔ `med:cancer-overview` — shared source ids: src-nice-ng12
 - `med:bowel-cancer` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
 - `med:cancer-overview` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
+- `med:childhood-immunisation-schedules` ↔ `med:vaccine-preventable-diseases-overview` — shared source ids: src-nhs-vaccinations
+- `med:complementary-and-alternative-medicine` ↔ `med:complementary-and-integrative-medicine` — duplicate topic; both kept (X-16)
 - `med:curcumin-turmeric` ↔ `med:ginger` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:ginkgo-biloba` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:herbal-medicines-safety` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:kava` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:deep-vein-thrombosis` ↔ `med:pulmonary-embolism` — shared source ids: src-nice-ng158
+- `med:dementia` ↔ `med:vascular-dementia` — shared source ids: src-nice-ng97
+- `med:diabetes-overview` ↔ `med:diabetes-type-1` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
+- `med:diabetes-overview` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-nice-ng28, src-who-diabetes
+- `med:diabetes-type-1` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
+- `med:drug-use-and-addiction` ↔ `med:drug-use-and-addiction-overview` — duplicate topic; both kept (X-12)
+- `med:enlarged-prostate` ↔ `med:lower-urinary-tract-symptoms-men` — shared source ids: src-nice-cg97
+- `med:generalised-anxiety-disorder` ↔ `med:mental-disorders-overview` — shared source ids: src-who-mental-disorders
 - `med:ginger` ↔ `med:ginkgo-biloba` — shared source ids: src-nhs-herbal-medicines
 - `med:ginger` ↔ `med:herbal-medicines-safety` — shared source ids: src-nhs-herbal-medicines
 - `med:ginger` ↔ `med:kava` — shared source ids: src-nhs-herbal-medicines
@@ -36,6 +32,16 @@ Two records are listed as related when they cite at least one source in common.
 - `med:ginkgo-biloba` ↔ `med:herbal-medicines-safety` — shared source ids: src-nhs-herbal-medicines
 - `med:ginkgo-biloba` ↔ `med:kava` — shared source ids: src-nhs-herbal-medicines
 - `med:ginkgo-biloba` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:headache-disorders` ↔ `med:migraine` — shared source ids: src-nice-cg150, src-who-headache
+- `med:headache-disorders` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
+- `med:herbal-medicine` ↔ `med:herbal-medicines-safety` — duplicate topic; both kept (X-13)
 - `med:herbal-medicines-safety` ↔ `med:kava` — shared source ids: src-nhs-herbal-medicines
 - `med:herbal-medicines-safety` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:hyperthyroidism` ↔ `med:hypothyroidism` — shared source ids: src-nice-ng145
 - `med:kava` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:low-back-pain` ↔ `med:osteoarthritis` — shared source ids: src-who-musculoskeletal
+- `med:medication-safety-overview` ↔ `med:drug-safety` — duplicate topic; both kept (X-15)
+- `med:medication-safety-overview` ↔ `med:medicines-safety-and-use` — duplicate topic; both kept (X-15)
+- `med:migraine` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
+- `med:neglected-tropical-diseases` ↔ `med:rabies` — shared source ids: src-who-rabies
+- `med:statins` ↔ `med:cholesterol-medicines` — duplicate topic; both kept (X-14)

@@ -4,7 +4,8 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## a1c (1 claims)
+## a1c (2 claims)
+- `med:diabetes-children-teens` / `dct-c4-a1c`
 - `med:diabetes-overview` / `dm-c7-testing`
 
 ## biopsy (8 claims)
@@ -17,7 +18,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:prostate-cancer-screening` / `pcs-c4-guideline`
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 
-## blood test (10 claims)
+## blood test (15 claims)
+- `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
+- `med:animal-and-human-bites` / `ah-c4-blood`
+- `med:diabetes-children-teens` / `dct-c4-a1c`
 - `med:diabetes-type-2` / `t2d-c5-diagnosis`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:rheumatoid-arthritis` / `ra-g1-rheumatoid-factor-test`
@@ -25,24 +29,29 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:prostate-cancer` / `pc-c5-diagnosis`
 - `med:prostate-cancer-screening` / `pcs-c1-psa`
 - `med:chronic-kidney-disease` / `ckd-g3-meat-before-egfr`
+- `med:haemolytic-disease-fetus-newborn` / `hdfn-c2-tests`
+- `med:jaundice-babies` / `jb-c4-test`
 - `med:pre-eclampsia` / `pe-c5-tests-and-diagnosis`
 - `med:asthma` / `ast-c7-diagnosis`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (13 claims)
+## blood tests (16 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:diabetes-overview` / `dm-c7-testing`
 - `med:diabetes-type-1` / `t1d-c5-diagnosis`
 - `med:diabetes-type-2` / `t2d-c5-diagnosis`
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
 - `med:dementia` / `dm-c5-diagnosis`
+- `med:bleeding-disorders` / `bd-c3-tests`
 - `med:osteoarthritis` / `oa-c4-diagnosis`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:migraine` / `mig-c6-diagnosis`
 - `med:kidney-stones` / `ks-c3-diagnosis`
+- `med:haemolytic-disease-fetus-newborn` / `hdfn-c2-tests`
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 - `med:pre-eclampsia` / `pe-c5-tests-and-diagnosis`
 - `med:copd` / `copd-c6-diagnosis`
+- `med:vaginal-bleeding` / `vb-c3-tests`
 
 ## cervical screening (3 claims)
 - `med:cervical-cancer` / `cc-c4-nhs-prevention`
@@ -55,7 +64,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:copd` / `copd-c6-diagnosis`
 
-## colonoscopy (3 claims)
+## colonoscopy (4 claims)
+- `med:gastrointestinal-bleeding` / `gib-c4-colonoscopy`
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
 - `med:bowel-cancer` / `bo-c5b-us-tests`
 - `med:bowel-cancer` / `bo-c5d-uk-colonoscopy`
@@ -82,6 +92,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:epilepsy` / `ep-c4-diagnosis`
 
+## endoscopy (2 claims)
+- `med:gastrointestinal-bleeding` / `gib-c3-endoscopy`
+- `med:gastrointestinal-bleeding` / `gib-c4-colonoscopy`
+
 ## eye test (1 claims)
 - `med:glaucoma` / `gl-c5-diagnosis-and-eye-tests`
 
@@ -91,8 +105,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## hba1c (1 claims)
 - `med:diabetes-type-1` / `t1d-c6-treatment-overview`
 
-## hearing test (1 claims)
+## hearing test (3 claims)
+- `med:newborn-screening` / `ns-c1-tests`
 - `med:hearing-loss` / `hl-c4-when-to-seek-help`
+- `med:hearing-problems-children` / `hearing-problems-children-coverage`
 
 ## mammogram (2 claims)
 - `med:breast-cancer` / `bc-c4-prevention`
@@ -124,7 +140,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c6-diagnosis`
 - `med:copd` / `cp-g3-spirometry-chronic-bronchitis`
 
-## ultrasound (13 claims)
+## ultrasound (14 claims)
 - `med:gallstones` / `gs-nice-investigation`
 - `med:gallstones` / `gs-nice-mrcp-eus`
 - `med:deep-vein-thrombosis` / `dvt-c3-ultrasound`
@@ -135,6 +151,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-stones` / `ks-c3-diagnosis`
 - `med:kidney-stones` / `ks-g1-urgent-low-dose-ct`
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
+- `med:molar-pregnancy` / `mol-c2-found`
 - `med:pre-eclampsia` / `pe-c5-tests-and-diagnosis`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 - `med:endometriosis` / `endo-c2-ultrasound`

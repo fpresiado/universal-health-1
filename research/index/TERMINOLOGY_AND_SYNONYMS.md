@@ -4,12 +4,14 @@
 
 Terms in parentheses in record titles (as the record writes them).
 
+- 5 to 14 years — `med:older-children-young-adolescent-mortality`
 - acetaminophen — `med:paracetamol-overdose`
 - addendum July 2025 — `med:childhood-immunisation-schedules`
 - AFib — `med:atrial-fibrillation`
 - atopic dermatitis — `med:atopic-eczema`
 - benign prostate enlargement — `med:enlarged-prostate`
 - birth defects — `med:congenital-anomalies`
+- C-section — `med:caesarean-delivery`
 - CDC pages returned HTTP 404 — `med:infant-safe-sleep`
 - CKD — `med:chronic-kidney-disease`
 - Cochrane network meta-analysis — `med:childhood-myopia-control`
@@ -20,9 +22,12 @@ Terms in parentheses in record titles (as the record writes them).
 - Cochrane review 2023 — `med:cardiac-rehabilitation-heart-failure`
 - colorectal cancer — `med:bowel-cancer`
 - COPD — `med:copd`
+- corticosteroids — `med:steroids`
 - CVDs — `med:cardiovascular-diseases-overview`
 - depressive disorder — `med:depression`
 - DVT — `med:deep-vein-thrombosis`
+- dyspraxia — `med:developmental-coordination-disorder`
+- eye cancer in children — `med:retinoblastoma`
 - flu — `med:influenza-seasonal`
 - GAD — `med:generalised-anxiety-disorder`
 - general overview — `med:cancer-overview`
@@ -34,6 +39,7 @@ Terms in parentheses in record titles (as the record writes them).
 - hypothyroidism — `med:hypothyroidism`
 - IBS — `med:irritable-bowel-syndrome`
 - MedlinePlus — `med:advance-directives`
+- MedlinePlus — `med:anabolic-steroids`
 - MedlinePlus — `med:drug-use-and-addiction`
 - MedlinePlus — `med:hospice-care`
 - MedlinePlus, NHS — `med:breastfeeding`
@@ -43,7 +49,9 @@ Terms in parentheses in record titles (as the record writes them).
 - network meta-analysis — `med:benign-prostatic-hyperplasia-alpha-blockers`
 - NHS — `med:abdominal-pain-adults`
 - NHS — `med:alcohol-poisoning`
+- NHS — `med:anabolic-steroid-misuse`
 - NHS — `med:angioedema`
+- NHS — `med:animal-and-human-bites`
 - NHS — `med:bowel-cancer-screening`
 - NHS — `med:bronchiectasis`
 - NHS — `med:cervical-screening`
@@ -131,6 +139,7 @@ Terms in parentheses in record titles (as the record writes them).
 - overactive thyroid — `med:hyperthyroidism`
 - PCOS, called PMOS by NHS — `med:polycystic-ovary-syndrome`
 - polio — `med:poliomyelitis`
+- SIDS — `med:sudden-infant-death-syndrome`
 - skin cancer — `med:melanoma-skin-cancer`
 - stomach ache — `med:abdominal-pain-adults`
 - systematic review — `med:anaphylaxis`
@@ -141,17 +150,22 @@ Terms in parentheses in record titles (as the record writes them).
 - TB — `med:tuberculosis`
 - urticaria — `med:hives`
 - UTI — `med:urinary-tract-infection`
+- WHO — `med:adolescent-pregnancy`
 - WHO — `med:asbestos-related-disease`
 - WHO — `med:child-mortality-under-5`
 - WHO — `med:congenital-anomalies`
 - WHO — `med:diarrhoea`
 - WHO — `med:drowning`
+- WHO — `med:essential-medicines`
 - WHO — `med:female-genital-mutilation`
+- WHO — `med:hiv-drug-resistance`
 - WHO — `med:household-air-pollution`
 - WHO — `med:human-papillomavirus`
 - WHO — `med:infant-young-child-feeding`
 - WHO — `med:lead-poisoning`
 - WHO — `med:malnutrition`
+- WHO — `med:maternal-mortality`
+- WHO — `med:multidrug-resistant-gonorrhoea`
 - WHO — `med:neglected-tropical-diseases`
 - WHO — `med:obesity-adults`
 - WHO — `med:palliative-care-overview`
