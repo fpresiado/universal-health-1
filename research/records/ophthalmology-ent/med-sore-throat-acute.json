@@ -1,0 +1,63 @@
+{
+  "id": "med:sore-throat-acute",
+  "title": "[AI-assisted draft] Acute sore throat: antibiotic decisions (NICE NG84)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "st-c1-no-antibiotic",
+      "text": "For people unlikely to benefit from an antibiotic (FeverPAIN score of 0 or 1, or Centor score of 0, 1 or 2), the guideline recommends not offering an antibiotic prescription.",
+      "source_ids": [
+        "src-nice-ng84"
+      ],
+      "population": "People presenting with a sore throat",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "st-c2-scores",
+      "text": "The guideline says to use FeverPAIN or Centor criteria to identify people more likely to benefit from an antibiotic. FeverPAIN score of 4 or 5, or Centor score of 3 or 4, identifies people most likely to benefit.",
+      "source_ids": [
+        "src-nice-ng84"
+      ],
+      "population": "People presenting with a sore throat",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation text read. The score items themselves are not transcribed in this record. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "st-c3-strep-tests",
+      "text": "Rapid tests for strep A infections are not recommended for routine adoption for people with a sore throat.",
+      "source_ids": [
+        "src-nice-ng84"
+      ],
+      "population": "People presenting with a sore throat",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the guideline points to a separate NICE HealthTech guidance for full details (not read). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "st-c4-coverage",
+      "text": "Antibiotic choice, duration and back-up prescribing for sore throat are not covered by the sentences read for this record.",
+      "source_ids": [
+        "src-nice-ng84"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng84",
+      "title": "Sore throat (acute): antimicrobial prescribing (NICE guideline NG84)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng84/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2018-01-26",
+      "locator": "NICE NG84 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

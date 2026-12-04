@@ -91,3 +91,22 @@ Blockers and not-retrieved, cumulative for remediation:
 - NICE NG126 (miscarriage) recommendations: NOT RETRIEVED (see above).
 - NICE NG28 recommendations: the chapter extraction gave the committee discussion only; the type 2 record cites the committee statement and the scope.
 - PubMed E-utilities: intermittent empty or non-XML responses; retried after pauses; no result missing from a record.
+
+### Taxonomy round 1 (update 2026-12-04)
+
+New records (9), validated in a scratch copy (Records inspected 59, exit 0). Each has a GRADING line on every claim, "Not clinically reviewed." in every limitation, one coverage claim, and no reviewer object. Folder names: haematology and immunology-allergy are new; ENT records go in the existing ophthalmology-ent folder.
+
+- haematology/med-deep-vein-thrombosis.json: NICE NG158 (published 2020-03-26). File name differs from the planned med-venous-thromboembolism because the claims cover suspected DVT only.
+- haematology/med-iron-deficiency-anaemia-children.json: PubMed PMID 39951396 (2025, systematic review and meta-analysis).
+- haematology/med-sickle-cell-disease.json: PubMed PMID 39286637 (2024, narrative systematic review of newer therapies).
+- immunology-allergy/med-drug-allergy.json: NICE CG183 (published 2014-09-03).
+- immunology-allergy/med-allergic-rhinitis.json: PubMed PMID 37271114 (2023, network meta-analysis).
+- immunology-allergy/med-anaphylaxis.json: PubMed PMID 32880997 (2021, systematic review for the EAACI guideline). One claim graded very_low from the abstract's own wording.
+- ophthalmology-ent/med-sinusitis-acute.json: NICE NG79 (published 2017-10-27).
+- ophthalmology-ent/med-sore-throat-acute.json: NICE NG84 (published 2018-01-26).
+- ophthalmology-ent/med-otitis-media-acute.json: PubMed PMID 37965923 (Cochrane review, 2023). Evidence values high, high, moderate and high come from the abstract's stated GRADE wording; the secondary-outcome claim has no stated grade in the text read and is recorded insufficient.
+
+Not retrieved in this round: none. PubMed abstract fetch for PMID 37965923 retried successfully after a 15 s pause (the earlier XML parse error is recorded above under PubMed E-utilities). Full-text PubMed was not used.
+Skipped for this round: the PubMed abstract for PMID 39951396 was read up to the subgroup and pooled-result sentences only; the optimal dose result is recorded as not stated in the text read.
+
+Next: round 2 (dental and oral health, vision, women's and men's health), then rounds 3 and 4 for the remaining categories. A-B.7 single-source pass not yet started.

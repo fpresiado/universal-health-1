@@ -1,0 +1,62 @@
+{
+  "id": "med:allergic-rhinitis",
+  "title": "[AI-assisted draft] Allergic rhinitis: oral H1 antihistamines (network meta-analysis)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ar-c1-placebo",
+      "text": "A network meta-analysis of 18 randomised controlled trials (9,419 participants) found that all oral H1 antihistamines studied outperformed placebo for allergic rhinitis symptoms.",
+      "source_ids": [
+        "src-pubmed-37271114"
+      ],
+      "population": "People with allergic rhinitis (age range of included trials not read)",
+      "jurisdiction": "Not stated by the source",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The ranking method is not an evidence grade. Not clinically reviewed. GRADING: source type: network meta-analysis abstract (secondary to the included trials; no certainty rating stated in the abstract text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ar-c2-ranking",
+      "text": "The abstract's ranking by SUCRA places rupatadine (20 mg and 10 mg) high for reduction in total symptom score, and loratadine 10 mg lowest of the active drugs for each symptom score (placebo excluded).",
+      "source_ids": [
+        "src-pubmed-37271114"
+      ],
+      "population": "People with allergic rhinitis",
+      "jurisdiction": "Not stated by the source",
+      "evidence": "insufficient",
+      "limitations": "Ranking statements as worded in the abstract. A ranking is not a measure of effect size. Not clinically reviewed. GRADING: source type: network meta-analysis abstract (secondary to the included trials; no certainty rating stated in the abstract text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ar-c3-conclusion",
+      "text": "The review concludes that rupatadine is the most effective of the drugs compared in alleviating allergic rhinitis symptoms.",
+      "source_ids": [
+        "src-pubmed-37271114"
+      ],
+      "population": "People with allergic rhinitis",
+      "jurisdiction": "Not stated by the source",
+      "evidence": "insufficient",
+      "limitations": "The conclusion is the review's own and is based on the ranking method; no certainty grade is given in the abstract read. Not clinically reviewed. GRADING: source type: network meta-analysis abstract (secondary to the included trials; no certainty rating stated in the abstract text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ar-c4-coverage",
+      "text": "Adverse events, long-term use and paediatric data are not covered by the abstract text read.",
+      "source_ids": [
+        "src-pubmed-37271114"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "Not stated by the source",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract text read does not state these topics. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-37271114",
+      "title": "Efficacy of different oral H1 antihistamine treatments on allergic rhinitis: a systematic review and network meta-analysis of randomized controlled trials.",
+      "issuer": "Brazilian journal of otorhinolaryngology (PubMed PMID 37271114)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37271114/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 37271114). The PubMed page was not fetched. Full text not read. Year 2023. Abstract text read, including the SUCRA ranking statements.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

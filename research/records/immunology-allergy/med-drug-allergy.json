@@ -1,0 +1,63 @@
+{
+  "id": "med:drug-allergy",
+  "title": "[AI-assisted draft] Drug allergy: diagnosis and management (NICE CG183)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "da-c1-igE",
+      "text": "The guideline says not to use blood testing for serum specific immunoglobulin E (IgE) to diagnose drug allergy in a non-specialist setting.",
+      "source_ids": [
+        "src-nice-cg183"
+      ],
+      "population": "People with suspected drug allergy",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "da-c2-carry",
+      "text": "People with a drug allergy are advised to carry information about it at all times and to share it whenever they visit a healthcare professional or are prescribed, dispensed or given a drug.",
+      "source_ids": [
+        "src-nice-cg183"
+      ],
+      "population": "People with drug allergy",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "da-c3-cox2",
+      "text": "In a non-specialist setting, a selective COX-2 inhibitor is not to be offered to people who had a severe reaction, such as anaphylaxis, severe angioedema or an asthmatic reaction, to a non-selective NSAID.",
+      "source_ids": [
+        "src-nice-cg183"
+      ],
+      "population": "People with a severe reaction to a non-selective NSAID",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "da-c4-coverage",
+      "text": "Specialist drug allergy investigation methods and the management of individual drugs are not covered by the recommendation sentences read for this record.",
+      "source_ids": [
+        "src-nice-cg183"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the sources read do not state these topics. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-cg183",
+      "title": "Drug allergy: diagnosis and management (NICE clinical guideline CG183)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg183/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2014-09-03",
+      "locator": "NICE CG183 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

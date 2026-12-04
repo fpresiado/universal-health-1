@@ -1,0 +1,63 @@
+{
+  "id": "med:sinusitis-acute",
+  "title": "[AI-assisted draft] Acute sinusitis: antibiotic and nasal steroid recommendations (NICE NG79)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sin-c1-no-antibiotic",
+      "text": "For people presenting with symptoms for around 10 days or less, the guideline recommends not offering an antibiotic prescription.",
+      "source_ids": [
+        "src-nice-ng79"
+      ],
+      "population": "People presenting with acute sinusitis symptoms for around 10 days or less",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sin-c2-steroid",
+      "text": "For people with symptoms for around 10 days or more and no improvement, the guideline says to consider a high-dose nasal corticosteroid for 14 days for adults and children aged 12 years and over.",
+      "source_ids": [
+        "src-nice-ng79"
+      ],
+      "population": "Adults and children aged 12 years and over with symptoms for around 10 days or more and no improvement",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. The guideline lists the stated uncertainties about nasal corticosteroids (symptom effect, systemic effects, correct use). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sin-c3-backup",
+      "text": "When a back-up antibiotic prescription is given, the guideline recommends verbal and written advice: the antibiotic is not needed immediately, use it if symptoms do not improve within 7 days or if they worsen rapidly or significantly, and seek medical help if symptoms worsen despite taking it or the antibiotic is not tolerated.",
+      "source_ids": [
+        "src-nice-ng79"
+      ],
+      "population": "People given a back-up antibiotic prescription for acute sinusitis",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sin-c4-coverage",
+      "text": "The choice of antibiotic (section 1.2) and self-care advice (section 1.3) are not covered by the sentences in this record.",
+      "source_ids": [
+        "src-nice-ng79"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: only the recommendation sentences named above were read. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng79",
+      "title": "Sinusitis (acute): antimicrobial prescribing (NICE guideline NG79)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng79/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2017-10-27",
+      "locator": "NICE NG79 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

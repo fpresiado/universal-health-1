@@ -1,0 +1,62 @@
+{
+  "id": "med:anaphylaxis",
+  "title": "[AI-assisted draft] Anaphylaxis: diagnosis, management and prevention (systematic review)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ana-c1-criteria",
+      "text": "The review of 50 studies (18,449 participants), compiled with GRADE for the EAACI anaphylaxis guideline, found it unclear whether the NIAID/FAAN or Brighton criteria are valid for immediately diagnosing anaphylaxis, because of very low certainty of evidence.",
+      "source_ids": [
+        "src-pubmed-32880997"
+      ],
+      "population": "People with suspected anaphylaxis (age range not stated in the abstract read)",
+      "jurisdiction": "Europe (EAACI guideline evidence)",
+      "evidence": "very_low",
+      "limitations": "Abstract only. The 'very low certainty' wording is the review's own. Not clinically reviewed. GRADING: source type: systematic review abstract (GRADE approach, EAACI anaphylaxis guideline evidence) (secondary to the included studies). Evidence grade stated by the cited source: 'very low certainty of evidence' (wording in the abstract read). Enum value 'very_low' is taken from that wording. Not independently graded."
+    },
+    {
+      "id": "ana-c2-adrenaline",
+      "text": "Adrenaline is regularly used for first-line emergency management of anaphylaxis, but the review says little robust research has assessed its effectiveness.",
+      "source_ids": [
+        "src-pubmed-32880997"
+      ],
+      "population": "People with anaphylaxis (age range not stated in the abstract read)",
+      "jurisdiction": "Europe (EAACI guideline evidence)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. No certainty grade is given for this statement in the text read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ana-c3-autoinjector",
+      "text": "The review says newer adrenaline autoinjector models may slightly increase the proportion of people using the device correctly and reduce time to administration, and that face-to-face training for laypeople may slightly improve knowledge and competence.",
+      "source_ids": [
+        "src-pubmed-32880997"
+      ],
+      "population": "People with anaphylaxis and laypeople trained to use autoinjectors",
+      "jurisdiction": "Europe (EAACI guideline evidence)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. The review's 'may slightly' wording is reproduced; no certainty grade is given in the text read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ana-c4-coverage",
+      "text": "The review searched for but found little or no comparative effectiveness evidence for fluid replacement, oxygen, glucocorticosteroids, methylxanthines, bronchodilators, management plans, and food and drug labels.",
+      "source_ids": [
+        "src-pubmed-32880997"
+      ],
+      "population": "People with anaphylaxis",
+      "jurisdiction": "Europe (EAACI guideline evidence)",
+      "evidence": "insufficient",
+      "limitations": "Abstract wording. Details of the search and of individual studies were not read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-32880997",
+      "title": "Diagnosing, managing and preventing anaphylaxis: Systematic review.",
+      "issuer": "Allergy (PubMed PMID 32880997)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32880997/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 32880997). The PubMed page was not fetched. Full text not read. Year 2021. Abstract text read. The review was used to inform the EAACI anaphylaxis guideline.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

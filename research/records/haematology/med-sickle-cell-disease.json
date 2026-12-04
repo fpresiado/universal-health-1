@@ -1,0 +1,62 @@
+{
+  "id": "med:sickle-cell-disease",
+  "title": "[AI-assisted draft] Sickle cell disease: newer therapies (systematic review)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "scd-c1-definition",
+      "text": "Sickle cell disease is described as the most common autosomal recessive genetic disorder, caused by mutations in the beta-globin genes that lead to haemoglobin S and sickle-shaped red blood cells.",
+      "source_ids": [
+        "src-pubmed-39286637"
+      ],
+      "population": "People with sickle cell disease",
+      "jurisdiction": "Not stated by the source",
+      "evidence": "insufficient",
+      "limitations": "Narrative review abstract. No evidence grade is given in the abstract read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scd-c2-therapies",
+      "text": "The review lists L-glutamine (approval 2017), voxelotor and crizanlizumab (2019), and exagamglogene autotemcel (Casgevy) and lovotibeglogene autotemcel (Lyfgenia) (2023) as newer therapies for sickle cell disease.",
+      "source_ids": [
+        "src-pubmed-39286637"
+      ],
+      "population": "People with sickle cell disease",
+      "jurisdiction": "Not stated by the source (FDA approvals are named in the abstract)",
+      "evidence": "insufficient",
+      "limitations": "Lists approval years as stated in the abstract. Not checked against regulator pages in this record. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scd-c3-effect",
+      "text": "The review states that these therapies have proven effective in managing acute and chronic effects of sickle cell disease. The abstract gives no trial-level certainty grade.",
+      "source_ids": [
+        "src-pubmed-39286637"
+      ],
+      "population": "People with sickle cell disease",
+      "jurisdiction": "Not stated by the source",
+      "evidence": "insufficient",
+      "limitations": "The effectiveness wording is the review's own. The enum value does not state the strength of the evidence. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scd-c4-coverage",
+      "text": "Dosing, eligibility, long-term safety and cost of these therapies are not covered by the abstract text read.",
+      "source_ids": [
+        "src-pubmed-39286637"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "Not stated by the source",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract read does not state these topics. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-39286637",
+      "title": "Newer Modalities and Updates in the Management of Sickle Cell Disease: A Systematic Review.",
+      "issuer": "Journal of blood medicine (PubMed PMID 39286637)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39286637/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 39286637). The PubMed page was not fetched. Full text not read. Year 2024. Abstract text read; the review's narrative is described in the abstract only.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

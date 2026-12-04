@@ -1,0 +1,84 @@
+{
+  "id": "med:otitis-media-acute",
+  "title": "[AI-assisted draft] Acute otitis media in children: antibiotics (Cochrane review)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "om-c1-pain24h",
+      "text": "The Cochrane review finds that antibiotics do not reduce pain at 24 hours in children with acute otitis media; the abstract states high-certainty evidence.",
+      "source_ids": [
+        "src-pubmed-37965923"
+      ],
+      "population": "Children with acute otitis media",
+      "jurisdiction": "International (trials from high-income countries, per the abstract read)",
+      "evidence": "high",
+      "limitations": "Abstract only. Comparison is antibiotics against placebo in 13 trials (3,401 children) as stated in the abstract read. Not clinically reviewed. GRADING: source type: Cochrane systematic review abstract (secondary to the included studies). Evidence grade stated by the cited source: 'high-certainty evidence' (wording in the abstract read). Enum value 'high' is taken from that wording. Not independently graded."
+    },
+    {
+      "id": "om-c2-pain2to3d",
+      "text": "Antibiotics result in fewer children having pain at two to three days; the abstract states high-certainty evidence for this outcome.",
+      "source_ids": [
+        "src-pubmed-37965923"
+      ],
+      "population": "Children with acute otitis media",
+      "jurisdiction": "International (trials from high-income countries, per the abstract read)",
+      "evidence": "high",
+      "limitations": "Abstract only. Effect estimates are not transcribed in this record. Not clinically reviewed. GRADING: source type: Cochrane systematic review abstract (secondary to the included studies). Evidence grade stated by the cited source: 'high-certainty evidence' (wording in the abstract read). Enum value 'high' is taken from that wording. Not independently graded."
+    },
+    {
+      "id": "om-c3-pain10d",
+      "text": "Antibiotics likely result in fewer children having pain at 10 to 12 days; the abstract states moderate-certainty evidence for this outcome.",
+      "source_ids": [
+        "src-pubmed-37965923"
+      ],
+      "population": "Children with acute otitis media",
+      "jurisdiction": "International (trials from high-income countries, per the abstract read)",
+      "evidence": "moderate",
+      "limitations": "Abstract only. Based on one trial, as stated in the abstract read. Not clinically reviewed. GRADING: source type: Cochrane systematic review abstract (secondary to the included studies). Evidence grade stated by the cited source: 'moderate-certainty evidence' (wording in the abstract read). Enum value 'moderate' is taken from that wording. Not independently graded."
+    },
+    {
+      "id": "om-c4-adverse",
+      "text": "Antibiotics increase the risk of adverse events such as vomiting, diarrhoea or rash in children with acute otitis media; the abstract states high-certainty evidence.",
+      "source_ids": [
+        "src-pubmed-37965923"
+      ],
+      "population": "Children with acute otitis media",
+      "jurisdiction": "International (trials from high-income countries, per the abstract read)",
+      "evidence": "high",
+      "limitations": "Abstract only. Adverse events are those named in the abstract read. Not clinically reviewed. GRADING: source type: Cochrane systematic review abstract (secondary to the included studies). Evidence grade stated by the cited source: 'high-certainty evidence' (wording in the abstract read). Enum value 'high' is taken from that wording. Not independently graded."
+    },
+    {
+      "id": "om-c5-other-outcomes",
+      "text": "The abstract reports that antibiotics reduce some secondary outcomes (abnormal tympanometry at two to four weeks, tympanic membrane perforation, contralateral otitis) and do not reduce others at later time points, without a certainty grade in the text read for these outcomes.",
+      "source_ids": [
+        "src-pubmed-37965923"
+      ],
+      "population": "Children with acute otitis media",
+      "jurisdiction": "International (trials from high-income countries, per the abstract read)",
+      "evidence": "insufficient",
+      "limitations": "Certainty for these secondary outcomes was not read in the text retrieved, so no grade is recorded. Not clinically reviewed. GRADING: source type: Cochrane systematic review abstract (certainty for this outcome not stated in the text read; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "om-c6-coverage",
+      "text": "The results for immediate antibiotic treatment compared with expectant observation are not covered by the abstract text read.",
+      "source_ids": [
+        "src-pubmed-37965923"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "International",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract text read does not give this comparison's results. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-37965923",
+      "title": "Antibiotics for acute otitis media in children.",
+      "issuer": "The Cochrane database of systematic reviews (PubMed PMID 37965923)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37965923/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 37965923). The PubMed page was not fetched. Full text not read. Year 2023. Abstract text read (searches to 14 February 2023; GRADE used for each outcome). Full review not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

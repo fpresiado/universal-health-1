@@ -1,0 +1,62 @@
+{
+  "id": "med:iron-deficiency-anaemia-children",
+  "title": "[AI-assisted draft] Iron deficiency anaemia in children and adolescents: dose and duration of iron supplementation",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ida-c1-pooled",
+      "text": "A 2025 systematic review and meta-analysis of 28 studies (8,829 participants from 16 countries) found that iron supplementation improved haemoglobin in children and adolescents with iron deficiency anaemia, with a pooled improvement reported in the abstract read.",
+      "source_ids": [
+        "src-pubmed-39951396"
+      ],
+      "population": "Children and adolescents with iron deficiency anaemia (pregnant women and children with underlying conditions were excluded)",
+      "jurisdiction": "Not stated by the source (studies from 16 countries)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. Pooled estimate as stated in the abstract read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ida-c2-duration",
+      "text": "The abstract reports that the subgroup of treatment under 3 months showed the highest significant effect size, followed by treatment over 6 months.",
+      "source_ids": [
+        "src-pubmed-39951396"
+      ],
+      "population": "Children and adolescents with iron deficiency anaemia",
+      "jurisdiction": "Not stated by the source (studies from 16 countries)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only. Subgroup wording as stated in the abstract read. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ida-c3-dose",
+      "text": "The abstract describes subgroup analyses by dose (under 5, 5 to 10, and over 10 mg/kg/day) and a meta-regression to find the optimal dose and duration; the optimal values are not stated in the text read.",
+      "source_ids": [
+        "src-pubmed-39951396"
+      ],
+      "population": "Children and adolescents with iron deficiency anaemia",
+      "jurisdiction": "Not stated by the source (studies from 16 countries)",
+      "evidence": "insufficient",
+      "limitations": "The optimal dose and duration are not given in this record because the text read does not state them. Not clinically reviewed. GRADING: source type: journal abstract (guideline paper; no certainty rating stated in the abstract read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ida-c4-coverage",
+      "text": "Adult iron deficiency anaemia and the treatment of children with underlying conditions are not covered by the abstract text read.",
+      "source_ids": [
+        "src-pubmed-39951396"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "Not stated by the source",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the abstract read excludes these groups or does not address them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pubmed-39951396",
+      "title": "Optimal dose and duration of iron supplementation for treating iron deficiency anaemia in children and adolescents: A systematic review and meta-analysis.",
+      "issuer": "PloS one (PubMed PMID 39951396)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39951396/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 39951396). The PubMed page was not fetched. Full text not read. Year 2025. Abstract text read includes the review aims, inclusion criteria, subgroup design and the pooled result. Certainty grading in the review not read.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

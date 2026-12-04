@@ -1,0 +1,63 @@
+{
+  "id": "med:deep-vein-thrombosis",
+  "title": "[AI-assisted draft] Deep vein thrombosis (DVT): suspected-DVT assessment (NICE NG158)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dvt-c1-assessment",
+      "text": "For people who present with signs or symptoms of DVT, such as a swollen or painful leg, the guideline recommends assessing their general medical history and doing a physical examination to exclude other causes.",
+      "source_ids": [
+        "src-nice-ng158"
+      ],
+      "population": "People presenting with signs or symptoms of DVT (age range not read for this record)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read in the NICE recommendations chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dvt-c2-wells",
+      "text": "If DVT is suspected, the guideline recommends using the two-level DVT Wells score to estimate the clinical probability of DVT.",
+      "source_ids": [
+        "src-nice-ng158"
+      ],
+      "population": "Adults and others with suspected DVT (age range not read for this record)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the score table was not transcribed in this record. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dvt-c3-ultrasound",
+      "text": "For people with a likely DVT Wells score (2 points or more), the guideline recommends a proximal leg vein ultrasound scan, with the result available within 4 hours if possible, and a D-dimer test if the scan result is negative.",
+      "source_ids": [
+        "src-nice-ng158"
+      ],
+      "population": "People with a likely DVT Wells score (2 points or more)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentences read. The guideline's alternative pathway when the scan cannot be done within 4 hours is not summarised here. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dvt-c4-coverage",
+      "text": "Anticoagulant choice, dose and duration, and thrombophilia testing are not covered by the recommendation sentences read for this record.",
+      "source_ids": [
+        "src-nice-ng158"
+      ],
+      "population": "Not applicable (coverage statement)",
+      "jurisdiction": "UK (issuing body: NICE)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the sources read do not state these topics. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nice-ng158",
+      "title": "Venous thromboembolic diseases: diagnosis, management and thrombophilia testing (NICE guideline NG158)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2020-03-26",
+      "locator": "NICE NG158 recommendations chapter: only the recommendation sentences quoted in this record were read (not the full chapter). Published date as shown on the page.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}
