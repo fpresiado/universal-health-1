@@ -1,0 +1,73 @@
+{
+  "id": "med:teen-mental-health-medlineplus",
+  "title": "[AI-assisted draft] Teen mental health (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "tmh-c1-pressure",
+      "text": "MedlinePlus says teenagers are under stress to be liked, do well in school, get along with their family and make big decisions, and that worrying about these pressures is normal.",
+      "source_ids": [
+        "src-mp-teen-mental-health-medlineplus-m"
+      ],
+      "population": "Teenagers",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Teen Mental Health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenmentalhealth.html (HTTP 200, cache 1049); https://www.nhs.uk/conditions/teen-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teen-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/teen-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teen-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tmh-c2-warning",
+      "text": "MedlinePlus says feeling very sad, hopeless or worthless could be warning signs of a mental health problem.",
+      "source_ids": [
+        "src-mp-teen-mental-health-medlineplus-m"
+      ],
+      "population": "Teenagers",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Teen Mental Health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenmentalhealth.html (HTTP 200, cache 1049); https://www.nhs.uk/conditions/teen-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teen-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/teen-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teen-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tmh-c3-real",
+      "text": "MedlinePlus says mental health problems are real, painful and sometimes severe.",
+      "source_ids": [
+        "src-mp-teen-mental-health-medlineplus-m"
+      ],
+      "population": "Teenagers",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Teen Mental Health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenmentalhealth.html (HTTP 200, cache 1049); https://www.nhs.uk/conditions/teen-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teen-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/teen-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teen-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tmh-c4-help",
+      "text": "MedlinePlus advises teenagers to talk to their parents, school counsellor or health care provider to find help.",
+      "source_ids": [
+        "src-mp-teen-mental-health-medlineplus-m"
+      ],
+      "population": "Teenagers",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Teen Mental Health (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenmentalhealth.html (HTTP 200, cache 1049); https://www.nhs.uk/conditions/teen-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teen-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/teen-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teen-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "teen-mental-health-medlineplus-coverage",
+      "text": "Not written as claims in this record: specific disorders; helplines; research gaps. The cached text is short; only the four statements above were read.",
+      "source_ids": [
+        "src-mp-teen-mental-health-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/teenmentalhealth.html (HTTP 200, cache 1049); https://www.nhs.uk/conditions/teen-mental-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/teen-mental-health (HTTP 404 curl 0); https://www.who.int/health-topics/teen-mental-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/teen-mental-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-teen-mental-health-medlineplus-m",
+      "title": "Teen Mental Health (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/teenmentalhealth.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1049).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
