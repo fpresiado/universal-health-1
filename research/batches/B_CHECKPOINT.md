@@ -558,3 +558,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B125: rows 535-542: 8 written (535 and 537 alias rows); queue head 542 of 1174
 - B_GAP_B126: rows 543-550: 7 written, 545 held (URL guard, probe citation); queue head 550 of 1174
 - B_GAP_B127: rows 551-558: 8 written; queue head 558 of 1174
+- B_GAP_B128: rows 559-566: 5 written (559 alias; 566 partial, NHS only), 3 open (561, 563, 564); queue head 566 of 1174
