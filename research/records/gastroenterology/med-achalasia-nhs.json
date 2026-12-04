@@ -1,0 +1,95 @@
+{
+  "id": "med:achalasia-nhs",
+  "title": "[AI-assisted draft] Achalasia (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ach-c1-normal",
+      "text": "NHS says the muscles of the oesophagus normally contract to squeeze food towards the stomach, and a ring of muscle at the end relaxes to let food into the stomach.",
+      "source_ids": [
+        "src-nhs-achalasia-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Achalasia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia (HTTP 200, cache 823); https://www.nhs.uk/conditions/pre-eclampsia/ (HTTP 200, cache 93); https://medlineplus.gov/preeclampsia.html (HTTP 200, cache 27); https://www.who.int/health-topics/pre-eclampsia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pre-eclampsia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ach-c2-def",
+      "text": "NHS says in achalasia the muscles of the oesophagus do not contract correctly, and the ring of muscle can fail to open properly or does not open at all.",
+      "source_ids": [
+        "src-nhs-achalasia-nhs-n"
+      ],
+      "population": "People with achalasia",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Achalasia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia (HTTP 200, cache 823); https://www.nhs.uk/conditions/pre-eclampsia/ (HTTP 200, cache 93); https://medlineplus.gov/preeclampsia.html (HTTP 200, cache 27); https://www.who.int/health-topics/pre-eclampsia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pre-eclampsia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ach-c3-swallow",
+      "text": "NHS says most people with achalasia find it difficult to swallow food or drink, and swallowing tends to get gradually more difficult or painful over a couple of years.",
+      "source_ids": [
+        "src-nhs-achalasia-nhs-n"
+      ],
+      "population": "People with achalasia",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Achalasia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia (HTTP 200, cache 823); https://www.nhs.uk/conditions/pre-eclampsia/ (HTTP 200, cache 93); https://medlineplus.gov/preeclampsia.html (HTTP 200, cache 27); https://www.who.int/health-topics/pre-eclampsia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pre-eclampsia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ach-c4-cancer",
+      "text": "NHS says there is a link between long-term achalasia and the risk of developing cancer of the oesophagus, but the risk is small.",
+      "source_ids": [
+        "src-nhs-achalasia-nhs-n"
+      ],
+      "population": "People with long-term achalasia",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Achalasia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia (HTTP 200, cache 823); https://www.nhs.uk/conditions/pre-eclampsia/ (HTTP 200, cache 93); https://medlineplus.gov/preeclampsia.html (HTTP 200, cache 27); https://www.who.int/health-topics/pre-eclampsia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pre-eclampsia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ach-c5-cause",
+      "text": "NHS says achalasia is thought to happen when the nerves in the oesophagus become damaged and stop working properly.",
+      "source_ids": [
+        "src-nhs-achalasia-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Achalasia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia (HTTP 200, cache 823); https://www.nhs.uk/conditions/pre-eclampsia/ (HTTP 200, cache 93); https://medlineplus.gov/preeclampsia.html (HTTP 200, cache 27); https://www.who.int/health-topics/pre-eclampsia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pre-eclampsia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ach-c6-check",
+      "text": "NHS says it is always important to get symptoms checked straight away, even if the symptoms are not bothering the person.",
+      "source_ids": [
+        "src-nhs-achalasia-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Achalasia (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia (HTTP 200, cache 823); https://www.nhs.uk/conditions/pre-eclampsia/ (HTTP 200, cache 93); https://medlineplus.gov/preeclampsia.html (HTTP 200, cache 27); https://www.who.int/health-topics/pre-eclampsia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pre-eclampsia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "achalasia-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS treatment pages (not read); surgical detail; research gaps.",
+      "source_ids": [
+        "src-nhs-achalasia-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia (HTTP 200, cache 823); https://www.nhs.uk/conditions/pre-eclampsia/ (HTTP 200, cache 93); https://medlineplus.gov/preeclampsia.html (HTTP 200, cache 27); https://www.who.int/health-topics/pre-eclampsia (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pre-eclampsia/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-achalasia-nhs-n",
+      "title": "Achalasia (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/achalasia/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1312).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

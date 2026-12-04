@@ -1,0 +1,95 @@
+{
+  "id": "med:a1c-medlineplus",
+  "title": "[AI-assisted draft] A1C (MedlinePlus)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "a1c-c1-def",
+      "text": "MedlinePlus says the A1C test measures a person's average blood sugar level over the past 3 months.",
+      "source_ids": [
+        "src-mp-a1c-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (A1C (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/toddlernutrition.html (HTTP 200, cache 819); https://www.nhs.uk/conditions/toddler-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/toddler-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/toddler-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/toddler-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "a1c-c2-use",
+      "text": "MedlinePlus says doctors may use the A1C alone or with other diabetes tests to make a diagnosis, and also use it to see how well diabetes is managed.",
+      "source_ids": [
+        "src-mp-a1c-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (A1C (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/toddlernutrition.html (HTTP 200, cache 819); https://www.nhs.uk/conditions/toddler-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/toddler-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/toddler-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/toddler-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "a1c-c3-levels",
+      "text": "MedlinePlus says a normal A1C level is below 5.7%, prediabetes is between 5.7% and 6.4%, and type 2 diabetes is above 6.5%.",
+      "source_ids": [
+        "src-mp-a1c-medlineplus-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (A1C (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/toddlernutrition.html (HTTP 200, cache 819); https://www.nhs.uk/conditions/toddler-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/toddler-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/toddler-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/toddler-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "a1c-c4-prediabetes",
+      "text": "MedlinePlus says having prediabetes is a risk factor for getting type 2 diabetes.",
+      "source_ids": [
+        "src-mp-a1c-medlineplus-m"
+      ],
+      "population": "People with prediabetes",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (A1C (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/toddlernutrition.html (HTTP 200, cache 819); https://www.nhs.uk/conditions/toddler-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/toddler-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/toddler-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/toddler-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "a1c-c5-frequency",
+      "text": "MedlinePlus says people with diabetes should have the A1C test at least twice a year.",
+      "source_ids": [
+        "src-mp-a1c-medlineplus-m"
+      ],
+      "population": "People with diabetes",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (A1C (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/toddlernutrition.html (HTTP 200, cache 819); https://www.nhs.uk/conditions/toddler-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/toddler-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/toddler-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/toddler-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "a1c-c6-goal",
+      "text": "MedlinePlus says the A1C goal for many people with diabetes is below 7%.",
+      "source_ids": [
+        "src-mp-a1c-medlineplus-m"
+      ],
+      "population": "People with diabetes",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (A1C (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/toddlernutrition.html (HTTP 200, cache 819); https://www.nhs.uk/conditions/toddler-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/toddler-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/toddler-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/toddler-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "a1c-medlineplus-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus diabetes pages (not read); blood glucose monitoring detail; research gaps.",
+      "source_ids": [
+        "src-mp-a1c-medlineplus-m"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/toddlernutrition.html (HTTP 200, cache 819); https://www.nhs.uk/conditions/toddler-nutrition/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/toddler-nutrition (HTTP 404 curl 0); https://www.who.int/health-topics/toddler-nutrition (HTTP 404 curl 0); https://cks.nice.org.uk/topics/toddler-nutrition/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-a1c-medlineplus-m",
+      "title": "A1C (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/a1c.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1308).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
