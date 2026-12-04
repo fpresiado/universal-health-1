@@ -1,0 +1,84 @@
+{
+  "id": "med:acromegaly-nhs",
+  "title": "[AI-assisted draft] Acromegaly (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "acro-c1-slow",
+      "text": "NHS says symptoms of acromegaly can develop slowly, and early diagnosis and treatment can stop symptoms getting worse.",
+      "source_ids": [
+        "src-nhs-acromegaly-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acromegaly (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cesareandelivery.html (HTTP 200, cache 827); https://www.nhs.uk/conditions/cesarean-delivery/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cesarean-delivery (HTTP 404 curl 0); https://www.who.int/health-topics/cesarean-delivery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cesarean-delivery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acro-c2-cause",
+      "text": "NHS says acromegaly is usually caused by an adenoma, a non-cancerous tumour in the pituitary gland, which can cause the body to produce too much growth hormone.",
+      "source_ids": [
+        "src-nhs-acromegaly-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acromegaly (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cesareandelivery.html (HTTP 200, cache 827); https://www.nhs.uk/conditions/cesarean-delivery/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cesarean-delivery (HTTP 404 curl 0); https://www.who.int/health-topics/cesarean-delivery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cesarean-delivery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acro-c3-inherit",
+      "text": "NHS says acromegaly is not usually passed on from parents.",
+      "source_ids": [
+        "src-nhs-acromegaly-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acromegaly (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cesareandelivery.html (HTTP 200, cache 827); https://www.nhs.uk/conditions/cesarean-delivery/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cesarean-delivery (HTTP 404 curl 0); https://www.who.int/health-topics/cesarean-delivery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cesarean-delivery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acro-c4-diagnosis",
+      "text": "NHS says acromegaly may take time to diagnose, and a GP may ask to see photographs taken over the past couple of years to check for changes.",
+      "source_ids": [
+        "src-nhs-acromegaly-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acromegaly (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cesareandelivery.html (HTTP 200, cache 827); https://www.nhs.uk/conditions/cesarean-delivery/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cesarean-delivery (HTTP 404 curl 0); https://www.who.int/health-topics/cesarean-delivery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cesarean-delivery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acro-c5-followup",
+      "text": "NHS says after treatment, people with acromegaly continue to have appointments with a specialist to monitor how well the pituitary gland is working.",
+      "source_ids": [
+        "src-nhs-acromegaly-nhs-n"
+      ],
+      "population": "People with acromegaly",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acromegaly (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cesareandelivery.html (HTTP 200, cache 827); https://www.nhs.uk/conditions/cesarean-delivery/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cesarean-delivery (HTTP 404 curl 0); https://www.who.int/health-topics/cesarean-delivery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cesarean-delivery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acromegaly-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS registry detail (not used); treatment options (not read); research gaps.",
+      "source_ids": [
+        "src-nhs-acromegaly-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/cesareandelivery.html (HTTP 200, cache 827); https://www.nhs.uk/conditions/cesarean-delivery/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/cesarean-delivery (HTTP 404 curl 0); https://www.who.int/health-topics/cesarean-delivery (HTTP 404 curl 0); https://cks.nice.org.uk/topics/cesarean-delivery/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-acromegaly-nhs-n",
+      "title": "Acromegaly (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/acromegaly/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1315).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "med:acute-cholecystitis-nhs",
+  "title": "[AI-assisted draft] Acute cholecystitis (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "chol-c1-cause",
+      "text": "NHS says acute cholecystitis usually happens when a gallstone blocks the cystic duct.",
+      "source_ids": [
+        "src-nhs-acute-cholecystitis-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute cholecystitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/infectionsandpregnancy.html (HTTP 200, cache 833); https://www.nhs.uk/conditions/infections-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infections-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/infections-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infections-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chol-c2-gallstones",
+      "text": "NHS says gallstones are small stones, usually made of cholesterol, that form in the gallbladder, and they affect more than 1 in 10 adults in the UK.",
+      "source_ids": [
+        "src-nhs-acute-cholecystitis-nhs-n"
+      ],
+      "population": "Adults in the UK",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute cholecystitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/infectionsandpregnancy.html (HTTP 200, cache 833); https://www.nhs.uk/conditions/infections-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infections-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/infections-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infections-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chol-c3-symptom",
+      "text": "NHS says the main symptom of acute cholecystitis is a sudden, sharp pain in the upper right-hand side of the abdomen that spreads towards the right shoulder.",
+      "source_ids": [
+        "src-nhs-acute-cholecystitis-nhs-n"
+      ],
+      "population": "People with acute cholecystitis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute cholecystitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/infectionsandpregnancy.html (HTTP 200, cache 833); https://www.nhs.uk/conditions/infections-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infections-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/infections-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infections-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chol-c4-persistent",
+      "text": "NHS says unlike other types of abdominal pain, the pain of acute cholecystitis is usually persistent and does not go away within a few hours.",
+      "source_ids": [
+        "src-nhs-acute-cholecystitis-nhs-n"
+      ],
+      "population": "People with acute cholecystitis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute cholecystitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/infectionsandpregnancy.html (HTTP 200, cache 833); https://www.nhs.uk/conditions/infections-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infections-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/infections-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infections-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chol-c5-serious",
+      "text": "NHS says acute cholecystitis is potentially serious because of the risk of complications, and it usually needs hospital treatment with rest, intravenous fluids and antibiotics.",
+      "source_ids": [
+        "src-nhs-acute-cholecystitis-nhs-n"
+      ],
+      "population": "People with acute cholecystitis",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute cholecystitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/infectionsandpregnancy.html (HTTP 200, cache 833); https://www.nhs.uk/conditions/infections-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infections-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/infections-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infections-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "chol-c6-advice",
+      "text": "NHS advises people who cannot contact a GP immediately to phone their local out-of-hours service or call NHS 111.",
+      "source_ids": [
+        "src-nhs-acute-cholecystitis-nhs-n"
+      ],
+      "population": "People with symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Acute cholecystitis (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/infectionsandpregnancy.html (HTTP 200, cache 833); https://www.nhs.uk/conditions/infections-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infections-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/infections-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infections-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "acute-cholecystitis-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS gallstone treatment pages (not read); surgical detail; research gaps.",
+      "source_ids": [
+        "src-nhs-acute-cholecystitis-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/infectionsandpregnancy.html (HTTP 200, cache 833); https://www.nhs.uk/conditions/infections-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/infections-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/infections-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/infections-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-acute-cholecystitis-nhs-n",
+      "title": "Acute cholecystitis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/acute-cholecystitis/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1320).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

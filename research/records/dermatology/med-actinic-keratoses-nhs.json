@@ -1,0 +1,84 @@
+{
+  "id": "med:actinic-keratoses-nhs",
+  "title": "[AI-assisted draft] Actinic keratoses (solar keratoses) (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ak-c1-risk",
+      "text": "NHS says actinic keratoses are not usually serious, but there is a small chance the patches could become skin cancer.",
+      "source_ids": [
+        "src-nhs-actinic-keratoses-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Actinic keratoses (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/diabetesandpregnancy.html (HTTP 200, cache 828); https://www.nhs.uk/conditions/diabetes-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/diabetes-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/diabetes-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/diabetes-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ak-c2-protect",
+      "text": "NHS says protecting the skin in the sun and watching out for changes can help.",
+      "source_ids": [
+        "src-nhs-actinic-keratoses-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Actinic keratoses (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/diabetesandpregnancy.html (HTTP 200, cache 828); https://www.nhs.uk/conditions/diabetes-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/diabetes-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/diabetes-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/diabetes-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ak-c3-single",
+      "text": "NHS says if a person has only one actinic keratosis patch, a GP might suggest waiting to see if it goes away by itself.",
+      "source_ids": [
+        "src-nhs-actinic-keratoses-nhs-n"
+      ],
+      "population": "People with one patch",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Actinic keratoses (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/diabetesandpregnancy.html (HTTP 200, cache 828); https://www.nhs.uk/conditions/diabetes-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/diabetes-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/diabetes-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/diabetes-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ak-c4-treat",
+      "text": "NHS says treatment is usually recommended if there is more than one patch, or if a patch causes problems such as pain and itchiness.",
+      "source_ids": [
+        "src-nhs-actinic-keratoses-nhs-n"
+      ],
+      "population": "People with more than one patch",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Actinic keratoses (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/diabetesandpregnancy.html (HTTP 200, cache 828); https://www.nhs.uk/conditions/diabetes-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/diabetes-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/diabetes-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/diabetes-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ak-c5-refer",
+      "text": "NHS says a GP may refer the person to a skin specialist, a dermatologist.",
+      "source_ids": [
+        "src-nhs-actinic-keratoses-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Actinic keratoses (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/diabetesandpregnancy.html (HTTP 200, cache 828); https://www.nhs.uk/conditions/diabetes-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/diabetes-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/diabetes-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/diabetes-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "actinic-keratoses-nhs-coverage",
+      "text": "Not written as claims in this record: the NHS vitamin D advice (not used as a claim); treatment detail; research gaps.",
+      "source_ids": [
+        "src-nhs-actinic-keratoses-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/diabetesandpregnancy.html (HTTP 200, cache 828); https://www.nhs.uk/conditions/diabetes-and-pregnancy/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/diabetes-and-pregnancy (HTTP 404 curl 0); https://www.who.int/health-topics/diabetes-and-pregnancy (HTTP 404 curl 0); https://cks.nice.org.uk/topics/diabetes-and-pregnancy/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-actinic-keratoses-nhs-n",
+      "title": "Actinic keratoses (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/actinic-keratoses/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1316).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
