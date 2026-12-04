@@ -1,0 +1,84 @@
+{
+  "id": "med:newborns-mortality-who",
+  "title": "[AI-assisted draft] Newborns: improving survival and well-being (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "nb-c1-decline",
+      "text": "WHO says neonatal deaths have decreased by 44% since 2000.",
+      "source_ids": [
+        "src-who-newborns-mortality-who-w"
+      ],
+      "population": "Newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Newborns: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nb-c2-count",
+      "text": "WHO says globally 2.3 million children died in the first 28 days of life in 2022.",
+      "source_ids": [
+        "src-who-newborns-mortality-who-w"
+      ],
+      "population": "Newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2022 figure. Not clinically reviewed. Single source (Newborns: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nb-c3-daily",
+      "text": "WHO says there are approximately 6500 newborn deaths every day.",
+      "source_ids": [
+        "src-who-newborns-mortality-who-w"
+      ],
+      "population": "Newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Newborns: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nb-c4-causes",
+      "text": "WHO says premature birth, birth complications (birth asphyxia/trauma), neonatal infections and congenital anomalies remain the leading causes of neonatal deaths.",
+      "source_ids": [
+        "src-who-newborns-mortality-who-w"
+      ],
+      "population": "Newborns",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Newborns: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "nb-c5-ssa",
+      "text": "WHO says in 2022 sub-Saharan Africa accounted for 57% (2.8 million; range 2.5 to 3.3 million) of total under-5 deaths but only 30% of global live births.",
+      "source_ids": [
+        "src-who-newborns-mortality-who-w"
+      ],
+      "population": "Children under five years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2022 estimate with a range. Not clinically reviewed. Single source (Newborns: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "newborns-mortality-who-coverage",
+      "text": "Not written as claims in this record: care at birth and midwife-led continuity of care in detail; the WHO health-topic page is not used; research gaps.",
+      "source_ids": [
+        "src-who-newborns-mortality-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality (HTTP 200, cache 765); https://www.nhs.uk/conditions/newborns-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/newbornsimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/newborns-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/newborns-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-newborns-mortality-who-w",
+      "title": "Newborns: reducing mortality (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/newborns-reducing-mortality",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 765).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Newborns: reducing mortality (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

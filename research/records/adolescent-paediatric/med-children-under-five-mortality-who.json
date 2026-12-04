@@ -1,0 +1,95 @@
+{
+  "id": "med:children-under-five-mortality-who",
+  "title": "[AI-assisted draft] Children: improving survival and well-being (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cr-c1-u5mr",
+      "text": "WHO says the global under-five mortality rate declined to 37.4 deaths per 1000 live births in 2024, less than half its level in 2000.",
+      "source_ids": [
+        "src-who-children-under-five-mortality-who-w"
+      ],
+      "population": "Children under five years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a global estimate for 2024. Not clinically reviewed. Single source (Children: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c2-neonatal",
+      "text": "WHO says neonatal deaths (the first 28 days of life) accounted for 2.3 million deaths, representing 47% of all under-five deaths.",
+      "source_ids": [
+        "src-who-children-under-five-mortality-who-w"
+      ],
+      "population": "Newborns and children under five",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Children: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c3-ssa",
+      "text": "WHO says children born in sub-Saharan Africa remain at the highest risk, with a U5MR of 71.6 deaths per 1000 live births.",
+      "source_ids": [
+        "src-who-children-under-five-mortality-who-w"
+      ],
+      "population": "Children born in sub-Saharan Africa",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; a 2024 estimate. Not clinically reviewed. Single source (Children: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c4-causes",
+      "text": "WHO says preterm birth complications, intrapartum-related events and pneumonia are among the leading causes of under-five death.",
+      "source_ids": [
+        "src-who-children-under-five-mortality-who-w"
+      ],
+      "population": "Children under five years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Children: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c5-slowed",
+      "text": "WHO says progress in reducing under-five mortality has slowed markedly since 2015.",
+      "source_ids": [
+        "src-who-children-under-five-mortality-who-w"
+      ],
+      "population": "Children under five years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Children: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cr-c6-deaths",
+      "text": "WHO says the total number of under-five deaths has remained at roughly 4.8–4.9 million annually since 2022.",
+      "source_ids": [
+        "src-who-children-under-five-mortality-who-w"
+      ],
+      "population": "Children under five years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Children: reducing mortality (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "children-under-five-mortality-who-coverage",
+      "text": "Not written as claims in this record: regional figures beyond sub-Saharan Africa; interventions; research gaps. The item title in the queue (new threats to health) is not the content of this page; that item is not written here (see the batch log).",
+      "source_ids": [
+        "src-who-children-under-five-mortality-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality (HTTP 200, cache 761); https://www.nhs.uk/conditions/children-improving-survival-and-well-being/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-improving-survival-and-well-being (HTTP 404 curl 0); https://medlineplus.gov/childrenimprovingsurvivalandwellbeing.html (HTTP 404 curl 0); https://www.who.int/health-topics/children-improving-survival-and-well-being (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-improving-survival-and-well-being/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-children-under-five-mortality-who-w",
+      "title": "Children: reducing mortality (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/children-reducing-mortality",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 761).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Children: reducing mortality (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

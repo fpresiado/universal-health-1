@@ -1,0 +1,127 @@
+{
+  "id": "med:pulmonary-embolism-medlineplus-nhs",
+  "title": "[AI-assisted draft] Pulmonary embolism (MedlinePlus, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "pe-c1-def",
+      "text": "MedlinePlus says a pulmonary embolism (PE) is a sudden blockage in a lung artery.",
+      "source_ids": [
+        "src-mp-pulmonary-embolism-medlineplus-nhs-m"
+      ],
+      "population": "People with pulmonary embolism",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Pulmonary Embolism (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pulmonaryembolism.html (HTTP 200, cache 743); https://www.nhs.uk/conditions/pulmonary-embolism/ (HTTP 200, cache 744); https://www.who.int/news-room/fact-sheets/detail/pulmonary-embolism (HTTP 404 curl 0); https://www.who.int/health-topics/pulmonary-embolism (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pulmonary-embolism/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pe-c2-cause",
+      "text": "MedlinePlus says a PE usually happens when a blood clot breaks loose and travels through the bloodstream to the lungs.",
+      "source_ids": [
+        "src-mp-pulmonary-embolism-medlineplus-nhs-m"
+      ],
+      "population": "People with pulmonary embolism",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Pulmonary Embolism (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pulmonaryembolism.html (HTTP 200, cache 743); https://www.nhs.uk/conditions/pulmonary-embolism/ (HTTP 200, cache 744); https://www.who.int/news-room/fact-sheets/detail/pulmonary-embolism (HTTP 404 curl 0); https://www.who.int/health-topics/pulmonary-embolism (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pulmonary-embolism/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pe-c3-dvt",
+      "text": "MedlinePlus says the clot is usually a deep vein thrombosis (DVT), a clot in the leg.",
+      "source_ids": [
+        "src-mp-pulmonary-embolism-medlineplus-nhs-m"
+      ],
+      "population": "People with pulmonary embolism",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Pulmonary Embolism (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pulmonaryembolism.html (HTTP 200, cache 743); https://www.nhs.uk/conditions/pulmonary-embolism/ (HTTP 200, cache 744); https://www.who.int/news-room/fact-sheets/detail/pulmonary-embolism (HTTP 404 curl 0); https://www.who.int/health-topics/pulmonary-embolism (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pulmonary-embolism/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pe-c4-childbirth",
+      "text": "MedlinePlus says the risk of a PE is highest for about six weeks after childbirth.",
+      "source_ids": [
+        "src-mp-pulmonary-embolism-medlineplus-nhs-m"
+      ],
+      "population": "Women after childbirth",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Pulmonary Embolism (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pulmonaryembolism.html (HTTP 200, cache 743); https://www.nhs.uk/conditions/pulmonary-embolism/ (HTTP 200, cache 744); https://www.who.int/news-room/fact-sheets/detail/pulmonary-embolism (HTTP 404 curl 0); https://www.who.int/health-topics/pulmonary-embolism (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pulmonary-embolism/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pe-c5-age",
+      "text": "MedlinePlus says the risk of a PE increases as a person gets older, especially after age 40.",
+      "source_ids": [
+        "src-mp-pulmonary-embolism-medlineplus-nhs-m"
+      ],
+      "population": "Adults",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Pulmonary Embolism (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/pulmonaryembolism.html (HTTP 200, cache 743); https://www.nhs.uk/conditions/pulmonary-embolism/ (HTTP 200, cache 744); https://www.who.int/news-room/fact-sheets/detail/pulmonary-embolism (HTTP 404 curl 0); https://www.who.int/health-topics/pulmonary-embolism (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pulmonary-embolism/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pe-c6-def",
+      "text": "NHS says the blockage in a pulmonary embolism is usually caused by a blood clot, and it can be life-threatening if not treated quickly.",
+      "source_ids": [
+        "src-nhs-pulmonary-embolism-medlineplus-nhs-n"
+      ],
+      "population": "People with pulmonary embolism",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Pulmonary embolism (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pulmonaryembolism.html (HTTP 200, cache 743); https://www.nhs.uk/conditions/pulmonary-embolism/ (HTTP 200, cache 744); https://www.who.int/news-room/fact-sheets/detail/pulmonary-embolism (HTTP 404 curl 0); https://www.who.int/health-topics/pulmonary-embolism (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pulmonary-embolism/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pe-c7-urgent",
+      "text": "NHS says people with symptoms of a pulmonary embolism need urgent medical help, and advises calling 999 for an ambulance rather than driving to A&E.",
+      "source_ids": [
+        "src-nhs-pulmonary-embolism-medlineplus-nhs-n"
+      ],
+      "population": "People with pulmonary embolism symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the page. Not clinically reviewed. Single source (Pulmonary embolism (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pulmonaryembolism.html (HTTP 200, cache 743); https://www.nhs.uk/conditions/pulmonary-embolism/ (HTTP 200, cache 744); https://www.who.int/news-room/fact-sheets/detail/pulmonary-embolism (HTTP 404 curl 0); https://www.who.int/health-topics/pulmonary-embolism (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pulmonary-embolism/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pe-c8-treat",
+      "text": "NHS says if tests confirm a pulmonary embolism, anticoagulant treatment is started, and anticoagulants stop blood clots getting bigger and prevent new clots forming.",
+      "source_ids": [
+        "src-nhs-pulmonary-embolism-medlineplus-nhs-n"
+      ],
+      "population": "People with pulmonary embolism",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Pulmonary embolism (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/pulmonaryembolism.html (HTTP 200, cache 743); https://www.nhs.uk/conditions/pulmonary-embolism/ (HTTP 200, cache 744); https://www.who.int/news-room/fact-sheets/detail/pulmonary-embolism (HTTP 404 curl 0); https://www.who.int/health-topics/pulmonary-embolism (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pulmonary-embolism/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pulmonary-embolism-medlineplus-nhs-coverage",
+      "text": "Not written as claims in this record: diagnostic tests in detail; the risk factor list in full; research gaps. Overlaps the pulmonary embolism record set by subject area; the earlier record for this topic is kept.",
+      "source_ids": [
+        "src-mp-pulmonary-embolism-medlineplus-nhs-m",
+        "src-nhs-pulmonary-embolism-medlineplus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/pulmonaryembolism.html (HTTP 200, cache 743); https://www.nhs.uk/conditions/pulmonary-embolism/ (HTTP 200, cache 744); https://www.who.int/news-room/fact-sheets/detail/pulmonary-embolism (HTTP 404 curl 0); https://www.who.int/health-topics/pulmonary-embolism (HTTP 404 curl 0); https://cks.nice.org.uk/topics/pulmonary-embolism/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-pulmonary-embolism-medlineplus-nhs-m",
+      "title": "Pulmonary Embolism (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/pulmonaryembolism.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 743).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-pulmonary-embolism-medlineplus-nhs-n",
+      "title": "Pulmonary embolism (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 744).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

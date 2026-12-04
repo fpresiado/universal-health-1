@@ -1,0 +1,95 @@
+{
+  "id": "med:child-maltreatment-who",
+  "title": "[AI-assisted draft] Child maltreatment (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cm-c1-def",
+      "text": "WHO says child maltreatment is the abuse and neglect that occurs to children under 18 years of age.",
+      "source_ids": [
+        "src-who-child-maltreatment-who-w"
+      ],
+      "population": "Children under 18 years of age",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Child maltreatment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cm-c2-homicide",
+      "text": "WHO says there are an estimated 40 150 homicide deaths in children under 18 years of age every year, some of which are likely due to child maltreatment.",
+      "source_ids": [
+        "src-who-child-maltreatment-who-w"
+      ],
+      "population": "Children under 18 years of age",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate that WHO says probably underestimates the problem. Not clinically reviewed. Single source (Child maltreatment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cm-c3-sexual",
+      "text": "WHO says one in 5 women and one in 7 men report having been sexually abused as a child.",
+      "source_ids": [
+        "src-who-child-maltreatment-who-w"
+      ],
+      "population": "Adults reporting childhood sexual abuse",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; self-report. Not clinically reviewed. Single source (Child maltreatment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cm-c4-consequences",
+      "text": "WHO says child maltreatment has severe short- and long-term physical, sexual and mental health consequences.",
+      "source_ids": [
+        "src-who-child-maltreatment-who-w"
+      ],
+      "population": "Children who experience maltreatment",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Child maltreatment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cm-c5-prevention",
+      "text": "WHO says effective prevention approaches include supporting parents, teaching positive parenting skills and enhancing laws to prohibit violent punishment.",
+      "source_ids": [
+        "src-who-child-maltreatment-who-w"
+      ],
+      "population": "Children and families",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Child maltreatment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cm-c6-conflict",
+      "text": "WHO says in armed conflict and refugee settings, child maltreatment is often exacerbated.",
+      "source_ids": [
+        "src-who-child-maltreatment-who-w"
+      ],
+      "population": "Children in armed conflict and refugee settings",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Child maltreatment (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "child-maltreatment-who-coverage",
+      "text": "Not written as claims in this record: reporting systems; the WHO health-topic page for this item has no readable text in the cache and is not used; research gaps.",
+      "source_ids": [
+        "src-who-child-maltreatment-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/child-maltreatment (HTTP 200, cache 756); https://www.nhs.uk/conditions/child-maltreatment/ (HTTP 404 curl 0); https://medlineplus.gov/childmaltreatment.html (HTTP 404 curl 0); https://www.who.int/health-topics/child-maltreatment (HTTP 200, cache 757); https://cks.nice.org.uk/topics/child-maltreatment/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-child-maltreatment-who-w",
+      "title": "Child maltreatment (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/child-maltreatment",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 756).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Child maltreatment (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
