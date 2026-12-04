@@ -121,3 +121,17 @@
 | research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 459 of 640, 491 with aliases; WHO 243 of 244; MedlinePlus 712 of 1005, 719 with aliases) | current |
 | .futureai/work_queue.md | A | B-GAP block regenerated; integration entry | current |
 | .futureai/DECISIONS_AND_BLOCKED.md | A | D-066 | current |
+
+## Integration of B-GAP batch 185 and B correction 5f76683 (agent A, 2026-12-04; pin 5f76683, 9 new records, 1321 committed)
+
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| research/sources/ACCURACY_SAMPLES.md | A | section 30: 5 claims of batch 185 read manually, all faithful | current |
+| research/sources/CITATION_VALIDATION.md | A | section 39: 9 URLs, all HTTP 200, dates extracted (union 144) | current |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | rows X-297 to X-308 (1 duplicate, 11 related); next number X-309 | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 1321 records (HIGH 1011, LOW 310) | current |
+| tools/build_indexes.py | A | DUPLICATE_PAIRS X-297; RELATED_PAIRS X-298 to X-308 | current |
+| research/index/*, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at 5f76683 (1321 records, including B's Medicare correction; check_indexes OK; validator 1321 inspected, exit 0) | current |
+| research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 465 of 640, 497 with aliases; WHO 243 of 244; MedlinePlus 715 of 1005, 722 with aliases) | current |
+| .futureai/work_queue.md | A | integration entry | current |
+| .futureai/DECISIONS_AND_BLOCKED.md | A | D-067 | current |

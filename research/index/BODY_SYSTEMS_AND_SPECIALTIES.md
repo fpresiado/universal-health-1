@@ -104,7 +104,7 @@ Folders are the classification used by the records. Each folder is listed with i
 ## complementary-medicine (1)
 - `med:acupuncture-medlineplus`
 
-## congenital-genetic (25)
+## congenital-genetic (26)
 - `med:birth-defects`
 - `med:cleft-lip-and-palate-medlineplus-nhs`
 - `med:clubfoot-nhs`
@@ -126,6 +126,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:neurofibromatosis-medlineplus`
 - `med:neurofibromatosis-type-1-nhs`
 - `med:neurofibromatosis-type-2-nhs`
+- `med:noonan-syndrome-nhs`
 - `med:oesophageal-atresia-nhs`
 - `med:osteogenesis-imperfecta-medlineplus`
 - `med:restricted-growth-nhs`
@@ -197,7 +198,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
-## ear-nose-throat (22)
+## ear-nose-throat (23)
 - `med:adenoids-medlineplus`
 - `med:auditory-processing-disorder-nhs`
 - `med:broken-nose-nhs`
@@ -217,6 +218,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:menieres-disease-nhs`
 - `med:motion-sickness-medlineplus-nhs`
 - `med:nasal-polyps-nhs`
+- `med:non-allergic-rhinitis-nhs`
 - `med:nose-injuries-medlineplus`
 - `med:nosebleed-nhs`
 - `med:otosclerosis-nhs`
@@ -318,11 +320,12 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:islet-cell-transplantation-medlineplus`
 - `med:low-blood-sugar-hypoglycaemia-nhs`
 
-## environmental-health (7)
+## environmental-health (8)
 - `med:air-pollution-medlineplus`
 - `med:electromagnetic-fields-medlineplus`
 - `med:indoor-air-pollution-medlineplus`
 - `med:molds-medlineplus`
+- `med:noise-medlineplus`
 - `med:oil-spills-medlineplus`
 - `med:ozone-medlineplus`
 - `med:wildfires-medlineplus-who`
@@ -400,7 +403,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:liver-transplantation-medlineplus`
 - `med:malabsorption-syndromes-medlineplus`
 
-## gastrointestinal (37)
+## gastrointestinal (38)
 - `med:appendicitis`
 - `med:coeliac-disease`
 - `med:diarrhoea`
@@ -432,6 +435,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mycotoxins-who`
 - `med:natural-toxins-who`
 - `med:nausea-and-vomiting-medlineplus`
+- `med:non-alcoholic-fatty-liver-disease-nhs`
 - `med:ostomy-medlineplus`
 - `med:piles-haemorrhoids-nhs`
 - `med:reflux-in-children`
@@ -576,7 +580,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (177)
+## infectious-disease (179)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -718,6 +722,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:neglected-tropical-diseases`
 - `med:neonatal-herpes`
 - `med:nipah-virus-who`
+- `med:norovirus-infections-medlineplus`
+- `med:norovirus-nhs`
 - `med:onchocerciasis-who`
 - `med:one-health-who`
 - `med:oral-thrush-nhs`
@@ -959,7 +965,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:rheumatoid-arthritis`
 - `med:tailbone-coccyx-pain-nhs`
 
-## neurological (50)
+## neurological (53)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -1007,6 +1013,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus`
 - `med:myasthenia-gravis-medlineplus`
 - `med:narcolepsy-nhs`
+- `med:neuromuscular-disorders-medlineplus`
+- `med:neuromyelitis-optica-nhs`
+- `med:night-terrors-nightmares-nhs`
 - `med:parkinsons-disease`
 - `med:seizures`
 - `med:subarachnoid-haemorrhage`

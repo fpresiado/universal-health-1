@@ -198,3 +198,20 @@ Method as section 36. The 18 URLs were fetched at ffa6dda and all returned HTTP 
 | https://www.nhs.uk/conditions/neurofibromatosis-type-1/ | 200 | 2025-06-03T08:17:08+00:00 | NHS JSON-LD dateModified/lastReviewed |
 | https://www.nhs.uk/conditions/neurofibromatosis-type-2/ | 200 | 2026-11-30T10:27:16+00:00 | NHS JSON-LD dateModified/lastReviewed |
 | https://www.nhs.uk/conditions/short-sightedness/ | 200 | 2025-12-12T15:26:51+00:00 | NHS JSON-LD dateModified/lastReviewed |
+
+
+## 39. B-GAP batch 185: citation dates and HTTP status (pin 5f76683, 9 URLs for 9 new records)
+
+Method as section 36. The nine URLs were fetched at 5f76683 and all returned HTTP 200. Dates: NHS JSON-LD dateModified or lastReviewed; MedlinePlus 'Last updated'. No published field, so no published-date comparison applies. Union 144 unique URLs across batches 152 to 185.
+
+| URL | HTTP | Extracted date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/neuromusculardisorders.html | 200 | March 15, 2023 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/noise.html | 200 | September 12, 2026 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/norovirusinfections.html | 200 | November 25, 2025 | MedlinePlus "Last updated" |
+| https://www.nhs.uk/conditions/neuromyelitis-optica/ | 200 | 2026-12-04T11:49:41+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/night-terrors/ | 200 | 2025-11-26T09:30:50+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/ | 200 | 2026-09-03T07:24:15+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/non-allergic-rhinitis/ | 200 | 2026-10-19T11:52:21+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/noonan-syndrome/ | 200 | 2026-06-01T14:20:58+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/norovirus/ | 200 | 2025-09-11T11:13:56+00:00 | NHS JSON-LD dateModified/lastReviewed |

@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "ffa6dda",
+ "generated_from_commit": "5f76683",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -6190,8 +6190,10 @@
    "slug": "neuromyelitis-optica",
    "name": "Neuromyelitis optica (NMO)",
    "url": "https://www.nhs.uk/conditions/neuromyelitis-optica/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:neuromyelitis-optica-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6202,8 +6204,10 @@
    "slug": "night-terrors",
    "name": "Night terrors and nightmares",
    "url": "https://www.nhs.uk/conditions/night-terrors/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:night-terrors-nightmares-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6214,8 +6218,10 @@
    "slug": "non-alcoholic-fatty-liver-disease",
    "name": "Non-alcoholic fatty liver disease (NAFLD)",
    "url": "https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:non-alcoholic-fatty-liver-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6226,13 +6232,12 @@
    "slug": "non-allergic-rhinitis",
    "name": "Non-allergic rhinitis",
    "url": "https://www.nhs.uk/conditions/non-allergic-rhinitis/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:allergic-rhinitis",
-    "med:allergic-rhinitis-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:non-allergic-rhinitis-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "blood and immune system"
   },
@@ -6288,8 +6293,10 @@
    "slug": "noonan-syndrome",
    "name": "Noonan syndrome",
    "url": "https://www.nhs.uk/conditions/noonan-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:noonan-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6300,8 +6307,10 @@
    "slug": "norovirus",
    "name": "Norovirus (vomiting bug)",
    "url": "https://www.nhs.uk/conditions/norovirus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:norovirus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21444,8 +21453,10 @@
    "slug": "neuromusculardisorders",
    "name": "Neuromuscular Disorders",
    "url": "https://medlineplus.gov/neuromusculardisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:neuromuscular-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21470,8 +21481,10 @@
    "slug": "noise",
    "name": "Noise",
    "url": "https://medlineplus.gov/noise.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:noise-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21496,8 +21509,10 @@
    "slug": "norovirusinfections",
    "name": "Norovirus Infections",
    "url": "https://medlineplus.gov/norovirusinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:norovirus-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24297,7 +24312,8 @@
    "manual_alias_records": [],
    "title_candidates": [
     "med:alcohol-related-liver-disease-nhs",
-    "med:liver-disease-nhs"
+    "med:liver-disease-nhs",
+    "med:non-alcoholic-fatty-liver-disease-nhs"
    ],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"

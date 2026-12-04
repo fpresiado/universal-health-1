@@ -47,7 +47,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (45 claims)
+## blood test (46 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -55,6 +55,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ldl-bad-cholesterol-medlineplus` / `ldl-c6-test`
 - `med:digeorge-syndrome-nhs` / `dg-c4-diagnosis`
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
+- `med:noonan-syndrome-nhs` / `noo-test`
 - `med:fungal-nail-infection-nhs` / `fn-n-tablets`
 - `med:laryngitis-nhs` / `lar-n-gp`
 - `med:animal-and-human-bites` / `ah-c4-blood`
@@ -321,11 +322,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## stool test (1 claims)
 - `med:lactose-intolerance-medlineplus-nhs` / `li-m-test`
 
-## ultrasound (32 claims)
+## ultrasound (33 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
+- `med:noonan-syndrome-nhs` / `noo-prenatal`
 - `med:oesophageal-atresia-nhs` / `oa-diag`
 - `med:hyperparathyroidism-nhs` / `hpt-n-scans`
 - `med:gallstones` / `gs-nice-investigation`

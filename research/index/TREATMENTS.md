@@ -193,7 +193,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:urinary-tract-infection` / `uti-c2-symptoms`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
 
-## cbt (9 claims)
+## cbt (10 claims)
 - `med:depression` / `dep-c7-treatment-overview`
 - `med:generalised-anxiety-disorder` / `gad-c6-treatment-overview`
 - `med:insomnia-medlineplus-nhs` / `ins-n-cbt`
@@ -203,6 +203,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sleep-paralysis-nhs` / `sp-c4-cbt`
 - `med:dyspraxia-in-adults-nhs` / `dysp-c8-talk`
 - `med:migraine` / `mig-c8-prevention-self-care`
+- `med:night-terrors-nightmares-nhs` / `nt-cbt`
 
 ## chemotherapy (65 claims)
 - `med:hair-loss-medlineplus` / `hl-c3-meds`
@@ -271,7 +272,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 - `med:ovarian-disorders-medlineplus` / `od-cancer`
 
-## cognitive behavioural therapy (9 claims)
+## cognitive behavioural therapy (10 claims)
 - `med:depression` / `dep-c7-treatment-overview`
 - `med:generalised-anxiety-disorder` / `gad-c6-treatment-overview`
 - `med:generalised-anxiety-disorder` / `gad-g2-cbt-or-relaxation`
@@ -281,9 +282,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sleep-paralysis-nhs` / `sp-c4-cbt`
 - `med:dyspraxia-in-adults-nhs` / `dysp-c8-talk`
 - `med:migraine` / `mig-c8-prevention-self-care`
+- `med:night-terrors-nightmares-nhs` / `nt-cbt`
 
-## counselling (16 claims)
+## counselling (20 claims)
 - `med:birth-defects` / `birth-defects-coverage`
+- `med:noonan-syndrome-nhs` / `noo-counsel`
+- `med:noonan-syndrome-nhs` / `noonan-syndrome-nhs-coverage`
 - `med:epidermolysis-bullosa-nhs` / `eb-c7-counsel`
 - `med:menieres-disease-nhs` / `mn-counsel`
 - `med:menieres-disease-nhs` / `menieres-disease-nhs-coverage`
@@ -293,6 +297,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:limb-loss-medlineplus` / `limb-m-help`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `charcot-marie-tooth-disease-medlineplus-nhs-coverage`
 - `med:huntingtons-disease-medlineplus-nhs` / `hd-m-counsel`
+- `med:night-terrors-nightmares-nhs` / `nt-trauma`
+- `med:night-terrors-nightmares-nhs` / `night-terrors-nightmares-nhs-coverage`
 - `med:living-with-cancer-medlineplus` / `living-with-cancer-medlineplus-coverage`
 - `med:hearing-loss` / `hl-c5-treatment-and-rehabilitation`
 - `med:hearing-loss` / `hl-c6-prevention`
@@ -554,7 +560,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c2-mechanism`
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 
-## lifestyle changes (40 claims)
+## lifestyle changes (44 claims)
 - `med:blood-pressure-medicines` / `bpm-c3-medicine`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
 - `med:cholesterol-medicines` / `cm-c3-lifestyle`
@@ -576,6 +582,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cirrhosis-medlineplus-nhs` / `cir-n-c7-life`
 - `med:liver-disease-nhs` / `ld-n-treat`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c6-when-to-seek-help`
+- `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-linked`
+- `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-progress`
+- `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-specialist`
+- `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-risk`
 - `med:atherosclerosis-medlineplus-nhs` / `ath-c6-nhs-risk`
 - `med:kidney-cysts-medlineplus` / `kc-c7-treat`
 - `med:erectile-dysfunction` / `ed-c2-lifestyle`
@@ -704,7 +714,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (276 claims)
+## surgery (277 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -791,6 +801,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hernia-nhs` / `hn-n-options`
 - `med:hiatus-hernia-nhs` / `hh-n-gord`
 - `med:hirschsprungs-disease-nhs` / `hir-n-picked`
+- `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-weight`
 - `med:piles-haemorrhoids-nhs` / `pil-n-surg`
 - `med:umbilical-hernia-nhs` / `uh-n-surg`
 - `med:umbilical-hernia-nhs` / `uh-n-anaes`
@@ -982,7 +993,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ovarian-disorders-medlineplus` / `od-cancer`
 - `med:vaginal-bleeding` / `vb-c4-treatment`
 
-## transplant (39 claims)
+## transplant (41 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
 - `med:heart-transplantation-medlineplus` / `ht-c1-donor`
 - `med:heart-transplantation-medlineplus` / `ht-c4-risks`
@@ -998,6 +1009,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:liver-transplantation-medlineplus` / `lt-m-child`
 - `med:liver-transplantation-medlineplus` / `lt-m-drugs`
 - `med:liver-transplantation-medlineplus` / `liver-transplantation-medlineplus-coverage`
+- `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-transplant`
+- `med:non-alcoholic-fatty-liver-disease-nhs` / `non-alcoholic-fatty-liver-disease-nhs-coverage`
 - `med:bone-marrow-transplantation-medlineplus` / `bmt-c2-define`
 - `med:bone-marrow-transplantation-medlineplus` / `bmt-c3-prep`
 - `med:organ-transplantation-medlineplus` / `ot-def`

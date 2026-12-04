@@ -238,3 +238,17 @@ Sampling: five claims per batch, read against the full cached page text. Batch 1
 | 184 | neuroblastoma-medlineplus | nb-age | MedlinePlus: neuroblastoma often begins in early childhood | Neuroblastoma often begins in early childhood. | faithful |
 
 Result: 15 claims read manually, 15 faithful, 0 mismatches. Mismatches reported to B: none.
+
+## 30. B-GAP batch 185: claims read manually by agent A (pin 5f76683, 9 new records)
+
+Sampling: five claims, one from each of five of the nine records (noonan-syndrome, non-allergic-rhinitis, noise, norovirus-infections, neuromyelitis-optica). The other four records (norovirus-nhs, neuromuscular-disorders, night-terrors-nightmares, non-alcoholic-fatty-liver-disease) were not sampled in this pass and are listed for the widened sample below. Each claim was read against the full cached page text.
+
+| Batch | Record | Claim id | Claim (short) | Page sentence (full cached page text) | Verdict |
+|---|---|---|---|---|---|
+| 185 | noonan-syndrome-nhs | noo-cure | NHS: no cure currently; treatments can help | There's currently no cure but there are treatments that can help. | faithful |
+| 185 | non-allergic-rhinitis-nhs | nar-harm | NHS: non-allergic rhinitis is not harmful but can affect life | Non-allergic rhinitis is not harmful, but it can affect your life. | faithful |
+| 185 | noise-medlineplus | noi-80db | MedlinePlus: hazardous sound levels are louder than 80 decibels | Hazardous sound levels are louder than 80 decibels. | faithful |
+| 185 | norovirus-infections-medlineplus | nvi-med | MedlinePlus: no specific medicine to treat norovirus infections | There is no specific medicine to treat norovirus infections. | faithful |
+| 185 | neuromyelitis-optica-nhs | nmo-cure | NHS: no cure for NMO; treatments can help manage symptoms | There's no cure, but treatments can help manage the symptoms. | faithful |
+
+Result: 5 claims read manually, 5 faithful, 0 mismatches. Mismatches reported to B: none.

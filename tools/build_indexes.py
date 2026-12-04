@@ -208,6 +208,7 @@ DUPLICATE_PAIRS = [
     ("med:gonorrhoea-nhs", "med:gonorrhoea-who", "X-277"),
     ("med:menieres-disease-nhs", "med:menieres-disease-medlineplus", "X-285"),
     ("med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus", "med:chronic-fatigue-syndrome-nhs", "X-286"),
+    ("med:norovirus-nhs", "med:norovirus-infections-medlineplus", "X-297"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -369,6 +370,17 @@ RELATED_PAIRS = [
     ("med:nasal-polyps-nhs", "med:sinusitis-acute", "X-294"),
     ("med:menieres-disease-nhs", "med:labyrinthitis-nhs", "X-295"),
     ("med:nail-diseases-medlineplus", "med:fungal-nail-infection-nhs", "X-296"),
+    ("med:non-allergic-rhinitis-nhs", "med:allergic-rhinitis-nhs", "X-298"),
+    ("med:non-allergic-rhinitis-nhs", "med:hay-fever-nhs", "X-299"),
+    ("med:noise-medlineplus", "med:occupational-noise-hearing", "X-300"),
+    ("med:noise-medlineplus", "med:hearing-loss", "X-301"),
+    ("med:norovirus-infections-medlineplus", "med:gastroenteritis-medlineplus", "X-302"),
+    ("med:norovirus-nhs", "med:diarrhoea", "X-303"),
+    ("med:neuromuscular-disorders-medlineplus", "med:motor-neurone-disease-nhs", "X-304"),
+    ("med:neuromyelitis-optica-nhs", "med:multiple-sclerosis", "X-305"),
+    ("med:night-terrors-nightmares-nhs", "med:sleep-disorders-medlineplus", "X-306"),
+    ("med:night-terrors-nightmares-nhs", "med:sleep-paralysis-nhs", "X-307"),
+    ("med:neuromuscular-disorders-medlineplus", "med:muscular-dystrophy-medlineplus", "X-308"),
 ]
 
 

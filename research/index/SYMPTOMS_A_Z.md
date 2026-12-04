@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## anxiety (62 claims)
+## anxiety (63 claims)
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
 - `med:acne` / `ac-c2-symptoms-and-types`
 - `med:labyrinthitis-nhs` / `lab-n-rehab`
@@ -61,6 +61,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dyspraxia-in-adults-nhs` / `dysp-c9-exercise`
 - `med:face-blindness-nhs` / `fb-c6-mental`
 - `med:migraine` / `mig-c4-causes-triggers`
+- `med:night-terrors-nightmares-nhs` / `nt-cbt`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 - `med:living-with-cancer-medlineplus` / `liv-c4-support`
 - `med:pregnancy-care-overview` / `preg-c2-nhs-topics`
@@ -336,12 +337,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cough` / `cou-c2-gp`
 - `med:cough` / `cou-c3-scope`
 
-## diarrhea (3 claims)
+## diarrhea (4 claims)
 - `med:malabsorption-syndromes-medlineplus` / `mal-m-symp`
 - `med:chagas-disease-medlineplus` / `ch-early`
 - `med:malaria-medlineplus` / `mal-m-symp`
+- `med:norovirus-infections-medlineplus` / `nvi-symp`
 
-## diarrhoea (63 claims)
+## diarrhoea (64 claims)
 - `med:children-new-threats-who` / `who-causes`
 - `med:fungal-nail-infection-nhs` / `fn-n-se`
 - `med:shock` / `shk-c2-hypovolaemic`
@@ -394,6 +396,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:legionnaires-disease-medlineplus-nhs` / `leg-m-symp`
 - `med:leptospirosis-nhs` / `lep-n-symptoms`
 - `med:measles` / `ms-c4-complications`
+- `med:norovirus-nhs` / `nvn-diarr`
 - `med:kidney-infection-nhs` / `ki-n-sym`
 - `med:dehydration` / `deh-c3-causes`
 - `med:infant-and-newborn-nutrition` / `inn-c3-allergy`
@@ -523,7 +526,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fatigue-medlineplus` / `fat2-ask`
 - `med:menstruation-medlineplus` / `menst-m-sympt`
 
-## fever (120 claims)
+## fever (121 claims)
 - `med:febrile-seizures` / `fs-c1-definition`
 - `med:fever-under-5s` / `f5-c3-duration`
 - `med:fever-under-5s` / `f5-c4-dehydration`
@@ -602,6 +605,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:meningococcal-disease-medlineplus` / `mening-m-sept`
 - `med:mumps-medlineplus` / `mu-fever`
 - `med:nipah-virus-who` / `nip-c2-symptoms`
+- `med:norovirus-infections-medlineplus` / `nvi-symp`
 - `med:oropouche-virus-disease-who` / `oro-c1-def`
 - `med:plague-medlineplus` / `pl-c4-symptoms`
 - `med:plague-medlineplus` / `pl-c5-septicemic`
@@ -645,7 +649,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fever-medlineplus` / `fev-c5-causes`
 - `med:fever-medlineplus` / `fev-c6-medicine`
 
-## headache (60 claims)
+## headache (61 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-sym`
@@ -671,6 +675,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mpox-nhs-who` / `mp2-c3-symptoms`
 - `med:mumps-medlineplus` / `mu-headache`
 - `med:nipah-virus-who` / `nip-c2-symptoms`
+- `med:norovirus-infections-medlineplus` / `nvi-symp`
 - `med:oropouche-virus-disease-who` / `oro-c1-def`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:tuberculosis` / `tb-c9-emergency`
@@ -716,7 +721,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:drug-reactions` / `dr-c4-skin`
 - `med:itching-medlineplus` / `itch-c4-rash`
 
-## insomnia (10 claims)
+## insomnia (11 claims)
 - `med:insomnia-medlineplus-nhs` / `ins-m-sleep`
 - `med:insomnia-medlineplus-nhs` / `ins-m-type`
 - `med:insomnia-medlineplus-nhs` / `ins-m-secondary`
@@ -726,6 +731,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:insomnia-medlineplus-nhs` / `ins-n-long`
 - `med:insomnia-medlineplus-nhs` / `ins-n-products`
 - `med:insomnia-medlineplus-nhs` / `insomnia-medlineplus-nhs-coverage`
+- `med:night-terrors-nightmares-nhs` / `nt-cbt`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 
 ## itching (32 claims)
@@ -861,7 +867,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-diseases-medlineplus` / `bdis-c3-see`
 - `med:mastitis-nhs` / `mas-n-symp`
 
-## nausea (39 claims)
+## nausea (40 claims)
 - `med:heart-failure` / `hf-c4-symptoms`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:labyrinthitis-nhs` / `lab-n-sym`
@@ -887,6 +893,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:legionnaires-disease-medlineplus-nhs` / `leg-m-symp`
 - `med:meningitis-medlineplus` / `men-c5-symptoms`
 - `med:meningococcal-disease-medlineplus` / `mening-m-symp`
+- `med:norovirus-infections-medlineplus` / `nvi-symp`
 - `med:opioids-and-opioid-use-disorder` / `oou-c1-types`
 - `med:dizziness-and-vertigo-medlineplus` / `dzv-c5-other`
 - `med:hydrocephalus-medlineplus-nhs` / `hyd-m-sym`
@@ -922,7 +929,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (372 claims)
+## pain (374 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1035,6 +1042,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:leptospirosis-nhs` / `lep-n-symptoms`
 - `med:long-covid-medlineplus-nhs` / `lc-n-symp`
 - `med:lyme-disease-medlineplus` / `lyme-m-ptlds`
+- `med:norovirus-infections-medlineplus` / `nvi-symp`
 - `med:oral-thrush-nhs` / `thrush-n-adult-other`
 - `med:oral-thrush-nhs` / `thrush-n-gp`
 - `med:oropouche-virus-disease-who` / `oro-c1-def`
@@ -1172,6 +1180,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c4-causes-triggers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:movement-disorders-medlineplus` / `move-m-treat`
+- `med:neuromuscular-disorders-medlineplus` / `nmd-symp`
 - `med:parkinsons-disease` / `pd-c1-definition`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 - `med:autonomic-nervous-system-disorders-medlineplus` / `ans-c1-parts`
@@ -1555,7 +1564,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:movement-disorders-medlineplus` / `move-m-tremor`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 
-## vomiting (55 claims)
+## vomiting (57 claims)
 - `med:common-infant-and-newborn-problems` / `cin-c1-common`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:motion-sickness-medlineplus-nhs` / `mot-m-start`
@@ -1593,6 +1602,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:meningitis-medlineplus` / `men-c5-symptoms`
 - `med:meningococcal-disease-medlineplus` / `mening-m-symp`
 - `med:meningococcal-disease-medlineplus` / `mening-m-sept`
+- `med:norovirus-infections-medlineplus` / `nvi-symp`
+- `med:norovirus-nhs` / `nvn-diarr`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:dizziness-and-vertigo-medlineplus` / `dzv-c5-other`
 - `med:hydrocephalus-medlineplus-nhs` / `hyd-m-sym`
@@ -1612,7 +1623,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginger` / `gi-c1-pregnancy-nausea`
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 
-## weight loss (24 claims)
+## weight loss (25 claims)
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
 - `med:diabetes-medicines` / `dm-c2-treat`
 - `med:diabetes-type-2` / `t2d-c6-lifestyle`
@@ -1620,6 +1631,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:addison-disease-medlineplus` / `ad-c4-symptoms`
 - `med:malabsorption-syndromes-medlineplus` / `mal-m-symp`
 - `med:helicobacter-pylori-infections-medlineplus` / `hp-c6-other`
+- `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-weight`
 - `med:hemochromatosis-medlineplus` / `hc-c5-sym`
 - `med:cryptosporidiosis-medlineplus` / `crypto-c5-symptoms`
 - `med:giardia-infections-medlineplus` / `gia-c4-weight`

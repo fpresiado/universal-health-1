@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (62 claims)
+## 111 (63 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -48,6 +48,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mallet-finger-nhs` / `mf-n-urgent`
 - `med:epilepsy` / `ep-c8-emergency`
 - `med:migraine` / `mig-c9-urgent-and-emergency`
+- `med:neuromyelitis-optica-nhs` / `nmo-urgent`
 - `med:bowel-cancer` / `bo-c3-urgent-advice`
 - `med:mucositis-nhs` / `mu-urgent`
 - `med:mucositis-nhs` / `mucositis-nhs-coverage`
@@ -252,7 +253,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (66 claims)
+## urgent (68 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -301,6 +302,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:epilepsy` / `ep-c8-emergency`
 - `med:guillain-barre-nhs` / `gbs2-c1-serious`
 - `med:migraine` / `mig-c9-urgent-and-emergency`
+- `med:neuromyelitis-optica-nhs` / `nmo-urgent`
+- `med:neuromyelitis-optica-nhs` / `neuromyelitis-optica-nhs-coverage`
 - `med:prostate-cancer` / `pc-c2-symptoms`
 - `med:hearing-loss` / `hl-c4-when-to-seek-help`
 - `med:blepharitis-nhs` / `blepharitis-nhs-coverage`

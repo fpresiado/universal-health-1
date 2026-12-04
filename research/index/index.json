@@ -5221,6 +5221,16 @@
    "title": "Neurofibromatosis type 2 (NF2) (NHS)"
   },
   {
+   "file": "research/records/neurological/med-neuromuscular-disorders-medlineplus.json",
+   "record": "med:neuromuscular-disorders-medlineplus",
+   "title": "Neuromuscular Disorders (MedlinePlus)"
+  },
+  {
+   "file": "research/records/neurological/med-neuromyelitis-optica-nhs.json",
+   "record": "med:neuromyelitis-optica-nhs",
+   "title": "Neuromyelitis optica (NMO) (NHS)"
+  },
+  {
    "file": "research/records/adolescent-paediatric/med-newborn-mortality.json",
    "record": "med:newborn-mortality",
    "title": "Newborn mortality"
@@ -5246,14 +5256,34 @@
    "title": "NHS Health Check: purpose and age range (NHS)"
   },
   {
+   "file": "research/records/neurological/med-night-terrors-nightmares-nhs.json",
+   "record": "med:night-terrors-nightmares-nhs",
+   "title": "Night terrors and nightmares (NHS)"
+  },
+  {
    "file": "research/records/infectious-disease/med-nipah-virus-who.json",
    "record": "med:nipah-virus-who",
    "title": "Nipah virus (WHO fact sheet)"
   },
   {
+   "file": "research/records/environmental-health/med-noise-medlineplus.json",
+   "record": "med:noise-medlineplus",
+   "title": "Noise (MedlinePlus)"
+  },
+  {
    "file": "research/records/dental-oral-health/med-noma-who.json",
    "record": "med:noma-who",
    "title": "Noma (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-non-alcoholic-fatty-liver-disease-nhs.json",
+   "record": "med:non-alcoholic-fatty-liver-disease-nhs",
+   "title": "Non-alcoholic fatty liver disease (NAFLD) (NHS)"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-non-allergic-rhinitis-nhs.json",
+   "record": "med:non-allergic-rhinitis-nhs",
+   "title": "Non-allergic rhinitis (NHS)"
   },
   {
    "file": "research/records/oncology/med-non-cancerous-brain-tumours-nhs.json",
@@ -5269,6 +5299,21 @@
    "file": "research/records/preventive-screening/med-noncommunicable-diseases-who.json",
    "record": "med:noncommunicable-diseases-who",
    "title": "Noncommunicable diseases (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/congenital-genetic/med-noonan-syndrome-nhs.json",
+   "record": "med:noonan-syndrome-nhs",
+   "title": "Noonan syndrome (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-norovirus-nhs.json",
+   "record": "med:norovirus-nhs",
+   "title": "Norovirus (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-norovirus-infections-medlineplus.json",
+   "record": "med:norovirus-infections-medlineplus",
+   "title": "Norovirus Infections (MedlinePlus)"
   },
   {
    "file": "research/records/ear-nose-throat/med-nose-injuries-medlineplus.json",
@@ -8284,6 +8329,78 @@
    ]
   },
   {
+   "a": "med:neuromuscular-disorders-medlineplus",
+   "b": "med:motor-neurone-disease-nhs",
+   "reason": "related topic; cross-reference only (X-304)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:neuromuscular-disorders-medlineplus",
+   "b": "med:muscular-dystrophy-medlineplus",
+   "reason": "related topic; cross-reference only (X-308)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:neuromyelitis-optica-nhs",
+   "b": "med:multiple-sclerosis",
+   "reason": "related topic; cross-reference only (X-305)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:night-terrors-nightmares-nhs",
+   "b": "med:sleep-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-306)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:night-terrors-nightmares-nhs",
+   "b": "med:sleep-paralysis-nhs",
+   "reason": "related topic; cross-reference only (X-307)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:noise-medlineplus",
+   "b": "med:hearing-loss",
+   "reason": "related topic; cross-reference only (X-301)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:noise-medlineplus",
+   "b": "med:occupational-noise-hearing",
+   "reason": "related topic; cross-reference only (X-300)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:non-allergic-rhinitis-nhs",
+   "b": "med:allergic-rhinitis-nhs",
+   "reason": "related topic; cross-reference only (X-298)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:non-allergic-rhinitis-nhs",
+   "b": "med:hay-fever-nhs",
+   "reason": "related topic; cross-reference only (X-299)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:norovirus-infections-medlineplus",
+   "b": "med:gastroenteritis-medlineplus",
+   "reason": "related topic; cross-reference only (X-302)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:norovirus-nhs",
+   "b": "med:diarrhoea",
+   "reason": "related topic; cross-reference only (X-303)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:norovirus-nhs",
+   "b": "med:norovirus-infections-medlineplus",
+   "reason": "duplicate topic; both kept (X-297)",
+   "shared_sources": []
+  },
+  {
    "a": "med:nose-injuries-medlineplus",
    "b": "med:broken-nose-nhs",
    "reason": "related topic; cross-reference only (X-244)",
@@ -8739,6 +8856,10 @@
    {
     "claim": "mig-c9-urgent-and-emergency",
     "record": "med:migraine"
+   },
+   {
+    "claim": "nmo-urgent",
+    "record": "med:neuromyelitis-optica-nhs"
    },
    {
     "claim": "bo-c3-urgent-advice",
@@ -9723,6 +9844,14 @@
     "record": "med:migraine"
    },
    {
+    "claim": "nmo-urgent",
+    "record": "med:neuromyelitis-optica-nhs"
+   },
+   {
+    "claim": "neuromyelitis-optica-nhs-coverage",
+    "record": "med:neuromyelitis-optica-nhs"
+   },
+   {
     "claim": "pc-c2-symptoms",
     "record": "med:prostate-cancer"
    },
@@ -9919,6 +10048,7 @@
    "med:neurofibromatosis-medlineplus",
    "med:neurofibromatosis-type-1-nhs",
    "med:neurofibromatosis-type-2-nhs",
+   "med:noonan-syndrome-nhs",
    "med:oesophageal-atresia-nhs",
    "med:osteogenesis-imperfecta-medlineplus",
    "med:restricted-growth-nhs",
@@ -10010,6 +10140,7 @@
    "med:menieres-disease-nhs",
    "med:motion-sickness-medlineplus-nhs",
    "med:nasal-polyps-nhs",
+   "med:non-allergic-rhinitis-nhs",
    "med:nose-injuries-medlineplus",
    "med:nosebleed-nhs",
    "med:otosclerosis-nhs"
@@ -10116,6 +10247,7 @@
    "med:electromagnetic-fields-medlineplus",
    "med:indoor-air-pollution-medlineplus",
    "med:molds-medlineplus",
+   "med:noise-medlineplus",
    "med:oil-spills-medlineplus",
    "med:ozone-medlineplus",
    "med:wildfires-medlineplus-who"
@@ -10225,6 +10357,7 @@
    "med:mycotoxins-who",
    "med:natural-toxins-who",
    "med:nausea-and-vomiting-medlineplus",
+   "med:non-alcoholic-fatty-liver-disease-nhs",
    "med:ostomy-medlineplus",
    "med:piles-haemorrhoids-nhs",
    "med:reflux-in-children",
@@ -10511,6 +10644,8 @@
    "med:neglected-tropical-diseases",
    "med:neonatal-herpes",
    "med:nipah-virus-who",
+   "med:norovirus-infections-medlineplus",
+   "med:norovirus-nhs",
    "med:onchocerciasis-who",
    "med:one-health-who",
    "med:oral-thrush-nhs",
@@ -10800,6 +10935,9 @@
    "med:myalgic-encephalomyelitis-chronic-fatigue-syndrome-medlineplus",
    "med:myasthenia-gravis-medlineplus",
    "med:narcolepsy-nhs",
+   "med:neuromuscular-disorders-medlineplus",
+   "med:neuromyelitis-optica-nhs",
+   "med:night-terrors-nightmares-nhs",
    "med:parkinsons-disease",
    "med:seizures",
    "med:subarachnoid-haemorrhage"
@@ -13103,6 +13241,34 @@
     "record": "med:neurofibromatosis-type-2-nhs"
    },
    {
+    "claim": "noo-cause",
+    "record": "med:noonan-syndrome-nhs"
+   },
+   {
+    "claim": "noo-risk",
+    "record": "med:noonan-syndrome-nhs"
+   },
+   {
+    "claim": "noo-test",
+    "record": "med:noonan-syndrome-nhs"
+   },
+   {
+    "claim": "noo-school",
+    "record": "med:noonan-syndrome-nhs"
+   },
+   {
+    "claim": "noo-checks",
+    "record": "med:noonan-syndrome-nhs"
+   },
+   {
+    "claim": "noo-paed",
+    "record": "med:noonan-syndrome-nhs"
+   },
+   {
+    "claim": "noonan-syndrome-nhs-coverage",
+    "record": "med:noonan-syndrome-nhs"
+   },
+   {
     "claim": "oa-feed",
     "record": "med:oesophageal-atresia-nhs"
    },
@@ -13955,6 +14121,10 @@
     "record": "med:neglected-tropical-diseases"
    },
    {
+    "claim": "nvi-serious",
+    "record": "med:norovirus-infections-medlineplus"
+   },
+   {
     "claim": "thrush-n-treat",
     "record": "med:oral-thrush-nhs"
    },
@@ -14289,6 +14459,18 @@
    {
     "claim": "msa-cause",
     "record": "med:multiple-system-atrophy-nhs"
+   },
+   {
+    "claim": "nt-age",
+    "record": "med:night-terrors-nightmares-nhs"
+   },
+   {
+    "claim": "nt-help",
+    "record": "med:night-terrors-nightmares-nhs"
+   },
+   {
+    "claim": "nt-cbt",
+    "record": "med:night-terrors-nightmares-nhs"
    },
    {
     "claim": "par-g-not-covered-phase3",
@@ -15203,6 +15385,14 @@
    {
     "claim": "ntd-diag",
     "record": "med:neural-tube-defects-medlineplus"
+   },
+   {
+    "claim": "noo-prenatal",
+    "record": "med:noonan-syndrome-nhs"
+   },
+   {
+    "claim": "noo-counsel",
+    "record": "med:noonan-syndrome-nhs"
    },
    {
     "claim": "oa-swallow",
@@ -17113,6 +17303,10 @@
     "record": "med:measles"
    },
    {
+    "claim": "nvi-serious",
+    "record": "med:norovirus-infections-medlineplus"
+   },
+   {
     "claim": "thrush-n-common",
     "record": "med:oral-thrush-nhs"
    },
@@ -17621,6 +17815,10 @@
    {
     "claim": "neurofibromatosis-type-1-nhs-coverage",
     "record": "med:neurofibromatosis-type-1-nhs"
+   },
+   {
+    "claim": "noo-prenatal",
+    "record": "med:noonan-syndrome-nhs"
    },
    {
     "claim": "ac-c3-causes-and-myths",
@@ -19123,6 +19321,10 @@
    {
     "claim": "mg-who",
     "record": "med:myasthenia-gravis-medlineplus"
+   },
+   {
+    "claim": "nmo-risk",
+    "record": "med:neuromyelitis-optica-nhs"
    },
    {
     "claim": "pd-c3-onset-and-sex",
@@ -20697,6 +20899,15 @@
    "title": "Neurofibromatosis type 2 (NF2) (NHS)"
   },
   {
+   "claims": 16,
+   "file": "research/records/congenital-genetic/med-noonan-syndrome-nhs.json",
+   "folder": "congenital-genetic",
+   "id": "med:noonan-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Noonan syndrome (NHS)"
+  },
+  {
    "claims": 11,
    "file": "research/records/congenital-genetic/med-oesophageal-atresia-nhs.json",
    "folder": "congenital-genetic",
@@ -21460,6 +21671,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Nasal polyps (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/ear-nose-throat/med-non-allergic-rhinitis-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:non-allergic-rhinitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Non-allergic rhinitis (NHS)"
   },
   {
    "claims": 7,
@@ -22324,6 +22544,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Molds (MedlinePlus)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/environmental-health/med-noise-medlineplus.json",
+   "folder": "environmental-health",
+   "id": "med:noise-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Noise (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -23235,6 +23464,15 @@
    "title": "Nausea and Vomiting (MedlinePlus)"
   },
   {
+   "claims": 14,
+   "file": "research/records/gastrointestinal/med-non-alcoholic-fatty-liver-disease-nhs.json",
+   "folder": "gastrointestinal",
+   "id": "med:non-alcoholic-fatty-liver-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Non-alcoholic fatty liver disease (NAFLD) (NHS)"
+  },
+  {
    "claims": 8,
    "file": "research/records/gastrointestinal/med-ostomy-medlineplus.json",
    "folder": "gastrointestinal",
@@ -23919,7 +24157,7 @@
    "title": "Medical Ethics (MedlinePlus)"
   },
   {
-   "claims": 7,
+   "claims": 6,
    "file": "research/records/health-systems/med-medicare-medlineplus.json",
    "folder": "health-systems",
    "id": "med:medicare-medlineplus",
@@ -25627,6 +25865,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Nipah virus (WHO fact sheet)"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-norovirus-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:norovirus-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Norovirus Infections (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/infectious-disease/med-norovirus-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:norovirus-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Norovirus (NHS)"
   },
   {
    "claims": 7,
@@ -28066,6 +28322,33 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Narcolepsy (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/neurological/med-neuromuscular-disorders-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:neuromuscular-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Neuromuscular Disorders (MedlinePlus)"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/neurological/med-neuromyelitis-optica-nhs.json",
+   "folder": "neurological",
+   "id": "med:neuromyelitis-optica-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Neuromyelitis optica (NMO) (NHS)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/neurological/med-night-terrors-nightmares-nhs.json",
+   "folder": "neurological",
+   "id": "med:night-terrors-nightmares-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Night terrors and nightmares (NHS)"
   },
   {
    "claims": 15,
@@ -31715,6 +31998,10 @@
     "record": "med:migraine"
    },
    {
+    "claim": "nt-cbt",
+    "record": "med:night-terrors-nightmares-nhs"
+   },
+   {
     "claim": "pd-c4-symptoms",
     "record": "med:parkinsons-disease"
    },
@@ -32775,6 +33062,10 @@
    {
     "claim": "mal-m-symp",
     "record": "med:malaria-medlineplus"
+   },
+   {
+    "claim": "nvi-symp",
+    "record": "med:norovirus-infections-medlineplus"
    }
   ],
   "diarrhoea": [
@@ -32985,6 +33276,10 @@
    {
     "claim": "ms-c4-complications",
     "record": "med:measles"
+   },
+   {
+    "claim": "nvn-diarr",
+    "record": "med:norovirus-nhs"
    },
    {
     "claim": "ki-n-sym",
@@ -33789,6 +34084,10 @@
     "record": "med:nipah-virus-who"
    },
    {
+    "claim": "nvi-symp",
+    "record": "med:norovirus-infections-medlineplus"
+   },
+   {
     "claim": "oro-c1-def",
     "record": "med:oropouche-virus-disease-who"
    },
@@ -34059,6 +34358,10 @@
     "record": "med:nipah-virus-who"
    },
    {
+    "claim": "nvi-symp",
+    "record": "med:norovirus-infections-medlineplus"
+   },
+   {
     "claim": "oro-c1-def",
     "record": "med:oropouche-virus-disease-who"
    },
@@ -34265,6 +34568,10 @@
    {
     "claim": "insomnia-medlineplus-nhs-coverage",
     "record": "med:insomnia-medlineplus-nhs"
+   },
+   {
+    "claim": "nt-cbt",
+    "record": "med:night-terrors-nightmares-nhs"
    },
    {
     "claim": "pd-c4-symptoms",
@@ -34881,6 +35188,10 @@
     "record": "med:meningococcal-disease-medlineplus"
    },
    {
+    "claim": "nvi-symp",
+    "record": "med:norovirus-infections-medlineplus"
+   },
+   {
     "claim": "oou-c1-types",
     "record": "med:opioids-and-opioid-use-disorder"
    },
@@ -35461,6 +35772,10 @@
     "record": "med:lyme-disease-medlineplus"
    },
    {
+    "claim": "nvi-symp",
+    "record": "med:norovirus-infections-medlineplus"
+   },
+   {
     "claim": "thrush-n-adult-other",
     "record": "med:oral-thrush-nhs"
    },
@@ -36007,6 +36322,10 @@
    {
     "claim": "move-m-treat",
     "record": "med:movement-disorders-medlineplus"
+   },
+   {
+    "claim": "nmd-symp",
+    "record": "med:neuromuscular-disorders-medlineplus"
    },
    {
     "claim": "pd-c1-definition",
@@ -37639,6 +37958,14 @@
     "record": "med:meningococcal-disease-medlineplus"
    },
    {
+    "claim": "nvi-symp",
+    "record": "med:norovirus-infections-medlineplus"
+   },
+   {
+    "claim": "nvn-diarr",
+    "record": "med:norovirus-nhs"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -37739,6 +38066,10 @@
    {
     "claim": "hp-c6-other",
     "record": "med:helicobacter-pylori-infections-medlineplus"
+   },
+   {
+    "claim": "nafld-weight",
+    "record": "med:non-alcoholic-fatty-liver-disease-nhs"
    },
    {
     "claim": "hc-c5-sym",
@@ -38188,6 +38519,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:noonan-syndrome-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:oesophageal-atresia-nhs",
    "term": "NHS"
   },
@@ -38536,6 +38871,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:non-allergic-rhinitis-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:nose-injuries-medlineplus",
    "term": "MedlinePlus"
   },
@@ -38857,6 +39196,10 @@
   },
   {
    "record": "med:molds-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:noise-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -39254,6 +39597,14 @@
   {
    "record": "med:nausea-and-vomiting-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:non-alcoholic-fatty-liver-disease-nhs",
+   "term": "NAFLD"
+  },
+  {
+   "record": "med:non-alcoholic-fatty-liver-disease-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:ostomy-medlineplus",
@@ -40286,6 +40637,14 @@
   {
    "record": "med:nipah-virus-who",
    "term": "WHO fact sheet"
+  },
+  {
+   "record": "med:norovirus-infections-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:norovirus-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:onchocerciasis-who",
@@ -41369,6 +41728,22 @@
   },
   {
    "record": "med:narcolepsy-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:neuromuscular-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:neuromyelitis-optica-nhs",
+   "term": "NMO"
+  },
+  {
+   "record": "med:neuromyelitis-optica-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:night-terrors-nightmares-nhs",
    "term": "NHS"
   },
   {
@@ -42871,6 +43246,10 @@
     "record": "med:edwards-syndrome-nhs"
    },
    {
+    "claim": "noo-test",
+    "record": "med:noonan-syndrome-nhs"
+   },
+   {
     "claim": "fn-n-tablets",
     "record": "med:fungal-nail-infection-nhs"
    },
@@ -43809,6 +44188,10 @@
    {
     "claim": "edw-c7-combined",
     "record": "med:edwards-syndrome-nhs"
+   },
+   {
+    "claim": "noo-prenatal",
+    "record": "med:noonan-syndrome-nhs"
    },
    {
     "claim": "oa-diag",
@@ -44795,6 +45178,10 @@
    {
     "claim": "mig-c8-prevention-self-care",
     "record": "med:migraine"
+   },
+   {
+    "claim": "nt-cbt",
+    "record": "med:night-terrors-nightmares-nhs"
    }
   ],
   "chemotherapy": [
@@ -45095,12 +45482,24 @@
    {
     "claim": "mig-c8-prevention-self-care",
     "record": "med:migraine"
+   },
+   {
+    "claim": "nt-cbt",
+    "record": "med:night-terrors-nightmares-nhs"
    }
   ],
   "counselling": [
    {
     "claim": "birth-defects-coverage",
     "record": "med:birth-defects"
+   },
+   {
+    "claim": "noo-counsel",
+    "record": "med:noonan-syndrome-nhs"
+   },
+   {
+    "claim": "noonan-syndrome-nhs-coverage",
+    "record": "med:noonan-syndrome-nhs"
    },
    {
     "claim": "eb-c7-counsel",
@@ -45137,6 +45536,14 @@
    {
     "claim": "hd-m-counsel",
     "record": "med:huntingtons-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "nt-trauma",
+    "record": "med:night-terrors-nightmares-nhs"
+   },
+   {
+    "claim": "night-terrors-nightmares-nhs-coverage",
+    "record": "med:night-terrors-nightmares-nhs"
    },
    {
     "claim": "living-with-cancer-medlineplus-coverage",
@@ -46223,6 +46630,22 @@
     "record": "med:gastro-oesophageal-reflux-disease"
    },
    {
+    "claim": "nafld-linked",
+    "record": "med:non-alcoholic-fatty-liver-disease-nhs"
+   },
+   {
+    "claim": "nafld-progress",
+    "record": "med:non-alcoholic-fatty-liver-disease-nhs"
+   },
+   {
+    "claim": "nafld-specialist",
+    "record": "med:non-alcoholic-fatty-liver-disease-nhs"
+   },
+   {
+    "claim": "nafld-risk",
+    "record": "med:non-alcoholic-fatty-liver-disease-nhs"
+   },
+   {
     "claim": "ath-c6-nhs-risk",
     "record": "med:atherosclerosis-medlineplus-nhs"
    },
@@ -47039,6 +47462,10 @@
    {
     "claim": "hir-n-picked",
     "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
+    "claim": "nafld-weight",
+    "record": "med:non-alcoholic-fatty-liver-disease-nhs"
    },
    {
     "claim": "pil-n-surg",
@@ -47861,6 +48288,14 @@
    {
     "claim": "liver-transplantation-medlineplus-coverage",
     "record": "med:liver-transplantation-medlineplus"
+   },
+   {
+    "claim": "nafld-transplant",
+    "record": "med:non-alcoholic-fatty-liver-disease-nhs"
+   },
+   {
+    "claim": "non-alcoholic-fatty-liver-disease-nhs-coverage",
+    "record": "med:non-alcoholic-fatty-liver-disease-nhs"
    },
    {
     "claim": "bmt-c2-define",
