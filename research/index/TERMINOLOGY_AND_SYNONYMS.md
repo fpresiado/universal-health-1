@@ -267,6 +267,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:earthquakes-medlineplus`
 - MedlinePlus — `med:eating-disorders-medlineplus`
 - MedlinePlus — `med:ebola-medlineplus`
+- MedlinePlus — `med:ehlers-danlos-syndrome-medlineplus`
 - MedlinePlus — `med:elbow-injuries-and-disorders-medlineplus`
 - MedlinePlus — `med:electrical-injuries-medlineplus`
 - MedlinePlus — `med:electromagnetic-fields-medlineplus`
@@ -298,6 +299,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:fever-medlineplus`
 - MedlinePlus — `med:fifth-disease-medlineplus`
 - MedlinePlus — `med:finger-injuries-and-disorders-medlineplus`
+- MedlinePlus — `med:fire-safety-medlineplus`
 - MedlinePlus — `med:first-aid-medlineplus`
 - MedlinePlus — `med:floods-medlineplus`
 - MedlinePlus — `med:flu-medlineplus`
@@ -401,6 +403,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:interstitial-cystitis-medlineplus`
 - MedlinePlus — `med:interstitial-lung-diseases-medlineplus`
 - MedlinePlus — `med:intestinal-cancer-medlineplus`
+- MedlinePlus — `med:intestinal-obstruction-medlineplus`
 - MedlinePlus — `med:iron-medlineplus`
 - MedlinePlus — `med:ischemic-stroke-medlineplus`
 - MedlinePlus — `med:islet-cell-transplantation-medlineplus`
@@ -480,6 +483,8 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:mpox-medlineplus`
 - MedlinePlus — `med:mri-scans-medlineplus`
 - MedlinePlus — `med:multiple-myeloma-medlineplus`
+- MedlinePlus — `med:mumps-medlineplus`
+- MedlinePlus — `med:muscle-cramps-medlineplus`
 - MedlinePlus — `med:nasal-cancer-medlineplus`
 - MedlinePlus — `med:nose-injuries-medlineplus`
 - MedlinePlus — `med:nuclear-scans-medlineplus`
@@ -617,6 +622,7 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus; NHS pages not found — `med:choking`
 - MERS — `med:mers-nhs`
 - MERS — `med:mers-who`
+- MSA — `med:multiple-system-atrophy-nhs`
 - network meta-analysis — `med:allergic-rhinitis`
 - network meta-analysis — `med:benign-prostatic-hyperplasia-alpha-blockers`
 - NHS — `med:abdominal-pain-adults`
@@ -782,6 +788,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:glomerulonephritis`
 - NHS — `med:glue-ear-nhs`
 - NHS — `med:goitre-nhs`
+- NHS — `med:gonorrhoea-nhs`
 - NHS — `med:granuloma-annulare-nhs`
 - NHS — `med:granulomatosis-with-polyangiitis-nhs`
 - NHS — `med:group-b-strep-nhs`
@@ -792,6 +799,7 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:haemophilia`
 - NHS — `med:haemophilus-influenzae-type-b-hib-nhs`
 - NHS — `med:hamstring-injury-nhs`
+- NHS — `med:hand-foot-mouth-disease-nhs`
 - NHS — `med:hantavirus-nhs`
 - NHS — `med:hay-fever-nhs`
 - NHS — `med:head-lice-and-nits-nhs`
@@ -867,6 +875,8 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:mortons-neuroma-nhs`
 - NHS — `med:motor-neurone-disease-nhs`
 - NHS — `med:mouth-ulcers`
+- NHS — `med:mucositis-nhs`
+- NHS — `med:multiple-system-atrophy-nhs`
 - NHS — `med:nasopharyngeal-cancer-nhs`
 - NHS — `med:nephrotic-syndrome`
 - NHS — `med:nhs-health-check`

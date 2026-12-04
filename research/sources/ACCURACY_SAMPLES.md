@@ -180,3 +180,37 @@ Sampling: five claims per batch, read against the full cached page text. Batch 1
 | 173 | tailbone-coccyx-pain-nhs | tb-worse | NHS: pain may be worse sitting, sitting down or standing up, bending forward, or having a poo | The pain may be worse: while you're sitting down; when you sit down or stand up; when you bend forward; when you're having a poo. | faithful |
 
 Result: 20 claims read manually, 20 faithful, 0 mismatches. Mismatches reported to B: none.
+
+## 28. B-GAP batches 176 to 181: claims read manually by agent A (pin f232bc4, 9 new records)
+
+Sampling: five claims per batch, read against the full cached page text. Batch 176: 1 record (ehlers-danlos-syndrome-medlineplus), 5 claims. Batch 177: 1 record (fire-safety-medlineplus), 5 claims. Batch 179: 2 records (gonorrhoea-nhs, hand-foot-mouth-disease-nhs), 5 claims. Batch 180: 1 record (intestinal-obstruction-medlineplus), 5 claims. Batch 181: 4 records (mumps, muscle-cramps, multiple-system-atrophy, mucositis), 5 claims. Batches 175 and 178 wrote no records.
+
+| Batch | Record | Claim id | Claim (short) | Page sentence (full cached page text) | Verdict |
+|---|---|---|---|---|---|
+| 176 | ehlers-danlos-syndrome-medlineplus | eds-affect | MedlinePlus: EDS usually affects the skin, joints and blood vessel walls | EDS usually affects your skin, joints and blood vessel walls. | faithful |
+| 176 | ehlers-danlos-syndrome-medlineplus | eds-joints | MedlinePlus lists loose joints as a symptom | Symptoms include: Loose joints | faithful |
+| 176 | ehlers-danlos-syndrome-medlineplus | eds-vessels | MedlinePlus lists fragile, small blood vessels as a symptom | Fragile, small blood vessels | faithful |
+| 176 | ehlers-danlos-syndrome-medlineplus | eds-scar | MedlinePlus lists abnormal scar formation and wound healing as a symptom | Abnormal scar formation and wound healing | faithful |
+| 176 | ehlers-danlos-syndrome-medlineplus | eds-types | MedlinePlus: there are several types of EDS | There are several types of EDS. | faithful |
+| 177 | fire-safety-medlineplus | fs-cig | MedlinePlus: cigarettes are the leading cause of fire deaths | Cigarettes are a big risk too - they are the leading cause of fire deaths. | faithful |
+| 177 | fire-safety-medlineplus | fs-smoke | MedlinePlus: working smoke detectors on every floor and in every bedroom | Make sure that you have working smoke detectors on every floor and in every bedroom. | faithful |
+| 177 | fire-safety-medlineplus | fs-ext | MedlinePlus: fire extinguishers on every floor and in the kitchen | You should also have fire extinguishers on every floor and in your kitchen. | faithful |
+| 177 | fire-safety-medlineplus | fs-plan | MedlinePlus: make and practise an escape plan if the main exit is blocked | Make and practice an escape plan in case the main exit is blocked. | faithful |
+| 177 | fire-safety-medlineplus | fs-cook | MedlinePlus: cooking is the main cause of home fires (United States) | In the United States, cooking is the main cause of home fires. | faithful |
+| 179 | gonorrhoea-nhs | go-treat | NHS: single dose of antibiotics, injection or tablets, can start before test results | Gonorrhoea is treated with a single dose of antibiotics, which can be an injection or tablets. You can start treatment before getting your test results. | faithful |
+| 179 | gonorrhoea-nhs | go-onset | NHS: symptoms usually start around 2 weeks after infection, sometimes many months later | If you do get symptoms, they usually start around 2 weeks after infection, although they sometimes do not appear until many months later. | faithful |
+| 179 | hand-foot-mouth-disease-nhs | hf-course | NHS: gets better on its own in 7 to 10 days; antibiotics or other medicines cannot cure it | It usually gets better on its own in 7 to 10 days. You cannot take antibiotics or other medicines to cure it. | faithful |
+| 179 | hand-foot-mouth-disease-nhs | hf-school | NHS: back to school or nursery once feeling better; no need to wait for blisters to heal | As soon as they're feeling better, they can go back to school or nursery. There's no need to wait until all the blisters have healed. | faithful |
+| 179 | hand-foot-mouth-disease-nhs | hf-gp | NHS: see a GP if no improvement after 7 to 10 days or if pregnant; speak to GP or midwife after contact | See a GP if: symptoms ... do not improve after 7 to 10 days; you're pregnant and get hand, foot and mouth disease. Speak to a GP or your midwife if you have been in contact with someone with hand, foot and mouth disease. | faithful |
+| 180 | intestinal-obstruction-medlineplus | io-adh | MedlinePlus: adhesions are one of the most common causes | The most common are adhesions, hernias, cancers, and certain medicines. | faithful |
+| 180 | intestinal-obstruction-medlineplus | io-hern | MedlinePlus: hernias are one of the most common causes | The most common are adhesions, hernias, cancers, and certain medicines. | faithful |
+| 180 | intestinal-obstruction-medlineplus | io-sounds | MedlinePlus lists loud bowel sounds as a symptom | Symptoms include: ... Loud bowel sounds | faithful |
+| 180 | intestinal-obstruction-medlineplus | io-const | MedlinePlus lists constipation as a symptom | Symptoms include: ... Constipation | faithful |
+| 180 | intestinal-obstruction-medlineplus | io-emerg | MedlinePlus: a complete intestinal obstruction is a medical emergency | A complete intestinal obstruction is a medical emergency. | faithful |
+| 181 | mumps-medlineplus | mu-tx | MedlinePlus: no treatment for mumps; MMR vaccine can prevent it | There is no treatment for mumps, but the measles-mumps-rubella (MMR) vaccine can prevent it. | faithful |
+| 181 | muscle-cramps-medlineplus | mc-harmless | MedlinePlus: usually harmless, go away after a few minutes, usually no treatment needed | Muscle cramps are usually harmless, and they go away after a few minutes. (Later on the page: You usually don't need treatment for muscle cramps.) | faithful |
+| 181 | multiple-system-atrophy-nhs | msa-cure | NHS: MSA cannot currently be cured; treatments help manage symptoms | It cannot currently be cured, but treatments are available to help manage the symptoms. | faithful |
+| 181 | mucositis-nhs | mu-urgent | NHS: get help from NHS 111 if poo is black or dark red, or bloody diarrhoea | Urgent advice: Get help from NHS 111 if: your poo is black or dark red; you have bloody diarrhoea | faithful |
+| 181 | multiple-system-atrophy-nhs | msa-early | NHS: early symptoms can be very similar to Parkinson's disease | In the early stages, the symptoms can also be very similar to other conditions such as Parkinson's disease. | faithful |
+
+Result: 25 claims read manually, 25 faithful, 0 mismatches. Mismatches reported to B: none.

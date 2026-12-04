@@ -116,7 +116,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 - `med:menstruation-medlineplus` / `menst-m-change`
 
-## children (508 claims)
+## children (512 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -375,6 +375,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:haemophilus-infections-medlineplus` / `hi-c6-vacc`
 - `med:haemophilus-influenzae-type-b-hib-nhs` / `hib-n-risk`
 - `med:haemophilus-influenzae-type-b-hib-nhs` / `hib-n-trust`
+- `med:hand-foot-mouth-disease-nhs` / `hf-mild`
+- `med:hand-foot-mouth-disease-nhs` / `hf-isolate`
 - `med:head-lice-and-nits-nhs` / `hln-n-school`
 - `med:hepatitis-a-medlineplus` / `hav-c4-adults`
 - `med:hepatitis-b-medlineplus` / `hepb-c7-sym`
@@ -400,6 +402,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:measles` / `ms-g1-vaccine-effectiveness-africa`
 - `med:meningococcal-disease-medlineplus` / `mening-m-groups`
 - `med:meningococcal-disease-medlineplus` / `mening-m-vacc`
+- `med:mumps-medlineplus` / `mu-before`
 - `med:neglected-tropical-diseases` / `ntd-c2-rabies`
 - `med:oral-thrush-nhs` / `thrush-n-treat`
 - `med:rabies` / `rab-c1-deaths`
@@ -484,6 +487,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:leukodystrophies-medlineplus` / `leu-m-types`
 - `med:leukodystrophies-medlineplus` / `leu-m-inherit`
 - `med:migraine` / `mig-g-not-covered-phase3`
+- `med:multiple-system-atrophy-nhs` / `msa-cause`
 - `med:parkinsons-disease` / `par-g-not-covered-phase3`
 - `med:acute-flaccid-myelitis-medlineplus` / `afm-c6-age`
 - `med:calcium-medlineplus` / `cal-c3-deficiency`
@@ -626,7 +630,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fibroids-nhs` / `fib2-children`
 - `med:labial-fusion-nhs` / `lf-n-gp`
 
-## infants and babies (306 claims)
+## infants and babies (309 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -773,6 +777,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:group-b-strep-nhs` / `gbs-n-abx`
 - `med:group-b-strep-nhs` / `gbs-n-late`
 - `med:haemophilus-influenzae-type-b-hib-nhs` / `hib-n-risk`
+- `med:hand-foot-mouth-disease-nhs` / `hf-preg`
 - `med:hepatitis-b` / `hbv-c5-uk-vaccine`
 - `med:hepatitis` / `hep-n-b`
 - `med:herpes-simplex-medlineplus` / `hs2-newborn`
@@ -788,6 +793,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:measles-medlineplus-nhs` / `mea-n-complic`
 - `med:measles-medlineplus-nhs` / `mea-n-preg`
 - `med:mpox-nhs-who` / `mp2-c8-pregnancy`
+- `med:mumps-medlineplus` / `mu-before`
 - `med:neonatal-herpes` / `nh-c1-cause`
 - `med:neonatal-herpes` / `nh-c2-risk`
 - `med:neonatal-herpes` / `nh-c3-kiss`
@@ -926,6 +932,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:genital-herpes` / `gh-m-newborn`
 - `med:genital-warts` / `gw-m-birth`
 - `med:gonorrhea-medlineplus` / `gon-m-spread`
+- `med:gonorrhoea-nhs` / `go-preg`
 - `med:hiv-in-women-medlineplus` / `hiw-c5-spread`
 - `med:hiv-medlineplus` / `hiv-c5-blood`
 - `med:hiv-prep-and-pep-medlineplus` / `prep-c5-preg`
@@ -934,7 +941,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-avoid`
 - `med:mastitis-nhs` / `mas-n-ab`
 
-## men (146 claims)
+## men (147 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:endocarditis-medlineplus-nhs` / `end-n-who`
@@ -1069,6 +1076,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ejaculation-problems-nhs` / `ejac-c4-causes`
 - `med:ejaculation-problems-nhs` / `ejac-c6-onset`
 - `med:gonorrhea-medlineplus` / `gon-m-men`
+- `med:gonorrhoea-nhs` / `go-menb`
 - `med:hiv-in-women-medlineplus` / `hiv-in-women-medlineplus-coverage`
 - `med:alcohol-use-disorder-medlineplus` / `aud-c6-binge`
 - `med:youth-violence-who` / `yv-c8-sex`
@@ -1278,7 +1286,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-medlineplus` / `inf-c2-age35`
 - `med:menopause-who` / `mw-c2-age`
 
-## pregnancy (290 claims)
+## pregnancy (295 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1355,6 +1363,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cytomegalovirus-infections-medlineplus` / `cmvm-c6-pregnancy`
 - `med:dengue-medlineplus` / `deng-c3-pregnancy`
 - `med:group-b-strep-nhs` / `gbs-n-preg`
+- `med:hand-foot-mouth-disease-nhs` / `hf-preg`
+- `med:hand-foot-mouth-disease-nhs` / `hf-gp`
+- `med:hand-foot-mouth-disease-nhs` / `hand-foot-mouth-disease-nhs-coverage`
 - `med:hiv-and-pregnancy` / `hiv-c1-transmit`
 - `med:hiv-and-pregnancy` / `hiv-c3-safe`
 - `med:infections-and-pregnancy` / `iap-c1-mild`
@@ -1535,6 +1546,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lupus-medlineplus-nhs` / `lupus-medlineplus-nhs-coverage`
 - `med:gonorrhea-medlineplus` / `gon-m-spread`
 - `med:gonorrhea-medlineplus` / `gon-m-pid`
+- `med:gonorrhoea-nhs` / `go-preg`
+- `med:gonorrhoea-nhs` / `gonorrhoea-nhs-coverage`
 - `med:hiv-prep-and-pep-medlineplus` / `prep-c5-preg`
 - `med:cannabis-medlineplus` / `can-c7-pregnancy`
 - `med:e-cigarettes-medlineplus` / `ecig-c7-harm`

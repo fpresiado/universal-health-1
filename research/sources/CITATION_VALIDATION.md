@@ -155,3 +155,20 @@ Method as section 28. The 26 URLs of the new records (batches 165 to 168 and 170
 | https://www.nhs.uk/conditions/rickets-and-osteomalacia/ | 200 | 2025-07-11T11:18:26+00:00 | NHS JSON-LD dateModified |
 | https://www.nhs.uk/conditions/tailbone-coccyx-pain/ | 200 | 2026-05-06T21:07:22+00:00 | NHS JSON-LD dateModified |
 | https://www.who.int/news-room/fact-sheets/detail/guillain-barr%C3%A9-syndrome | 200 | 2025-10-24T15:54:56.0000000+00:00 | WHO JSON-LD |
+
+
+## 37. B-GAP batches 176 to 181: citation dates and HTTP status (pin f232bc4, 9 URLs for 9 new records)
+
+Method as section 36. The nine URLs were fetched at f232bc4 and all returned HTTP 200. Dates: NHS JSON-LD dateModified or lastReviewed; MedlinePlus 'Last updated'. The records carry no published field, so no published-date comparison applies. The 9 URLs do not overlap the earlier set; union 117 unique URLs across batches 152 to 181.
+
+| URL | HTTP | Extracted date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/ehlersdanlossyndrome.html | 200 | October 17, 2024 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/firesafety.html | 200 | June 6, 2026 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/intestinalobstruction.html | 200 | November 17, 2025 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/mumps.html | 200 | December 5, 2025 | MedlinePlus "Last updated" |
+| https://medlineplus.gov/musclecramps.html | 200 | August 15, 2025 | MedlinePlus "Last updated" |
+| https://www.nhs.uk/conditions/gonorrhoea/ | 200 | 2025-09-01T07:01:29+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/hand-foot-mouth-disease/ | 200 | 2026-10-23T09:28:49+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/mucositis/ | 200 | 2023-09-04T16:09:05+00:00 | NHS JSON-LD dateModified/lastReviewed |
+| https://www.nhs.uk/conditions/multiple-system-atrophy/ | 200 | 2025-08-20T08:12:26+00:00 | NHS JSON-LD dateModified/lastReviewed |

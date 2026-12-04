@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (58 claims)
+## 111 (60 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -47,6 +47,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:epilepsy` / `ep-c8-emergency`
 - `med:migraine` / `mig-c9-urgent-and-emergency`
 - `med:bowel-cancer` / `bo-c3-urgent-advice`
+- `med:mucositis-nhs` / `mu-urgent`
+- `med:mucositis-nhs` / `mucositis-nhs-coverage`
 - `med:hearing-loss` / `hl-c4-when-to-seek-help`
 - `med:blepharitis-nhs` / `blepharitis-nhs-coverage`
 - `med:charles-bonnet-syndrome-nhs` / `cbs-c5-urgent`
@@ -168,7 +170,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (70 claims)
+## emergency (72 claims)
 - `med:febrile-seizures` / `fs-c3-hospital`
 - `med:heart-attack-medlineplus-nhs` / `ha-c5-def`
 - `med:heart-surgery-medlineplus` / `hs-c2-emerg`
@@ -201,6 +203,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cyclical-vomiting-syndrome-nhs` / `cyclical-vomiting-syndrome-nhs-coverage`
 - `med:gastritis-nhs` / `gastritis-nhs-coverage`
 - `med:gastrointestinal-bleeding` / `gib-c5-coverage`
+- `med:intestinal-obstruction-medlineplus` / `io-emerg`
+- `med:intestinal-obstruction-medlineplus` / `intestinal-obstruction-medlineplus-coverage`
 - `med:piles-haemorrhoids-nhs` / `piles-haemorrhoids-nhs-coverage`
 - `med:antiphospholipid-syndrome-nhs` / `antiphospholipid-syndrome-nhs-coverage`
 - `med:erythrocytosis-nhs` / `erythrocytosis-nhs-coverage`

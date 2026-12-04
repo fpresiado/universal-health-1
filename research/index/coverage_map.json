@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "04c2805",
+ "generated_from_commit": "f232bc4",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -3879,8 +3879,10 @@
    "slug": "gonorrhoea",
    "name": "Gonorrhoea",
    "url": "https://www.nhs.uk/conditions/gonorrhoea/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:gonorrhoea-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -4045,8 +4047,10 @@
    "slug": "hand-foot-mouth-disease",
    "name": "Hand, foot and mouth disease",
    "url": "https://www.nhs.uk/conditions/hand-foot-mouth-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:hand-foot-mouth-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5922,8 +5926,10 @@
    "slug": "mucositis",
    "name": "Mucositis",
    "url": "https://www.nhs.uk/conditions/mucositis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mucositis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -5948,8 +5954,10 @@
    "slug": "multiple-system-atrophy",
    "name": "Multiple system atrophy (MSA)",
    "url": "https://www.nhs.uk/conditions/multiple-system-atrophy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:multiple-system-atrophy-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -16877,12 +16885,12 @@
    "slug": "ehlersdanlossyndrome",
    "name": "Ehlers-Danlos Syndrome",
    "url": "https://medlineplus.gov/ehlersdanlossyndrome.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ehlers-danlos-syndromes-eds-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:ehlers-danlos-syndrome-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -17549,8 +17557,10 @@
    "slug": "firesafety",
    "name": "Fire Safety",
    "url": "https://medlineplus.gov/firesafety.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:fire-safety-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -19686,8 +19696,10 @@
    "slug": "intestinalobstruction",
    "name": "Intestinal Obstruction",
    "url": "https://medlineplus.gov/intestinalobstruction.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:intestinal-obstruction-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21178,8 +21190,10 @@
    "slug": "mumps",
    "name": "Mumps",
    "url": "https://medlineplus.gov/mumps.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mumps-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21190,8 +21204,10 @@
    "slug": "musclecramps",
    "name": "Muscle Cramps",
    "url": "https://medlineplus.gov/musclecramps.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:muscle-cramps-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

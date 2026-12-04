@@ -2531,6 +2531,11 @@
    "title": "Edwards' syndrome (trisomy 18) (NHS)"
   },
   {
+   "file": "research/records/congenital-genetic/med-ehlers-danlos-syndrome-medlineplus.json",
+   "record": "med:ehlers-danlos-syndrome-medlineplus",
+   "title": "Ehlers-Danlos Syndrome (MedlinePlus)"
+  },
+  {
    "file": "research/records/genetics/med-ehlers-danlos-syndromes-eds-nhs.json",
    "record": "med:ehlers-danlos-syndromes-eds-nhs",
    "title": "Ehlers-Danlos syndromes (EDS) (NHS)"
@@ -2891,6 +2896,11 @@
    "title": "Finger injuries and disorders (MedlinePlus)"
   },
   {
+   "file": "research/records/injury-and-poisoning/med-fire-safety-medlineplus.json",
+   "record": "med:fire-safety-medlineplus",
+   "title": "Fire Safety (MedlinePlus)"
+  },
+  {
    "file": "research/records/emergency-injury/med-first-aid-medlineplus.json",
    "record": "med:first-aid-medlineplus",
    "title": "First aid (MedlinePlus)"
@@ -3206,6 +3216,11 @@
    "title": "Gonorrhea (MedlinePlus)"
   },
   {
+   "file": "research/records/sexual-health/med-gonorrhoea-nhs.json",
+   "record": "med:gonorrhoea-nhs",
+   "title": "Gonorrhoea (NHS)"
+  },
+  {
    "file": "research/records/infectious-disease/med-gonorrhoea-who.json",
    "record": "med:gonorrhoea-who",
    "title": "Gonorrhoea (WHO fact sheet)"
@@ -3324,6 +3339,11 @@
    "file": "research/records/musculoskeletal/med-hamstring-injury-nhs.json",
    "record": "med:hamstring-injury-nhs",
    "title": "Hamstring injury (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-hand-foot-mouth-disease-nhs.json",
+   "record": "med:hand-foot-mouth-disease-nhs",
+   "title": "Hand, foot and mouth disease (NHS)"
   },
   {
    "file": "research/records/infectious-disease/med-hantavirus-nhs.json",
@@ -4094,6 +4114,11 @@
    "file": "research/records/oncology/med-intestinal-cancer-medlineplus.json",
    "record": "med:intestinal-cancer-medlineplus",
    "title": "Intestinal cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/gastrointestinal/med-intestinal-obstruction-medlineplus.json",
+   "record": "med:intestinal-obstruction-medlineplus",
+   "title": "Intestinal Obstruction (MedlinePlus)"
   },
   {
    "file": "research/records/harmful-practices/med-intimate-partner-violence.json",
@@ -5026,6 +5051,11 @@
    "title": "MRI Scans (MedlinePlus)"
   },
   {
+   "file": "research/records/oncology/med-mucositis-nhs.json",
+   "record": "med:mucositis-nhs",
+   "title": "Mucositis (NHS)"
+  },
+  {
    "file": "research/records/infectious-disease/med-multidrug-resistant-gonorrhoea.json",
    "record": "med:multidrug-resistant-gonorrhoea",
    "title": "Multi-drug resistant gonorrhoea (WHO)"
@@ -5039,6 +5069,21 @@
    "file": "research/records/neurological/med-multiple-sclerosis.json",
    "record": "med:multiple-sclerosis",
    "title": "Multiple sclerosis: global count, sex and age pattern, information and disease-modifying therapy scope (WHO, NICE NG220, NHS)"
+  },
+  {
+   "file": "research/records/neurological/med-multiple-system-atrophy-nhs.json",
+   "record": "med:multiple-system-atrophy-nhs",
+   "title": "Multiple system atrophy (MSA) (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-mumps-medlineplus.json",
+   "record": "med:mumps-medlineplus",
+   "title": "Mumps (MedlinePlus)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-muscle-cramps-medlineplus.json",
+   "record": "med:muscle-cramps-medlineplus",
+   "title": "Muscle Cramps (MedlinePlus)"
   },
   {
    "file": "research/records/infectious-disease/med-mycetoma-who.json",
@@ -6725,7 +6770,7 @@
   {
    "a": "med:chagas-disease-medlineplus",
    "b": "med:chagas-disease-who",
-   "reason": "duplicate topic; both kept (X-272)",
+   "reason": "duplicate topic; both kept (X-262)",
    "shared_sources": []
   },
   {
@@ -7038,6 +7083,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:ehlers-danlos-syndrome-medlineplus",
+   "b": "med:ehlers-danlos-syndromes-eds-nhs",
+   "reason": "duplicate topic; both kept (X-275)",
+   "shared_sources": []
+  },
+  {
    "a": "med:endometriosis",
    "b": "med:endometriosis-medlineplus",
    "reason": "duplicate topic; both kept (X-42)",
@@ -7096,6 +7147,18 @@
    "a": "med:fever-medlineplus",
    "b": "med:fever-under-5s",
    "reason": "related topic; cross-reference only (X-126)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:fire-safety-medlineplus",
+   "b": "med:burns-medlineplus",
+   "reason": "related topic; cross-reference only (X-283)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:fire-safety-medlineplus",
+   "b": "med:wildfires-medlineplus-who",
+   "reason": "related topic; cross-reference only (X-284)",
    "shared_sources": []
   },
   {
@@ -7171,6 +7234,18 @@
    "shared_sources": [
     "src-nhs-herbal-medicines"
    ]
+  },
+  {
+   "a": "med:gonorrhoea-nhs",
+   "b": "med:gonorrhea-medlineplus",
+   "reason": "duplicate topic; both kept (X-276)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:gonorrhoea-nhs",
+   "b": "med:gonorrhoea-who",
+   "reason": "duplicate topic; both kept (X-277)",
+   "shared_sources": []
   },
   {
    "a": "med:granulomatosis-with-polyangiitis-medlineplus",
@@ -7518,6 +7593,12 @@
    "a": "med:ingrown-hairs-nhs",
    "b": "med:ingrown-toenail-nhs",
    "reason": "related topic; cross-reference only (X-180)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:intestinal-obstruction-medlineplus",
+   "b": "med:adhesions-medlineplus",
+   "reason": "related topic; cross-reference only (X-278)",
    "shared_sources": []
   },
   {
@@ -8022,6 +8103,30 @@
    "shared_sources": []
   },
   {
+   "a": "med:mucositis-nhs",
+   "b": "med:mouth-ulcers",
+   "reason": "related topic; cross-reference only (X-281)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:multiple-system-atrophy-nhs",
+   "b": "med:parkinsons-disease",
+   "reason": "related topic; cross-reference only (X-282)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:mumps-medlineplus",
+   "b": "med:measles-medlineplus-nhs",
+   "reason": "related topic; cross-reference only (X-279)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:muscle-cramps-medlineplus",
+   "b": "med:leg-cramps-nhs",
+   "reason": "related topic; cross-reference only (X-280)",
+   "shared_sources": []
+  },
+  {
    "a": "med:neglected-tropical-diseases",
    "b": "med:rabies",
    "shared_sources": [
@@ -8079,43 +8184,43 @@
   {
    "a": "med:oesophageal-atresia-nhs",
    "b": "med:esophagus-disorders-medlineplus",
-   "reason": "related topic; cross-reference only (X-264)",
+   "reason": "related topic; cross-reference only (X-265)",
    "shared_sources": []
   },
   {
    "a": "med:older-adult-health-medlineplus",
    "b": "med:older-adult-mental-health-medlineplus",
-   "reason": "related topic; cross-reference only (X-266)",
+   "reason": "related topic; cross-reference only (X-267)",
    "shared_sources": []
   },
   {
    "a": "med:optic-nerve-disorders-medlineplus",
    "b": "med:glaucoma",
-   "reason": "related topic; cross-reference only (X-265)",
+   "reason": "related topic; cross-reference only (X-266)",
    "shared_sources": []
   },
   {
    "a": "med:organ-donation-medlineplus",
    "b": "med:blood-transfusion-and-donation-medlineplus",
-   "reason": "related topic; cross-reference only (X-269)",
+   "reason": "related topic; cross-reference only (X-270)",
    "shared_sources": []
   },
   {
    "a": "med:organ-transplantation-medlineplus",
    "b": "med:kidney-transplantation-medlineplus",
-   "reason": "related topic; cross-reference only (X-267)",
+   "reason": "related topic; cross-reference only (X-268)",
    "shared_sources": []
   },
   {
    "a": "med:osteogenesis-imperfecta-medlineplus",
    "b": "med:osteoporosis",
-   "reason": "related topic; cross-reference only (X-270)",
+   "reason": "related topic; cross-reference only (X-271)",
    "shared_sources": []
   },
   {
    "a": "med:osteophyte-nhs",
    "b": "med:osteoarthritis",
-   "reason": "related topic; cross-reference only (X-262)",
+   "reason": "related topic; cross-reference only (X-263)",
    "shared_sources": []
   },
   {
@@ -8127,19 +8232,19 @@
   {
    "a": "med:ovarian-cysts-medlineplus",
    "b": "med:polycystic-ovary-syndrome",
-   "reason": "related topic; cross-reference only (X-271)",
+   "reason": "related topic; cross-reference only (X-272)",
    "shared_sources": []
   },
   {
    "a": "med:ovarian-disorders-medlineplus",
    "b": "med:ovarian-cancer",
-   "reason": "related topic; cross-reference only (X-268)",
+   "reason": "related topic; cross-reference only (X-269)",
    "shared_sources": []
   },
   {
    "a": "med:overactive-bladder-medlineplus",
    "b": "med:urinary-incontinence-nhs",
-   "reason": "related topic; cross-reference only (X-263)",
+   "reason": "related topic; cross-reference only (X-264)",
    "shared_sources": []
   },
   {
@@ -8468,6 +8573,14 @@
    {
     "claim": "bo-c3-urgent-advice",
     "record": "med:bowel-cancer"
+   },
+   {
+    "claim": "mu-urgent",
+    "record": "med:mucositis-nhs"
+   },
+   {
+    "claim": "mucositis-nhs-coverage",
+    "record": "med:mucositis-nhs"
    },
    {
     "claim": "hl-c4-when-to-seek-help",
@@ -9062,6 +9175,14 @@
     "record": "med:gastrointestinal-bleeding"
    },
    {
+    "claim": "io-emerg",
+    "record": "med:intestinal-obstruction-medlineplus"
+   },
+   {
+    "claim": "intestinal-obstruction-medlineplus-coverage",
+    "record": "med:intestinal-obstruction-medlineplus"
+   },
+   {
     "claim": "piles-haemorrhoids-nhs-coverage",
     "record": "med:piles-haemorrhoids-nhs"
    },
@@ -9596,6 +9717,7 @@
    "med:down-syndrome",
    "med:dwarfism-medlineplus",
    "med:edwards-syndrome-nhs",
+   "med:ehlers-danlos-syndrome-medlineplus",
    "med:gaucher-disease-medlineplus",
    "med:haemophilia",
    "med:hereditary-haemorrhagic-telangiectasia",
@@ -9897,6 +10019,7 @@
    "med:hirschsprungs-disease-nhs",
    "med:indigestion-medlineplus-nhs",
    "med:inflammatory-bowel-disease-nhs",
+   "med:intestinal-obstruction-medlineplus",
    "med:irritable-bowel-syndrome",
    "med:mycotoxins-who",
    "med:natural-toxins-who",
@@ -10119,6 +10242,7 @@
    "med:haemophilus-infections-medlineplus",
    "med:haemophilus-influenzae-type-b-hib-nhs",
    "med:haemorrhagic-fevers",
+   "med:hand-foot-mouth-disease-nhs",
    "med:hantavirus-infections-medlineplus",
    "med:hantavirus-nhs",
    "med:hantavirus-who",
@@ -10179,6 +10303,7 @@
    "med:mpox-medlineplus",
    "med:mpox-nhs-who",
    "med:multidrug-resistant-gonorrhoea",
+   "med:mumps-medlineplus",
    "med:mycetoma-who",
    "med:neglected-tropical-diseases",
    "med:neonatal-herpes",
@@ -10225,6 +10350,7 @@
    "med:back-injuries-medlineplus",
    "med:barotrauma-medlineplus",
    "med:bruises-medlineplus",
+   "med:fire-safety-medlineplus",
    "med:motor-vehicle-safety-medlineplus"
   ],
   "kidneys-and-urinary": [
@@ -10410,6 +10536,7 @@
    "med:mallet-finger-nhs",
    "med:meniscus-tear-nhs",
    "med:mortons-neuroma-nhs",
+   "med:muscle-cramps-medlineplus",
    "med:osteoarthritis-who",
    "med:osteoarthritis",
    "med:osteonecrosis-medlineplus",
@@ -10463,6 +10590,7 @@
    "med:motor-neurone-disease-nhs",
    "med:movement-disorders-medlineplus",
    "med:multiple-sclerosis",
+   "med:multiple-system-atrophy-nhs",
    "med:parkinsons-disease",
    "med:seizures",
    "med:subarachnoid-haemorrhage"
@@ -10561,6 +10689,7 @@
    "med:melanoma-medlineplus",
    "med:melanoma-skin-cancer",
    "med:mesothelioma-medlineplus",
+   "med:mucositis-nhs",
    "med:nasal-cancer-medlineplus",
    "med:nasopharyngeal-cancer-nhs",
    "med:non-cancerous-brain-tumours-nhs",
@@ -10776,6 +10905,7 @@
    "med:genital-herpes",
    "med:genital-warts",
    "med:gonorrhea-medlineplus",
+   "med:gonorrhoea-nhs",
    "med:hiv-in-women-medlineplus",
    "med:hiv-medlineplus",
    "med:hiv-prep-and-pep-medlineplus",
@@ -13441,6 +13571,14 @@
     "record": "med:haemophilus-influenzae-type-b-hib-nhs"
    },
    {
+    "claim": "hf-mild",
+    "record": "med:hand-foot-mouth-disease-nhs"
+   },
+   {
+    "claim": "hf-isolate",
+    "record": "med:hand-foot-mouth-disease-nhs"
+   },
+   {
     "claim": "hln-n-school",
     "record": "med:head-lice-and-nits-nhs"
    },
@@ -13539,6 +13677,10 @@
    {
     "claim": "mening-m-vacc",
     "record": "med:meningococcal-disease-medlineplus"
+   },
+   {
+    "claim": "mu-before",
+    "record": "med:mumps-medlineplus"
    },
    {
     "claim": "ntd-c2-rabies",
@@ -13875,6 +14017,10 @@
    {
     "claim": "mig-g-not-covered-phase3",
     "record": "med:migraine"
+   },
+   {
+    "claim": "msa-cause",
+    "record": "med:multiple-system-atrophy-nhs"
    },
    {
     "claim": "par-g-not-covered-phase3",
@@ -15027,6 +15173,10 @@
     "record": "med:haemophilus-influenzae-type-b-hib-nhs"
    },
    {
+    "claim": "hf-preg",
+    "record": "med:hand-foot-mouth-disease-nhs"
+   },
+   {
     "claim": "hbv-c5-uk-vaccine",
     "record": "med:hepatitis-b"
    },
@@ -15085,6 +15235,10 @@
    {
     "claim": "mp2-c8-pregnancy",
     "record": "med:mpox-nhs-who"
+   },
+   {
+    "claim": "mu-before",
+    "record": "med:mumps-medlineplus"
    },
    {
     "claim": "nh-c1-cause",
@@ -15637,6 +15791,10 @@
    {
     "claim": "gon-m-spread",
     "record": "med:gonorrhea-medlineplus"
+   },
+   {
+    "claim": "go-preg",
+    "record": "med:gonorrhoea-nhs"
    },
    {
     "claim": "hiw-c5-spread",
@@ -16203,6 +16361,10 @@
    {
     "claim": "gon-m-men",
     "record": "med:gonorrhea-medlineplus"
+   },
+   {
+    "claim": "go-menb",
+    "record": "med:gonorrhoea-nhs"
    },
    {
     "claim": "hiv-in-women-medlineplus-coverage",
@@ -17337,6 +17499,18 @@
     "record": "med:group-b-strep-nhs"
    },
    {
+    "claim": "hf-preg",
+    "record": "med:hand-foot-mouth-disease-nhs"
+   },
+   {
+    "claim": "hf-gp",
+    "record": "med:hand-foot-mouth-disease-nhs"
+   },
+   {
+    "claim": "hand-foot-mouth-disease-nhs-coverage",
+    "record": "med:hand-foot-mouth-disease-nhs"
+   },
+   {
     "claim": "hiv-c1-transmit",
     "record": "med:hiv-and-pregnancy"
    },
@@ -18055,6 +18229,14 @@
    {
     "claim": "gon-m-pid",
     "record": "med:gonorrhea-medlineplus"
+   },
+   {
+    "claim": "go-preg",
+    "record": "med:gonorrhoea-nhs"
+   },
+   {
+    "claim": "gonorrhoea-nhs-coverage",
+    "record": "med:gonorrhoea-nhs"
    },
    {
     "claim": "prep-c5-preg",
@@ -20089,6 +20271,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Edwards' syndrome (trisomy 18) (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/congenital-genetic/med-ehlers-danlos-syndrome-medlineplus.json",
+   "folder": "congenital-genetic",
+   "id": "med:ehlers-danlos-syndrome-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ehlers-Danlos Syndrome (MedlinePlus)"
   },
   {
    "claims": 9,
@@ -22584,6 +22775,15 @@
    "title": "Inflammatory bowel disease (NHS)"
   },
   {
+   "claims": 13,
+   "file": "research/records/gastrointestinal/med-intestinal-obstruction-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:intestinal-obstruction-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Intestinal Obstruction (MedlinePlus)"
+  },
+  {
    "claims": 11,
    "file": "research/records/gastrointestinal/med-irritable-bowel-syndrome.json",
    "folder": "gastrointestinal",
@@ -24402,6 +24602,15 @@
    "title": "Haemorrhagic fevers"
   },
   {
+   "claims": 11,
+   "file": "research/records/infectious-disease/med-hand-foot-mouth-disease-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:hand-foot-mouth-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hand, foot and mouth disease (NHS)"
+  },
+  {
    "claims": 10,
    "file": "research/records/infectious-disease/med-hantavirus-infections-medlineplus.json",
    "folder": "infectious-disease",
@@ -24942,6 +25151,15 @@
    "title": "Multi-drug resistant gonorrhoea (WHO)"
   },
   {
+   "claims": 11,
+   "file": "research/records/infectious-disease/med-mumps-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:mumps-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mumps (MedlinePlus)"
+  },
+  {
    "claims": 8,
    "file": "research/records/infectious-disease/med-mycetoma-who.json",
    "folder": "infectious-disease",
@@ -25336,6 +25554,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Bruises (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/injury-and-poisoning/med-fire-safety-medlineplus.json",
+   "folder": "injury-and-poisoning",
+   "id": "med:fire-safety-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Fire Safety (MedlinePlus)"
   },
   {
    "claims": 9,
@@ -26877,6 +27104,15 @@
    "title": "Morton's neuroma (NHS)"
   },
   {
+   "claims": 11,
+   "file": "research/records/musculoskeletal/med-muscle-cramps-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:muscle-cramps-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Muscle Cramps (MedlinePlus)"
+  },
+  {
    "claims": 7,
    "file": "research/records/musculoskeletal/med-osteoarthritis-who.json",
    "folder": "musculoskeletal",
@@ -27334,6 +27570,15 @@
    "proposed_folder": null,
    "sources": 3,
    "title": "Multiple sclerosis: global count, sex and age pattern, information and disease-modifying therapy scope (WHO, NICE NG220, NHS)"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/neurological/med-multiple-system-atrophy-nhs.json",
+   "folder": "neurological",
+   "id": "med:multiple-system-atrophy-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Multiple system atrophy (MSA) (NHS)"
   },
   {
    "claims": 15,
@@ -28162,6 +28407,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Mesothelioma (MedlinePlus)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/oncology/med-mucositis-nhs.json",
+   "folder": "oncology",
+   "id": "med:mucositis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mucositis (NHS)"
   },
   {
    "claims": 6,
@@ -29865,6 +30119,15 @@
    "title": "Gonorrhea (MedlinePlus)"
   },
   {
+   "claims": 13,
+   "file": "research/records/sexual-health/med-gonorrhoea-nhs.json",
+   "folder": "sexual-health",
+   "id": "med:gonorrhoea-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Gonorrhoea (NHS)"
+  },
+  {
    "claims": 7,
    "file": "research/records/sexual-health/med-hiv-in-women-medlineplus.json",
    "folder": "sexual-health",
@@ -31362,6 +31625,18 @@
     "record": "med:chickenpox-nhs"
    },
    {
+    "claim": "hf-spots",
+    "record": "med:hand-foot-mouth-disease-nhs"
+   },
+   {
+    "claim": "hf-spread",
+    "record": "med:hand-foot-mouth-disease-nhs"
+   },
+   {
+    "claim": "hf-school",
+    "record": "med:hand-foot-mouth-disease-nhs"
+   },
+   {
     "claim": "hs2-blister",
     "record": "med:herpes-simplex-medlineplus"
    },
@@ -31734,6 +32009,10 @@
    {
     "claim": "hir-n-entero",
     "record": "med:hirschsprungs-disease-nhs"
+   },
+   {
+    "claim": "io-const",
+    "record": "med:intestinal-obstruction-medlineplus"
    },
    {
     "claim": "ibs-c1-definition-symptoms",
@@ -32218,6 +32497,10 @@
     "record": "med:colorectal-cancer-who-factsheet"
    },
    {
+    "claim": "mu-urgent",
+    "record": "med:mucositis-nhs"
+   },
+   {
     "claim": "om-c4-adverse",
     "record": "med:otitis-media-acute"
    },
@@ -32408,6 +32691,10 @@
    {
     "claim": "mig-c3-symptoms-phases",
     "record": "med:migraine"
+   },
+   {
+    "claim": "msa-treat",
+    "record": "med:multiple-system-atrophy-nhs"
    },
    {
     "claim": "ac-c2-symptoms",
@@ -32952,6 +33239,10 @@
     "record": "med:meningococcal-disease-medlineplus"
    },
    {
+    "claim": "mu-fever",
+    "record": "med:mumps-medlineplus"
+   },
+   {
     "claim": "nip-c2-symptoms",
     "record": "med:nipah-virus-who"
    },
@@ -33216,6 +33507,10 @@
    {
     "claim": "mp2-c3-symptoms",
     "record": "med:mpox-nhs-who"
+   },
+   {
+    "claim": "mu-headache",
+    "record": "med:mumps-medlineplus"
    },
    {
     "claim": "nip-c2-symptoms",
@@ -34462,6 +34757,10 @@
    {
     "claim": "ind-m-doctor",
     "record": "med:indigestion-medlineplus-nhs"
+   },
+   {
+    "claim": "io-pain",
+    "record": "med:intestinal-obstruction-medlineplus"
    },
    {
     "claim": "rc-c3-diagnosis",
@@ -36212,6 +36511,10 @@
     "record": "med:food-intolerance-nhs"
    },
    {
+    "claim": "io-swell",
+    "record": "med:intestinal-obstruction-medlineplus"
+   },
+   {
     "claim": "ibs-c3-diagnosis",
     "record": "med:irritable-bowel-syndrome"
    },
@@ -36302,6 +36605,14 @@
    {
     "claim": "ms-c4-complications",
     "record": "med:measles"
+   },
+   {
+    "claim": "mu-side",
+    "record": "med:mumps-medlineplus"
+   },
+   {
+    "claim": "mumps-medlineplus-coverage",
+    "record": "med:mumps-medlineplus"
    },
    {
     "claim": "cbr-c4-mucus",
@@ -36514,6 +36825,10 @@
     "record": "med:influenza-seasonal"
    },
    {
+    "claim": "mu-tired",
+    "record": "med:mumps-medlineplus"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -36652,6 +36967,10 @@
    {
     "claim": "ind-m-sym",
     "record": "med:indigestion-medlineplus-nhs"
+   },
+   {
+    "claim": "io-vomit",
+    "record": "med:intestinal-obstruction-medlineplus"
    },
    {
     "claim": "mast-n-episode",
@@ -37229,6 +37548,10 @@
   {
    "record": "med:edwards-syndrome-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:ehlers-danlos-syndrome-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:gaucher-disease-medlineplus",
@@ -38275,6 +38598,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:intestinal-obstruction-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:irritable-bowel-syndrome",
    "term": "IBS"
   },
@@ -39059,6 +39386,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:hand-foot-mouth-disease-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:hantavirus-infections-medlineplus",
    "term": "MedlinePlus"
   },
@@ -39295,6 +39626,10 @@
    "term": "WHO"
   },
   {
+   "record": "med:mumps-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:mycetoma-who",
    "term": "WHO fact sheet"
   },
@@ -39476,6 +39811,10 @@
   },
   {
    "record": "med:bruises-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:fire-safety-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -40139,6 +40478,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:muscle-cramps-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:osteoarthritis-who",
    "term": "WHO fact sheet"
   },
@@ -40349,6 +40692,14 @@
   {
    "record": "med:multiple-sclerosis",
    "term": "WHO, NICE NG220, NHS"
+  },
+  {
+   "record": "med:multiple-system-atrophy-nhs",
+   "term": "MSA"
+  },
+  {
+   "record": "med:multiple-system-atrophy-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:acoustic-neuroma-medlineplus",
@@ -40669,6 +41020,10 @@
   {
    "record": "med:mesothelioma-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:mucositis-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:nasal-cancer-medlineplus",
@@ -41285,6 +41640,10 @@
   {
    "record": "med:gonorrhea-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:gonorrhoea-nhs",
+   "term": "NHS"
   },
   {
    "record": "med:hiv-in-women-medlineplus",
@@ -43164,6 +43523,10 @@
     "record": "med:bronchiectasis"
    },
    {
+    "claim": "gonorrhoea-nhs-coverage",
+    "record": "med:gonorrhoea-nhs"
+   },
+   {
     "claim": "mas-n-ab",
     "record": "med:mastitis-nhs"
    },
@@ -43390,6 +43753,10 @@
     "record": "med:haemophilus-influenzae-type-b-hib-nhs"
    },
    {
+    "claim": "hf-course",
+    "record": "med:hand-foot-mouth-disease-nhs"
+   },
+   {
     "claim": "flu-c8-antibiotics-and-children",
     "record": "med:influenza-seasonal"
    },
@@ -43540,6 +43907,14 @@
    {
     "claim": "bal-n-c5-treat",
     "record": "med:balanitis-nhs"
+   },
+   {
+    "claim": "go-treat",
+    "record": "med:gonorrhoea-nhs"
+   },
+   {
+    "claim": "go-preg",
+    "record": "med:gonorrhoea-nhs"
    },
    {
     "claim": "bra-c2-gp",
@@ -43832,6 +44207,26 @@
    {
     "claim": "mel-c3-treatment",
     "record": "med:melanoma-medlineplus"
+   },
+   {
+    "claim": "mu-common",
+    "record": "med:mucositis-nhs"
+   },
+   {
+    "claim": "mu-mouth",
+    "record": "med:mucositis-nhs"
+   },
+   {
+    "claim": "mu-gut",
+    "record": "med:mucositis-nhs"
+   },
+   {
+    "claim": "mu-light",
+    "record": "med:mucositis-nhs"
+   },
+   {
+    "claim": "mucositis-nhs-coverage",
+    "record": "med:mucositis-nhs"
    },
    {
     "claim": "nc-c5-treatment",
@@ -44566,6 +44961,14 @@
    {
     "claim": "mt-n-self",
     "record": "med:meniscus-tear-nhs"
+   },
+   {
+    "claim": "mc-common",
+    "record": "med:muscle-cramps-medlineplus"
+   },
+   {
+    "claim": "mc-sports",
+    "record": "med:muscle-cramps-medlineplus"
    },
    {
     "claim": "oa-c6-management",
@@ -45374,6 +45777,10 @@
     "record": "med:rheumatoid-arthritis"
    },
    {
+    "claim": "msa-treat",
+    "record": "med:multiple-system-atrophy-nhs"
+   },
+   {
     "claim": "pd-c7-treatment-overview",
     "record": "med:parkinsons-disease"
    },
@@ -45406,6 +45813,26 @@
    {
     "claim": "lc-c4-treatment",
     "record": "med:lung-cancer"
+   },
+   {
+    "claim": "mu-common",
+    "record": "med:mucositis-nhs"
+   },
+   {
+    "claim": "mu-mouth",
+    "record": "med:mucositis-nhs"
+   },
+   {
+    "claim": "mu-gut",
+    "record": "med:mucositis-nhs"
+   },
+   {
+    "claim": "mu-light",
+    "record": "med:mucositis-nhs"
+   },
+   {
+    "claim": "mucositis-nhs-coverage",
+    "record": "med:mucositis-nhs"
    },
    {
     "claim": "npc-c5-treatment",
@@ -46784,6 +47211,14 @@
     "record": "med:mpox-nhs-who"
    },
    {
+    "claim": "mu-before",
+    "record": "med:mumps-medlineplus"
+   },
+   {
+    "claim": "mumps-medlineplus-coverage",
+    "record": "med:mumps-medlineplus"
+   },
+   {
     "claim": "rab-c4-nhs",
     "record": "med:rabies"
    },
@@ -47066,6 +47501,14 @@
     "record": "med:mers-nhs"
    },
    {
+    "claim": "mu-tx",
+    "record": "med:mumps-medlineplus"
+   },
+   {
+    "claim": "mumps-medlineplus-coverage",
+    "record": "med:mumps-medlineplus"
+   },
+   {
     "claim": "nip-c5-treatment",
     "record": "med:nipah-virus-who"
    },
@@ -47136,6 +47579,14 @@
    {
     "claim": "pn-c3-at-risk-and-prevention",
     "record": "med:pneumonia"
+   },
+   {
+    "claim": "go-menb",
+    "record": "med:gonorrhoea-nhs"
+   },
+   {
+    "claim": "gonorrhoea-nhs-coverage",
+    "record": "med:gonorrhoea-nhs"
    }
   ]
  }

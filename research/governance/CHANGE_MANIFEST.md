@@ -93,3 +93,17 @@
 | research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 448 of 640, 480 with aliases; WHO 243 of 244; MedlinePlus 696 of 1005, 703 with aliases) | current |
 | .futureai/work_queue.md | A | B-GAP block regenerated; integration entry | current |
 | .futureai/DECISIONS_AND_BLOCKED.md | A | D-063 (integration); D-064 (no-record rows B-GAP-1006 and B-GAP-1008) | current |
+
+## Integration of B-GAP batches 176 to 181 (agent A, 2026-12-04; pin f232bc4, 9 new records, 1294 committed)
+
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| research/sources/ACCURACY_SAMPLES.md | A | section 28: 25 claims of batches 176 to 181 read manually, all faithful | current |
+| research/sources/CITATION_VALIDATION.md | A | section 37: 9 URLs, all HTTP 200, dates extracted (union 117, 152 to 181) | current |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | rows X-275 to X-284 (3 duplicate, 7 related; cross-reference only); next number X-285 | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 1294 records (HIGH 991, LOW 303) | current |
+| tools/build_indexes.py | A | pair numbers X-259 to X-284 realigned with the contradictions table (X-262 and X-263 to X-274 had been shifted in earlier commits); new pairs X-275 to X-284 | current |
+| research/index/*, state.json, research/COVERAGE_MEASURED.md, research/batches/B_GAP_QUEUE.md, research/batches/B_GAP_ASSIGNED.json | A (generated) | rebuilt at f232bc4 (1294 records; check_indexes OK; validator 1294 inspected, exit 0) | current |
+| research/COVERAGE_CHECKLIST.md | A | measured line refreshed (NHS 452 of 640, 484 with aliases; WHO 243 of 244; MedlinePlus 701 of 1005, 708 with aliases) | current |
+| .futureai/work_queue.md | A | B-GAP block regenerated; integration entry | current |
+| .futureai/DECISIONS_AND_BLOCKED.md | A | D-065 | current |
