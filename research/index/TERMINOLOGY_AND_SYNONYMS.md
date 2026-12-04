@@ -468,7 +468,11 @@ Terms in parentheses in record titles (as the record writes them).
 - MedlinePlus — `med:mobility-aids-medlineplus`
 - MedlinePlus — `med:molds-medlineplus`
 - MedlinePlus — `med:mood-disorders-medlineplus`
+- MedlinePlus — `med:motor-vehicle-safety-medlineplus`
+- MedlinePlus — `med:mouth-disorders-medlineplus`
+- MedlinePlus — `med:movement-disorders-medlineplus`
 - MedlinePlus — `med:mpox-medlineplus`
+- MedlinePlus — `med:mri-scans-medlineplus`
 - MedlinePlus — `med:multiple-myeloma-medlineplus`
 - MedlinePlus — `med:nasal-cancer-medlineplus`
 - MedlinePlus — `med:obsessive-compulsive-disorder-medlineplus`
@@ -830,12 +834,14 @@ Terms in parentheses in record titles (as the record writes them).
 - NHS — `med:mers-nhs`
 - NHS — `med:molluscum-contagiosum-nhs`
 - NHS — `med:mortons-neuroma-nhs`
+- NHS — `med:motor-neurone-disease-nhs`
 - NHS — `med:mouth-ulcers`
 - NHS — `med:nasopharyngeal-cancer-nhs`
 - NHS — `med:nephrotic-syndrome`
 - NHS — `med:nhs-health-check`
 - NHS — `med:non-cancerous-brain-tumours-nhs`
 - NHS — `med:oedema-nhs`
+- NHS — `med:oral-thrush-nhs`
 - NHS — `med:piles-haemorrhoids-nhs`
 - NHS — `med:prostatitis`
 - NHS — `med:restricted-growth-nhs`

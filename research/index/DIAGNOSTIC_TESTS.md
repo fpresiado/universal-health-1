@@ -88,7 +88,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:balanitis-nhs` / `bal-n-c4-tests`
 - `med:menopause` / `men-c2-fsh`
 
-## blood tests (48 claims)
+## blood tests (49 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -123,6 +123,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:erythromelalgia-nhs` / `erm-c5-tests`
 - `med:lambert-eaton-myasthenic-syndrome-nhs` / `lems-n-tests`
 - `med:migraine` / `mig-c6-diagnosis`
+- `med:motor-neurone-disease-nhs` / `mnd-n-diag`
 - `med:balance-problems-medlineplus` / `bal-c5-tests`
 - `med:malnutrition-medlineplus-nhs` / `mal-m-diag`
 - `med:bile-duct-cancer-medlineplus` / `bd-c4-tests`
@@ -256,13 +257,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mammography-medlineplus` / `mam-m-abnormal`
 - `med:mammography-medlineplus` / `mammography-medlineplus-coverage`
 
-## mri (15 claims)
+## mri (26 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:bakers-cyst-nhs` / `bc-c5-tests`
 - `med:kyphosis-nhs` / `kyp-n-tests`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c8-asymptomatic`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:migraine` / `mig-c6-diagnosis`
+- `med:motor-neurone-disease-nhs` / `mnd-n-diag`
 - `med:parkinsons-disease` / `pd-g2-no-structural-mri-diagnosis`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:breast-cancer` / `bcr-g2-no-routine-preop-mri`
@@ -270,6 +272,16 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:non-cancerous-brain-tumours-nhs` / `nbt-c5-scan`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
 - `med:diagnostic-imaging-medlineplus` / `img-c4-types`
+- `med:mri-scans-medlineplus` / `mri-m-def`
+- `med:mri-scans-medlineplus` / `mri-m-soft`
+- `med:mri-scans-medlineplus` / `mri-m-look`
+- `med:mri-scans-medlineplus` / `mri-m-norad`
+- `med:mri-scans-medlineplus` / `mri-m-metal`
+- `med:mri-scans-medlineplus` / `mri-m-remove`
+- `med:mri-scans-medlineplus` / `mri-m-tell`
+- `med:mri-scans-medlineplus` / `mri-m-during`
+- `med:mri-scans-medlineplus` / `mri-m-after`
+- `med:mri-scans-medlineplus` / `mri-scans-medlineplus-coverage`
 - `med:adenomyosis-nhs` / `adeno-c5-tests`
 - `med:heavy-menstrual-bleeding` / `hmb-c3-imaging`
 

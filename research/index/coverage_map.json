@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "fb3f925",
+ "generated_from_commit": "8b58c0f",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -5852,8 +5852,10 @@
    "slug": "motor-neurone-disease",
    "name": "Motor neurone disease (MND)",
    "url": "https://www.nhs.uk/conditions/motor-neurone-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:motor-neurone-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -6336,8 +6338,10 @@
    "slug": "oral-thrush-mouth-thrush",
    "name": "Mouth thrush, see Oral thrush (mouth thrush)",
    "url": "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:oral-thrush-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21024,8 +21028,10 @@
    "slug": "motorvehiclesafety",
    "name": "Motor Vehicle Safety",
    "url": "https://medlineplus.gov/motorvehiclesafety.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:motor-vehicle-safety-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21036,8 +21042,10 @@
    "slug": "mouthdisorders",
    "name": "Mouth Disorders",
    "url": "https://medlineplus.gov/mouthdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mouth-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -21048,12 +21056,12 @@
    "slug": "movementdisorders",
    "name": "Movement Disorders",
    "url": "https://medlineplus.gov/movementdisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:eye-movement-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:movement-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -21076,8 +21084,10 @@
    "slug": "mriscans",
    "name": "MRI Scans",
    "url": "https://medlineplus.gov/mriscans.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:mri-scans-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

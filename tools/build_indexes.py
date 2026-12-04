@@ -308,6 +308,13 @@ RELATED_PAIRS = [
     ("med:molds-medlineplus", "med:indoor-air-pollution-medlineplus", "X-233"),
     ("med:mood-disorders-medlineplus", "med:depression", "X-234"),
     ("med:motion-sickness-medlineplus-nhs", "med:dizziness-and-vertigo-medlineplus", "X-235"),
+    ("med:mouth-disorders-medlineplus", "med:oral-thrush-nhs", "X-236"),
+    ("med:mouth-disorders-medlineplus", "med:mouth-ulcers", "X-237"),
+    ("med:motor-neurone-disease-nhs", "med:amyotrophic-lateral-sclerosis-medlineplus", "X-238"),
+    ("med:movement-disorders-medlineplus", "med:parkinsons-disease", "X-239"),
+    ("med:movement-disorders-medlineplus", "med:dystonia-medlineplus", "X-240"),
+    ("med:motor-vehicle-safety-medlineplus", "med:road-traffic-injuries", "X-241"),
+    ("med:mri-scans-medlineplus", "med:ct-scans-medlineplus", "X-242"),
 ]
 
 

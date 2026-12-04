@@ -4951,9 +4951,29 @@
    "title": "Motion sickness (MedlinePlus, NHS)"
   },
   {
+   "file": "research/records/neurological/med-motor-neurone-disease-nhs.json",
+   "record": "med:motor-neurone-disease-nhs",
+   "title": "Motor neurone disease (NHS)"
+  },
+  {
+   "file": "research/records/injury-and-poisoning/med-motor-vehicle-safety-medlineplus.json",
+   "record": "med:motor-vehicle-safety-medlineplus",
+   "title": "Motor Vehicle Safety (MedlinePlus)"
+  },
+  {
+   "file": "research/records/dental-oral-health/med-mouth-disorders-medlineplus.json",
+   "record": "med:mouth-disorders-medlineplus",
+   "title": "Mouth Disorders (MedlinePlus)"
+  },
+  {
    "file": "research/records/dental-oral-health/med-mouth-ulcers.json",
    "record": "med:mouth-ulcers",
    "title": "Mouth ulcers: usual course, when to see a dentist or GP and irritant avoidance (NHS)"
+  },
+  {
+   "file": "research/records/neurological/med-movement-disorders-medlineplus.json",
+   "record": "med:movement-disorders-medlineplus",
+   "title": "Movement Disorders (MedlinePlus)"
   },
   {
    "file": "research/records/infectious-disease/med-mpox-medlineplus.json",
@@ -4964,6 +4984,11 @@
    "file": "research/records/infectious-disease/med-mpox-nhs-who.json",
    "record": "med:mpox-nhs-who",
    "title": "Mpox (NHS, WHO fact sheet)"
+  },
+  {
+   "file": "research/records/pathology/med-mri-scans-medlineplus.json",
+   "record": "med:mri-scans-medlineplus",
+   "title": "MRI Scans (MedlinePlus)"
   },
   {
    "file": "research/records/infectious-disease/med-multidrug-resistant-gonorrhoea.json",
@@ -5174,6 +5199,11 @@
    "file": "research/records/dental-oral-health/med-oral-health-local-approaches.json",
    "record": "med:oral-health-local-approaches",
    "title": "Oral health: local approaches for high-risk groups (NICE PH55)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-oral-thrush-nhs.json",
+   "record": "med:oral-thrush-nhs",
+   "title": "Oral thrush (NHS)"
   },
   {
    "file": "research/records/infectious-disease/med-oropouche-virus-disease-who.json",
@@ -7698,9 +7728,51 @@
    "shared_sources": []
   },
   {
+   "a": "med:motor-neurone-disease-nhs",
+   "b": "med:amyotrophic-lateral-sclerosis-medlineplus",
+   "reason": "related topic; cross-reference only (X-238)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:motor-vehicle-safety-medlineplus",
+   "b": "med:road-traffic-injuries",
+   "reason": "related topic; cross-reference only (X-241)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:mouth-disorders-medlineplus",
+   "b": "med:mouth-ulcers",
+   "reason": "related topic; cross-reference only (X-237)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:mouth-disorders-medlineplus",
+   "b": "med:oral-thrush-nhs",
+   "reason": "related topic; cross-reference only (X-236)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:movement-disorders-medlineplus",
+   "b": "med:dystonia-medlineplus",
+   "reason": "related topic; cross-reference only (X-240)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:movement-disorders-medlineplus",
+   "b": "med:parkinsons-disease",
+   "reason": "related topic; cross-reference only (X-239)",
+   "shared_sources": []
+  },
+  {
    "a": "med:mpox-nhs-who",
    "b": "med:mpox-medlineplus",
    "reason": "duplicate topic; both kept (X-53)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:mri-scans-medlineplus",
+   "b": "med:ct-scans-medlineplus",
+   "reason": "related topic; cross-reference only (X-242)",
    "shared_sources": []
   },
   {
@@ -9129,6 +9201,7 @@
    "med:gum-disease",
    "med:knocked-out-tooth-nhs",
    "med:leukoplakia-nhs",
+   "med:mouth-disorders-medlineplus",
    "med:mouth-ulcers",
    "med:noma-who",
    "med:oral-health-local-approaches",
@@ -9683,6 +9756,7 @@
    "med:nipah-virus-who",
    "med:onchocerciasis-who",
    "med:one-health-who",
+   "med:oral-thrush-nhs",
    "med:oropouche-virus-disease-who",
    "med:plague-medlineplus",
    "med:plague-who",
@@ -9719,7 +9793,8 @@
    "med:ankle-injuries-medlineplus",
    "med:back-injuries-medlineplus",
    "med:barotrauma-medlineplus",
-   "med:bruises-medlineplus"
+   "med:bruises-medlineplus",
+   "med:motor-vehicle-safety-medlineplus"
   ],
   "kidneys-and-urinary": [
    "med:autosomal-dominant-polycystic-kidney-disease-nhs",
@@ -9945,6 +10020,8 @@
    "med:memory-medlineplus",
    "med:migraine",
    "med:mild-cognitive-impairment-medlineplus",
+   "med:motor-neurone-disease-nhs",
+   "med:movement-disorders-medlineplus",
    "med:multiple-sclerosis",
    "med:parkinsons-disease",
    "med:seizures",
@@ -10107,7 +10184,8 @@
    "med:biopsy-medlineplus",
    "med:ct-scans-medlineplus",
    "med:diagnostic-imaging-medlineplus",
-   "med:laboratory-tests-medlineplus"
+   "med:laboratory-tests-medlineplus",
+   "med:mri-scans-medlineplus"
   ],
   "perioperative-care": [
    "med:after-surgery-medlineplus",
@@ -11673,6 +11751,10 @@
     "record": "med:hearing-loss"
    },
    {
+    "claim": "mri-m-tell",
+    "record": "med:mri-scans-medlineplus"
+   },
+   {
     "claim": "bx-c5-pregnant",
     "record": "med:botox-medlineplus"
    },
@@ -12931,6 +13013,10 @@
     "record": "med:neglected-tropical-diseases"
    },
    {
+    "claim": "thrush-n-treat",
+    "record": "med:oral-thrush-nhs"
+   },
+   {
     "claim": "rab-c1-deaths",
     "record": "med:rabies"
    },
@@ -12997,6 +13083,14 @@
    {
     "claim": "zika-c11-gbs",
     "record": "med:zika-virus-medlineplus-nhs-who"
+   },
+   {
+    "claim": "mvs-m-child",
+    "record": "med:motor-vehicle-safety-medlineplus"
+   },
+   {
+    "claim": "mvs-m-links",
+    "record": "med:motor-vehicle-safety-medlineplus"
    },
    {
     "claim": "adpkd-c1-onset",
@@ -14435,6 +14529,26 @@
    {
     "claim": "nh-c4-treat",
     "record": "med:neonatal-herpes"
+   },
+   {
+    "claim": "thrush-n-common",
+    "record": "med:oral-thrush-nhs"
+   },
+   {
+    "claim": "thrush-n-baby",
+    "record": "med:oral-thrush-nhs"
+   },
+   {
+    "claim": "thrush-n-treat",
+    "record": "med:oral-thrush-nhs"
+   },
+   {
+    "claim": "thrush-n-gp",
+    "record": "med:oral-thrush-nhs"
+   },
+   {
+    "claim": "oral-thrush-nhs-coverage",
+    "record": "med:oral-thrush-nhs"
    },
    {
     "claim": "rsv-c1-usual",
@@ -15905,6 +16019,10 @@
     "record": "med:measles"
    },
    {
+    "claim": "thrush-n-common",
+    "record": "med:oral-thrush-nhs"
+   },
+   {
     "claim": "rsv-c1-usual",
     "record": "med:rsv-nhs"
    },
@@ -15923,6 +16041,10 @@
    {
     "claim": "p3-not-covered-a6",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "mvs-m-links",
+    "record": "med:motor-vehicle-safety-medlineplus"
    },
    {
     "claim": "arpkd-c1-onset",
@@ -16861,6 +16983,10 @@
    {
     "claim": "ct-c8-pregnant",
     "record": "med:ct-scans-medlineplus"
+   },
+   {
+    "claim": "mri-m-tell",
+    "record": "med:mri-scans-medlineplus"
    },
    {
     "claim": "bx-c5-pregnant",
@@ -19404,6 +19530,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Leukoplakia (NHS)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/dental-oral-health/med-mouth-disorders-medlineplus.json",
+   "folder": "dental-oral-health",
+   "id": "med:mouth-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Mouth Disorders (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -24014,6 +24149,15 @@
    "title": "One Health (WHO fact sheet)"
   },
   {
+   "claims": 10,
+   "file": "research/records/infectious-disease/med-oral-thrush-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:oral-thrush-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Oral thrush (NHS)"
+  },
+  {
    "claims": 8,
    "file": "research/records/infectious-disease/med-oropouche-virus-disease-who.json",
    "folder": "infectious-disease",
@@ -24327,6 +24471,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Bruises (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/injury-and-poisoning/med-motor-vehicle-safety-medlineplus.json",
+   "folder": "injury-and-poisoning",
+   "id": "med:motor-vehicle-safety-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Motor Vehicle Safety (MedlinePlus)"
   },
   {
    "claims": 7,
@@ -26210,6 +26363,24 @@
    "title": "Mild Cognitive Impairment (MedlinePlus)"
   },
   {
+   "claims": 11,
+   "file": "research/records/neurological/med-motor-neurone-disease-nhs.json",
+   "folder": "neurological",
+   "id": "med:motor-neurone-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Motor neurone disease (NHS)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/neurological/med-movement-disorders-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:movement-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Movement Disorders (MedlinePlus)"
+  },
+  {
    "claims": 5,
    "file": "research/records/neurological/med-multiple-sclerosis.json",
    "folder": "neurological",
@@ -27549,6 +27720,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Laboratory tests (MedlinePlus)"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/pathology/med-mri-scans-medlineplus.json",
+   "folder": "pathology",
+   "id": "med:mri-scans-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "MRI Scans (MedlinePlus)"
   },
   {
    "claims": 5,
@@ -30222,6 +30402,10 @@
    {
     "claim": "bc-c4-emergency",
     "record": "med:bakers-cyst-nhs"
+   },
+   {
+    "claim": "mnd-n-med",
+    "record": "med:motor-neurone-disease-nhs"
    },
    {
     "claim": "copd-c8-emergency",
@@ -33306,6 +33490,14 @@
     "record": "med:lyme-disease-medlineplus"
    },
    {
+    "claim": "thrush-n-adult-other",
+    "record": "med:oral-thrush-nhs"
+   },
+   {
+    "claim": "thrush-n-gp",
+    "record": "med:oral-thrush-nhs"
+   },
+   {
     "claim": "oro-c1-def",
     "record": "med:oropouche-virus-disease-who"
    },
@@ -33768,6 +33960,10 @@
    {
     "claim": "mig-c7-treatment-symptoms",
     "record": "med:migraine"
+   },
+   {
+    "claim": "move-m-treat",
+    "record": "med:movement-disorders-medlineplus"
    },
    {
     "claim": "pd-c1-definition",
@@ -35122,6 +35318,10 @@
   ],
   "tremor": [
    {
+    "claim": "move-m-tremor",
+    "record": "med:movement-disorders-medlineplus"
+   },
+   {
     "claim": "pd-c4-symptoms",
     "record": "med:parkinsons-disease"
    }
@@ -35807,6 +36007,10 @@
   {
    "record": "med:leukoplakia-nhs",
    "term": "NHS"
+  },
+  {
+   "record": "med:mouth-disorders-medlineplus",
+   "term": "MedlinePlus"
   },
   {
    "record": "med:mouth-ulcers",
@@ -37769,6 +37973,10 @@
    "term": "WHO fact sheet"
   },
   {
+   "record": "med:oral-thrush-nhs",
+   "term": "NHS"
+  },
+  {
    "record": "med:oropouche-virus-disease-who",
    "term": "WHO fact sheet"
   },
@@ -37918,6 +38126,10 @@
   },
   {
    "record": "med:bruises-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:motor-vehicle-safety-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -38733,6 +38945,14 @@
    "term": "MedlinePlus"
   },
   {
+   "record": "med:motor-neurone-disease-nhs",
+   "term": "NHS"
+  },
+  {
+   "record": "med:movement-disorders-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
    "record": "med:multiple-sclerosis",
    "term": "WHO, NICE NG220, NHS"
   },
@@ -39250,6 +39470,10 @@
   },
   {
    "record": "med:laboratory-tests-medlineplus",
+   "term": "MedlinePlus"
+  },
+  {
+   "record": "med:mri-scans-medlineplus",
    "term": "MedlinePlus"
   },
   {
@@ -40422,6 +40646,10 @@
     "record": "med:migraine"
    },
    {
+    "claim": "mnd-n-diag",
+    "record": "med:motor-neurone-disease-nhs"
+   },
+   {
     "claim": "bal-c5-tests",
     "record": "med:balance-problems-medlineplus"
    },
@@ -40874,6 +41102,10 @@
     "record": "med:migraine"
    },
    {
+    "claim": "mnd-n-diag",
+    "record": "med:motor-neurone-disease-nhs"
+   },
+   {
     "claim": "pd-g2-no-structural-mri-diagnosis",
     "record": "med:parkinsons-disease"
    },
@@ -40900,6 +41132,46 @@
    {
     "claim": "img-c4-types",
     "record": "med:diagnostic-imaging-medlineplus"
+   },
+   {
+    "claim": "mri-m-def",
+    "record": "med:mri-scans-medlineplus"
+   },
+   {
+    "claim": "mri-m-soft",
+    "record": "med:mri-scans-medlineplus"
+   },
+   {
+    "claim": "mri-m-look",
+    "record": "med:mri-scans-medlineplus"
+   },
+   {
+    "claim": "mri-m-norad",
+    "record": "med:mri-scans-medlineplus"
+   },
+   {
+    "claim": "mri-m-metal",
+    "record": "med:mri-scans-medlineplus"
+   },
+   {
+    "claim": "mri-m-remove",
+    "record": "med:mri-scans-medlineplus"
+   },
+   {
+    "claim": "mri-m-tell",
+    "record": "med:mri-scans-medlineplus"
+   },
+   {
+    "claim": "mri-m-during",
+    "record": "med:mri-scans-medlineplus"
+   },
+   {
+    "claim": "mri-m-after",
+    "record": "med:mri-scans-medlineplus"
+   },
+   {
+    "claim": "mri-scans-medlineplus-coverage",
+    "record": "med:mri-scans-medlineplus"
    },
    {
     "claim": "adeno-c5-tests",
@@ -41648,6 +41920,10 @@
     "record": "med:meningococcal-disease-medlineplus"
    },
    {
+    "claim": "thrush-n-risk",
+    "record": "med:oral-thrush-nhs"
+   },
+   {
     "claim": "pl-c3-uncommon",
     "record": "med:plague-medlineplus"
    },
@@ -41930,6 +42206,10 @@
    {
     "claim": "lf-c5-elimination",
     "record": "med:lymphatic-filariasis-who"
+   },
+   {
+    "claim": "thrush-n-risk",
+    "record": "med:oral-thrush-nhs"
    },
    {
     "claim": "tb-c5-risk-factors",

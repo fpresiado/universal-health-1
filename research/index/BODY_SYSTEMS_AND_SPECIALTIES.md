@@ -123,7 +123,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:restricted-growth-nhs`
 - `med:thalassaemia`
 
-## dental-oral-health (16)
+## dental-oral-health (17)
 - `med:bad-breath-medlineplus`
 - `med:canker-sores-medlineplus`
 - `med:child-dental-health`
@@ -133,6 +133,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:gum-disease`
 - `med:knocked-out-tooth-nhs`
 - `med:leukoplakia-nhs`
+- `med:mouth-disorders-medlineplus`
 - `med:mouth-ulcers`
 - `med:noma-who`
 - `med:oral-health-local-approaches`
@@ -547,7 +548,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (170)
+## infectious-disease (171)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -687,6 +688,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:nipah-virus-who`
 - `med:onchocerciasis-who`
 - `med:one-health-who`
+- `med:oral-thrush-nhs`
 - `med:oropouche-virus-disease-who`
 - `med:plague-medlineplus`
 - `med:plague-who`
@@ -719,11 +721,12 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:zika-virus-medlineplus-nhs-who`
 - `med:zoonoses-who`
 
-## injury-and-poisoning (4)
+## injury-and-poisoning (5)
 - `med:ankle-injuries-medlineplus`
 - `med:back-injuries-medlineplus`
 - `med:barotrauma-medlineplus`
 - `med:bruises-medlineplus`
+- `med:motor-vehicle-safety-medlineplus`
 
 ## kidneys-and-urinary (15)
 - `med:autosomal-dominant-polycystic-kidney-disease-nhs`
@@ -909,7 +912,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:osteoporosis`
 - `med:rheumatoid-arthritis`
 
-## neurological (43)
+## neurological (45)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -949,6 +952,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:memory-medlineplus`
 - `med:migraine`
 - `med:mild-cognitive-impairment-medlineplus`
+- `med:motor-neurone-disease-nhs`
+- `med:movement-disorders-medlineplus`
 - `med:multiple-sclerosis`
 - `med:parkinsons-disease`
 - `med:seizures`
@@ -1107,11 +1112,12 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:safe-opioid-use`
 - `med:strong-opioids-palliative`
 
-## pathology (4)
+## pathology (5)
 - `med:biopsy-medlineplus`
 - `med:ct-scans-medlineplus`
 - `med:diagnostic-imaging-medlineplus`
 - `med:laboratory-tests-medlineplus`
+- `med:mri-scans-medlineplus`
 
 ## perioperative-care (2)
 - `med:after-surgery-medlineplus`

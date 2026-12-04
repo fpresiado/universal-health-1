@@ -61,7 +61,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-ab`
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 
-## antibiotics (92 claims)
+## antibiotics (93 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-prev`
 - `med:mouth-ulcers` / `mou-pm-first-aid`
@@ -123,6 +123,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lyme-disease-medlineplus` / `lyme-m-treat`
 - `med:meningococcal-disease-medlineplus` / `mening-m-treat`
 - `med:meningococcal-disease-medlineplus` / `mening-m-prophy`
+- `med:oral-thrush-nhs` / `thrush-n-risk`
 - `med:plague-medlineplus` / `pl-c3-uncommon`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c3-early`
 - `med:tuberculosis` / `tb-c1-definition-transmission`
@@ -191,7 +192,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dyspraxia-in-adults-nhs` / `dysp-c8-talk`
 - `med:migraine` / `mig-c8-prevention-self-care`
 
-## chemotherapy (53 claims)
+## chemotherapy (54 claims)
 - `med:hair-loss-medlineplus` / `hl-c3-meds`
 - `med:low-white-blood-cell-count-nhs` / `lwbc-n-causes`
 - `med:multiple-myeloma-medlineplus` / `mm-c4-treatment`
@@ -200,6 +201,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:herpetic-whitlow-nhs` / `hw-n-immune`
 - `med:lymphatic-filariasis-who` / `lf-c4-countries`
 - `med:lymphatic-filariasis-who` / `lf-c5-elimination`
+- `med:oral-thrush-nhs` / `thrush-n-risk`
 - `med:tuberculosis` / `tb-c5-risk-factors`
 - `med:acute-lymphocytic-leukaemia-medlineplus` / `acute-lymphocytic-leukaemia-medlineplus-coverage`
 - `med:adrenal-gland-cancer-medlineplus` / `adr-c4-treatment`

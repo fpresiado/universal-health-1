@@ -26,7 +26,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:violence-against-women-who` / `vaw-c7-discrimination`
 - `med:menstrual-health-who` / `mh-c2-number`
 
-## breastfeeding (86 claims)
+## breastfeeding (87 claims)
 - `med:atrial-fibrillation` / `atr-g-not-covered-phase3`
 - `med:heart-failure` / `hea-g-not-covered-phase3`
 - `med:hypertension-adult` / `hyp-g-not-covered-phase3`
@@ -78,6 +78,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cataract` / `cat-g-not-covered-phase3`
 - `med:glaucoma` / `gla-g-not-covered-phase3`
 - `med:hearing-loss` / `hea-g-not-covered-phase3`
+- `med:mri-scans-medlineplus` / `mri-m-tell`
 - `med:botox-medlineplus` / `bx-c5-pregnant`
 - `med:chronic-kidney-disease` / `chr-g-not-covered-phase3`
 - `med:kidney-stones` / `kid-g-not-covered-phase3`
@@ -114,7 +115,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 - `med:menstruation-medlineplus` / `menst-m-change`
 
-## children (498 claims)
+## children (501 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -394,6 +395,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:meningococcal-disease-medlineplus` / `mening-m-groups`
 - `med:meningococcal-disease-medlineplus` / `mening-m-vacc`
 - `med:neglected-tropical-diseases` / `ntd-c2-rabies`
+- `med:oral-thrush-nhs` / `thrush-n-treat`
 - `med:rabies` / `rab-c1-deaths`
 - `med:rsv-nhs` / `rsv-c2-children`
 - `med:rsv-nhs` / `rsv-c3-breathing`
@@ -411,6 +413,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:whooping-cough` / `wc-c2-vaccination`
 - `med:yaws-who` / `yaws-c5-children`
 - `med:zika-virus-medlineplus-nhs-who` / `zika-c11-gbs`
+- `med:motor-vehicle-safety-medlineplus` / `mvs-m-child`
+- `med:motor-vehicle-safety-medlineplus` / `mvs-m-links`
 - `med:autosomal-dominant-polycystic-kidney-disease-nhs` / `adpkd-c1-onset`
 - `med:autosomal-dominant-polycystic-kidney-disease-nhs` / `adpkd-c5-inherit`
 - `med:autosomal-recessive-polycystic-kidney-disease-nhs` / `arpkd-c1-onset`
@@ -614,7 +618,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fibroids-nhs` / `fib2-children`
 - `med:labial-fusion-nhs` / `lf-n-gp`
 
-## infants and babies (292 claims)
+## infants and babies (297 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -772,6 +776,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:neonatal-herpes` / `nh-c2-risk`
 - `med:neonatal-herpes` / `nh-c3-kiss`
 - `med:neonatal-herpes` / `nh-c4-treat`
+- `med:oral-thrush-nhs` / `thrush-n-common`
+- `med:oral-thrush-nhs` / `thrush-n-baby`
+- `med:oral-thrush-nhs` / `thrush-n-treat`
+- `med:oral-thrush-nhs` / `thrush-n-gp`
+- `med:oral-thrush-nhs` / `oral-thrush-nhs-coverage`
 - `med:rsv-nhs` / `rsv-c1-usual`
 - `med:rsv-nhs` / `rsv-c4-pneumonia`
 - `med:rsv-who` / `rsvw-c4-infants`
@@ -1053,7 +1062,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-who` / `if-c3-factors`
 - `med:mastitis-nhs` / `mas-n-who`
 
-## older adults (183 claims)
+## older adults (185 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1142,11 +1151,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:listeria-infections-medlineplus` / `lis-m-risk`
 - `med:measles-medlineplus-nhs` / `mea-n-vacc2`
 - `med:measles` / `p3-not-covered-a6`
+- `med:oral-thrush-nhs` / `thrush-n-common`
 - `med:rsv-nhs` / `rsv-c1-usual`
 - `med:rsv-nhs` / `rsv-c4-pneumonia`
 - `med:rsv-who` / `rsvw-c5-elderly`
 - `med:rsv-who` / `rsvw-c6-vaccines`
 - `med:tuberculosis` / `p3-not-covered-a6`
+- `med:motor-vehicle-safety-medlineplus` / `mvs-m-links`
 - `med:autosomal-recessive-polycystic-kidney-disease-nhs` / `arpkd-c1-onset`
 - `med:kidney-infection-nhs` / `ki-n-older`
 - `med:male-menopause-nhs` / `mm-n-uncommon`
@@ -1238,7 +1249,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infertility-medlineplus` / `inf-c2-age35`
 - `med:menopause-who` / `mw-c2-age`
 
-## pregnancy (284 claims)
+## pregnancy (285 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1383,6 +1394,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hearing-loss` / `hl-c3-causes`
 - `med:hearing-loss` / `hea-g-not-covered-phase3`
 - `med:ct-scans-medlineplus` / `ct-c8-pregnant`
+- `med:mri-scans-medlineplus` / `mri-m-tell`
 - `med:botox-medlineplus` / `bx-c5-pregnant`
 - `med:medicines-safety-and-use` / `mu-c3-risks`
 - `med:chronic-kidney-disease` / `chr-g-not-covered-phase3`

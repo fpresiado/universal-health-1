@@ -190,13 +190,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetic-retinopathy-nhs` / `dr-n-urgent`
 - `med:pre-eclampsia` / `pe-c2-symptoms`
 
-## breathlessness (7 claims)
+## breathlessness (8 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:heart-failure` / `hf-c4-symptoms`
 - `med:heart-failure` / `hf-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:post-covid-19-condition-who` / `pcc-c3-symptoms`
 - `med:bakers-cyst-nhs` / `bc-c4-emergency`
+- `med:motor-neurone-disease-nhs` / `mnd-n-med`
 - `med:copd` / `copd-c8-emergency`
 
 ## chest pain (25 claims)
@@ -888,7 +889,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (329 claims)
+## pain (332 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -999,6 +1000,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:leptospirosis-nhs` / `lep-n-symptoms`
 - `med:long-covid-medlineplus-nhs` / `lc-n-symp`
 - `med:lyme-disease-medlineplus` / `lyme-m-ptlds`
+- `med:oral-thrush-nhs` / `thrush-n-adult-other`
+- `med:oral-thrush-nhs` / `thrush-n-gp`
 - `med:oropouche-virus-disease-who` / `oro-c1-def`
 - `med:post-covid-19-condition-who` / `pcc-c3-symptoms`
 - `med:sepsis` / `sep-c4-signs`
@@ -1115,6 +1118,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c1-definition`
 - `med:migraine` / `mig-c4-causes-triggers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
+- `med:movement-disorders-medlineplus` / `move-m-treat`
 - `med:parkinsons-disease` / `pd-c1-definition`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 - `med:autonomic-nervous-system-disorders-medlineplus` / `ans-c1-parts`
@@ -1464,7 +1468,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lupus-medlineplus-nhs` / `lup-n-symp`
 - `med:fatigue-medlineplus` / `fat2-define`
 
-## tremor (1 claims)
+## tremor (2 claims)
+- `med:movement-disorders-medlineplus` / `move-m-tremor`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 
 ## vomiting (49 claims)
