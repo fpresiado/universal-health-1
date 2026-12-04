@@ -1,0 +1,95 @@
+{
+  "id": "med:condoms-who",
+  "title": "[AI-assisted draft] Condoms (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "cond-c1-effective",
+      "text": "WHO says condoms, when used correctly and consistently, are safe and highly effective in preventing transmission of most sexually transmitted infections.",
+      "source_ids": [
+        "src-who-condoms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Condoms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/condoms (HTTP 200, cache 1102); https://www.nhs.uk/conditions/condoms/ (HTTP 404 curl 0); https://medlineplus.gov/condoms.html (HTTP 404 curl 0); https://www.who.int/health-topics/condoms (HTTP 200, cache 1103); https://cks.nice.org.uk/topics/condoms/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cond-c2-hiv",
+      "text": "WHO says condoms have had a significant impact on the global HIV epidemic.",
+      "source_ids": [
+        "src-who-condoms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Condoms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/condoms (HTTP 200, cache 1102); https://www.nhs.uk/conditions/condoms/ (HTTP 404 curl 0); https://medlineplus.gov/condoms.html (HTTP 404 curl 0); https://www.who.int/health-topics/condoms (HTTP 200, cache 1103); https://cks.nice.org.uk/topics/condoms/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cond-c3-types",
+      "text": "WHO says there are external (male) condoms and internal (female) condoms.",
+      "source_ids": [
+        "src-who-condoms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Condoms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/condoms (HTTP 200, cache 1102); https://www.nhs.uk/conditions/condoms/ (HTTP 404 curl 0); https://medlineplus.gov/condoms.html (HTTP 404 curl 0); https://www.who.int/health-topics/condoms (HTTP 200, cache 1103); https://cks.nice.org.uk/topics/condoms/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cond-c4-lube",
+      "text": "WHO says the use of a water- or silicone-based lube is recommended, as other types may cause the condom to break.",
+      "source_ids": [
+        "src-who-condoms-who-w"
+      ],
+      "population": "People using condoms",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Advice as stated on the fact sheet. Not clinically reviewed. Single source (Condoms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/condoms (HTTP 200, cache 1102); https://www.nhs.uk/conditions/condoms/ (HTTP 404 curl 0); https://medlineplus.gov/condoms.html (HTTP 404 curl 0); https://www.who.int/health-topics/condoms (HTTP 200, cache 1103); https://cks.nice.org.uk/topics/condoms/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cond-c5-correct",
+      "text": "WHO says the effectiveness of condoms in practice depends on their correct use.",
+      "source_ids": [
+        "src-who-condoms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Condoms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/condoms (HTTP 200, cache 1102); https://www.nhs.uk/conditions/condoms/ (HTTP 404 curl 0); https://medlineplus.gov/condoms.html (HTTP 404 curl 0); https://www.who.int/health-topics/condoms (HTTP 200, cache 1103); https://cks.nice.org.uk/topics/condoms/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "cond-c6-barrier",
+      "text": "WHO says gender inequities, especially in intimate relationships, are a major barrier for condom use.",
+      "source_ids": [
+        "src-who-condoms-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Condoms (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/condoms (HTTP 200, cache 1102); https://www.nhs.uk/conditions/condoms/ (HTTP 404 curl 0); https://medlineplus.gov/condoms.html (HTTP 404 curl 0); https://www.who.int/health-topics/condoms (HTTP 200, cache 1103); https://cks.nice.org.uk/topics/condoms/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "condoms-who-coverage",
+      "text": "Not written as claims in this record: the European adolescent study figures (truncated in the cached text); other contraceptive methods; the WHO health-topic page (no readable text, not used); research gaps.",
+      "source_ids": [
+        "src-who-condoms-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/condoms (HTTP 200, cache 1102); https://www.nhs.uk/conditions/condoms/ (HTTP 404 curl 0); https://medlineplus.gov/condoms.html (HTTP 404 curl 0); https://www.who.int/health-topics/condoms (HTTP 200, cache 1103); https://cks.nice.org.uk/topics/condoms/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-condoms-who-w",
+      "title": "Condoms (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/condoms",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1102).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Condoms (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

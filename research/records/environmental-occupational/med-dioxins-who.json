@@ -1,0 +1,95 @@
+{
+  "id": "med:dioxins-who",
+  "title": "[AI-assisted draft] Dioxins and their effects on human health (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dio-c1-env",
+      "text": "WHO says dioxins are environmental pollutants that accumulate in the food chain, mainly in the fatty tissue of animals.",
+      "source_ids": [
+        "src-who-dioxins-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Dioxins and their effects on human health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health (HTTP 200, cache 1106); https://www.nhs.uk/conditions/dioxins/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/dioxins (HTTP 200, cache 1107); https://medlineplus.gov/dioxins.html (HTTP 404 curl 0); https://www.who.int/health-topics/dioxins (HTTP 200, cache 1108); https://cks.nice.org.uk/topics/dioxins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dio-c2-food",
+      "text": "WHO says more than 90% of human exposure to dioxins is through food, mainly meat and dairy products, fish and shellfish.",
+      "source_ids": [
+        "src-who-dioxins-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Dioxins and their effects on human health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health (HTTP 200, cache 1106); https://www.nhs.uk/conditions/dioxins/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/dioxins (HTTP 200, cache 1107); https://medlineplus.gov/dioxins.html (HTTP 404 curl 0); https://www.who.int/health-topics/dioxins (HTTP 200, cache 1108); https://cks.nice.org.uk/topics/dioxins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dio-c3-toxic",
+      "text": "WHO says dioxins are highly toxic and can cause reproductive and developmental problems and damage the immune system.",
+      "source_ids": [
+        "src-who-dioxins-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Dioxins and their effects on human health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health (HTTP 200, cache 1106); https://www.nhs.uk/conditions/dioxins/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/dioxins (HTTP 200, cache 1107); https://medlineplus.gov/dioxins.html (HTTP 404 curl 0); https://www.who.int/health-topics/dioxins (HTTP 200, cache 1108); https://cks.nice.org.uk/topics/dioxins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dio-c4-background",
+      "text": "WHO says all people have background exposure to dioxins, which is not expected to affect human health.",
+      "source_ids": [
+        "src-who-dioxins-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Dioxins and their effects on human health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health (HTTP 200, cache 1106); https://www.nhs.uk/conditions/dioxins/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/dioxins (HTTP 200, cache 1107); https://medlineplus.gov/dioxins.html (HTTP 404 curl 0); https://www.who.int/health-topics/dioxins (HTTP 200, cache 1108); https://cks.nice.org.uk/topics/dioxins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dio-c5-halflife",
+      "text": "WHO says the half-life of dioxins in the body is estimated to be 7 to 11 years.",
+      "source_ids": [
+        "src-who-dioxins-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Dioxins and their effects on human health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health (HTTP 200, cache 1106); https://www.nhs.uk/conditions/dioxins/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/dioxins (HTTP 200, cache 1107); https://medlineplus.gov/dioxins.html (HTTP 404 curl 0); https://www.who.int/health-topics/dioxins (HTTP 200, cache 1108); https://cks.nice.org.uk/topics/dioxins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dio-c6-source",
+      "text": "WHO says prevention or reduction of human exposure is best done via source-directed measures, such as strict control of industrial processes to reduce formation of dioxins.",
+      "source_ids": [
+        "src-who-dioxins-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Dioxins and their effects on human health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health (HTTP 200, cache 1106); https://www.nhs.uk/conditions/dioxins/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/dioxins (HTTP 200, cache 1107); https://medlineplus.gov/dioxins.html (HTTP 404 curl 0); https://www.who.int/health-topics/dioxins (HTTP 200, cache 1108); https://cks.nice.org.uk/topics/dioxins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dioxins-who-coverage",
+      "text": "Not written as claims in this record: monitoring programmes; the dirty dozen group in detail; the WHO health-topic pages (no readable text, not used); research gaps.",
+      "source_ids": [
+        "src-who-dioxins-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health (HTTP 200, cache 1106); https://www.nhs.uk/conditions/dioxins/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/dioxins (HTTP 200, cache 1107); https://medlineplus.gov/dioxins.html (HTTP 404 curl 0); https://www.who.int/health-topics/dioxins (HTTP 200, cache 1108); https://cks.nice.org.uk/topics/dioxins/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-dioxins-who-w",
+      "title": "Dioxins and their effects on human health (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1106).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Dioxins and their effects on human health (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
