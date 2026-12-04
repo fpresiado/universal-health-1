@@ -25,7 +25,7 @@ Phase 3 fields (from the lead audit, research/audit/LEAD_AUDIT_2026-12-04.md, it
 - St John's wort (pregnancy): PubMed 31742659 sentence concerns PXR activation, not pregnancy. NHS herbal medicines sentence "you're pregnant or breastfeeding" is a fragment, so the breastfeeding gap stays as not covered.
 
 ## Records with no remaining gap after sentence-backed claims
-- med-parkinsons-disease (all gaps now covered by the three claims above; no coverage claim needed).
+- med-parkinsons-disease (all gaps now covered by its two sentence-backed claims pd-p3-contraindication and pd-p3-interaction; no coverage claim needed).
 - med-ginkgo-biloba (all fields already covered or declared not covered).
 - Remaining 46 records: p3-not-covered-a6 lists their gaps.
 
