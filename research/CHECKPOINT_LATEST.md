@@ -47,3 +47,14 @@ Branch: ccr-8ffb3a5e-1spkyk. Checkpoint date 2026-12-04 (session date). Model: c
 - Records not edited by agent A. Grading lines and value changes are in research/governance/EVIDENCE_GRADING_PROPOSALS.json, assigned to agent B (A-B.3). Decision D-030.
 - Mental-health batch (3 records): committed and tracked on the branch (confirmed 2026-12-04).
 - Phase 4 and Phase 6 close after agent B applies A-B.3 and agent A reruns the count and validator check.
+
+## Integration pass, 2026-12-04 (agent A)
+
+- Counts (committed files): 170 records, 969 claims, 328 unique source URLs (all HTTP 200), 732 single-source claims, 33 folders, 10 conflicting claims, 0 reviewers assigned.
+- Indexes: research/index/ generated; tools/check_indexes.py OK.
+- Clinical queue: CRQ-001 to CRQ-080 (all reviewers 0); record priority table (HIGH 134, LOW 36).
+- Cross-record contradictions: X-01 to X-11 (one new: bowel cancer screening starting age, CRQ-080).
+- Safety: S-1 to S-4 re-read (statuses unchanged; S-4 has three authorities).
+- Licence: LICENCE_REGISTER section 6 (NHS, NICE, WHO, MedlinePlus, PubMed, CDC); LICENSE_PROPOSAL.md drafted; no LICENSE file added.
+- Open for agent B: B-NG126, B-UNV, B-LIC, B-ST, B-X01, B-CDC, B-UNTRACKED; A-B.5 to A-B.7 (see .futureai/work_queue.md).
+- Open for people only: clinician (CRQ-001 to CRQ-080); owner (OWNER_QUESTIONS 17 to 20; licence option); Future (M-12); Z: BLOCKED.

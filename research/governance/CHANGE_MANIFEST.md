@@ -65,3 +65,27 @@ Command: git log origin/main..HEAD -- <path> for pediatric-health, womens-health
 Command: git diff --name-status origin/main HEAD | awk '$1!="A"': no output (all changes against main are additions).
 Command: git diff --stat origin/main HEAD: 99 files changed, 12679 insertions(+); 0 deletions.
 Files outside research/, .futureai/, state.json and tools/ on this branch: BIBLE.md, BLUEPRINT.md, DEVELOPER_NOTES.md, recovery/HANDOFF.md (all additions).
+
+## Integration pass, 2026-12-04 (agent A, coordinator items 1 to 7)
+
+Branch head before this pass's last commit: 2c85ba1 (see git log). Records: 170 committed (Batch Q14 included; 7 further record files are untracked agent B work and are not counted, D-031). Claims 969. Unique source URLs 328.
+
+Commits by agent A in this pass (in order): 0a9bf6f (full URL run), 1d9ea94 (Phase 7 indexes and check script), d05e047 and 65ae6ce (accuracy, 85 claims; count correction), e8d4f42 (queue rows, NG126 retrieved, UR-33 to UR-35), 394c495 (cross-record contradictions, CRQ-080, UR-36), 5162609 (S-1 to S-4 re-read), 7c79429 (integration: state, licence, legal, committed-record checks), 2c85ba1 (work queue and decisions). Accuracy sample of Batch Q14 (section 3 of ACCURACY_SAMPLES.md) in 7c79429.
+
+Files changed by agent A in this pass (added or edited): research/index/* (new), tools/build_indexes.py (new), tools/check_indexes.py (new), tools/state_check.py (committed-record reading), research/sources/CITATION_VALIDATION.md (sections 9 to 11), research/sources/SOURCE_REGISTER.md (section 4), research/sources/ACCURACY_SAMPLES.md (sections 2 and 3), research/governance/CLINICAL_REVIEW_QUEUE.md (sections 3 and 4; CRQ-053 wording), research/governance/UNRESOLVED_REGISTER.md (UR-33 to UR-36), research/governance/CROSS_RECORD_CONTRADICTIONS.md (new), research/governance/LICENCE_REGISTER.md (section 6), research/governance/LEGAL_RISK_REGISTER.md (update section), research/governance/LICENSE_PROPOSAL.md (new), research/safety/SAFETY_AUDIT.md (section 5), research/INDEX.md, research/COVERAGE_CHECKLIST.md (section H), state.json, .futureai/work_queue.md, .futureai/DECISIONS_AND_BLOCKED.md.
+
+Not changed by agent A: research/records/** (agent B's files), any other branch, main, future/medical-governance, the kit, and any LICENSE file.
+
+Preservation check (2026-12-04, commands and output):
+
+    git fetch -q origin
+    origin/main                       f5fe7eb (unchanged since state.json recorded it)
+    origin/pediatric-health           5ca8ade
+    origin/womens-health              46d24c2
+    origin/future/medical-governance  6d4f49d
+    git merge-base HEAD origin/main   f5fe7ebac (branch is based on main; no merge into main)
+    git diff --name-status 9c8d908 HEAD -- research/records    6 A (added: Batch Q14 by agent B), 0 M, 0 D
+    git diff --name-only 9c8d908 HEAD -- future/ schemas/      (no output: no protected path touched)
+    git diff --name-only 9c8d908 HEAD outside research/, tools/, state.json, .futureai/   (no output in this pass)
+
+Validation: tools/state_check.py exit 0 ("state.json agrees with records and branch heads: OK"); tools/check_indexes.py exit 0 ("OK: every index entry points to an existing record and claim; every record is listed once; no stale index files"); all 969 claims carry a GRADING line.
