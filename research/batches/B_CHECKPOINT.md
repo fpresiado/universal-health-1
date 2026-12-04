@@ -479,3 +479,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B45: block 2 batch 45, items 291 to 297 (7 records); validator exit 0, claim hits 0, URLs in cache
 - B_GAP_B46: block 2 batch 46, items 298 to 304 (7 records); validator exit 0, claim hits 0, URLs in cache
 - B_GAP_B47: block 2 batch 47, items 305 to 311 (7 records); validator exit 0, claim hits 0, URLs in cache
+- B_GAP_B48: block 2 batch 48, items 312 to 318 (7 records); validator exit 0, claim hits 0, URLs in cache

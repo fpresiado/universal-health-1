@@ -1,0 +1,84 @@
+{
+  "id": "med:hantavirus-nhs",
+  "title": "[AI-assisted draft] Hantavirus (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hv-c1-mild",
+      "text": "NHS says hantaviruses usually cause mild illness, but some people can become seriously unwell.",
+      "source_ids": [
+        "src-nhs-hantavirus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hantavirus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/hantavirus/ (HTTP 200, cache 1146); https://www.who.int/news-room/fact-sheets/detail/hantavirus (HTTP 200, cache 1147); https://medlineplus.gov/hantavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/hantavirus (HTTP 200, cache 1148); https://cks.nice.org.uk/topics/hantavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hv-c2-spread",
+      "text": "NHS says hantavirus is usually spread by breathing in or touching the poo, pee or saliva of infected rats and mice.",
+      "source_ids": [
+        "src-nhs-hantavirus-nhs-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hantavirus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/hantavirus/ (HTTP 200, cache 1146); https://www.who.int/news-room/fact-sheets/detail/hantavirus (HTTP 200, cache 1147); https://medlineplus.gov/hantavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/hantavirus (HTTP 200, cache 1148); https://cks.nice.org.uk/topics/hantavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hv-c3-risk",
+      "text": "NHS says a person is more likely to get hantavirus if they live or work close to rat or mouse poo and pee.",
+      "source_ids": [
+        "src-nhs-hantavirus-nhs-n"
+      ],
+      "population": "People living or working near rats or mice",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hantavirus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/hantavirus/ (HTTP 200, cache 1146); https://www.who.int/news-room/fact-sheets/detail/hantavirus (HTTP 200, cache 1147); https://medlineplus.gov/hantavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/hantavirus (HTTP 200, cache 1148); https://cks.nice.org.uk/topics/hantavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hv-c4-recover",
+      "text": "NHS says hantavirus symptoms usually get better on their own.",
+      "source_ids": [
+        "src-nhs-hantavirus-nhs-n"
+      ],
+      "population": "People with hantavirus",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hantavirus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/hantavirus/ (HTTP 200, cache 1146); https://www.who.int/news-room/fact-sheets/detail/hantavirus (HTTP 200, cache 1147); https://medlineplus.gov/hantavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/hantavirus (HTTP 200, cache 1148); https://cks.nice.org.uk/topics/hantavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hv-c5-hospital",
+      "text": "NHS says if hantavirus symptoms are severe, a person may need treatment in hospital.",
+      "source_ids": [
+        "src-nhs-hantavirus-nhs-n"
+      ],
+      "population": "People with severe hantavirus symptoms",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Hantavirus (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/hantavirus/ (HTTP 200, cache 1146); https://www.who.int/news-room/fact-sheets/detail/hantavirus (HTTP 200, cache 1147); https://medlineplus.gov/hantavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/hantavirus (HTTP 200, cache 1148); https://cks.nice.org.uk/topics/hantavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hantavirus-nhs-coverage",
+      "text": "Not written as claims in this record: the cruise-ship event named on the page (time-bound, not used); the WHO hantavirus fact sheet (read, not a listed index, not used); research gaps. The NHS page text in the cache is short.",
+      "source_ids": [
+        "src-nhs-hantavirus-nhs-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/hantavirus/ (HTTP 200, cache 1146); https://www.who.int/news-room/fact-sheets/detail/hantavirus (HTTP 200, cache 1147); https://medlineplus.gov/hantavirus.html (HTTP 404 curl 0); https://www.who.int/health-topics/hantavirus (HTTP 200, cache 1148); https://cks.nice.org.uk/topics/hantavirus/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-hantavirus-nhs-n",
+      "title": "Hantavirus (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/hantavirus/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read; the page text is short. Page read 2026-12-04 (cache 1146).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
