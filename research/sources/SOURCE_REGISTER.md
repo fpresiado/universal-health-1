@@ -109,3 +109,10 @@ Totals for section 6 (batches 1 to 4): 24 unique URLs, all HTTP 200; 13 page dat
 - Agent A citation URLs: 47. Read with HTTP 200 after the second pass: 26 (first pass 20; second pass 6). Replaced by allowed-host primary or topic-level pages: 17 of the remaining 21 (secondary hosts). UNVERIFIED with secondary citation kept: 3 (rows 30, 31, 42). Not read because of bot challenges: publications.aap.org and pmc.ncbi.nlm.nih.gov. womenshealth.gov refused by the proxy. See CITATION_VALIDATION section 6.
 - Agent B records: 50 records, 323 claims, 104 unique URLs; all 104 requested; 90 HTTP 200 with the recorded date visible; 14 PubMed pages through E-utilities (titles match agent B's records; pubdates to be added by agent B, request A-B.1).
 - Status change for SAFETY sources: SR-05 (CDC) and SR-08 (NHS), SR-20 (DailyMed) and the MHLW (SR-24) entry is now RETRIEVED (S-17 page read). ICD-11 (SR-18) remains NOT RETRIEVED (authentication required).
+
+## 4. Full URL run, 2026-12-04 (all records at 9c8d908)
+
+- The 317 unique URLs cited by the 164 committed records were each fetched on 2026-12-04. All 317 returned HTTP 200. None was a bot-challenge page.
+- Page dates were visible on 316 of 317 pages. The one without a visible date is https://www.who.int/initiatives/who-global-centre-for-traditional-medicine. Its date is recorded as "not visible".
+- Per-URL status, page date, body length and content hash are in research/sources/CITATION_VALIDATION.md, section 9.
+- A source being retrievable does not mean every claim was checked against its text. Claim-level checks are in research/sources/ACCURACY_SAMPLES.md.
