@@ -1,0 +1,91 @@
+{
+  "id": "med:multiple-sclerosis",
+  "title": "[AI-assisted draft] Multiple sclerosis: global count, sex and age pattern, information and disease-modifying therapy scope (WHO, NICE NG220, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ms-c1-count",
+      "text": "The WHO multiple sclerosis fact sheet says over 1.8 million people have MS worldwide.",
+      "source_ids": [
+        "src-who-ms"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's estimate. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'multiple sclerosis' returned QS108, NG220; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ms-c2-age-sex",
+      "text": "The WHO fact sheet says people of all ages can be affected by MS, but it is more common in young adults and in females.",
+      "source_ids": [
+        "src-who-ms"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'multiple sclerosis' returned QS108, NG220; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ms-c3-nhs",
+      "text": "The NHS MS page says MS affects the brain and spinal cord, cannot currently be cured, and that treatment can often help manage it.",
+      "source_ids": [
+        "src-nhs-ms"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'multiple sclerosis' returned QS108, NG220; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ms-c4-information",
+      "text": "NICE NG220 says to offer people with confirmed MS information and advice on resources and support.",
+      "source_ids": [
+        "src-nice-ng220"
+      ],
+      "population": "Adults with confirmed MS",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'multiple sclerosis' returned QS108, NG220; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ms-c5-dmt",
+      "text": "NICE NG220 covers disease-modifying therapies for adults with MS.",
+      "source_ids": [
+        "src-nice-ng220"
+      ],
+      "population": "Adults with MS",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Heading read only; the recommendations under it are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'multiple sclerosis' returned QS108, NG220; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-ms",
+      "title": "Multiple sclerosis",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: over 1.8 million people have MS worldwide; more common in young adults and in females.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Multiple sclerosis, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nice-ng220",
+      "title": "Multiple sclerosis in adults: management (NICE NG220)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng220/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: disease-modifying therapies heading; information and advice recommendation.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nhs-ms",
+      "title": "Multiple sclerosis (MS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/multiple-sclerosis/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: MS affects the brain and spinal cord; it cannot currently be cured, but treatment can often help manage it.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

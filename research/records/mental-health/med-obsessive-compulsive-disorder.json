@@ -1,0 +1,71 @@
+{
+  "id": "med:obsessive-compulsive-disorder",
+  "title": "[AI-assisted draft] Obsessive-compulsive disorder: definition, obsessions and psychological treatment (NHS, NICE CG31)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ocd-c1-definition",
+      "text": "The NHS OCD page describes obsessive compulsive disorder as a mental health condition in which a person has obsessive thoughts and compulsive behaviours.",
+      "source_ids": [
+        "src-nhs-ocd"
+      ],
+      "population": "Adults and young people, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'obsessive compulsive disorder' returned CG31, QS53, CG170, CG192; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ocd-c2-obsession",
+      "text": "The NHS OCD page describes an obsession as an unwanted thought, image or urge that repeatedly enters the mind and causes feelings of anxiety, disgust or unease.",
+      "source_ids": [
+        "src-nhs-ocd"
+      ],
+      "population": "People with OCD, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the symptoms section. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'obsessive compulsive disorder' returned CG31, QS53, CG170, CG192; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ocd-c3-therapy",
+      "text": "The NHS OCD page says talking therapy, usually cognitive behavioural therapy (CBT), helps a person face their fears and obsessive thoughts.",
+      "source_ids": [
+        "src-nhs-ocd"
+      ],
+      "population": "People with OCD, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the treatment section. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'obsessive compulsive disorder' returned CG31, QS53, CG170, CG192; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ocd-c4-cbt-erp",
+      "text": "NICE CG31 says CBT including exposure and response prevention should be considered as a psychological treatment for people with OCD.",
+      "source_ids": [
+        "src-nice-cg31"
+      ],
+      "population": "Adults and young people with OCD",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the preceding clause identifying the population was not restated in full. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'obsessive compulsive disorder' returned CG31, QS53, CG170, CG192; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-ocd",
+      "title": "Obsessive compulsive disorder (OCD)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/obsessive-compulsive-disorder-ocd/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptoms read on 2026-12-04: OCD is a mental health condition with obsessive thoughts and compulsive behaviours; obsession definition; talking therapy statement.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-nice-cg31",
+      "title": "Obsessive-compulsive disorder and body dysmorphic disorder: treatment (NICE CG31)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg31/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: psychological treatment statement including CBT with exposure and response prevention.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

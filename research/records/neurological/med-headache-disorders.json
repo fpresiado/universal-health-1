@@ -1,0 +1,91 @@
+{
+  "id": "med:headache-disorders",
+  "title": "[AI-assisted draft] Headache disorders: global burden, NICE CG150 referral and diary, when to seek help (WHO, NICE CG150, NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hd-c1-burden",
+      "text": "The WHO headache disorders fact sheet says they affect approximately 40% of the population, or 3.1 billion people, in 2021, and are more common in females compared to males.",
+      "source_ids": [
+        "src-who-headache"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's 2021 estimates; the percentage is of the population with the denominator stated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'headache' returned CG150, QS42, QS198, NG127; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/headache-disorders (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hd-c2-common",
+      "text": "The WHO headache disorders fact sheet says headache disorders are among the most common disorders of the nervous system.",
+      "source_ids": [
+        "src-who-headache"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the key facts. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'headache' returned CG150, QS42, QS198, NG127; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/headache-disorders (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hd-c3-referral",
+      "text": "NICE CG150 says to consider further investigations or referral for people who present with new-onset headache and any of the listed features.",
+      "source_ids": [
+        "src-nice-cg150"
+      ],
+      "population": "Adults with new-onset headache",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read; the list of features is not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'headache' returned CG150, QS42, QS198, NG127; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/headache-disorders (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hd-c4-diary",
+      "text": "NICE CG150 says to consider using a headache diary to aid the diagnosis of primary headaches.",
+      "source_ids": [
+        "src-nice-cg150"
+      ],
+      "population": "Adults with headache",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation sentence read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'headache' returned CG150, QS42, QS198, NG127; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/headache-disorders (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hd-c5-when-to-seek",
+      "text": "The NHS headaches page gives the headings 'See a GP if:' and 'Immediate action required: Call 999 or go to A&E if:'.",
+      "source_ids": [
+        "src-nhs-headaches"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Section headings read; the listed features are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'headache' returned CG150, QS42, QS198, NG127; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/headache-disorders (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-headache",
+      "title": "Headache disorders",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/headache-disorders",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: headache disorders affect approximately 40% of the population, or 3.1 billion people in 2021; more common in females compared to males.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Headache disorders, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nice-cg150",
+      "title": "Headaches in over 12s: diagnosis and management (NICE CG150)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: investigation and referral statement for new-onset headache; headache diary statement.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    },
+    {
+      "id": "src-nhs-headaches",
+      "title": "Headaches",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/headaches/",
+      "accessed": "2026-12-04",
+      "locator": "Page read on 2026-12-04: 'See a GP if:' and 'Immediate action required: Call 999 or go to A&E if:' sections.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "med:tobacco-use",
+  "title": "[AI-assisted draft] Tobacco use: global burden, quitting and pregnancy guidance (WHO, NICE NG209)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "tob-c1-burden",
+      "text": "The WHO tobacco fact sheet says tobacco kills more than 7 million people each year, including over 1.6 million non-smokers who are exposed to second-hand smoke.",
+      "source_ids": [
+        "src-who-tobacco"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figures are the fact sheet's annual estimates. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tobacco smoking' returned QS82, NG209, QS207, PH55; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/tobacco (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tob-c2-scope",
+      "text": "NICE NG209 covers preventing uptake of tobacco, promoting quitting and treating dependence.",
+      "source_ids": [
+        "src-nice-ng209"
+      ],
+      "population": "People who use tobacco, and young people at risk of uptake",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Scope read from the chapter title and headings; the recommendations are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tobacco smoking' returned QS82, NG209, QS207, PH55; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/tobacco (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "tob-c3-pregnancy",
+      "text": "NICE NG209 has a section on nicotine replacement therapy and e-cigarettes in pregnancy.",
+      "source_ids": [
+        "src-nice-ng209"
+      ],
+      "population": "Pregnant people who smoke",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Section heading read only; the recommendations under it are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'tobacco smoking' returned QS82, NG209, QS207, PH55; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/tobacco (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-tobacco",
+      "title": "Tobacco",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/tobacco",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: tobacco kills more than 7 million people each year, including over 1.6 million non-smokers exposed to second-hand smoke.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Tobacco, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nice-ng209",
+      "title": "Tobacco: preventing uptake, promoting quitting and treating dependence (NICE NG209)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng209/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: section headings, including nicotine replacement therapy and e-cigarettes in pregnancy.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}

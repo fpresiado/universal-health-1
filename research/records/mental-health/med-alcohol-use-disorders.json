@@ -1,0 +1,80 @@
+{
+  "id": "med:alcohol-use-disorders",
+  "title": "[AI-assisted draft] Alcohol-use disorder: definition, global burden and NICE CG115 scope (NHS, WHO, NICE CG115)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "alc-c1-definition",
+      "text": "The NHS alcohol-use disorder page describes it as drinking alcohol in a way that is harmful, and says treatment and support is available to help people cut down or stop.",
+      "source_ids": [
+        "src-nhs-alcohol-use-disorder"
+      ],
+      "population": "Adults, as described on the page",
+      "jurisdiction": "UK (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the overview. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alcohol use disorder' returned QS11, PH24, CG100, CG115; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/alcohol (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alc-c2-deaths",
+      "text": "The WHO alcohol fact sheet says around 2.6 million deaths were caused by alcohol consumption worldwide in 2019.",
+      "source_ids": [
+        "src-who-alcohol"
+      ],
+      "population": "All ages, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Figure is the fact sheet's estimate for 2019. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alcohol use disorder' returned QS11, PH24, CG100, CG115; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/alcohol (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alc-c3-prevalence",
+      "text": "The WHO alcohol fact sheet says an estimated 400 million people, or 7% of the world's population aged 15 years and older, lived with alcohol use disorders.",
+      "source_ids": [
+        "src-who-alcohol"
+      ],
+      "population": "People aged 15 years and older, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "The 7% is of the world population aged 15 and older, as stated on the page. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alcohol use disorder' returned QS11, PH24, CG100, CG115; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/alcohol (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "alc-c4-scope",
+      "text": "NICE CG115 covers alcohol-use disorders, including harmful drinking (high-risk drinking) and alcohol dependence.",
+      "source_ids": [
+        "src-nice-cg115"
+      ],
+      "population": "People with harmful drinking or alcohol dependence",
+      "jurisdiction": "UK (NHS England, NICE)",
+      "evidence": "insufficient",
+      "limitations": "Scope read from the recommendations chapter; the recommendations are not restated. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'alcohol use disorder' returned QS11, PH24, CG100, CG115; WHO fact-sheet index matched https://www.who.int/news-room/fact-sheets/detail/alcohol (cited); CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-alcohol-use-disorder",
+      "title": "Alcohol-use disorder",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/alcohol-use-disorder/",
+      "accessed": "2026-12-04",
+      "locator": "Overview read on 2026-12-04: 'Alcohol-use disorder is drinking alcohol in a way that's harmful.'; treatment and support statement.",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-who-alcohol",
+      "title": "Alcohol",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+      "accessed": "2026-12-04",
+      "locator": "Key facts read on 2026-12-04: around 2.6 million deaths caused by alcohol consumption in 2019; 400 million people, or 7% of the world's population aged 15 years and older, lived with alcohol use disorders.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Alcohol, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nice-cg115",
+      "title": "Alcohol-use disorders (NICE CG115)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/cg115/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "locator": "Recommendations chapter read on 2026-12-04: scope statement on harmful drinking (high-risk drinking) and alcohol dependence.",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
+    }
+  ]
+}
