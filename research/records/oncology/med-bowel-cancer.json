@@ -83,6 +83,52 @@
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
       "limitations": "Prevention advice from a patient-information page with no evidence grade. The 5-portion figure is recorded as the NHS page states it and is flagged for clinical review. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-g1-fit-to-guide-referral",
+      "text": "NICE recommends offering quantitative faecal immunochemical testing (FIT) to guide referral for suspected colorectal cancer in adults.",
+      "source_ids": [
+        "src-nice-ng12"
+      ],
+      "population": "Adults with suspected colorectal cancer",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it; the FIT devices are named in the recommendation. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-g2-fit-threshold-referral",
+      "text": "NICE recommends a suspected cancer pathway referral for colorectal cancer for adults whose FIT result is at least 10 micrograms of haemoglobin per gram of faeces.",
+      "source_ids": [
+        "src-nice-ng12"
+      ],
+      "population": "Adults with a FIT result",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (tagged 2023); the threshold value is read from the page. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bc-g3-rectal-mass-referral",
+      "text": "NICE says to consider a suspected cancer pathway referral for colorectal cancer in adults with a rectal mass.",
+      "source_ids": [
+        "src-nice-ng12"
+      ],
+      "population": "Adults with a rectal mass",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it (tagged 2015, amended 2023). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bow-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: pregnancy and breastfeeding; paediatric notes; contraindications; global variation; prognosis; research gaps.",
+      "source_ids": [
+        "src-nhs-bowel-cancer",
+        "src-medlineplus-colorectal-cancer",
+        "src-nice-ng12"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-nhs-bowel-cancer, src-medlineplus-colorectal-cancer, src-nice-ng12. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -105,6 +151,16 @@
       "published": "2024-03-05",
       "locator": "Summary section read (what colorectal cancer is, causes, who is more likely, symptoms, screening, diagnosis, treatments in part). Page states 'Last updated March 5, 2024'. The treatment section was truncated in the read.",
       "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nice-ng12",
+      "title": "Suspected cancer: recognition and referral (NICE guideline NG12)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2015-06-23",
+      "locator": "NICE guideline NG12: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }

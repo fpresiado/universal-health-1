@@ -68,6 +68,51 @@
       "jurisdiction": "WHO global",
       "evidence": "insufficient",
       "limitations": "Percentage figures on the page are not recorded (no bare percentages); the example is recorded qualitatively. Not clinically reviewed. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pb-g1-progesterone-or-cerclage-choice",
+      "text": "NICE recommends offering a choice of prophylactic vaginal progesterone or prophylactic cervical cerclage to women who meet the criteria listed in the recommendation.",
+      "source_ids": [
+        "src-nice-ng25"
+      ],
+      "population": "Women who meet the listed criteria for preterm birth prophylaxis",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it; the criteria are in the chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pb-g2-consider-progesterone",
+      "text": "NICE says to consider prophylactic vaginal progesterone for women who meet the criteria listed in the recommendation.",
+      "source_ids": [
+        "src-nice-ng25"
+      ],
+      "population": "Women who meet the listed criteria",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it; the criteria are in the chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pb-g3-speculum-p-prom",
+      "text": "NICE says that in a woman reporting symptoms suggestive of preterm prelabour rupture of membranes (P-PROM), a speculum examination should be offered to look for pooling of amniotic fluid.",
+      "source_ids": [
+        "src-nice-ng25"
+      ],
+      "population": "Women reporting symptoms suggestive of P-PROM",
+      "jurisdiction": "UK (NICE, England)",
+      "evidence": "insufficient",
+      "limitations": "Recommendation as NICE states it; the remaining steps are in the chapter. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "pre-g-not-covered-phase3",
+      "text": "Not covered by the sources read for this record: paediatric notes beyond neonatal outcomes; contraindications; global variation (WHO page cited elsewhere); research gaps.",
+      "source_ids": [
+        "src-who-preterm-birth",
+        "src-nice-ng25"
+      ],
+      "population": "Coverage statement for this record",
+      "jurisdiction": "Not applicable (coverage statement)",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement. Sources checked: src-who-preterm-birth, src-nice-ng25. The listed topics were not stated in the sources read, so this record does not assert them. Not clinically reviewed. GRADING: not applicable (coverage statement recording that the sources read do not state the topic). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
     }
   ],
   "sources": [
@@ -80,6 +125,16 @@
       "published": "2023-05-10",
       "locator": "Fact sheet read: key facts, overview (definition and sub-categories, burden, causes, where it happens), the solution (antenatal care, treatments, newborn care), WHO response. The page is dated 10 May 2023.",
       "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Preterm birth, accessed 2026-12-04. WHO copyright notice applies; not for commercial use or substantial reproduction without permission.\""
+    },
+    {
+      "id": "src-nice-ng25",
+      "title": "Preterm labour and birth (NICE guideline NG25)",
+      "issuer": "NICE (National Institute for Health and Care Excellence, nice.org.uk)",
+      "url": "https://www.nice.org.uk/guidance/ng25/chapter/recommendations",
+      "accessed": "2026-12-04",
+      "published": "2015-11-20",
+      "locator": "NICE guideline NG25: recommendations chapter read in full for the sentences quoted in this record (page 'Last updated' or 'Published' date as shown).",
+      "license": "NICE UK open content licence (page read 2026-12-04; LICENCE_REGISTER.md section 2): reuse free of charge in publications, products, services and systems; open licence for the UK only; amendment of recommendations not permitted; attribution and disclaimer required (wording not given in the register)."
     }
   ]
 }
