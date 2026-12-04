@@ -79,6 +79,17 @@ DUPLICATE_PAIRS = [
     ("med:medication-safety-overview", "med:medicines-safety-and-use", "X-15"),
     ("med:medication-safety-overview", "med:drug-safety", "X-15"),
     ("med:complementary-and-alternative-medicine", "med:complementary-and-integrative-medicine", "X-16"),
+    ("med:post-traumatic-stress-disorder-medlineplus", "med:ptsd", "X-17"),
+    ("med:prostate-cancer-screening-medlineplus", "med:prostate-cancer-screening", "X-18"),
+    ("med:obsessive-compulsive-disorder-medlineplus", "med:obsessive-compulsive-disorder", "X-19"),
+    ("med:chronic-lymphocytic-leukaemia-medlineplus", "med:chronic-lymphocytic-leukaemia", "X-20"),
+    ("med:cervical-cancer-screening-medlineplus", "med:cervical-screening", "X-21"),
+    ("med:mental-disorders-medlineplus", "med:mental-disorders-overview", "X-22"),
+    ("med:lead-poisoning-medlineplus", "med:lead-poisoning", "X-23"),
+    ("med:eating-disorders-medlineplus", "med:eating-disorders", "X-24"),
+    ("med:dementia-with-lewy-bodies", "med:lewy-body-dementia-medlineplus", "X-25"),
+    ("med:lung-cancer-medlineplus", "med:lung-cancer", "X-26"),
+    ("med:breast-cancer-who-factsheet", "med:breast-cancer", "X-27"),
 ]
 
 

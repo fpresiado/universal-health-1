@@ -110,3 +110,21 @@ Update at branch head e01d7c4 (the pass was extended because agent B committed B
 
 Records were not edited by agent A. Limits: the duplicate scan compared titles; the accuracy samples test wording and figures (not clinical correctness); all 655 new claims are graded 'insufficient' (M-12); single-source claims 1681 of 1945 (documented limitation).
 
+## Integration of B-GAP batches 21 to 37 and gap-queue fixes (agent A, 2026-12-04; HEAD 17b0033, 452 records)
+
+| Path | Agent | Change | Status |
+|---|---|---|---|
+| B-PLACE.1 (research/records/traditional/ -> pharmacology-toxicology/) | B | six files moved in a4cd969; no content change by the move | done, agent B |
+| tools/coverage_measure.py | A | WHO slugs with parentheses were truncated (fixed); queue links 272 and 282 corrected by the regenerated index URLs | current |
+| research/batches/B_GAP_ASSIGNED.json, B_GAP_QUEUE.md, work_queue block | A | 21 open items given the live index URL (HTTP 200, 2026-12-04) and the add-source instruction; 150 open lines | current |
+| research/COVERAGE_MEASURED.md | A | measured at 1011b6b (452 records): NHS 138 of 640; WHO 105 of 244; MedlinePlus 240 of 1005; single-source 2368 of 2644 claims | current |
+| tools/build_indexes.py, research/index/* | A | regenerated for 452 records; 52 cross-references; placement section shows files in place | current |
+| research/sources/CITATION_VALIDATION.md | A | section 14: 122 new URLs, all HTTP 200 | current |
+| research/sources/ACCURACY_SAMPLES.md | A | section 6: 85 claims (five per batch, batches 21 to 37), 0 errors | current |
+| research/governance/CLINICAL_REVIEW_QUEUE.md | A | section 4 regenerated for 452 records: HIGH 378, LOW 74; batches 21 to 37: HIGH 90, LOW 20; no new record has open items | current |
+| research/governance/CROSS_RECORD_CONTRADICTIONS.md | A | X-17 to X-27 same-condition duplicates (both kept); no claim conflicts found | current |
+| .futureai/DECISIONS_AND_BLOCKED.md | A | D-042 | current |
+| state.json | A | regenerated (452 records, 2644 claims, 716 unique URLs, 2368 single-source) | current |
+
+Limits: duplicate scan compared titles; accuracy samples test wording and figures only; all new claims are graded as recorded (see M-12 for the schema gap).
+

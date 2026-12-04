@@ -407,3 +407,97 @@ Method: for each batch, five claims were taken round-robin from the batch's new 
 | B-GAP 20 | med:vaccines-overview | vo-c1-def | insufficient | faithful | passage read |
 
 Result: 100 claims sampled across 20 batches; 0 errors. Full-text searches were needed for 24 claims because the best passage did not show the detail. The samples test wording and figures only; they are not clinical review.
+
+## 6. B-GAP batches 21 to 37: five claims per batch read by agent A (HEAD 17b0033, 110 new records)
+
+Method as in section 5: five claims per batch (round-robin across the batch's new records), each checked against the source page cached 2026-12-04 (HTTP 200). Where the best passage did not show the detail, the full text was searched. PubMed was not in the sample.
+
+| Batch | Record | Claim | Evidence (as recorded) | Verdict | Note |
+|---|---|---|---|---|---|
+| B-GAP 21 | med:insect-bites-and-stings | ibs-c1-sting | insufficient | faithful | passage read |
+| B-GAP 21 | med:mosquito-bites | mb-c1-species | insufficient | faithful | passage read |
+| B-GAP 21 | med:sea-creature-stings | scs-c1-advice | insufficient | faithful | NHS: lifeguard or first-aid person (full text) |
+| B-GAP 21 | med:lead-poisoning-medlineplus | lp-c1-sources | insufficient | faithful | full text: mining and manufacturing |
+| B-GAP 21 | med:food-poisoning | fp-c1-cause | insufficient | faithful | passage read |
+| B-GAP 22 | med:poison-ivy-oak-sumac | pi-c1-sap | insufficient | faithful | passage read |
+| B-GAP 22 | med:snake-bites | sb-c1-serious | insufficient | faithful | passage read |
+| B-GAP 22 | med:spider-bites | spb-c1-allergy | insufficient | faithful | passage read |
+| B-GAP 22 | med:tick-bites | tb-c1-feed | insufficient | faithful | passage read |
+| B-GAP 22 | med:acute-lymphocytic-leukaemia-medlineplus | all-c1-def | insufficient | faithful | full text: lymphoblastic name |
+| B-GAP 23 | med:acute-myeloid-leukaemia-medlineplus | aml-c1-def | insufficient | faithful | passage read |
+| B-GAP 23 | med:adrenal-gland-cancer-medlineplus | adr-c1-hormones | insufficient | faithful | passage read |
+| B-GAP 23 | med:anal-cancer-medlineplus | anal-c1-def | insufficient | faithful | full text: large intestine |
+| B-GAP 23 | med:benign-tumours-medlineplus | bt-c1-spread | insufficient | faithful | passage read |
+| B-GAP 23 | med:bile-duct-cancer-medlineplus | bd-c1-def | insufficient | faithful | full text: gallbladder stores bile |
+| B-GAP 24 | med:bladder-cancer-medlineplus | bl-c1-def | insufficient | faithful | full text: lining of the bladder |
+| B-GAP 24 | med:bone-cancer-medlineplus | bo-c1-types | insufficient | faithful | full text: Ewing's sarcoma under 19 |
+| B-GAP 24 | med:brain-tumors-medlineplus | bt-c1-type | insufficient | faithful | passage read |
+| B-GAP 24 | med:brain-tumours-nhs | bnh-c1-grade | insufficient | faithful | passage read |
+| B-GAP 24 | med:cancer-alternative-therapies-medlineplus | cat-c1-cam | insufficient | faithful | passage read |
+| B-GAP 25 | med:chronic-lymphocytic-leukaemia-medlineplus | cll-c1-def | insufficient | faithful | passage read |
+| B-GAP 25 | med:cancer-chemotherapy-medlineplus | chemo-c1-def | insufficient | faithful | passage read |
+| B-GAP 25 | med:cancer-immunotherapy-medlineplus | imm-c1-def | insufficient | faithful | passage read |
+| B-GAP 25 | med:carcinoid-tumours-medlineplus | car-c1-site | insufficient | faithful | passage read |
+| B-GAP 25 | med:living-with-cancer-medlineplus | liv-c1-treatment | insufficient | faithful | passage read |
+| B-GAP 26 | med:chronic-myeloid-leukaemia-medlineplus | cml-c1-def | insufficient | faithful | passage read |
+| B-GAP 26 | med:esophageal-cancer-medlineplus | eso-c1-early | insufficient | faithful | passage read |
+| B-GAP 26 | med:eye-cancer-medlineplus-nhs | eye-c1-parts | insufficient | faithful | passage read |
+| B-GAP 26 | med:gallbladder-cancer-medlineplus | gb-c1-bile | insufficient | faithful | passage read |
+| B-GAP 26 | med:head-and-neck-cancer-medlineplus | hn-c1-def | insufficient | faithful | passage read |
+| B-GAP 27 | med:kaposi-sarcoma-medlineplus | ks-c1-def | insufficient | faithful | passage read |
+| B-GAP 27 | med:kidney-cancer-medlineplus | kc-c1-def | insufficient | faithful | passage read |
+| B-GAP 27 | med:leukaemia-medlineplus | lk-c1-def | insufficient | faithful | full text: 'cancers of the blood cells' |
+| B-GAP 27 | med:liver-cancer-medlineplus | lv-c1-metastatic | insufficient | faithful | passage read |
+| B-GAP 27 | med:lung-cancer-medlineplus | lu-c1-def | insufficient | faithful | full text: leading cause of cancer death |
+| B-GAP 28 | med:multiple-myeloma-medlineplus | mm-c1-def | insufficient | faithful | full text: part of immune system |
+| B-GAP 28 | med:male-breast-cancer-medlineplus | mbc-c1-age | insufficient | faithful | passage read |
+| B-GAP 28 | med:melanoma-medlineplus | mel-c1-sign | insufficient | faithful | passage read |
+| B-GAP 28 | med:mesothelioma-medlineplus | mes-c1-def | insufficient | faithful | passage read |
+| B-GAP 28 | med:multiple-myeloma-medlineplus | mm-c2-causes | insufficient | faithful | passage read |
+| B-GAP 29 | med:nasal-cancer-medlineplus | nc-c1-rare | insufficient | faithful | passage read |
+| B-GAP 29 | med:nasopharyngeal-cancer-nhs | npc-c1-uk | insufficient | faithful | passage read |
+| B-GAP 29 | med:oral-cancer-medlineplus | oc-c1-def | insufficient | faithful | passage read |
+| B-GAP 29 | med:pituitary-tumours-medlineplus | pt-c1-gland | insufficient | faithful | passage read |
+| B-GAP 29 | med:prostate-cancer-screening-medlineplus | pcs-c1-goal | insufficient | faithful | passage read |
+| B-GAP 30 | med:salivary-gland-cancer-medlineplus | sg-c1-def | insufficient | faithful | passage read |
+| B-GAP 30 | med:skin-cancer-medlineplus | sk-c1-types | insufficient | faithful | passage read |
+| B-GAP 30 | med:soft-tissue-sarcoma-medlineplus | sts-c1-def | insufficient | faithful | full text: muscles, tendons, fat, blood vessels |
+| B-GAP 30 | med:stomach-cancer-medlineplus | stc-c1-age | insufficient | faithful | passage read |
+| B-GAP 30 | med:testicular-cancer-medlineplus | tc-c1-def | insufficient | faithful | passage read |
+| B-GAP 31 | med:anxiety-disorders-who | anx-c1-def | insufficient | faithful | passage read |
+| B-GAP 31 | med:gambling-who | gam-c1-def | insufficient | faithful | passage read |
+| B-GAP 31 | med:uterine-cancer-medlineplus | ut-c1-def | insufficient | faithful | passage read |
+| B-GAP 31 | med:vaginal-cancer-medlineplus-nhs | vag-c1-def | insufficient | faithful | passage read |
+| B-GAP 31 | med:vulvar-cancer-medlineplus | vul-c1-def | insufficient | faithful | passage read |
+| B-GAP 32 | med:adhd-adults-nhs | adhd-c1-symptoms | insufficient | faithful | passage read |
+| B-GAP 32 | med:adolescent-mental-health-who | am-c1-prevalence | insufficient | faithful | full text: one in seven 10-19-year-olds |
+| B-GAP 32 | med:anxiety-medlineplus | an-c1-def | insufficient | faithful | passage read |
+| B-GAP 32 | med:autism-spectrum-disorder-medlineplus | asd-c1-def | insufficient | faithful | passage read |
+| B-GAP 32 | med:mental-health-at-work-who | mhw-c1-risk | insufficient | faithful | passage read |
+| B-GAP 33 | med:lewy-body-dementia-medlineplus | lbd-c1-def | insufficient | faithful | passage read |
+| B-GAP 33 | med:bipolar-disorder-medlineplus | bp-c1-def | insufficient | faithful | passage read |
+| B-GAP 33 | med:compulsive-gambling-medlineplus | cg-c1-most | insufficient | faithful | passage read |
+| B-GAP 33 | med:eating-disorders-medlineplus | ed-c1-def | insufficient | faithful | passage read |
+| B-GAP 33 | med:improve-mental-health-medlineplus | imh-c1-def | insufficient | faithful | passage read |
+| B-GAP 34 | med:older-adult-mental-health-medlineplus | oam-c1-def | insufficient | faithful | passage read |
+| B-GAP 34 | med:panic-disorder-medlineplus | pd-c1-def | insufficient | faithful | passage read |
+| B-GAP 34 | med:personality-disorders-medlineplus | pers-c1-def | insufficient | faithful | passage read |
+| B-GAP 34 | med:phobias-medlineplus | ph-c1-def | insufficient | faithful | passage read |
+| B-GAP 34 | med:post-traumatic-stress-disorder-medlineplus | ptsd-c1-def | insufficient | faithful | passage read |
+| B-GAP 35 | med:self-harm-medlineplus | sh-c1-def | insufficient | faithful | passage read |
+| B-GAP 35 | med:sleep-apnea-medlineplus | sa-c1-pauses | insufficient | faithful | passage read |
+| B-GAP 35 | med:sleep-apnoea-nhs | sap-c1-osa | insufficient | faithful | passage read |
+| B-GAP 35 | med:sleep-disorders-medlineplus | sd-c1-sleep | insufficient | faithful | passage read |
+| B-GAP 35 | med:sleep-paralysis-nhs | sp-c1-def | insufficient | faithful | passage read |
+| B-GAP 36 | med:adolescent-young-adult-health-who | ay-c1-lowest | insufficient | faithful | passage read |
+| B-GAP 36 | med:arsenic-medlineplus-who | ars-c1-def | insufficient | faithful | passage read |
+| B-GAP 36 | med:biodiversity-who | bio-c1-def | insufficient | faithful | passage read |
+| B-GAP 36 | med:antimicrobial-resistance-who | amr-c1-def | insufficient | faithful | full text: definition wording |
+| B-GAP 36 | med:assistive-technology-who | at-c1-need | insufficient | faithful | passage read |
+| B-GAP 37 | med:blood-safety-and-availability-who | bs-c1-supply | insufficient | faithful | passage read |
+| B-GAP 37 | med:botulism-medlineplus-nhs-who | bot-c1-cause | insufficient | faithful | passage read |
+| B-GAP 37 | med:brucellosis-nhs-who | bru-c1-how | insufficient | faithful | passage read |
+| B-GAP 37 | med:campylobacter-who | camp-c1-common | insufficient | faithful | passage read |
+| B-GAP 37 | med:blindness-and-vision-impairment-who | bl-c1-prev | insufficient | faithful | passage read |
+
+Result: 85 claims sampled across batches 21 to 37 (17 batches); 0 errors. Full-text searches were needed for 13 claims. The samples test wording and figures only; they are not clinical review.

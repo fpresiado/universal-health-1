@@ -9,8 +9,11 @@ Two records are listed as related when they cite at least one source in common.
 - `med:bowel-cancer` ↔ `med:bowel-cancer-screening` — shared source ids: src-medlineplus-colorectal-cancer, src-nhs-bowel-cancer-screening
 - `med:bowel-cancer` ↔ `med:cancer-overview` — shared source ids: src-nice-ng12
 - `med:bowel-cancer` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
+- `med:breast-cancer-who-factsheet` ↔ `med:breast-cancer` — duplicate topic; both kept (X-27)
 - `med:cancer-overview` ↔ `med:cervical-cancer` — shared source ids: src-nice-ng12
+- `med:cervical-cancer-screening-medlineplus` ↔ `med:cervical-screening` — duplicate topic; both kept (X-21)
 - `med:childhood-immunisation-schedules` ↔ `med:vaccine-preventable-diseases-overview` — shared source ids: src-nhs-vaccinations
+- `med:chronic-lymphocytic-leukaemia-medlineplus` ↔ `med:chronic-lymphocytic-leukaemia` — duplicate topic; both kept (X-20)
 - `med:complementary-and-alternative-medicine` ↔ `med:complementary-and-integrative-medicine` — duplicate topic; both kept (X-16)
 - `med:curcumin-turmeric` ↔ `med:ginger` — shared source ids: src-nhs-herbal-medicines
 - `med:curcumin-turmeric` ↔ `med:ginkgo-biloba` — shared source ids: src-nhs-herbal-medicines
@@ -19,10 +22,12 @@ Two records are listed as related when they cite at least one source in common.
 - `med:curcumin-turmeric` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
 - `med:deep-vein-thrombosis` ↔ `med:pulmonary-embolism` — shared source ids: src-nice-ng158
 - `med:dementia` ↔ `med:vascular-dementia` — shared source ids: src-nice-ng97
+- `med:dementia-with-lewy-bodies` ↔ `med:lewy-body-dementia-medlineplus` — duplicate topic; both kept (X-25)
 - `med:diabetes-overview` ↔ `med:diabetes-type-1` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
 - `med:diabetes-overview` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-nice-ng28, src-who-diabetes
 - `med:diabetes-type-1` ↔ `med:diabetes-type-2` — shared source ids: src-medlineplus-diabetes, src-who-diabetes
 - `med:drug-use-and-addiction` ↔ `med:drug-use-and-addiction-overview` — duplicate topic; both kept (X-12)
+- `med:eating-disorders-medlineplus` ↔ `med:eating-disorders` — duplicate topic; both kept (X-24)
 - `med:enlarged-prostate` ↔ `med:lower-urinary-tract-symptoms-men` — shared source ids: src-nice-cg97
 - `med:generalised-anxiety-disorder` ↔ `med:mental-disorders-overview` — shared source ids: src-who-mental-disorders
 - `med:ginger` ↔ `med:ginkgo-biloba` — shared source ids: src-nhs-herbal-medicines
@@ -39,9 +44,15 @@ Two records are listed as related when they cite at least one source in common.
 - `med:herbal-medicines-safety` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
 - `med:hyperthyroidism` ↔ `med:hypothyroidism` — shared source ids: src-nice-ng145
 - `med:kava` ↔ `med:st-johns-wort` — shared source ids: src-nhs-herbal-medicines
+- `med:lead-poisoning-medlineplus` ↔ `med:lead-poisoning` — duplicate topic; both kept (X-23)
 - `med:low-back-pain` ↔ `med:osteoarthritis` — shared source ids: src-who-musculoskeletal
+- `med:lung-cancer-medlineplus` ↔ `med:lung-cancer` — duplicate topic; both kept (X-26)
 - `med:medication-safety-overview` ↔ `med:drug-safety` — duplicate topic; both kept (X-15)
 - `med:medication-safety-overview` ↔ `med:medicines-safety-and-use` — duplicate topic; both kept (X-15)
+- `med:mental-disorders-medlineplus` ↔ `med:mental-disorders-overview` — duplicate topic; both kept (X-22)
 - `med:migraine` ↔ `med:tension-headaches` — shared source ids: src-nice-cg150
 - `med:neglected-tropical-diseases` ↔ `med:rabies` — shared source ids: src-who-rabies
+- `med:obsessive-compulsive-disorder-medlineplus` ↔ `med:obsessive-compulsive-disorder` — duplicate topic; both kept (X-19)
+- `med:post-traumatic-stress-disorder-medlineplus` ↔ `med:ptsd` — duplicate topic; both kept (X-17)
+- `med:prostate-cancer-screening-medlineplus` ↔ `med:prostate-cancer-screening` — duplicate topic; both kept (X-18)
 - `med:statins` ↔ `med:cholesterol-medicines` — duplicate topic; both kept (X-14)

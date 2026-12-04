@@ -2299,6 +2299,12 @@
    ]
   },
   {
+   "a": "med:breast-cancer-who-factsheet",
+   "b": "med:breast-cancer",
+   "reason": "duplicate topic; both kept (X-27)",
+   "shared_sources": []
+  },
+  {
    "a": "med:cancer-overview",
    "b": "med:cervical-cancer",
    "shared_sources": [
@@ -2306,11 +2312,23 @@
    ]
   },
   {
+   "a": "med:cervical-cancer-screening-medlineplus",
+   "b": "med:cervical-screening",
+   "reason": "duplicate topic; both kept (X-21)",
+   "shared_sources": []
+  },
+  {
    "a": "med:childhood-immunisation-schedules",
    "b": "med:vaccine-preventable-diseases-overview",
    "shared_sources": [
     "src-nhs-vaccinations"
    ]
+  },
+  {
+   "a": "med:chronic-lymphocytic-leukaemia-medlineplus",
+   "b": "med:chronic-lymphocytic-leukaemia",
+   "reason": "duplicate topic; both kept (X-20)",
+   "shared_sources": []
   },
   {
    "a": "med:complementary-and-alternative-medicine",
@@ -2368,6 +2386,12 @@
    ]
   },
   {
+   "a": "med:dementia-with-lewy-bodies",
+   "b": "med:lewy-body-dementia-medlineplus",
+   "reason": "duplicate topic; both kept (X-25)",
+   "shared_sources": []
+  },
+  {
    "a": "med:diabetes-overview",
    "b": "med:diabetes-type-1",
    "shared_sources": [
@@ -2396,6 +2420,12 @@
    "a": "med:drug-use-and-addiction",
    "b": "med:drug-use-and-addiction-overview",
    "reason": "duplicate topic; both kept (X-12)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:eating-disorders-medlineplus",
+   "b": "med:eating-disorders",
+   "reason": "duplicate topic; both kept (X-24)",
    "shared_sources": []
   },
   {
@@ -2511,11 +2541,23 @@
    ]
   },
   {
+   "a": "med:lead-poisoning-medlineplus",
+   "b": "med:lead-poisoning",
+   "reason": "duplicate topic; both kept (X-23)",
+   "shared_sources": []
+  },
+  {
    "a": "med:low-back-pain",
    "b": "med:osteoarthritis",
    "shared_sources": [
     "src-who-musculoskeletal"
    ]
+  },
+  {
+   "a": "med:lung-cancer-medlineplus",
+   "b": "med:lung-cancer",
+   "reason": "duplicate topic; both kept (X-26)",
+   "shared_sources": []
   },
   {
    "a": "med:medication-safety-overview",
@@ -2527,6 +2569,12 @@
    "a": "med:medication-safety-overview",
    "b": "med:medicines-safety-and-use",
    "reason": "duplicate topic; both kept (X-15)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:mental-disorders-medlineplus",
+   "b": "med:mental-disorders-overview",
+   "reason": "duplicate topic; both kept (X-22)",
    "shared_sources": []
   },
   {
@@ -2542,6 +2590,24 @@
    "shared_sources": [
     "src-who-rabies"
    ]
+  },
+  {
+   "a": "med:obsessive-compulsive-disorder-medlineplus",
+   "b": "med:obsessive-compulsive-disorder",
+   "reason": "duplicate topic; both kept (X-19)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:post-traumatic-stress-disorder-medlineplus",
+   "b": "med:ptsd",
+   "reason": "duplicate topic; both kept (X-17)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:prostate-cancer-screening-medlineplus",
+   "b": "med:prostate-cancer-screening",
+   "reason": "duplicate topic; both kept (X-18)",
+   "shared_sources": []
   },
   {
    "a": "med:statins",

@@ -1025,3 +1025,134 @@ Scope: 150 source URLs in the 342 committed records that were not in sections 9 
 | https://www.who.int/news-room/fact-sheets/detail/violence-against-children | 200 | 211594 | 476d1910638a | 2026-05-07 | med:violence-against-children |
 
 Result: 150 of 150 URLs HTTP 200. None failed.
+
+## 14. Citation run for records added in B-GAP batches 21 to 37 (HEAD 17b0033, 452 records)
+
+Scope: 122 source URLs in the 452 committed records that were not in sections 9 to 13. Same method as section 13. Visible date: first date matching last updated, reviewed, published or dateModified; 'not visible' where none is shown.
+
+| URL | HTTP | Bytes | sha256 (12) | Visible date | Records citing |
+|---|---|---|---|---|---|
+| https://medlineplus.gov/abortion.html | 200 | 47075 | 61283cf992a7 | August 4, 2025 | med:abortion |
+| https://medlineplus.gov/acutelymphocyticleukemia.html | 200 | 121062 | 53b3fc93ad8c | November 24, 2023 | med:acute-lymphocytic-leukaemia-medlineplus |
+| https://medlineplus.gov/acutemyeloidleukemia.html | 200 | 122038 | 61a78120c9e6 | November 27, 2023 | med:acute-myeloid-leukaemia-medlineplus |
+| https://medlineplus.gov/adrenalglandcancer.html | 200 | 96539 | 62434cfb1d17 | January 7, 2026 | med:adrenal-gland-cancer-medlineplus |
+| https://medlineplus.gov/analcancer.html | 200 | 96384 | 751faefada4f | November 30, 2025 | med:anal-cancer-medlineplus |
+| https://medlineplus.gov/anxiety.html | 200 | 131926 | 0e237f2f83a4 | October 17, 2023 | med:anxiety-medlineplus |
+| https://medlineplus.gov/arsenic.html | 200 | 42052 | 478ce8ad515f | September 27, 2024 | med:arsenic-medlineplus-who |
+| https://medlineplus.gov/autismspectrumdisorder.html | 200 | 130899 | efae42f1df72 | June 28, 2025 | med:autism-spectrum-disorder-medlineplus |
+| https://medlineplus.gov/benigntumors.html | 200 | 134703 | ca684c20d95c | June 29, 2025 | med:benign-tumours-medlineplus |
+| https://medlineplus.gov/bileductcancer.html | 200 | 102220 | 6a38445b416b | October 7, 2024 | med:bile-duct-cancer-medlineplus |
+| https://medlineplus.gov/bipolardisorder.html | 200 | 110871 | 39a864c64f17 | October 17, 2023 | med:bipolar-disorder-medlineplus |
+| https://medlineplus.gov/bladdercancer.html | 200 | 122836 | 8b536f5625f1 | October 9, 2024 | med:bladder-cancer-medlineplus |
+| https://medlineplus.gov/bonecancer.html | 200 | 115528 | ed8fa9b081c7 | December 14, 2025 | med:bone-cancer-medlineplus |
+| https://medlineplus.gov/botulism.html | 200 | 62418 | 65fad2a52709 | December 7, 2025 | med:botulism-medlineplus-nhs-who |
+| https://medlineplus.gov/braintumors.html | 200 | 137732 | 7ee3b200636e | January 6, 2026 | med:brain-tumors-medlineplus |
+| https://medlineplus.gov/cancer.html | 200 | 246052 | eef791f3dd6e | March 19, 2025 | med:cancer-medlineplus-who-topic |
+| https://medlineplus.gov/canceralternativetherapies.html | 200 | 96111 | cee400b27cc9 | March 20, 2025 | med:cancer-alternative-therapies-medlineplus |
+| https://medlineplus.gov/cancerchemotherapy.html | 200 | 145638 | f3c229892f87 | April 7, 2025 | med:cancer-chemotherapy-medlineplus |
+| https://medlineplus.gov/cancerimmunotherapy.html | 200 | 54196 | 048a0e16bf67 | March 20, 2025 | med:cancer-immunotherapy-medlineplus |
+| https://medlineplus.gov/cancerlivingwithcancer.html | 200 | 188301 | c83b3f9badae | March 24, 2025 | med:living-with-cancer-medlineplus |
+| https://medlineplus.gov/carcinoidtumors.html | 200 | 96394 | 87d54be2007f | December 13, 2024 | med:carcinoid-tumours-medlineplus |
+| https://medlineplus.gov/cervicalcancerscreening.html | 200 | 92513 | 8e5243ef6629 | January 2, 2025 | med:cervical-cancer-screening-medlineplus |
+| https://medlineplus.gov/chroniclymphocyticleukemia.html | 200 | 125256 | 2b1f09a3ae8a | November 27, 2023 | med:chronic-lymphocytic-leukaemia-medlineplus |
+| https://medlineplus.gov/chronicmyeloidleukemia.html | 200 | 120650 | 1448701a4046 | November 9, 2023 | med:chronic-myeloid-leukaemia-medlineplus |
+| https://medlineplus.gov/compulsivegambling.html | 200 | 44258 | 10d715afbccf | October 16, 2024 | med:compulsive-gambling-medlineplus |
+| https://medlineplus.gov/eatingdisorders.html | 200 | 127389 | 47d6a4be285b | May 16, 2024 | med:eating-disorders-medlineplus |
+| https://medlineplus.gov/esophagealcancer.html | 200 | 103449 | 4094e69d0f93 | December 8, 2025 | med:esophageal-cancer-medlineplus |
+| https://medlineplus.gov/eyecancer.html | 200 | 115634 | 029a88954cea | November 25, 2025 | med:eye-cancer-medlineplus-nhs |
+| https://medlineplus.gov/gallbladdercancer.html | 200 | 91543 | f438923c4a76 | November 30, 2025 | med:gallbladder-cancer-medlineplus |
+| https://medlineplus.gov/headandneckcancer.html | 200 | 111363 | 5f8e728bafde | December 22, 2023 | med:head-and-neck-cancer-medlineplus |
+| https://medlineplus.gov/hodgkinlymphoma.html | 200 | 117868 | 8964b594617c | December 26, 2023 | med:hodgkin-lymphoma-medlineplus |
+| https://medlineplus.gov/howtoimprovementalhealth.html | 200 | 99419 | b3fc3b34959b | December 2, 2025 | med:improve-mental-health-medlineplus |
+| https://medlineplus.gov/insectbitesandstings.html | 200 | 105839 | 26c0c937710d | August 2, 2026 | med:insect-bites-and-stings |
+| https://medlineplus.gov/intestinalcancer.html | 200 | 109138 | 4105850f8544 | November 30, 2025 | med:intestinal-cancer-medlineplus |
+| https://medlineplus.gov/kaposisarcoma.html | 200 | 83969 | a67cbf1d6b6c | October 18, 2023 | med:kaposi-sarcoma-medlineplus |
+| https://medlineplus.gov/kidneycancer.html | 200 | 120704 | 6cce17094dd7 | August 11, 2020 | med:kidney-cancer-medlineplus |
+| https://medlineplus.gov/leadpoisoning.html | 200 | 91750 | 359736e37bd6 | August 27, 2026 | med:lead-poisoning-medlineplus |
+| https://medlineplus.gov/leukemia.html | 200 | 122249 | cc2a128e4914 | November 9, 2023 | med:leukaemia-medlineplus |
+| https://medlineplus.gov/lewybodydementia.html | 200 | 84813 | 3f02a7981c27 | December 26, 2023 | med:lewy-body-dementia-medlineplus |
+| https://medlineplus.gov/livercancer.html | 200 | 136018 | c25c10b87071 | November 22, 2025 | med:liver-cancer-medlineplus |
+| https://medlineplus.gov/lungcancer.html | 200 | 170731 | e742fb35c24a | May 5, 2025 | med:lung-cancer-medlineplus |
+| https://medlineplus.gov/lymphoma.html | 200 | 171609 | 4fb645452d46 | December 5, 2024 | med:lymphoma-medlineplus |
+| https://medlineplus.gov/malebreastcancer.html | 200 | 79888 | e5417c317632 | December 6, 2024 | med:male-breast-cancer-medlineplus |
+| https://medlineplus.gov/melanoma.html | 200 | 132036 | 5b58fbbf1729 | December 16, 2019 | med:melanoma-medlineplus |
+| https://medlineplus.gov/mentaldisorders.html | 200 | 149501 | af0a7f01bf0d | April 11, 2024 | med:mental-disorders-medlineplus |
+| https://medlineplus.gov/mentalhealth.html | 200 | 88895 | feaea8efb181 | April 15, 2024 | med:mental-health-medlineplus-who |
+| https://medlineplus.gov/mesothelioma.html | 200 | 80646 | 1a58bad3de58 | October 25, 2023 | med:mesothelioma-medlineplus |
+| https://medlineplus.gov/mosquitobites.html | 200 | 53529 | 6ed8a2a24662 | September 26, 2026 | med:mosquito-bites |
+| https://medlineplus.gov/multiplemyeloma.html | 200 | 123707 | 227dc669b523 | December 9, 2024 | med:multiple-myeloma-medlineplus |
+| https://medlineplus.gov/nasalcancer.html | 200 | 84153 | bf8ce1cc93dc | December 11, 2024 | med:nasal-cancer-medlineplus |
+| https://medlineplus.gov/obsessivecompulsivedisorder.html | 200 | 103800 | 32734126ce34 | September 29, 2026 | med:obsessive-compulsive-disorder-medlineplus |
+| https://medlineplus.gov/olderadultmentalhealth.html | 200 | 70364 | 1f76fe8b9b6d | April 8, 2024 | med:older-adult-mental-health-medlineplus |
+| https://medlineplus.gov/oralcancer.html | 200 | 112264 | 7833ae720e8f | June 26, 2024 | med:oral-cancer-medlineplus |
+| https://medlineplus.gov/panicdisorder.html | 200 | 76583 | 6d2c4fb8a71d | June 10, 2024 | med:panic-disorder-medlineplus |
+| https://medlineplus.gov/personalitydisorders.html | 200 | 95491 | 69f1c69967d9 | January 9, 2024 | med:personality-disorders-medlineplus |
+| https://medlineplus.gov/phobias.html | 200 | 82381 | 5e500e629ff9 | December 14, 2025 | med:phobias-medlineplus |
+| https://medlineplus.gov/pituitarytumors.html | 200 | 114354 | cc0014258c23 | December 16, 2024 | med:pituitary-tumours-medlineplus |
+| https://medlineplus.gov/poisonivyoakandsumac.html | 200 | 74267 | 1bfc4f3e175b | June 9, 2026 | med:poison-ivy-oak-sumac |
+| https://medlineplus.gov/postpartumdepression.html | 200 | 102772 | fbfab3718302 | December 9, 2025 | med:postpartum-depression-medlineplus |
+| https://medlineplus.gov/posttraumaticstressdisorder.html | 200 | 114450 | f5aafc5ba8bb | October 17, 2023 | med:post-traumatic-stress-disorder-medlineplus |
+| https://medlineplus.gov/prostatecancerscreening.html | 200 | 97768 | f4b4e820d86d | August 23, 2024 | med:prostate-cancer-screening-medlineplus |
+| https://medlineplus.gov/psychoticdisorders.html | 200 | 94678 | c6f5601d4336 | July 19, 2024 | med:psychotic-disorders-medlineplus |
+| https://medlineplus.gov/salivaryglandcancer.html | 200 | 81235 | 5f24a47f756b | December 22, 2025 | med:salivary-gland-cancer-medlineplus |
+| https://medlineplus.gov/schizophrenia.html | 200 | 85675 | 32c9fa1e90f6 | May 26, 2025 | med:schizophrenia-medlineplus |
+| https://medlineplus.gov/selfharm.html | 200 | 71186 | 6ba8d58ea720 | July 7, 2026 | med:self-harm-medlineplus |
+| https://medlineplus.gov/skincancer.html | 200 | 143034 | 86ddc2278baf | August 9, 2025 | med:skin-cancer-medlineplus |
+| https://medlineplus.gov/sleepapnea.html | 200 | 95652 | b9f07376bf0b | September 28, 2025 | med:sleep-apnea-medlineplus |
+| https://medlineplus.gov/sleepdisorders.html | 200 | 146168 | f2954e9852d3 | December 4, 2025 | med:sleep-disorders-medlineplus |
+| https://medlineplus.gov/softtissuesarcoma.html | 200 | 119080 | 88f4d1cdaecf | December 6, 2025 | med:soft-tissue-sarcoma-medlineplus |
+| https://medlineplus.gov/spiderbites.html | 200 | 61793 | 5a0bddbcac7f | March 9, 2023 | med:spider-bites |
+| https://medlineplus.gov/stomachcancer.html | 200 | 127068 | 2ce12965a3d8 | October 29, 2026 | med:stomach-cancer-medlineplus |
+| https://medlineplus.gov/suicide.html | 200 | 107313 | 78ab461be1d6 | April 22, 2024 | med:suicide-medlineplus |
+| https://medlineplus.gov/teendepression.html | 200 | 98763 | 47ce758008ce | September 13, 2025 | med:teen-depression-medlineplus |
+| https://medlineplus.gov/teenmentalhealth.html | 200 | 132262 | b8cbe5619e1d | July 30, 2024 | med:teen-mental-health-medlineplus |
+| https://medlineplus.gov/testicularcancer.html | 200 | 117435 | 3bc945afbbfb | April 20, 2024 | med:testicular-cancer-medlineplus |
+| https://medlineplus.gov/throatcancer.html | 200 | 118160 | 615da3646045 | December 1, 2025 | med:throat-cancer-medlineplus |
+| https://medlineplus.gov/thymuscancer.html | 200 | 82083 | 0923f16ab8b3 | October 12, 2024 | med:thymus-cancer-medlineplus |
+| https://medlineplus.gov/thyroidcancer.html | 200 | 156379 | b2beba557f68 | November 3, 2023 | med:thyroid-cancer-medlineplus |
+| https://medlineplus.gov/tickbites.html | 200 | 118062 | 1c6008475534 | June 24, 2024 | med:tick-bites |
+| https://medlineplus.gov/uterinecancer.html | 200 | 117885 | 35309466aa85 | August 3, 2026 | med:uterine-cancer-medlineplus |
+| https://medlineplus.gov/vaginalcancer.html | 200 | 96509 | 781521d21d69 | November 13, 2024 | med:vaginal-cancer-medlineplus-nhs |
+| https://medlineplus.gov/vulvarcancer.html | 200 | 89711 | 71a923f05fc6 | August 7, 2024 | med:vulvar-cancer-medlineplus |
+| https://medlineplus.gov/wilmstumor.html | 200 | 88021 | 9e8912435dc5 | October 12, 2024 | med:wilms-tumour-medlineplus |
+| https://www.nhs.uk/conditions/adhd-adults/ | 200 | 42558 | 94f0217365cd | 2026-10-09 | med:adhd-adults-nhs |
+| https://www.nhs.uk/conditions/bacterial-vaginosis/ | 200 | 36921 | edf843fd8025 | 2026-06-23 | med:bacterial-vaginosis-nhs-who |
+| https://www.nhs.uk/conditions/botulism/ | 200 | 38356 | a0517adcdb82 | 2026-03-06 | med:botulism-medlineplus-nhs-who |
+| https://www.nhs.uk/conditions/brain-tumours/ | 200 | 33203 | 792b66e41fe3 | 2026-04-17 | med:brain-tumours-nhs |
+| https://www.nhs.uk/conditions/brucellosis/ | 200 | 31959 | dc06fca6763c | 2023-10-11 | med:brucellosis-nhs-who |
+| https://www.nhs.uk/conditions/eye-cancer/ | 200 | 27885 | 989a454fc877 | 2026-07-29 | med:eye-cancer-medlineplus-nhs |
+| https://www.nhs.uk/conditions/food-poisoning/ | 200 | 46341 | a190332cf32b | 2026-09-18 | med:food-poisoning |
+| https://www.nhs.uk/conditions/insect-bites-and-stings/ | 200 | 67764 | fc8a3f4a4774 | 2026-11-10 | med:insect-bites-and-stings |
+| https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/ | 200 | 52010 | 9ed7f3707148 | 2026-07-02 | med:sea-creature-stings |
+| https://www.nhs.uk/conditions/nasopharyngeal-cancer/ | 200 | 35169 | b42707309e8d | 2026-10-05 | med:nasopharyngeal-cancer-nhs |
+| https://www.nhs.uk/conditions/non-cancerous-benign-brain-tumours/ | 200 | 50639 | e517bfe9d06a | 2025-10-08 | med:non-cancerous-brain-tumours-nhs |
+| https://www.nhs.uk/conditions/sleep-apnoea/ | 200 | 44149 | 1e92895172f5 | 2026-11-09 | med:sleep-apnoea-nhs |
+| https://www.nhs.uk/conditions/sleep-paralysis/ | 200 | 32272 | 7cd74d742e3d | 2026-09-17 | med:sleep-paralysis-nhs |
+| https://www.nhs.uk/conditions/snake-bites/ | 200 | 40998 | ee2d3bd0b0e2 | 2026-08-07 | med:snake-bites |
+| https://www.nhs.uk/conditions/vaginal-cancer/ | 200 | 35972 | cbde7a840585 | 2023-11-24 | med:vaginal-cancer-medlineplus-nhs |
+| https://www.nhs.uk/conditions/womb-cancer/ | 200 | 35147 | a22a65dc8021 | 2024-10-31 | med:womb-cancer-nhs |
+| https://www.who.int/health-topics/assistive-technology | 200 | 226840 | 6f9f1e7d6327 | 2019-11-13 | med:assistive-technology-who |
+| https://www.who.int/health-topics/cancer | 200 | 257428 | e7d7c2f2f458 | 2019-07-12 | med:cancer-medlineplus-who-topic |
+| https://www.who.int/health-topics/lead-poisoning | 200 | 238178 | dbbdbd55d9ab | 2022-07-04 | med:lead-poisoning-medlineplus |
+| https://www.who.int/news-room/fact-sheets/detail/abortion | 200 | 216655 | 95a58705bde8 | 2025-12-08 | med:abortion |
+| https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health | 200 | 215756 | e2ca5f825fab | 2025-09-01 | med:adolescent-mental-health-who |
+| https://www.who.int/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions | 200 | 236382 | 49736acfff6a | 2024-11-26 | med:adolescent-young-adult-health-who |
+| https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance | 200 | 225348 | d4e1d7ce0677 | 2026-07-16 | med:antimicrobial-resistance-who |
+| https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders | 200 | 208422 | 4b56024d584b | 2026-09-15 | med:anxiety-disorders-who |
+| https://www.who.int/news-room/fact-sheets/detail/arsenic | 200 | 210967 | c10d4a18c35a | 2022-12-07 | med:arsenic-medlineplus-who |
+| https://www.who.int/news-room/fact-sheets/detail/assistive-technology | 200 | 213811 | 5b7f389ba2fa | 2024-01-02 | med:assistive-technology-who |
+| https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis | 200 | 205020 | dab01cdd9107 | 2025-11-21 | med:bacterial-vaginosis-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/biodiversity | 200 | 221359 | a3e174395b3b | 2025-02-18 | med:biodiversity-who |
+| https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment | 200 | 215372 | e82eaec31504 | 2026-02-10 | med:blindness-and-vision-impairment-who |
+| https://www.who.int/news-room/fact-sheets/detail/blood-safety-and-availability | 200 | 213122 | 34291b12acf9 | 2026-06-12 | med:blood-safety-and-availability-who |
+| https://www.who.int/news-room/fact-sheets/detail/botulism | 200 | 212178 | 7779b6d34579 | 2023-09-25 | med:botulism-medlineplus-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/breast-cancer | 200 | 217025 | 8f8af28fb793 | 2026-07-03 | med:breast-cancer-who-factsheet |
+| https://www.who.int/news-room/fact-sheets/detail/brucellosis | 200 | 203569 | ac7e0238f581 | 2020-07-29 | med:brucellosis-nhs-who |
+| https://www.who.int/news-room/fact-sheets/detail/campylobacter | 200 | 209471 | 5a61844bb891 | 2020-05-01 | med:campylobacter-who |
+| https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer | 200 | 210528 | 0784b22cc596 | 2026-02-13 | med:colorectal-cancer-who-factsheet |
+| https://www.who.int/news-room/fact-sheets/detail/gambling | 200 | 214839 | 4ee76359cd00 | 2024-12-02 | med:gambling-who |
+| https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work | 200 | 215418 | dd35b4af146c | 2026-09-15 | med:mental-health-at-work-who |
+| https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults | 200 | 212690 | ba442c86f546 | 2026-07-20 | med:older-adults-mental-health-who |
+| https://www.who.int/news-room/fact-sheets/detail/refugee-and-migrant-mental-health | 200 | 213612 | 53ee1f951179 | 2025-09-01 | med:refugee-migrant-mental-health-who |
+
+Result: 122 of 122 URLs HTTP 200; visible dates on 122. None failed.
