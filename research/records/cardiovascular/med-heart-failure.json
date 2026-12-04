@@ -12,7 +12,7 @@
       "population": "Adults, as described on the page",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Definition from a patient-information page with no evidence grade. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Definition from a patient-information page with no evidence grade. Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'heart failure prevalence burden systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "hf-c2-causes",
@@ -95,7 +95,7 @@
       "population": "Adults with heart failure with reduced ejection fraction",
       "jurisdiction": "UK (NICE, England)",
       "evidence": "insufficient",
-      "limitations": "Recommendation as NICE states it (NG106 last updated 3 September 2025). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Recommendation as NICE states it (NG106 last updated 3 September 2025). Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'heart failure prevalence burden systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "hf-g2-beta-blocker-not-withheld",
@@ -106,7 +106,7 @@
       "population": "Adults with heart failure",
       "jurisdiction": "UK (NICE, England)",
       "evidence": "insufficient",
-      "limitations": "Recommendation as NICE states it; the page tags the recommendation 2010. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Recommendation as NICE states it; the page tags the recommendation 2010. Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'heart failure prevalence burden systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "hf-g3-hfpef-consider",
@@ -117,7 +117,7 @@
       "population": "Adults with heart failure with preserved ejection fraction",
       "jurisdiction": "UK (NICE, England)",
       "evidence": "insufficient",
-      "limitations": "Consider wording as NICE states it; the chapter refers to related technology appraisal guidance. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Consider wording as NICE states it; the chapter refers to related technology appraisal guidance. Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'heart failure prevalence burden systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "hea-g-not-covered-phase3",

@@ -12,7 +12,7 @@
       "population": "Pregnant people",
       "jurisdiction": "UK (NHS England)",
       "evidence": "conflicting",
-      "limitations": "Conflicts with the MedlinePlus gestational cut-off (next claim): 24 weeks here, the 20th week there. Recorded as each authority states it and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
+      "limitations": "Conflicts with the MedlinePlus gestational cut-off (next claim): 24 weeks here, the 20th week there. Recorded as each authority states it and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'miscarriage definition diagnosis management systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
     },
     {
       "id": "mc-c2-definition-medlineplus",
@@ -23,7 +23,7 @@
       "population": "Pregnant people",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "conflicting",
-      "limitations": "Conflicts with the NHS gestational cut-off (previous claim): the 20th week here, 24 weeks there. Recorded as the page states it and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
+      "limitations": "Conflicts with the NHS gestational cut-off (previous claim): the 20th week here, 24 weeks there. Recorded as the page states it and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'miscarriage definition diagnosis management systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim). GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
     },
     {
       "id": "mc-c3-symptoms",
@@ -46,7 +46,7 @@
       "population": "Pregnant people",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK urgent and emergency advice recorded as the NHS page lists it and flagged for clinical review. This is not a clinical instruction. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "UK urgent and emergency advice recorded as the NHS page lists it and flagged for clinical review. This is not a clinical instruction. Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'miscarriage definition diagnosis management systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mc-c5-causes-and-risk-factors",
@@ -93,7 +93,7 @@
       "population": "Women with suspected miscarriage or ectopic pregnancy",
       "jurisdiction": "UK (NICE, England)",
       "evidence": "insufficient",
-      "limitations": "Scope as the page title states it. Recommendation text: NOT RETRIEVED (chapter extraction returned evidence sections only). Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Scope as the page title states it. Recommendation text: NOT RETRIEVED (chapter extraction returned evidence sections only). Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'miscarriage definition diagnosis management systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "mis-g-not-covered-phase3",

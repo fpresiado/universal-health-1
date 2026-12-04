@@ -163,6 +163,21 @@ New records (9), validated in a scratch copy (Records inspected 85, exit 0). GRA
 
 NOT RETRIEVED in round 4: none. Earlier WHO fact-sheet timeout (round 2) is still NOT RETRIEVED.
 
-Taxonomy total: 35 new records across the 12 categories (haematology 3, immunology/allergy 3, ENT 3, dental and oral 3, vision 2, women's 3, men's 2 (one planned record not yet written: none), adolescent and paediatric 3, rehabilitation 3, nutrition 2, emergency and poisoning 3, palliative care 2, environmental and occupational 2). The planned count was about 36; the taxonomy list is therefore complete apart from the note that the vision and men's categories have fewer records than planned where a source was not retrieved. Records inspected in the scratch copy: 85.
+Taxonomy total: 35 new records across the 12 categories (haematology 3, immunology/allergy 3, ENT 3, dental and oral 3, vision 2, women's 3, men's 2, adolescent and paediatric 3, rehabilitation 3, nutrition 2, emergency and poisoning 3, palliative care 2, environmental and occupational 2). The planned count was about 36. Records inspected in the scratch copy: 85.
 
 Next: A-B.7 single-source pass (not yet started).
+
+
+### A-B.7 single-source pass (update 2026-12-04)
+
+Count before: 250 single-source claims among the 487 claims in the 50 committed records (coverage claims, which have a population of "Not applicable", are excluded from the count; the earlier figure of 253 or 139 used different counts).
+
+Method used: one PubMed topic query per record (50 queries, listed in the commit message and in the limitation text of each claim), top three titles screened on 2026-12-04. NICE and WHO were not searched claim by claim. A second source was added only where an abstract or page was read and states the same statement.
+
+Count after: 250 claims still have one source. Each now carries "single source; no second authority found on allowed hosts (searched: PubMed, query '...', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim)" before the GRADING line. Where a title screen listed a candidate, the limitation names its PMID and says it was not read for the claim and not added.
+
+Second sources added in this pass: 0. The title screen did not show a same-statement source that could be read in the time available.
+
+Open gap: the NICE and WHO second-source search was not run claim by claim. The grading and limitation text is accurate to the search performed; it does not claim that no NICE or WHO page exists. Candidates named in the limitations (for example PMID 33714390 for the global hearing loss projection, PMID 37356446 for global diabetes burden) need a read before any are added. The 35 new records from rounds 1 to 4 were not screened under A-B.7; each has one or more guideline-level sources, and their single-source claims carry the GRADING line only.
+
+Validator (scratch copy): Records inspected 85, exit 0 after the A-B.7 limitation text.

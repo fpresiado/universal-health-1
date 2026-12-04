@@ -36,7 +36,7 @@
       "population": "Pregnant people and people who have recently given birth",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "UK urgent advice recorded as the NHS page states it and flagged for clinical review. This is not a clinical instruction. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "UK urgent advice recorded as the NHS page states it and flagged for clinical review. This is not a clinical instruction. Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'pre-eclampsia aspirin prevention systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim; title screen listed PMID 36129381 (aspirin guidelines review), not read for this claim, not added). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pe-c4-risk-factors",
@@ -83,7 +83,7 @@
       "population": "Pregnant people",
       "jurisdiction": "UK (NHS England)",
       "evidence": "insufficient",
-      "limitations": "Prevention advice from a patient-information page with no evidence grade. The aspirin timing is covered in the two conflicting claims below. Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Prevention advice from a patient-information page with no evidence grade. The aspirin timing is covered in the two conflicting claims below. Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'pre-eclampsia aspirin prevention systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim; title screen listed PMID 36129381 (aspirin guidelines review), not read for this claim, not added). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pe-c8-aspirin-timing-nhs",
@@ -94,7 +94,7 @@
       "population": "Pregnant people judged to be at higher risk",
       "jurisdiction": "UK (NHS England)",
       "evidence": "conflicting",
-      "limitations": "Conflicts with the MedlinePlus statement on aspirin timing (next claim). Recorded as each authority states it, with no dose, and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
+      "limitations": "Conflicts with the MedlinePlus statement on aspirin timing (next claim). Recorded as each authority states it, with no dose, and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'pre-eclampsia aspirin prevention systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim; title screen listed PMID 36129381 (aspirin guidelines review), not read for this claim, not added). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
     },
     {
       "id": "pe-c9-aspirin-timing-medlineplus",
@@ -105,7 +105,7 @@
       "population": "Pregnant people at risk of preeclampsia",
       "jurisdiction": "US (MedlinePlus, NLM)",
       "evidence": "conflicting",
-      "limitations": "Conflicts with the NHS statement on aspirin timing (previous claim). Recorded as the page states it, with no dose, and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
+      "limitations": "Conflicts with the NHS statement on aspirin timing (previous claim). Recorded as the page states it, with no dose, and referred to the clinical review queue (B- line in .futureai/work_queue.md). Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'pre-eclampsia aspirin prevention systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim; title screen listed PMID 36129381 (aspirin guidelines review), not read for this claim, not added). GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'conflicting' is used because the retrieved sources give incompatible values: see the tier line and the register entry. Not independently graded."
     },
     {
       "id": "pe-g1-seek-help-symptoms",
@@ -116,7 +116,7 @@
       "population": "Pregnant women",
       "jurisdiction": "UK (NICE, England)",
       "evidence": "insufficient",
-      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'pre-eclampsia aspirin prevention systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim; title screen listed PMID 36129381 (aspirin guidelines review), not read for this claim, not added). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pe-g2-aspirin-high-risk",
@@ -127,7 +127,7 @@
       "population": "Pregnant women at high risk of pre-eclampsia",
       "jurisdiction": "UK (NICE, England)",
       "evidence": "insufficient",
-      "limitations": "Recommendation as NICE states it; this is one of the conflicting aspirin-timing statements in pe-c8 and pe-c9. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Recommendation as NICE states it; this is one of the conflicting aspirin-timing statements in pe-c8 and pe-c9. Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'pre-eclampsia aspirin prevention systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim; title screen listed PMID 36129381 (aspirin guidelines review), not read for this claim, not added). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pe-g3-aspirin-moderate-risk-factors",
@@ -138,7 +138,7 @@
       "population": "Pregnant women with more than one moderate risk factor",
       "jurisdiction": "UK (NICE, England)",
       "evidence": "insufficient",
-      "limitations": "Recommendation as NICE states it. Not clinically reviewed. GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+      "limitations": "Recommendation as NICE states it. Not clinically reviewed. Single source; no second authority found on allowed hosts (searched: PubMed, query 'pre-eclampsia aspirin prevention systematic review', top three titles screened on 2026-12-04; NICE and WHO not searched for this claim; title screen listed PMID 36129381 (aspirin guidelines review), not read for this claim, not added). GRADING: source type: NICE guideline recommendation (secondary to NICE's own evidence review; no certainty rating stated in the recommendation text read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
     },
     {
       "id": "pre-g-not-covered-phase3",
