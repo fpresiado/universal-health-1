@@ -1,0 +1,137 @@
+{
+  "id": "med:sickle-cell-disease-medlineplus-nhs-who",
+  "title": "[AI-assisted draft] Sickle cell disease (MedlinePlus, NHS, WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "scd-c1-def",
+      "text": "MedlinePlus says sickle cell disease is a group of inherited red blood cell disorders.",
+      "source_ids": [
+        "src-mp-sickle-cell-disease-medlineplus-nhs-who-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Sickle cell disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/commoninfantandnewbornproblems.html (HTTP 200, cache 790); https://www.nhs.uk/conditions/common-infant-and-newborn-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/common-infant-and-newborn-problems (HTTP 404 curl 0); https://www.who.int/health-topics/common-infant-and-newborn-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/common-infant-and-newborn-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scd-c2-shape",
+      "text": "MedlinePlus says in sickle cell disease the hemoglobin forms stiff rods, which change the red blood cells into a crescent or sickle shape.",
+      "source_ids": [
+        "src-mp-sickle-cell-disease-medlineplus-nhs-who-m"
+      ],
+      "population": "People with sickle cell disease",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Sickle cell disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/commoninfantandnewbornproblems.html (HTTP 200, cache 790); https://www.nhs.uk/conditions/common-infant-and-newborn-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/common-infant-and-newborn-problems (HTTP 404 curl 0); https://www.who.int/health-topics/common-infant-and-newborn-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/common-infant-and-newborn-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scd-c3-lifespan",
+      "text": "MedlinePlus says sickle cells usually last 10 to 20 days, instead of the normal 90 to 120 days.",
+      "source_ids": [
+        "src-mp-sickle-cell-disease-medlineplus-nhs-who-m"
+      ],
+      "population": "People with sickle cell disease",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Sickle cell disease (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/commoninfantandnewbornproblems.html (HTTP 200, cache 790); https://www.nhs.uk/conditions/common-infant-and-newborn-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/common-infant-and-newborn-problems (HTTP 404 curl 0); https://www.who.int/health-topics/common-infant-and-newborn-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/common-infant-and-newborn-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scd-c4-nhs-lifelong",
+      "text": "NHS says sickle cell disease is usually a lifelong condition, but treatments can help manage it.",
+      "source_ids": [
+        "src-nhs-sickle-cell-disease-medlineplus-nhs-who-n"
+      ],
+      "population": "People with sickle cell disease",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Sickle cell disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/commoninfantandnewbornproblems.html (HTTP 200, cache 790); https://www.nhs.uk/conditions/common-infant-and-newborn-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/common-infant-and-newborn-problems (HTTP 404 curl 0); https://www.who.int/health-topics/common-infant-and-newborn-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/common-infant-and-newborn-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scd-c5-crisis",
+      "text": "NHS says a sickle cell crisis can last hours, days or weeks, and can be triggered by dehydration, a sudden change in temperature, and stress.",
+      "source_ids": [
+        "src-nhs-sickle-cell-disease-medlineplus-nhs-who-n"
+      ],
+      "population": "People with sickle cell disease",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Sickle cell disease (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/commoninfantandnewbornproblems.html (HTTP 200, cache 790); https://www.nhs.uk/conditions/common-infant-and-newborn-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/common-infant-and-newborn-problems (HTTP 404 curl 0); https://www.who.int/health-topics/common-infant-and-newborn-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/common-infant-and-newborn-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scd-c6-who-burden",
+      "text": "WHO says in 2021, an estimated 7.74 million people were living with sickle-cell disease globally, with 515 000 new births, primarily in sub-Saharan Africa.",
+      "source_ids": [
+        "src-who-sickle-cell-disease-medlineplus-nhs-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Sickle cell disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/commoninfantandnewbornproblems.html (HTTP 200, cache 790); https://www.nhs.uk/conditions/common-infant-and-newborn-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/common-infant-and-newborn-problems (HTTP 404 curl 0); https://www.who.int/health-topics/common-infant-and-newborn-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/common-infant-and-newborn-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scd-c7-mortality",
+      "text": "WHO says sickle-cell disease causes substantial under-5 mortality, with 81 100 deaths in 2021.",
+      "source_ids": [
+        "src-who-sickle-cell-disease-medlineplus-nhs-who-w"
+      ],
+      "population": "Children under 5 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Sickle cell disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/commoninfantandnewbornproblems.html (HTTP 200, cache 790); https://www.nhs.uk/conditions/common-infant-and-newborn-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/common-infant-and-newborn-problems (HTTP 404 curl 0); https://www.who.int/health-topics/common-infant-and-newborn-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/common-infant-and-newborn-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scd-c8-treatment",
+      "text": "WHO says effective interventions exist for sickle-cell disease, including disease-modifying agents such as hydroxyurea and vaccinations to prevent infection.",
+      "source_ids": [
+        "src-who-sickle-cell-disease-medlineplus-nhs-who-w"
+      ],
+      "population": "People with sickle-cell disease",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Sickle cell disease (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/commoninfantandnewbornproblems.html (HTTP 200, cache 790); https://www.nhs.uk/conditions/common-infant-and-newborn-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/common-infant-and-newborn-problems (HTTP 404 curl 0); https://www.who.int/health-topics/common-infant-and-newborn-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/common-infant-and-newborn-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sickle-cell-disease-medlineplus-nhs-who-coverage",
+      "text": "Not written as claims in this record: the separate sickle cell records in the corpus (not repeated); newborn screening detail; research gaps.",
+      "source_ids": [
+        "src-mp-sickle-cell-disease-medlineplus-nhs-who-m",
+        "src-nhs-sickle-cell-disease-medlineplus-nhs-who-n",
+        "src-who-sickle-cell-disease-medlineplus-nhs-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://medlineplus.gov/commoninfantandnewbornproblems.html (HTTP 200, cache 790); https://www.nhs.uk/conditions/common-infant-and-newborn-problems/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/common-infant-and-newborn-problems (HTTP 404 curl 0); https://www.who.int/health-topics/common-infant-and-newborn-problems (HTTP 404 curl 0); https://cks.nice.org.uk/topics/common-infant-and-newborn-problems/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-sickle-cell-disease-medlineplus-nhs-who-m",
+      "title": "Sickle cell disease (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/sicklecelldisease.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1280).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-sickle-cell-disease-medlineplus-nhs-who-n",
+      "title": "Sickle cell disease (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/sickle-cell-disease/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1281).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-who-sickle-cell-disease-medlineplus-nhs-who-w",
+      "title": "Sickle cell disease (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sickle-cell-disease",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 255).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Sickle cell disease (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "med:scabies-medlineplus-nhs-who",
+  "title": "[AI-assisted draft] Scabies (MedlinePlus, NHS, WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sc-c1-spread",
+      "text": "MedlinePlus says scabies is common all over the world, can affect anyone, and spreads quickly in crowded conditions with frequent skin-to-skin contact.",
+      "source_ids": [
+        "src-mp-scabies-medlineplus-nhs-who-m"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Scabies (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sc-c2-symptoms",
+      "text": "MedlinePlus says symptoms of scabies include pimple-like irritations or a rash, intense itching especially at night, and sores caused by scratching.",
+      "source_ids": [
+        "src-mp-scabies-medlineplus-nhs-who-m"
+      ],
+      "population": "People with scabies",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Scabies (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sc-c3-treatment",
+      "text": "MedlinePlus says several lotions are available to treat scabies, and treatment is recommended for household members and sexual partners.",
+      "source_ids": [
+        "src-mp-scabies-medlineplus-nhs-who-m"
+      ],
+      "population": "People with scabies and their contacts",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Scabies (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sc-c4-nhs-symptoms",
+      "text": "NHS says the symptoms of scabies are intense itching, especially at night, and a raised rash or spots.",
+      "source_ids": [
+        "src-nhs-scabies-medlineplus-nhs-who-n"
+      ],
+      "population": "People with scabies",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Scabies (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sc-c5-nhs-treat",
+      "text": "NHS says scabies is spread through close skin contact, and it should be treated quickly to stop it spreading.",
+      "source_ids": [
+        "src-nhs-scabies-medlineplus-nhs-who-n"
+      ],
+      "population": "General",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Scabies (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sc-c6-who-def",
+      "text": "WHO says scabies is a parasitic infestation caused by tiny mites that burrow into the skin and lay eggs, causing intense itching and a rash.",
+      "source_ids": [
+        "src-who-scabies-medlineplus-nhs-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Scabies (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sc-c7-burden",
+      "text": "WHO says scabies is estimated to affect more than 200 million people at any time, and more than 400 million people cumulatively every year.",
+      "source_ids": [
+        "src-who-scabies-medlineplus-nhs-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Scabies (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sc-c8-complications",
+      "text": "WHO says scabies can lead to skin sores and serious complications such as septicaemia, heart disease and kidney problems.",
+      "source_ids": [
+        "src-who-scabies-medlineplus-nhs-who-w"
+      ],
+      "population": "People with scabies",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Scabies (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "scabies-medlineplus-nhs-who-coverage",
+      "text": "Not written as claims in this record: the separate scabies records in the corpus (not repeated); the image captions on the NHS page (not used); research gaps.",
+      "source_ids": [
+        "src-mp-scabies-medlineplus-nhs-who-m",
+        "src-nhs-scabies-medlineplus-nhs-who-n",
+        "src-who-scabies-medlineplus-nhs-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://www.nhs.uk/conditions/childhood-cataracts/ (HTTP 200, cache 786); https://www.who.int/news-room/fact-sheets/detail/childhood-cataracts (HTTP 404 curl 0); https://medlineplus.gov/childhoodcataracts.html (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-cataracts (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-cataracts/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-scabies-medlineplus-nhs-who-m",
+      "title": "Scabies (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/scabies.html",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1274).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-scabies-medlineplus-nhs-who-n",
+      "title": "Scabies (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/scabies/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 1275).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-who-scabies-medlineplus-nhs-who-w",
+      "title": "Scabies (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/scabies",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1276).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Scabies (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

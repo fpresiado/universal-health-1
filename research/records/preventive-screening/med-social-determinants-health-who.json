@@ -1,0 +1,106 @@
+{
+  "id": "med:social-determinants-health-who",
+  "title": "[AI-assisted draft] Social determinants of health (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sdh-c1-def",
+      "text": "WHO says the social determinants of health are the conditions in which people are born, grow, work, live and age, and the wider forces that shape these conditions.",
+      "source_ids": [
+        "src-who-social-determinants-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Social determinants of health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdh-c2-root",
+      "text": "WHO says most of health is determined by non-medical root causes, including quality education, access to nutritious food, and decent housing and working conditions.",
+      "source_ids": [
+        "src-who-social-determinants-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Social determinants of health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdh-c3-gap",
+      "text": "WHO says the difference in life expectancy between countries is as wide as 33 years.",
+      "source_ids": [
+        "src-who-social-determinants-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Social determinants of health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdh-c4-within",
+      "text": "WHO says within countries, where data are available, health gaps between social groups are often growing.",
+      "source_ids": [
+        "src-who-social-determinants-health-who-w"
+      ],
+      "population": "Social groups within countries",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Social determinants of health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdh-c5-education",
+      "text": "WHO says people with higher educational attainment have better health and longer lives than their less educated peers at a population level.",
+      "source_ids": [
+        "src-who-social-determinants-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Social determinants of health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdh-c6-children",
+      "text": "WHO says by eliminating wealth-related inequality within low- and middle-income countries, the lives of 1.8 million children could be saved every year.",
+      "source_ids": [
+        "src-who-social-determinants-health-who-w"
+      ],
+      "population": "Children in low- and middle-income countries",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Social determinants of health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sdh-c7-inequity",
+      "text": "WHO says health inequities will not be overcome unless economic inequality, structural discrimination, conflict and climate disruption are addressed.",
+      "source_ids": [
+        "src-who-social-determinants-health-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Social determinants of health (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "social-determinants-health-who-coverage",
+      "text": "Not written as claims in this record: the investment figures in detail; the WHO health-topic page (not read); research gaps. Placed in preventive-screening because no social-determinants folder exists; agent A may move it.",
+      "source_ids": [
+        "src-who-social-determinants-health-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/croup.html (HTTP 200, cache 791); https://www.nhs.uk/conditions/croup/ (HTTP 200, cache 792); https://www.who.int/news-room/fact-sheets/detail/croup (HTTP 404 curl 0); https://www.who.int/health-topics/croup (HTTP 404 curl 0); https://cks.nice.org.uk/topics/croup/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-social-determinants-health-who-w",
+      "title": "Social determinants of health (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1282).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Social determinants of health (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

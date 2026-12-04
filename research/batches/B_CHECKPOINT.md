@@ -496,3 +496,4 @@ The taxonomy list in the brief (12 new categories) is complete: 35 new records, 
 - B_GAP_B63: queue rows 41-47: 6 records, row 41 open (malformed queue URL); validator 0, claim hits 0
 - B_GAP_B64: queue rows 48-54: 7 records; validator 0, claim hits 0
 - B_GAP_B65: queue rows 55-61: 7 records; validator 0, claim hits 0
+- B_GAP_B66: queue rows 39,62-67: 7 records; validator 0, claim hits 0

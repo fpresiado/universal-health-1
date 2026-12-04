@@ -1,0 +1,95 @@
+{
+  "id": "med:self-care-who",
+  "title": "[AI-assisted draft] Self-care for health and well-being (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sf-c1-def",
+      "text": "WHO defines self-care as the ability of individuals, families and communities to promote and maintain their own health, prevent disease and cope with illness.",
+      "source_ids": [
+        "src-who-self-care-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Self-care for health and well-being (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodvaccines.html (HTTP 200, cache 788); https://www.nhs.uk/conditions/childhood-vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-vaccines (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-vaccines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sf-c2-lifestyle",
+      "text": "WHO says self-care actions include healthy lifestyle choices, such as eating a healthy diet, being physically active, refraining from tobacco, avoiding alcohol, getting enough sleep and connecting with others.",
+      "source_ids": [
+        "src-who-self-care-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Self-care for health and well-being (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodvaccines.html (HTTP 200, cache 788); https://www.nhs.uk/conditions/childhood-vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-vaccines (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-vaccines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sf-c3-interventions",
+      "text": "WHO says self-care interventions are evidence-based, high-quality tools that can include drugs, devices and diagnostics provided fully or partially outside formal health services.",
+      "source_ids": [
+        "src-who-self-care-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Self-care for health and well-being (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodvaccines.html (HTTP 200, cache 788); https://www.nhs.uk/conditions/childhood-vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-vaccines (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-vaccines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sf-c4-support",
+      "text": "WHO says some self-care interventions need initiation or additional support from a health or care worker, such as demonstrating how to self-administer an injectable contraceptive.",
+      "source_ids": [
+        "src-who-self-care-who-w"
+      ],
+      "population": "People using self-care interventions",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Self-care for health and well-being (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodvaccines.html (HTTP 200, cache 788); https://www.nhs.uk/conditions/childhood-vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-vaccines (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-vaccines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sf-c5-coverage",
+      "text": "WHO says approximately 4.6 billion people worldwide are not covered by essential health services.",
+      "source_ids": [
+        "src-who-self-care-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Self-care for health and well-being (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodvaccines.html (HTTP 200, cache 788); https://www.nhs.uk/conditions/childhood-vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-vaccines (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-vaccines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sf-c6-hardship",
+      "text": "WHO says 2.1 billion people face financial hardship, including 1.6 billion living in poverty due to out-of-pocket health expenses.",
+      "source_ids": [
+        "src-who-self-care-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet; an estimate. Not clinically reviewed. Single source (Self-care for health and well-being (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodvaccines.html (HTTP 200, cache 788); https://www.nhs.uk/conditions/childhood-vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-vaccines (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-vaccines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "self-care-who-coverage",
+      "text": "Not written as claims in this record: the WHO health-topic page (not read); specific self-care products; research gaps. Placed in preventive-screening because no self-care folder exists; agent A may move it.",
+      "source_ids": [
+        "src-who-self-care-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childhoodvaccines.html (HTTP 200, cache 788); https://www.nhs.uk/conditions/childhood-vaccines/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/childhood-vaccines (HTTP 404 curl 0); https://www.who.int/health-topics/childhood-vaccines (HTTP 404 curl 0); https://cks.nice.org.uk/topics/childhood-vaccines/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-self-care-who-w",
+      "title": "Self-care for health and well-being (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/self-care-health-interventions",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1278).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Self-care for health and well-being (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

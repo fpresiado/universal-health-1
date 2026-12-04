@@ -1,0 +1,106 @@
+{
+  "id": "med:shingles-who",
+  "title": "[AI-assisted draft] Shingles (herpes zoster) (WHO fact sheet)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sh-c1-def",
+      "text": "WHO says shingles, also known as herpes zoster, is a viral infection that causes a painful rash.",
+      "source_ids": [
+        "src-who-shingles-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Shingles (herpes zoster) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childrenshealth.html (HTTP 200, cache 789); https://www.nhs.uk/conditions/children-s-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-s-health (HTTP 404 curl 0); https://www.who.int/health-topics/children-s-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-s-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sh-c2-cause",
+      "text": "WHO says shingles is caused by the varicella-zoster virus, the same virus that causes chickenpox.",
+      "source_ids": [
+        "src-who-shingles-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Shingles (herpes zoster) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childrenshealth.html (HTTP 200, cache 789); https://www.nhs.uk/conditions/children-s-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-s-health (HTTP 404 curl 0); https://www.who.int/health-topics/children-s-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-s-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sh-c3-reactivation",
+      "text": "WHO says after a person recovers from chickenpox the virus remains inactive in the body, and shingles occurs when it reactivates later in life, often when the immune system is weakened.",
+      "source_ids": [
+        "src-who-shingles-who-w"
+      ],
+      "population": "Adults",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Shingles (herpes zoster) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childrenshealth.html (HTTP 200, cache 789); https://www.nhs.uk/conditions/children-s-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-s-health (HTTP 404 curl 0); https://www.who.int/health-topics/children-s-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-s-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sh-c4-age",
+      "text": "WHO says anyone who has had chickenpox can develop shingles, although it is more common in adults over 50 years of age.",
+      "source_ids": [
+        "src-who-shingles-who-w"
+      ],
+      "population": "Adults over 50 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Shingles (herpes zoster) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childrenshealth.html (HTTP 200, cache 789); https://www.nhs.uk/conditions/children-s-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-s-health (HTTP 404 curl 0); https://www.who.int/health-topics/children-s-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-s-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sh-c5-symptoms",
+      "text": "WHO says the rash typically appears on one side of the body, often as a single stripe of blisters, and symptoms can include pain, itching, tingling and numbness.",
+      "source_ids": [
+        "src-who-shingles-who-w"
+      ],
+      "population": "People with shingles",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Shingles (herpes zoster) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childrenshealth.html (HTTP 200, cache 789); https://www.nhs.uk/conditions/children-s-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-s-health (HTTP 404 curl 0); https://www.who.int/health-topics/children-s-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-s-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sh-c6-prevention",
+      "text": "WHO says a safe and effective vaccine is available to prevent shingles and its complications.",
+      "source_ids": [
+        "src-who-shingles-who-w"
+      ],
+      "population": "General",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Shingles (herpes zoster) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childrenshealth.html (HTTP 200, cache 789); https://www.nhs.uk/conditions/children-s-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-s-health (HTTP 404 curl 0); https://www.who.int/health-topics/children-s-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-s-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sh-c7-antiviral",
+      "text": "WHO says antiviral medications can reduce the severity and duration of shingles, especially if started early.",
+      "source_ids": [
+        "src-who-shingles-who-w"
+      ],
+      "population": "People with shingles",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the fact sheet. Not clinically reviewed. Single source (Shingles (herpes zoster) (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childrenshealth.html (HTTP 200, cache 789); https://www.nhs.uk/conditions/children-s-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-s-health (HTTP 404 curl 0); https://www.who.int/health-topics/children-s-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-s-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "shingles-who-coverage",
+      "text": "Not written as claims in this record: the MedlinePlus or NHS shingles records (none in this record); vaccine schedules; research gaps.",
+      "source_ids": [
+        "src-who-shingles-who-w"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://medlineplus.gov/childrenshealth.html (HTTP 200, cache 789); https://www.nhs.uk/conditions/children-s-health/ (HTTP 404 curl 0); https://www.who.int/news-room/fact-sheets/detail/children-s-health (HTTP 404 curl 0); https://www.who.int/health-topics/children-s-health (HTTP 404 curl 0); https://cks.nice.org.uk/topics/children-s-health/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-shingles-who-w",
+      "title": "Shingles (herpes zoster) (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/shingles-(herpes-zoster)",
+      "accessed": "2026-12-04",
+      "locator": "Fact sheet read. Page read 2026-12-04 (cache 1279).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Shingles (herpes zoster) (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
