@@ -1,0 +1,84 @@
+{
+  "id": "med:hiv-drug-resistance",
+  "title": "[AI-assisted draft] HIV drug resistance (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "hdr-c1-def",
+      "text": "WHO says HIV drug resistance is caused by changes in the genetic structure of HIV that affect the ability of medicines to block the replication of the virus.",
+      "source_ids": [
+        "src-who-hiv-drug-resistance-f"
+      ],
+      "population": "People living with HIV",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (HIV drug resistance (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/hiv-drug-resistance (HTTP 200, cache 847); https://www.nhs.uk/conditions/hiv-drug-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/hivdrugresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/hiv-drug-resistance (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hiv-drug-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hdr-c2-scope",
+      "text": "WHO says all antiretroviral drugs, including those from newer drug classes, are at risk of becoming partially or fully inactive because of drug-resistant virus.",
+      "source_ids": [
+        "src-who-hiv-drug-resistance-f"
+      ],
+      "population": "People living with HIV",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (HIV drug resistance (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/hiv-drug-resistance (HTTP 200, cache 847); https://www.nhs.uk/conditions/hiv-drug-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/hivdrugresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/hiv-drug-resistance (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hiv-drug-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hdr-c3-dtg",
+      "text": "WHO says the drug DTG is highly effective in HIV treatment, with more than 90% of patients achieving sustained viral suppression if they adhere to treatment, but that resistance to DTG has emerged.",
+      "source_ids": [
+        "src-who-hiv-drug-resistance-f"
+      ],
+      "population": "People on DTG-based treatment",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figure as stated on the page; the denominator is patients on DTG-based treatment who are adherent. Not clinically reviewed. Single source (HIV drug resistance (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/hiv-drug-resistance (HTTP 200, cache 847); https://www.nhs.uk/conditions/hiv-drug-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/hivdrugresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/hiv-drug-resistance (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hiv-drug-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hdr-c4-art",
+      "text": "WHO says at the end of December 2025, 32.1 million people were accessing antiretroviral therapy (ART), up from 7.6 million in 2010.",
+      "source_ids": [
+        "src-who-hiv-drug-resistance-f"
+      ],
+      "population": "People accessing ART",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page. Not clinically reviewed. Single source (HIV drug resistance (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/hiv-drug-resistance (HTTP 200, cache 847); https://www.nhs.uk/conditions/hiv-drug-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/hivdrugresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/hiv-drug-resistance (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hiv-drug-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hdr-c5-prep",
+      "text": "WHO says the prevalence of tenofovir resistance is low among people who acquire HIV while receiving oral tenofovir-containing PrEP, but more than 10-fold higher when PrEP is started during undiagnosed acute HIV infection.",
+      "source_ids": [
+        "src-who-hiv-drug-resistance-f"
+      ],
+      "population": "People starting PrEP",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Comparison as stated on the page. Not clinically reviewed. Single source (HIV drug resistance (WHO fact sheet); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/hiv-drug-resistance (HTTP 200, cache 847); https://www.nhs.uk/conditions/hiv-drug-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/hivdrugresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/hiv-drug-resistance (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hiv-drug-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "hiv-drug-resistance-coverage",
+      "text": "Not written as claims in this record: named drug resistance mutations; testing methods; treatment regimens in full; research gaps.",
+      "source_ids": [
+        "src-who-hiv-drug-resistance-f"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/hiv-drug-resistance (HTTP 200, cache 847); https://www.nhs.uk/conditions/hiv-drug-resistance/ (HTTP 404 curl 0); https://medlineplus.gov/hivdrugresistance.html (HTTP 404 curl 0); https://www.who.int/health-topics/hiv-drug-resistance (HTTP 404 curl 0); https://cks.nice.org.uk/topics/hiv-drug-resistance/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-hiv-drug-resistance-f",
+      "title": "HIV drug resistance (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-drug-resistance",
+      "accessed": "2026-12-04",
+      "locator": "Key facts and main text read. Page read 2026-12-04 (cache 847).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, HIV drug resistance (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

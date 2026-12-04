@@ -1,0 +1,105 @@
+{
+  "id": "med:antibiotics",
+  "title": "[AI-assisted draft] Antibiotics",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ab-c1-def",
+      "text": "MedlinePlus says antibiotics fight bacterial infections in people and animals, by killing the bacteria or by making it hard for them to grow and multiply.",
+      "source_ids": [
+        "src-mp-antibiotics-m"
+      ],
+      "population": "People and animals with bacterial infections",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antibiotics (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/antibiotics.html (HTTP 200, cache 856); https://www.nhs.uk/conditions/antibiotics/ (HTTP 200, cache 857); https://www.who.int/news-room/fact-sheets/detail/antibiotics (HTTP 404 curl 0); https://www.who.int/health-topics/antibiotics (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antibiotics/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ab-c2-only",
+      "text": "MedlinePlus says antibiotics only treat certain bacterial infections, such as strep throat and urinary tract infections, and that they may not be needed for some infections, such as many sinus infections or some ear infections.",
+      "source_ids": [
+        "src-mp-antibiotics-m"
+      ],
+      "population": "People with bacterial infections",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antibiotics (MedlinePlus); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus): https://medlineplus.gov/antibiotics.html (HTTP 200, cache 856); https://www.nhs.uk/conditions/antibiotics/ (HTTP 200, cache 857); https://www.who.int/news-room/fact-sheets/detail/antibiotics (HTTP 404 curl 0); https://www.who.int/health-topics/antibiotics (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antibiotics/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ab-c3-viral",
+      "text": "NHS says antibiotics do not work for viral infections such as colds and flu, and most coughs.",
+      "source_ids": [
+        "src-nhs-antibiotics-n"
+      ],
+      "population": "People with viral infections",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antibiotics (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibiotics.html (HTTP 200, cache 856); https://www.nhs.uk/conditions/antibiotics/ (HTTP 200, cache 857); https://www.who.int/news-room/fact-sheets/detail/antibiotics (HTTP 404 curl 0); https://www.who.int/health-topics/antibiotics (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antibiotics/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ab-c4-mild",
+      "text": "NHS says many mild bacterial infections get better on their own without antibiotics.",
+      "source_ids": [
+        "src-nhs-antibiotics-n"
+      ],
+      "population": "People with mild bacterial infections",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antibiotics (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibiotics.html (HTTP 200, cache 856); https://www.nhs.uk/conditions/antibiotics/ (HTTP 200, cache 857); https://www.who.int/news-room/fact-sheets/detail/antibiotics (HTTP 404 curl 0); https://www.who.int/health-topics/antibiotics (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antibiotics/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ab-c5-routine",
+      "text": "NHS says antibiotics are no longer routinely used to treat chest infections, ear infections in children, or sore throats, and that people should follow their doctor's advice on whether they need them.",
+      "source_ids": [
+        "src-nhs-antibiotics-n"
+      ],
+      "population": "People with these infections",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; the page is for England. Not clinically reviewed. Single source (Antibiotics (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibiotics.html (HTTP 200, cache 856); https://www.nhs.uk/conditions/antibiotics/ (HTTP 200, cache 857); https://www.who.int/news-room/fact-sheets/detail/antibiotics (HTTP 404 curl 0); https://www.who.int/health-topics/antibiotics (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antibiotics/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ab-c6-prophylaxis",
+      "text": "NHS says people at high risk of infection may be given antibiotics as a precaution, known as antibiotic prophylaxis.",
+      "source_ids": [
+        "src-nhs-antibiotics-n"
+      ],
+      "population": "People at high risk of infection",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Antibiotics (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://medlineplus.gov/antibiotics.html (HTTP 200, cache 856); https://www.nhs.uk/conditions/antibiotics/ (HTTP 200, cache 857); https://www.who.int/news-room/fact-sheets/detail/antibiotics (HTTP 404 curl 0); https://www.who.int/health-topics/antibiotics (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antibiotics/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "antibiotics-coverage",
+      "text": "Not written as claims in this record: named antibiotics and doses; courses and durations; allergies; research gaps.",
+      "source_ids": [
+        "src-mp-antibiotics-m",
+        "src-nhs-antibiotics-n"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS): https://medlineplus.gov/antibiotics.html (HTTP 200, cache 856); https://www.nhs.uk/conditions/antibiotics/ (HTTP 200, cache 857); https://www.who.int/news-room/fact-sheets/detail/antibiotics (HTTP 404 curl 0); https://www.who.int/health-topics/antibiotics (HTTP 404 curl 0); https://cks.nice.org.uk/topics/antibiotics/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-antibiotics-m",
+      "title": "Antibiotics (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/antibiotics.html",
+      "accessed": "2026-12-04",
+      "locator": "Summary read. Page read 2026-12-04 (cache 856).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-antibiotics-n",
+      "title": "Antibiotics (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/antibiotics/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 857).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}

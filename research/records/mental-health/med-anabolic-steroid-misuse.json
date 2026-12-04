@@ -1,0 +1,73 @@
+{
+  "id": "med:anabolic-steroid-misuse",
+  "title": "[AI-assisted draft] Anabolic steroid misuse (NHS)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "asm-c1-def",
+      "text": "NHS says anabolic steroids are manufactured medicines that copy the effects of male hormones such as testosterone, have limited medical uses, and are not the same as corticosteroids.",
+      "source_ids": [
+        "src-nhs-anabolic-steroid-misuse-f"
+      ],
+      "population": "People who use anabolic steroids",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anabolic steroid misuse (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/anabolic-steroid-misuse/ (HTTP 200, cache 851); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroid-misuse (HTTP 404 curl 0); https://medlineplus.gov/anabolicsteroidmisuse.html (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroid-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroid-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asm-c2-law",
+      "text": "NHS says anabolic steroids are class C medicines that a pharmacist can issue only with a prescription, that it is legal to have them for personal use, and that it is illegal to possess, import or export them if the person is believed to be supplying or selling them.",
+      "source_ids": [
+        "src-nhs-anabolic-steroid-misuse-f"
+      ],
+      "population": "People who use anabolic steroids",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statements as stated on the page; the penalty is an unlimited fine or up to 14 years in prison as stated on the page. Not clinically reviewed. Single source (Anabolic steroid misuse (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/anabolic-steroid-misuse/ (HTTP 200, cache 851); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroid-misuse (HTTP 404 curl 0); https://medlineplus.gov/anabolicsteroidmisuse.html (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroid-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroid-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asm-c3-effects",
+      "text": "NHS says that if anabolic steroids are used in this way they can cause serious side effects and addiction.",
+      "source_ids": [
+        "src-nhs-anabolic-steroid-misuse-f"
+      ],
+      "population": "People who use anabolic steroids",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anabolic steroid misuse (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/anabolic-steroid-misuse/ (HTTP 200, cache 851); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroid-misuse (HTTP 404 curl 0); https://medlineplus.gov/anabolicsteroidmisuse.html (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroid-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroid-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "asm-c4-sport",
+      "text": "NHS says that in professional sport most organisations ban anabolic steroid use and test competitors for banned steroids.",
+      "source_ids": [
+        "src-nhs-anabolic-steroid-misuse-f"
+      ],
+      "population": "Competitors in professional sport",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Anabolic steroid misuse (NHS); no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/anabolic-steroid-misuse/ (HTTP 200, cache 851); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroid-misuse (HTTP 404 curl 0); https://medlineplus.gov/anabolicsteroidmisuse.html (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroid-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroid-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "anabolic-steroid-misuse-coverage",
+      "text": "Not written as claims in this record: specific side effects in full; support services; testing procedures; research gaps.",
+      "source_ids": [
+        "src-nhs-anabolic-steroid-misuse-f"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on NHS): https://www.nhs.uk/conditions/anabolic-steroid-misuse/ (HTTP 200, cache 851); https://www.who.int/news-room/fact-sheets/detail/anabolic-steroid-misuse (HTTP 404 curl 0); https://medlineplus.gov/anabolicsteroidmisuse.html (HTTP 404 curl 0); https://www.who.int/health-topics/anabolic-steroid-misuse (HTTP 404 curl 0); https://cks.nice.org.uk/topics/anabolic-steroid-misuse/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-anabolic-steroid-misuse-f",
+      "title": "Anabolic steroid misuse (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/anabolic-steroid-misuse/",
+      "accessed": "2026-12-04",
+      "locator": "Main text read. Page read 2026-12-04 (cache 851).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    }
+  ]
+}
