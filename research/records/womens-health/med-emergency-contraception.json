@@ -1,0 +1,84 @@
+{
+  "id": "med:emergency-contraception",
+  "title": "[AI-assisted draft] Emergency contraception",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ec-c1-effect",
+      "text": "WHO says emergency contraception can prevent up to over 95% of pregnancies when taken within 5 days after intercourse (denominator: pregnancies that would otherwise follow the intercourse).",
+      "source_ids": [
+        "src-who-emergency-contraception"
+      ],
+      "population": "Women after unprotected intercourse",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Denominator as stated on the key facts. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/emergency-contraception (HTTP 200, cache 710); https://www.nhs.uk/conditions/emergency-contraception/ (HTTP 404 curl 0); https://medlineplus.gov/emergencycontraception.html (HTTP 404 curl 0); https://www.who.int/health-topics/emergency-contraception (HTTP 404 curl 0); https://cks.nice.org.uk/topics/emergency-contraception/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ec-c2-situations",
+      "text": "WHO lists unprotected intercourse, concern about possible contraceptive failure, incorrect use of contraceptives, and sexual assault without contraception cover as situations for emergency contraception.",
+      "source_ids": [
+        "src-who-emergency-contraception"
+      ],
+      "population": "Women",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Situations as listed on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/emergency-contraception (HTTP 200, cache 710); https://www.nhs.uk/conditions/emergency-contraception/ (HTTP 404 curl 0); https://medlineplus.gov/emergencycontraception.html (HTTP 404 curl 0); https://www.who.int/health-topics/emergency-contraception (HTTP 404 curl 0); https://cks.nice.org.uk/topics/emergency-contraception/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ec-c3-methods",
+      "text": "WHO says the methods are copper-bearing intrauterine devices and emergency contraceptive pills, and that the copper-bearing IUD is the most effective form.",
+      "source_ids": [
+        "src-who-emergency-contraception"
+      ],
+      "population": "Women",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Method comparison as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/emergency-contraception (HTTP 200, cache 710); https://www.nhs.uk/conditions/emergency-contraception/ (HTTP 404 curl 0); https://medlineplus.gov/emergencycontraception.html (HTTP 404 curl 0); https://www.who.int/health-topics/emergency-contraception (HTTP 404 curl 0); https://cks.nice.org.uk/topics/emergency-contraception/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ec-c4-pills",
+      "text": "WHO says the emergency contraceptive pill regimens it recommends are ulipristal acetate, levonorgestrel, or combined oral contraceptives of ethinyl estradiol plus levonorgestrel.",
+      "source_ids": [
+        "src-who-emergency-contraception"
+      ],
+      "population": "Women",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Names of regimens only; doses are not recorded here. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/emergency-contraception (HTTP 200, cache 710); https://www.nhs.uk/conditions/emergency-contraception/ (HTTP 404 curl 0); https://medlineplus.gov/emergencycontraception.html (HTTP 404 curl 0); https://www.who.int/health-topics/emergency-contraception (HTTP 404 curl 0); https://cks.nice.org.uk/topics/emergency-contraception/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ec-c5-mode",
+      "text": "WHO says emergency contraceptive pills prevent pregnancy by preventing or delaying ovulation, and do not induce an abortion.",
+      "source_ids": [
+        "src-who-emergency-contraception"
+      ],
+      "population": "Women",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Mode of action as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/emergency-contraception (HTTP 200, cache 710); https://www.nhs.uk/conditions/emergency-contraception/ (HTTP 404 curl 0); https://medlineplus.gov/emergencycontraception.html (HTTP 404 curl 0); https://www.who.int/health-topics/emergency-contraception (HTTP 404 curl 0); https://cks.nice.org.uk/topics/emergency-contraception/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ec-c6-coverage",
+      "text": "Not written as claims in this record: dosing schedules; contraindications; choice between methods for an individual; research gaps.",
+      "source_ids": [
+        "src-who-emergency-contraception"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the WHO fact sheet sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/emergency-contraception (HTTP 200, cache 710); https://www.nhs.uk/conditions/emergency-contraception/ (HTTP 404 curl 0); https://medlineplus.gov/emergencycontraception.html (HTTP 404 curl 0); https://www.who.int/health-topics/emergency-contraception (HTTP 404 curl 0); https://cks.nice.org.uk/topics/emergency-contraception/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-emergency-contraception",
+      "title": "Emergency contraception (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/emergency-contraception",
+      "accessed": "2026-12-04",
+      "locator": "Key facts, methods and mode of action read. Page read 2026-12-04 (cache 710).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Emergency contraception (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "med:sepsis",
+  "title": "[AI-assisted draft] Sepsis",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sep-c1-definition",
+      "text": "WHO, NHS and MedlinePlus each describe sepsis as the body's extreme or serious reaction to an infection, which can be life-threatening and can cause organ damage or failure.",
+      "source_ids": [
+        "src-who-sepsis",
+        "src-nhs-sepsis",
+        "src-mp-sepsis"
+      ],
+      "population": "People with infection",
+      "jurisdiction": "Global (WHO), United Kingdom (NHS England) and United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Three pages state the same definition in their own words. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://medlineplus.gov/sepsis.html (HTTP 200, cache 626); https://www.nhs.uk/conditions/sepsis/ (HTTP 200, cache 332); https://www.who.int/news-room/fact-sheets/detail/sepsis (HTTP 200, cache 714); https://www.who.int/health-topics/sepsis (HTTP 200, cache 717); https://cks.nice.org.uk/topics/sepsis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c2-burden",
+      "text": "WHO says data published in 2020 show 48.9 million sepsis cases and 11 million sepsis-related deaths worldwide, representing 20% of all global deaths (denominator: all global deaths).",
+      "source_ids": [
+        "src-who-sepsis"
+      ],
+      "population": "People worldwide",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Figures as stated on the page; year of data as stated. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://medlineplus.gov/sepsis.html (HTTP 200, cache 626); https://www.nhs.uk/conditions/sepsis/ (HTTP 200, cache 332); https://www.who.int/news-room/fact-sheets/detail/sepsis (HTTP 200, cache 714); https://www.who.int/health-topics/sepsis (HTTP 200, cache 717); https://cks.nice.org.uk/topics/sepsis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c3-children",
+      "text": "WHO says almost half (20 million of 48.9 million estimated cases) of sepsis cases worldwide occurred in children under 5 years of age.",
+      "source_ids": [
+        "src-who-sepsis"
+      ],
+      "population": "Children under 5 years",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Denominator as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://medlineplus.gov/sepsis.html (HTTP 200, cache 626); https://www.nhs.uk/conditions/sepsis/ (HTTP 200, cache 332); https://www.who.int/news-room/fact-sheets/detail/sepsis (HTTP 200, cache 714); https://www.who.int/health-topics/sepsis (HTTP 200, cache 717); https://cks.nice.org.uk/topics/sepsis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c4-signs",
+      "text": "WHO lists fever, fast heart rate, rapid breathing, confusion and body pain as common signs of sepsis.",
+      "source_ids": [
+        "src-who-sepsis"
+      ],
+      "population": "People with suspected sepsis",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Signs as listed on the page; not a diagnostic test. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://medlineplus.gov/sepsis.html (HTTP 200, cache 626); https://www.nhs.uk/conditions/sepsis/ (HTTP 200, cache 332); https://www.who.int/news-room/fact-sheets/detail/sepsis (HTTP 200, cache 714); https://www.who.int/health-topics/sepsis (HTTP 200, cache 717); https://cks.nice.org.uk/topics/sepsis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c5-urgent",
+      "text": "NHS says sepsis can develop over a few hours, is treated in hospital, and that anyone who may have it should call 999 or get medical help immediately.",
+      "source_ids": [
+        "src-nhs-sepsis"
+      ],
+      "population": "Adults and children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Urgent-care statement as stated on the NHS page; the 999 route is UK-specific. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://medlineplus.gov/sepsis.html (HTTP 200, cache 626); https://www.nhs.uk/conditions/sepsis/ (HTTP 200, cache 332); https://www.who.int/news-room/fact-sheets/detail/sepsis (HTTP 200, cache 714); https://www.who.int/health-topics/sepsis (HTTP 200, cache 717); https://cks.nice.org.uk/topics/sepsis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c6-shock",
+      "text": "MedlinePlus says severe sepsis can lead to septic shock, where blood pressure drops to a dangerous level and several organs can fail.",
+      "source_ids": [
+        "src-mp-sepsis"
+      ],
+      "population": "People with sepsis",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the topic summary. Not clinically reviewed. Single source (MedlinePlus topic summary; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://medlineplus.gov/sepsis.html (HTTP 200, cache 626); https://www.nhs.uk/conditions/sepsis/ (HTTP 200, cache 332); https://www.who.int/news-room/fact-sheets/detail/sepsis (HTTP 200, cache 714); https://www.who.int/health-topics/sepsis (HTTP 200, cache 717); https://cks.nice.org.uk/topics/sepsis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c7-recovery",
+      "text": "NHS says sepsis is treated in hospital, treatment depends on age and how unwell the person is, and recovery can take weeks or months.",
+      "source_ids": [
+        "src-nhs-sepsis"
+      ],
+      "population": "Adults and children",
+      "jurisdiction": "United Kingdom (NHS England)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the NHS page. Not clinically reviewed. Single source (NHS page; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://medlineplus.gov/sepsis.html (HTTP 200, cache 626); https://www.nhs.uk/conditions/sepsis/ (HTTP 200, cache 332); https://www.who.int/news-room/fact-sheets/detail/sepsis (HTTP 200, cache 714); https://www.who.int/health-topics/sepsis (HTTP 200, cache 717); https://cks.nice.org.uk/topics/sepsis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sep-c8-coverage",
+      "text": "Not written as claims in this record: antibiotic choices and doses; sepsis in newborns; NICE suspected-sepsis pathways (covered by the record for suspected sepsis); research gaps.",
+      "source_ids": [
+        "src-who-sepsis",
+        "src-nhs-sepsis",
+        "src-mp-sepsis"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the three pages set the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on MedlinePlus, NHS, WHO): https://medlineplus.gov/sepsis.html (HTTP 200, cache 626); https://www.nhs.uk/conditions/sepsis/ (HTTP 200, cache 332); https://www.who.int/news-room/fact-sheets/detail/sepsis (HTTP 200, cache 714); https://www.who.int/health-topics/sepsis (HTTP 200, cache 717); https://cks.nice.org.uk/topics/sepsis/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-sepsis",
+      "title": "Sepsis (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis",
+      "accessed": "2026-12-04",
+      "locator": "Overview and key facts read. Page read 2026-12-04 (cache 714).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Sepsis (WHO fact sheet), accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-nhs-sepsis",
+      "title": "Sepsis (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/sepsis/",
+      "accessed": "2026-12-04",
+      "locator": "Overview, symptoms and treatment sections read. Page read 2026-12-04 (cache 332).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-mp-sepsis",
+      "title": "Sepsis (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/sepsis.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic summary read. Page read 2026-12-04 (cache 626).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "med:mental-health-in-emergencies",
+  "title": "[AI-assisted draft] Mental health in emergencies",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "mhe-c1-prevalence",
+      "text": "WHO says one in five people (22%) who have experienced war or conflict in the previous 10 years has depression, anxiety, post-traumatic stress disorder, bipolar disorder or schizophrenia (denominator: people who experienced war or conflict in the previous 10 years).",
+      "source_ids": [
+        "src-who-mental-health-in-emergencies"
+      ],
+      "population": "People who have experienced war or conflict",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Denominator as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies (HTTP 200, cache 711); https://www.nhs.uk/conditions/mental-health-in-emergencies/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthinemergencies.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-in-emergencies (HTTP 200, cache 716); https://cks.nice.org.uk/topics/mental-health-in-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mhe-c2-distress",
+      "text": "WHO says nearly all people affected by emergencies experience psychological distress, and a minority go on to develop mental health conditions such as depression or post-traumatic stress disorder.",
+      "source_ids": [
+        "src-who-mental-health-in-emergencies"
+      ],
+      "population": "People affected by emergencies",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page; no proportion is given for the minority. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies (HTTP 200, cache 711); https://www.nhs.uk/conditions/mental-health-in-emergencies/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthinemergencies.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-in-emergencies (HTTP 200, cache 716); https://cks.nice.org.uk/topics/mental-health-in-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mhe-c3-services",
+      "text": "WHO says emergencies significantly disrupt mental health services and reduce the availability of quality care.",
+      "source_ids": [
+        "src-who-mental-health-in-emergencies"
+      ],
+      "population": "People in emergency settings",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies (HTTP 200, cache 711); https://www.nhs.uk/conditions/mental-health-in-emergencies/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthinemergencies.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-in-emergencies (HTTP 200, cache 716); https://cks.nice.org.uk/topics/mental-health-in-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mhe-c4-vulnerable",
+      "text": "WHO says people with severe mental health conditions are especially vulnerable during emergencies and need access to mental health care and other basic needs.",
+      "source_ids": [
+        "src-who-mental-health-in-emergencies"
+      ],
+      "population": "People with severe mental health conditions",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies (HTTP 200, cache 711); https://www.nhs.uk/conditions/mental-health-in-emergencies/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthinemergencies.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-in-emergencies (HTTP 200, cache 716); https://cks.nice.org.uk/topics/mental-health-in-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mhe-c5-worsen",
+      "text": "WHO says emergencies can worsen mental health conditions and social issues such as poverty and discrimination, and can contribute to family separation and harmful substance use.",
+      "source_ids": [
+        "src-who-mental-health-in-emergencies"
+      ],
+      "population": "People affected by emergencies",
+      "jurisdiction": "Global (WHO)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (WHO fact sheet; no second page stating this claim was read, see the search statement). Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies (HTTP 200, cache 711); https://www.nhs.uk/conditions/mental-health-in-emergencies/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthinemergencies.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-in-emergencies (HTTP 200, cache 716); https://cks.nice.org.uk/topics/mental-health-in-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "mhe-c6-coverage",
+      "text": "Not written as claims in this record: specific intervention programmes and their evidence; country-level data; research gaps.",
+      "source_ids": [
+        "src-who-mental-health-in-emergencies"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: the WHO fact sheet sets the scope of this record. Not clinically reviewed. Second-authority search on 2026-12-04 for this record's topic (gap queue lists it on WHO): https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies (HTTP 200, cache 711); https://www.nhs.uk/conditions/mental-health-in-emergencies/ (HTTP 404 curl 0); https://medlineplus.gov/mentalhealthinemergencies.html (HTTP 404 curl 0); https://www.who.int/health-topics/mental-health-in-emergencies (HTTP 200, cache 716); https://cks.nice.org.uk/topics/mental-health-in-emergencies/ (HTTP 000 curl 56; curl exit 56, CONNECT tunnel failed, response 403). MedlinePlus search not used (blocked on the 2026-12-04 probe: curl exit 56, CONNECT tunnel failed, response 403). A derived page is used as a source only when it matches the topic; pages not used are listed here only. GRADING: not applicable (coverage statement recording the scope of this record's claims). Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-mental-health-in-emergencies",
+      "title": "Mental health in emergencies (WHO fact sheet)",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+      "accessed": "2026-12-04",
+      "locator": "Overview and key facts read. Page read 2026-12-04 (cache 711).",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs explicit, prior authorization; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, Mental health in emergencies (WHO fact sheet), accessed 2026-12-04.\""
+    }
+  ]
+}
