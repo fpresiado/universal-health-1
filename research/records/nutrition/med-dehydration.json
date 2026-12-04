@@ -1,0 +1,91 @@
+{
+  "id": "med:dehydration",
+  "title": "[AI-assisted draft] Dehydration",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "deh-c1-def",
+      "text": "NHS says dehydration means the body loses more fluids than it takes in, and that if it is not treated it can become a serious problem.",
+      "source_ids": [
+        "src-nhs-deh"
+      ],
+      "population": "Adults and children",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'dehydration' returned 52 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "deh-c2-risk",
+      "text": "NHS says babies, children and older adults are more at risk of dehydration.",
+      "source_ids": [
+        "src-nhs-deh"
+      ],
+      "population": "Babies, children and older adults",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'dehydration' returned 52 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "deh-c3-causes",
+      "text": "MedlinePlus lists diarrhoea, vomiting, sweating too much, urinating too much, fever and not drinking enough fluids among the causes of dehydration.",
+      "source_ids": [
+        "src-mp-deh"
+      ],
+      "population": "Adults and children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Topic summary statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'dehydration' returned 52 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "deh-c4-urgent",
+      "text": "MedlinePlus says to get medical help right away if dehydration symptoms include confusion, fainting, lack of urination, rapid heartbeat, rapid breathing or shock.",
+      "source_ids": [
+        "src-mp-deh"
+      ],
+      "population": "Adults and children",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Topic summary statement; this is a safety item. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'dehydration' returned 52 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "deh-c5-review",
+      "text": "A systematic review of dehydration in adults aged 60 and over included 18 papers with 33,707 participants and examined health outcomes, healthcare costs and cognitive performance.",
+      "source_ids": [
+        "src-pubmed-33636649"
+      ],
+      "population": "Adults aged 60 and over",
+      "jurisdiction": "International (systematic review, per the abstract)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the pooled results were not transcribed. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'dehydration' returned 52 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-deh",
+      "title": "Dehydration (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/dehydration/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and symptoms sections read 2026-12-04 (cache 621).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-mp-deh",
+      "title": "Dehydration (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/dehydration.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic summary read 2026-12-04 (cache 623).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-pubmed-33636649",
+      "title": "Dehydration in older people: systematic review (2021)",
+      "issuer": "Archives of gerontology and geriatrics (PubMed PMID 33636649)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33636649/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 33636649). The PubMed page was not fetched. Full text not read. Year 2021.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

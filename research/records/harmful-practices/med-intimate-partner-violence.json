@@ -1,0 +1,71 @@
+{
+  "id": "med:intimate-partner-violence",
+  "title": "[AI-assisted draft] Intimate partner violence",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ipv-c1-def",
+      "text": "MedlinePlus defines intimate partner violence as abuse that happens in a romantic relationship, by a current or former spouse or dating partner.",
+      "source_ids": [
+        "src-mp-ipv"
+      ],
+      "population": "Adults in a romantic relationship",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Topic summary statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'intimate partner violence' returned 399 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ipv-c2-types",
+      "text": "MedlinePlus lists physical violence, sexual violence, emotional abuse and economic abuse as types of intimate partner violence.",
+      "source_ids": [
+        "src-mp-ipv"
+      ],
+      "population": "Adults in a romantic relationship",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Topic summary statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'intimate partner violence' returned 399 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ipv-c3-control",
+      "text": "MedlinePlus describes controlling behaviour, such as telling a partner how to act or dress and not letting them see family or friends, as part of intimate partner violence.",
+      "source_ids": [
+        "src-mp-ipv"
+      ],
+      "population": "Adults in a romantic relationship",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Topic summary statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'intimate partner violence' returned 399 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ipv-c4-review",
+      "text": "A 2024 systematic review and meta-analysis of intimate partner violence among women assessed mental health outcomes and reported large variation in prevalence between low- to middle-income and high-income countries.",
+      "source_ids": [
+        "src-pubmed-36825800"
+      ],
+      "population": "Women exposed to intimate partner violence",
+      "jurisdiction": "International (systematic review, per the abstract)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the pooled estimates were not transcribed. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'intimate partner violence' returned 399 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-ipv",
+      "title": "Intimate partner violence (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/intimatepartnerviolence.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic summary read 2026-12-04 (cache 622).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    },
+    {
+      "id": "src-pubmed-36825800",
+      "title": "Global prevalence and mental health outcomes of intimate partner violence: systematic review and meta-analysis (2024)",
+      "issuer": "Trauma, violence & abuse (PubMed PMID 36825800)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36825800/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 36825800). The PubMed page was not fetched. Full text not read. Year 2024.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

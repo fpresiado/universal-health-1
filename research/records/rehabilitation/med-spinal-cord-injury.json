@@ -1,0 +1,62 @@
+{
+  "id": "med:spinal-cord-injury",
+  "title": "[AI-assisted draft] Spinal cord injury",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "sci-c1-mechanism",
+      "text": "MedlinePlus says spinal cord injuries usually begin with a blow that fractures or dislocates the vertebrae.",
+      "source_ids": [
+        "src-mp-sci"
+      ],
+      "population": "Adults and children with spinal cord injury",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Topic summary statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'spinal cord injury rehabilitation' returned 541 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sci-c2-complete",
+      "text": "MedlinePlus says with a complete spinal cord injury the cord cannot send signals below the level of the injury, while an incomplete injury leaves some movement and sensation below it.",
+      "source_ids": [
+        "src-mp-sci"
+      ],
+      "population": "Adults and children with spinal cord injury",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Topic summary statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'spinal cord injury rehabilitation' returned 541 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sci-c3-treatment",
+      "text": "MedlinePlus says treatment may include medicines, braces or traction to stabilise the spine, and surgery, and later treatment usually includes medicines and rehabilitation therapy.",
+      "source_ids": [
+        "src-mp-sci"
+      ],
+      "population": "Adults and children with spinal cord injury",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Topic summary statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'spinal cord injury rehabilitation' returned 541 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "sci-c4-aids",
+      "text": "MedlinePlus says mobility aids and assistive devices may help people get around and do daily tasks.",
+      "source_ids": [
+        "src-mp-sci"
+      ],
+      "population": "Adults and children with spinal cord injury",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Topic summary statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'spinal cord injury rehabilitation' returned 541 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: MedlinePlus health-topic summary (US National Library of Medicine; patient-information level; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-sci",
+      "title": "Spinal cord injury (MedlinePlus)",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/spinalcordinjuries.html",
+      "accessed": "2026-12-04",
+      "locator": "Topic summary read 2026-12-04 (cache 617).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

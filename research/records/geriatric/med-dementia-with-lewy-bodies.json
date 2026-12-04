@@ -1,0 +1,82 @@
+{
+  "id": "med:dementia-with-lewy-bodies",
+  "title": "[AI-assisted draft] Dementia with Lewy bodies",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "dlb-c1-def",
+      "text": "NHS says dementia with Lewy bodies, also known as Lewy body dementia, is one of the most common types of dementia.",
+      "source_ids": [
+        "src-nhs-dlb"
+      ],
+      "population": "Adults with dementia",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'dementia with Lewy bodies' returned 70 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dlb-c2-test",
+      "text": "NHS says there is no single test for dementia with Lewy bodies.",
+      "source_ids": [
+        "src-nhs-dlb"
+      ],
+      "population": "Adults being assessed for dementia",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'dementia with Lewy bodies' returned 70 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dlb-c3-treatment",
+      "text": "NHS says there are treatments that can help control some symptoms of dementia with Lewy bodies, possibly for several years.",
+      "source_ids": [
+        "src-nhs-dlb"
+      ],
+      "population": "Adults with dementia with Lewy bodies",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement; drug names and doses were not read. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'dementia with Lewy bodies' returned 70 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dlb-c4-care",
+      "text": "NHS says home-based help will usually be needed, and some people will eventually need care in a care home.",
+      "source_ids": [
+        "src-nhs-dlb"
+      ],
+      "population": "Adults with dementia with Lewy bodies",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'dementia with Lewy bodies' returned 70 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "dlb-c5-criteria",
+      "text": "The third DLB Consortium report revised the diagnostic criteria for DLB and gave greater weight to REM sleep behavior disorder, severe neuroleptic sensitivity and reduced striatal dopamine transporter activity.",
+      "source_ids": [
+        "src-pubmed-16237129"
+      ],
+      "population": "Adults with suspected dementia with Lewy bodies",
+      "jurisdiction": "International (DLB Consortium, per the abstract)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the criteria themselves were not transcribed. The report dates from 2005. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'dementia with Lewy bodies' returned 70 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-dlb",
+      "title": "Dementia with Lewy bodies (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/dementia-with-lewy-bodies/",
+      "accessed": "2026-12-04",
+      "locator": "Overview and tests sections read 2026-12-04 (cache 620).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-16237129",
+      "title": "DLB Consortium third report: diagnosis and management of dementia with Lewy bodies (2005)",
+      "issuer": "Neurology (PubMed PMID 16237129)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16237129/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 16237129). The PubMed page was not fetched. Full text not read. Year 2005.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

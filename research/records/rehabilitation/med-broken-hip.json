@@ -1,0 +1,82 @@
+{
+  "id": "med:broken-hip",
+  "title": "[AI-assisted draft] Broken hip",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bh-c1-recovery",
+      "text": "NHS says a broken hip usually takes several weeks or months to heal, and a person may not get back the same strength and movement as before.",
+      "source_ids": [
+        "src-nhs-broken-hip"
+      ],
+      "population": "Adults with a broken hip",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'hip fracture rehabilitation' returned 101 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bh-c2-surgery",
+      "text": "NHS says that depending on age and the type of break, surgery may fix the broken bones with screws, nails, rods or plates, or replace part of the hip joint.",
+      "source_ids": [
+        "src-nhs-broken-hip"
+      ],
+      "population": "Adults with a broken hip",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'hip fracture rehabilitation' returned 101 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bh-c3-liaison",
+      "text": "NHS says that if you are over 50 and have broken a hip, a fracture liaison service can help prevent further broken bones.",
+      "source_ids": [
+        "src-nhs-broken-hip"
+      ],
+      "population": "Adults over 50 with a broken hip",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'hip fracture rehabilitation' returned 101 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bh-c4-physio",
+      "text": "NHS says regular physiotherapy starts soon after surgery to help a person start standing and moving again.",
+      "source_ids": [
+        "src-nhs-broken-hip"
+      ],
+      "population": "Adults with a broken hip after surgery",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'hip fracture rehabilitation' returned 101 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bh-c5-cpg",
+      "text": "A 2021 clinical practice guideline on physical therapy management of older adults with hip fracture reviews evidence for physical therapist diagnosis, prognosis, intervention and assessment of outcome.",
+      "source_ids": [
+        "src-pubmed-33522384"
+      ],
+      "population": "Older adults with hip fracture",
+      "jurisdiction": "International (clinical practice guideline, per the abstract)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the recommendations and grades were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'hip fracture rehabilitation' returned 101 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-broken-hip",
+      "title": "Broken hip (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/broken-hip/",
+      "accessed": "2026-12-04",
+      "locator": "Overview, treatment and recovery sections read 2026-12-04 (cache 609).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-33522384",
+      "title": "Physical therapy management of older adults with hip fracture (2021 CPG)",
+      "issuer": "The Journal of orthopaedic and sports physical therapy (PubMed PMID 33522384)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33522384/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 33522384). The PubMed page was not fetched. Full text not read. Year 2021.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

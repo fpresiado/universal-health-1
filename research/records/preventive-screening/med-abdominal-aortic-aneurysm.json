@@ -1,0 +1,82 @@
+{
+  "id": "med:abdominal-aortic-aneurysm",
+  "title": "[AI-assisted draft] Abdominal aortic aneurysm",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "aaa-c1-symptoms",
+      "text": "NHS says abdominal aortic aneurysm often has no symptoms, and people usually find out they have one during a screening test or during tests for another condition.",
+      "source_ids": [
+        "src-nhs-aaa"
+      ],
+      "population": "Adults with abdominal aortic aneurysm",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'abdominal aortic aneurysm screening' returned 195 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aaa-c2-test",
+      "text": "NHS says the main test to find out if you have an abdominal aortic aneurysm is an ultrasound scan of the tummy.",
+      "source_ids": [
+        "src-nhs-aaa"
+      ],
+      "population": "Adults with suspected abdominal aortic aneurysm",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'abdominal aortic aneurysm screening' returned 195 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aaa-c3-size",
+      "text": "NHS gives size categories for aneurysms: small (3cm to 4.4cm or smaller), medium (4.5cm to 5.4cm) and large (5.5cm or bigger).",
+      "source_ids": [
+        "src-nhs-aaa"
+      ],
+      "population": "Adults with abdominal aortic aneurysm",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement; the page gives no management thresholds in this part. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'abdominal aortic aneurysm screening' returned 195 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aaa-c4-rupture",
+      "text": "NHS says most aneurysms do not cause any problems, but they can be serious because they could burst, and a burst aneurysm is a life-threatening emergency that needs treatment in hospital as soon as possible.",
+      "source_ids": [
+        "src-nhs-aaa"
+      ],
+      "population": "Adults with abdominal aortic aneurysm",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'abdominal aortic aneurysm screening' returned 195 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "aaa-c5-guideline",
+      "text": "The 2018 Society for Vascular Surgery practice guideline on abdominal aortic aneurysm care used GRADE and was supported by three systematic reviews.",
+      "source_ids": [
+        "src-pubmed-29268916"
+      ],
+      "population": "Adults with abdominal aortic aneurysm",
+      "jurisdiction": "United States (SVS guideline, per the abstract)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the individual recommendations were not read. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'abdominal aortic aneurysm screening' returned 195 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-aaa",
+      "title": "Abdominal aortic aneurysm (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/",
+      "accessed": "2026-12-04",
+      "locator": "Overview, symptoms, tests, treatment pages read 2026-12-04 (cache 608).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-29268916",
+      "title": "Society for Vascular Surgery practice guidelines on abdominal aortic aneurysm (2018)",
+      "issuer": "Journal of vascular surgery (PubMed PMID 29268916)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29268916/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 29268916). The PubMed page was not fetched. Full text not read. Year 2018.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}

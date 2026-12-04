@@ -1,0 +1,71 @@
+{
+  "id": "med:frontotemporal-dementia",
+  "title": "[AI-assisted draft] Frontotemporal dementia",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "ftd-c1-def",
+      "text": "NHS says frontotemporal dementia is an uncommon type of dementia that causes problems with behaviour and language.",
+      "source_ids": [
+        "src-nhs-ftd"
+      ],
+      "population": "Adults with frontotemporal dementia",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'frontotemporal dementia' returned 75 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ftd-c2-age",
+      "text": "NHS says dementia mostly affects people over 65, but frontotemporal dementia tends to start at a younger age, and most cases are diagnosed in people aged 45 to 65.",
+      "source_ids": [
+        "src-nhs-ftd"
+      ],
+      "population": "Adults with dementia",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'frontotemporal dementia' returned 75 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ftd-c3-course",
+      "text": "NHS says, like other types of dementia, frontotemporal dementia tends to develop slowly and get gradually worse over several years.",
+      "source_ids": [
+        "src-nhs-ftd"
+      ],
+      "population": "Adults with frontotemporal dementia",
+      "jurisdiction": "England (NHS website)",
+      "evidence": "insufficient",
+      "limitations": "Patient-information page statement. Not clinically reviewed. Single source (the record's own patient-information page; no second page stating this claim was found in the search below). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'frontotemporal dementia' returned 75 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: NHS England patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "ftd-c4-review",
+      "text": "A 2025 systematic review and meta-analysis of frontotemporal dementia incidence and prevalence pooled population-based studies from January 1, 1990, to October 22, 2024.",
+      "source_ids": [
+        "src-pubmed-40920400"
+      ],
+      "population": "Adults in the general population",
+      "jurisdiction": "International (systematic review, per the abstract)",
+      "evidence": "insufficient",
+      "limitations": "Abstract only; the pooled rates were not transcribed. Not clinically reviewed. Abstract only (PubMed abstract read through E-utilities; full text not read). Second-authority search on 2026-12-04 for this record's topic: PubMed guideline and systematic-review search for 'frontotemporal dementia' returned 75 records; the PubMed candidate cited is read for the claims that name it. NICE and WHO probes were not run for this record. MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: PubMed abstract of a systematic review or guideline (secondary; full text not read). Evidence grade stated by the cited source: none stated in the abstract read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nhs-ftd",
+      "title": "Frontotemporal dementia (NHS)",
+      "issuer": "NHS England (nhs.uk)",
+      "url": "https://www.nhs.uk/conditions/frontotemporal-dementia/",
+      "accessed": "2026-12-04",
+      "locator": "Overview sections read 2026-12-04 (cache 402).",
+      "license": "NHS website terms section 3.3 (read 2026-12-04): released free-of-charge under the current version of the Open Government Licence. Attribution: \"Information from the NHS website (nhs.uk), as at 2026-04-09. Released under the Open Government Licence.\""
+    },
+    {
+      "id": "src-pubmed-40920400",
+      "title": "Incidence and prevalence of frontotemporal dementia: systematic review and meta-analysis (2025)",
+      "issuer": "JAMA neurology (PubMed PMID 40920400)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40920400/",
+      "accessed": "2026-12-04",
+      "locator": "Abstract read through NCBI E-utilities efetch (PMID 40920400). The PubMed page was not fetched. Full text not read. Year 2025.",
+      "license": "NCBI policy (read 2026-12-04) and article copyright field (read by agent A, LICENCE_REGISTER.md section 1, where stated); journal reuse terms UNVERIFIED. No attribution wording is given in the register for PubMed sources."
+    }
+  ]
+}
