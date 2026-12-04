@@ -1,0 +1,51 @@
+{
+  "id": "med:who-global-traditional-medicine-centre",
+  "title": "[AI-assisted draft] WHO Global Traditional Medicine Centre: remit, named practices and Indigenous knowledge framework (WHO)",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "gtmc-c1-hub",
+      "text": "The WHO Global Traditional Medicine Centre page describes the centre as a knowledge hub for traditional medicine, with a strategic focus on research and evidence, strengthening health systems, sustainability and equity, and innovation and technology.",
+      "source_ids": [
+        "src-who-gtmc"
+      ],
+      "population": "Not specific to a population",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Paraphrased from the centre description; the page is a WHO initiative page, not a fact sheet. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'traditional medicine centre' returned NG73, NG180, NG245, NG209; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gtmc-c2-practices",
+      "text": "The WHO page includes the lists 'Ayurveda, yoga, unani, nuad Thai' and 'Traditional Chinese medicine, acupuncture, tuina'.",
+      "source_ids": [
+        "src-who-gtmc"
+      ],
+      "population": "Not specific to a population",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Names only; the page does not state evidence or safety for any of these practices in the text read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'traditional medicine centre' returned NG73, NG180, NG245, NG209; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "gtmc-c3-indigenous",
+      "text": "The WHO page refers to a WHO Framework for Respectful Engagement with Indigenous Peoples on Biodiversity, Health and Traditional Knowledge Systems, which provides practical guidance.",
+      "source_ids": [
+        "src-who-gtmc"
+      ],
+      "population": "Indigenous peoples, globally",
+      "jurisdiction": "Global",
+      "evidence": "insufficient",
+      "limitations": "Title and description of the framework as stated on the page; the framework itself was not read. Not clinically reviewed. Single source; the record-level search above did not identify a second page that states this claim, and no candidate page was read for it. Second-authority search on 2026-12-04 for this record's topic: NICE search for 'traditional medicine centre' returned NG73, NG180, NG245, NG209; WHO fact-sheet index no matching fact sheet; CDC no CDC topic page probed; MedlinePlus search blocked (curl exit 56, CONNECT tunnel failed, response 403). GRADING: source type: WHO fact sheet or page (secondary agency summary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-who-gtmc",
+      "title": "WHO Global Traditional Medicine Centre",
+      "issuer": "World Health Organization (who.int)",
+      "url": "https://www.who.int/initiatives/who-global-centre-for-traditional-medicine",
+      "accessed": "2026-12-04",
+      "locator": "Page read on 2026-12-04: knowledge hub for traditional medicine; lists 'Ayurveda, yoga, unani, nuad Thai' and 'Traditional Chinese medicine, acupuncture, tuina'; links to a WHO framework on Indigenous knowledge.",
+      "license": "WHO copyright notice (read 2026-12-04): reproduction of substantial portions or non-educational use needs prior written authorisation; CC BY-NC-SA 3.0 IGO status of this fact sheet UNVERIFIED; treat as non-commercial pending owner decision. Attribution: \"Source: World Health Organization, WHO Global Traditional Medicine Centre, accessed 2026-12-04.\""
+    }
+  ]
+}
