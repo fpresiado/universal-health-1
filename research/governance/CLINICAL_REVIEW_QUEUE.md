@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1559 committed records at HEAD c1b39b2)
+## 4. Record review priority (generated 2026-12-05 from the 1565 committed records at HEAD 32c1b18)
 
-Priority counts: HIGH 1194, MEDIUM 0, LOW 365 (1559 records). GAP2 batch 54 (7 records added in this pass): HIGH 6, LOW 1, MEDIUM 0.
+Priority counts: HIGH 1198, MEDIUM 0, LOW 367 (1565 records). GAP2 batch 55 (6 records added in this pass): HIGH 4, LOW 2, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1299,8 +1299,12 @@ Priority counts: HIGH 1194, MEDIUM 0, LOW 365 (1559 records). GAP2 batch 54 (7 r
 | med:trichomoniasis-medlineplus-nhs-who | infectious-disease | HIGH | yes: keywords: drug, pregnan | infectious diseases physician or GP | none | 1 | B-GAP 68 |
 | med:trigeminal-neuralgia-medlineplus | neurological | HIGH | yes: keywords: medicine, tumor | neurologist | none | - | GAP2 batch 54 |
 | med:trigeminal-neuralgia-nhs | neurological | HIGH | yes: keywords: dose, medicine, tumour; dose text | neurologist | none | - | GAP2 batch 54 |
+| med:triglycerides-medlineplus | metabolic | HIGH | yes: dose text | GP or relevant specialist | none | - | GAP2 batch 55 |
 | med:trypanosomiasis-human-african-who | infectious-disease | HIGH | yes: keywords: drug; dose text | infectious diseases physician or GP | none | 1 | B-GAP 68 |
+| med:tsunamis-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | GAP2 batch 55 |
 | med:tuberculosis | infectious-disease | HIGH | yes: keywords: 999, antibiotic, child, contraindicat, drug, medicine, pregnan, vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:tuberculosis-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | GAP2 batch 55 |
+| med:tuberous-sclerosis-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: medicine, tumor | clinical geneticist or paediatrician | none | - | GAP2 batch 55 |
 | med:tumours-and-pregnancy | oncology | HIGH | yes: folder; keywords: cancer, pregnan, tumour | oncologist | none | - | B-GAP 1-20 |
 | med:typhoid | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 | - |
 | med:umbilical-hernia-nhs | gastrointestinal | HIGH | yes: keywords: babies, child | gastroenterologist | none | - | B-GAP batch 132 |
@@ -1685,6 +1689,8 @@ Priority counts: HIGH 1194, MEDIUM 0, LOW 365 (1559 records). GAP2 batch 54 (7 r
 | med:tongue-disorders-medlineplus | dental-oral-health | LOW | no | dentist | none | - | GAP2 batch 52 |
 | med:tooth-disorders-medlineplus | dental-oral-health | LOW | no | dentist | none | - | GAP2 batch 53 |
 | med:tracheal-disorders-medlineplus | lungs-and-breathing | LOW | no | GP or relevant specialist | none | - | GAP2 batch 54 |
+| med:trigger-finger-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 55 |
+| med:tubal-ligation-medlineplus | sexual-health | LOW | no | GP or relevant specialist | none | - | GAP2 batch 55 |
 | med:tungiasis-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 68 |
 | med:universal-health-coverage-who | health-systems | LOW | no | GP or relevant specialist | none | 1 | B-GAP 68 |
 | med:urinary-incontinence-nhs | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | B-GAP batch 138 |

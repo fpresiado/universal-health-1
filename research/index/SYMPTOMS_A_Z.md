@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## anxiety (74 claims)
+## anxiety (75 claims)
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
 - `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c19`
 - `med:acne` / `ac-c2-symptoms-and-types`
@@ -13,6 +13,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:floods-medlineplus` / `fl-c7-prep`
 - `med:hurricanes-medlineplus` / `hur-c6-prep`
 - `med:tornadoes-medlineplus` / `tornadoes-medlineplus-c7`
+- `med:tsunamis-medlineplus` / `tsunamis-medlineplus-c7`
 - `med:wildfires-medlineplus-who` / `wf-c4-prep`
 - `med:chemical-emergencies` / `che-c4-protect`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
@@ -357,7 +358,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:polyhydramnios-nhs` / `pyh-sym`
 - `med:postpartum-care-medlineplus` / `ppc-physical`
 
-## cough (58 claims)
+## cough (59 claims)
 - `med:heart-failure` / `hf-c4-symptoms`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
 - `med:cystic-fibrosis` / `cf-c4-lung-symptom`
@@ -387,6 +388,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:respiratory-syncytial-virus-infections-medlineplus` / `rsv-sym`
 - `med:respiratory-syncytial-virus-infections-medlineplus` / `rsv-tx`
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c14`
+- `med:tuberculosis-medlineplus` / `tuberculosis-medlineplus-c9`
 - `med:tuberculosis` / `tb-c1-definition-transmission`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:whooping-cough` / `wc-c1-definition`

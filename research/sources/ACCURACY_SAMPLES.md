@@ -2154,3 +2154,17 @@ Sample: five claims drawn with seed 54 over the non-coverage claims of the seven
 | 54 | med-traumatic-brain-injury-medlineplus | traumatic-brain-injury-medlineplus-c8 | MedlinePlus says sports injuries, being struck by an object, and child abuse are listed among the common causes of a closed head injury. | "Some of the common causes of a closed head injury include Falls ... Sports injuries ... Being struck by an object ... Child abuse" (full page text) | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 55. Fidelity sample, GAP2 batch 55 (agent A, 2026-12-05; pin 32c1b18)
+
+Sample: five claims drawn with seed 55 over the non-coverage claims of the six batch 55 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 55 | med-tuberous-sclerosis-medlineplus | tuberous-sclerosis-medlineplus-c6 | MedlinePlus says tuberous sclerosis has no cure, but treatments can help symptoms. | "Tuberous sclerosis has no cure, but treatments can help symptoms." | faithful |
+| 55 | med-tubal-ligation-medlineplus | tubal-ligation-medlineplus-c5 | MedlinePlus says the surgery is done in a hospital or an outpatient surgical center. | "You get the surgery in a hospital or outpatient surgical center." | faithful |
+| 55 | med-tsunamis-medlineplus | tsunamis-medlineplus-c6 | MedlinePlus says there are no guarantees of safety during a tsunami, but you can take actions to protect yourself. | "Although there are no guarantees of safety during a tsunami, you can take actions to protect yourself." | faithful |
+| 55 | med-tsunamis-medlineplus | tsunamis-medlineplus-c3 | MedlinePlus says a tsunami can move hundreds of miles per hour in the open ocean. | "A tsunami can move hundreds of miles per hour in the open ocean." | faithful |
+| 55 | med-triglycerides-medlineplus | triglycerides-medlineplus-c8 | MedlinePlus says triglyceride levels are measured in milligrams per deciliter (mg/dL). | "Triglyceride levels are measured in milligrams per deciliter (mg/dL)." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "3c2aacb",
+ "generated_from_commit": "6b4ec41",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8698,8 +8698,10 @@
    "slug": "trigger-finger",
    "name": "Trigger finger",
    "url": "https://www.nhs.uk/conditions/trigger-finger/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:trigger-finger-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25638,8 +25640,10 @@
    "slug": "triglycerides",
    "name": "Triglycerides",
    "url": "https://medlineplus.gov/triglycerides.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:triglycerides-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25650,8 +25654,10 @@
    "slug": "tsunamis",
    "name": "Tsunamis",
    "url": "https://medlineplus.gov/tsunamis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tsunamis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25662,8 +25668,10 @@
    "slug": "tuballigation",
    "name": "Tubal Ligation",
    "url": "https://medlineplus.gov/tuballigation.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tubal-ligation-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25674,8 +25682,10 @@
    "slug": "tuberculosis",
    "name": "Tuberculosis",
    "url": "https://medlineplus.gov/tuberculosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tuberculosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25686,8 +25696,10 @@
    "slug": "tuberoussclerosis",
    "name": "Tuberous Sclerosis",
    "url": "https://medlineplus.gov/tuberoussclerosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tuberous-sclerosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

@@ -592,3 +592,9 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 - Records: 7 new record files. Committed records: 1559.
 - Checks: section 62 (citations), section 54 (fidelity sample, 5 claims, 0 mismatches), duplicate pair X-427, related pairs X-428 and X-429, no-body list: GAP2-0319 MedlinePlus part added (log only; 108 items), CRQ section 4 regenerated at c1b39b2.
 - Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout, 1559 records).
+
+## Integration of GAP2 batch 55 (agent A, 2026-12-05; pin 32c1b18)
+
+- Records: 6 new record files. Committed records: 1565.
+- Checks: section 63 (citations), section 55 (fidelity sample, 5 claims, 0 mismatches), duplicate pair X-430, related pair X-431, no-body list unchanged at 108 items (no log-only rows in batch 55), CRQ section 4 regenerated at 32c1b18.
+- Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout, 1565 records).

@@ -7591,14 +7591,44 @@
    "title": "Trigeminal neuralgia"
   },
   {
+   "file": "research/records/musculoskeletal/med-trigger-finger-nhs.json",
+   "record": "med:trigger-finger-nhs",
+   "title": "Trigger finger"
+  },
+  {
+   "file": "research/records/metabolic/med-triglycerides-medlineplus.json",
+   "record": "med:triglycerides-medlineplus",
+   "title": "Triglycerides"
+  },
+  {
    "file": "research/records/infectious-disease/med-trypanosomiasis-human-african-who.json",
    "record": "med:trypanosomiasis-human-african-who",
    "title": "Trypanosomiasis, human African (sleeping sickness) (WHO fact sheet)"
   },
   {
+   "file": "research/records/emergency-injury/med-tsunamis-medlineplus.json",
+   "record": "med:tsunamis-medlineplus",
+   "title": "Tsunamis"
+  },
+  {
+   "file": "research/records/sexual-health/med-tubal-ligation-medlineplus.json",
+   "record": "med:tubal-ligation-medlineplus",
+   "title": "Tubal ligation"
+  },
+  {
+   "file": "research/records/infectious-disease/med-tuberculosis-medlineplus.json",
+   "record": "med:tuberculosis-medlineplus",
+   "title": "Tuberculosis"
+  },
+  {
    "file": "research/records/infectious-disease/med-tuberculosis.json",
    "record": "med:tuberculosis",
    "title": "Tuberculosis (TB): definition, burden, latent versus active disease, symptoms, risk factors, diagnosis, treatment overview, warning signs"
+  },
+  {
+   "file": "research/records/congenital-genetic/med-tuberous-sclerosis-medlineplus.json",
+   "record": "med:tuberous-sclerosis-medlineplus",
+   "title": "Tuberous sclerosis"
   },
   {
    "file": "research/records/oncology/med-tumours-and-pregnancy.json",
@@ -10593,6 +10623,18 @@
    "shared_sources": []
   },
   {
+   "a": "med:trigger-finger-nhs",
+   "b": "med:finger-injuries-and-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-431)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:tuberculosis-medlineplus",
+   "b": "med:tuberculosis",
+   "reason": "duplicate topic; both kept (X-430)",
+   "shared_sources": []
+  },
+  {
    "a": "med:urinary-incontinence-nhs",
    "b": "med:bowel-incontinence-nhs",
    "reason": "related topic; cross-reference only (X-165)",
@@ -12200,7 +12242,8 @@
    "med:rett-syndrome-nhs",
    "med:spina-bifida-medlineplus",
    "med:spina-bifida-nhs",
-   "med:thalassaemia"
+   "med:thalassaemia",
+   "med:tuberous-sclerosis-medlineplus"
   ],
   "dental-oral-health": [
    "med:bad-breath-medlineplus",
@@ -12381,6 +12424,7 @@
    "med:spider-bites",
    "med:tick-bites",
    "med:tornadoes-medlineplus",
+   "med:tsunamis-medlineplus",
    "med:winter-weather-emergencies"
   ],
   "emergency-poisoning": [
@@ -12930,6 +12974,7 @@
    "med:toxoplasmosis-nhs",
    "med:trichomoniasis-medlineplus-nhs-who",
    "med:trypanosomiasis-human-african-who",
+   "med:tuberculosis-medlineplus",
    "med:tuberculosis",
    "med:typhoid",
    "med:vector-borne-diseases-who",
@@ -13096,7 +13141,8 @@
    "med:metabolic-syndrome-medlineplus-nhs",
    "med:mitochondrial-diseases-medlineplus",
    "med:phenylketonuria-medlineplus",
-   "med:porphyria-medlineplus"
+   "med:porphyria-medlineplus",
+   "med:triglycerides-medlineplus"
   ],
   "musculoskeletal": [
    "med:bakers-cyst-nhs",
@@ -13188,7 +13234,8 @@
    "med:tennis-elbow-nhs",
    "med:thoracic-outlet-syndrome-medlineplus",
    "med:thoracic-outlet-syndrome-nhs",
-   "med:toe-injuries-and-disorders-medlineplus"
+   "med:toe-injuries-and-disorders-medlineplus",
+   "med:trigger-finger-nhs"
   ],
   "neurological": [
    "med:alzheimers-disease",
@@ -13618,7 +13665,8 @@
    "med:sexual-assault-medlineplus",
    "med:sexual-problems-in-men-medlineplus",
    "med:sexual-problems-in-women-medlineplus",
-   "med:teen-sexual-health-medlineplus"
+   "med:teen-sexual-health-medlineplus",
+   "med:tubal-ligation-medlineplus"
   ],
   "social-care": [
    "med:assisted-living-medlineplus",
@@ -25440,6 +25488,15 @@
    "title": "Thalassaemia: inherited haemoglobin conditions, severity and transfusion-related iron (NHS)"
   },
   {
+   "claims": 8,
+   "file": "research/records/congenital-genetic/med-tuberous-sclerosis-medlineplus.json",
+   "folder": "congenital-genetic",
+   "id": "med:tuberous-sclerosis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tuberous sclerosis"
+  },
+  {
    "claims": 7,
    "file": "research/records/dental-oral-health/med-bad-breath-medlineplus.json",
    "folder": "dental-oral-health",
@@ -26986,6 +27043,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Tornadoes"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/emergency-injury/med-tsunamis-medlineplus.json",
+   "folder": "emergency-injury",
+   "id": "med:tsunamis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tsunamis"
   },
   {
    "claims": 4,
@@ -31605,6 +31671,15 @@
    "title": "Trypanosomiasis, human African (sleeping sickness) (WHO fact sheet)"
   },
   {
+   "claims": 26,
+   "file": "research/records/infectious-disease/med-tuberculosis-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:tuberculosis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tuberculosis"
+  },
+  {
    "claims": 15,
    "file": "research/records/infectious-disease/med-tuberculosis.json",
    "folder": "infectious-disease",
@@ -32982,6 +33057,15 @@
    "title": "Porphyria (MedlinePlus)"
   },
   {
+   "claims": 10,
+   "file": "research/records/metabolic/med-triglycerides-medlineplus.json",
+   "folder": "metabolic",
+   "id": "med:triglycerides-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Triglycerides"
+  },
+  {
    "claims": 6,
    "file": "research/records/musculoskeletal/med-bakers-cyst-nhs.json",
    "folder": "musculoskeletal",
@@ -33790,6 +33874,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Toe injuries and disorders"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-trigger-finger-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:trigger-finger-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Trigger finger"
   },
   {
    "claims": 4,
@@ -37356,6 +37449,15 @@
    "title": "Teen sexual health"
   },
   {
+   "claims": 8,
+   "file": "research/records/sexual-health/med-tubal-ligation-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:tubal-ligation-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tubal ligation"
+  },
+  {
    "claims": 7,
    "file": "research/records/social-care/med-assisted-living-medlineplus.json",
    "folder": "social-care",
@@ -38334,6 +38436,10 @@
    {
     "claim": "tornadoes-medlineplus-c7",
     "record": "med:tornadoes-medlineplus"
+   },
+   {
+    "claim": "tsunamis-medlineplus-c7",
+    "record": "med:tsunamis-medlineplus"
    },
    {
     "claim": "wf-c4-prep",
@@ -39782,6 +39888,10 @@
    {
     "claim": "staphylococcal-infections-medlineplus-c14",
     "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "tuberculosis-medlineplus-c9",
+    "record": "med:tuberculosis-medlineplus"
    },
    {
     "claim": "tb-c1-definition-transmission",
@@ -52584,6 +52694,10 @@
     "record": "med:schistosomiasis-nhs"
    },
    {
+    "claim": "tuberculosis-medlineplus-c18",
+    "record": "med:tuberculosis-medlineplus"
+   },
+   {
     "claim": "tb-c6-diagnosis",
     "record": "med:tuberculosis"
    },
@@ -52598,6 +52712,10 @@
    {
     "claim": "mets-n-symp",
     "record": "med:metabolic-syndrome-medlineplus-nhs"
+   },
+   {
+    "claim": "triglycerides-medlineplus-c7",
+    "record": "med:triglycerides-medlineplus"
    },
    {
     "claim": "jhs-n-tests",
@@ -54754,6 +54872,14 @@
    {
     "claim": "syp-c3-early",
     "record": "med:syphilis-medlineplus-nhs-who"
+   },
+   {
+    "claim": "tuberculosis-medlineplus-c5",
+    "record": "med:tuberculosis-medlineplus"
+   },
+   {
+    "claim": "tuberculosis-medlineplus-c25",
+    "record": "med:tuberculosis-medlineplus"
    },
    {
     "claim": "tb-c1-definition-transmission",
@@ -57596,6 +57722,10 @@
     "record": "med:spina-bifida-nhs"
    },
    {
+    "claim": "tuberous-sclerosis-medlineplus-c7",
+    "record": "med:tuberous-sclerosis-medlineplus"
+   },
+   {
     "claim": "leuk-n-surgery",
     "record": "med:leukoplakia-nhs"
    },
@@ -58822,6 +58952,18 @@
    {
     "claim": "plnhs-pharm",
     "record": "med:pubic-lice-nhs"
+   },
+   {
+    "claim": "tubal-ligation-medlineplus-c2",
+    "record": "med:tubal-ligation-medlineplus"
+   },
+   {
+    "claim": "tubal-ligation-medlineplus-c5",
+    "record": "med:tubal-ligation-medlineplus"
+   },
+   {
+    "claim": "tubal-ligation-medlineplus-c7",
+    "record": "med:tubal-ligation-medlineplus"
    },
    {
     "claim": "hcs-m-ill",

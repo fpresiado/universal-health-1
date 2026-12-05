@@ -76,7 +76,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-ab`
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 
-## antibiotics (149 claims)
+## antibiotics (151 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-prev`
 - `med:rheumatic-fever-nhs` / `rf-return`
@@ -187,6 +187,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c16`
 - `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c18`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c3-early`
+- `med:tuberculosis-medlineplus` / `tuberculosis-medlineplus-c5`
+- `med:tuberculosis-medlineplus` / `tuberculosis-medlineplus-c25`
 - `med:tuberculosis` / `tb-c1-definition-transmission`
 - `med:tuberculosis` / `tb-c7-treatment-overview`
 - `med:kidney-infection-nhs` / `ki-n-gp`
@@ -893,7 +895,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (368 claims)
+## surgery (372 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -930,6 +932,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c15`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c17`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c18`
+- `med:tuberous-sclerosis-medlineplus` / `tuberous-sclerosis-medlineplus-c7`
 - `med:leukoplakia-nhs` / `leuk-n-surgery`
 - `med:leukoplakia-nhs` / `leukoplakia-nhs-coverage`
 - `med:noma-who` / `noma-who-coverage`
@@ -1237,6 +1240,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-inflammatory-disease-medlineplus` / `pidm-surgery`
 - `med:pelvic-inflammatory-disease-medlineplus` / `pelvic-inflammatory-disease-medlineplus-coverage`
 - `med:pubic-lice-nhs` / `plnhs-pharm`
+- `med:tubal-ligation-medlineplus` / `tubal-ligation-medlineplus-c2`
+- `med:tubal-ligation-medlineplus` / `tubal-ligation-medlineplus-c5`
+- `med:tubal-ligation-medlineplus` / `tubal-ligation-medlineplus-c7`
 - `med:home-care-services-medlineplus` / `hcs-m-ill`
 - `med:pain-medlineplus` / `pa-treat`
 - `med:blindness-and-vision-impairment-who` / `bl-c6-cataract`

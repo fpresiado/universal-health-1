@@ -2495,3 +2495,18 @@ Scope: the 7 records added in batch 54, 7 unique source URLs. Status by HTTP GET
 | https://medlineplus.gov/travelershealth.html | 200 | 2021-08-03 | medlineplus 'Last updated' |
 
 Result: 7 of 7 URLs HTTP 200, dates recorded. No link failures.
+
+## 63. Citation check, GAP2 batch 55 (agent A, 2026-12-05; pin 32c1b18)
+
+Scope: the 6 records added in batch 55, 6 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/tuberoussclerosis.html | 200 | 2026-10-04 | medlineplus 'Last updated' |
+| https://medlineplus.gov/tsunamis.html | 200 | 2026-01-26 | medlineplus 'Last updated' |
+| https://medlineplus.gov/tuberculosis.html | 200 | 2024-08-26 | medlineplus 'Last updated' |
+| https://medlineplus.gov/triglycerides.html | 200 | 2025-08-10 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/trigger-finger/ | 200 | 2026-05-06 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/tuballigation.html | 200 | 2024-08-21 | medlineplus 'Last updated' |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
