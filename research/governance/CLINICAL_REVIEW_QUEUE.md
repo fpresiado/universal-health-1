@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1514 committed records at HEAD 998e187)
+## 4. Record review priority (generated 2026-12-05 from the 1522 committed records at HEAD b6df532)
 
-Priority counts: HIGH 1161, MEDIUM 0, LOW 353 (1514 records). GAP2 batch 46 (6 records added in this pass): HIGH 3, LOW 3, MEDIUM 0.
+Priority counts: HIGH 1167, MEDIUM 0, LOW 355 (1522 records). GAP2 batches 47 and 48 (8 records added in this pass): HIGH 6, LOW 2, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1244,8 +1244,14 @@ Priority counts: HIGH 1161, MEDIUM 0, LOW 353 (1514 records). GAP2 batch 46 (6 r
 | med:sunburn-nhs | dermatology | HIGH | yes: keywords: 111, cancer | dermatologist | none | - | GAP2 batch 46 |
 | med:suspected-sepsis | emergency-poisoning | HIGH | yes: folder; keywords: antibiotic; dose text | medical toxicologist or emergency physician | none | - | - |
 | med:syphilis-medlineplus-nhs-who | infectious-disease | HIGH | yes: keywords: antibiotic, baby, pregnan; dose text | infectious diseases physician or GP | none | 1 | B-GAP 67 |
+| med:syringomyelia-medlineplus | neurological | HIGH | yes: keywords: tumor | neurologist | none | - | GAP2 batch 47 |
 | med:taeniasis-cysticercosis-who | infectious-disease | HIGH | yes: dose text | infectious diseases physician or GP | none | 1 | B-GAP 68 |
+| med:talking-with-your-doctor-medlineplus | health-systems | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 47 |
+| med:tanning-medlineplus | dermatology | HIGH | yes: keywords: cancer | dermatologist | none | - | GAP2 batch 48 |
+| med:tay-sachs-disease-medlineplus | genetics | HIGH | yes: keywords: child, infant, medicine; dose text | GP or relevant specialist | none | - | GAP2 batch 48 |
 | med:teen-depression-medlineplus | mental-health | HIGH | yes: keywords: child, suicid | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
+| med:teen-development-medlineplus | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | GAP2 batch 48 |
+| med:teen-health-medlineplus | adolescent-paediatric | HIGH | yes: folder; keywords: cancer | paediatrician | none | - | GAP2 batch 48 |
 | med:teenage-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
 | med:temporal-arteritis-nhs | rheumatology | HIGH | yes: keywords: 111, dose, medicine; dose text | GP or relevant specialist | none | - | - |
 | med:testicular-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, dose; dose text | oncologist | none | - | B-GAP 21-37 |
@@ -1635,7 +1641,9 @@ Priority counts: HIGH 1161, MEDIUM 0, LOW 353 (1514 records). GAP2 batch 46 (6 r
 | med:sudden-cardiac-arrest | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 1-20 |
 | med:supraventricular-tachycardia-nhs | cardiovascular | LOW | no | cardiologist or GP | none | - | GAP2 batch 46 |
 | med:surgery-medlineplus | perioperative-care | LOW | no | GP or relevant specialist | none | - | GAP2 batch 46 |
+| med:sweat-medlineplus | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 47 |
 | med:tailbone-coccyx-pain-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 173 |
+| med:taste-and-smell-disorders-medlineplus | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | GAP2 batch 48 |
 | med:teen-mental-health-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:temporomandibular-disorder-nhs | dental-oral-health | LOW | no | dentist | none | - | B-GAP batch 145 |
 | med:tension-headaches | symptoms | LOW | no | GP | none | - | - |

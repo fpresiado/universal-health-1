@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "998e187",
+ "generated_from_commit": "b6df532",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -24885,8 +24885,10 @@
    "slug": "sweat",
    "name": "Sweat",
    "url": "https://medlineplus.gov/sweat.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sweat-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24911,8 +24913,10 @@
    "slug": "syringomyelia",
    "name": "Syringomyelia",
    "url": "https://medlineplus.gov/syringomyelia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:syringomyelia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24935,8 +24939,10 @@
    "slug": "talkingwithyourdoctor",
    "name": "Talking With Your Doctor",
    "url": "https://medlineplus.gov/talkingwithyourdoctor.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:talking-with-your-doctor-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24947,8 +24953,10 @@
    "slug": "tanning",
    "name": "Tanning",
    "url": "https://medlineplus.gov/tanning.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tanning-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24959,8 +24967,10 @@
    "slug": "tasteandsmelldisorders",
    "name": "Taste and Smell Disorders",
    "url": "https://medlineplus.gov/tasteandsmelldisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:taste-and-smell-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24971,8 +24981,10 @@
    "slug": "taysachsdisease",
    "name": "Tay-Sachs Disease",
    "url": "https://medlineplus.gov/taysachsdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tay-sachs-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25023,8 +25035,10 @@
    "slug": "teendevelopment",
    "name": "Teen Development",
    "url": "https://medlineplus.gov/teendevelopment.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:teen-development-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25035,12 +25049,12 @@
    "slug": "teenhealth",
    "name": "Teen Health",
    "url": "https://medlineplus.gov/teenhealth.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:teen-mental-health-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:teen-health-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -25067,6 +25081,7 @@
    "cited_by": [],
    "manual_alias_records": [],
    "title_candidates": [
+    "med:teen-health-medlineplus",
     "med:teen-mental-health-medlineplus"
    ],
    "safety": "other",

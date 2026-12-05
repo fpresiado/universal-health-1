@@ -365,10 +365,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (21 claims)
+## vitamin d (24 claims)
 - `med:cholesterol-medlineplus` / `chol-m-c2-need`
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
+- `med:tanning-medlineplus` / `tanning-medlineplus-c4`
+- `med:tanning-medlineplus` / `tanning-medlineplus-c5`
+- `med:tanning-medlineplus` / `tanning-medlineplus-coverage`
 - `med:falls` / `fa-c5-prevention`
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c27`
 - `med:seasonal-affective-disorder-medlineplus` / `seasonal-affective-disorder-medlineplus-c4`

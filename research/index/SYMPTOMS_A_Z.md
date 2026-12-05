@@ -621,7 +621,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-sympt`
 - `med:period-pain-medlineplus` / `pain-pms`
 
-## fever (167 claims)
+## fever (168 claims)
 - `med:febrile-seizures` / `fs-c1-definition`
 - `med:fever-under-5s` / `f5-c3-duration`
 - `med:fever-under-5s` / `f5-c4-dehydration`
@@ -647,6 +647,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:leukoplakia-nhs` / `leuk-n-hairy`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:atopic-eczema` / `ae-c3-causes-and-triggers`
+- `med:sweat-medlineplus` / `sweat-medlineplus-c4`
 - `med:sinusitis-medlineplus` / `sinusitis-medlineplus-c6`
 - `med:tick-bites` / `tb-c4-symptoms`
 - `med:eosinophilic-esophagitis-medlineplus` / `eoe-c7-risk`
@@ -1113,7 +1114,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (516 claims)
+## pain (517 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1473,6 +1474,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sciatica-nhs` / `sciatica-nhs-c6`
 - `med:sciatica-nhs` / `sciatica-nhs-c7`
 - `med:sciatica-nhs` / `sciatica-nhs-coverage`
+- `med:syringomyelia-medlineplus` / `syringomyelia-medlineplus-c3`
 - `med:autonomic-nervous-system-disorders-medlineplus` / `ans-c1-parts`
 - `med:caffeine-medlineplus` / `caf-c1-sources`
 - `med:bile-duct-cancer-medlineplus` / `bd-c3-symptoms`

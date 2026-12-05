@@ -7221,9 +7221,19 @@
    "title": "Suspected sepsis in people aged 16 or over (NICE NG253)"
   },
   {
+   "file": "research/records/dermatology/med-sweat-medlineplus.json",
+   "record": "med:sweat-medlineplus",
+   "title": "Sweat"
+  },
+  {
    "file": "research/records/infectious-disease/med-syphilis-medlineplus-nhs-who.json",
    "record": "med:syphilis-medlineplus-nhs-who",
    "title": "Syphilis (MedlinePlus, NHS, WHO fact sheet)"
+  },
+  {
+   "file": "research/records/neurological/med-syringomyelia-medlineplus.json",
+   "record": "med:syringomyelia-medlineplus",
+   "title": "Syringomyelia"
   },
   {
    "file": "research/records/infectious-disease/med-taeniasis-cysticercosis-who.json",
@@ -7236,9 +7246,39 @@
    "title": "Tailbone (coccyx) pain (NHS)"
   },
   {
+   "file": "research/records/health-systems/med-talking-with-your-doctor-medlineplus.json",
+   "record": "med:talking-with-your-doctor-medlineplus",
+   "title": "Talking with your doctor"
+  },
+  {
+   "file": "research/records/dermatology/med-tanning-medlineplus.json",
+   "record": "med:tanning-medlineplus",
+   "title": "Tanning"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-taste-and-smell-disorders-medlineplus.json",
+   "record": "med:taste-and-smell-disorders-medlineplus",
+   "title": "Taste and smell disorders"
+  },
+  {
+   "file": "research/records/genetics/med-tay-sachs-disease-medlineplus.json",
+   "record": "med:tay-sachs-disease-medlineplus",
+   "title": "Tay-Sachs disease"
+  },
+  {
    "file": "research/records/mental-health/med-teen-depression-medlineplus.json",
    "record": "med:teen-depression-medlineplus",
    "title": "Teen depression (MedlinePlus)"
+  },
+  {
+   "file": "research/records/adolescent-paediatric/med-teen-development-medlineplus.json",
+   "record": "med:teen-development-medlineplus",
+   "title": "Teen development"
+  },
+  {
+   "file": "research/records/adolescent-paediatric/med-teen-health-medlineplus.json",
+   "record": "med:teen-health-medlineplus",
+   "title": "Teen health"
   },
   {
    "file": "research/records/mental-health/med-teen-mental-health-medlineplus.json",
@@ -10242,6 +10282,18 @@
    "shared_sources": []
   },
   {
+   "a": "med:tanning-medlineplus",
+   "b": "med:sun-exposure-medlineplus",
+   "reason": "related topic; cross-reference only (X-411)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:teen-development-medlineplus",
+   "b": "med:teen-health-medlineplus",
+   "reason": "related topic; cross-reference only (X-410)",
+   "shared_sources": []
+  },
+  {
    "a": "med:temporal-arteritis-nhs",
    "b": "med:giant-cell-arteritis-medlineplus",
    "reason": "duplicate topic; both kept (X-129)",
@@ -11753,6 +11805,8 @@
    "med:reyes-syndrome-nhs",
    "med:speech-and-language-problems-children",
    "med:sudden-infant-death-syndrome",
+   "med:teen-development-medlineplus",
+   "med:teen-health-medlineplus",
    "med:toddler-development",
    "med:toddler-health",
    "med:uncommon-infant-and-newborn-problems"
@@ -11943,6 +11997,8 @@
    "med:stretch-marks-nhs",
    "med:sun-exposure-medlineplus",
    "med:sunburn-nhs",
+   "med:sweat-medlineplus",
+   "med:tanning-medlineplus",
    "med:tungiasis-who",
    "med:varicose-eczema-nhs"
   ],
@@ -11975,6 +12031,7 @@
    "med:sinusitis-medlineplus",
    "med:sinusitis-nhs",
    "med:sore-throat-medlineplus",
+   "med:taste-and-smell-disorders-medlineplus",
    "med:tonsillitis-nhs"
   ],
   "emergency-injury": [
@@ -12229,7 +12286,8 @@
    "med:genetic-testing-medlineplus",
    "med:klinefelter-syndrome-medlineplus-nhs",
    "med:marfan-syndrome-medlineplus-nhs",
-   "med:stem-cells-medlineplus"
+   "med:stem-cells-medlineplus",
+   "med:tay-sachs-disease-medlineplus"
   ],
   "geriatric": [
    "med:ageing-and-health",
@@ -12300,6 +12358,7 @@
    "med:organ-transplantation-medlineplus",
    "med:patient-rights-medlineplus",
    "med:rural-health-concerns-medlineplus",
+   "med:talking-with-your-doctor-medlineplus",
    "med:universal-health-coverage-who",
    "med:urban-health-who"
   ],
@@ -12880,7 +12939,8 @@
    "med:stammering-nhs",
    "med:stuttering-medlineplus",
    "med:subarachnoid-haemorrhage",
-   "med:subdural-haematoma-nhs"
+   "med:subdural-haematoma-nhs",
+   "med:syringomyelia-medlineplus"
   ],
   "neurology": [
    "med:acoustic-neuroma-medlineplus",
@@ -14535,6 +14595,18 @@
     "record": "med:psoriasis"
    },
    {
+    "claim": "tanning-medlineplus-c4",
+    "record": "med:tanning-medlineplus"
+   },
+   {
+    "claim": "tanning-medlineplus-c5",
+    "record": "med:tanning-medlineplus"
+   },
+   {
+    "claim": "tanning-medlineplus-coverage",
+    "record": "med:tanning-medlineplus"
+   },
+   {
     "claim": "fa-c5-prevention",
     "record": "med:falls"
    },
@@ -14665,6 +14737,30 @@
    {
     "claim": "adolescent-young-adult-health-who-coverage",
     "record": "med:adolescent-young-adult-health-who"
+   },
+   {
+    "claim": "teen-development-medlineplus-c1",
+    "record": "med:teen-development-medlineplus"
+   },
+   {
+    "claim": "teen-development-medlineplus-c3",
+    "record": "med:teen-development-medlineplus"
+   },
+   {
+    "claim": "teen-development-medlineplus-c4",
+    "record": "med:teen-development-medlineplus"
+   },
+   {
+    "claim": "teen-development-medlineplus-c6",
+    "record": "med:teen-development-medlineplus"
+   },
+   {
+    "claim": "teen-health-medlineplus-c1",
+    "record": "med:teen-health-medlineplus"
+   },
+   {
+    "claim": "teen-health-medlineplus-c2",
+    "record": "med:teen-health-medlineplus"
    },
    {
     "claim": "hc-c1-risk",
@@ -16109,6 +16205,22 @@
    {
     "claim": "mar-n-dom",
     "record": "med:marfan-syndrome-medlineplus-nhs"
+   },
+   {
+    "claim": "tay-sachs-disease-medlineplus-c3",
+    "record": "med:tay-sachs-disease-medlineplus"
+   },
+   {
+    "claim": "tay-sachs-disease-medlineplus-c5",
+    "record": "med:tay-sachs-disease-medlineplus"
+   },
+   {
+    "claim": "tay-sachs-disease-medlineplus-c7",
+    "record": "med:tay-sachs-disease-medlineplus"
+   },
+   {
+    "claim": "tay-sachs-disease-medlineplus-c8",
+    "record": "med:tay-sachs-disease-medlineplus"
    },
    {
     "claim": "ag-c1-population-change",
@@ -18345,6 +18457,10 @@
     "record": "med:androgen-insensitivity-syndrome-nhs"
    },
    {
+    "claim": "tay-sachs-disease-medlineplus-c2",
+    "record": "med:tay-sachs-disease-medlineplus"
+   },
+   {
     "claim": "sickle-cell-disease-medlineplus-nhs-who-coverage",
     "record": "med:sickle-cell-disease-medlineplus-nhs-who"
    },
@@ -20005,6 +20121,10 @@
     "record": "med:reyes-syndrome-nhs"
    },
    {
+    "claim": "teen-health-medlineplus-c6",
+    "record": "med:teen-health-medlineplus"
+   },
+   {
     "claim": "af-c2-causes",
     "record": "med:atrial-fibrillation"
    },
@@ -20091,6 +20211,10 @@
    {
     "claim": "sinusitis-nhs-c9",
     "record": "med:sinusitis-nhs"
+   },
+   {
+    "claim": "taste-and-smell-disorders-medlineplus-c7",
+    "record": "med:taste-and-smell-disorders-medlineplus"
    },
    {
     "claim": "hi2-risk",
@@ -23891,6 +24015,24 @@
    "title": "Sudden infant death syndrome (SIDS)"
   },
   {
+   "claims": 7,
+   "file": "research/records/adolescent-paediatric/med-teen-development-medlineplus.json",
+   "folder": "adolescent-paediatric",
+   "id": "med:teen-development-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Teen development"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/adolescent-paediatric/med-teen-health-medlineplus.json",
+   "folder": "adolescent-paediatric",
+   "id": "med:teen-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Teen health"
+  },
+  {
    "claims": 3,
    "file": "research/records/adolescent-paediatric/med-toddler-development.json",
    "folder": "adolescent-paediatric",
@@ -25494,6 +25636,24 @@
   },
   {
    "claims": 9,
+   "file": "research/records/dermatology/med-sweat-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:sweat-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sweat"
+  },
+  {
+   "claims": 20,
+   "file": "research/records/dermatology/med-tanning-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:tanning-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tanning"
+  },
+  {
+   "claims": 9,
    "file": "research/records/dermatology/med-tungiasis-who.json",
    "folder": "dermatology",
    "id": "med:tungiasis-who",
@@ -25761,6 +25921,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Sore throat"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/ear-nose-throat/med-taste-and-smell-disorders-medlineplus.json",
+   "folder": "ear-nose-throat",
+   "id": "med:taste-and-smell-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Taste and smell disorders"
   },
   {
    "claims": 12,
@@ -27878,6 +28047,15 @@
    "title": "Stem cells"
   },
   {
+   "claims": 11,
+   "file": "research/records/genetics/med-tay-sachs-disease-medlineplus.json",
+   "folder": "genetics",
+   "id": "med:tay-sachs-disease-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tay-Sachs disease"
+  },
+  {
    "claims": 7,
    "file": "research/records/geriatric/med-ageing-and-health.json",
    "folder": "geriatric",
@@ -28434,6 +28612,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Rural health concerns"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/health-systems/med-talking-with-your-doctor-medlineplus.json",
+   "folder": "health-systems",
+   "id": "med:talking-with-your-doctor-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Talking with your doctor"
   },
   {
    "claims": 8,
@@ -33411,6 +33598,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Subdural haematoma"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/neurological/med-syringomyelia-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:syringomyelia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Syringomyelia"
   },
   {
    "claims": 8,
@@ -39683,6 +39879,10 @@
     "record": "med:atopic-eczema"
    },
    {
+    "claim": "sweat-medlineplus-c4",
+    "record": "med:sweat-medlineplus"
+   },
+   {
     "claim": "sinusitis-medlineplus-c6",
     "record": "med:sinusitis-medlineplus"
    },
@@ -42925,6 +43125,10 @@
    {
     "claim": "sciatica-nhs-coverage",
     "record": "med:sciatica-nhs"
+   },
+   {
+    "claim": "syringomyelia-medlineplus-c3",
+    "record": "med:syringomyelia-medlineplus"
    },
    {
     "claim": "ans-c1-parts",
@@ -51085,6 +51289,10 @@
     "record": "med:klinefelter-syndrome-medlineplus-nhs"
    },
    {
+    "claim": "tay-sachs-disease-medlineplus-c9",
+    "record": "med:tay-sachs-disease-medlineplus"
+   },
+   {
     "claim": "g6-c7-test",
     "record": "med:g6pd-deficiency-medlineplus"
    },
@@ -54027,6 +54235,10 @@
   ],
   "diet": [
    {
+    "claim": "teen-health-medlineplus-c5",
+    "record": "med:teen-health-medlineplus"
+   },
+   {
     "claim": "acs-c2-prevention",
     "record": "med:acute-coronary-syndromes"
    },
@@ -56759,6 +56971,10 @@
    {
     "claim": "subdural-haematoma-nhs-c5",
     "record": "med:subdural-haematoma-nhs"
+   },
+   {
+    "claim": "syringomyelia-medlineplus-c7",
+    "record": "med:syringomyelia-medlineplus"
    },
    {
     "claim": "ac-c6-treatment",

@@ -4,9 +4,15 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## adolescents (21 claims)
+## adolescents (27 claims)
 - `med:adolescent-young-adult-health-who` / `ay-c4-births`
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
+- `med:teen-development-medlineplus` / `teen-development-medlineplus-c1`
+- `med:teen-development-medlineplus` / `teen-development-medlineplus-c3`
+- `med:teen-development-medlineplus` / `teen-development-medlineplus-c4`
+- `med:teen-development-medlineplus` / `teen-development-medlineplus-c6`
+- `med:teen-health-medlineplus` / `teen-health-medlineplus-c1`
+- `med:teen-health-medlineplus` / `teen-health-medlineplus-c2`
 - `med:high-cholesterol-children-teens` / `hc-c1-risk`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
 - `med:differences-in-sex-development-nhs` / `dsd-c4-found`
@@ -120,7 +126,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (664 claims)
+## children (668 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -371,6 +377,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:differences-in-sex-development-nhs` / `dsd-c7-female`
 - `med:marfan-syndrome-medlineplus-nhs` / `mar-n-inherit`
 - `med:marfan-syndrome-medlineplus-nhs` / `mar-n-dom`
+- `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c3`
+- `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c5`
+- `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c7`
+- `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c8`
 - `med:ageing-and-health` / `ag-c1-population-change`
 - `med:ageing-and-health` / `age-g-not-covered-phase3`
 - `med:dementia` / `dem-g-not-covered-phase3`
@@ -786,7 +796,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (379 claims)
+## infants and babies (380 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -931,6 +941,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:umbilical-hernia-nhs` / `uh-n-baby`
 - `med:umbilical-hernia-nhs` / `uh-n-size`
 - `med:androgen-insensitivity-syndrome-nhs` / `ais-c3-discovery`
+- `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c2`
 - `med:sickle-cell-disease-medlineplus-nhs-who` / `sickle-cell-disease-medlineplus-nhs-who-coverage`
 - `med:violence-against-children` / `vac-c4-types`
 - `med:medical-ethics-medlineplus` / `eth-m-genetic`
@@ -1341,7 +1352,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-pain-medlineplus` / `pp-other`
 - `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 
-## older adults (233 claims)
+## older adults (235 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1349,6 +1360,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:older-children-young-adolescent-mortality` / `ocm-c2-decline`
 - `med:older-children-young-adolescent-mortality` / `ocm-c4-injuries`
 - `med:reyes-syndrome-nhs` / `rs-age`
+- `med:teen-health-medlineplus` / `teen-health-medlineplus-c6`
 - `med:atrial-fibrillation` / `af-c2-causes`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:heart-failure` / `hf-c3-risk-factors`
@@ -1371,6 +1383,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hearing-aids-medlineplus` / `ha-c2-damage`
 - `med:hearing-disorders-and-deafness-medlineplus` / `hdd-c2-causes`
 - `med:sinusitis-nhs` / `sinusitis-nhs-c9`
+- `med:taste-and-smell-disorders-medlineplus` / `taste-and-smell-disorders-medlineplus-c7`
 - `med:heat-illness-medlineplus` / `hi2-risk`
 - `med:leg-injuries-and-disorders-medlineplus` / `lid-m-disease`
 - `med:diabetes-type-1` / `p3-not-covered-a6`

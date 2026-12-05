@@ -442,5 +442,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:sunburn-nhs` ↔ `med:sun-exposure-medlineplus` — related topic; cross-reference only (X-409)
 - `med:supraventricular-tachycardia-nhs` ↔ `med:postural-tachycardia-syndrome-nhs` — related topic; cross-reference only (X-406)
 - `med:surgery-medlineplus` ↔ `med:after-surgery-medlineplus` — related topic; cross-reference only (X-408)
+- `med:tanning-medlineplus` ↔ `med:sun-exposure-medlineplus` — related topic; cross-reference only (X-411)
+- `med:teen-development-medlineplus` ↔ `med:teen-health-medlineplus` — related topic; cross-reference only (X-410)
 - `med:temporal-arteritis-nhs` ↔ `med:giant-cell-arteritis-medlineplus` — duplicate topic; both kept (X-129)
 - `med:urinary-incontinence-nhs` ↔ `med:bowel-incontinence-nhs` — related topic; cross-reference only (X-165)

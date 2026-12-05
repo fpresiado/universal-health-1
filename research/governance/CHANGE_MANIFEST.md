@@ -550,3 +550,15 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 - Records: 6 new record files. Committed records: 1514.
 - Checks: section 54 (citations), section 46 (fidelity sample, 5 claims, 0 mismatches), related pairs X-406 to X-409 (no duplicates), no-body list unchanged at 99 items (no log-only rows in batch 46), CRQ section 4 regenerated at 998e187.
 - Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes; validator on a scratch layout (1514 records).
+
+## Integration of GAP2 batch 47 (agent A, 2026-12-05; pin b6df532)
+
+- Records: 3 new record files (sweat, syringomyelia, talking with your doctor; all MedlinePlus). Committed records: 1517 (after batch 47; 1522 after batch 48).
+- Checks: section 55 (citations), section 47 (fidelity sample, 5 claims, 0 mismatches), no duplicate or related pairs, no-body list: GAP2-0277, GAP2-0279 and GAP2-0281 added (log only).
+- Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout).
+
+## Integration of GAP2 batch 48 (agent A, 2026-12-05; pin b6df532)
+
+- Records: 5 new record files (tanning, taste and smell disorders, Tay-Sachs disease, teen development, teen health; all MedlinePlus). Committed records: 1522.
+- Checks: section 56 (citations), section 48 (fidelity sample, 5 claims, 0 mismatches), related pairs X-410 and X-411 (no duplicates), no-body list: GAP2-0286 added (log only; 103 items).
+- Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout, 1522 records).

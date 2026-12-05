@@ -56,7 +56,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (58 claims)
+## blood test (59 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -78,6 +78,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gastritis-nhs` / `gast-n-tests`
 - `med:stomach-ulcer-nhs` / `su-tests`
 - `med:klinefelter-syndrome-medlineplus-nhs` / `kls-n-test`
+- `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c9`
 - `med:g6pd-deficiency-medlineplus` / `g6-c7-test`
 - `med:low-white-blood-cell-count-nhs` / `lwbc-n-test`
 - `med:bone-infections-medlineplus` / `bi-c5-tests`

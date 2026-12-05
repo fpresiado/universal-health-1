@@ -2042,3 +2042,31 @@ Sample: five claims drawn with seed 46 over the non-coverage claims of the six b
 | 46 | med-sun-exposure-medlineplus | sun-exposure-medlineplus-c7 | MedlinePlus says to check the skin regularly for changes in the size, shape, colour or feel of birthmarks, moles and spots, because such changes are a sign of skin cancer. | "Check your skin regularly for changes in the size, shape, color, or feel of birthmarks, moles, and spots. Such changes are a sign of skin cancer." | faithful (spelling only differs) |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 47. Fidelity sample, GAP2 batch 47 (agent A, 2026-12-05; pin b6df532)
+
+Sample: five claims drawn with seed 47 over the non-coverage claims of the batch 47 record(s). Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 47 | med-talking-with-your-doctor-medlineplus | talking-with-your-doctor-medlineplus-c4 | MedlinePlus says if a person has a health problem, they should write down a description of the symptoms, including when they started and what makes them better or worse. | "If you are having any health problems, write down a description of your symptoms. Include information such as when they started, what makes them better, and what makes them worse." | faithful |
+| 47 | med-sweat-medlineplus | sweat-medlineplus-c3 | MedlinePlus says bathing regularly and using antiperspirants or deodorants can help control the odor. | "Bathing regularly and using antiperspirants or deodorants can help control the odor." | faithful |
+| 47 | med-talking-with-your-doctor-medlineplus | talking-with-your-doctor-medlineplus-c6 | MedlinePlus says if the doctor or provider does not speak the person's language, they should call the office ahead of time and ask for an interpreter. | "If your doctor or provider doesn't speak your language, call their office ahead of time and ask them to provide an interpreter." | faithful |
+| 47 | med-talking-with-your-doctor-medlineplus | talking-with-your-doctor-medlineplus-c10 | MedlinePlus says to learn how to access medical records, so a person can keep track of test results, diagnoses, treatment plans and medicines. | "Learn how to access your medical records, so you can keep track of your test results, diagnoses, treatment plans, and medicines." | faithful |
+| 47 | med-talking-with-your-doctor-medlineplus | talking-with-your-doctor-medlineplus-c7 | MedlinePlus says to take notes about what the doctor or health care provider says, or ask a friend or family member to take notes. | "During your appointment, take notes about what your doctor or health care provider tells you. Or you could ask your friend or family member to take notes for you." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 48. Fidelity sample, GAP2 batch 48 (agent A, 2026-12-05; pin b6df532)
+
+Sample: five claims drawn with seed 48 over the non-coverage claims of the batch 48 record(s). Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 48 | med-taste-and-smell-disorders-medlineplus | taste-and-smell-disorders-medlineplus-c5 | MedlinePlus says a smell that people once enjoyed may now smell bad to them. | "A smell they once enjoyed may now smell bad to them." | faithful |
+| 48 | med-tanning-medlineplus | tanning-medlineplus-c9 | MedlinePlus says a tan is a sign of skin damage. | "This means that your tan is a sign of skin damage." | faithful |
+| 48 | med-teen-health-medlineplus | teen-health-medlineplus-c3 | MedlinePlus says teens are probably becoming more independent and making more of their own choices. | "Along with these changes, you are probably becoming more independent and making more of your own choices." | faithful |
+| 48 | med-tay-sachs-disease-medlineplus | tay-sachs-disease-medlineplus-c7 | MedlinePlus says both parents must have the gene for a child to get the disease. | "To get the disease, both parents must have the gene." | faithful |
+| 48 | med-taste-and-smell-disorders-medlineplus | taste-and-smell-disorders-medlineplus-c4 | MedlinePlus says people with smell disorders may lose their sense of smell, or things may smell different to them. | "People with smell disorders may lose their sense of smell, or things may smell different." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

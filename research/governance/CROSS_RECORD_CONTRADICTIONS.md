@@ -413,6 +413,8 @@ Scope: the 170 committed records on the branch at 3a1b2a5 (Batch Q14 included; t
 | X-407 | Related topic: sun-exposure-medlineplus / radiation-exposure-medlineplus | sun-exposure-medlineplus (GAP2 batch 46) / radiation-exposure-medlineplus (earlier) | Related: sun exposure (UV radiation) / radiation exposure (general; UV is one source; topic match). Topic match only; cross-reference only (D-084). | none | Closed as related, cross-reference only |
 | X-408 | Related topic: surgery-medlineplus / after-surgery-medlineplus | surgery-medlineplus (GAP2 batch 46) / after-surgery-medlineplus (earlier) | Related: surgery in general / recovery after surgery (overlapping topic; topic match). Topic match only; cross-reference only (D-084). | none | Closed as related, cross-reference only |
 | X-409 | Related topic: sunburn-nhs / sun-exposure-medlineplus | sunburn-nhs (GAP2 batch 46) / sun-exposure-medlineplus (GAP2 batch 46) | Related: sunburn / sun exposure (sunburn is one effect of sun exposure; both new in batch 46; topic match). Topic match only; cross-reference only (D-084). | none | Closed as related, cross-reference only |
+| X-410 | Related topic: teen-development-medlineplus / teen-health-medlineplus | teen-development-medlineplus (GAP2 batch 48) / teen-health-medlineplus (GAP2 batch 48) | Related: teen development / teen health (both MedlinePlus adolescent topics; both new in batch 48; topic match). Topic match only; cross-reference only (D-086). | none | Closed as related, cross-reference only |
+| X-411 | Related topic: tanning-medlineplus / sun-exposure-medlineplus | tanning-medlineplus (GAP2 batch 48) / sun-exposure-medlineplus (GAP2 batch 46) | Related: tanning / sun exposure (tanning is a source of UV exposure; topic match). Topic match only; cross-reference only (D-086). | none | Closed as related, cross-reference only |
 
 Summary: 10 claim-level conflicts (CRQ-048 to CRQ-052 and CRQ-055 to CRQ-064 cover them). Cross-record items needing a reviewer: X-01 (new), X-02 and X-03 (already listed). The other cross-record checks found no conflict.
 
@@ -461,3 +463,5 @@ Batch 44 (pin 4a9be9f, 7 new records): X-400 and X-401 duplicate topic (kept, cr
 Batch 45 (pin 85fd49e, 5 new records): X-403, X-404 and X-405 related (cross-reference only; topic match). No duplicate pairs. Next number: X-406.
 
 Batch 46 (pin 998e187, 6 new records): X-406 to X-409 related (cross-reference only; topic match). No duplicate pairs. Next number: X-410.
+
+Batches 47 and 48 (pin b6df532, 8 new records): batch 47 had no duplicate or related pairs; X-410 and X-411 related (cross-reference only; topic match) from batch 48. No duplicate pairs. Next number: X-412.

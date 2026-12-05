@@ -481,7 +481,9 @@ RELATED_PAIRS = [
     ("med:supraventricular-tachycardia-nhs", "med:postural-tachycardia-syndrome-nhs", "X-406"),
     ("med:sun-exposure-medlineplus", "med:radiation-exposure-medlineplus", "X-407"),
     ("med:surgery-medlineplus", "med:after-surgery-medlineplus", "X-408"),
+    ("med:teen-development-medlineplus", "med:teen-health-medlineplus", "X-410"),
     ("med:sunburn-nhs", "med:sun-exposure-medlineplus", "X-409"),
+    ("med:tanning-medlineplus", "med:sun-exposure-medlineplus", "X-411"),
 ]
 
 

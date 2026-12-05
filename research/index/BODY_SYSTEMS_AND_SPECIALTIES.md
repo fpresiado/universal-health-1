@@ -4,7 +4,7 @@
 
 Folders are the classification used by the records. Each folder is listed with its records.
 
-## adolescent-paediatric (38)
+## adolescent-paediatric (40)
 - `med:adhd-diagnosis-management`
 - `med:adolescent-young-adult-health-who`
 - `med:autism-children`
@@ -40,6 +40,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:reyes-syndrome-nhs`
 - `med:speech-and-language-problems-children`
 - `med:sudden-infant-death-syndrome`
+- `med:teen-development-medlineplus`
+- `med:teen-health-medlineplus`
 - `med:toddler-development`
 - `med:toddler-health`
 - `med:uncommon-infant-and-newborn-problems`
@@ -161,7 +163,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sugars-dental-caries-who`
 - `med:temporomandibular-disorder-nhs`
 
-## dermatology (70)
+## dermatology (72)
 - `med:acanthosis-nigricans-nhs`
 - `med:acne`
 - `med:actinic-keratoses-nhs`
@@ -230,10 +232,12 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:stretch-marks-nhs`
 - `med:sun-exposure-medlineplus`
 - `med:sunburn-nhs`
+- `med:sweat-medlineplus`
+- `med:tanning-medlineplus`
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
-## ear-nose-throat (29)
+## ear-nose-throat (30)
 - `med:adenoids-medlineplus`
 - `med:auditory-processing-disorder-nhs`
 - `med:broken-nose-nhs`
@@ -262,6 +266,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sinusitis-medlineplus`
 - `med:sinusitis-nhs`
 - `med:sore-throat-medlineplus`
+- `med:taste-and-smell-disorders-medlineplus`
 - `med:tonsillitis-nhs`
 
 ## emergency-injury (45)
@@ -499,7 +504,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:stomach-ulcer-nhs`
 - `med:umbilical-hernia-nhs`
 
-## genetics (17)
+## genetics (18)
 - `med:albinism-nhs`
 - `med:alpha-1-antitrypsin-deficiency-medlineplus`
 - `med:androgen-insensitivity-syndrome-nhs`
@@ -517,6 +522,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:klinefelter-syndrome-medlineplus-nhs`
 - `med:marfan-syndrome-medlineplus-nhs`
 - `med:stem-cells-medlineplus`
+- `med:tay-sachs-disease-medlineplus`
 
 ## geriatric (13)
 - `med:ageing-and-health`
@@ -573,7 +579,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:intimate-partner-violence`
 - `med:violence-against-children`
 
-## health-systems (15)
+## health-systems (16)
 - `med:clinical-trials-medlineplus`
 - `med:evaluating-health-information-medlineplus`
 - `med:global-health-medlineplus`
@@ -587,6 +593,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:organ-transplantation-medlineplus`
 - `med:patient-rights-medlineplus`
 - `med:rural-health-concerns-medlineplus`
+- `med:talking-with-your-doctor-medlineplus`
 - `med:universal-health-coverage-who`
 - `med:urban-health-who`
 
@@ -1097,7 +1104,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sprains-and-strains-nhs`
 - `med:tailbone-coccyx-pain-nhs`
 
-## neurological (70)
+## neurological (71)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -1168,6 +1175,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:stuttering-medlineplus`
 - `med:subarachnoid-haemorrhage`
 - `med:subdural-haematoma-nhs`
+- `med:syringomyelia-medlineplus`
 
 ## neurology (10)
 - `med:acoustic-neuroma-medlineplus`

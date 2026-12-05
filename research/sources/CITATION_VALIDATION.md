@@ -2378,3 +2378,29 @@ Scope: the 6 records added in batch 46, 6 unique source URLs. Status by HTTP GET
 | https://medlineplus.gov/surgery.html | 200 | 2026-01-07 | medlineplus 'Last updated' |
 
 Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+## 55. Citation check, GAP2 batch 47 (agent A, 2026-12-05; pin b6df532)
+
+Scope: the 3 records added in batch 47, 3 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/sweat.html | 200 | 2024-08-07 | medlineplus 'Last updated' |
+| https://medlineplus.gov/talkingwithyourdoctor.html | 200 | 2024-10-05 | medlineplus 'Last updated' |
+| https://medlineplus.gov/syringomyelia.html | 200 | 2026-01-05 | medlineplus 'Last updated' |
+
+Result: 3 of 3 URLs HTTP 200, dates recorded. No link failures.
+
+## 56. Citation check, GAP2 batch 48 (agent A, 2026-12-05; pin b6df532)
+
+Scope: the 5 records added in batch 48, 5 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/teendevelopment.html | 200 | 2026-06-07 | medlineplus 'Last updated' |
+| https://medlineplus.gov/teenhealth.html | 200 | 2025-11-18 | medlineplus 'Last updated' |
+| https://medlineplus.gov/tanning.html | 200 | 2026-09-26 | medlineplus 'Last updated' |
+| https://medlineplus.gov/tasteandsmelldisorders.html | 200 | 2026-01-06 | medlineplus 'Last updated' |
+| https://medlineplus.gov/taysachsdisease.html | 200 | 2025-12-06 | medlineplus 'Last updated' |
+
+Result: 5 of 5 URLs HTTP 200, dates recorded. No link failures.

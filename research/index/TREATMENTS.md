@@ -396,7 +396,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:kidney-disease-who` / `kd-c6-failure`
 
-## diet (93 claims)
+## diet (94 claims)
+- `med:teen-health-medlineplus` / `teen-health-medlineplus-c5`
 - `med:acute-coronary-syndromes` / `acs-c2-prevention`
 - `med:dyslipidaemia-who` / `dyl-c4-lifestyle`
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
@@ -881,7 +882,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (354 claims)
+## surgery (355 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -1100,6 +1101,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sciatica-medlineplus` / `sciatica-medlineplus-c5`
 - `med:subarachnoid-haemorrhage` / `sah-c4-treatment`
 - `med:subdural-haematoma-nhs` / `subdural-haematoma-nhs-c5`
+- `med:syringomyelia-medlineplus` / `syringomyelia-medlineplus-c7`
 - `med:acoustic-neuroma-medlineplus` / `ac-c6-treatment`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 - `med:brain-aneurysm-nhs` / `ba-c5-surgery`
