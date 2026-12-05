@@ -2274,3 +2274,17 @@ Scope: the 12 records added since pin 8dd50fb (batches 38 and 39), 12 unique sou
 | https://www.nhs.uk/conditions/sjogrens-syndrome/ | 200 | 2026-11-30 | nhs JSON-LD dateModified |
 
 Result: 12 of 12 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 48. Citation check, GAP2 batch 40 (agent A, 2026-12-05; pin 3207e9e)
+
+Scope: the 4 records added since pin b6937ac (batch 40), 4 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/smallpox.html | 200 | 2025-12-04 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/slipped-disc/ | 200 | 2026-05-06 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/smokingandyouth.html | 200 | 2024-07-23 | medlineplus 'Last updated' |
+| https://medlineplus.gov/smoking.html | 200 | 2024-07-23 | medlineplus 'Last updated' |
+
+Result: 4 of 4 URLs HTTP 200, dates recorded. No link failures.

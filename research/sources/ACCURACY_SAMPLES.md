@@ -1941,3 +1941,18 @@ Sample: five claims per batch (10 claims), seeded random draw per batch (seed = 
 | 39 | med-skin-tags-nhs | skin-tags-nhs-c7 | NHS says warts are more commonly found on the hands and feet, and are usually firm, raised off the skin and have a rough surface. | "Warts are more commonly found on the hands and feet. Most warts are firm, raised off the skin and have a rough surface" | faithful |
 
 Result: 10 claims read against full page text, 10 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.
+
+
+## 40. Fidelity sample, GAP2 batch 40 (agent A, 2026-12-05; pin 3207e9e)
+
+Sample: five claims drawn with seed 40 over the non-coverage claims of the four batch 40 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped), and each claim was checked against the best-matching sentence.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 40 | med-smoking-medlineplus | smoking-medlineplus-c1 | MedlinePlus says smoking is bad for health. | "There's no way around it; smoking is bad for your health" | faithful |
+| 40 | med-smoking-medlineplus | smoking-medlineplus-c9 | MedlinePlus says smoking can damage blood vessels and make them thicken and grow narrower, which makes the heart beat faster and raises blood pressure. | "Smoking can damage your blood vessels and make them thicken and grow narrower" | faithful |
+| 40 | med-smoking-medlineplus | smoking-medlineplus-c5 | MedlinePlus says smoking is the most common cause of lung and oral cancers. | "Smoking is the most common cause of lung and oral cancers" | faithful |
+| 40 | med-smallpox-medlineplus | smallpox-medlineplus-c3 | MedlinePlus says experts fear bioterrorists could use the virus to spread disease. | "Experts fear bioterrorists could use the virus to spread disease" | faithful |
+| 40 | med-slipped-disc-nhs | slipped-disc-nhs-c7 | NHS says the type of exercise is not important, as long as it does not cause pain or make back pain worse. | "The type of exercise is not important as long as it does not cause pain or make your back pain worse" | faithful |
+
+Result: 5 claims read against full page text, 5 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.

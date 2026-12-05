@@ -390,6 +390,10 @@ Scope: the 170 committed records on the branch at 3a1b2a5 (Batch Q14 included; t
 | X-384 | Duplicate topic: sinusitis-medlineplus / sinusitis-nhs | sinusitis-medlineplus (GAP2 batch 37) / sinusitis-nhs (GAP2 batch 38) | Same condition (sinusitis) in two records (topic match; claims not compared line by line). Kept, cross-referenced (D-077). | none | Closed as duplicate, both kept |
 | X-385 | Related topic: abscess-medlineplus / skin-abscess-nhs | abscess-medlineplus (earlier) / skin-abscess-nhs (GAP2 batch 38) | Related: abscess / skin abscess (topic match). Topic match only; cross-reference only (D-077). | none | Closed as related, cross-reference only |
 | X-386 | Related topic: sinusitis-acute / sinusitis-nhs | sinusitis-acute (earlier) / sinusitis-nhs (GAP2 batch 38) | Related: acute sinusitis / sinusitis (topic match). Topic match only; cross-reference only (D-077). | none | Closed as related, cross-reference only |
+| X-387 | Related topic: smoking-medlineplus / quitting-smoking-medlineplus | smoking-medlineplus (GAP2 batch 40) / quitting-smoking-medlineplus (GAP2 batch 28) | Related: smoking (health harms) / quitting smoking (topic match). Topic match only; cross-reference only (D-078). | none | Closed as related, cross-reference only |
+| X-388 | Related topic: smoking-and-youth-medlineplus / quitting-smoking-medlineplus | smoking-and-youth-medlineplus (GAP2 batch 40) / quitting-smoking-medlineplus (GAP2 batch 28) | Related: smoking and youth / quitting smoking (topic match). Topic match only; cross-reference only (D-078). | none | Closed as related, cross-reference only |
+| X-389 | Related topic: smoking-and-youth-medlineplus / smoking-medlineplus | smoking-and-youth-medlineplus (GAP2 batch 40) / smoking-medlineplus (GAP2 batch 40) | Related: smoking and youth / smoking (topic match). Topic match only; cross-reference only (D-078). | none | Closed as related, cross-reference only |
+| X-390 | Related topic: slipped-disc-nhs / sciatica-medlineplus | slipped-disc-nhs (GAP2 batch 40) / sciatica-medlineplus (GAP2 batch 35) | Related: slipped disc / sciatica (a cause of sciatica is a ruptured disc) (topic match). Topic match only; cross-reference only (D-078). | none | Closed as related, cross-reference only |
 
 Summary: 10 claim-level conflicts (CRQ-048 to CRQ-052 and CRQ-055 to CRQ-064 cover them). Cross-record items needing a reviewer: X-01 (new), X-02 and X-03 (already listed). The other cross-record checks found no conflict.
 
@@ -424,3 +428,5 @@ Batches 34 and 35 (pin de6dfb5, 16 new records): X-366 to X-371 duplicate topic 
 Batches 36 and 37 (pin 8dd50fb, 11 new records): X-374 to X-376 duplicate topic (kept, cross-referenced); X-377 to X-382 related (cross-reference only; topic match). Next number: X-383.
 
 Batches 38 and 39 (pin b6937ac, 12 new records): X-383 and X-384 duplicate topic (kept, cross-referenced); X-385 and X-386 related (cross-reference only; topic match). Next number: X-387.
+
+Batch 40 (pin 3207e9e, 4 new records): X-387 to X-390 related (cross-reference only; topic match). Next number: X-391.

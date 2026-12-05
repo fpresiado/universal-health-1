@@ -319,7 +319,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mammography-medlineplus` / `mam-m-abnormal`
 - `med:mammography-medlineplus` / `mammography-medlineplus-coverage`
 
-## mri (32 claims)
+## mri (33 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:neurofibromatosis-type-2-nhs` / `nf2-tests`
 - `med:menieres-disease-nhs` / `mn-refer`
@@ -327,6 +327,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bakers-cyst-nhs` / `bc-c5-tests`
 - `med:kyphosis-nhs` / `kyp-n-tests`
 - `med:rotator-cuff-injuries-medlineplus` / `rotator-cuff-injuries-medlineplus-c11`
+- `med:slipped-disc-nhs` / `slipped-disc-nhs-c13`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c8-asymptomatic`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:migraine` / `mig-c6-diagnosis`

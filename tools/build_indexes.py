@@ -459,6 +459,10 @@ RELATED_PAIRS = [
     ("med:sinusitis-acute", "med:sinusitis-medlineplus", "X-382"),
     ("med:abscess-medlineplus", "med:skin-abscess-nhs", "X-385"),
     ("med:sinusitis-acute", "med:sinusitis-nhs", "X-386"),
+    ("med:smoking-medlineplus", "med:quitting-smoking-medlineplus", "X-387"),
+    ("med:smoking-and-youth-medlineplus", "med:quitting-smoking-medlineplus", "X-388"),
+    ("med:smoking-and-youth-medlineplus", "med:smoking-medlineplus", "X-389"),
+    ("med:slipped-disc-nhs", "med:sciatica-medlineplus", "X-390"),
 ]
 
 

@@ -120,7 +120,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (617 claims)
+## children (619 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -724,6 +724,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:homelessness-and-health-medlineplus` / `hh-c5-children`
 - `med:cannabis-medlineplus` / `can-c7-pregnancy`
 - `med:e-cigarettes-medlineplus` / `ecig-c7-harm`
+- `med:smoking-medlineplus` / `smoking-medlineplus-c17`
+- `med:smoking-medlineplus` / `smoking-medlineplus-c21`
 - `med:fever-medlineplus` / `fev-c7-aspirin`
 - `med:acupuncture-chronic-pain` / `acu-g-not-covered-phase3`
 - `med:curcumin-turmeric` / `cur-g-not-covered-phase3`
@@ -739,7 +741,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (357 claims)
+## infants and babies (359 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -1091,6 +1093,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hiv-in-women-medlineplus` / `hiw-c5-spread`
 - `med:hiv-medlineplus` / `hiv-c5-blood`
 - `med:hiv-prep-and-pep-medlineplus` / `prep-c5-preg`
+- `med:smoking-medlineplus` / `smoking-medlineplus-c13`
+- `med:smoking-medlineplus` / `smoking-medlineplus-c18`
 - `med:breast-abscess-nhs` / `bra-c6-breastfeed`
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:mastitis-nhs` / `mas-n-avoid`
@@ -1502,7 +1506,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
 - `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
 
-## pregnancy (349 claims)
+## pregnancy (353 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1816,6 +1820,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cannabis-medlineplus` / `can-c7-pregnancy`
 - `med:e-cigarettes-medlineplus` / `ecig-c7-harm`
 - `med:quitting-smoking-medlineplus` / `qs-notsuit`
+- `med:smoking-medlineplus` / `smoking-medlineplus-c12`
+- `med:smoking-medlineplus` / `smoking-medlineplus-c13`
+- `med:smoking-medlineplus` / `smoking-medlineplus-c18`
+- `med:smoking-medlineplus` / `smoking-medlineplus-c21`
 - `med:acupuncture-chronic-pain` / `acu-g-not-covered-phase3`
 - `med:curcumin-turmeric` / `cur-g-not-covered-phase3`
 - `med:ginger` / `gi-c1-pregnancy-nausea`

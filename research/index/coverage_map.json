@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "a0edf1b",
+ "generated_from_commit": "232ab44",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -7976,8 +7976,10 @@
    "slug": "slipped-disc",
    "name": "Slipped disc",
    "url": "https://www.nhs.uk/conditions/slipped-disc/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:slipped-disc-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24275,8 +24277,10 @@
    "slug": "smallpox",
    "name": "Smallpox",
    "url": "https://medlineplus.gov/smallpox.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:smallpox-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24299,8 +24303,10 @@
    "slug": "smoking",
    "name": "Smoking",
    "url": "https://medlineplus.gov/smoking.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:smoking-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24311,8 +24317,10 @@
    "slug": "smokingandyouth",
    "name": "Smoking and Youth",
    "url": "https://medlineplus.gov/smokingandyouth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:smoking-and-youth-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

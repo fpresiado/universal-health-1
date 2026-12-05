@@ -508,3 +508,9 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 - Records: 12 new record files (batch 38: 6; batch 39: 6). Committed records: 1476.
 - Checks: section 47 (citations), section 39 (fidelity sample, 10 claims, 0 mismatches), duplicate and related pairs X-383 to X-386 (CROSS_RECORD_CONTRADICTIONS.md, build_indexes.py), no-body list unchanged at 92 items, CRQ section 4 regenerated at b6937ac.
 - Generated: research/index/*, state.json, research/COVERAGE_MEASURED.md, research/COVERAGE_CHECKLIST.md, research/batches/B_GAP_QUEUE.md, B_GAP_ASSIGNED.json, the B-GAP block in .futureai/work_queue.md.
+
+
+## Integration of GAP2 batch 40 (agent A, 2026-12-05; pin 3207e9e)
+
+- Records: 4 new record files. Committed records: 1480.
+- Checks: section 48 (citations), section 40 (fidelity sample, 5 claims, 0 mismatches), related pairs X-387 to X-390, no-body list 94 items (GAP2-0236 and GAP2-0238 added), CRQ section 4 regenerated at 3207e9e.

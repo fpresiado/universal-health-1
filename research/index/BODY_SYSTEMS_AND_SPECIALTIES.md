@@ -640,7 +640,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (197)
+## infectious-disease (198)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -822,6 +822,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:shingles-who`
 - `med:skin-infections-medlineplus`
 - `med:slapped-cheek-syndrome-nhs`
+- `med:smallpox-medlineplus`
 - `med:soil-transmitted-helminth-who`
 - `med:sporotrichosis-who`
 - `med:syphilis-medlineplus-nhs-who`
@@ -991,7 +992,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:phenylketonuria-medlineplus`
 - `med:porphyria-medlineplus`
 
-## musculoskeletal (79)
+## musculoskeletal (80)
 - `med:bakers-cyst-nhs`
 - `med:bone-cyst-nhs`
 - `med:bone-density-medlineplus`
@@ -1070,6 +1071,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:shin-splints-nhs`
 - `med:shoulder-impingement-nhs`
 - `med:shoulder-injuries-and-disorders-medlineplus`
+- `med:slipped-disc-nhs`
 - `med:tailbone-coccyx-pain-nhs`
 
 ## neurological (65)
@@ -1492,7 +1494,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:home-care-services-medlineplus`
 - `med:homelessness-and-health-medlineplus`
 
-## substance-use (11)
+## substance-use (13)
 - `med:alcohol-medlineplus`
 - `med:alcohol-use-disorder-medlineplus`
 - `med:alcohol-use-disorder-treatment-medlineplus`
@@ -1504,6 +1506,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:inhalants-medlineplus`
 - `med:methamphetamine-medlineplus`
 - `med:quitting-smoking-medlineplus`
+- `med:smoking-and-youth-medlineplus`
+- `med:smoking-medlineplus`
 
 ## symptoms (14)
 - `med:abdominal-pain-adults`

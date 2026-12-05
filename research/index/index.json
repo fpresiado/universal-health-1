@@ -6891,6 +6891,26 @@
    "title": "Sleepwalking"
   },
   {
+   "file": "research/records/musculoskeletal/med-slipped-disc-nhs.json",
+   "record": "med:slipped-disc-nhs",
+   "title": "Slipped disc"
+  },
+  {
+   "file": "research/records/infectious-disease/med-smallpox-medlineplus.json",
+   "record": "med:smallpox-medlineplus",
+   "title": "Smallpox"
+  },
+  {
+   "file": "research/records/substance-use/med-smoking-medlineplus.json",
+   "record": "med:smoking-medlineplus",
+   "title": "Smoking"
+  },
+  {
+   "file": "research/records/substance-use/med-smoking-and-youth-medlineplus.json",
+   "record": "med:smoking-and-youth-medlineplus",
+   "title": "Smoking and youth"
+  },
+  {
    "file": "research/records/emergency-injury/med-snake-bites.json",
    "record": "med:snake-bites",
    "title": "Snake bites (UK)"
@@ -9890,6 +9910,30 @@
    "shared_sources": []
   },
   {
+   "a": "med:slipped-disc-nhs",
+   "b": "med:sciatica-medlineplus",
+   "reason": "related topic; cross-reference only (X-390)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:smoking-and-youth-medlineplus",
+   "b": "med:quitting-smoking-medlineplus",
+   "reason": "related topic; cross-reference only (X-388)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:smoking-and-youth-medlineplus",
+   "b": "med:smoking-medlineplus",
+   "reason": "related topic; cross-reference only (X-389)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:smoking-medlineplus",
+   "b": "med:quitting-smoking-medlineplus",
+   "reason": "related topic; cross-reference only (X-387)",
+   "shared_sources": []
+  },
+  {
    "a": "med:spinal-cord-injury-who",
    "b": "med:spinal-cord-injury",
    "reason": "duplicate topic; both kept (X-61)",
@@ -12175,6 +12219,7 @@
    "med:shingles-who",
    "med:skin-infections-medlineplus",
    "med:slapped-cheek-syndrome-nhs",
+   "med:smallpox-medlineplus",
    "med:soil-transmitted-helminth-who",
    "med:sporotrichosis-who",
    "med:syphilis-medlineplus-nhs-who",
@@ -12423,6 +12468,7 @@
    "med:shin-splints-nhs",
    "med:shoulder-impingement-nhs",
    "med:shoulder-injuries-and-disorders-medlineplus",
+   "med:slipped-disc-nhs",
    "med:tailbone-coccyx-pain-nhs"
   ],
   "neurological": [
@@ -12856,7 +12902,9 @@
    "med:heroin-medlineplus",
    "med:inhalants-medlineplus",
    "med:methamphetamine-medlineplus",
-   "med:quitting-smoking-medlineplus"
+   "med:quitting-smoking-medlineplus",
+   "med:smoking-and-youth-medlineplus",
+   "med:smoking-medlineplus"
   ],
   "symptoms": [
    "med:abdominal-pain-adults",
@@ -13345,6 +13393,10 @@
    {
     "claim": "mort-n-self",
     "record": "med:mortons-neuroma-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-c8",
+    "record": "med:slipped-disc-nhs"
    },
    {
     "claim": "tb-treat",
@@ -17067,6 +17119,14 @@
     "record": "med:e-cigarettes-medlineplus"
    },
    {
+    "claim": "smoking-medlineplus-c17",
+    "record": "med:smoking-medlineplus"
+   },
+   {
+    "claim": "smoking-medlineplus-c21",
+    "record": "med:smoking-medlineplus"
+   },
+   {
     "claim": "fev-c7-aspirin",
     "record": "med:fever-medlineplus"
    },
@@ -18527,6 +18587,14 @@
    {
     "claim": "prep-c5-preg",
     "record": "med:hiv-prep-and-pep-medlineplus"
+   },
+   {
+    "claim": "smoking-medlineplus-c13",
+    "record": "med:smoking-medlineplus"
+   },
+   {
+    "claim": "smoking-medlineplus-c18",
+    "record": "med:smoking-medlineplus"
    },
    {
     "claim": "bra-c6-breastfeed",
@@ -21409,6 +21477,22 @@
    {
     "claim": "qs-notsuit",
     "record": "med:quitting-smoking-medlineplus"
+   },
+   {
+    "claim": "smoking-medlineplus-c12",
+    "record": "med:smoking-medlineplus"
+   },
+   {
+    "claim": "smoking-medlineplus-c13",
+    "record": "med:smoking-medlineplus"
+   },
+   {
+    "claim": "smoking-medlineplus-c18",
+    "record": "med:smoking-medlineplus"
+   },
+   {
+    "claim": "smoking-medlineplus-c21",
+    "record": "med:smoking-medlineplus"
    },
    {
     "claim": "acu-g-not-covered-phase3",
@@ -29609,6 +29693,15 @@
    "title": "Slapped cheek syndrome"
   },
   {
+   "claims": 10,
+   "file": "research/records/infectious-disease/med-smallpox-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:smallpox-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Smallpox"
+  },
+  {
    "claims": 7,
    "file": "research/records/infectious-disease/med-soil-transmitted-helminth-who.json",
    "folder": "infectious-disease",
@@ -31695,6 +31788,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Shoulder injuries and disorders"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/musculoskeletal/med-slipped-disc-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:slipped-disc-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Slipped disc"
   },
   {
    "claims": 8,
@@ -35261,6 +35363,24 @@
    "title": "Quitting smoking (MedlinePlus)"
   },
   {
+   "claims": 7,
+   "file": "research/records/substance-use/med-smoking-and-youth-medlineplus.json",
+   "folder": "substance-use",
+   "id": "med:smoking-and-youth-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Smoking and youth"
+  },
+  {
+   "claims": 28,
+   "file": "research/records/substance-use/med-smoking-medlineplus.json",
+   "folder": "substance-use",
+   "id": "med:smoking-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Smoking"
+  },
+  {
    "claims": 3,
    "file": "research/records/symptoms/med-abdominal-pain-adults.json",
    "folder": "symptoms",
@@ -38235,6 +38355,10 @@
     "record": "med:rabies-medlineplus"
    },
    {
+    "claim": "smallpox-medlineplus-c5",
+    "record": "med:smallpox-medlineplus"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -38833,6 +38957,14 @@
     "record": "med:shingles-medlineplus"
    },
    {
+    "claim": "smallpox-medlineplus-c5",
+    "record": "med:smallpox-medlineplus"
+   },
+   {
+    "claim": "smallpox-medlineplus-c7",
+    "record": "med:smallpox-medlineplus"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -39121,6 +39253,10 @@
    {
     "claim": "slapped-cheek-syndrome-nhs-c3",
     "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "smallpox-medlineplus-c5",
+    "record": "med:smallpox-medlineplus"
    },
    {
     "claim": "tb-c4-symptoms",
@@ -40797,6 +40933,10 @@
     "record": "med:slapped-cheek-syndrome-nhs"
    },
    {
+    "claim": "smallpox-medlineplus-c7",
+    "record": "med:smallpox-medlineplus"
+   },
+   {
     "claim": "tri-c6-nhs-symptoms",
     "record": "med:trichomoniasis-medlineplus-nhs-who"
    },
@@ -41339,6 +41479,34 @@
    {
     "claim": "shoulder-injuries-and-disorders-medlineplus-c6",
     "record": "med:shoulder-injuries-and-disorders-medlineplus"
+   },
+   {
+    "claim": "slipped-disc-nhs-c3",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-c4",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-c5",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-c6",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-c7",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-c8",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-c10",
+    "record": "med:slipped-disc-nhs"
    },
    {
     "claim": "tb-loc",
@@ -42627,6 +42795,10 @@
    {
     "claim": "slapped-cheek-syndrome-nhs-coverage",
     "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "smallpox-medlineplus-c5",
+    "record": "med:smallpox-medlineplus"
    },
    {
     "claim": "tb-c4-symptoms",
@@ -50449,6 +50621,10 @@
     "record": "med:rotator-cuff-injuries-medlineplus"
    },
    {
+    "claim": "slipped-disc-nhs-c13",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
     "claim": "chi-n-c8-asymptomatic",
     "record": "med:chiari-malformation-medlineplus-nhs"
    },
@@ -53075,6 +53251,18 @@
     "record": "med:shoulder-injuries-and-disorders-medlineplus"
    },
    {
+    "claim": "slipped-disc-nhs-c1",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-c6",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-c7",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
     "claim": "dysp-c9-exercise",
     "record": "med:dyspraxia-in-adults-nhs"
    },
@@ -54031,6 +54219,14 @@
    {
     "claim": "shin-splints-nhs-c8",
     "record": "med:shin-splints-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-c14",
+    "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "slipped-disc-nhs-coverage",
+    "record": "med:slipped-disc-nhs"
    },
    {
     "claim": "msa-treat",
@@ -55823,6 +56019,14 @@
     "record": "med:shingles-nhs"
    },
    {
+    "claim": "smallpox-medlineplus-c2",
+    "record": "med:smallpox-medlineplus"
+   },
+   {
+    "claim": "smallpox-medlineplus-coverage",
+    "record": "med:smallpox-medlineplus"
+   },
+   {
     "claim": "tb-g1-bcg-new-entrants",
     "record": "med:tuberculosis"
    },
@@ -56187,6 +56391,14 @@
    {
     "claim": "shingles-who-coverage",
     "record": "med:shingles-who"
+   },
+   {
+    "claim": "smallpox-medlineplus-c8",
+    "record": "med:smallpox-medlineplus"
+   },
+   {
+    "claim": "smallpox-medlineplus-c9",
+    "record": "med:smallpox-medlineplus"
    },
    {
     "claim": "tb-c8-prevention-vaccine",

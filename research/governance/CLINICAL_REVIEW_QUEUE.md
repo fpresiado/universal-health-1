@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1476 committed records at HEAD b6937ac)
+## 4. Record review priority (generated 2026-12-04 from the 1480 committed records at HEAD 3207e9e)
 
-Priority counts: HIGH 1136, MEDIUM 0, LOW 340 (1476 records). GAP2 batches 38 and 39 (12 records added in this pass): HIGH 9, LOW 3, MEDIUM 0.
+Priority counts: HIGH 1139, MEDIUM 0, LOW 341 (1480 records). GAP2 batch 40 (4 records added in this pass): HIGH 3, LOW 1, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1192,6 +1192,9 @@ Priority counts: HIGH 1136, MEDIUM 0, LOW 340 (1476 records). GAP2 batches 38 an
 | med:sleep-apnea-medlineplus | mental-health | HIGH | yes: keywords: child | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:sleep-paralysis-nhs | mental-health | HIGH | yes: keywords: medicine; dose text | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:sleepwalking-nhs | neurological | HIGH | yes: keywords: child, medicine | neurologist | none | - | GAP2 batch 39 |
+| med:smallpox-medlineplus | infectious-disease | HIGH | yes: keywords: medicine, vaccin | infectious diseases physician or GP | none | - | GAP2 batch 40 |
+| med:smoking-and-youth-medlineplus | substance-use | HIGH | yes: keywords: drug | GP or relevant specialist | none | - | GAP2 batch 40 |
+| med:smoking-medlineplus | substance-use | HIGH | yes: keywords: baby, cancer, child, drug, pregnan | GP or relevant specialist | none | - | GAP2 batch 40 |
 | med:snake-bites | emergency-injury | HIGH | yes: folder; keywords: 999, medicine | emergency medicine physician | none | - | B-GAP 21-37 |
 | med:snakebite-envenoming | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | 1 | - |
 | med:social-determinants-health-who | preventive-screening | HIGH | yes: keywords: child | public health clinician | none | 1 | B-GAP 66 |
@@ -1593,6 +1596,7 @@ Priority counts: HIGH 1136, MEDIUM 0, LOW 340 (1476 records). GAP2 batches 38 an
 | med:skin-tags-nhs | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 39 |
 | med:sleep-apnoea-nhs | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:sleep-disorders-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
+| med:slipped-disc-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 40 |
 | med:spinal-cord-injury-who | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | 1 | B-GAP 67 |
 | med:stroke-rehabilitation | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
 | med:stroke-rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |
