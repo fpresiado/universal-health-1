@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1496 committed records at HEAD 9c93280)
+## 4. Record review priority (generated 2026-12-05 from the 1503 committed records at HEAD 4a9be9f)
 
-Priority counts: HIGH 1148, MEDIUM 0, LOW 348 (1496 records). GAP2 batch 43 (6 records added in this pass): HIGH 3, LOW 3, MEDIUM 0.
+Priority counts: HIGH 1155, MEDIUM 0, LOW 348 (1503 records). GAP2 batch 44 (7 records added in this pass): HIGH 7, LOW 0, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1216,8 +1216,15 @@ Priority counts: HIGH 1148, MEDIUM 0, LOW 348 (1496 records). GAP2 batch 43 (6 r
 | med:squint-nhs | ophthalmology | HIGH | yes: keywords: child | GP or relevant specialist | none | - | GAP2 batch 43 |
 | med:st-johns-wort | traditional | HIGH | yes: folder; keywords: interaction, medicine, paediatric, pregnan | clinical pharmacist or pharmacologist (herbal/supplement safety) | 1 conflicting | - | - |
 | med:stammering-nhs | neurological | HIGH | yes: keywords: child, drug | neurologist | none | - | GAP2 batch 43 |
+| med:staphylococcal-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic, poison | infectious diseases physician or GP | none | - | GAP2 batch 44 |
+| med:staphylococcal-infections-nhs | infectious-disease | HIGH | yes: keywords: 111, antibiotic | infectious diseases physician or GP | none | - | GAP2 batch 44 |
 | med:statins | cardiovascular | HIGH | yes: keywords: dose, medicine; dose text | cardiologist or GP | none | - | B-GAP 1-20 |
+| med:steatotic-liver-disease-medlineplus | gastrointestinal | HIGH | yes: keywords: cancer, medicine, supplement, vaccin | gastroenterologist | none | - | GAP2 batch 44 |
+| med:stem-cells-medlineplus | genetics | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | GAP2 batch 44 |
 | med:steroids | immunology-allergy | HIGH | yes: keywords: dose; dose text | immunologist or allergist | none | - | B-GAP 1-20 |
+| med:stevens-johnson-syndrome-nhs | dermatology | HIGH | yes: keywords: 999, emergency, medicine | dermatologist | none | - | GAP2 batch 44 |
+| med:stillbirth-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | GAP2 batch 44 |
+| med:stillbirth-nhs | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | GAP2 batch 44 |
 | med:stomach-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
 | med:stomach-ulcer-nhs | gastrointestinal | HIGH | yes: keywords: antibiotic, medicine | gastroenterologist | none | - | GAP2 batch 17 |
 | med:stroke-and-tia | cardiovascular | HIGH | yes: keywords: 999, contraindicat, emergency; dose text | cardiologist or GP | none | 1 | - |

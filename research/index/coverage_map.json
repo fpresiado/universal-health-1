@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "9c93280",
+ "generated_from_commit": "4a9be9f",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8104,8 +8104,10 @@
    "slug": "staphylococcal-infections",
    "name": "Staph infection",
    "url": "https://www.nhs.uk/conditions/staphylococcal-infections/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:staphylococcal-infections-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8116,8 +8118,10 @@
    "slug": "stevens-johnson-syndrome",
    "name": "Stevens-Johnson syndrome",
    "url": "https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stevens-johnson-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8128,8 +8132,10 @@
    "slug": "stillbirth",
    "name": "Stillbirth",
    "url": "https://www.nhs.uk/conditions/stillbirth/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stillbirth-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24603,8 +24609,10 @@
    "slug": "staphylococcalinfections",
    "name": "Staphylococcal Infections",
    "url": "https://medlineplus.gov/staphylococcalinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:staphylococcal-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24629,14 +24637,12 @@
    "slug": "steatoticliverdisease",
    "name": "Steatotic Liver Disease",
    "url": "https://medlineplus.gov/steatoticliverdisease.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:alcohol-related-liver-disease-nhs",
-    "med:liver-disease-nhs",
-    "med:non-alcoholic-fatty-liver-disease-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:steatotic-liver-disease-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"
   },
@@ -24645,8 +24651,10 @@
    "slug": "stemcells",
    "name": "Stem Cells",
    "url": "https://medlineplus.gov/stemcells.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stem-cells-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24671,8 +24679,10 @@
    "slug": "stillbirth",
    "name": "Stillbirth",
    "url": "https://medlineplus.gov/stillbirth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stillbirth-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

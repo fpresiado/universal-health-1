@@ -15,13 +15,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:a1c-medlineplus` / `a1c-c5-frequency`
 - `med:a1c-medlineplus` / `a1c-c6-goal`
 
-## biopsy (37 claims)
+## biopsy (38 claims)
 - `med:epidermolysis-bullosa-nhs` / `eb-c5-biopsy`
 - `med:erythema-nodosum-nhs` / `en-c7-biopsy`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c4-dx`
 - `med:hirschsprungs-disease-nhs` / `hir-n-biopsy`
 - `med:primary-biliary-cholangitis-nhs` / `pbc-biopsy`
 - `med:primary-biliary-cholangitis-nhs` / `primary-biliary-cholangitis-nhs-coverage`
+- `med:steatotic-liver-disease-medlineplus` / `steatotic-liver-disease-medlineplus-c22`
 - `med:mastocytosis-nhs` / `mast-n-diag`
 - `med:pneumocystis-infections-medlineplus` / `pcp-dx`
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c10`
@@ -236,12 +237,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ct-scans-medlineplus` / `ct-c2-slices`
 - `med:kidney-stones` / `ks-c3-diagnosis`
 
-## culture (6 claims)
+## culture (7 claims)
 - `med:cellulitis-medlineplus` / `cell-c5-tests`
 - `med:chromoblastomycosis-who` / `cb-c4-dx`
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c9`
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c10`
 - `med:sporotrichosis-who` / `spo-c6-diagnosis`
+- `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c17`
 - `med:personality-disorders-medlineplus` / `pers-c1-def`
 
 ## cystoscopy (2 claims)
@@ -382,7 +384,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stomach-ulcer-nhs` / `su-tests`
 - `med:salmonella-infections-medlineplus` / `salmonella-infections-medlineplus-c6`
 
-## ultrasound (43 claims)
+## ultrasound (44 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
@@ -415,6 +417,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:polyhydramnios-nhs` / `pyh-dx`
 - `med:pre-eclampsia` / `pe-c5-tests-and-diagnosis`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
+- `med:stillbirth-medlineplus` / `stillbirth-medlineplus-c5`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-tests`
 - `med:adenomyosis-nhs` / `adeno-c5-tests`
 - `med:breast-abscess-nhs` / `bra-c2-gp`

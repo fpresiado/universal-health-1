@@ -2000,3 +2000,17 @@ Sample: five claims drawn with seed 43 over the non-coverage claims of the six b
 | 43 | med-stammering-nhs | stammering-nhs-c8 | NHS says stammering is more common in boys than girls. | "Stammering is more common in boys than girls." | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 44. Fidelity sample, GAP2 batch 44 (agent A, 2026-12-05; pin 4a9be9f)
+
+Sample: five claims drawn with seed 44 over the non-coverage claims of the seven batch 44 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 44 | med-staphylococcal-infections-medlineplus | staphylococcal-infections-medlineplus-c3 | MedlinePlus says staph bacteria can cause many different types of infection, including skin infections, which are the most common types of staph infection. | "Skin infections, which are the most common types of staph infections." | faithful |
+| 44 | med-staphylococcal-infections-medlineplus | staphylococcal-infections-medlineplus-c17 | MedlinePlus says to check for other types of staph infection, providers may do a culture using a skin scraping, tissue sample, stool sample, or throat or nasal swabs, and imaging tests may be used. | "There may be other tests, such as imaging tests, depending on the type of infection." | faithful |
+| 44 | med-staphylococcal-infections-medlineplus | staphylococcal-infections-medlineplus-c20 | MedlinePlus says some staph infections, such as MRSA, are resistant to many antibiotics, but there are still certain antibiotics that can treat them. | "There are still certain antibiotics that can treat these infections." | faithful |
+| 44 | med-stillbirth-medlineplus | stillbirth-medlineplus-c5 | MedlinePlus says before delivery, the only way to diagnose a stillbirth is to check whether the fetus's heart is beating, and a provider may use an ultrasound to look for the heartbeat. | "The only way to diagnose a stillbirth is to check if the fetus's heart is beating. Your health care provider may use an ultrasound to look for the fetal heartbeat." | faithful |
+| 44 | med-steatotic-liver-disease-medlineplus | steatotic-liver-disease-medlineplus-c2 | MedlinePlus says steatotic liver disease, formerly called fatty liver disease, happens when too much fat builds up in the liver. | "Steatotic liver disease, formerly called fatty liver disease, happens when too much fat builds up in your liver." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

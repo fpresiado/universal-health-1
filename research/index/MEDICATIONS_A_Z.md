@@ -269,6 +269,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-2` / `t2d-c7-medicine-overview`
 - `med:diabetes-type-2` / `t2-g1-committee-glp1-add-on`
 
+## methicillin (1 claims)
+- `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c20`
+
 ## morphine (2 claims)
 - `med:strong-opioids-palliative` / `opi-c3-morphine`
 - `med:heroin-medlineplus` / `her-c2-source`

@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (79 claims)
+## 111 (80 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -49,6 +49,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:shingles-nhs` / `shingles-nhs-c14`
 - `med:slapped-cheek-syndrome-nhs` / `slapped-cheek-syndrome-nhs-c10`
 - `med:slapped-cheek-syndrome-nhs` / `slapped-cheek-syndrome-nhs-coverage`
+- `med:staphylococcal-infections-nhs` / `staphylococcal-infections-nhs-c9`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c6-urgent`
 - `med:kidney-infection-nhs` / `ki-n-111`
@@ -94,7 +95,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:depression` / `dep-c9-crisis`
 - `med:sexual-assault-medlineplus` / `sexual-assault-medlineplus-c15`
 
-## 999 (68 claims)
+## 999 (69 claims)
 - `med:colic-nhs` / `col-c8-emergency`
 - `med:allergies-nhs` / `all-c3-anaphylaxis`
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
@@ -105,6 +106,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stroke-and-tia` / `sat-c3-emergency`
 - `med:congenital-heart-disease-nhs` / `congenital-heart-disease-nhs-coverage`
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
+- `med:stevens-johnson-syndrome-nhs` / `stevens-johnson-syndrome-nhs-c7`
 - `med:broken-nose-nhs` / `broken-nose-nhs-coverage`
 - `med:laryngitis-nhs` / `lar-n-999`
 - `med:tonsillitis-nhs` / `tn-ae`
@@ -164,10 +166,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## a&e (37 claims)
+## a&e (38 claims)
 - `med:colic-nhs` / `col-c8-emergency`
 - `med:pulmonary-embolism-medlineplus-nhs` / `pe-c7-urgent`
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
+- `med:stevens-johnson-syndrome-nhs` / `stevens-johnson-syndrome-nhs-c7`
 - `med:laryngitis-nhs` / `lar-n-999`
 - `med:tonsillitis-nhs` / `tn-ae`
 - `med:animal-and-human-bites` / `ah-c2-advice`
@@ -203,7 +206,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (82 claims)
+## emergency (83 claims)
 - `med:febrile-seizures` / `fs-c3-hospital`
 - `med:heart-attack-medlineplus-nhs` / `ha-c5-def`
 - `med:heart-surgery-medlineplus` / `hs-c2-emerg`
@@ -212,6 +215,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stroke-and-tia` / `sat-c5-rosier`
 - `med:knocked-out-tooth-nhs` / `kot-n-emergency`
 - `med:erythema-multiforme-nhs` / `erythema-multiforme-nhs-coverage`
+- `med:stevens-johnson-syndrome-nhs` / `stevens-johnson-syndrome-nhs-coverage`
 - `med:tonsillitis-nhs` / `tonsillitis-nhs-coverage`
 - `med:burns-medlineplus` / `burns-medlineplus-coverage`
 - `med:concussion-nhs` / `concussion-nhs-coverage`

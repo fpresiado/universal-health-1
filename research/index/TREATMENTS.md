@@ -22,7 +22,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:who-global-traditional-medicine-centre` / `gtmc-c2-practices`
 - `med:pms-nhs` / `pms-comp`
 
-## antibiotic (50 claims)
+## antibiotic (52 claims)
 - `med:endocarditis-medlineplus-nhs` / `end-n-treat`
 - `med:rheumatic-fever-nhs` / `rheumatic-fever-nhs-coverage`
 - `med:ear-infections-medlineplus-nhs` / `ei-n-drugs`
@@ -46,6 +46,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:q-fever-nhs` / `q-fever-nhs-coverage`
 - `med:scarlet-fever-nhs` / `scarlet-fever-nhs-coverage`
 - `med:sepsis` / `sep-c8-coverage`
+- `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-coverage`
+- `med:staphylococcal-infections-nhs` / `staphylococcal-infections-nhs-c11`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c8-who-pregnancy`
 - `med:toxic-shock-syndrome` / `tss-c4-coverage`
 - `med:yaws-who` / `yaws-c6-treat`
@@ -74,7 +76,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-ab`
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 
-## antibiotics (140 claims)
+## antibiotics (143 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-prev`
 - `med:rheumatic-fever-nhs` / `rf-return`
@@ -175,6 +177,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c13`
 - `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c14`
 - `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c16`
+- `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c18`
+- `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c20`
+- `med:staphylococcal-infections-nhs` / `staphylococcal-infections-nhs-c1`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c3-early`
 - `med:tuberculosis` / `tb-c1-definition-transmission`
 - `med:tuberculosis` / `tb-c7-treatment-overview`
@@ -386,7 +391,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:kidney-disease-who` / `kd-c6-failure`
 
-## diet (92 claims)
+## diet (93 claims)
 - `med:acute-coronary-syndromes` / `acs-c2-prevention`
 - `med:dyslipidaemia-who` / `dyl-c4-lifestyle`
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
@@ -410,6 +415,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:irritable-bowel-syndrome` / `ibs-c5-diet-and-lifestyle`
 - `med:irritable-bowel-syndrome` / `ibs-c6-medicine-overview`
 - `med:pancreatitis-medlineplus` / `pan-chronic-tx`
+- `med:steatotic-liver-disease-medlineplus` / `steatotic-liver-disease-medlineplus-c30`
 - `med:klinefelter-syndrome-medlineplus-nhs` / `kls-n-lifestyle`
 - `med:nutrition-older-adults-medlineplus` / `nao-def`
 - `med:hemochromatosis-medlineplus` / `hc-c7-treat`
@@ -480,7 +486,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (99 claims)
+## exercise (100 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -495,6 +501,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-2` / `t2d-c3-risk-factors`
 - `med:constipation-medlineplus` / `con-c4-prevent`
 - `med:irritable-bowel-syndrome` / `ibs-c5-diet-and-lifestyle`
+- `med:steatotic-liver-disease-medlineplus` / `steatotic-liver-disease-medlineplus-c32`
 - `med:cystic-fibrosis-medlineplus` / `cf-c8-treat`
 - `med:klinefelter-syndrome-medlineplus-nhs` / `kls-n-lifestyle`
 - `med:exercise-for-older-adults-medlineplus` / `exo-c1-types`
@@ -581,9 +588,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fatigue-medlineplus` / `fat2-ask`
 - `med:pelvic-floor-disorders-medlineplus` / `pelvic-floor-disorders-medlineplus-coverage`
 
-## herbal (14 claims)
+## herbal (15 claims)
 - `med:colic-nhs` / `col-c6-remedies`
 - `med:medication-safety-overview` / `medsafe-c3-mp-supplements`
+- `med:steatotic-liver-disease-medlineplus` / `steatotic-liver-disease-medlineplus-c33`
 - `med:cancer-alternative-therapies-medlineplus` / `cat-c3-examples`
 - `med:curcumin-turmeric` / `cur-g-not-covered-phase3`
 - `med:herbal-medicine` / `hm-c1-def`
@@ -675,7 +683,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-tests`
 
-## lifestyle changes (54 claims)
+## lifestyle changes (55 claims)
 - `med:blood-pressure-medicines` / `bpm-c3-medicine`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
 - `med:cholesterol-medicines` / `cm-c3-lifestyle`
@@ -702,6 +710,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-progress`
 - `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-specialist`
 - `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-risk`
+- `med:steatotic-liver-disease-medlineplus` / `steatotic-liver-disease-medlineplus-c30`
 - `med:atherosclerosis-medlineplus-nhs` / `ath-c6-nhs-risk`
 - `med:peripheral-arterial-disease-medlineplus` / `pad-tx`
 - `med:peripheral-arterial-disease-medlineplus` / `pad-life`
@@ -865,7 +874,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (344 claims)
+## surgery (347 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -979,6 +988,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:peritonitis-nhs` / `pt-surgery`
 - `med:peritonitis-nhs` / `peritonitis-nhs-coverage`
 - `med:piles-haemorrhoids-nhs` / `pil-n-surg`
+- `med:steatotic-liver-disease-medlineplus` / `steatotic-liver-disease-medlineplus-c28`
 - `med:umbilical-hernia-nhs` / `uh-n-surg`
 - `med:umbilical-hernia-nhs` / `uh-n-anaes`
 - `med:klinefelter-syndrome-medlineplus-nhs` / `kls-m-options`
@@ -1006,6 +1016,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:necrotising-fasciitis-nhs` / `necrotising-fasciitis-nhs-coverage`
 - `med:orf-nhs` / `orf-treat`
 - `med:shingles-nhs` / `shingles-nhs-c25`
+- `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c19`
 - `med:back-injuries-medlineplus` / `bi-c4-treat`
 - `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c8`
 - `med:bladder-pain-syndrome-nhs` / `bps-c6-surgery`
@@ -1179,6 +1190,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:contraception-overview` / `contra-c5-mp-definition`
 - `med:ectopic-pregnancy` / `ep-c2-burst`
 - `med:female-infertility-medlineplus` / `finf-c8-treat`
+- `med:stillbirth-medlineplus` / `stillbirth-medlineplus-c9`
 - `med:copd` / `copd-c7-treatment-overview`
 - `med:psoriatic-arthritis-medlineplus` / `psa-tx`
 - `med:scleroderma-nhs` / `scleroderma-nhs-c11`
@@ -1211,7 +1223,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-premature`
 - `med:vaginal-bleeding` / `vb-c4-treatment`
 
-## transplant (48 claims)
+## transplant (49 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
 - `med:heart-transplantation-medlineplus` / `ht-c1-donor`
 - `med:heart-transplantation-medlineplus` / `ht-c4-risks`
@@ -1235,6 +1247,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pancreas-transplantation-medlineplus` / `pancreas-transplantation-medlineplus-coverage`
 - `med:primary-biliary-cholangitis-nhs` / `pbc-transplant`
 - `med:primary-biliary-cholangitis-nhs` / `primary-biliary-cholangitis-nhs-coverage`
+- `med:steatotic-liver-disease-medlineplus` / `steatotic-liver-disease-medlineplus-c29`
 - `med:bone-marrow-transplantation-medlineplus` / `bmt-c2-define`
 - `med:bone-marrow-transplantation-medlineplus` / `bmt-c3-prep`
 - `med:organ-transplantation-medlineplus` / `ot-def`

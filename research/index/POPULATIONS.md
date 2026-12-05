@@ -769,7 +769,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (369 claims)
+## infants and babies (378 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -1117,6 +1117,15 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rh-incompatibility-medlineplus` / `rh-injection`
 - `med:rh-incompatibility-medlineplus` / `rh-baby`
 - `med:rh-incompatibility-medlineplus` / `rh-incompatibility-medlineplus-coverage`
+- `med:stillbirth-medlineplus` / `stillbirth-medlineplus-c8`
+- `med:stillbirth-medlineplus` / `stillbirth-medlineplus-c11`
+- `med:stillbirth-nhs` / `stillbirth-nhs-c2`
+- `med:stillbirth-nhs` / `stillbirth-nhs-c3`
+- `med:stillbirth-nhs` / `stillbirth-nhs-c5`
+- `med:stillbirth-nhs` / `stillbirth-nhs-c6`
+- `med:stillbirth-nhs` / `stillbirth-nhs-c7`
+- `med:stillbirth-nhs` / `stillbirth-nhs-c8`
+- `med:stillbirth-nhs` / `stillbirth-nhs-c9`
 - `med:teenage-pregnancy` / `tp-c1-risk`
 - `med:teenage-pregnancy` / `tp-c4-baby`
 - `med:pneumonia` / `pn-c2-symptoms`
@@ -1548,7 +1557,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
 - `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
 
-## pregnancy (361 claims)
+## pregnancy (367 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1848,6 +1857,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rh-incompatibility-medlineplus` / `rh-disease`
 - `med:rh-incompatibility-medlineplus` / `rh-injection`
 - `med:rh-incompatibility-medlineplus` / `rh-incompatibility-medlineplus-coverage`
+- `med:stillbirth-medlineplus` / `stillbirth-medlineplus-c1`
+- `med:stillbirth-medlineplus` / `stillbirth-medlineplus-c6`
+- `med:stillbirth-medlineplus` / `stillbirth-medlineplus-c7`
+- `med:stillbirth-medlineplus` / `stillbirth-medlineplus-c10`
+- `med:stillbirth-medlineplus` / `stillbirth-medlineplus-coverage`
+- `med:stillbirth-nhs` / `stillbirth-nhs-c3`
 - `med:teenage-pregnancy` / `tp-c1-risk`
 - `med:teenage-pregnancy` / `tp-c3-bp`
 - `med:asthma` / `ast-g-not-covered-phase3`
@@ -1911,7 +1926,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-ivf`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (293 claims)
+## women (295 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
@@ -1951,6 +1966,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bowel-incontinence-medlineplus` / `bi-c4-women`
 - `med:indigestion-medlineplus-nhs` / `ind-n-pregnant`
 - `med:irritable-bowel-syndrome` / `ibs-c2-who-is-affected`
+- `med:steatotic-liver-disease-medlineplus` / `steatotic-liver-disease-medlineplus-c14`
 - `med:androgen-insensitivity-syndrome-nhs` / `ais-c2-genitals`
 - `med:androgen-insensitivity-syndrome-nhs` / `ais-c4-genetic`
 - `med:differences-in-sex-development-nhs` / `dsd-c7-female`
@@ -2106,6 +2122,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:preterm-birth` / `pb-g2-consider-progesterone`
 - `med:preterm-birth` / `pb-g3-speculum-p-prom`
 - `med:preterm-labour` / `pl-c4-advice`
+- `med:stillbirth-medlineplus` / `stillbirth-medlineplus-c11`
 - `med:lupus-medlineplus-nhs` / `lup-m-who`
 - `med:scleroderma-medlineplus` / `scleroderma-medlineplus-c10`
 - `med:scleroderma-medlineplus` / `scleroderma-medlineplus-c11`

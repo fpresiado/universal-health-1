@@ -7051,14 +7051,49 @@
    "title": "Stammering"
   },
   {
+   "file": "research/records/infectious-disease/med-staphylococcal-infections-medlineplus.json",
+   "record": "med:staphylococcal-infections-medlineplus",
+   "title": "Staphylococcal infections"
+  },
+  {
+   "file": "research/records/infectious-disease/med-staphylococcal-infections-nhs.json",
+   "record": "med:staphylococcal-infections-nhs",
+   "title": "Staphylococcal infections"
+  },
+  {
    "file": "research/records/cardiovascular/med-statins.json",
    "record": "med:statins",
    "title": "Statins"
   },
   {
+   "file": "research/records/gastrointestinal/med-steatotic-liver-disease-medlineplus.json",
+   "record": "med:steatotic-liver-disease-medlineplus",
+   "title": "Steatotic liver disease"
+  },
+  {
+   "file": "research/records/genetics/med-stem-cells-medlineplus.json",
+   "record": "med:stem-cells-medlineplus",
+   "title": "Stem cells"
+  },
+  {
    "file": "research/records/immunology-allergy/med-steroids.json",
    "record": "med:steroids",
    "title": "Steroids (corticosteroids)"
+  },
+  {
+   "file": "research/records/dermatology/med-stevens-johnson-syndrome-nhs.json",
+   "record": "med:stevens-johnson-syndrome-nhs",
+   "title": "Stevens-Johnson syndrome"
+  },
+  {
+   "file": "research/records/reproductive-maternal-neonatal/med-stillbirth-medlineplus.json",
+   "record": "med:stillbirth-medlineplus",
+   "title": "Stillbirth"
+  },
+  {
+   "file": "research/records/reproductive-maternal-neonatal/med-stillbirth-nhs.json",
+   "record": "med:stillbirth-nhs",
+   "title": "Stillbirth"
   },
   {
    "file": "research/records/oncology/med-stomach-cancer-medlineplus.json",
@@ -10074,9 +10109,27 @@
    "shared_sources": []
   },
   {
+   "a": "med:staphylococcal-infections-medlineplus",
+   "b": "med:staphylococcal-infections-nhs",
+   "reason": "duplicate topic; both kept (X-400)",
+   "shared_sources": []
+  },
+  {
    "a": "med:statins",
    "b": "med:cholesterol-medicines",
    "reason": "duplicate topic; both kept (X-14)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:steatotic-liver-disease-medlineplus",
+   "b": "med:non-alcoholic-fatty-liver-disease-nhs",
+   "reason": "related topic; cross-reference only (X-402)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:stillbirth-medlineplus",
+   "b": "med:stillbirth-nhs",
+   "reason": "duplicate topic; both kept (X-401)",
    "shared_sources": []
   },
   {
@@ -10281,6 +10334,10 @@
    {
     "claim": "slapped-cheek-syndrome-nhs-coverage",
     "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "staphylococcal-infections-nhs-c9",
+    "record": "med:staphylococcal-infections-nhs"
    },
    {
     "claim": "tb-c9-emergency",
@@ -10493,6 +10550,10 @@
    {
     "claim": "ps-c7-when-to-seek-help",
     "record": "med:psoriasis"
+   },
+   {
+    "claim": "stevens-johnson-syndrome-nhs-c7",
+    "record": "med:stevens-johnson-syndrome-nhs"
    },
    {
     "claim": "broken-nose-nhs-coverage",
@@ -10741,6 +10802,10 @@
     "record": "med:psoriasis"
    },
    {
+    "claim": "stevens-johnson-syndrome-nhs-c7",
+    "record": "med:stevens-johnson-syndrome-nhs"
+   },
+   {
     "claim": "lar-n-999",
     "record": "med:laryngitis-nhs"
    },
@@ -10909,6 +10974,10 @@
    {
     "claim": "erythema-multiforme-nhs-coverage",
     "record": "med:erythema-multiforme-nhs"
+   },
+   {
+    "claim": "stevens-johnson-syndrome-nhs-coverage",
+    "record": "med:stevens-johnson-syndrome-nhs"
    },
    {
     "claim": "tonsillitis-nhs-coverage",
@@ -11764,6 +11833,7 @@
    "med:skin-cyst-nhs",
    "med:skin-pigmentation-disorders-medlineplus",
    "med:skin-tags-nhs",
+   "med:stevens-johnson-syndrome-nhs",
    "med:tungiasis-who",
    "med:varicose-eczema-nhs"
   ],
@@ -12029,6 +12099,7 @@
    "med:reflux-in-children",
    "med:reflux-in-infants",
    "med:salmonella-who",
+   "med:steatotic-liver-disease-medlineplus",
    "med:stomach-ulcer-nhs",
    "med:umbilical-hernia-nhs"
   ],
@@ -12048,7 +12119,8 @@
    "med:genetic-disorders-medlineplus",
    "med:genetic-testing-medlineplus",
    "med:klinefelter-syndrome-medlineplus-nhs",
-   "med:marfan-syndrome-medlineplus-nhs"
+   "med:marfan-syndrome-medlineplus-nhs",
+   "med:stem-cells-medlineplus"
   ],
   "geriatric": [
    "med:ageing-and-health",
@@ -12368,6 +12440,8 @@
    "med:smallpox-medlineplus",
    "med:soil-transmitted-helminth-who",
    "med:sporotrichosis-who",
+   "med:staphylococcal-infections-medlineplus",
+   "med:staphylococcal-infections-nhs",
    "med:syphilis-medlineplus-nhs-who",
    "med:taeniasis-cysticercosis-who",
    "med:toxic-shock-syndrome",
@@ -12988,6 +13062,8 @@
    "med:preterm-birth",
    "med:preterm-labour",
    "med:rh-incompatibility-medlineplus",
+   "med:stillbirth-medlineplus",
+   "med:stillbirth-nhs",
    "med:teenage-pregnancy"
   ],
   "respiratory": [
@@ -14033,6 +14109,12 @@
    {
     "claim": "t2-g1-committee-glp1-add-on",
     "record": "med:diabetes-type-2"
+   }
+  ],
+  "methicillin": [
+   {
+    "claim": "staphylococcal-infections-medlineplus-c20",
+    "record": "med:staphylococcal-infections-medlineplus"
    }
   ],
   "morphine": [
@@ -18867,6 +18949,42 @@
     "record": "med:rh-incompatibility-medlineplus"
    },
    {
+    "claim": "stillbirth-medlineplus-c8",
+    "record": "med:stillbirth-medlineplus"
+   },
+   {
+    "claim": "stillbirth-medlineplus-c11",
+    "record": "med:stillbirth-medlineplus"
+   },
+   {
+    "claim": "stillbirth-nhs-c2",
+    "record": "med:stillbirth-nhs"
+   },
+   {
+    "claim": "stillbirth-nhs-c3",
+    "record": "med:stillbirth-nhs"
+   },
+   {
+    "claim": "stillbirth-nhs-c5",
+    "record": "med:stillbirth-nhs"
+   },
+   {
+    "claim": "stillbirth-nhs-c6",
+    "record": "med:stillbirth-nhs"
+   },
+   {
+    "claim": "stillbirth-nhs-c7",
+    "record": "med:stillbirth-nhs"
+   },
+   {
+    "claim": "stillbirth-nhs-c8",
+    "record": "med:stillbirth-nhs"
+   },
+   {
+    "claim": "stillbirth-nhs-c9",
+    "record": "med:stillbirth-nhs"
+   },
+   {
     "claim": "tp-c1-risk",
     "record": "med:teenage-pregnancy"
    },
@@ -21773,6 +21891,30 @@
     "record": "med:rh-incompatibility-medlineplus"
    },
    {
+    "claim": "stillbirth-medlineplus-c1",
+    "record": "med:stillbirth-medlineplus"
+   },
+   {
+    "claim": "stillbirth-medlineplus-c6",
+    "record": "med:stillbirth-medlineplus"
+   },
+   {
+    "claim": "stillbirth-medlineplus-c7",
+    "record": "med:stillbirth-medlineplus"
+   },
+   {
+    "claim": "stillbirth-medlineplus-c10",
+    "record": "med:stillbirth-medlineplus"
+   },
+   {
+    "claim": "stillbirth-medlineplus-coverage",
+    "record": "med:stillbirth-medlineplus"
+   },
+   {
+    "claim": "stillbirth-nhs-c3",
+    "record": "med:stillbirth-nhs"
+   },
+   {
     "claim": "tp-c1-risk",
     "record": "med:teenage-pregnancy"
    },
@@ -22177,6 +22319,10 @@
    {
     "claim": "ibs-c2-who-is-affected",
     "record": "med:irritable-bowel-syndrome"
+   },
+   {
+    "claim": "steatotic-liver-disease-medlineplus-c14",
+    "record": "med:steatotic-liver-disease-medlineplus"
    },
    {
     "claim": "ais-c2-genitals",
@@ -22797,6 +22943,10 @@
    {
     "claim": "pl-c4-advice",
     "record": "med:preterm-labour"
+   },
+   {
+    "claim": "stillbirth-medlineplus-c11",
+    "record": "med:stillbirth-medlineplus"
    },
    {
     "claim": "lup-m-who",
@@ -25070,6 +25220,15 @@
    "title": "Skin tags"
   },
   {
+   "claims": 14,
+   "file": "research/records/dermatology/med-stevens-johnson-syndrome-nhs.json",
+   "folder": "dermatology",
+   "id": "med:stevens-johnson-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Stevens-Johnson syndrome"
+  },
+  {
    "claims": 9,
    "file": "research/records/dermatology/med-tungiasis-who.json",
    "folder": "dermatology",
@@ -27275,6 +27434,15 @@
    "title": "Salmonella (non-typhoidal) (WHO fact sheet)"
   },
   {
+   "claims": 34,
+   "file": "research/records/gastrointestinal/med-steatotic-liver-disease-medlineplus.json",
+   "folder": "gastrointestinal",
+   "id": "med:steatotic-liver-disease-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Steatotic liver disease"
+  },
+  {
    "claims": 9,
    "file": "research/records/gastrointestinal/med-stomach-ulcer-nhs.json",
    "folder": "gastrointestinal",
@@ -27435,6 +27603,15 @@
    "proposed_folder": null,
    "sources": 2,
    "title": "Marfan syndrome (MedlinePlus, NHS)"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/genetics/med-stem-cells-medlineplus.json",
+   "folder": "genetics",
+   "id": "med:stem-cells-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Stem cells"
   },
   {
    "claims": 7,
@@ -30144,6 +30321,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Sporotrichosis (WHO fact sheet)"
+  },
+  {
+   "claims": 22,
+   "file": "research/records/infectious-disease/med-staphylococcal-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:staphylococcal-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Staphylococcal infections"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/infectious-disease/med-staphylococcal-infections-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:staphylococcal-infections-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Staphylococcal infections"
   },
   {
    "claims": 9,
@@ -35330,6 +35525,24 @@
    "title": "Rh incompatibility (MedlinePlus)"
   },
   {
+   "claims": 12,
+   "file": "research/records/reproductive-maternal-neonatal/med-stillbirth-medlineplus.json",
+   "folder": "reproductive-maternal-neonatal",
+   "id": "med:stillbirth-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Stillbirth"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/reproductive-maternal-neonatal/med-stillbirth-nhs.json",
+   "folder": "reproductive-maternal-neonatal",
+   "id": "med:stillbirth-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Stillbirth"
+  },
+  {
    "claims": 5,
    "file": "research/records/reproductive-maternal-neonatal/med-teenage-pregnancy.json",
    "folder": "reproductive-maternal-neonatal",
@@ -37461,6 +37674,10 @@
     "record": "med:skin-pigmentation-disorders-medlineplus"
    },
    {
+    "claim": "stevens-johnson-syndrome-nhs-c6",
+    "record": "med:stevens-johnson-syndrome-nhs"
+   },
+   {
     "claim": "ibs-c6-mites",
     "record": "med:insect-bites-and-stings"
    },
@@ -37527,6 +37744,10 @@
    {
     "claim": "sh-c5-symptoms",
     "record": "med:shingles-who"
+   },
+   {
+    "claim": "staphylococcal-infections-nhs-c4",
+    "record": "med:staphylococcal-infections-nhs"
    },
    {
     "claim": "por-skin",
@@ -37735,6 +37956,10 @@
     "record": "med:pneumocystis-infections-medlineplus"
    },
    {
+    "claim": "staphylococcal-infections-medlineplus-c14",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -37819,6 +38044,10 @@
    {
     "claim": "sep-c4-signs",
     "record": "med:sepsis"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c15",
+    "record": "med:staphylococcal-infections-medlineplus"
    },
    {
     "claim": "tb-c4-symptoms",
@@ -37993,6 +38222,10 @@
     "record": "med:cystic-fibrosis"
    },
    {
+    "claim": "stevens-johnson-syndrome-nhs-c4",
+    "record": "med:stevens-johnson-syndrome-nhs"
+   },
+   {
     "claim": "lar-n-sym",
     "record": "med:laryngitis-nhs"
    },
@@ -38087,6 +38320,10 @@
    {
     "claim": "rsv-tx",
     "record": "med:respiratory-syncytial-virus-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c14",
+    "record": "med:staphylococcal-infections-medlineplus"
    },
    {
     "claim": "tb-c1-definition-transmission",
@@ -38237,6 +38474,14 @@
    {
     "claim": "salmonella-infections-medlineplus-c4",
     "record": "med:salmonella-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c13",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c15",
+    "record": "med:staphylococcal-infections-medlineplus"
    },
    {
     "claim": "pnd-sym-other",
@@ -38893,6 +39138,10 @@
     "record": "med:smallpox-medlineplus"
    },
    {
+    "claim": "staphylococcal-infections-medlineplus-c12",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -39497,6 +39746,22 @@
    {
     "claim": "smallpox-medlineplus-c7",
     "record": "med:smallpox-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c12",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c13",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c14",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c15",
+    "record": "med:staphylococcal-infections-medlineplus"
    },
    {
     "claim": "tb-c4-symptoms",
@@ -40329,6 +40594,14 @@
     "record": "med:gilberts-syndrome-nhs"
    },
    {
+    "claim": "steatotic-liver-disease-medlineplus-c20",
+    "record": "med:steatotic-liver-disease-medlineplus"
+   },
+   {
+    "claim": "steatotic-liver-disease-medlineplus-c20",
+    "record": "med:steatotic-liver-disease-medlineplus"
+   },
+   {
     "claim": "g6-c6-sym",
     "record": "med:g6pd-deficiency-medlineplus"
    },
@@ -40699,6 +40972,10 @@
     "record": "med:salmonella-infections-medlineplus"
    },
    {
+    "claim": "staphylococcal-infections-medlineplus-c13",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
     "claim": "oou-c1-types",
     "record": "med:opioids-and-opioid-use-disorder"
    },
@@ -41005,6 +41282,10 @@
    {
     "claim": "skin-abscess-nhs-c7",
     "record": "med:skin-abscess-nhs"
+   },
+   {
+    "claim": "stevens-johnson-syndrome-nhs-c4",
+    "record": "med:stevens-johnson-syndrome-nhs"
    },
    {
     "claim": "tun-c2-symptoms",
@@ -41501,6 +41782,14 @@
    {
     "claim": "smallpox-medlineplus-c7",
     "record": "med:smallpox-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c11",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c14",
+    "record": "med:staphylococcal-infections-medlineplus"
    },
    {
     "claim": "tri-c6-nhs-symptoms",
@@ -43115,6 +43404,10 @@
     "record": "med:scabies-medlineplus-nhs-who"
    },
    {
+    "claim": "stevens-johnson-syndrome-nhs-c5",
+    "record": "med:stevens-johnson-syndrome-nhs"
+   },
+   {
     "claim": "pi-c2-rash",
     "record": "med:poison-ivy-oak-sumac"
    },
@@ -43411,6 +43704,10 @@
     "record": "med:smallpox-medlineplus"
    },
    {
+    "claim": "staphylococcal-infections-medlineplus-c15",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -43591,6 +43888,14 @@
     "record": "med:long-covid-medlineplus-nhs"
    },
    {
+    "claim": "staphylococcal-infections-medlineplus-c12",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c14",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
     "claim": "ab-c2-symptoms",
     "record": "med:acute-bronchitis-medlineplus"
    },
@@ -43643,6 +43948,10 @@
    {
     "claim": "pr-flu",
     "record": "med:pityriasis-rosea-nhs"
+   },
+   {
+    "claim": "stevens-johnson-syndrome-nhs-c4",
+    "record": "med:stevens-johnson-syndrome-nhs"
    },
    {
     "claim": "lar-n-sym",
@@ -43949,6 +44258,10 @@
    {
     "claim": "skin-infections-medlineplus-c8",
     "record": "med:skin-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c11",
+    "record": "med:staphylococcal-infections-medlineplus"
    },
    {
     "claim": "sports-injuries-medlineplus-c7",
@@ -44501,6 +44814,14 @@
     "record": "med:salmonella-infections-medlineplus"
    },
    {
+    "claim": "staphylococcal-infections-medlineplus-c13",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c15",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -44617,6 +44938,10 @@
    {
     "claim": "pan-sym",
     "record": "med:pancreatitis-medlineplus"
+   },
+   {
+    "claim": "steatotic-liver-disease-medlineplus-c23",
+    "record": "med:steatotic-liver-disease-medlineplus"
    },
    {
     "claim": "hc-c5-sym",
@@ -50163,6 +50488,10 @@
     "record": "med:primary-biliary-cholangitis-nhs"
    },
    {
+    "claim": "steatotic-liver-disease-medlineplus-c22",
+    "record": "med:steatotic-liver-disease-medlineplus"
+   },
+   {
     "claim": "mast-n-diag",
     "record": "med:mastocytosis-nhs"
    },
@@ -50995,6 +51324,10 @@
     "record": "med:sporotrichosis-who"
    },
    {
+    "claim": "staphylococcal-infections-medlineplus-c17",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
     "claim": "pers-c1-def",
     "record": "med:personality-disorders-medlineplus"
    }
@@ -51585,6 +51918,10 @@
     "record": "med:preterm-birth"
    },
    {
+    "claim": "stillbirth-medlineplus-c5",
+    "record": "med:stillbirth-medlineplus"
+   },
+   {
     "claim": "pidn-tests",
     "record": "med:pelvic-inflammatory-disease-nhs"
    },
@@ -51941,6 +52278,14 @@
    {
     "claim": "sep-c8-coverage",
     "record": "med:sepsis"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-coverage",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-nhs-c11",
+    "record": "med:staphylococcal-infections-nhs"
    },
    {
     "claim": "syp-c8-who-pregnancy",
@@ -52451,6 +52796,18 @@
    {
     "claim": "scarlet-fever-nhs-c16",
     "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c18",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c20",
+    "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "staphylococcal-infections-nhs-c1",
+    "record": "med:staphylococcal-infections-nhs"
    },
    {
     "claim": "syp-c3-early",
@@ -53339,6 +53696,10 @@
     "record": "med:pancreatitis-medlineplus"
    },
    {
+    "claim": "steatotic-liver-disease-medlineplus-c30",
+    "record": "med:steatotic-liver-disease-medlineplus"
+   },
+   {
     "claim": "kls-n-lifestyle",
     "record": "med:klinefelter-syndrome-medlineplus-nhs"
    },
@@ -53671,6 +54032,10 @@
    {
     "claim": "ibs-c5-diet-and-lifestyle",
     "record": "med:irritable-bowel-syndrome"
+   },
+   {
+    "claim": "steatotic-liver-disease-medlineplus-c32",
+    "record": "med:steatotic-liver-disease-medlineplus"
    },
    {
     "claim": "cf-c8-treat",
@@ -54021,6 +54386,10 @@
    {
     "claim": "medsafe-c3-mp-supplements",
     "record": "med:medication-safety-overview"
+   },
+   {
+    "claim": "steatotic-liver-disease-medlineplus-c33",
+    "record": "med:steatotic-liver-disease-medlineplus"
    },
    {
     "claim": "cat-c3-examples",
@@ -54469,6 +54838,10 @@
    {
     "claim": "nafld-risk",
     "record": "med:non-alcoholic-fatty-liver-disease-nhs"
+   },
+   {
+    "claim": "steatotic-liver-disease-medlineplus-c30",
+    "record": "med:steatotic-liver-disease-medlineplus"
    },
    {
     "claim": "ath-c6-nhs-risk",
@@ -55537,6 +55910,10 @@
     "record": "med:piles-haemorrhoids-nhs"
    },
    {
+    "claim": "steatotic-liver-disease-medlineplus-c28",
+    "record": "med:steatotic-liver-disease-medlineplus"
+   },
+   {
     "claim": "uh-n-surg",
     "record": "med:umbilical-hernia-nhs"
    },
@@ -55643,6 +56020,10 @@
    {
     "claim": "shingles-nhs-c25",
     "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "staphylococcal-infections-medlineplus-c19",
+    "record": "med:staphylococcal-infections-medlineplus"
    },
    {
     "claim": "bi-c4-treat",
@@ -56337,6 +56718,10 @@
     "record": "med:female-infertility-medlineplus"
    },
    {
+    "claim": "stillbirth-medlineplus-c9",
+    "record": "med:stillbirth-medlineplus"
+   },
+   {
     "claim": "copd-c7-treatment-overview",
     "record": "med:copd"
    },
@@ -56553,6 +56938,10 @@
    {
     "claim": "primary-biliary-cholangitis-nhs-coverage",
     "record": "med:primary-biliary-cholangitis-nhs"
+   },
+   {
+    "claim": "steatotic-liver-disease-medlineplus-c29",
+    "record": "med:steatotic-liver-disease-medlineplus"
    },
    {
     "claim": "bmt-c2-define",

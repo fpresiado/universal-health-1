@@ -2333,3 +2333,19 @@ Scope: the 6 records added in batch 43, 6 unique source URLs. Status by HTTP GET
 | https://www.nhs.uk/conditions/squint/ | 200 | 2026-10-28 | nhs JSON-LD dateModified |
 
 Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+## 52. Citation check, GAP2 batch 44 (agent A, 2026-12-05; pin 4a9be9f)
+
+Scope: the 7 records added in batch 44, 7 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://www.nhs.uk/conditions/stevens-johnson-syndrome/ | 200 | 2026-09-29 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/steatoticliverdisease.html | 200 | 2026-07-10 | medlineplus 'Last updated' |
+| https://medlineplus.gov/stemcells.html | 200 | 2025-05-29 | medlineplus 'Last updated' |
+| https://medlineplus.gov/staphylococcalinfections.html | 200 | 2023-11-08 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/staphylococcal-infections/ | 200 | 2025-06-02 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/stillbirth.html | 200 | 2025-07-17 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/stillbirth/ | 200 | 2026-05-19 | nhs JSON-LD dateModified |
+
+Result: 7 of 7 URLs HTTP 200, dates recorded. No link failures.

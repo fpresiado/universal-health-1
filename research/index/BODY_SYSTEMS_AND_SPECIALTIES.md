@@ -160,7 +160,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sugars-dental-caries-who`
 - `med:temporomandibular-disorder-nhs`
 
-## dermatology (66)
+## dermatology (67)
 - `med:acanthosis-nigricans-nhs`
 - `med:acne`
 - `med:actinic-keratoses-nhs`
@@ -225,6 +225,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:skin-cyst-nhs`
 - `med:skin-pigmentation-disorders-medlineplus`
 - `med:skin-tags-nhs`
+- `med:stevens-johnson-syndrome-nhs`
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
@@ -446,7 +447,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:liver-transplantation-medlineplus`
 - `med:malabsorption-syndromes-medlineplus`
 
-## gastrointestinal (45)
+## gastrointestinal (46)
 - `med:appendicitis`
 - `med:coeliac-disease`
 - `med:diarrhoea`
@@ -490,10 +491,11 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:reflux-in-children`
 - `med:reflux-in-infants`
 - `med:salmonella-who`
+- `med:steatotic-liver-disease-medlineplus`
 - `med:stomach-ulcer-nhs`
 - `med:umbilical-hernia-nhs`
 
-## genetics (16)
+## genetics (17)
 - `med:albinism-nhs`
 - `med:alpha-1-antitrypsin-deficiency-medlineplus`
 - `med:androgen-insensitivity-syndrome-nhs`
@@ -510,6 +512,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:genetic-testing-medlineplus`
 - `med:klinefelter-syndrome-medlineplus-nhs`
 - `med:marfan-syndrome-medlineplus-nhs`
+- `med:stem-cells-medlineplus`
 
 ## geriatric (13)
 - `med:ageing-and-health`
@@ -644,7 +647,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (198)
+## infectious-disease (200)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -829,6 +832,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:smallpox-medlineplus`
 - `med:soil-transmitted-helminth-who`
 - `med:sporotrichosis-who`
+- `med:staphylococcal-infections-medlineplus`
+- `med:staphylococcal-infections-nhs`
 - `med:syphilis-medlineplus-nhs-who`
 - `med:taeniasis-cysticercosis-who`
 - `med:toxic-shock-syndrome`
@@ -1405,7 +1410,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:nephrotic-syndrome`
 - `med:urinary-tract-infection`
 
-## reproductive-maternal-neonatal (44)
+## reproductive-maternal-neonatal (46)
 - `med:abortion`
 - `med:adolescent-pregnancy`
 - `med:antenatal-care`
@@ -1449,6 +1454,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:preterm-birth`
 - `med:preterm-labour`
 - `med:rh-incompatibility-medlineplus`
+- `med:stillbirth-medlineplus`
+- `med:stillbirth-nhs`
 - `med:teenage-pregnancy`
 
 ## respiratory (12)
