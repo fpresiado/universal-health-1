@@ -433,7 +433,7 @@ Folders are the classification used by the records. Each folder is listed with i
 ## epidemiology (1)
 - `med:top-10-causes-of-death-who`
 
-## gastroenterology (33)
+## gastroenterology (35)
 - `med:abdominal-pain-medlineplus`
 - `med:achalasia-nhs`
 - `med:acute-cholecystitis-nhs`
@@ -467,6 +467,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:liver-diseases-medlineplus`
 - `med:liver-transplantation-medlineplus`
 - `med:malabsorption-syndromes-medlineplus`
+- `med:ulcerative-colitis-medlineplus`
+- `med:ulcerative-colitis-nhs`
 
 ## gastrointestinal (46)
 - `med:appendicitis`
@@ -516,7 +518,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:stomach-ulcer-nhs`
 - `med:umbilical-hernia-nhs`
 
-## genetics (18)
+## genetics (20)
 - `med:albinism-nhs`
 - `med:alpha-1-antitrypsin-deficiency-medlineplus`
 - `med:androgen-insensitivity-syndrome-nhs`
@@ -535,6 +537,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:marfan-syndrome-medlineplus-nhs`
 - `med:stem-cells-medlineplus`
 - `med:tay-sachs-disease-medlineplus`
+- `med:turner-syndrome-medlineplus`
+- `med:turner-syndrome-nhs`
 
 ## geriatric (13)
 - `med:ageing-and-health`
@@ -673,7 +677,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (210)
+## infectious-disease (212)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -877,6 +881,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tuberculosis`
 - `med:tuberculosis-medlineplus`
 - `med:typhoid`
+- `med:typhoid-fever-nhs`
+- `med:typhus-nhs`
 - `med:vector-borne-diseases-who`
 - `med:west-nile-virus-medlineplus-who`
 - `med:whooping-cough`
@@ -1468,7 +1474,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:nephrotic-syndrome`
 - `med:urinary-tract-infection`
 
-## reproductive-maternal-neonatal (46)
+## reproductive-maternal-neonatal (47)
 - `med:abortion`
 - `med:adolescent-pregnancy`
 - `med:antenatal-care`
@@ -1515,6 +1521,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:stillbirth-medlineplus`
 - `med:stillbirth-nhs`
 - `med:teenage-pregnancy`
+- `med:twins-triplets-multiple-births-medlineplus`
 
 ## respiratory (12)
 - `med:asthma`
@@ -1577,7 +1584,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:home-care-services-medlineplus`
 - `med:homelessness-and-health-medlineplus`
 
-## substance-use (13)
+## substance-use (14)
 - `med:alcohol-medlineplus`
 - `med:alcohol-use-disorder-medlineplus`
 - `med:alcohol-use-disorder-treatment-medlineplus`
@@ -1591,6 +1598,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:quitting-smoking-medlineplus`
 - `med:smoking-and-youth-medlineplus`
 - `med:smoking-medlineplus`
+- `med:underage-drinking-medlineplus`
 
 ## symptoms (14)
 - `med:abdominal-pain-adults`

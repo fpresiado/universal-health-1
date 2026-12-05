@@ -2168,3 +2168,17 @@ Sample: five claims drawn with seed 55 over the non-coverage claims of the six b
 | 55 | med-triglycerides-medlineplus | triglycerides-medlineplus-c8 | MedlinePlus says triglyceride levels are measured in milligrams per deciliter (mg/dL). | "Triglyceride levels are measured in milligrams per deciliter (mg/dL)." | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 56. Fidelity sample, GAP2 batch 56 (agent A, 2026-12-05; pin 7b515f8)
+
+Sample: five claims drawn with seed 56 over the non-coverage claims of the eight batch 56 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 56 | med-twins-triplets-multiple-births-medlineplus | twins-triplets-multiple-births-medlineplus-c3 | MedlinePlus says a family history of twins also makes multiples more likely. | "A family history of twins also makes multiples more likely." | faithful |
+| 56 | med-ulcerative-colitis-medlineplus | ulcerative-colitis-medlineplus-c2 | MedlinePlus says UC is one of a group of diseases called inflammatory bowel disease. | "It is one of a group of diseases called inflammatory bowel disease." | faithful |
+| 56 | med-typhus-nhs | typhus-nhs-c7 | NHS says typhus is mainly found in parts of Africa, South America and Asia. | "Typhus is mainly found in parts of Africa, South America and Asia, especially in places where:" | faithful |
+| 56 | med-underage-drinking-medlineplus | underage-drinking-medlineplus-c4 | MedlinePlus says drinking by young people can lead to poor decisions about engaging in risky behavior, such as drinking and driving or unprotected sex. | "Can lead to poor decisions about engaging in risky behavior, such as drinking and driving or unprotected sex" | faithful |
+| 56 | med-typhus-nhs | typhus-nhs-c13 | NHS says antibiotics are used to treat a typhus infection. | "Antibiotics are used to treat a typhus infection." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

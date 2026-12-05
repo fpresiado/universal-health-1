@@ -56,7 +56,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (62 claims)
+## blood test (63 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -79,6 +79,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stomach-ulcer-nhs` / `su-tests`
 - `med:klinefelter-syndrome-medlineplus-nhs` / `kls-n-test`
 - `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c9`
+- `med:turner-syndrome-medlineplus` / `turner-syndrome-medlineplus-c8`
 - `med:g6pd-deficiency-medlineplus` / `g6-c7-test`
 - `med:low-white-blood-cell-count-nhs` / `lwbc-n-test`
 - `med:bone-infections-medlineplus` / `bi-c5-tests`
@@ -120,7 +121,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause` / `men-c2-fsh`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-dx`
 
-## blood tests (70 claims)
+## blood tests (71 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -141,6 +142,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acute-pancreatitis-nhs` / `ap-c3-diagnosis`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c4-dx`
 - `med:crohns-disease-medlineplus-nhs` / `crohn-n-c12-dx`
+- `med:ulcerative-colitis-medlineplus` / `ulcerative-colitis-medlineplus-c8`
 - `med:gilberts-syndrome-nhs` / `gil-n-dx`
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
 - `med:primary-biliary-cholangitis-nhs` / `pbc-dx`
@@ -218,13 +220,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c17`
 - `med:copd` / `copd-c6-diagnosis`
 
-## colonoscopy (10 claims)
+## colonoscopy (11 claims)
 - `med:bowel-polyps-nhs` / `bp-c3-found`
 - `med:bowel-polyps-nhs` / `bp-c6-colonoscopy`
 - `med:colonic-polyps-medlineplus` / `cpo-c5-colonoscopy`
 - `med:colonoscopy-medlineplus` / `colo-c1-define`
 - `med:colonoscopy-medlineplus` / `colo-c3-extent`
 - `med:colonoscopy-medlineplus` / `colo-c4-virtual`
+- `med:ulcerative-colitis-medlineplus` / `ulcerative-colitis-medlineplus-c8`
 - `med:gastrointestinal-bleeding` / `gib-c4-colonoscopy`
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
 - `med:bowel-cancer` / `bo-c5b-us-tests`

@@ -465,4 +465,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:trigeminal-neuralgia-medlineplus` ↔ `med:trigeminal-neuralgia-nhs` — duplicate topic; both kept (X-427)
 - `med:trigger-finger-nhs` ↔ `med:finger-injuries-and-disorders-medlineplus` — related topic; cross-reference only (X-431)
 - `med:tuberculosis-medlineplus` ↔ `med:tuberculosis` — duplicate topic; both kept (X-430)
+- `med:turner-syndrome-medlineplus` ↔ `med:turner-syndrome-nhs` — duplicate topic; both kept (X-433)
+- `med:typhoid-fever-nhs` ↔ `med:typhus-nhs` — related topic; cross-reference only (X-434)
+- `med:ulcerative-colitis-medlineplus` ↔ `med:ulcerative-colitis-nhs` — duplicate topic; both kept (X-432)
 - `med:urinary-incontinence-nhs` ↔ `med:bowel-incontinence-nhs` — related topic; cross-reference only (X-165)

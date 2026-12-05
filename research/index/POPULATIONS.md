@@ -133,7 +133,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (688 claims)
+## children (693 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -364,6 +364,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cyclical-vomiting-syndrome-nhs` / `cvs-c6-adults`
 - `med:liver-transplantation-medlineplus` / `lt-m-child`
 - `med:liver-transplantation-medlineplus` / `liver-transplantation-medlineplus-coverage`
+- `med:ulcerative-colitis-medlineplus` / `ulcerative-colitis-medlineplus-c6`
 - `med:diarrhoea` / `dia-c1-definition`
 - `med:diarrhoea` / `dia-c2-burden-children`
 - `med:diarrhoea` / `dia-c3-causes`
@@ -400,6 +401,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c5`
 - `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c7`
 - `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c8`
+- `med:turner-syndrome-nhs` / `turner-syndrome-nhs-c8`
+- `med:turner-syndrome-nhs` / `turner-syndrome-nhs-c11`
 - `med:ageing-and-health` / `ag-c1-population-change`
 - `med:ageing-and-health` / `age-g-not-covered-phase3`
 - `med:dementia` / `dem-g-not-covered-phase3`
@@ -808,6 +811,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:e-cigarettes-medlineplus` / `ecig-c7-harm`
 - `med:smoking-medlineplus` / `smoking-medlineplus-c17`
 - `med:smoking-medlineplus` / `smoking-medlineplus-c21`
+- `med:underage-drinking-medlineplus` / `underage-drinking-medlineplus-c12`
+- `med:underage-drinking-medlineplus` / `underage-drinking-medlineplus-c13`
 - `med:fever-medlineplus` / `fev-c7-aspirin`
 - `med:acupuncture-chronic-pain` / `acu-g-not-covered-phase3`
 - `med:curcumin-turmeric` / `cur-g-not-covered-phase3`
@@ -823,7 +828,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (386 claims)
+## infants and babies (391 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -973,6 +978,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:umbilical-hernia-nhs` / `uh-n-size`
 - `med:androgen-insensitivity-syndrome-nhs` / `ais-c3-discovery`
 - `med:tay-sachs-disease-medlineplus` / `tay-sachs-disease-medlineplus-c2`
+- `med:turner-syndrome-nhs` / `turner-syndrome-nhs-c11`
 - `med:sickle-cell-disease-medlineplus-nhs-who` / `sickle-cell-disease-medlineplus-nhs-who-coverage`
 - `med:violence-against-children` / `vac-c4-types`
 - `med:medical-ethics-medlineplus` / `eth-m-genetic`
@@ -1190,6 +1196,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stillbirth-nhs` / `stillbirth-nhs-c9`
 - `med:teenage-pregnancy` / `tp-c1-risk`
 - `med:teenage-pregnancy` / `tp-c4-baby`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c2`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c5`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c6`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c9`
 - `med:pneumonia` / `pn-c2-symptoms`
 - `med:pneumonia` / `pn-c3-at-risk-and-prevention`
 - `med:pneumonia` / `pn-c4-warning-signs`
@@ -1631,7 +1641,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
 - `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
 
-## pregnancy (377 claims)
+## pregnancy (383 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1709,6 +1719,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:indigestion-medlineplus-nhs` / `ind-n-pregnant`
 - `med:irritable-bowel-syndrome` / `irr-g-not-covered-phase3`
 - `med:androgen-insensitivity-syndrome-nhs` / `ais-c6-pregnancy`
+- `med:turner-syndrome-nhs` / `turner-syndrome-nhs-c9`
 - `med:ageing-and-health` / `age-g-not-covered-phase3`
 - `med:dementia` / `dem-g-not-covered-phase3`
 - `med:falls` / `fal-g-not-covered-phase3`
@@ -1947,6 +1958,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stillbirth-nhs` / `stillbirth-nhs-c3`
 - `med:teenage-pregnancy` / `tp-c1-risk`
 - `med:teenage-pregnancy` / `tp-c3-bp`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c4`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c5`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c6`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c9`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-coverage`
 - `med:asthma` / `ast-g-not-covered-phase3`
 - `med:copd` / `cop-g-not-covered-phase3`
 - `med:pneumonia` / `pne-g-not-covered-phase3`
@@ -2010,7 +2026,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-ivf`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (301 claims)
+## women (306 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
@@ -2212,6 +2228,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:preterm-birth` / `pb-g3-speculum-p-prom`
 - `med:preterm-labour` / `pl-c4-advice`
 - `med:stillbirth-medlineplus` / `stillbirth-medlineplus-c11`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c2`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c4`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c5`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c8`
+- `med:twins-triplets-multiple-births-medlineplus` / `twins-triplets-multiple-births-medlineplus-c9`
 - `med:lupus-medlineplus-nhs` / `lup-m-who`
 - `med:scleroderma-medlineplus` / `scleroderma-medlineplus-c10`
 - `med:scleroderma-medlineplus` / `scleroderma-medlineplus-c11`

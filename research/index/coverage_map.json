@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "6b4ec41",
+ "generated_from_commit": "7b515f8",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8726,8 +8726,10 @@
    "slug": "turner-syndrome",
    "name": "Turner syndrome",
    "url": "https://www.nhs.uk/conditions/turner-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:turner-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8766,8 +8768,10 @@
    "slug": "typhoid-fever",
    "name": "Typhoid fever",
    "url": "https://www.nhs.uk/conditions/typhoid-fever/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:typhoid-fever-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8778,8 +8782,10 @@
    "slug": "typhus",
    "name": "Typhus",
    "url": "https://www.nhs.uk/conditions/typhus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:typhus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8790,8 +8796,10 @@
    "slug": "ulcerative-colitis",
    "name": "Ulcerative colitis",
    "url": "https://www.nhs.uk/conditions/ulcerative-colitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ulcerative-colitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25724,8 +25732,10 @@
    "slug": "turnersyndrome",
    "name": "Turner Syndrome",
    "url": "https://medlineplus.gov/turnersyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:turner-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25736,8 +25746,10 @@
    "slug": "twinstripletsmultiplebirths",
    "name": "Twins, Triplets, Multiple Births",
    "url": "https://medlineplus.gov/twinstripletsmultiplebirths.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:twins-triplets-multiple-births-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25748,8 +25760,10 @@
    "slug": "ulcerativecolitis",
    "name": "Ulcerative Colitis",
    "url": "https://medlineplus.gov/ulcerativecolitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ulcerative-colitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25774,8 +25788,10 @@
    "slug": "underagedrinking",
    "name": "Underage Drinking",
    "url": "https://medlineplus.gov/underagedrinking.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:underage-drinking-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

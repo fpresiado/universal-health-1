@@ -2510,3 +2510,20 @@ Scope: the 6 records added in batch 55, 6 unique source URLs. Status by HTTP GET
 | https://medlineplus.gov/tuballigation.html | 200 | 2024-08-21 | medlineplus 'Last updated' |
 
 Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+## 64. Citation check, GAP2 batch 56 (agent A, 2026-12-05; pin 7b515f8)
+
+Scope: the 8 records added in batch 56, 8 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/ulcerativecolitis.html | 200 | 2024-11-14 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/ulcerative-colitis/ | 200 | 2026-11-03 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/turnersyndrome.html | 200 | 2024-01-25 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/turner-syndrome/ | 200 | 2026-07-29 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/typhoid-fever/ | 200 | 2025-07-04 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/typhus/ | 200 | 2023-08-02 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/twinstripletsmultiplebirths.html | 200 | 2024-07-29 | medlineplus 'Last updated' |
+| https://medlineplus.gov/underagedrinking.html | 200 | 2023-04-20 | medlineplus 'Last updated' |
+
+Result: 8 of 8 URLs HTTP 200, dates recorded. No link failures.

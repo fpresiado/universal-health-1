@@ -76,7 +76,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-ab`
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 
-## antibiotics (151 claims)
+## antibiotics (152 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-prev`
 - `med:rheumatic-fever-nhs` / `rf-return`
@@ -191,6 +191,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis-medlineplus` / `tuberculosis-medlineplus-c25`
 - `med:tuberculosis` / `tb-c1-definition-transmission`
 - `med:tuberculosis` / `tb-c7-treatment-overview`
+- `med:typhus-nhs` / `typhus-nhs-c13`
 - `med:kidney-infection-nhs` / `ki-n-gp`
 - `med:kidney-infection-nhs` / `ki-n-hosp`
 - `med:bronchitis-nhs` / `bro-c6-antibiotics`
@@ -696,7 +697,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-tests`
 
-## lifestyle changes (55 claims)
+## lifestyle changes (56 claims)
 - `med:blood-pressure-medicines` / `bpm-c3-medicine`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
 - `med:cholesterol-medicines` / `cm-c3-lifestyle`
@@ -718,6 +719,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bowel-incontinence-nhs` / `bin-c4-lifestyle`
 - `med:cirrhosis-medlineplus-nhs` / `cir-n-c7-life`
 - `med:liver-disease-nhs` / `ld-n-treat`
+- `med:ulcerative-colitis-nhs` / `ulcerative-colitis-nhs-c13`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c6-when-to-seek-help`
 - `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-linked`
 - `med:non-alcoholic-fatty-liver-disease-nhs` / `nafld-progress`
@@ -895,7 +897,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (372 claims)
+## surgery (374 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -992,6 +994,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:femoral-hernia-nhs` / `fher-c6-steps`
 - `med:malabsorption-syndromes-medlineplus` / `mal-m-surg`
 - `med:malabsorption-syndromes-medlineplus` / `malabsorption-syndromes-medlineplus-coverage`
+- `med:ulcerative-colitis-nhs` / `ulcerative-colitis-nhs-c11`
+- `med:ulcerative-colitis-nhs` / `ulcerative-colitis-nhs-coverage`
 - `med:appendicitis` / `app-c5-surgery`
 - `med:appendicitis` / `app-c7-coverage`
 - `med:diarrhoea` / `dia-c3-causes`
@@ -1321,7 +1325,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:st-johns-wort` / `sj-c3-documented-drug-interactions`
 
-## vaccination (42 claims)
+## vaccination (43 claims)
 - `med:congenital-anomalies` / `ca-c2-prevention`
 - `med:laryngitis-nhs` / `lar-n-cause`
 - `med:diarrhoea` / `dia-c6-prevention`
@@ -1356,6 +1360,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis` / `tb-g1-bcg-new-entrants`
 - `med:tuberculosis` / `tb-g2-bcg-contacts`
 - `med:tuberculosis` / `tb-g3-bcg-healthcare-workers`
+- `med:typhoid-fever-nhs` / `typhoid-fever-nhs-coverage`
 - `med:yellow-fever-nhs-who` / `yf-c3-vaccine`
 - `med:yellow-fever-nhs-who` / `yellow-fever-nhs-who-coverage`
 - `med:zoonoses-who` / `zoo-c5-prevent`
@@ -1365,7 +1370,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cervical-cancer` / `cc-c4-nhs-prevention`
 - `med:cervical-cancer-screening-medlineplus` / `cervical-cancer-screening-medlineplus-coverage`
 
-## vaccine (97 claims)
+## vaccine (100 claims)
 - `med:toddler-health` / `toddler-health-coverage`
 - `med:animal-bites` / `ab2-c5-rabies`
 - `med:animal-bites` / `animal-bites-coverage`
@@ -1452,7 +1457,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tick-borne-encephalitis-nhs` / `tick-borne-encephalitis-nhs-c16`
 - `med:tick-borne-encephalitis-nhs` / `tick-borne-encephalitis-nhs-coverage`
 - `med:tuberculosis` / `tb-c8-prevention-vaccine`
+- `med:typhoid-fever-nhs` / `typhoid-fever-nhs-c6`
+- `med:typhoid-fever-nhs` / `typhoid-fever-nhs-c7`
 - `med:typhoid` / `typ-c3-vaccine`
+- `med:typhus-nhs` / `typhus-nhs-c9`
 - `med:west-nile-virus-medlineplus-who` / `wnv-c8-notreat`
 - `med:yellow-fever-nhs-who` / `yf-c3-vaccine`
 - `med:yellow-fever-nhs-who` / `yf-c7-vaccine`

@@ -7646,6 +7646,21 @@
    "title": "Turmeric and curcumin: knee osteoarthritis evidence, traditional use and safety segments"
   },
   {
+   "file": "research/records/genetics/med-turner-syndrome-medlineplus.json",
+   "record": "med:turner-syndrome-medlineplus",
+   "title": "Turner syndrome"
+  },
+  {
+   "file": "research/records/genetics/med-turner-syndrome-nhs.json",
+   "record": "med:turner-syndrome-nhs",
+   "title": "Turner syndrome"
+  },
+  {
+   "file": "research/records/reproductive-maternal-neonatal/med-twins-triplets-multiple-births-medlineplus.json",
+   "record": "med:twins-triplets-multiple-births-medlineplus",
+   "title": "Twins, Triplets, Multiple Births"
+  },
+  {
    "file": "research/records/endocrine-metabolic/med-diabetes-type-1.json",
    "record": "med:diabetes-type-1",
    "title": "Type 1 diabetes: definition, causes, symptoms, diagnosis, treatment overview, diabetic ketoacidosis warning signs"
@@ -7656,9 +7671,29 @@
    "title": "Type 2 diabetes: definition, risk factors, symptoms, diagnosis, lifestyle and medicine overview, complications, emergency signs"
   },
   {
+   "file": "research/records/infectious-disease/med-typhoid-fever-nhs.json",
+   "record": "med:typhoid-fever-nhs",
+   "title": "Typhoid fever"
+  },
+  {
    "file": "research/records/infectious-disease/med-typhoid.json",
    "record": "med:typhoid",
    "title": "Typhoid: annual burden, symptoms and conjugate vaccine age (WHO)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-typhus-nhs.json",
+   "record": "med:typhus-nhs",
+   "title": "Typhus"
+  },
+  {
+   "file": "research/records/gastroenterology/med-ulcerative-colitis-medlineplus.json",
+   "record": "med:ulcerative-colitis-medlineplus",
+   "title": "Ulcerative colitis"
+  },
+  {
+   "file": "research/records/gastroenterology/med-ulcerative-colitis-nhs.json",
+   "record": "med:ulcerative-colitis-nhs",
+   "title": "Ulcerative colitis"
   },
   {
    "file": "research/records/gastrointestinal/med-umbilical-hernia-nhs.json",
@@ -7674,6 +7709,11 @@
    "file": "research/records/endocrine-metabolic/med-hypothyroidism.json",
    "record": "med:hypothyroidism",
    "title": "Underactive thyroid (hypothyroidism): definition, symptoms and NICE NG145 scope (NHS, NICE NG145)"
+  },
+  {
+   "file": "research/records/substance-use/med-underage-drinking-medlineplus.json",
+   "record": "med:underage-drinking-medlineplus",
+   "title": "Underage drinking"
   },
   {
    "file": "research/records/health-systems/med-universal-health-coverage-who.json",
@@ -10635,6 +10675,24 @@
    "shared_sources": []
   },
   {
+   "a": "med:turner-syndrome-medlineplus",
+   "b": "med:turner-syndrome-nhs",
+   "reason": "duplicate topic; both kept (X-433)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:typhoid-fever-nhs",
+   "b": "med:typhus-nhs",
+   "reason": "related topic; cross-reference only (X-434)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:ulcerative-colitis-medlineplus",
+   "b": "med:ulcerative-colitis-nhs",
+   "reason": "duplicate topic; both kept (X-432)",
+   "shared_sources": []
+  },
+  {
    "a": "med:urinary-incontinence-nhs",
    "b": "med:bowel-incontinence-nhs",
    "reason": "related topic; cross-reference only (X-165)",
@@ -12566,7 +12624,9 @@
    "med:liver-disease-nhs",
    "med:liver-diseases-medlineplus",
    "med:liver-transplantation-medlineplus",
-   "med:malabsorption-syndromes-medlineplus"
+   "med:malabsorption-syndromes-medlineplus",
+   "med:ulcerative-colitis-medlineplus",
+   "med:ulcerative-colitis-nhs"
   ],
   "gastrointestinal": [
    "med:appendicitis",
@@ -12634,7 +12694,9 @@
    "med:klinefelter-syndrome-medlineplus-nhs",
    "med:marfan-syndrome-medlineplus-nhs",
    "med:stem-cells-medlineplus",
-   "med:tay-sachs-disease-medlineplus"
+   "med:tay-sachs-disease-medlineplus",
+   "med:turner-syndrome-medlineplus",
+   "med:turner-syndrome-nhs"
   ],
   "geriatric": [
    "med:ageing-and-health",
@@ -12976,7 +13038,9 @@
    "med:trypanosomiasis-human-african-who",
    "med:tuberculosis-medlineplus",
    "med:tuberculosis",
+   "med:typhoid-fever-nhs",
    "med:typhoid",
+   "med:typhus-nhs",
    "med:vector-borne-diseases-who",
    "med:west-nile-virus-medlineplus-who",
    "med:whooping-cough",
@@ -13614,7 +13678,8 @@
    "med:rh-incompatibility-medlineplus",
    "med:stillbirth-medlineplus",
    "med:stillbirth-nhs",
-   "med:teenage-pregnancy"
+   "med:teenage-pregnancy",
+   "med:twins-triplets-multiple-births-medlineplus"
   ],
   "respiratory": [
    "med:asthma-children-medlineplus",
@@ -13690,7 +13755,8 @@
    "med:methamphetamine-medlineplus",
    "med:quitting-smoking-medlineplus",
    "med:smoking-and-youth-medlineplus",
-   "med:smoking-medlineplus"
+   "med:smoking-medlineplus",
+   "med:underage-drinking-medlineplus"
   ],
   "symptoms": [
    "med:abdominal-pain-adults",
@@ -16553,6 +16619,10 @@
     "record": "med:liver-transplantation-medlineplus"
    },
    {
+    "claim": "ulcerative-colitis-medlineplus-c6",
+    "record": "med:ulcerative-colitis-medlineplus"
+   },
+   {
     "claim": "dia-c1-definition",
     "record": "med:diarrhoea"
    },
@@ -16695,6 +16765,14 @@
    {
     "claim": "tay-sachs-disease-medlineplus-c8",
     "record": "med:tay-sachs-disease-medlineplus"
+   },
+   {
+    "claim": "turner-syndrome-nhs-c8",
+    "record": "med:turner-syndrome-nhs"
+   },
+   {
+    "claim": "turner-syndrome-nhs-c11",
+    "record": "med:turner-syndrome-nhs"
    },
    {
     "claim": "ag-c1-population-change",
@@ -18329,6 +18407,14 @@
     "record": "med:smoking-medlineplus"
    },
    {
+    "claim": "underage-drinking-medlineplus-c12",
+    "record": "med:underage-drinking-medlineplus"
+   },
+   {
+    "claim": "underage-drinking-medlineplus-c13",
+    "record": "med:underage-drinking-medlineplus"
+   },
+   {
     "claim": "fev-c7-aspirin",
     "record": "med:fever-medlineplus"
    },
@@ -18981,6 +19067,10 @@
    {
     "claim": "tay-sachs-disease-medlineplus-c2",
     "record": "med:tay-sachs-disease-medlineplus"
+   },
+   {
+    "claim": "turner-syndrome-nhs-c11",
+    "record": "med:turner-syndrome-nhs"
    },
    {
     "claim": "sickle-cell-disease-medlineplus-nhs-who-coverage",
@@ -19849,6 +19939,22 @@
    {
     "claim": "tp-c4-baby",
     "record": "med:teenage-pregnancy"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c2",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c5",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c6",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c9",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
    },
    {
     "claim": "pn-c2-symptoms",
@@ -21909,6 +22015,10 @@
     "record": "med:androgen-insensitivity-syndrome-nhs"
    },
    {
+    "claim": "turner-syndrome-nhs-c9",
+    "record": "med:turner-syndrome-nhs"
+   },
+   {
     "claim": "age-g-not-covered-phase3",
     "record": "med:ageing-and-health"
    },
@@ -22859,6 +22969,26 @@
    {
     "claim": "tp-c3-bp",
     "record": "med:teenage-pregnancy"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c4",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c5",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c6",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c9",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-coverage",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
    },
    {
     "claim": "ast-g-not-covered-phase3",
@@ -23913,6 +24043,26 @@
    {
     "claim": "stillbirth-medlineplus-c11",
     "record": "med:stillbirth-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c2",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c4",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c5",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c8",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
+   },
+   {
+    "claim": "twins-triplets-multiple-births-medlineplus-c9",
+    "record": "med:twins-triplets-multiple-births-medlineplus"
    },
    {
     "claim": "lup-m-who",
@@ -28206,6 +28356,24 @@
    "title": "Malabsorption Syndromes (MedlinePlus)"
   },
   {
+   "claims": 12,
+   "file": "research/records/gastroenterology/med-ulcerative-colitis-medlineplus.json",
+   "folder": "gastroenterology",
+   "id": "med:ulcerative-colitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ulcerative colitis"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/gastroenterology/med-ulcerative-colitis-nhs.json",
+   "folder": "gastroenterology",
+   "id": "med:ulcerative-colitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ulcerative colitis"
+  },
+  {
    "claims": 7,
    "file": "research/records/gastrointestinal/med-appendicitis.json",
    "folder": "gastrointestinal",
@@ -28780,6 +28948,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Tay-Sachs disease"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/genetics/med-turner-syndrome-medlineplus.json",
+   "folder": "genetics",
+   "id": "med:turner-syndrome-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Turner syndrome"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/genetics/med-turner-syndrome-nhs.json",
+   "folder": "genetics",
+   "id": "med:turner-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Turner syndrome"
   },
   {
    "claims": 7,
@@ -31689,6 +31875,15 @@
    "title": "Tuberculosis (TB): definition, burden, latent versus active disease, symptoms, risk factors, diagnosis, treatment overview, warning signs"
   },
   {
+   "claims": 11,
+   "file": "research/records/infectious-disease/med-typhoid-fever-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:typhoid-fever-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Typhoid fever"
+  },
+  {
    "claims": 3,
    "file": "research/records/infectious-disease/med-typhoid.json",
    "folder": "infectious-disease",
@@ -31696,6 +31891,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Typhoid: annual burden, symptoms and conjugate vaccine age (WHO)"
+  },
+  {
+   "claims": 16,
+   "file": "research/records/infectious-disease/med-typhus-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:typhus-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Typhus"
   },
   {
    "claims": 9,
@@ -37044,6 +37248,15 @@
    "title": "Teenage pregnancy"
   },
   {
+   "claims": 12,
+   "file": "research/records/reproductive-maternal-neonatal/med-twins-triplets-multiple-births-medlineplus.json",
+   "folder": "reproductive-maternal-neonatal",
+   "id": "med:twins-triplets-multiple-births-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Twins, Triplets, Multiple Births"
+  },
+  {
    "claims": 8,
    "file": "research/records/respiratory/med-asthma-children-medlineplus.json",
    "folder": "respiratory",
@@ -37636,6 +37849,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Smoking"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/substance-use/med-underage-drinking-medlineplus.json",
+   "folder": "substance-use",
+   "id": "med:underage-drinking-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Underage drinking"
   },
   {
    "claims": 3,
@@ -38788,6 +39010,14 @@
     "record": "med:diverticulosis-and-diverticulitis-medlineplus"
    },
    {
+    "claim": "ulcerative-colitis-medlineplus-c6",
+    "record": "med:ulcerative-colitis-medlineplus"
+   },
+   {
+    "claim": "ulcerative-colitis-nhs-c6",
+    "record": "med:ulcerative-colitis-nhs"
+   },
+   {
     "claim": "dia-c7-when-to-seek-help",
     "record": "med:diarrhoea"
    },
@@ -38882,6 +39112,10 @@
    {
     "claim": "pl-c5-septicemic",
     "record": "med:plague-medlineplus"
+   },
+   {
+    "claim": "typhoid-fever-nhs-c9",
+    "record": "med:typhoid-fever-nhs"
    },
    {
     "claim": "cav-c5-bleed",
@@ -40020,6 +40254,10 @@
     "record": "med:malabsorption-syndromes-medlineplus"
    },
    {
+    "claim": "ulcerative-colitis-medlineplus-c5",
+    "record": "med:ulcerative-colitis-medlineplus"
+   },
+   {
     "claim": "ch-early",
     "record": "med:chagas-disease-medlineplus"
    },
@@ -40112,6 +40350,10 @@
    {
     "claim": "li-n-start",
     "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
+   {
+    "claim": "ulcerative-colitis-nhs-c3",
+    "record": "med:ulcerative-colitis-nhs"
    },
    {
     "claim": "coel-c2-nhs-symptoms",
@@ -41360,6 +41602,38 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "typhoid-fever-nhs-c1",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
+    "claim": "typhoid-fever-nhs-c2",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
+    "claim": "typhoid-fever-nhs-c3",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
+    "claim": "typhoid-fever-nhs-c5",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
+    "claim": "typhoid-fever-nhs-c6",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
+    "claim": "typhoid-fever-nhs-c8",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
+    "claim": "typhoid-fever-nhs-c9",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
+    "claim": "typhoid-fever-nhs-coverage",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
     "claim": "yf-c1-where",
     "record": "med:yellow-fever-nhs-who"
    },
@@ -41656,6 +41930,10 @@
    {
     "claim": "tb-c9-emergency",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "typhus-nhs-c10",
+    "record": "med:typhus-nhs"
    },
    {
     "claim": "yf-c4-symptoms",
@@ -43110,6 +43388,18 @@
    {
     "claim": "li-n-start",
     "record": "med:lactose-intolerance-medlineplus-nhs"
+   },
+   {
+    "claim": "ulcerative-colitis-medlineplus-c5",
+    "record": "med:ulcerative-colitis-medlineplus"
+   },
+   {
+    "claim": "ulcerative-colitis-medlineplus-c6",
+    "record": "med:ulcerative-colitis-medlineplus"
+   },
+   {
+    "claim": "ulcerative-colitis-nhs-c4",
+    "record": "med:ulcerative-colitis-nhs"
    },
    {
     "claim": "app-c2-pain",
@@ -45520,6 +45810,10 @@
     "record": "med:typhoid"
    },
    {
+    "claim": "typhus-nhs-c10",
+    "record": "med:typhus-nhs"
+   },
+   {
     "claim": "zika-c4-symptoms",
     "record": "med:zika-virus-medlineplus-nhs-who"
    },
@@ -46358,6 +46652,10 @@
     "record": "med:hypothyroidism"
    },
    {
+    "claim": "ulcerative-colitis-medlineplus-c6",
+    "record": "med:ulcerative-colitis-medlineplus"
+   },
+   {
     "claim": "ida-c2-symptoms",
     "record": "med:iron-deficiency-anaemia-adults"
    },
@@ -46858,6 +47156,10 @@
    {
     "claim": "mal-m-symp",
     "record": "med:malabsorption-syndromes-medlineplus"
+   },
+   {
+    "claim": "ulcerative-colitis-medlineplus-c6",
+    "record": "med:ulcerative-colitis-medlineplus"
    },
    {
     "claim": "hp-c6-other",
@@ -52650,6 +52952,10 @@
     "record": "med:tay-sachs-disease-medlineplus"
    },
    {
+    "claim": "turner-syndrome-medlineplus-c8",
+    "record": "med:turner-syndrome-medlineplus"
+   },
+   {
     "claim": "g6-c7-test",
     "record": "med:g6pd-deficiency-medlineplus"
    },
@@ -52890,6 +53196,10 @@
    {
     "claim": "crohn-n-c12-dx",
     "record": "med:crohns-disease-medlineplus-nhs"
+   },
+   {
+    "claim": "ulcerative-colitis-medlineplus-c8",
+    "record": "med:ulcerative-colitis-medlineplus"
    },
    {
     "claim": "gil-n-dx",
@@ -53202,6 +53512,10 @@
    {
     "claim": "colo-c4-virtual",
     "record": "med:colonoscopy-medlineplus"
+   },
+   {
+    "claim": "ulcerative-colitis-medlineplus-c8",
+    "record": "med:ulcerative-colitis-medlineplus"
    },
    {
     "claim": "gib-c4-colonoscopy",
@@ -54888,6 +55202,10 @@
    {
     "claim": "tb-c7-treatment-overview",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "typhus-nhs-c13",
+    "record": "med:typhus-nhs"
    },
    {
     "claim": "ki-n-gp",
@@ -56908,6 +57226,10 @@
     "record": "med:liver-disease-nhs"
    },
    {
+    "claim": "ulcerative-colitis-nhs-c13",
+    "record": "med:ulcerative-colitis-nhs"
+   },
+   {
     "claim": "gerd-c6-when-to-seek-help",
     "record": "med:gastro-oesophageal-reflux-disease"
    },
@@ -57960,6 +58282,14 @@
    {
     "claim": "malabsorption-syndromes-medlineplus-coverage",
     "record": "med:malabsorption-syndromes-medlineplus"
+   },
+   {
+    "claim": "ulcerative-colitis-nhs-c11",
+    "record": "med:ulcerative-colitis-nhs"
+   },
+   {
+    "claim": "ulcerative-colitis-nhs-coverage",
+    "record": "med:ulcerative-colitis-nhs"
    },
    {
     "claim": "app-c5-surgery",
@@ -59406,6 +59736,10 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "typhoid-fever-nhs-coverage",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
     "claim": "yf-c3-vaccine",
     "record": "med:yellow-fever-nhs-who"
    },
@@ -59784,8 +60118,20 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "typhoid-fever-nhs-c6",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
+    "claim": "typhoid-fever-nhs-c7",
+    "record": "med:typhoid-fever-nhs"
+   },
+   {
     "claim": "typ-c3-vaccine",
     "record": "med:typhoid"
+   },
+   {
+    "claim": "typhus-nhs-c9",
+    "record": "med:typhus-nhs"
    },
    {
     "claim": "wnv-c8-notreat",

@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1565 committed records at HEAD 32c1b18)
+## 4. Record review priority (generated 2026-12-05 from the 1573 committed records at HEAD 7b515f8)
 
-Priority counts: HIGH 1198, MEDIUM 0, LOW 367 (1565 records). GAP2 batch 55 (6 records added in this pass): HIGH 4, LOW 2, MEDIUM 0.
+Priority counts: HIGH 1204, MEDIUM 0, LOW 369 (1573 records). GAP2 batch 56 (8 records added in this pass): HIGH 6, LOW 2, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1306,9 +1306,15 @@ Priority counts: HIGH 1198, MEDIUM 0, LOW 367 (1565 records). GAP2 batch 55 (6 r
 | med:tuberculosis-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic | infectious diseases physician or GP | none | - | GAP2 batch 55 |
 | med:tuberous-sclerosis-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: medicine, tumor | clinical geneticist or paediatrician | none | - | GAP2 batch 55 |
 | med:tumours-and-pregnancy | oncology | HIGH | yes: folder; keywords: cancer, pregnan, tumour | oncologist | none | - | B-GAP 1-20 |
+| med:turner-syndrome-nhs | genetics | HIGH | yes: keywords: babies, child, pregnan | GP or relevant specialist | none | - | GAP2 batch 56 |
+| med:twins-triplets-multiple-births-medlineplus | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: babies, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | GAP2 batch 56 |
 | med:typhoid | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 | - |
+| med:typhoid-fever-nhs | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | GAP2 batch 56 |
+| med:typhus-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, vaccin | infectious diseases physician or GP | none | - | GAP2 batch 56 |
+| med:ulcerative-colitis-medlineplus | gastroenterology | HIGH | yes: keywords: child, drug | GP or relevant specialist | none | - | GAP2 batch 56 |
 | med:umbilical-hernia-nhs | gastrointestinal | HIGH | yes: keywords: babies, child | gastroenterologist | none | - | B-GAP batch 132 |
 | med:uncommon-infant-and-newborn-problems | adolescent-paediatric | HIGH | yes: folder; keywords: baby | paediatrician | none | - | B-GAP 1-20 |
+| med:underage-drinking-medlineplus | substance-use | HIGH | yes: keywords: child | GP or relevant specialist | none | - | GAP2 batch 56 |
 | med:urban-health-who | health-systems | HIGH | yes: dose text | GP or relevant specialist | none | 1 | B-GAP 68 |
 | med:urinary-tract-infection | renal-urological | HIGH | yes: keywords: 111, antibiotic, child, contraindicat, pregnan; dose text | nephrologist or urologist | none | - | - |
 | med:uterine-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
@@ -1692,6 +1698,8 @@ Priority counts: HIGH 1198, MEDIUM 0, LOW 367 (1565 records). GAP2 batch 55 (6 r
 | med:trigger-finger-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 55 |
 | med:tubal-ligation-medlineplus | sexual-health | LOW | no | GP or relevant specialist | none | - | GAP2 batch 55 |
 | med:tungiasis-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 68 |
+| med:turner-syndrome-medlineplus | genetics | LOW | no | GP or relevant specialist | none | - | GAP2 batch 56 |
+| med:ulcerative-colitis-nhs | gastroenterology | LOW | no | GP or relevant specialist | none | - | GAP2 batch 56 |
 | med:universal-health-coverage-who | health-systems | LOW | no | GP or relevant specialist | none | 1 | B-GAP 68 |
 | med:urinary-incontinence-nhs | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | B-GAP batch 138 |
 | med:varicose-eczema-nhs | dermatology | LOW | no | dermatologist | none | - | - |
