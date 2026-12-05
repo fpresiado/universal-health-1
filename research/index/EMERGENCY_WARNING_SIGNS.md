@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (72 claims)
+## 111 (75 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -43,6 +43,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mrsa-nhs` / `mrsa-nhs-coverage`
 - `med:necrotising-fasciitis-nhs` / `nf-111`
 - `med:necrotising-fasciitis-nhs` / `necrotising-fasciitis-nhs-coverage`
+- `med:shingles-nhs` / `shingles-nhs-c2`
+- `med:shingles-nhs` / `shingles-nhs-c14`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c6-urgent`
 - `med:kidney-infection-nhs` / `ki-n-111`
@@ -54,6 +56,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:costochondritis-nhs` / `cost-c6-urgent`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:mallet-finger-nhs` / `mf-n-urgent`
+- `med:shin-splints-nhs` / `shin-splints-nhs-c9`
 - `med:epilepsy` / `ep-c8-emergency`
 - `med:migraine` / `mig-c9-urgent-and-emergency`
 - `med:neuromyelitis-optica-nhs` / `nmo-urgent`
@@ -78,13 +81,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:temporal-arteritis-nhs` / `tar-n-serious`
 - `med:mastitis-nhs` / `mas-n-urgent`
 
-## 911 (6 claims)
+## 911 (7 claims)
 - `med:heart-attack-medlineplus-nhs` / `ha-c3-911`
 - `med:stroke-medlineplus` / `st-c2-911`
 - `med:emergency-medical-services` / `ems-c4-911`
 - `med:first-aid-medlineplus` / `fa-c2-911`
 - `med:elder-abuse` / `ea-c11-urgent`
 - `med:depression` / `dep-c9-crisis`
+- `med:sexual-assault-medlineplus` / `sexual-assault-medlineplus-c15`
 
 ## 999 (68 claims)
 - `med:colic-nhs` / `col-c8-emergency`
@@ -279,7 +283,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (79 claims)
+## urgent (81 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -333,6 +337,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:mallet-finger-nhs` / `mallet-finger-nhs-coverage`
 - `med:meniscus-tear-nhs` / `meniscus-tear-nhs-coverage`
+- `med:septic-arthritis-nhs` / `septic-arthritis-nhs-c3`
+- `med:septic-arthritis-nhs` / `septic-arthritis-nhs-coverage`
 - `med:encephalitis-medlineplus-nhs` / `enc-n-life`
 - `med:epilepsy` / `ep-c8-emergency`
 - `med:guillain-barre-nhs` / `gbs2-c1-serious`

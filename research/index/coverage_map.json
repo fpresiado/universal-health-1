@@ -1,6 +1,6 @@
 {
- "generated_utc_date": "2026-12-04",
- "generated_from_commit": "3e0ae91",
+ "generated_utc_date": "2026-12-05",
+ "generated_from_commit": "91b5a11",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -7724,8 +7724,10 @@
    "slug": "septic-arthritis",
    "name": "Septic arthritis",
    "url": "https://www.nhs.uk/conditions/septic-arthritis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:septic-arthritis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7750,8 +7752,10 @@
    "slug": "shin-splints",
    "name": "Shin splints",
    "url": "https://www.nhs.uk/conditions/shin-splints/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:shin-splints-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7762,8 +7766,10 @@
    "slug": "shingles",
    "name": "Shingles",
    "url": "https://www.nhs.uk/conditions/shingles/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:shingles-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7788,8 +7794,10 @@
    "slug": "shoulder-impingement-syndrome",
    "name": "Shoulder impingement",
    "url": "https://www.nhs.uk/conditions/shoulder-impingement-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:shoulder-impingement-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7828,8 +7836,10 @@
    "slug": "silicosis",
    "name": "Silicosis",
    "url": "https://www.nhs.uk/conditions/silicosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:silicosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13278,7 +13288,8 @@
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus"
+    "med:nose-injuries-medlineplus",
+    "med:shoulder-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -17888,7 +17899,8 @@
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus"
+    "med:nose-injuries-medlineplus",
+    "med:shoulder-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18464,7 +18476,8 @@
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus"
+    "med:nose-injuries-medlineplus",
+    "med:shoulder-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18768,7 +18781,8 @@
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus"
+    "med:nose-injuries-medlineplus",
+    "med:shoulder-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -23980,8 +23994,10 @@
    "slug": "sexualassault",
    "name": "Sexual Assault",
    "url": "https://medlineplus.gov/sexualassault.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sexual-assault-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24021,8 +24037,10 @@
    "slug": "sexualproblemsinmen",
    "name": "Sexual Problems in Men",
    "url": "https://medlineplus.gov/sexualproblemsinmen.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sexual-problems-in-men-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24033,8 +24051,10 @@
    "slug": "sexualproblemsinwomen",
    "name": "Sexual Problems in Women",
    "url": "https://medlineplus.gov/sexualproblemsinwomen.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sexual-problems-in-women-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24045,8 +24065,10 @@
    "slug": "shingles",
    "name": "Shingles",
    "url": "https://medlineplus.gov/shingles.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:shingles-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24071,22 +24093,12 @@
    "slug": "shoulderinjuriesanddisorders",
    "name": "Shoulder Injuries and Disorders",
    "url": "https://medlineplus.gov/shoulderinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus",
-    "med:chest-injuries-and-disorders-medlineplus",
-    "med:elbow-injuries-and-disorders-medlineplus",
-    "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus",
-    "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus",
-    "med:neck-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:shoulder-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -24111,8 +24123,10 @@
    "slug": "sinusitis",
    "name": "Sinusitis",
    "url": "https://medlineplus.gov/sinusitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sinusitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24456,7 +24470,8 @@
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus"
+    "med:nose-injuries-medlineplus",
+    "med:shoulder-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -25264,7 +25279,8 @@
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus"
+    "med:nose-injuries-medlineplus",
+    "med:shoulder-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -26318,7 +26334,8 @@
     "med:knee-injuries-and-disorders-medlineplus",
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus"
+    "med:nose-injuries-medlineplus",
+    "med:shoulder-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"

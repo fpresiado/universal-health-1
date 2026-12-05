@@ -22,7 +22,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:who-global-traditional-medicine-centre` / `gtmc-c2-practices`
 - `med:pms-nhs` / `pms-comp`
 
-## antibiotic (49 claims)
+## antibiotic (50 claims)
 - `med:endocarditis-medlineplus-nhs` / `end-n-treat`
 - `med:rheumatic-fever-nhs` / `rheumatic-fever-nhs-coverage`
 - `med:ear-infections-medlineplus-nhs` / `ei-n-drugs`
@@ -52,6 +52,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-infection-nhs` / `ki-n-treat`
 - `med:acute-bronchitis-medlineplus` / `acute-bronchitis-medlineplus-coverage`
 - `med:pleurisy-nhs` / `pleurisy-nhs-coverage`
+- `med:septic-arthritis-nhs` / `septic-arthritis-nhs-c6`
 - `med:otitis-media-acute` / `om-c6-coverage`
 - `med:sinusitis-acute` / `sin-c1-no-antibiotic`
 - `med:sinusitis-acute` / `sin-c3-backup`
@@ -73,7 +74,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-ab`
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 
-## antibiotics (133 claims)
+## antibiotics (137 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-prev`
 - `med:rheumatic-fever-nhs` / `rf-return`
@@ -91,6 +92,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ear-infections-medlineplus-nhs` / `ei-m-treat`
 - `med:labyrinthitis-nhs` / `lab-n-viral`
 - `med:mastoiditis-nhs` / `most-n-treat`
+- `med:sinusitis-medlineplus` / `sinusitis-medlineplus-c9`
 - `med:animal-and-human-bites` / `ah-c3-treat`
 - `med:biodiversity-who` / `bio-c2-medicines`
 - `med:acute-cholecystitis-nhs` / `chol-c5-serious`
@@ -177,9 +179,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-infection-nhs` / `ki-n-hosp`
 - `med:bronchitis-nhs` / `bro-c6-antibiotics`
 - `med:pleurisy-nhs` / `pl-abx`
+- `med:silicosis-nhs` / `silicosis-nhs-c17`
 - `med:epididymitis` / `epid-c2-treatment`
 - `med:prostate-diseases-medlineplus` / `pd-acute`
 - `med:prostatitis` / `pros-c3-antibiotics`
+- `med:septic-arthritis-nhs` / `septic-arthritis-nhs-c5`
+- `med:septic-arthritis-nhs` / `septic-arthritis-nhs-coverage`
 - `med:hearing-loss` / `hl-c5-treatment-and-rehabilitation`
 - `med:otitis-media-acute` / `om-c1-pain24h`
 - `med:otitis-media-acute` / `om-c2-pain2to3d`
@@ -208,7 +213,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-gp`
 - `med:mastitis-nhs` / `mas-n-ab`
 
-## antiviral (16 claims)
+## antiviral (19 claims)
 - `med:cold-sores-medlineplus-nhs` / `cs-m-c6-antiviral`
 - `med:cold-sores-medlineplus-nhs` / `cs-n-c11-creams`
 - `med:cold-sores-medlineplus-nhs` / `cold-sores-medlineplus-nhs-coverage`
@@ -223,6 +228,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:meningitis-medlineplus` / `men-c7-treatment`
 - `med:neonatal-herpes` / `nh-c4-treat`
 - `med:neonatal-herpes` / `neonatal-herpes-coverage`
+- `med:shingles-medlineplus` / `shingles-medlineplus-c19`
+- `med:shingles-nhs` / `shingles-nhs-c12`
+- `med:shingles-nhs` / `shingles-nhs-c13`
 - `med:shingles-who` / `sh-c7-antiviral`
 - `med:genital-herpes` / `gh-n-antiviral`
 
@@ -233,7 +241,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:urinary-tract-infection` / `uti-c2-symptoms`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
 
-## cbt (10 claims)
+## cbt (11 claims)
 - `med:depression` / `dep-c7-treatment-overview`
 - `med:generalised-anxiety-disorder` / `gad-c6-treatment-overview`
 - `med:insomnia-medlineplus-nhs` / `ins-n-cbt`
@@ -244,8 +252,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dyspraxia-in-adults-nhs` / `dysp-c8-talk`
 - `med:migraine` / `mig-c8-prevention-self-care`
 - `med:night-terrors-nightmares-nhs` / `nt-cbt`
+- `med:sexual-assault-medlineplus` / `sexual-assault-medlineplus-c20`
 
-## chemotherapy (69 claims)
+## chemotherapy (70 claims)
 - `med:hair-loss-medlineplus` / `hl-c3-meds`
 - `med:phaeochromocytoma-nhs` / `phe-cancer`
 - `med:low-white-blood-cell-count-nhs` / `lwbc-n-causes`
@@ -257,6 +266,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lymphatic-filariasis-who` / `lf-c5-elimination`
 - `med:oral-thrush-nhs` / `thrush-n-risk`
 - `med:orf-nhs` / `orf-immune`
+- `med:shingles-nhs` / `shingles-nhs-c23`
 - `med:tuberculosis` / `tb-c5-risk-factors`
 - `med:acute-lymphocytic-leukaemia-medlineplus` / `acute-lymphocytic-leukaemia-medlineplus-coverage`
 - `med:adrenal-gland-cancer-medlineplus` / `adr-c4-treatment`
@@ -315,6 +325,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ovarian-disorders-medlineplus` / `od-cancer`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-premature`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-risk`
+
+## cognitive behavioral therapy (1 claims)
+- `med:sexual-assault-medlineplus` / `sexual-assault-medlineplus-c20`
 
 ## cognitive behavioural therapy (11 claims)
 - `med:depression` / `dep-c7-treatment-overview`
@@ -463,7 +476,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (89 claims)
+## exercise (91 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -539,6 +552,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:scoliosis-nhs` / `scoliosis-nhs-c14`
 - `med:scoliosis-nhs` / `scoliosis-nhs-c15`
 - `med:scoliosis-nhs` / `scoliosis-nhs-c20`
+- `med:shin-splints-nhs` / `shin-splints-nhs-c2`
+- `med:shoulder-injuries-and-disorders-medlineplus` / `shoulder-injuries-and-disorders-medlineplus-c6`
 - `med:dyspraxia-in-adults-nhs` / `dysp-c9-exercise`
 - `med:migraine` / `mig-c4-causes-triggers`
 - `med:migraine` / `mig-c8-prevention-self-care`
@@ -768,7 +783,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:epiglottitis-nhs` / `epg-c4-treat`
 - `med:pneumonia` / `pn-c5-course-and-treatment-overview`
 
-## physiotherapy (23 claims)
+## physiotherapy (26 claims)
 - `med:flat-head-syndrome-nhs` / `fh-c7-physio`
 - `med:down-syndrome` / `ds-c3-health-needs`
 - `med:labyrinthitis-nhs` / `lab-n-refer`
@@ -786,6 +801,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:repetitive-strain-injury-nhs` / `rsi-physio`
 - `med:repetitive-strain-injury-nhs` / `repetitive-strain-injury-nhs-coverage`
 - `med:rheumatoid-arthritis` / `ra-c6-treatment-overview`
+- `med:septic-arthritis-nhs` / `septic-arthritis-nhs-coverage`
+- `med:shin-splints-nhs` / `shin-splints-nhs-c7`
+- `med:shin-splints-nhs` / `shin-splints-nhs-c8`
 - `med:multiple-system-atrophy-nhs` / `msa-treat`
 - `med:parkinsons-disease` / `pd-c7-treatment-overview`
 - `med:broken-hip` / `bh-c4-physio`
@@ -830,7 +848,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (326 claims)
+## surgery (327 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -960,6 +978,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:necrotising-fasciitis-nhs` / `nf-physio`
 - `med:necrotising-fasciitis-nhs` / `necrotising-fasciitis-nhs-coverage`
 - `med:orf-nhs` / `orf-treat`
+- `med:shingles-nhs` / `shingles-nhs-c25`
 - `med:back-injuries-medlineplus` / `bi-c4-treat`
 - `med:bladder-pain-syndrome-nhs` / `bps-c6-surgery`
 - `med:bladder-stones-nhs` / `bs-c5-procedure`
@@ -1158,7 +1177,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-premature`
 - `med:vaginal-bleeding` / `vb-c4-treatment`
 
-## transplant (47 claims)
+## transplant (48 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
 - `med:heart-transplantation-medlineplus` / `ht-c1-donor`
 - `med:heart-transplantation-medlineplus` / `ht-c4-risks`
@@ -1200,6 +1219,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:interstitial-lung-diseases-medlineplus` / `ild-m-treat`
 - `med:lung-transplantation-medlineplus` / `lt-m-donor`
 - `med:lung-transplantation-medlineplus` / `lung-transplantation-medlineplus-coverage`
+- `med:silicosis-nhs` / `silicosis-nhs-c18`
 - `med:anal-cancer-medlineplus` / `anal-c3-risk`
 - `med:kaposi-sarcoma-medlineplus` / `ks-c4-transplant`
 - `med:neuroblastoma-medlineplus` / `nb-hdc`
@@ -1207,7 +1227,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:st-johns-wort` / `sj-c3-documented-drug-interactions`
 
-## vaccination (38 claims)
+## vaccination (40 claims)
 - `med:congenital-anomalies` / `ca-c2-prevention`
 - `med:laryngitis-nhs` / `lar-n-cause`
 - `med:diarrhoea` / `dia-c6-prevention`
@@ -1235,6 +1255,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rabies` / `rab-c4-nhs`
 - `med:rift-valley-fever-who` / `rvf-c6-prevention`
 - `med:rubella-medlineplus-who` / `rubella-medlineplus-who-coverage`
+- `med:shingles-medlineplus` / `shingles-medlineplus-coverage`
+- `med:shingles-nhs` / `shingles-nhs-c24`
 - `med:tuberculosis` / `tb-g1-bcg-new-entrants`
 - `med:tuberculosis` / `tb-g2-bcg-contacts`
 - `med:tuberculosis` / `tb-g3-bcg-healthcare-workers`
@@ -1247,7 +1269,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cervical-cancer` / `cc-c4-nhs-prevention`
 - `med:cervical-cancer-screening-medlineplus` / `cervical-cancer-screening-medlineplus-coverage`
 
-## vaccine (87 claims)
+## vaccine (92 claims)
 - `med:toddler-health` / `toddler-health-coverage`
 - `med:animal-bites` / `ab2-c5-rabies`
 - `med:animal-bites` / `animal-bites-coverage`
@@ -1321,6 +1343,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rubella-medlineplus-who` / `rub-c4-vaccine`
 - `med:rubella-medlineplus-who` / `rub-c5-cause`
 - `med:rubella-medlineplus-who` / `rub-c7-cases`
+- `med:shingles-medlineplus` / `shingles-medlineplus-c21`
+- `med:shingles-medlineplus` / `shingles-medlineplus-c22`
+- `med:shingles-nhs` / `shingles-nhs-c18`
+- `med:shingles-nhs` / `shingles-nhs-c25`
+- `med:shingles-nhs` / `shingles-nhs-coverage`
 - `med:shingles-who` / `sh-c6-prevention`
 - `med:shingles-who` / `shingles-who-coverage`
 - `med:tuberculosis` / `tb-c8-prevention-vaccine`

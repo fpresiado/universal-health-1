@@ -6721,9 +6721,44 @@
    "title": "Sepsis"
   },
   {
+   "file": "research/records/musculoskeletal/med-septic-arthritis-nhs.json",
+   "record": "med:septic-arthritis-nhs",
+   "title": "Septic arthritis"
+  },
+  {
+   "file": "research/records/sexual-health/med-sexual-assault-medlineplus.json",
+   "record": "med:sexual-assault-medlineplus",
+   "title": "Sexual assault"
+  },
+  {
+   "file": "research/records/sexual-health/med-sexual-problems-in-men-medlineplus.json",
+   "record": "med:sexual-problems-in-men-medlineplus",
+   "title": "Sexual problems in men"
+  },
+  {
+   "file": "research/records/sexual-health/med-sexual-problems-in-women-medlineplus.json",
+   "record": "med:sexual-problems-in-women-medlineplus",
+   "title": "Sexual problems in women"
+  },
+  {
    "file": "research/records/infectious-disease/med-sexually-transmitted-infections.json",
    "record": "med:sexually-transmitted-infections",
    "title": "Sexually transmitted infections: global burden, common infections and where to be treated (WHO, NHS)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-shin-splints-nhs.json",
+   "record": "med:shin-splints-nhs",
+   "title": "Shin splints"
+  },
+  {
+   "file": "research/records/infectious-disease/med-shingles-medlineplus.json",
+   "record": "med:shingles-medlineplus",
+   "title": "Shingles"
+  },
+  {
+   "file": "research/records/infectious-disease/med-shingles-nhs.json",
+   "record": "med:shingles-nhs",
+   "title": "Shingles"
   },
   {
    "file": "research/records/infectious-disease/med-shingles-who.json",
@@ -6741,6 +6776,16 @@
    "title": "Short-sightedness (myopia) (NHS)"
   },
   {
+   "file": "research/records/musculoskeletal/med-shoulder-impingement-nhs.json",
+   "record": "med:shoulder-impingement-nhs",
+   "title": "Shoulder impingement"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-shoulder-injuries-and-disorders-medlineplus.json",
+   "record": "med:shoulder-injuries-and-disorders-medlineplus",
+   "title": "Shoulder injuries and disorders"
+  },
+  {
    "file": "research/records/haematology/med-sickle-cell-disease-medlineplus-nhs-who.json",
    "record": "med:sickle-cell-disease-medlineplus-nhs-who",
    "title": "Sickle cell disease (MedlinePlus, NHS, WHO fact sheet)"
@@ -6749,6 +6794,16 @@
    "file": "research/records/haematology/med-sickle-cell-disease.json",
    "record": "med:sickle-cell-disease",
    "title": "Sickle cell disease: newer therapies (systematic review)"
+  },
+  {
+   "file": "research/records/lungs-and-breathing/med-silicosis-nhs.json",
+   "record": "med:silicosis-nhs",
+   "title": "Silicosis"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-sinusitis-medlineplus.json",
+   "record": "med:sinusitis-medlineplus",
+   "title": "Sinusitis"
   },
   {
    "file": "research/records/oncology/med-skin-cancer-medlineplus.json",
@@ -7593,6 +7648,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:child-sexual-abuse",
+   "b": "med:sexual-assault-medlineplus",
+   "reason": "related topic; cross-reference only (X-381)",
+   "shared_sources": []
+  },
+  {
    "a": "med:childhood-immunisation-schedules",
    "b": "med:vaccine-preventable-diseases-overview",
    "shared_sources": [
@@ -7824,6 +7885,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:dislocated-shoulder-medlineplus-nhs",
+   "b": "med:shoulder-injuries-and-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-380)",
+   "shared_sources": []
+  },
+  {
    "a": "med:down-syndrome-medlineplus",
    "b": "med:down-syndrome",
    "reason": "duplicate topic; both kept (X-101)",
@@ -7966,6 +8033,12 @@
    "a": "med:fractures-medlineplus",
    "b": "med:fragility-fractures-who",
    "reason": "related topic; cross-reference only (X-123)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:frozen-shoulder",
+   "b": "med:shoulder-impingement-nhs",
+   "reason": "related topic; cross-reference only (X-379)",
    "shared_sources": []
   },
   {
@@ -8352,6 +8425,12 @@
    "a": "med:indoor-air-pollution-medlineplus",
    "b": "med:household-air-pollution",
    "reason": "duplicate topic; both kept (X-177)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:infectious-arthritis-medlineplus",
+   "b": "med:septic-arthritis-nhs",
+   "reason": "related topic; cross-reference only (X-378)",
    "shared_sources": []
   },
   {
@@ -9679,6 +9758,30 @@
    "shared_sources": []
   },
   {
+   "a": "med:sexual-problems-in-men-medlineplus",
+   "b": "med:sexual-problems-in-women-medlineplus",
+   "reason": "related topic; cross-reference only (X-377)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:shingles-medlineplus",
+   "b": "med:shingles-nhs",
+   "reason": "duplicate topic; both kept (X-374)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:shingles-who",
+   "b": "med:shingles-medlineplus",
+   "reason": "duplicate topic; both kept (X-375)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:shingles-who",
+   "b": "med:shingles-nhs",
+   "reason": "duplicate topic; both kept (X-376)",
+   "shared_sources": []
+  },
+  {
    "a": "med:short-sightedness-nhs",
    "b": "med:childhood-myopia-control",
    "reason": "related topic; cross-reference only (X-287)",
@@ -9694,6 +9797,12 @@
    "a": "med:sickle-cell-disease-medlineplus-nhs-who",
    "b": "med:sickle-cell-disease",
    "reason": "duplicate topic; both kept (X-59)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:sinusitis-acute",
+   "b": "med:sinusitis-medlineplus",
+   "reason": "related topic; cross-reference only (X-382)",
    "shared_sources": []
   },
   {
@@ -9888,6 +9997,14 @@
     "record": "med:necrotising-fasciitis-nhs"
    },
    {
+    "claim": "shingles-nhs-c2",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c14",
+    "record": "med:shingles-nhs"
+   },
+   {
     "claim": "tb-c9-emergency",
     "record": "med:tuberculosis"
    },
@@ -9930,6 +10047,10 @@
    {
     "claim": "mf-n-urgent",
     "record": "med:mallet-finger-nhs"
+   },
+   {
+    "claim": "shin-splints-nhs-c9",
+    "record": "med:shin-splints-nhs"
    },
    {
     "claim": "ep-c8-emergency",
@@ -10048,6 +10169,10 @@
    {
     "claim": "dep-c9-crisis",
     "record": "med:depression"
+   },
+   {
+    "claim": "sexual-assault-medlineplus-c15",
+    "record": "med:sexual-assault-medlineplus"
    }
   ],
   "999": [
@@ -11018,6 +11143,14 @@
     "record": "med:meniscus-tear-nhs"
    },
    {
+    "claim": "septic-arthritis-nhs-c3",
+    "record": "med:septic-arthritis-nhs"
+   },
+   {
+    "claim": "septic-arthritis-nhs-coverage",
+    "record": "med:septic-arthritis-nhs"
+   },
+   {
     "claim": "enc-n-life",
     "record": "med:encephalitis-medlineplus-nhs"
    },
@@ -11366,6 +11499,7 @@
    "med:otosclerosis-nhs",
    "med:salivary-gland-disorders-medlineplus",
    "med:salivary-gland-stones-nhs",
+   "med:sinusitis-medlineplus",
    "med:tonsillitis-nhs"
   ],
   "emergency-injury": [
@@ -11929,6 +12063,8 @@
    "med:schistosomiasis-who",
    "med:sepsis",
    "med:sexually-transmitted-infections",
+   "med:shingles-medlineplus",
+   "med:shingles-nhs",
    "med:shingles-who",
    "med:soil-transmitted-helminth-who",
    "med:sporotrichosis-who",
@@ -11997,7 +12133,8 @@
    "med:pulmonary-rehabilitation-medlineplus",
    "med:respiratory-failure-medlineplus",
    "med:sarcoidosis-medlineplus",
-   "med:sarcoidosis-nhs"
+   "med:sarcoidosis-nhs",
+   "med:silicosis-nhs"
   ],
   "mens-health": [
    "med:benign-prostatic-hyperplasia-alpha-blockers",
@@ -12173,6 +12310,10 @@
    "med:rotator-cuff-injuries-medlineplus",
    "med:scoliosis-medlineplus",
    "med:scoliosis-nhs",
+   "med:septic-arthritis-nhs",
+   "med:shin-splints-nhs",
+   "med:shoulder-impingement-nhs",
+   "med:shoulder-injuries-and-disorders-medlineplus",
    "med:tailbone-coccyx-pain-nhs"
   ],
   "neurological": [
@@ -12578,7 +12719,10 @@
    "med:pelvic-inflammatory-disease-medlineplus",
    "med:pelvic-inflammatory-disease-nhs",
    "med:pubic-lice-medlineplus",
-   "med:pubic-lice-nhs"
+   "med:pubic-lice-nhs",
+   "med:sexual-assault-medlineplus",
+   "med:sexual-problems-in-men-medlineplus",
+   "med:sexual-problems-in-women-medlineplus"
   ],
   "social-care": [
    "med:assisted-living-medlineplus",
@@ -17677,6 +17821,10 @@
     "record": "med:salmonella-infections-medlineplus"
    },
    {
+    "claim": "shingles-nhs-c21",
+    "record": "med:shingles-nhs"
+   },
+   {
     "claim": "syp-c2-pregnancy",
     "record": "med:syphilis-medlineplus-nhs-who"
    },
@@ -18875,6 +19023,26 @@
     "record": "med:hiv-in-women-medlineplus"
    },
    {
+    "claim": "sexual-assault-medlineplus-c4",
+    "record": "med:sexual-assault-medlineplus"
+   },
+   {
+    "claim": "sexual-problems-in-men-medlineplus-c1",
+    "record": "med:sexual-problems-in-men-medlineplus"
+   },
+   {
+    "claim": "sexual-problems-in-men-medlineplus-c2",
+    "record": "med:sexual-problems-in-men-medlineplus"
+   },
+   {
+    "claim": "sexual-problems-in-men-medlineplus-c4",
+    "record": "med:sexual-problems-in-men-medlineplus"
+   },
+   {
+    "claim": "sexual-problems-in-men-medlineplus-coverage",
+    "record": "med:sexual-problems-in-men-medlineplus"
+   },
+   {
     "claim": "aud-c6-binge",
     "record": "med:alcohol-use-disorder-medlineplus"
    },
@@ -19367,6 +19535,18 @@
    {
     "claim": "salmonella-infections-medlineplus-c7",
     "record": "med:salmonella-infections-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c3",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c7",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c21",
+    "record": "med:shingles-medlineplus"
    },
    {
     "claim": "p3-not-covered-a6",
@@ -20313,6 +20493,14 @@
    {
     "claim": "scarlet-fever-nhs-c16",
     "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c21",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-coverage",
+    "record": "med:shingles-nhs"
    },
    {
     "claim": "syp-c2-pregnancy",
@@ -22027,6 +22215,22 @@
    {
     "claim": "pidn-exam",
     "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
+    "claim": "sexual-problems-in-women-medlineplus-c1",
+    "record": "med:sexual-problems-in-women-medlineplus"
+   },
+   {
+    "claim": "sexual-problems-in-women-medlineplus-c7",
+    "record": "med:sexual-problems-in-women-medlineplus"
+   },
+   {
+    "claim": "sexual-problems-in-women-medlineplus-c9",
+    "record": "med:sexual-problems-in-women-medlineplus"
+   },
+   {
+    "claim": "sexual-problems-in-women-medlineplus-coverage",
+    "record": "med:sexual-problems-in-women-medlineplus"
    },
    {
     "claim": "gi-c1-pregnancy-nausea",
@@ -24405,6 +24609,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Salivary gland stones"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/ear-nose-throat/med-sinusitis-medlineplus.json",
+   "folder": "ear-nose-throat",
+   "id": "med:sinusitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sinusitis"
   },
   {
    "claims": 12,
@@ -29132,6 +29345,24 @@
    "title": "Sexually transmitted infections: global burden, common infections and where to be treated (WHO, NHS)"
   },
   {
+   "claims": 23,
+   "file": "research/records/infectious-disease/med-shingles-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:shingles-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Shingles"
+  },
+  {
+   "claims": 26,
+   "file": "research/records/infectious-disease/med-shingles-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:shingles-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Shingles"
+  },
+  {
    "claims": 8,
    "file": "research/records/infectious-disease/med-shingles-who.json",
    "folder": "infectious-disease",
@@ -29679,6 +29910,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Sarcoidosis"
+  },
+  {
+   "claims": 21,
+   "file": "research/records/lungs-and-breathing/med-silicosis-nhs.json",
+   "folder": "lungs-and-breathing",
+   "id": "med:silicosis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Silicosis"
   },
   {
    "claims": 4,
@@ -31182,6 +31422,42 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Scoliosis"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/musculoskeletal/med-septic-arthritis-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:septic-arthritis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Septic arthritis"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/musculoskeletal/med-shin-splints-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:shin-splints-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Shin splints"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-shoulder-impingement-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:shoulder-impingement-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Shoulder impingement"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/musculoskeletal/med-shoulder-injuries-and-disorders-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:shoulder-injuries-and-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Shoulder injuries and disorders"
   },
   {
    "claims": 8,
@@ -34532,6 +34808,33 @@
    "title": "Pubic lice (NHS)"
   },
   {
+   "claims": 24,
+   "file": "research/records/sexual-health/med-sexual-assault-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:sexual-assault-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sexual assault"
+  },
+  {
+   "claims": 5,
+   "file": "research/records/sexual-health/med-sexual-problems-in-men-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:sexual-problems-in-men-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sexual problems in men"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/sexual-health/med-sexual-problems-in-women-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:sexual-problems-in-women-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sexual problems in women"
+  },
+  {
    "claims": 7,
    "file": "research/records/social-care/med-assisted-living-medlineplus.json",
    "folder": "social-care",
@@ -35696,6 +35999,14 @@
     "record": "med:copd"
    },
    {
+    "claim": "sexual-assault-medlineplus-c20",
+    "record": "med:sexual-assault-medlineplus"
+   },
+   {
+    "claim": "sexual-problems-in-women-medlineplus-c5",
+    "record": "med:sexual-problems-in-women-medlineplus"
+   },
+   {
     "claim": "qs-short",
     "record": "med:quitting-smoking-medlineplus"
    },
@@ -36272,6 +36583,22 @@
     "record": "med:mpox-medlineplus"
    },
    {
+    "claim": "shingles-medlineplus-c6",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c11",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c18",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-nhs-c7",
+    "record": "med:shingles-nhs"
+   },
+   {
     "claim": "sh-c5-symptoms",
     "record": "med:shingles-who"
    },
@@ -36748,6 +37075,10 @@
     "record": "med:laryngitis-nhs"
    },
    {
+    "claim": "sinusitis-medlineplus-c6",
+    "record": "med:sinusitis-medlineplus"
+   },
+   {
     "claim": "gerd-c2-symptoms",
     "record": "med:gastro-oesophageal-reflux-disease"
    },
@@ -36862,6 +37193,10 @@
    {
     "claim": "sarcoidosis-nhs-c10",
     "record": "med:sarcoidosis-nhs"
+   },
+   {
+    "claim": "silicosis-nhs-c8",
+    "record": "med:silicosis-nhs"
    },
    {
     "claim": "eso-c2-symptoms",
@@ -37532,6 +37867,10 @@
     "record": "med:mitral-valve-prolapse-medlineplus"
    },
    {
+    "claim": "sinusitis-medlineplus-c6",
+    "record": "med:sinusitis-medlineplus"
+   },
+   {
     "claim": "ad-c4-symptoms",
     "record": "med:addison-disease-medlineplus"
    },
@@ -37820,6 +38159,10 @@
    {
     "claim": "ae-c3-causes-and-triggers",
     "record": "med:atopic-eczema"
+   },
+   {
+    "claim": "sinusitis-medlineplus-c6",
+    "record": "med:sinusitis-medlineplus"
    },
    {
     "claim": "tb-c4-symptoms",
@@ -38214,6 +38557,10 @@
     "record": "med:sepsis"
    },
    {
+    "claim": "shingles-medlineplus-c13",
+    "record": "med:shingles-medlineplus"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -38490,6 +38837,14 @@
    {
     "claim": "salmonella-infections-medlineplus-c4",
     "record": "med:salmonella-infections-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c13",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-nhs-c3",
+    "record": "med:shingles-nhs"
    },
    {
     "claim": "tb-c4-symptoms",
@@ -38788,6 +39143,14 @@
    {
     "claim": "pinworms-medlineplus-coverage",
     "record": "med:pinworms-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c10",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c20",
+    "record": "med:shingles-medlineplus"
    },
    {
     "claim": "sh-c5-symptoms",
@@ -39686,6 +40049,14 @@
     "record": "med:salivary-gland-disorders-medlineplus"
    },
    {
+    "claim": "sinusitis-medlineplus-c4",
+    "record": "med:sinusitis-medlineplus"
+   },
+   {
+    "claim": "sinusitis-medlineplus-c9",
+    "record": "med:sinusitis-medlineplus"
+   },
+   {
     "claim": "eyin-c5-chem",
     "record": "med:eye-injuries-medlineplus"
    },
@@ -40096,6 +40467,26 @@
    {
     "claim": "sep-c4-signs",
     "record": "med:sepsis"
+   },
+   {
+    "claim": "shingles-medlineplus-c10",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c14",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c15",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-nhs-c4",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c16",
+    "record": "med:shingles-nhs"
    },
    {
     "claim": "sh-c5-symptoms",
@@ -40628,6 +41019,22 @@
    {
     "claim": "scoliosis-nhs-c16",
     "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "shin-splints-nhs-c3",
+    "record": "med:shin-splints-nhs"
+   },
+   {
+    "claim": "shin-splints-nhs-c9",
+    "record": "med:shin-splints-nhs"
+   },
+   {
+    "claim": "shoulder-impingement-nhs-c7",
+    "record": "med:shoulder-impingement-nhs"
+   },
+   {
+    "claim": "shoulder-injuries-and-disorders-medlineplus-c6",
+    "record": "med:shoulder-injuries-and-disorders-medlineplus"
    },
    {
     "claim": "tb-loc",
@@ -41790,6 +42197,90 @@
     "record": "med:scarlet-fever-nhs"
    },
    {
+    "claim": "shingles-medlineplus-c1",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c4",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c5",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c6",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c11",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c12",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c14",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c18",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c19",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-nhs-c1",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c3",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c4",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c5",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c6",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c8",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c9",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c10",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c13",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c15",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c17",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c19",
+    "record": "med:shingles-nhs"
+   },
+   {
     "claim": "sh-c1-def",
     "record": "med:shingles-who"
    },
@@ -41988,6 +42479,10 @@
    {
     "claim": "sarcoidosis-nhs-c10",
     "record": "med:sarcoidosis-nhs"
+   },
+   {
+    "claim": "silicosis-nhs-c8",
+    "record": "med:silicosis-nhs"
    },
    {
     "claim": "ph-c5-symptoms",
@@ -42314,6 +42809,10 @@
     "record": "med:chronic-bronchitis-medlineplus"
    },
    {
+    "claim": "silicosis-nhs-c3",
+    "record": "med:silicosis-nhs"
+   },
+   {
     "claim": "pd-types",
     "record": "med:prostate-diseases-medlineplus"
    },
@@ -42416,6 +42915,10 @@
    {
     "claim": "ra-c3-symptoms",
     "record": "med:rheumatoid-arthritis"
+   },
+   {
+    "claim": "shoulder-injuries-and-disorders-medlineplus-c6",
+    "record": "med:shoulder-injuries-and-disorders-medlineplus"
    },
    {
     "claim": "ba-c7-emergency",
@@ -42578,6 +43081,10 @@
    {
     "claim": "ot-safe",
     "record": "med:oxygen-therapy-medlineplus"
+   },
+   {
+    "claim": "silicosis-nhs-c8",
+    "record": "med:silicosis-nhs"
    },
    {
     "claim": "ed-c4-occasional",
@@ -50246,6 +50753,10 @@
     "record": "med:pleurisy-nhs"
    },
    {
+    "claim": "septic-arthritis-nhs-c6",
+    "record": "med:septic-arthritis-nhs"
+   },
+   {
     "claim": "om-c6-coverage",
     "record": "med:otitis-media-acute"
    },
@@ -50394,6 +50905,10 @@
    {
     "claim": "most-n-treat",
     "record": "med:mastoiditis-nhs"
+   },
+   {
+    "claim": "sinusitis-medlineplus-c9",
+    "record": "med:sinusitis-medlineplus"
    },
    {
     "claim": "ah-c3-treat",
@@ -50740,6 +51255,10 @@
     "record": "med:pleurisy-nhs"
    },
    {
+    "claim": "silicosis-nhs-c17",
+    "record": "med:silicosis-nhs"
+   },
+   {
     "claim": "epid-c2-treatment",
     "record": "med:epididymitis"
    },
@@ -50750,6 +51269,14 @@
    {
     "claim": "pros-c3-antibiotics",
     "record": "med:prostatitis"
+   },
+   {
+    "claim": "septic-arthritis-nhs-c5",
+    "record": "med:septic-arthritis-nhs"
+   },
+   {
+    "claim": "septic-arthritis-nhs-coverage",
+    "record": "med:septic-arthritis-nhs"
    },
    {
     "claim": "hl-c5-treatment-and-rehabilitation",
@@ -50918,6 +51445,18 @@
     "record": "med:neonatal-herpes"
    },
    {
+    "claim": "shingles-medlineplus-c19",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-nhs-c12",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c13",
+    "record": "med:shingles-nhs"
+   },
+   {
     "claim": "sh-c7-antiviral",
     "record": "med:shingles-who"
    },
@@ -50988,6 +51527,10 @@
    {
     "claim": "nt-cbt",
     "record": "med:night-terrors-nightmares-nhs"
+   },
+   {
+    "claim": "sexual-assault-medlineplus-c20",
+    "record": "med:sexual-assault-medlineplus"
    }
   ],
   "chemotherapy": [
@@ -51034,6 +51577,10 @@
    {
     "claim": "orf-immune",
     "record": "med:orf-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c23",
+    "record": "med:shingles-nhs"
    },
    {
     "claim": "tb-c5-risk-factors",
@@ -51266,6 +51813,12 @@
    {
     "claim": "poi-risk",
     "record": "med:primary-ovarian-insufficiency-medlineplus"
+   }
+  ],
+  "cognitive behavioral therapy": [
+   {
+    "claim": "sexual-assault-medlineplus-c20",
+    "record": "med:sexual-assault-medlineplus"
    }
   ],
   "cognitive behavioural therapy": [
@@ -52132,6 +52685,14 @@
    {
     "claim": "scoliosis-nhs-c20",
     "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "shin-splints-nhs-c2",
+    "record": "med:shin-splints-nhs"
+   },
+   {
+    "claim": "shoulder-injuries-and-disorders-medlineplus-c6",
+    "record": "med:shoulder-injuries-and-disorders-medlineplus"
    },
    {
     "claim": "dysp-c9-exercise",
@@ -53080,6 +53641,18 @@
     "record": "med:rheumatoid-arthritis"
    },
    {
+    "claim": "septic-arthritis-nhs-coverage",
+    "record": "med:septic-arthritis-nhs"
+   },
+   {
+    "claim": "shin-splints-nhs-c7",
+    "record": "med:shin-splints-nhs"
+   },
+   {
+    "claim": "shin-splints-nhs-c8",
+    "record": "med:shin-splints-nhs"
+   },
+   {
     "claim": "msa-treat",
     "record": "med:multiple-system-atrophy-nhs"
    },
@@ -53744,6 +54317,10 @@
    {
     "claim": "orf-treat",
     "record": "med:orf-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c25",
+    "record": "med:shingles-nhs"
    },
    {
     "claim": "bi-c4-treat",
@@ -54700,6 +55277,10 @@
     "record": "med:lung-transplantation-medlineplus"
    },
    {
+    "claim": "silicosis-nhs-c18",
+    "record": "med:silicosis-nhs"
+   },
+   {
     "claim": "anal-c3-risk",
     "record": "med:anal-cancer-medlineplus"
    },
@@ -54832,6 +55413,14 @@
    {
     "claim": "rubella-medlineplus-who-coverage",
     "record": "med:rubella-medlineplus-who"
+   },
+   {
+    "claim": "shingles-medlineplus-coverage",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-nhs-c24",
+    "record": "med:shingles-nhs"
    },
    {
     "claim": "tb-g1-bcg-new-entrants",
@@ -55170,6 +55759,26 @@
    {
     "claim": "rub-c7-cases",
     "record": "med:rubella-medlineplus-who"
+   },
+   {
+    "claim": "shingles-medlineplus-c21",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-medlineplus-c22",
+    "record": "med:shingles-medlineplus"
+   },
+   {
+    "claim": "shingles-nhs-c18",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-c25",
+    "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "shingles-nhs-coverage",
+    "record": "med:shingles-nhs"
    },
    {
     "claim": "sh-c6-prevention",

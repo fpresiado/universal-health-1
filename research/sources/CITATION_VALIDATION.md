@@ -2231,3 +2231,24 @@ Scope: the 16 records added since pin 94b3b86 (batches 34 and 35), 16 unique sou
 | https://www.nhs.uk/conditions/scleroderma/ | 200 | 2025-12-10 | nhs JSON-LD dateModified |
 
 Result: 16 of 16 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 46. Citation check, GAP2 batches 36 and 37 (agent A, 2026-12-04; pin 8dd50fb)
+
+Scope: the 11 records added since pin de6dfb5 (batches 36 and 37), 11 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py (NHS JSON-LD dateModified; MedlinePlus 'Last updated').
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/sinusitis.html | 200 | 2025-06-29 | medlineplus 'Last updated' |
+| https://medlineplus.gov/shingles.html | 200 | 2024-04-20 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/shingles/ | 200 | 2026-07-07 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/silicosis/ | 200 | 2026-11-09 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/septic-arthritis/ | 200 | 2026-09-08 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/shin-splints/ | 200 | 2026-08-04 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/shoulder-impingement-syndrome/ | 200 | 2026-05-12 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/shoulderinjuriesanddisorders.html | 200 | 2025-06-29 | medlineplus 'Last updated' |
+| https://medlineplus.gov/sexualassault.html | 200 | 2025-03-26 | medlineplus 'Last updated' |
+| https://medlineplus.gov/sexualproblemsinmen.html | 200 | 2025-12-27 | medlineplus 'Last updated' |
+| https://medlineplus.gov/sexualproblemsinwomen.html | 200 | 2024-03-25 | medlineplus 'Last updated' |
+
+Result: 11 of 11 URLs HTTP 200, dates recorded. No link failures.

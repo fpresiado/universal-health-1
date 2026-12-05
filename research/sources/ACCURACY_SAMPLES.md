@@ -1901,3 +1901,23 @@ Sample: five claims per batch (10 claims), seeded random draw per batch (seed = 
 | 35 | med-scleroderma-nhs | scleroderma-nhs-c9 | NHS says certain genes are thought to be involved, and having a close family member with the condition may increase the risk. | "Certain genes are thought to be involved, and having a close family member with the condition may increase your risk" | faithful |
 
 Result: 10 claims read against full page text, 10 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.
+
+
+## 38. Fidelity sample, GAP2 batches 36 and 37 (agent A, 2026-12-04; pin 8dd50fb)
+
+Sample: five claims per batch (10 claims), seeded random draw per batch (seed = batch number) over the non-coverage claims of that batch's records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence; the shingles cause and the chickenpox link were checked in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 36 | med-sexual-assault-medlineplus | sexual-assault-medlineplus-c2 | MedlinePlus says sexual activity happens in a sexual assault even though the person does not agree to it. | "That means the sexual activity happens even though you don't agree to it" | faithful |
+| 36 | med-septic-arthritis-nhs | septic-arthritis-nhs-c4 | NHS says a person with septic arthritis will usually be admitted to hospital for treatment. | "If you have septic arthritis you'll usually be admitted to hospital for treatment" | faithful |
+| 36 | med-septic-arthritis-nhs | septic-arthritis-nhs-c2 | NHS says symptoms of septic arthritis usually develop quickly over a few days and need to be checked straight away. | "Symptoms of septic arthritis usually develop quickly over a few days and need to be checked straight away" | faithful |
+| 36 | med-sexual-problems-in-women-medlineplus | sexual-problems-in-women-medlineplus-c5 | MedlinePlus says psychological causes may include work-related stress and anxiety. | "Psychological causes may include work-related stress and anxiety" | faithful |
+| 36 | med-sexual-problems-in-women-medlineplus | sexual-problems-in-women-medlineplus-c4 | MedlinePlus says some drugs can also affect desire and function. | "Some drugs can also affect desire and function" | faithful |
+| 37 | med-shoulder-injuries-and-disorders-medlineplus | shoulder-injuries-and-disorders-medlineplus-c4 | MedlinePlus says because the shoulder can be unstable, it can be easily injured. | "Because your shoulder can be unstable, it can be easily injured" | faithful |
+| 37 | med-shoulder-impingement-nhs | shoulder-impingement-nhs-c1 | NHS says shoulder impingement can be caused by irritation, injury or wear and tear. | "It can be caused by irritation, injury or 'wear and tear'" | faithful |
+| 37 | med-shingles-medlineplus | shingles-medlineplus-c2 | MedlinePlus says shingles is caused by the varicella-zoster virus (VZV), the same virus that causes chickenpox. | "It is caused by the varicella-zoster virus (VZV)"; "This is the same virus that causes chickenpox" | faithful |
+| 37 | med-shoulder-impingement-nhs | shoulder-impingement-nhs-c3 | NHS says shoulder impingement can start suddenly or come on gradually. | "Shoulder impingement can start suddenly or come on gradually" | faithful |
+| 37 | med-shoulder-injuries-and-disorders-medlineplus | shoulder-injuries-and-disorders-medlineplus-c2 | MedlinePlus says the shoulders can also be unstable, because the ball of the upper arm is larger than the shoulder socket that holds it. | "They can also be unstable because the ball of the upper arm is larger than the shoulder socket that holds it" | faithful |
+
+Result: 10 claims read against full page text, 10 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.

@@ -220,7 +220,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
-## ear-nose-throat (26)
+## ear-nose-throat (27)
 - `med:adenoids-medlineplus`
 - `med:auditory-processing-disorder-nhs`
 - `med:broken-nose-nhs`
@@ -246,6 +246,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:otosclerosis-nhs`
 - `med:salivary-gland-disorders-medlineplus`
 - `med:salivary-gland-stones-nhs`
+- `med:sinusitis-medlineplus`
 - `med:tonsillitis-nhs`
 
 ## emergency-injury (45)
@@ -632,7 +633,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (193)
+## infectious-disease (195)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -809,6 +810,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:schistosomiasis-who`
 - `med:sepsis`
 - `med:sexually-transmitted-infections`
+- `med:shingles-medlineplus`
+- `med:shingles-nhs`
 - `med:shingles-who`
 - `med:soil-transmitted-helminth-who`
 - `med:sporotrichosis-who`
@@ -859,7 +862,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:exercise-and-physical-fitness-medlineplus`
 - `med:how-much-exercise-do-i-need-medlineplus`
 
-## lungs-and-breathing (18)
+## lungs-and-breathing (19)
 - `med:acute-bronchitis-medlineplus`
 - `med:asbestosis-nhs`
 - `med:bronchitis-nhs`
@@ -878,6 +881,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:respiratory-failure-medlineplus`
 - `med:sarcoidosis-medlineplus`
 - `med:sarcoidosis-nhs`
+- `med:silicosis-nhs`
 
 ## mens-health (16)
 - `med:benign-prostatic-hyperplasia-alpha-blockers`
@@ -978,7 +982,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:phenylketonuria-medlineplus`
 - `med:porphyria-medlineplus`
 
-## musculoskeletal (75)
+## musculoskeletal (79)
 - `med:bakers-cyst-nhs`
 - `med:bone-cyst-nhs`
 - `med:bone-density-medlineplus`
@@ -1053,6 +1057,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:rotator-cuff-injuries-medlineplus`
 - `med:scoliosis-medlineplus`
 - `med:scoliosis-nhs`
+- `med:septic-arthritis-nhs`
+- `med:shin-splints-nhs`
+- `med:shoulder-impingement-nhs`
+- `med:shoulder-injuries-and-disorders-medlineplus`
 - `med:tailbone-coccyx-pain-nhs`
 
 ## neurological (64)
@@ -1442,7 +1450,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:scleroderma-nhs`
 - `med:temporal-arteritis-nhs`
 
-## sexual-health (16)
+## sexual-health (19)
 - `med:balanitis-nhs`
 - `med:chlamydia-infections-medlineplus`
 - `med:ejaculation-problems-nhs`
@@ -1459,6 +1467,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:pelvic-inflammatory-disease-nhs`
 - `med:pubic-lice-medlineplus`
 - `med:pubic-lice-nhs`
+- `med:sexual-assault-medlineplus`
+- `med:sexual-problems-in-men-medlineplus`
+- `med:sexual-problems-in-women-medlineplus`
 
 ## social-care (7)
 - `med:assisted-living-medlineplus`
