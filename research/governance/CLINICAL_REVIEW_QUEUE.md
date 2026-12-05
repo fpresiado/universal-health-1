@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1437 committed records at HEAD 94b3b86)
+## 4. Record review priority (generated 2026-12-04 from the 1453 committed records at HEAD de6dfb5)
 
-Priority counts: HIGH 1105, MEDIUM 0, LOW 332 (1437 records). GAP2 batches 28 to 33 (33 records added in this pass): HIGH 29, LOW 4, MEDIUM 0.
+Priority counts: HIGH 1117, MEDIUM 0, LOW 336 (1453 records). GAP2 batches 34 and 35 (16 records added in this pass): HIGH 12, LOW 4, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1142,12 +1142,24 @@ Priority counts: HIGH 1105, MEDIUM 0, LOW 332 (1437 records). GAP2 batches 28 to
 | med:safe-opioid-use | palliative-care | HIGH | yes: folder; keywords: dose, drug, medicine, overdos; dose text | palliative care physician | none | - | B-GAP 1-20 |
 | med:salivary-gland-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, tumour | oncologist | none | - | B-GAP 21-37 |
 | med:salivary-gland-disorders-medlineplus | ear-nose-throat | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | GAP2 batch 33 |
+| med:salmonella-infections-medlineplus | infectious-disease | HIGH | yes: keywords: infant | infectious diseases physician or GP | none | - | GAP2 batch 34 |
 | med:salmonella-who | gastrointestinal | HIGH | yes: keywords: child | gastroenterologist | none | 1 | B-GAP 65 |
 | med:sand-dust-storms-who | environmental-occupational | HIGH | yes: dose text | occupational physician or public health clinician | none | 1 | B-GAP 65 |
 | med:sanitation-who | environmental-occupational | HIGH | yes: dose text | occupational physician or public health clinician | none | 1 | B-GAP 65 |
+| med:sarcoidosis-nhs | lungs-and-breathing | HIGH | yes: keywords: dose, medicine, supplement; dose text | GP or relevant specialist | none | - | GAP2 batch 34 |
+| med:scarlet-fever-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, child, dose; dose text | infectious diseases physician or GP | none | - | GAP2 batch 34 |
+| med:scars-nhs | dermatology | HIGH | yes: keywords: 111 | dermatologist | none | - | GAP2 batch 34 |
 | med:schistosomiasis-who | infectious-disease | HIGH | yes: keywords: child, drug | infectious diseases physician or GP | none | 1 | B-GAP 66 |
+| med:sciatica-medlineplus | neurological | HIGH | yes: keywords: medicine | neurologist | none | - | GAP2 batch 35 |
+| med:scleroderma-medlineplus | rheumatology | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | GAP2 batch 35 |
+| med:scleroderma-nhs | rheumatology | HIGH | yes: keywords: child, pregnan | GP or relevant specialist | none | - | GAP2 batch 35 |
+| med:scoliosis-medlineplus | musculoskeletal | HIGH | yes: keywords: child | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 35 |
+| med:scoliosis-nhs | musculoskeletal | HIGH | yes: keywords: babies, baby, child | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 35 |
+| med:scurvy-nhs | nutrition | HIGH | yes: keywords: supplement | dietitian or public health nutritionist | none | - | GAP2 batch 35 |
 | med:sea-creature-stings | emergency-injury | HIGH | yes: folder; keywords: 999 | emergency medicine physician | none | - | B-GAP 21-37 |
 | med:sealant-versus-fluoride-varnish | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - | - |
+| med:seasonal-affective-disorder-medlineplus | mental-health | HIGH | yes: keywords: medicine | psychiatrist or mental-health clinician | none | - | GAP2 batch 35 |
+| med:secondhand-smoke-medlineplus | environmental-health | HIGH | yes: keywords: child | GP or relevant specialist | none | - | GAP2 batch 35 |
 | med:seizures | neurological | HIGH | yes: keywords: emergency, medicine; dose text | neurologist | none | - | B-GAP 1-20 |
 | med:self-care-who | preventive-screening | HIGH | yes: keywords: drug | public health clinician | none | 1 | B-GAP 66 |
 | med:self-harm-medlineplus | mental-health | HIGH | yes: keywords: self-harm, suicid | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
@@ -1547,10 +1559,14 @@ Priority counts: HIGH 1105, MEDIUM 0, LOW 332 (1437 records). GAP2 batches 28 to
 | med:rosacea | dermatology | LOW | no | dermatologist | none | - | - |
 | med:rotator-cuff-injuries-medlineplus | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 33 |
 | med:rural-health-concerns-medlineplus | health-systems | LOW | no | GP or relevant specialist | none | - | GAP2 batch 33 |
+| med:salivary-gland-stones-nhs | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | GAP2 batch 34 |
+| med:sarcoidosis-medlineplus | lungs-and-breathing | LOW | no | GP or relevant specialist | none | - | GAP2 batch 34 |
 | med:scabies-medlineplus-nhs-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 66 |
+| med:scars-medlineplus | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 34 |
 | med:schistosomiasis-nhs | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | - |
 | med:schizophrenia | mental-health | LOW | no | psychiatrist or mental-health clinician | none | 1 | - |
 | med:schizophrenia-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
+| med:sciatica-nhs | neurological | LOW | no | neurologist | none | - | GAP2 batch 35 |
 | med:sexually-transmitted-infections | infectious-disease | LOW | no | infectious diseases physician or GP | none | 1 | - |
 | med:sleep-apnoea-nhs | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:sleep-disorders-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |

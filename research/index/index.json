@@ -6571,9 +6571,19 @@
    "title": "Salivary gland disorders"
   },
   {
+   "file": "research/records/ear-nose-throat/med-salivary-gland-stones-nhs.json",
+   "record": "med:salivary-gland-stones-nhs",
+   "title": "Salivary gland stones"
+  },
+  {
    "file": "research/records/gastrointestinal/med-salmonella-who.json",
    "record": "med:salmonella-who",
    "title": "Salmonella (non-typhoidal) (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-salmonella-infections-medlineplus.json",
+   "record": "med:salmonella-infections-medlineplus",
+   "title": "Salmonella infections"
   },
   {
    "file": "research/records/environmental-occupational/med-sand-dust-storms-who.json",
@@ -6586,9 +6596,34 @@
    "title": "Sanitation (WHO fact sheet)"
   },
   {
+   "file": "research/records/lungs-and-breathing/med-sarcoidosis-medlineplus.json",
+   "record": "med:sarcoidosis-medlineplus",
+   "title": "Sarcoidosis"
+  },
+  {
+   "file": "research/records/lungs-and-breathing/med-sarcoidosis-nhs.json",
+   "record": "med:sarcoidosis-nhs",
+   "title": "Sarcoidosis"
+  },
+  {
    "file": "research/records/dermatology/med-scabies-medlineplus-nhs-who.json",
    "record": "med:scabies-medlineplus-nhs-who",
    "title": "Scabies (MedlinePlus, NHS, WHO fact sheet)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-scarlet-fever-nhs.json",
+   "record": "med:scarlet-fever-nhs",
+   "title": "Scarlet fever"
+  },
+  {
+   "file": "research/records/dermatology/med-scars-medlineplus.json",
+   "record": "med:scars-medlineplus",
+   "title": "Scars"
+  },
+  {
+   "file": "research/records/dermatology/med-scars-nhs.json",
+   "record": "med:scars-nhs",
+   "title": "Scars"
   },
   {
    "file": "research/records/infectious-disease/med-schistosomiasis-nhs.json",
@@ -6611,14 +6646,59 @@
    "title": "Schizophrenia: disability, symptoms, lifestyle, smoking and metabolic care (WHO, NHS, NICE CG178)"
   },
   {
+   "file": "research/records/neurological/med-sciatica-medlineplus.json",
+   "record": "med:sciatica-medlineplus",
+   "title": "Sciatica"
+  },
+  {
+   "file": "research/records/neurological/med-sciatica-nhs.json",
+   "record": "med:sciatica-nhs",
+   "title": "Sciatica"
+  },
+  {
+   "file": "research/records/rheumatology/med-scleroderma-medlineplus.json",
+   "record": "med:scleroderma-medlineplus",
+   "title": "Scleroderma"
+  },
+  {
+   "file": "research/records/rheumatology/med-scleroderma-nhs.json",
+   "record": "med:scleroderma-nhs",
+   "title": "Scleroderma"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-scoliosis-medlineplus.json",
+   "record": "med:scoliosis-medlineplus",
+   "title": "Scoliosis"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-scoliosis-nhs.json",
+   "record": "med:scoliosis-nhs",
+   "title": "Scoliosis"
+  },
+  {
+   "file": "research/records/nutrition/med-scurvy-nhs.json",
+   "record": "med:scurvy-nhs",
+   "title": "Scurvy"
+  },
+  {
    "file": "research/records/emergency-injury/med-sea-creature-stings.json",
    "record": "med:sea-creature-stings",
    "title": "Sea creature stings (jellyfish and others)"
   },
   {
+   "file": "research/records/mental-health/med-seasonal-affective-disorder-medlineplus.json",
+   "record": "med:seasonal-affective-disorder-medlineplus",
+   "title": "Seasonal affective disorder"
+  },
+  {
    "file": "research/records/infectious-disease/med-influenza-seasonal.json",
    "record": "med:influenza-seasonal",
    "title": "Seasonal influenza (flu): definition, burden, symptoms, flu compared with cold, risk groups, when to get help, prevention"
+  },
+  {
+   "file": "research/records/environmental-health/med-secondhand-smoke-medlineplus.json",
+   "record": "med:secondhand-smoke-medlineplus",
+   "title": "Secondhand smoke"
   },
   {
    "file": "research/records/neurological/med-seizures.json",
@@ -8354,6 +8434,12 @@
    ]
   },
   {
+   "a": "med:keloid-scars-nhs",
+   "b": "med:scars-medlineplus",
+   "reason": "related topic; cross-reference only (X-372)",
+   "shared_sources": []
+  },
+  {
    "a": "med:kidney-cysts-medlineplus",
    "b": "med:autosomal-dominant-polycystic-kidney-disease-nhs",
    "reason": "related topic; cross-reference only (X-182)",
@@ -9545,9 +9631,51 @@
    "shared_sources": []
   },
   {
+   "a": "med:salivary-gland-stones-nhs",
+   "b": "med:salivary-gland-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-373)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:salmonella-infections-medlineplus",
+   "b": "med:salmonella-who",
+   "reason": "duplicate topic; both kept (X-371)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:sarcoidosis-medlineplus",
+   "b": "med:sarcoidosis-nhs",
+   "reason": "duplicate topic; both kept (X-368)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:scars-medlineplus",
+   "b": "med:scars-nhs",
+   "reason": "duplicate topic; both kept (X-366)",
+   "shared_sources": []
+  },
+  {
    "a": "med:schistosomiasis-nhs",
    "b": "med:schistosomiasis-who",
    "reason": "duplicate topic; both kept (X-77)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:sciatica-medlineplus",
+   "b": "med:sciatica-nhs",
+   "reason": "duplicate topic; both kept (X-369)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:scleroderma-medlineplus",
+   "b": "med:scleroderma-nhs",
+   "reason": "duplicate topic; both kept (X-367)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:scoliosis-medlineplus",
+   "b": "med:scoliosis-nhs",
+   "reason": "duplicate topic; both kept (X-370)",
    "shared_sources": []
   },
   {
@@ -9634,6 +9762,10 @@
    {
     "claim": "pr-pregnancy",
     "record": "med:pityriasis-rosea-nhs"
+   },
+   {
+    "claim": "scars-nhs-c6",
+    "record": "med:scars-nhs"
    },
    {
     "claim": "lab-n-urgent",
@@ -10702,6 +10834,14 @@
     "record": "med:infected-piercings-nhs"
    },
    {
+    "claim": "scars-nhs-c6",
+    "record": "med:scars-nhs"
+   },
+   {
+    "claim": "scars-nhs-coverage",
+    "record": "med:scars-nhs"
+   },
+   {
     "claim": "lab-n-urgent",
     "record": "med:labyrinthitis-nhs"
    },
@@ -11195,6 +11335,8 @@
    "med:ringworm-who",
    "med:rosacea",
    "med:scabies-medlineplus-nhs-who",
+   "med:scars-medlineplus",
+   "med:scars-nhs",
    "med:tungiasis-who",
    "med:varicose-eczema-nhs"
   ],
@@ -11223,6 +11365,7 @@
    "med:nosebleed-nhs",
    "med:otosclerosis-nhs",
    "med:salivary-gland-disorders-medlineplus",
+   "med:salivary-gland-stones-nhs",
    "med:tonsillitis-nhs"
   ],
   "emergency-injury": [
@@ -11335,6 +11478,7 @@
    "med:ozone-medlineplus",
    "med:pesticides-medlineplus",
    "med:radiation-exposure-medlineplus",
+   "med:secondhand-smoke-medlineplus",
    "med:wildfires-medlineplus-who"
   ],
   "environmental-occupational": [
@@ -11779,6 +11923,8 @@
    "med:rsv-who",
    "med:rubella-medlineplus-who",
    "med:rubella-nhs",
+   "med:salmonella-infections-medlineplus",
+   "med:scarlet-fever-nhs",
    "med:schistosomiasis-nhs",
    "med:schistosomiasis-who",
    "med:sepsis",
@@ -11849,7 +11995,9 @@
    "med:pleurisy-nhs",
    "med:pneumonia-medlineplus",
    "med:pulmonary-rehabilitation-medlineplus",
-   "med:respiratory-failure-medlineplus"
+   "med:respiratory-failure-medlineplus",
+   "med:sarcoidosis-medlineplus",
+   "med:sarcoidosis-nhs"
   ],
   "mens-health": [
    "med:benign-prostatic-hyperplasia-alpha-blockers",
@@ -11926,6 +12074,7 @@
    "med:refugee-migrant-mental-health-who",
    "med:schizophrenia-medlineplus",
    "med:schizophrenia",
+   "med:seasonal-affective-disorder-medlineplus",
    "med:self-harm-medlineplus",
    "med:sleep-apnea-medlineplus",
    "med:sleep-apnoea-nhs",
@@ -12022,6 +12171,8 @@
    "med:rheumatoid-arthritis",
    "med:rickets-medlineplus",
    "med:rotator-cuff-injuries-medlineplus",
+   "med:scoliosis-medlineplus",
+   "med:scoliosis-nhs",
    "med:tailbone-coccyx-pain-nhs"
   ],
   "neurological": [
@@ -12085,6 +12236,8 @@
    "med:progressive-supranuclear-palsy-nhs",
    "med:restless-legs-medlineplus",
    "med:restless-legs-syndrome-nhs",
+   "med:sciatica-medlineplus",
+   "med:sciatica-nhs",
    "med:seizures",
    "med:subarachnoid-haemorrhage"
   ],
@@ -12133,6 +12286,7 @@
    "med:potassium-medlineplus",
    "med:pregnancy-and-nutrition",
    "med:rickets-osteomalacia-nhs",
+   "med:scurvy-nhs",
    "med:sodium-reduction-who",
    "med:toddler-nutrition",
    "med:trans-fat-who"
@@ -12404,6 +12558,8 @@
    "med:lupus-medlineplus-nhs",
    "med:psoriatic-arthritis-medlineplus",
    "med:psoriatic-arthritis-nhs",
+   "med:scleroderma-medlineplus",
+   "med:scleroderma-nhs",
    "med:temporal-arteritis-nhs"
   ],
   "sexual-health": [
@@ -12911,6 +13067,10 @@
     "record": "med:respiratory-tract-infections-nhs"
    },
    {
+    "claim": "sarcoidosis-nhs-c21",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
     "claim": "cts-n-c11-painkillers",
     "record": "med:carpal-tunnel-syndrome-medlineplus-nhs"
    },
@@ -13367,6 +13527,10 @@
   ],
   "melatonin": [
    {
+    "claim": "seasonal-affective-disorder-medlineplus-c4",
+    "record": "med:seasonal-affective-disorder-medlineplus"
+   },
+   {
     "claim": "jet-n-melatonin",
     "record": "med:jet-lag-nhs"
    },
@@ -13505,6 +13669,10 @@
    {
     "claim": "respiratory-tract-infections-nhs-coverage",
     "record": "med:respiratory-tract-infections-nhs"
+   },
+   {
+    "claim": "sarcoidosis-nhs-c21",
+    "record": "med:sarcoidosis-nhs"
    },
    {
     "claim": "cts-n-c11-painkillers",
@@ -13657,6 +13825,14 @@
    {
     "claim": "fa-c5-prevention",
     "record": "med:falls"
+   },
+   {
+    "claim": "sarcoidosis-nhs-c27",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
+    "claim": "seasonal-affective-disorder-medlineplus-c4",
+    "record": "med:seasonal-affective-disorder-medlineplus"
    },
    {
     "claim": "bdn-c6-prevent",
@@ -14023,6 +14199,10 @@
    {
     "claim": "iycf-c4-deaths-preventable",
     "record": "med:infant-young-child-feeding"
+   },
+   {
+    "claim": "scurvy-nhs-c11",
+    "record": "med:scurvy-nhs"
    },
    {
     "claim": "bow-g-not-covered-phase3",
@@ -14975,6 +15155,10 @@
     "record": "med:radiation-exposure-medlineplus"
    },
    {
+    "claim": "secondhand-smoke-medlineplus-c1",
+    "record": "med:secondhand-smoke-medlineplus"
+   },
+   {
     "claim": "ew-c4-vulnerable",
     "record": "med:e-waste-who"
    },
@@ -15639,6 +15823,10 @@
     "record": "med:rsv-who"
    },
    {
+    "claim": "scarlet-fever-nhs-c7",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
     "claim": "sch-c3-children",
     "record": "med:schistosomiasis-who"
    },
@@ -15913,6 +16101,42 @@
    {
     "claim": "rickets-medlineplus-coverage",
     "record": "med:rickets-medlineplus"
+   },
+   {
+    "claim": "scoliosis-medlineplus-c1",
+    "record": "med:scoliosis-medlineplus"
+   },
+   {
+    "claim": "scoliosis-medlineplus-c4",
+    "record": "med:scoliosis-medlineplus"
+   },
+   {
+    "claim": "scoliosis-nhs-c1",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c3",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c10",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c11",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c12",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c17",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-coverage",
+    "record": "med:scoliosis-nhs"
    },
    {
     "claim": "cav-c8-children",
@@ -16513,6 +16737,14 @@
    {
     "claim": "art-c9-jia",
     "record": "med:arthritis-medlineplus-nhs"
+   },
+   {
+    "claim": "scleroderma-medlineplus-c7",
+    "record": "med:scleroderma-medlineplus"
+   },
+   {
+    "claim": "scleroderma-nhs-c3",
+    "record": "med:scleroderma-nhs"
    },
    {
     "claim": "pl-child",
@@ -17441,6 +17673,10 @@
     "record": "med:rubella-nhs"
    },
    {
+    "claim": "salmonella-infections-medlineplus-c7",
+    "record": "med:salmonella-infections-medlineplus"
+   },
+   {
     "claim": "syp-c2-pregnancy",
     "record": "med:syphilis-medlineplus-nhs-who"
    },
@@ -17559,6 +17795,18 @@
    {
     "claim": "kyp-n-types",
     "record": "med:kyphosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c1",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c9",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c10",
+    "record": "med:scoliosis-nhs"
    },
    {
     "claim": "bmf-c6-uneven",
@@ -18591,6 +18839,14 @@
     "record": "med:lupus-medlineplus-nhs"
    },
    {
+    "claim": "scleroderma-medlineplus-c10",
+    "record": "med:scleroderma-medlineplus"
+   },
+   {
+    "claim": "scleroderma-medlineplus-c11",
+    "record": "med:scleroderma-medlineplus"
+   },
+   {
     "claim": "ejac-c1-define",
     "record": "med:ejaculation-problems-nhs"
    },
@@ -19109,6 +19365,10 @@
     "record": "med:rsv-who"
    },
    {
+    "claim": "salmonella-infections-medlineplus-c7",
+    "record": "med:salmonella-infections-medlineplus"
+   },
+   {
     "claim": "p3-not-covered-a6",
     "record": "med:tuberculosis"
    },
@@ -19311,6 +19571,10 @@
    {
     "claim": "ra-c2-burden",
     "record": "med:rheumatoid-arthritis"
+   },
+   {
+    "claim": "scoliosis-nhs-c11",
+    "record": "med:scoliosis-nhs"
    },
    {
     "claim": "dzv-c6-age",
@@ -20047,6 +20311,10 @@
     "record": "med:rubella-nhs"
    },
    {
+    "claim": "scarlet-fever-nhs-c16",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
     "claim": "syp-c2-pregnancy",
     "record": "med:syphilis-medlineplus-nhs-who"
    },
@@ -20201,6 +20469,10 @@
    {
     "claim": "pn-c3-folic",
     "record": "med:pregnancy-and-nutrition"
+   },
+   {
+    "claim": "scurvy-nhs-c11",
+    "record": "med:scurvy-nhs"
    },
    {
     "claim": "bow-g-not-covered-phase3",
@@ -20741,6 +21013,18 @@
    {
     "claim": "lupus-medlineplus-nhs-coverage",
     "record": "med:lupus-medlineplus-nhs"
+   },
+   {
+    "claim": "scleroderma-nhs-c19",
+    "record": "med:scleroderma-nhs"
+   },
+   {
+    "claim": "scleroderma-nhs-c20",
+    "record": "med:scleroderma-nhs"
+   },
+   {
+    "claim": "scleroderma-nhs-coverage",
+    "record": "med:scleroderma-nhs"
    },
    {
     "claim": "gon-m-spread",
@@ -21703,6 +21987,18 @@
    {
     "claim": "lup-m-who",
     "record": "med:lupus-medlineplus-nhs"
+   },
+   {
+    "claim": "scleroderma-medlineplus-c10",
+    "record": "med:scleroderma-medlineplus"
+   },
+   {
+    "claim": "scleroderma-medlineplus-c11",
+    "record": "med:scleroderma-medlineplus"
+   },
+   {
+    "claim": "scleroderma-nhs-c19",
+    "record": "med:scleroderma-nhs"
    },
    {
     "claim": "chl-c5-young",
@@ -23850,6 +24146,24 @@
    "title": "Scabies (MedlinePlus, NHS, WHO fact sheet)"
   },
   {
+   "claims": 7,
+   "file": "research/records/dermatology/med-scars-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:scars-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Scars"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/dermatology/med-scars-nhs.json",
+   "folder": "dermatology",
+   "id": "med:scars-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Scars"
+  },
+  {
    "claims": 9,
    "file": "research/records/dermatology/med-tungiasis-who.json",
    "folder": "dermatology",
@@ -24082,6 +24396,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Salivary gland disorders"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/ear-nose-throat/med-salivary-gland-stones-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:salivary-gland-stones-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Salivary gland stones"
   },
   {
    "claims": 12,
@@ -25000,6 +25323,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Radiation exposure (MedlinePlus)"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/environmental-health/med-secondhand-smoke-medlineplus.json",
+   "folder": "environmental-health",
+   "id": "med:secondhand-smoke-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Secondhand smoke"
   },
   {
    "claims": 12,
@@ -28746,6 +29078,24 @@
    "title": "Rubella (German measles) (NHS)"
   },
   {
+   "claims": 10,
+   "file": "research/records/infectious-disease/med-salmonella-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:salmonella-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Salmonella infections"
+  },
+  {
+   "claims": 19,
+   "file": "research/records/infectious-disease/med-scarlet-fever-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:scarlet-fever-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Scarlet fever"
+  },
+  {
    "claims": 7,
    "file": "research/records/infectious-disease/med-schistosomiasis-nhs.json",
    "folder": "infectious-disease",
@@ -29311,6 +29661,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Respiratory failure (MedlinePlus)"
+  },
+  {
+   "claims": 19,
+   "file": "research/records/lungs-and-breathing/med-sarcoidosis-medlineplus.json",
+   "folder": "lungs-and-breathing",
+   "id": "med:sarcoidosis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sarcoidosis"
+  },
+  {
+   "claims": 36,
+   "file": "research/records/lungs-and-breathing/med-sarcoidosis-nhs.json",
+   "folder": "lungs-and-breathing",
+   "id": "med:sarcoidosis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sarcoidosis"
   },
   {
    "claims": 4,
@@ -29959,6 +30327,15 @@
    "proposed_folder": null,
    "sources": 3,
    "title": "Schizophrenia: disability, symptoms, lifestyle, smoking and metabolic care (WHO, NHS, NICE CG178)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/mental-health/med-seasonal-affective-disorder-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:seasonal-affective-disorder-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Seasonal affective disorder"
   },
   {
    "claims": 6,
@@ -30789,6 +31166,24 @@
    "title": "Rotator cuff injuries"
   },
   {
+   "claims": 9,
+   "file": "research/records/musculoskeletal/med-scoliosis-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:scoliosis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Scoliosis"
+  },
+  {
+   "claims": 22,
+   "file": "research/records/musculoskeletal/med-scoliosis-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:scoliosis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Scoliosis"
+  },
+  {
    "claims": 8,
    "file": "research/records/musculoskeletal/med-tailbone-coccyx-pain-nhs.json",
    "folder": "musculoskeletal",
@@ -31338,6 +31733,24 @@
    "title": "Restless legs syndrome (NHS)"
   },
   {
+   "claims": 6,
+   "file": "research/records/neurological/med-sciatica-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:sciatica-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sciatica"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/neurological/med-sciatica-nhs.json",
+   "folder": "neurological",
+   "id": "med:sciatica-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sciatica"
+  },
+  {
    "claims": 5,
    "file": "research/records/neurological/med-seizures.json",
    "folder": "neurological",
@@ -31732,6 +32145,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Rickets and osteomalacia (NHS)"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/nutrition/med-scurvy-nhs.json",
+   "folder": "nutrition",
+   "id": "med:scurvy-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Scurvy"
   },
   {
    "claims": 8,
@@ -33939,6 +34361,24 @@
    "title": "Psoriatic arthritis (NHS)"
   },
   {
+   "claims": 24,
+   "file": "research/records/rheumatology/med-scleroderma-medlineplus.json",
+   "folder": "rheumatology",
+   "id": "med:scleroderma-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Scleroderma"
+  },
+  {
+   "claims": 21,
+   "file": "research/records/rheumatology/med-scleroderma-nhs.json",
+   "folder": "rheumatology",
+   "id": "med:scleroderma-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Scleroderma"
+  },
+  {
    "claims": 8,
    "file": "research/records/rheumatology/med-temporal-arteritis-nhs.json",
    "folder": "rheumatology",
@@ -35866,6 +36306,10 @@
     "record": "med:botulism-medlineplus-nhs-who"
    },
    {
+    "claim": "sarcoidosis-medlineplus-c10",
+    "record": "med:sarcoidosis-medlineplus"
+   },
+   {
     "claim": "pmr-gca",
     "record": "med:polymyalgia-rheumatica-medlineplus"
    },
@@ -35934,6 +36378,10 @@
    {
     "claim": "pcc-c3-symptoms",
     "record": "med:post-covid-19-condition-who"
+   },
+   {
+    "claim": "sarcoidosis-nhs-c32",
+    "record": "med:sarcoidosis-nhs"
    },
    {
     "claim": "bc-c4-emergency",
@@ -36412,6 +36860,10 @@
     "record": "med:chest-infection-nhs"
    },
    {
+    "claim": "sarcoidosis-nhs-c10",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
     "claim": "eso-c2-symptoms",
     "record": "med:esophageal-cancer-medlineplus"
    },
@@ -36520,6 +36972,10 @@
    {
     "claim": "rotavirus-infections-medlineplus-c5",
     "record": "med:rotavirus-infections-medlineplus"
+   },
+   {
+    "claim": "salmonella-infections-medlineplus-c4",
+    "record": "med:salmonella-infections-medlineplus"
    },
    {
     "claim": "pnd-sym-other",
@@ -37694,6 +38150,66 @@
     "record": "med:rubella-medlineplus-who"
    },
    {
+    "claim": "salmonella-infections-medlineplus-c4",
+    "record": "med:salmonella-infections-medlineplus"
+   },
+   {
+    "claim": "salmonella-infections-medlineplus-c9",
+    "record": "med:salmonella-infections-medlineplus"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c1",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c2",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c7",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c8",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c10",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c11",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c13",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c14",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c15",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c16",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c17",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c18",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-coverage",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
     "claim": "sep-c4-signs",
     "record": "med:sepsis"
    },
@@ -37970,6 +38486,10 @@
    {
     "claim": "rab-sym",
     "record": "med:rabies-medlineplus"
+   },
+   {
+    "claim": "salmonella-infections-medlineplus-c4",
+    "record": "med:salmonella-infections-medlineplus"
    },
    {
     "claim": "tb-c4-symptoms",
@@ -38846,6 +39366,10 @@
     "record": "med:norovirus-infections-medlineplus"
    },
    {
+    "claim": "salmonella-infections-medlineplus-c4",
+    "record": "med:salmonella-infections-medlineplus"
+   },
+   {
     "claim": "oou-c1-types",
     "record": "med:opioids-and-opioid-use-disorder"
    },
@@ -38982,6 +39506,14 @@
    {
     "claim": "mig-c3-symptoms-phases",
     "record": "med:migraine"
+   },
+   {
+    "claim": "sciatica-medlineplus-c1",
+    "record": "med:sciatica-medlineplus"
+   },
+   {
+    "claim": "sciatica-nhs-c4",
+    "record": "med:sciatica-nhs"
    },
    {
     "claim": "ac-c3-face",
@@ -39662,6 +40194,18 @@
     "record": "med:pleurisy-nhs"
    },
    {
+    "claim": "sarcoidosis-medlineplus-c10",
+    "record": "med:sarcoidosis-medlineplus"
+   },
+   {
+    "claim": "sarcoidosis-nhs-c11",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
+    "claim": "sarcoidosis-nhs-c21",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
     "claim": "pey-tx-need",
     "record": "med:peyronies-disease-nhs"
    },
@@ -40078,6 +40622,14 @@
     "record": "med:rotator-cuff-injuries-medlineplus"
    },
    {
+    "claim": "scoliosis-nhs-c13",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c16",
+    "record": "med:scoliosis-nhs"
+   },
+   {
     "claim": "tb-loc",
     "record": "med:tailbone-coccyx-pain-nhs"
    },
@@ -40216,6 +40768,30 @@
    {
     "claim": "phn-cause",
     "record": "med:post-herpetic-neuralgia-nhs"
+   },
+   {
+    "claim": "sciatica-medlineplus-c1",
+    "record": "med:sciatica-medlineplus"
+   },
+   {
+    "claim": "sciatica-nhs-c4",
+    "record": "med:sciatica-nhs"
+   },
+   {
+    "claim": "sciatica-nhs-c5",
+    "record": "med:sciatica-nhs"
+   },
+   {
+    "claim": "sciatica-nhs-c6",
+    "record": "med:sciatica-nhs"
+   },
+   {
+    "claim": "sciatica-nhs-c7",
+    "record": "med:sciatica-nhs"
+   },
+   {
+    "claim": "sciatica-nhs-coverage",
+    "record": "med:sciatica-nhs"
    },
    {
     "claim": "ans-c1-parts",
@@ -40520,6 +41096,14 @@
    {
     "claim": "psa-tx",
     "record": "med:psoriatic-arthritis-medlineplus"
+   },
+   {
+    "claim": "scleroderma-medlineplus-c18",
+    "record": "med:scleroderma-medlineplus"
+   },
+   {
+    "claim": "scleroderma-medlineplus-c19",
+    "record": "med:scleroderma-medlineplus"
    },
    {
     "claim": "tar-n-pmr",
@@ -41186,6 +41770,26 @@
     "record": "med:rubella-nhs"
    },
    {
+    "claim": "scarlet-fever-nhs-c2",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c3",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c4",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c6",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c8",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
     "claim": "sh-c1-def",
     "record": "med:shingles-who"
    },
@@ -41204,6 +41808,10 @@
    {
     "claim": "zika-c4-symptoms",
     "record": "med:zika-virus-medlineplus-nhs-who"
+   },
+   {
+    "claim": "sarcoidosis-medlineplus-c10",
+    "record": "med:sarcoidosis-medlineplus"
    },
    {
     "claim": "my-derm",
@@ -41378,6 +41986,10 @@
     "record": "med:respiratory-failure-medlineplus"
    },
    {
+    "claim": "sarcoidosis-nhs-c10",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
     "claim": "ph-c5-symptoms",
     "record": "med:phobias-medlineplus"
    },
@@ -41466,6 +42078,10 @@
    {
     "claim": "qf-sym",
     "record": "med:q-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c1",
+    "record": "med:scarlet-fever-nhs"
    },
    {
     "claim": "st-c3-strep-tests",
@@ -41870,6 +42486,10 @@
     "record": "med:psoriatic-arthritis-medlineplus"
    },
    {
+    "claim": "scleroderma-medlineplus-c18",
+    "record": "med:scleroderma-medlineplus"
+   },
+   {
     "claim": "bdis-c4-fibrocystic",
     "record": "med:breast-diseases-medlineplus"
    },
@@ -42202,6 +42822,10 @@
    {
     "claim": "rotavirus-infections-medlineplus-c5",
     "record": "med:rotavirus-infections-medlineplus"
+   },
+   {
+    "claim": "salmonella-infections-medlineplus-c4",
+    "record": "med:salmonella-infections-medlineplus"
    },
    {
     "claim": "tb-c4-symptoms",
@@ -48108,6 +48732,10 @@
     "record": "med:q-fever-nhs"
    },
    {
+    "claim": "scarlet-fever-nhs-c9",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
     "claim": "sch-nhs-c6-diag",
     "record": "med:schistosomiasis-nhs"
    },
@@ -48342,6 +48970,10 @@
     "record": "med:pleurisy-nhs"
    },
    {
+    "claim": "sarcoidosis-nhs-c22",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
     "claim": "mus-n-gp",
     "record": "med:medically-unexplained-symptoms-nhs"
    },
@@ -48548,6 +49180,10 @@
     "record": "med:pleurisy-nhs"
    },
    {
+    "claim": "sarcoidosis-nhs-c17",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
     "claim": "copd-c6-diagnosis",
     "record": "med:copd"
    }
@@ -48614,6 +49250,10 @@
    {
     "claim": "pl-tests",
     "record": "med:pleurisy-nhs"
+   },
+   {
+    "claim": "sarcoidosis-nhs-c17",
+    "record": "med:sarcoidosis-nhs"
    },
    {
     "claim": "fd2-refer",
@@ -49100,6 +49740,10 @@
    {
     "claim": "su-tests",
     "record": "med:stomach-ulcer-nhs"
+   },
+   {
+    "claim": "salmonella-infections-medlineplus-c6",
+    "record": "med:salmonella-infections-medlineplus"
    }
   ],
   "ultrasound": [
@@ -49352,6 +49996,14 @@
     "record": "med:pleurisy-nhs"
    },
    {
+    "claim": "sarcoidosis-nhs-c7",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
+    "claim": "sarcoidosis-nhs-c17",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
     "claim": "bcy-c2-found",
     "record": "med:bone-cyst-nhs"
    },
@@ -49382,6 +50034,10 @@
    {
     "claim": "ra-g3-target-remission-high-risk",
     "record": "med:rheumatoid-arthritis"
+   },
+   {
+    "claim": "scoliosis-nhs-c7",
+    "record": "med:scoliosis-nhs"
    },
    {
     "claim": "ct-c1-define",
@@ -49556,6 +50212,10 @@
    {
     "claim": "q-fever-nhs-coverage",
     "record": "med:q-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-coverage",
+    "record": "med:scarlet-fever-nhs"
    },
    {
     "claim": "sep-c8-coverage",
@@ -50026,6 +50686,30 @@
    {
     "claim": "respiratory-tract-infections-nhs-coverage",
     "record": "med:respiratory-tract-infections-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c10",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c11",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c12",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c13",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c14",
+    "record": "med:scarlet-fever-nhs"
+   },
+   {
+    "claim": "scarlet-fever-nhs-c16",
+    "record": "med:scarlet-fever-nhs"
    },
    {
     "claim": "syp-c3-early",
@@ -50936,6 +51620,10 @@
     "record": "med:rickets-medlineplus"
    },
    {
+    "claim": "scoliosis-nhs-c20",
+    "record": "med:scoliosis-nhs"
+   },
+   {
     "claim": "anto-c3-diet",
     "record": "med:antioxidants-medlineplus"
    },
@@ -51070,6 +51758,22 @@
    {
     "claim": "rk-calcium",
     "record": "med:rickets-osteomalacia-nhs"
+   },
+   {
+    "claim": "scurvy-nhs-c1",
+    "record": "med:scurvy-nhs"
+   },
+   {
+    "claim": "scurvy-nhs-c5",
+    "record": "med:scurvy-nhs"
+   },
+   {
+    "claim": "scurvy-nhs-c10",
+    "record": "med:scurvy-nhs"
+   },
+   {
+    "claim": "scurvy-nhs-c11",
+    "record": "med:scurvy-nhs"
    },
    {
     "claim": "tf-c6-limit",
@@ -51416,6 +52120,18 @@
    {
     "claim": "pagets-disease-bone-medlineplus-coverage",
     "record": "med:pagets-disease-bone-medlineplus"
+   },
+   {
+    "claim": "scoliosis-nhs-c14",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c15",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c20",
+    "record": "med:scoliosis-nhs"
    },
    {
     "claim": "dysp-c9-exercise",
@@ -51952,6 +52668,14 @@
     "record": "med:kidney-cysts-medlineplus"
    },
    {
+    "claim": "sarcoidosis-medlineplus-c18",
+    "record": "med:sarcoidosis-medlineplus"
+   },
+   {
+    "claim": "sarcoidosis-nhs-c21",
+    "record": "med:sarcoidosis-nhs"
+   },
+   {
     "claim": "ed-c2-lifestyle",
     "record": "med:erectile-dysfunction"
    },
@@ -52374,6 +53098,10 @@
    {
     "claim": "psoriatic-arthritis-nhs-coverage",
     "record": "med:psoriatic-arthritis-nhs"
+   },
+   {
+    "claim": "scleroderma-nhs-c13",
+    "record": "med:scleroderma-nhs"
    }
   ],
   "radiotherapy": [
@@ -53214,6 +53942,22 @@
     "record": "med:rotator-cuff-injuries-medlineplus"
    },
    {
+    "claim": "scoliosis-medlineplus-c8",
+    "record": "med:scoliosis-medlineplus"
+   },
+   {
+    "claim": "scoliosis-nhs-c8",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c12",
+    "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "scoliosis-nhs-c13",
+    "record": "med:scoliosis-nhs"
+   },
+   {
     "claim": "cmt-m-c6-treat",
     "record": "med:charcot-marie-tooth-disease-medlineplus-nhs"
    },
@@ -53264,6 +54008,10 @@
    {
     "claim": "psp-gastro",
     "record": "med:progressive-supranuclear-palsy-medlineplus"
+   },
+   {
+    "claim": "sciatica-medlineplus-c5",
+    "record": "med:sciatica-medlineplus"
    },
    {
     "claim": "sah-c4-treatment",
@@ -53668,6 +54416,10 @@
    {
     "claim": "psa-tx",
     "record": "med:psoriatic-arthritis-medlineplus"
+   },
+   {
+    "claim": "scleroderma-nhs-c11",
+    "record": "med:scleroderma-nhs"
    },
    {
     "claim": "pidm-surgery",

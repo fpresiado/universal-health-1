@@ -22,7 +22,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:who-global-traditional-medicine-centre` / `gtmc-c2-practices`
 - `med:pms-nhs` / `pms-comp`
 
-## antibiotic (48 claims)
+## antibiotic (49 claims)
 - `med:endocarditis-medlineplus-nhs` / `end-n-treat`
 - `med:rheumatic-fever-nhs` / `rheumatic-fever-nhs-coverage`
 - `med:ear-infections-medlineplus-nhs` / `ei-n-drugs`
@@ -44,6 +44,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:osteomyelitis-nhs` / `osteomyelitis-nhs-coverage`
 - `med:plague-who` / `pg-c6-treatment`
 - `med:q-fever-nhs` / `q-fever-nhs-coverage`
+- `med:scarlet-fever-nhs` / `scarlet-fever-nhs-coverage`
 - `med:sepsis` / `sep-c8-coverage`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c8-who-pregnancy`
 - `med:toxic-shock-syndrome` / `tss-c4-coverage`
@@ -72,7 +73,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-ab`
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 
-## antibiotics (127 claims)
+## antibiotics (133 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-prev`
 - `med:rheumatic-fever-nhs` / `rf-return`
@@ -163,6 +164,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:respiratory-tract-infections-nhs` / `rti-cause`
 - `med:respiratory-tract-infections-nhs` / `rti-abx`
 - `med:respiratory-tract-infections-nhs` / `respiratory-tract-infections-nhs-coverage`
+- `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c10`
+- `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c11`
+- `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c12`
+- `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c13`
+- `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c14`
+- `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c16`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c3-early`
 - `med:tuberculosis` / `tb-c1-definition-transmission`
 - `med:tuberculosis` / `tb-c7-treatment-overview`
@@ -363,7 +370,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:kidney-disease-who` / `kd-c6-failure`
 
-## diet (86 claims)
+## diet (91 claims)
 - `med:acute-coronary-syndromes` / `acs-c2-prevention`
 - `med:dyslipidaemia-who` / `dyl-c4-lifestyle`
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
@@ -402,6 +409,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bone-density-medlineplus` / `bdn-c6-prevent`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:rickets-medlineplus` / `rk-tx`
+- `med:scoliosis-nhs` / `scoliosis-nhs-c20`
 - `med:antioxidants-medlineplus` / `anto-c3-diet`
 - `med:body-weight-medlineplus` / `bw-c2-factors`
 - `med:dietary-fats-medlineplus` / `fat-c1-some`
@@ -436,6 +444,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:potassium-medlineplus` / `potassium-medlineplus-coverage`
 - `med:pregnancy-and-nutrition` / `pn-c1-def`
 - `med:rickets-osteomalacia-nhs` / `rk-calcium`
+- `med:scurvy-nhs` / `scurvy-nhs-c1`
+- `med:scurvy-nhs` / `scurvy-nhs-c5`
+- `med:scurvy-nhs` / `scurvy-nhs-c10`
+- `med:scurvy-nhs` / `scurvy-nhs-c11`
 - `med:trans-fat-who` / `tf-c6-limit`
 - `med:bowel-cancer` / `bo-c7-prevention`
 - `med:cancer-overview` / `cn-c3-causes-and-risk-factors`
@@ -451,7 +463,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (86 claims)
+## exercise (89 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -524,6 +536,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:osteoarthritis` / `oa-g3-supervised-exercise`
 - `med:pagets-disease-bone-medlineplus` / `pb-ex`
 - `med:pagets-disease-bone-medlineplus` / `pagets-disease-bone-medlineplus-coverage`
+- `med:scoliosis-nhs` / `scoliosis-nhs-c14`
+- `med:scoliosis-nhs` / `scoliosis-nhs-c15`
+- `med:scoliosis-nhs` / `scoliosis-nhs-c20`
 - `med:dyspraxia-in-adults-nhs` / `dysp-c9-exercise`
 - `med:migraine` / `mig-c4-causes-triggers`
 - `med:migraine` / `mig-c8-prevention-self-care`
@@ -633,7 +648,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-tests`
 
-## lifestyle changes (52 claims)
+## lifestyle changes (54 claims)
 - `med:blood-pressure-medicines` / `bpm-c3-medicine`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
 - `med:cholesterol-medicines` / `cm-c3-lifestyle`
@@ -665,6 +680,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:peripheral-arterial-disease-medlineplus` / `pad-life`
 - `med:postural-tachycardia-syndrome-nhs` / `pots-life`
 - `med:kidney-cysts-medlineplus` / `kc-c7-treat`
+- `med:sarcoidosis-medlineplus` / `sarcoidosis-medlineplus-c18`
+- `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c21`
 - `med:erectile-dysfunction` / `ed-c2-lifestyle`
 - `med:medically-unexplained-symptoms-nhs` / `mus-n-lifestyle`
 - `med:how-to-prevent-diabetes-medlineplus` / `dia-c3-t2`
@@ -751,7 +768,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:epiglottitis-nhs` / `epg-c4-treat`
 - `med:pneumonia` / `pn-c5-course-and-treatment-overview`
 
-## physiotherapy (22 claims)
+## physiotherapy (23 claims)
 - `med:flat-head-syndrome-nhs` / `fh-c7-physio`
 - `med:down-syndrome` / `ds-c3-health-needs`
 - `med:labyrinthitis-nhs` / `lab-n-refer`
@@ -774,6 +791,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:broken-hip` / `bh-c4-physio`
 - `med:stroke-rehabilitation` / `str-c1-needs`
 - `med:psoriatic-arthritis-nhs` / `psoriatic-arthritis-nhs-coverage`
+- `med:scleroderma-nhs` / `scleroderma-nhs-c13`
 
 ## radiotherapy (13 claims)
 - `med:phaeochromocytoma-nhs` / `phe-cancer`
@@ -812,7 +830,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (320 claims)
+## surgery (326 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -991,6 +1009,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:repetitive-strain-injury-nhs` / `repetitive-strain-injury-nhs-coverage`
 - `med:rheumatoid-arthritis` / `ra-c6-treatment-overview`
 - `med:rotator-cuff-injuries-medlineplus` / `rotator-cuff-injuries-medlineplus-c12`
+- `med:scoliosis-medlineplus` / `scoliosis-medlineplus-c8`
+- `med:scoliosis-nhs` / `scoliosis-nhs-c8`
+- `med:scoliosis-nhs` / `scoliosis-nhs-c12`
+- `med:scoliosis-nhs` / `scoliosis-nhs-c13`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `cmt-m-c6-treat`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c5-surgery`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c10-surgery`
@@ -1004,6 +1026,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:myasthenia-gravis-medlineplus` / `mg-list`
 - `med:parkinsons-disease` / `pd-c7-treatment-overview`
 - `med:progressive-supranuclear-palsy-medlineplus` / `psp-gastro`
+- `med:sciatica-medlineplus` / `sciatica-medlineplus-c5`
 - `med:subarachnoid-haemorrhage` / `sah-c4-treatment`
 - `med:acoustic-neuroma-medlineplus` / `ac-c6-treatment`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
@@ -1105,6 +1128,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:female-infertility-medlineplus` / `finf-c8-treat`
 - `med:copd` / `copd-c7-treatment-overview`
 - `med:psoriatic-arthritis-medlineplus` / `psa-tx`
+- `med:scleroderma-nhs` / `scleroderma-nhs-c11`
 - `med:pelvic-inflammatory-disease-medlineplus` / `pidm-surgery`
 - `med:pelvic-inflammatory-disease-medlineplus` / `pelvic-inflammatory-disease-medlineplus-coverage`
 - `med:pubic-lice-nhs` / `plnhs-pharm`

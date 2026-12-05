@@ -1881,3 +1881,23 @@ Sample: five claims per batch (30 claims), seeded random draw per batch (seed = 
 | 33 | med-rural-health-concerns-medlineplus | rural-health-concerns-medlineplus-c11 | MedlinePlus says rural schools can offer counseling and mental health services for their students. | "Rural schools can offer counseling and mental health services for their students." | faithful |
 
 Result: 30 claims read against full page text, 30 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.
+
+
+## 37. Fidelity sample, GAP2 batches 34 and 35 (agent A, 2026-12-04; pin de6dfb5)
+
+Sample: five claims per batch (10 claims), seeded random draw per batch (seed = batch number) over the non-coverage claims of that batch's records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence; the sciatica cause list was checked clause by clause in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 34 | med-sarcoidosis-medlineplus | sarcoidosis-medlineplus-c14 | MedlinePlus says a health care provider asks about medical history, including symptoms, lifestyle and any other health conditions. | "Will ask about your medical history, including your symptoms, lifestyle, and any other health conditions you may have" | faithful |
+| 34 | med-scarlet-fever-nhs | scarlet-fever-nhs-c10 | NHS says if a person has scarlet fever, a GP will prescribe antibiotics. | "If you have scarlet fever a GP will prescribe antibiotics" | faithful |
+| 34 | med-sarcoidosis-nhs | sarcoidosis-nhs-c3 | NHS says some people find their symptoms develop gradually and get worse over time, to the point where their health becomes severely affected. | "some people find their symptoms develop gradually and get worse over time, to the point where their health becomes severely affected" | faithful |
+| 34 | med-scars-medlineplus | scars-medlineplus-c4 | MedlinePlus says scars usually fade over time but never go away completely. | "Scars usually fade over time but never go away completely" | faithful |
+| 34 | med-salmonella-infections-medlineplus | salmonella-infections-medlineplus-c3 | MedlinePlus says a person can also get infected after handling pets, especially reptiles such as snakes, turtles and lizards. | "You also can get infected after handling pets, especially reptiles like snakes, turtles, and lizards" | faithful |
+| 35 | med-scleroderma-medlineplus | scleroderma-medlineplus-c7 | MedlinePlus says scleroderma is not passed from parent to child, but a person is more likely to get it if a close relative has it. | "Scleroderma is not passed from parent to child, but you are more likely to get it if a close relative has it" | faithful |
+| 35 | med-sciatica-medlineplus | sciatica-medlineplus-c3 | MedlinePlus lists causes of sciatica as a ruptured intervertebral disk, narrowing of the spinal canal that puts pressure on the nerve (spinal stenosis), and an injury suc | "Causes of sciatica include: A ruptured intervertebral disk; Narrowing of the spinal canal that puts pressure on the nerve, called spinal stenosis; An injury such as a pelvic fracture" | faithful |
+| 35 | med-scleroderma-nhs | scleroderma-nhs-c10 | NHS says the aim of treatment is to relieve symptoms, prevent the condition getting worse, detect and treat complications such as pulmonary hypertension, and help the per | "The aim of treatment is to relieve symptoms, prevent the condition getting worse, detect and treat any complications (such as pulmonary hypertension) and help you maintain the use of affected parts of the body" | faithful |
+| 35 | med-scoliosis-medlineplus | scoliosis-medlineplus-c6 | MedlinePlus says treatment depends on age, how much more the person is likely to grow, how much curving there is, and whether the curve is temporary or permanent. | "Treatment depends on your age, how much more you're likely to grow, how much curving there is, and whether the curve is temporary or permanent" | faithful |
+| 35 | med-scleroderma-nhs | scleroderma-nhs-c9 | NHS says certain genes are thought to be involved, and having a close family member with the condition may increase the risk. | "Certain genes are thought to be involved, and having a close family member with the condition may increase your risk" | faithful |
+
+Result: 10 claims read against full page text, 10 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.

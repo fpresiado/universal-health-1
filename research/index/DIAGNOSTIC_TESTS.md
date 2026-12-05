@@ -53,7 +53,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (56 claims)
+## blood test (57 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -84,6 +84,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cytomegalovirus-infections-medlineplus` / `cmvm-c7-test`
 - `med:glandular-fever-nhs` / `gf-n-ebv`
 - `med:q-fever-nhs` / `qf-test`
+- `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c9`
 - `med:schistosomiasis-nhs` / `sch-nhs-c6-diag`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:male-menopause-nhs` / `mm-n-gp`
@@ -111,7 +112,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause` / `men-c2-fsh`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-dx`
 
-## blood tests (64 claims)
+## blood tests (65 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -144,6 +145,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:meningitis-medlineplus` / `men-c6-tests`
 - `med:kidney-tests-medlineplus` / `kt-c5-gfr`
 - `med:pleurisy-nhs` / `pl-tests`
+- `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c22`
 - `med:medically-unexplained-symptoms-nhs` / `mus-n-gp`
 - `med:carbohydrate-metabolism-disorders-medlineplus` / `cmd-c4-screen`
 - `med:lipid-metabolism-disorders-medlineplus` / `lmd-m-screen`
@@ -192,7 +194,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cervical-screening` / `cs-c1-purpose`
 - `med:cervical-screening` / `cs-c2-invitation`
 
-## chest x-ray (8 claims)
+## chest x-ray (9 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:hiatal-hernia-medlineplus` / `hia-c7-dx`
@@ -200,6 +202,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:respiratory-syncytial-virus-infections-medlineplus` / `rsv-dx`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:pleurisy-nhs` / `pl-tests`
+- `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c17`
 - `med:copd` / `copd-c6-diagnosis`
 
 ## colonoscopy (10 claims)
@@ -214,12 +217,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bowel-cancer` / `bo-c5b-us-tests`
 - `med:bowel-cancer` / `bo-c5d-uk-colonoscopy`
 
-## ct scan (12 claims)
+## ct scan (13 claims)
 - `med:neurofibromatosis-type-2-nhs` / `nf2-tests`
 - `med:cholesteatoma-nhs` / `chs-c3-referral`
 - `med:acute-pancreatitis-nhs` / `ap-c3-diagnosis`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:pleurisy-nhs` / `pl-tests`
+- `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c17`
 - `med:foot-drop-nhs` / `fd2-refer`
 - `med:brain-abscess-nhs` / `ba-c6-aspiration`
 - `med:migraine` / `mig-c6-diagnosis`
@@ -364,9 +368,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c6-diagnosis`
 - `med:copd` / `cp-g3-spirometry-chronic-bronchitis`
 
-## stool test (2 claims)
+## stool test (3 claims)
 - `med:lactose-intolerance-medlineplus-nhs` / `li-m-test`
 - `med:stomach-ulcer-nhs` / `su-tests`
+- `med:salmonella-infections-medlineplus` / `salmonella-infections-medlineplus-c6`
 
 ## ultrasound (43 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
@@ -419,7 +424,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 
-## x-ray (27 claims)
+## x-ray (30 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:heart-health-tests-medlineplus` / `hht-c6-cad`
@@ -434,6 +439,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:respiratory-syncytial-virus-infections-medlineplus` / `rsv-dx`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:pleurisy-nhs` / `pl-tests`
+- `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c7`
+- `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c17`
 - `med:bone-cyst-nhs` / `bcy-c2-found`
 - `med:broken-arm-or-wrist-nhs` / `bar-c4-xray`
 - `med:developmental-dysplasia-of-the-hip-nhs` / `ddh-c6-xray`
@@ -442,6 +449,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kyphosis-nhs` / `kyp-n-tests`
 - `med:osteophyte-nhs` / `osp-often`
 - `med:rheumatoid-arthritis` / `ra-g3-target-remission-high-risk`
+- `med:scoliosis-nhs` / `scoliosis-nhs-c7`
 - `med:ct-scans-medlineplus` / `ct-c1-define`
 - `med:mammography-medlineplus` / `mam-m-def`
 - `med:copd` / `copd-c6-diagnosis`

@@ -2205,3 +2205,29 @@ Scope: the 33 records added since pin d70641f (batches 28 to 33; GAP2 batch 29 h
 | https://medlineplus.gov/quittingsmoking.html | 200 | 2025-07-21 | medlineplus 'Last updated' |
 
 Result: 33 of 33 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 45. Citation check, GAP2 batches 34 and 35 (agent A, 2026-12-04; pin de6dfb5)
+
+Scope: the 16 records added since pin 94b3b86 (batches 34 and 35), 16 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py (NHS JSON-LD dateModified; MedlinePlus 'Last updated').
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/scars.html | 200 | 2026-08-23 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/scars/ | 200 | 2026-07-16 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/salivary-gland-stones/ | 200 | 2026-05-12 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/secondhandsmoke.html | 200 | 2026-06-21 | medlineplus 'Last updated' |
+| https://medlineplus.gov/salmonellainfections.html | 200 | 2025-11-30 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/scarlet-fever/ | 200 | 2026-06-12 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/sarcoidosis.html | 200 | 2024-01-16 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/sarcoidosis/ | 200 | 2026-11-03 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/seasonalaffectivedisorder.html | 200 | 2026-09-27 | medlineplus 'Last updated' |
+| https://medlineplus.gov/scoliosis.html | 200 | 2025-12-31 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/scoliosis/ | 200 | 2026-07-17 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/sciatica.html | 200 | 2024-09-16 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/sciatica/ | 200 | 2026-08-27 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/scurvy/ | 200 | 2025-12-09 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/scleroderma.html | 200 | 2026-10-07 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/scleroderma/ | 200 | 2025-12-10 | nhs JSON-LD dateModified |
+
+Result: 16 of 16 URLs HTTP 200, dates recorded. No link failures.

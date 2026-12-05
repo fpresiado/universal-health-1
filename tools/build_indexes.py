@@ -233,6 +233,12 @@ DUPLICATE_PAIRS = [
     ("med:raynauds-nhs", "med:raynaud-phenomenon-medlineplus", "X-358"),
     ("med:restless-legs-medlineplus", "med:restless-legs-syndrome-nhs", "X-359"),
     ("med:rickets-osteomalacia-nhs", "med:rickets-medlineplus", "X-360"),
+    ("med:scars-medlineplus", "med:scars-nhs", "X-366"),
+    ("med:scleroderma-medlineplus", "med:scleroderma-nhs", "X-367"),
+    ("med:sarcoidosis-medlineplus", "med:sarcoidosis-nhs", "X-368"),
+    ("med:sciatica-medlineplus", "med:sciatica-nhs", "X-369"),
+    ("med:scoliosis-medlineplus", "med:scoliosis-nhs", "X-370"),
+    ("med:salmonella-infections-medlineplus", "med:salmonella-who", "X-371"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -438,6 +444,8 @@ RELATED_PAIRS = [
     ("med:radiation-exposure-medlineplus", "med:radiation-emergencies", "X-363"),
     ("med:radiation-therapy-medlineplus", "med:ionizing-radiation-who", "X-364"),
     ("med:retinal-detachment-medlineplus", "med:retinal-disorders-medlineplus", "X-365"),
+    ("med:keloid-scars-nhs", "med:scars-medlineplus", "X-372"),
+    ("med:salivary-gland-stones-nhs", "med:salivary-gland-disorders-medlineplus", "X-373"),
 ]
 
 

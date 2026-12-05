@@ -115,7 +115,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (25 claims)
+## ibuprofen (26 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:laryngitis-nhs` / `lar-n-pharm`
@@ -128,6 +128,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
 - `med:respiratory-tract-infections-nhs` / `rti-pharm`
 - `med:respiratory-tract-infections-nhs` / `respiratory-tract-infections-nhs-coverage`
+- `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c21`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:costochondritis-nhs` / `cost-c3-painkillers`
 - `med:leg-cramps-nhs` / `lc-n-para`
@@ -253,7 +254,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## magnesium sulfate (1 claims)
 - `med:pre-eclampsia-who-fact-sheet` / `pe-c4-mgso4`
 
-## melatonin (2 claims)
+## melatonin (3 claims)
+- `med:seasonal-affective-disorder-medlineplus` / `seasonal-affective-disorder-medlineplus-c4`
 - `med:jet-lag-nhs` / `jet-n-melatonin`
 - `med:jet-lag-nhs` / `jet-n-nhs-mel`
 
@@ -282,7 +284,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (30 claims)
+## paracetamol (31 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:pilonidal-sinus-nhs` / `pil-pain`
@@ -298,6 +300,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
 - `med:respiratory-tract-infections-nhs` / `rti-pharm`
 - `med:respiratory-tract-infections-nhs` / `respiratory-tract-infections-nhs-coverage`
+- `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c21`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:growing-pains-nhs` / `gp-n-para`
 - `med:kyphosis-nhs` / `kyp-n-meds`
@@ -346,11 +349,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (19 claims)
+## vitamin d (21 claims)
 - `med:cholesterol-medlineplus` / `chol-m-c2-need`
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
 - `med:falls` / `fa-c5-prevention`
+- `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c27`
+- `med:seasonal-affective-disorder-medlineplus` / `seasonal-affective-disorder-medlineplus-c4`
 - `med:bone-density-medlineplus` / `bdn-c6-prevent`
 - `med:pagets-disease-bone-medlineplus` / `pb-ex`
 - `med:pagets-disease-bone-medlineplus` / `pagets-disease-bone-medlineplus-coverage`

@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-04",
- "generated_from_commit": "a5fe60e",
+ "generated_from_commit": "3e0ae91",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -7570,13 +7570,12 @@
    "slug": "salivary-gland-stones",
    "name": "Salivary gland stones",
    "url": "https://www.nhs.uk/conditions/salivary-gland-stones/",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:salivary-gland-cancer-medlineplus",
-    "med:salivary-gland-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:salivary-gland-stones-nhs"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -7585,8 +7584,10 @@
    "slug": "sarcoidosis",
    "name": "Sarcoidosis",
    "url": "https://www.nhs.uk/conditions/sarcoidosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sarcoidosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7611,8 +7612,10 @@
    "slug": "scarlet-fever",
    "name": "Scarlet fever",
    "url": "https://www.nhs.uk/conditions/scarlet-fever/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scarlet-fever-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7623,8 +7626,10 @@
    "slug": "scars",
    "name": "Scars",
    "url": "https://www.nhs.uk/conditions/scars/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scars-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7649,8 +7654,10 @@
    "slug": "sciatica",
    "name": "Sciatica",
    "url": "https://www.nhs.uk/conditions/sciatica/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sciatica-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7661,8 +7668,10 @@
    "slug": "scleroderma",
    "name": "Scleroderma",
    "url": "https://www.nhs.uk/conditions/scleroderma/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scleroderma-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7673,8 +7682,10 @@
    "slug": "scoliosis",
    "name": "Scoliosis",
    "url": "https://www.nhs.uk/conditions/scoliosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scoliosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7685,8 +7696,10 @@
    "slug": "scurvy",
    "name": "Scurvy",
    "url": "https://www.nhs.uk/conditions/scurvy/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scurvy-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23773,8 +23786,10 @@
    "slug": "salmonellainfections",
    "name": "Salmonella Infections",
    "url": "https://medlineplus.gov/salmonellainfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:salmonella-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23785,8 +23800,10 @@
    "slug": "sarcoidosis",
    "name": "Sarcoidosis",
    "url": "https://medlineplus.gov/sarcoidosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sarcoidosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23811,8 +23828,10 @@
    "slug": "scars",
    "name": "Scars",
    "url": "https://medlineplus.gov/scars.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scars-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23849,8 +23868,10 @@
    "slug": "sciatica",
    "name": "Sciatica",
    "url": "https://medlineplus.gov/sciatica.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sciatica-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23861,8 +23882,10 @@
    "slug": "scleroderma",
    "name": "Scleroderma",
    "url": "https://medlineplus.gov/scleroderma.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scleroderma-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23873,8 +23896,10 @@
    "slug": "scoliosis",
    "name": "Scoliosis",
    "url": "https://medlineplus.gov/scoliosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:scoliosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23885,8 +23910,10 @@
    "slug": "seasonalaffectivedisorder",
    "name": "Seasonal Affective Disorder",
    "url": "https://medlineplus.gov/seasonalaffectivedisorder.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:seasonal-affective-disorder-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -23897,8 +23924,10 @@
    "slug": "secondhandsmoke",
    "name": "Secondhand Smoke",
    "url": "https://medlineplus.gov/secondhandsmoke.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:secondhand-smoke-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

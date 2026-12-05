@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (71 claims)
+## 111 (72 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -12,6 +12,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:infected-piercings-nhs` / `ip-n-gp`
 - `med:pityriasis-rosea-nhs` / `pr-pregnancy`
+- `med:scars-nhs` / `scars-nhs-c6`
 - `med:labyrinthitis-nhs` / `lab-n-urgent`
 - `med:laryngitis-nhs` / `lar-n-111`
 - `med:mastoiditis-nhs` / `most-n-urgent`
@@ -278,7 +279,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (77 claims)
+## urgent (79 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -286,6 +287,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atopic-eczema` / `ae-c6-when-to-seek-help`
 - `med:erythema-multiforme-nhs` / `em-c5-serious`
 - `med:infected-piercings-nhs` / `ip-n-gp`
+- `med:scars-nhs` / `scars-nhs-c6`
+- `med:scars-nhs` / `scars-nhs-coverage`
 - `med:labyrinthitis-nhs` / `lab-n-urgent`
 - `med:mastoiditis-nhs` / `most-n-urgent`
 - `med:mastoiditis-nhs` / `mastoiditis-nhs-coverage`
