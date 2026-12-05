@@ -1,0 +1,73 @@
+{
+  "id": "med:arm-injuries-and-disorders-medlineplus",
+  "title": "[AI-assisted draft] Arm Injuries and Disorders",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "arm-injuries-and-disorders-medlineplus-c1",
+      "text": "MedlinePlus says the arm has three bones: the humerus, radius and ulna, and its parts also include muscles, joints, tendons and other connective tissue.",
+      "source_ids": [
+        "src-mp-arm-injuries-and-disorders-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arm Injuries and Disorders); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arm-injuries-and-disorders-medlineplus-c2",
+      "text": "MedlinePlus says injuries to the arm can occur during sports, a fall, or an accident.",
+      "source_ids": [
+        "src-mp-arm-injuries-and-disorders-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arm Injuries and Disorders); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arm-injuries-and-disorders-medlineplus-c3",
+      "text": "MedlinePlus says types of arm injuries include tendinitis and bursitis, sprains, dislocations, fractures (broken bones), nerve problems, and osteoarthritis.",
+      "source_ids": [
+        "src-mp-arm-injuries-and-disorders-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arm Injuries and Disorders); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arm-injuries-and-disorders-medlineplus-c4",
+      "text": "MedlinePlus says a person may also have problems or injuries in specific parts of the arm, such as the hand, wrist, elbow or shoulder.",
+      "source_ids": [
+        "src-mp-arm-injuries-and-disorders-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Arm Injuries and Disorders); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "arm-injuries-and-disorders-medlineplus-coverage",
+      "text": "MedlinePlus says the Summary section covers the bones and tissues of the arm, the types of arm injuries, and the specific parts of the arm that can be affected.",
+      "source_ids": [
+        "src-mp-arm-injuries-and-disorders-medlineplus-mp"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: records the scope of the claims above, as read on the pages. Not clinically reviewed. Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-arm-injuries-and-disorders-medlineplus-mp",
+      "title": "Arm Injuries and Disorders",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/arminjuriesanddisorders.html",
+      "accessed": "2026-12-05",
+      "locator": "Summary section of the page. Page read 2026-12-05 (cache 1372).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
