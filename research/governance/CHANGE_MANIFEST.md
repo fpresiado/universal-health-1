@@ -623,3 +623,9 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 - Checks: sections 73 to 76 (citations, HTTP 200 for every URL), sections 65 to 68 (fidelity samples, 5 claims each; one wording mismatch in batch 66 logged to B), duplicate pair X-458, related pairs X-459 to X-469, no-body list unchanged (109 items; no log-only rows in batches 65 to 68), CRQ section 4 regenerated at e580806.
 - Commit subject note: the batch 67 commit 08c90ed has the subject "queue rows 397 to 402". Its log shows one record and GAP2-0397 as the last queue row, so the range should read 397 only. The subject is not rewritten (no history rewrite); this note is the correction of record.
 - Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout, 1639 records).
+
+## Publication of GAP3 queue and B next-wave list (agent A, 2026-12-05; pin e580806)
+
+- research/batches/B_GAP3_QUEUE.md: 111 rows, the measured uncovered items at e580806 (113 rows in B_GAP_QUEUE.md) minus GAP2-0398 and GAP2-0399 (written by B in batch 68). 109 of the rows are no-body items (B_GAP_NO_BODY.md); B is asked to use an alternative official page for them rather than retrying the same URL. The alternative-page search is not complete for all 109 items; it is the next step.
+- research/batches/B_NEXT_WAVE.md: three tracks (second-source depth for 1388 single-source records; traditional and global medicine records, held until Future adopts the TIER_MAPPING proposal; safety topics S-1 to S-20 from SAFETY_AUDIT.md, source-only, conflicts to the clinical review queue).
+- Batch 66 wording check: the Wolff-Parkinson-White NHS claim is faithful; the first pass searched the wrong string and was corrected after B's reply (ACCURACY_SAMPLES section 66). No B- line is open.

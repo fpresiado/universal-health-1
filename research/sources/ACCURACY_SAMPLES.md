@@ -2321,13 +2321,13 @@ Sample: five claims spread evenly across the batch's claim list. Page text was r
 
 | Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
 |---|---|---|---|---|---|
-| 66 | med-wolff-parkinson-white-syndrome-nhs | wolff-parkinson-white-syndrome-nhs-c1 | NHS says Wolff-Parkinson-White syndrome is a heart condition that can cause a very fast heartbeat. | "The main symptom of Wolff-Parkinson-White syndrome is suddenly getting a very fast heartbeat." (full page text). The phrase "is a heart condition" is not in the page text as read; the very fast heartbeat part matches. WORDING MISMATCH, logged to B. | partly supported (wording) |
+| 66 | med-wolff-parkinson-white-syndrome-nhs | wolff-parkinson-white-syndrome-nhs-c1 | NHS says Wolff-Parkinson-White syndrome is a heart condition that can cause a very fast heartbeat. | "Wolff-Parkinson-White syndrome is a heart condition that can cause a very fast heartbeat. It's not usually serious but you may need treatment if symptoms are affecting your life." (summary, full page text; first pass missed this sentence, re-checked after B's reply) | faithful |
 | 66 | med-x-rays-medlineplus | x-rays-medlineplus-c9 | MedlinePlus says in most cases little or no preparation is needed for an x-ray. | "In most cases, little or no preparation is needed." (full page text) | faithful |
 | 66 | med-wrist-injuries-and-disorders-medlineplus | wrist-injuries-and-disorders-medlineplus-c2 | MedlinePlus says the wrist is not one big joint, but has several small joints, which make it flexible. | "It is not one big joint; it has several small joints. This makes it flexible..." (full page text) | faithful |
 | 66 | med-womens-health-checkup-medlineplus | womens-health-checkup-medlineplus-c8 | MedlinePlus says a Pap test checks for cervical cancer and for abnormal cells that could turn into cancer. | "A Pap test checks for cervical cancer and for abnormal cells that could turn into cancer." (full page text) | faithful |
 | 66 | med-womens-health-medlineplus | womens-health-medlineplus-coverage | MedlinePlus says the page covers the health issues that are unique to women or affect women differently, and the screenings women should get. | "Women have unique health issues. And some of the health issues that affect both men and women can affect women differently." and the screenings list (coverage statement; full page text) | faithful |
 
-Result: 5 claims re-read in full; 4 faithful, 1 wording mismatch (wolff-parkinson-white-syndrome-nhs-c1: "is a heart condition" is not on the page as read). Logged to B as a B- line.
+Result: 5 claims re-read in full, 0 mismatches after re-check. The first pass of wolff-parkinson-white-syndrome-nhs-c1 searched for the wrong wording and reported a mismatch; B confirmed the summary sentence, and the full-text re-check confirms it. No B- line is needed.
 
 
 ## 67. Fidelity sample, GAP2 batch 67 (agent A, 2026-12-05; pin e580806)
