@@ -339,7 +339,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-premature`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-risk`
 
-## cognitive behavioral therapy (1 claims)
+## cognitive behavioral therapy (2 claims)
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c18`
 - `med:sexual-assault-medlineplus` / `sexual-assault-medlineplus-c20`
 
 ## cognitive behavioural therapy (11 claims)
@@ -492,7 +493,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (102 claims)
+## exercise (103 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -581,6 +582,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sprains-and-strains-medlineplus` / `sprains-and-strains-medlineplus-c10`
 - `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c2`
 - `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c11`
+- `med:tendonitis-nhs` / `tendonitis-nhs-c16`
 - `med:dyspraxia-in-adults-nhs` / `dysp-c9-exercise`
 - `med:migraine` / `mig-c4-causes-triggers`
 - `med:migraine` / `mig-c8-prevention-self-care`
@@ -812,7 +814,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:epiglottitis-nhs` / `epg-c4-treat`
 - `med:pneumonia` / `pn-c5-course-and-treatment-overview`
 
-## physiotherapy (31 claims)
+## physiotherapy (33 claims)
 - `med:flat-head-syndrome-nhs` / `fh-c7-physio`
 - `med:down-syndrome` / `ds-c3-health-needs`
 - `med:labyrinthitis-nhs` / `lab-n-refer`
@@ -838,6 +840,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c8`
 - `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c16`
 - `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-coverage`
+- `med:tendonitis-nhs` / `tendonitis-nhs-c12`
+- `med:tendonitis-nhs` / `tendonitis-nhs-c14`
 - `med:multiple-system-atrophy-nhs` / `msa-treat`
 - `med:parkinsons-disease` / `pd-c7-treatment-overview`
 - `med:broken-hip` / `bh-c4-physio`
@@ -882,7 +886,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (355 claims)
+## surgery (357 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -1085,6 +1089,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c10`
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c11`
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-coverage`
+- `med:tendinitis-medlineplus` / `tendinitis-medlineplus-c8`
+- `med:tendonitis-nhs` / `tendonitis-nhs-c15`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `cmt-m-c6-treat`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c5-surgery`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c10-surgery`

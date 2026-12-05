@@ -415,6 +415,9 @@ Scope: the 170 committed records on the branch at 3a1b2a5 (Batch Q14 included; t
 | X-409 | Related topic: sunburn-nhs / sun-exposure-medlineplus | sunburn-nhs (GAP2 batch 46) / sun-exposure-medlineplus (GAP2 batch 46) | Related: sunburn / sun exposure (sunburn is one effect of sun exposure; both new in batch 46; topic match). Topic match only; cross-reference only (D-084). | none | Closed as related, cross-reference only |
 | X-410 | Related topic: teen-development-medlineplus / teen-health-medlineplus | teen-development-medlineplus (GAP2 batch 48) / teen-health-medlineplus (GAP2 batch 48) | Related: teen development / teen health (both MedlinePlus adolescent topics; both new in batch 48; topic match). Topic match only; cross-reference only (D-086). | none | Closed as related, cross-reference only |
 | X-411 | Related topic: tanning-medlineplus / sun-exposure-medlineplus | tanning-medlineplus (GAP2 batch 48) / sun-exposure-medlineplus (GAP2 batch 46) | Related: tanning / sun exposure (tanning is a source of UV exposure; topic match). Topic match only; cross-reference only (D-086). | none | Closed as related, cross-reference only |
+| X-412 | Duplicate topic: temporomandibular-disorders-medlineplus / temporomandibular-disorder-nhs | temporomandibular-disorders-medlineplus (GAP2 batch 49) / temporomandibular-disorder-nhs (earlier) | Same condition (temporomandibular disorders) in two records (topic match; sampled claims compared, section 49). Kept, cross-referenced (D-087). | none | Closed as duplicate, both kept |
+| X-413 | Duplicate topic: tendinitis-medlineplus / tendonitis-nhs | tendinitis-medlineplus (GAP2 batch 49) / tendonitis-nhs (GAP2 batch 49) | Same condition (tendinitis, spelled tendonitis by the NHS) in two records (topic match; sampled claims compared, section 49). Kept, cross-referenced (D-087). | none | Closed as duplicate, both kept |
+| X-414 | Related topic: teen-sexual-health-medlineplus / teen-violence-medlineplus | teen-sexual-health-medlineplus (GAP2 batch 49) / teen-violence-medlineplus (GAP2 batch 49) | Related: teen sexual health / teen violence (both adolescent risk topics; both new in batch 49; topic match). Topic match only; cross-reference only (D-087). | none | Closed as related, cross-reference only |
 
 Summary: 10 claim-level conflicts (CRQ-048 to CRQ-052 and CRQ-055 to CRQ-064 cover them). Cross-record items needing a reviewer: X-01 (new), X-02 and X-03 (already listed). The other cross-record checks found no conflict.
 
@@ -465,3 +468,5 @@ Batch 45 (pin 85fd49e, 5 new records): X-403, X-404 and X-405 related (cross-ref
 Batch 46 (pin 998e187, 6 new records): X-406 to X-409 related (cross-reference only; topic match). No duplicate pairs. Next number: X-410.
 
 Batches 47 and 48 (pin b6df532, 8 new records): batch 47 had no duplicate or related pairs; X-410 and X-411 related (cross-reference only; topic match) from batch 48. No duplicate pairs. Next number: X-412.
+
+Batch 49 (pin f010c0c, 6 new records): X-412 and X-413 duplicate topic (kept, cross-referenced); X-414 related (cross-reference only; topic match). Next number: X-415.

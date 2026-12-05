@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "b6df532",
+ "generated_from_commit": "6dd4b1a",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8356,8 +8356,10 @@
    "slug": "tendonitis",
    "name": "Tendonitis",
    "url": "https://www.nhs.uk/conditions/tendonitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tendonitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24057,7 +24059,9 @@
    "covered": false,
    "cited_by": [],
    "manual_alias_records": [],
-   "title_candidates": [],
+   "title_candidates": [
+    "med:teen-sexual-health-medlineplus"
+   ],
    "safety": "other",
    "body_system": "reproductive and sexual health"
   },
@@ -25077,13 +25081,12 @@
    "slug": "teensexualhealth",
    "name": "Teen Sexual Health",
    "url": "https://medlineplus.gov/teensexualhealth.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:teen-health-medlineplus",
-    "med:teen-mental-health-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:teen-sexual-health-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "reproductive and sexual health"
   },
@@ -25092,8 +25095,10 @@
    "slug": "teenviolence",
    "name": "Teen Violence",
    "url": "https://medlineplus.gov/teenviolence.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:teen-violence-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25104,8 +25109,10 @@
    "slug": "telehealth",
    "name": "Telehealth",
    "url": "https://medlineplus.gov/telehealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:telehealth-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25116,8 +25123,10 @@
    "slug": "temporomandibulardisorders",
    "name": "Temporomandibular Disorders",
    "url": "https://medlineplus.gov/temporomandibulardisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:temporomandibular-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25128,8 +25137,10 @@
    "slug": "tendinitis",
    "name": "Tendinitis",
    "url": "https://medlineplus.gov/tendinitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tendinitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

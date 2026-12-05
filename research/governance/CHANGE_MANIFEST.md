@@ -562,3 +562,9 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 - Records: 5 new record files (tanning, taste and smell disorders, Tay-Sachs disease, teen development, teen health; all MedlinePlus). Committed records: 1522.
 - Checks: section 56 (citations), section 48 (fidelity sample, 5 claims, 0 mismatches), related pairs X-410 and X-411 (no duplicates), no-body list: GAP2-0286 added (log only; 103 items).
 - Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout, 1522 records).
+
+## Integration of GAP2 batch 49 (agent A, 2026-12-05; pin f010c0c)
+
+- Records: 6 new record files. Committed records: 1528.
+- Checks: section 57 (citations), section 49 (fidelity sample, 5 claims, 0 mismatches), duplicate pairs X-412 and X-413, related pair X-414, no-body list unchanged at 103 items (no log-only rows in batch 49), B locator correction for teen sexual health noted (claims unaffected).
+- Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes; validator on a scratch layout (1528 records).

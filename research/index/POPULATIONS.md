@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## adolescents (27 claims)
+## adolescents (32 claims)
 - `med:adolescent-young-adult-health-who` / `ay-c4-births`
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:teen-development-medlineplus` / `teen-development-medlineplus-c1`
@@ -29,6 +29,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:adolescent-pregnancy` / `ap-c3-abortion`
 - `med:teenage-pregnancy` / `tp-c1-risk`
 - `med:teenage-pregnancy` / `teenage-pregnancy-coverage`
+- `med:teen-sexual-health-medlineplus` / `teen-sexual-health-medlineplus-c1`
+- `med:teen-sexual-health-medlineplus` / `teen-sexual-health-medlineplus-c2`
+- `med:teen-sexual-health-medlineplus` / `teen-sexual-health-medlineplus-c3`
+- `med:teen-sexual-health-medlineplus` / `teen-sexual-health-medlineplus-c11`
+- `med:teen-sexual-health-medlineplus` / `teen-sexual-health-medlineplus-coverage`
 - `med:quitting-smoking-medlineplus` / `qs-notsuit`
 - `med:violence-against-women-who` / `vaw-c7-discrimination`
 - `med:menstrual-health-who` / `mh-c2-number`
@@ -1178,7 +1183,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:postpartum-care-medlineplus` / `ppc-tasks`
 - `med:postpartum-care-medlineplus` / `ppc-mood`
 
-## men (172 claims)
+## men (174 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:endocarditis-medlineplus-nhs` / `end-n-who`
@@ -1188,6 +1193,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c6-sex`
 - `med:ldl-bad-cholesterol-medlineplus` / `ldl-c8-age`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c7`
 - `med:dandruff-cradle-cap-scalp-medlineplus` / `scalp-c3-onset`
 - `med:hair-loss-medlineplus` / `hl-c2-men`
 - `med:hidradenitis-suppurativa-nhs` / `hsn-n-sex`
@@ -1337,6 +1343,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sexual-problems-in-men-medlineplus` / `sexual-problems-in-men-medlineplus-c2`
 - `med:sexual-problems-in-men-medlineplus` / `sexual-problems-in-men-medlineplus-c4`
 - `med:sexual-problems-in-men-medlineplus` / `sexual-problems-in-men-medlineplus-coverage`
+- `med:teen-sexual-health-medlineplus` / `teen-sexual-health-medlineplus-c14`
 - `med:alcohol-use-disorder-medlineplus` / `aud-c6-binge`
 - `med:youth-violence-who` / `yv-c8-sex`
 - `med:heart-disease-in-women-medlineplus` / `hdw-c2-cad`
@@ -1589,7 +1596,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
 - `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
 
-## pregnancy (369 claims)
+## pregnancy (371 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1916,6 +1923,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-inflammatory-disease-medlineplus` / `pidm-complic`
 - `med:pelvic-inflammatory-disease-medlineplus` / `pidm-surgery`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-tests`
+- `med:teen-sexual-health-medlineplus` / `teen-sexual-health-medlineplus-c18`
+- `med:teen-sexual-health-medlineplus` / `teen-sexual-health-medlineplus-c19`
 - `med:cannabis-medlineplus` / `can-c7-pregnancy`
 - `med:e-cigarettes-medlineplus` / `ecig-c7-harm`
 - `med:quitting-smoking-medlineplus` / `qs-notsuit`
@@ -1960,7 +1969,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-ivf`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (296 claims)
+## women (298 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
@@ -1972,6 +1981,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
 - `med:neural-tube-defects-medlineplus` / `ntd-time`
 - `med:spina-bifida-medlineplus` / `spina-bifida-medlineplus-c9`
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c7`
 - `med:hair-loss-medlineplus` / `hl-c2-men`
 - `med:hidradenitis-suppurativa-nhs` / `hsn-n-sex`
 - `med:lichen-sclerosus-nhs` / `ls-n-who`
@@ -2174,6 +2184,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sexual-problems-in-women-medlineplus` / `sexual-problems-in-women-medlineplus-c7`
 - `med:sexual-problems-in-women-medlineplus` / `sexual-problems-in-women-medlineplus-c9`
 - `med:sexual-problems-in-women-medlineplus` / `sexual-problems-in-women-medlineplus-coverage`
+- `med:teen-sexual-health-medlineplus` / `teen-sexual-health-medlineplus-c16`
 - `med:ginger` / `gi-c1-pregnancy-nausea`
 - `med:violence-against-women-who` / `vaw-c1-prev`
 - `med:violence-against-women-who` / `vaw-c4-nonpartner`

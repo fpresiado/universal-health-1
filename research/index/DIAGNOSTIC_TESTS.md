@@ -391,7 +391,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stomach-ulcer-nhs` / `su-tests`
 - `med:salmonella-infections-medlineplus` / `salmonella-infections-medlineplus-c6`
 
-## ultrasound (44 claims)
+## ultrasound (45 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
@@ -412,6 +412,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:developmental-dysplasia-of-the-hip-nhs` / `ddh-c6-xray`
 - `med:foot-drop-nhs` / `fd2-refer`
 - `med:rotator-cuff-injuries-medlineplus` / `rotator-cuff-injuries-medlineplus-c11`
+- `med:tendinitis-medlineplus` / `tendinitis-medlineplus-c8`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:neuroblastoma-medlineplus` / `nb-diag`
 - `med:prostate-cancer` / `pc-c5-diagnosis`

@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1522 committed records at HEAD b6df532)
+## 4. Record review priority (generated 2026-12-05 from the 1528 committed records at HEAD f010c0c)
 
-Priority counts: HIGH 1167, MEDIUM 0, LOW 355 (1522 records). GAP2 batches 47 and 48 (8 records added in this pass): HIGH 6, LOW 2, MEDIUM 0.
+Priority counts: HIGH 1171, MEDIUM 0, LOW 357 (1528 records). GAP2 batch 49 (6 records added in this pass): HIGH 4, LOW 2, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1252,8 +1252,12 @@ Priority counts: HIGH 1167, MEDIUM 0, LOW 355 (1522 records). GAP2 batches 47 an
 | med:teen-depression-medlineplus | mental-health | HIGH | yes: keywords: child, suicid | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:teen-development-medlineplus | adolescent-paediatric | HIGH | yes: folder | paediatrician | none | - | GAP2 batch 48 |
 | med:teen-health-medlineplus | adolescent-paediatric | HIGH | yes: folder; keywords: cancer | paediatrician | none | - | GAP2 batch 48 |
+| med:teen-sexual-health-medlineplus | sexual-health | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | GAP2 batch 49 |
 | med:teenage-pregnancy | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | B-GAP 1-20 |
+| med:telehealth-medlineplus | health-systems | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 49 |
 | med:temporal-arteritis-nhs | rheumatology | HIGH | yes: keywords: 111, dose, medicine; dose text | GP or relevant specialist | none | - | - |
+| med:temporomandibular-disorders-medlineplus | dental-oral-health | HIGH | yes: keywords: drug, medicine | dentist | none | - | GAP2 batch 49 |
+| med:tendinitis-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 49 |
 | med:testicular-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, dose; dose text | oncologist | none | - | B-GAP 21-37 |
 | med:tetanus | immunisation | HIGH | yes: folder; keywords: vaccin | public health or immunisation clinician (paediatric) | none | 1 | - |
 | med:tetanus-diphtheria-pertussis-vaccines | immunisation | HIGH | yes: folder; keywords: dose, vaccin; dose text | public health or immunisation clinician (paediatric) | none | - | B-GAP 1-20 |
@@ -1645,7 +1649,9 @@ Priority counts: HIGH 1167, MEDIUM 0, LOW 355 (1522 records). GAP2 batches 47 an
 | med:tailbone-coccyx-pain-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 173 |
 | med:taste-and-smell-disorders-medlineplus | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | GAP2 batch 48 |
 | med:teen-mental-health-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
+| med:teen-violence-medlineplus | violence-and-injury | LOW | no | GP or relevant specialist | none | - | GAP2 batch 49 |
 | med:temporomandibular-disorder-nhs | dental-oral-health | LOW | no | dentist | none | - | B-GAP batch 145 |
+| med:tendonitis-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 49 |
 | med:tension-headaches | symptoms | LOW | no | GP | none | - | - |
 | med:toddler-nutrition | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 1-20 |
 | med:tungiasis-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 68 |

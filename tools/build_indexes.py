@@ -248,6 +248,8 @@ DUPLICATE_PAIRS = [
     ("med:sprains-and-strains-medlineplus", "med:sprains-and-strains-nhs", "X-397"),
     ("med:staphylococcal-infections-medlineplus", "med:staphylococcal-infections-nhs", "X-400"),
     ("med:stillbirth-medlineplus", "med:stillbirth-nhs", "X-401"),
+    ("med:temporomandibular-disorders-medlineplus", "med:temporomandibular-disorder-nhs", "X-412"),
+    ("med:tendinitis-medlineplus", "med:tendonitis-nhs", "X-413"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -484,6 +486,7 @@ RELATED_PAIRS = [
     ("med:teen-development-medlineplus", "med:teen-health-medlineplus", "X-410"),
     ("med:sunburn-nhs", "med:sun-exposure-medlineplus", "X-409"),
     ("med:tanning-medlineplus", "med:sun-exposure-medlineplus", "X-411"),
+    ("med:teen-sexual-health-medlineplus", "med:teen-violence-medlineplus", "X-414"),
 ]
 
 

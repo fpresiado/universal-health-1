@@ -144,7 +144,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:spina-bifida-nhs`
 - `med:thalassaemia`
 
-## dental-oral-health (17)
+## dental-oral-health (18)
 - `med:bad-breath-medlineplus`
 - `med:canker-sores-medlineplus`
 - `med:child-dental-health`
@@ -162,6 +162,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sealant-versus-fluoride-varnish`
 - `med:sugars-dental-caries-who`
 - `med:temporomandibular-disorder-nhs`
+- `med:temporomandibular-disorders-medlineplus`
 
 ## dermatology (72)
 - `med:acanthosis-nigricans-nhs`
@@ -579,7 +580,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:intimate-partner-violence`
 - `med:violence-against-children`
 
-## health-systems (16)
+## health-systems (17)
 - `med:clinical-trials-medlineplus`
 - `med:evaluating-health-information-medlineplus`
 - `med:global-health-medlineplus`
@@ -594,6 +595,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:patient-rights-medlineplus`
 - `med:rural-health-concerns-medlineplus`
 - `med:talking-with-your-doctor-medlineplus`
+- `med:telehealth-medlineplus`
 - `med:universal-health-coverage-who`
 - `med:urban-health-who`
 
@@ -1018,7 +1020,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:phenylketonuria-medlineplus`
 - `med:porphyria-medlineplus`
 
-## musculoskeletal (84)
+## musculoskeletal (86)
 - `med:bakers-cyst-nhs`
 - `med:bone-cyst-nhs`
 - `med:bone-density-medlineplus`
@@ -1103,6 +1105,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sprains-and-strains-medlineplus`
 - `med:sprains-and-strains-nhs`
 - `med:tailbone-coccyx-pain-nhs`
+- `med:tendinitis-medlineplus`
+- `med:tendonitis-nhs`
 
 ## neurological (71)
 - `med:alzheimers-disease`
@@ -1506,7 +1510,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sjogrens-syndrome-nhs`
 - `med:temporal-arteritis-nhs`
 
-## sexual-health (19)
+## sexual-health (20)
 - `med:balanitis-nhs`
 - `med:chlamydia-infections-medlineplus`
 - `med:ejaculation-problems-nhs`
@@ -1526,6 +1530,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sexual-assault-medlineplus`
 - `med:sexual-problems-in-men-medlineplus`
 - `med:sexual-problems-in-women-medlineplus`
+- `med:teen-sexual-health-medlineplus`
 
 ## social-care (7)
 - `med:assisted-living-medlineplus`
@@ -1585,8 +1590,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:altitude-sickness-nhs`
 - `med:jet-lag-nhs`
 
-## violence-and-injury (3)
+## violence-and-injury (4)
 - `med:bullying-and-cyberbullying-medlineplus`
+- `med:teen-violence-medlineplus`
 - `med:violence-against-women-who`
 - `med:youth-violence-who`
 

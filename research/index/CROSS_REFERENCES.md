@@ -444,5 +444,8 @@ Two records are listed as related when they cite at least one source in common.
 - `med:surgery-medlineplus` ↔ `med:after-surgery-medlineplus` — related topic; cross-reference only (X-408)
 - `med:tanning-medlineplus` ↔ `med:sun-exposure-medlineplus` — related topic; cross-reference only (X-411)
 - `med:teen-development-medlineplus` ↔ `med:teen-health-medlineplus` — related topic; cross-reference only (X-410)
+- `med:teen-sexual-health-medlineplus` ↔ `med:teen-violence-medlineplus` — related topic; cross-reference only (X-414)
 - `med:temporal-arteritis-nhs` ↔ `med:giant-cell-arteritis-medlineplus` — duplicate topic; both kept (X-129)
+- `med:temporomandibular-disorders-medlineplus` ↔ `med:temporomandibular-disorder-nhs` — duplicate topic; both kept (X-412)
+- `med:tendinitis-medlineplus` ↔ `med:tendonitis-nhs` — duplicate topic; both kept (X-413)
 - `med:urinary-incontinence-nhs` ↔ `med:bowel-incontinence-nhs` — related topic; cross-reference only (X-165)

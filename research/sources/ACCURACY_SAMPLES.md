@@ -2070,3 +2070,17 @@ Sample: five claims drawn with seed 48 over the non-coverage claims of the batch
 | 48 | med-taste-and-smell-disorders-medlineplus | taste-and-smell-disorders-medlineplus-c4 | MedlinePlus says people with smell disorders may lose their sense of smell, or things may smell different to them. | "People with smell disorders may lose their sense of smell, or things may smell different." | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 49. Fidelity sample, GAP2 batch 49 (agent A, 2026-12-05; pin f010c0c)
+
+Sample: five claims drawn with seed 49 over the non-coverage claims of the six batch 49 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 49 | med-temporomandibular-disorders-medlineplus | temporomandibular-disorders-medlineplus-c9 | MedlinePlus says clicking or popping without pain is common and is not a sign of a TMD. | "However, clicking or popping without pain is common and is not a sign of a TMD." | faithful |
+| 49 | med-tendonitis-nhs | tendonitis-nhs-c7 | NHS says when the injured area can be moved without pain stopping the person, it is best to keep moving it so the joint does not become stiff. | "When you're able to move the injured area without pain stopping you, try to keep moving it so the joint does not become stiff." | faithful |
+| 49 | med-tendonitis-nhs | tendonitis-nhs-c15 | NHS says surgery may be recommended to remove damaged tissue or repair a ruptured tendon. | "They may recommend surgery to remove damaged tissue or repair a ruptured tendon." | faithful |
+| 49 | med-temporomandibular-disorders-medlineplus | temporomandibular-disorders-medlineplus-c15 | MedlinePlus says over-the-counter pain relievers such as nonsteroidal anti-inflammatory drugs (NSAIDs) like ibuprofen may be taken. | "Take over-the-counter pain relievers, such as nonsteroidal anti-inflammatory drugs (NSAIDs) like ibuprofen." | faithful |
+| 49 | med-tendonitis-nhs | tendonitis-nhs-c4 | NHS says to put an ice pack, or a bag of frozen peas, wrapped in a tea towel on the tendon for up to 20 minutes every 2 to 3 hours. | "Ice: put an ice pack (or try a bag of frozen peas) wrapped in a tea towel on the tendon for up to 20 minutes every 2 to 3 hours." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none. B has raised a locator correction for med-teen-sexual-health-medlineplus.json (sentences 8 and 22 omitted from the exclusions); it does not affect the claims sampled here.

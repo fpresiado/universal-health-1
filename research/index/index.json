@@ -7286,9 +7286,24 @@
    "title": "Teen mental health (MedlinePlus)"
   },
   {
+   "file": "research/records/sexual-health/med-teen-sexual-health-medlineplus.json",
+   "record": "med:teen-sexual-health-medlineplus",
+   "title": "Teen sexual health"
+  },
+  {
+   "file": "research/records/violence-and-injury/med-teen-violence-medlineplus.json",
+   "record": "med:teen-violence-medlineplus",
+   "title": "Teen violence"
+  },
+  {
    "file": "research/records/reproductive-maternal-neonatal/med-teenage-pregnancy.json",
    "record": "med:teenage-pregnancy",
    "title": "Teenage pregnancy"
+  },
+  {
+   "file": "research/records/health-systems/med-telehealth-medlineplus.json",
+   "record": "med:telehealth-medlineplus",
+   "title": "Telehealth"
   },
   {
    "file": "research/records/rheumatology/med-temporal-arteritis-nhs.json",
@@ -7299,6 +7314,21 @@
    "file": "research/records/dental-oral-health/med-temporomandibular-disorder-nhs.json",
    "record": "med:temporomandibular-disorder-nhs",
    "title": "Temporomandibular disorder (NHS)"
+  },
+  {
+   "file": "research/records/dental-oral-health/med-temporomandibular-disorders-medlineplus.json",
+   "record": "med:temporomandibular-disorders-medlineplus",
+   "title": "Temporomandibular disorders"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-tendinitis-medlineplus.json",
+   "record": "med:tendinitis-medlineplus",
+   "title": "Tendinitis"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-tendonitis-nhs.json",
+   "record": "med:tendonitis-nhs",
+   "title": "Tendonitis"
   },
   {
    "file": "research/records/symptoms/med-tension-headaches.json",
@@ -10294,9 +10324,27 @@
    "shared_sources": []
   },
   {
+   "a": "med:teen-sexual-health-medlineplus",
+   "b": "med:teen-violence-medlineplus",
+   "reason": "related topic; cross-reference only (X-414)",
+   "shared_sources": []
+  },
+  {
    "a": "med:temporal-arteritis-nhs",
    "b": "med:giant-cell-arteritis-medlineplus",
    "reason": "duplicate topic; both kept (X-129)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:temporomandibular-disorders-medlineplus",
+   "b": "med:temporomandibular-disorder-nhs",
+   "reason": "duplicate topic; both kept (X-412)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:tendinitis-medlineplus",
+   "b": "med:tendonitis-nhs",
+   "reason": "duplicate topic; both kept (X-413)",
    "shared_sources": []
   },
   {
@@ -11926,7 +11974,8 @@
    "med:oral-health-who",
    "med:sealant-versus-fluoride-varnish",
    "med:sugars-dental-caries-who",
-   "med:temporomandibular-disorder-nhs"
+   "med:temporomandibular-disorder-nhs",
+   "med:temporomandibular-disorders-medlineplus"
   ],
   "dermatology": [
    "med:acanthosis-nigricans-nhs",
@@ -12359,6 +12408,7 @@
    "med:patient-rights-medlineplus",
    "med:rural-health-concerns-medlineplus",
    "med:talking-with-your-doctor-medlineplus",
+   "med:telehealth-medlineplus",
    "med:universal-health-coverage-who",
    "med:urban-health-who"
   ],
@@ -12867,7 +12917,9 @@
    "med:spondylolisthesis-nhs",
    "med:sprains-and-strains-medlineplus",
    "med:sprains-and-strains-nhs",
-   "med:tailbone-coccyx-pain-nhs"
+   "med:tailbone-coccyx-pain-nhs",
+   "med:tendinitis-medlineplus",
+   "med:tendonitis-nhs"
   ],
   "neurological": [
    "med:alzheimers-disease",
@@ -13290,7 +13342,8 @@
    "med:pubic-lice-nhs",
    "med:sexual-assault-medlineplus",
    "med:sexual-problems-in-men-medlineplus",
-   "med:sexual-problems-in-women-medlineplus"
+   "med:sexual-problems-in-women-medlineplus",
+   "med:teen-sexual-health-medlineplus"
   ],
   "social-care": [
    "med:assisted-living-medlineplus",
@@ -13352,6 +13405,7 @@
   ],
   "violence-and-injury": [
    "med:bullying-and-cyberbullying-medlineplus",
+   "med:teen-violence-medlineplus",
    "med:violence-against-women-who",
    "med:youth-violence-who"
   ],
@@ -13757,6 +13811,10 @@
     "record": "med:temporomandibular-disorder-nhs"
    },
    {
+    "claim": "temporomandibular-disorders-medlineplus-c15",
+    "record": "med:temporomandibular-disorders-medlineplus"
+   },
+   {
     "claim": "sunburn-nhs-c7",
     "record": "med:sunburn-nhs"
    },
@@ -13839,6 +13897,14 @@
    {
     "claim": "tb-treat",
     "record": "med:tailbone-coccyx-pain-nhs"
+   },
+   {
+    "claim": "tendonitis-nhs-c8",
+    "record": "med:tendonitis-nhs"
+   },
+   {
+    "claim": "tendonitis-nhs-c11",
+    "record": "med:tendonitis-nhs"
    },
    {
     "claim": "ch-c7-painkillers",
@@ -14467,6 +14533,10 @@
     "record": "med:sprains-and-strains-nhs"
    },
    {
+    "claim": "tendonitis-nhs-c8",
+    "record": "med:tendonitis-nhs"
+   },
+   {
     "claim": "ch-c7-painkillers",
     "record": "med:cluster-headaches-nhs"
    },
@@ -14825,6 +14895,26 @@
    {
     "claim": "teenage-pregnancy-coverage",
     "record": "med:teenage-pregnancy"
+   },
+   {
+    "claim": "teen-sexual-health-medlineplus-c1",
+    "record": "med:teen-sexual-health-medlineplus"
+   },
+   {
+    "claim": "teen-sexual-health-medlineplus-c2",
+    "record": "med:teen-sexual-health-medlineplus"
+   },
+   {
+    "claim": "teen-sexual-health-medlineplus-c3",
+    "record": "med:teen-sexual-health-medlineplus"
+   },
+   {
+    "claim": "teen-sexual-health-medlineplus-c11",
+    "record": "med:teen-sexual-health-medlineplus"
+   },
+   {
+    "claim": "teen-sexual-health-medlineplus-coverage",
+    "record": "med:teen-sexual-health-medlineplus"
    },
    {
     "claim": "qs-notsuit",
@@ -19439,6 +19529,10 @@
     "record": "med:cardiovascular-diseases-overview"
    },
    {
+    "claim": "temporomandibular-disorders-medlineplus-c7",
+    "record": "med:temporomandibular-disorders-medlineplus"
+   },
+   {
     "claim": "scalp-c3-onset",
     "record": "med:dandruff-cradle-cap-scalp-medlineplus"
    },
@@ -20033,6 +20127,10 @@
    {
     "claim": "sexual-problems-in-men-medlineplus-coverage",
     "record": "med:sexual-problems-in-men-medlineplus"
+   },
+   {
+    "claim": "teen-sexual-health-medlineplus-c14",
+    "record": "med:teen-sexual-health-medlineplus"
    },
    {
     "claim": "aud-c6-binge",
@@ -22339,6 +22437,14 @@
     "record": "med:pelvic-inflammatory-disease-nhs"
    },
    {
+    "claim": "teen-sexual-health-medlineplus-c18",
+    "record": "med:teen-sexual-health-medlineplus"
+   },
+   {
+    "claim": "teen-sexual-health-medlineplus-c19",
+    "record": "med:teen-sexual-health-medlineplus"
+   },
+   {
     "claim": "can-c7-pregnancy",
     "record": "med:cannabis-medlineplus"
    },
@@ -22555,6 +22661,10 @@
    {
     "claim": "spina-bifida-medlineplus-c9",
     "record": "med:spina-bifida-medlineplus"
+   },
+   {
+    "claim": "temporomandibular-disorders-medlineplus-c7",
+    "record": "med:temporomandibular-disorders-medlineplus"
    },
    {
     "claim": "hl-c2-men",
@@ -23363,6 +23473,10 @@
    {
     "claim": "sexual-problems-in-women-medlineplus-coverage",
     "record": "med:sexual-problems-in-women-medlineplus"
+   },
+   {
+    "claim": "teen-sexual-health-medlineplus-c16",
+    "record": "med:teen-sexual-health-medlineplus"
    },
    {
     "claim": "gi-c1-pregnancy-nausea",
@@ -25021,6 +25135,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Temporomandibular disorder (NHS)"
+  },
+  {
+   "claims": 21,
+   "file": "research/records/dental-oral-health/med-temporomandibular-disorders-medlineplus.json",
+   "folder": "dental-oral-health",
+   "id": "med:temporomandibular-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Temporomandibular disorders"
   },
   {
    "claims": 7,
@@ -28621,6 +28744,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Talking with your doctor"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/health-systems/med-telehealth-medlineplus.json",
+   "folder": "health-systems",
+   "id": "med:telehealth-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Telehealth"
   },
   {
    "claims": 8,
@@ -32970,6 +33102,24 @@
    "title": "Tailbone (coccyx) pain (NHS)"
   },
   {
+   "claims": 9,
+   "file": "research/records/musculoskeletal/med-tendinitis-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:tendinitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tendinitis"
+  },
+  {
+   "claims": 19,
+   "file": "research/records/musculoskeletal/med-tendonitis-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:tendonitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tendonitis"
+  },
+  {
    "claims": 4,
    "file": "research/records/neurological/med-alzheimers-disease.json",
    "folder": "neurological",
@@ -36471,6 +36621,15 @@
    "title": "Sexual problems in women"
   },
   {
+   "claims": 23,
+   "file": "research/records/sexual-health/med-teen-sexual-health-medlineplus.json",
+   "folder": "sexual-health",
+   "id": "med:teen-sexual-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Teen sexual health"
+  },
+  {
    "claims": 7,
    "file": "research/records/social-care/med-assisted-living-medlineplus.json",
    "folder": "social-care",
@@ -36910,6 +37069,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Bullying and cyberbullying (MedlinePlus)"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/violence-and-injury/med-teen-violence-medlineplus.json",
+   "folder": "violence-and-injury",
+   "id": "med:teen-violence-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Teen violence"
   },
   {
    "claims": 8,
@@ -37403,6 +37571,10 @@
    {
     "claim": "mvp-m-sympt",
     "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
+    "claim": "temporomandibular-disorders-medlineplus-c19",
+    "record": "med:temporomandibular-disorders-medlineplus"
    },
    {
     "claim": "ac-c2-symptoms-and-types",
@@ -39399,6 +39571,10 @@
    {
     "claim": "mvp-m-sympt",
     "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
+    "claim": "temporomandibular-disorders-medlineplus-c10",
+    "record": "med:temporomandibular-disorders-medlineplus"
    },
    {
     "claim": "lab-n-sym",
@@ -41783,6 +41959,26 @@
     "record": "med:temporomandibular-disorder-nhs"
    },
    {
+    "claim": "temporomandibular-disorders-medlineplus-c3",
+    "record": "med:temporomandibular-disorders-medlineplus"
+   },
+   {
+    "claim": "temporomandibular-disorders-medlineplus-c8",
+    "record": "med:temporomandibular-disorders-medlineplus"
+   },
+   {
+    "claim": "temporomandibular-disorders-medlineplus-c9",
+    "record": "med:temporomandibular-disorders-medlineplus"
+   },
+   {
+    "claim": "temporomandibular-disorders-medlineplus-c15",
+    "record": "med:temporomandibular-disorders-medlineplus"
+   },
+   {
+    "claim": "temporomandibular-disorders-medlineplus-c19",
+    "record": "med:temporomandibular-disorders-medlineplus"
+   },
+   {
     "claim": "ak-c4-treat",
     "record": "med:actinic-keratoses-nhs"
    },
@@ -42989,6 +43185,34 @@
    {
     "claim": "tailbone-coccyx-pain-nhs-coverage",
     "record": "med:tailbone-coccyx-pain-nhs"
+   },
+   {
+    "claim": "tendinitis-medlineplus-c6",
+    "record": "med:tendinitis-medlineplus"
+   },
+   {
+    "claim": "tendonitis-nhs-c2",
+    "record": "med:tendonitis-nhs"
+   },
+   {
+    "claim": "tendonitis-nhs-c7",
+    "record": "med:tendonitis-nhs"
+   },
+   {
+    "claim": "tendonitis-nhs-c8",
+    "record": "med:tendonitis-nhs"
+   },
+   {
+    "claim": "tendonitis-nhs-c10",
+    "record": "med:tendonitis-nhs"
+   },
+   {
+    "claim": "tendonitis-nhs-c12",
+    "record": "med:tendonitis-nhs"
+   },
+   {
+    "claim": "tendonitis-nhs-c13",
+    "record": "med:tendonitis-nhs"
    },
    {
     "claim": "chi-m-c3-symptoms",
@@ -44357,6 +44581,10 @@
     "record": "med:febrile-seizures"
    },
    {
+    "claim": "temporomandibular-disorders-medlineplus-c19",
+    "record": "med:temporomandibular-disorders-medlineplus"
+   },
+   {
     "claim": "dr-c4-seizure",
     "record": "med:drowning-medlineplus"
    },
@@ -44973,6 +45201,14 @@
    {
     "claim": "sprains-and-strains-nhs-c9",
     "record": "med:sprains-and-strains-nhs"
+   },
+   {
+    "claim": "tendinitis-medlineplus-c1",
+    "record": "med:tendinitis-medlineplus"
+   },
+   {
+    "claim": "tendinitis-medlineplus-c6",
+    "record": "med:tendinitis-medlineplus"
    },
    {
     "claim": "ba-c7-emergency",
@@ -52481,6 +52717,10 @@
     "record": "med:rotator-cuff-injuries-medlineplus"
    },
    {
+    "claim": "tendinitis-medlineplus-c8",
+    "record": "med:tendinitis-medlineplus"
+   },
+   {
     "claim": "bc-c5-diagnosis",
     "record": "med:breast-cancer"
    },
@@ -54031,6 +54271,10 @@
   ],
   "cognitive behavioral therapy": [
    {
+    "claim": "temporomandibular-disorders-medlineplus-c18",
+    "record": "med:temporomandibular-disorders-medlineplus"
+   },
+   {
     "claim": "sexual-assault-medlineplus-c20",
     "record": "med:sexual-assault-medlineplus"
    }
@@ -54963,6 +55207,10 @@
    {
     "claim": "sprains-and-strains-nhs-c11",
     "record": "med:sprains-and-strains-nhs"
+   },
+   {
+    "claim": "tendonitis-nhs-c16",
+    "record": "med:tendonitis-nhs"
    },
    {
     "claim": "dysp-c9-exercise",
@@ -55951,6 +56199,14 @@
     "record": "med:sprains-and-strains-nhs"
    },
    {
+    "claim": "tendonitis-nhs-c12",
+    "record": "med:tendonitis-nhs"
+   },
+   {
+    "claim": "tendonitis-nhs-c14",
+    "record": "med:tendonitis-nhs"
+   },
+   {
     "claim": "msa-treat",
     "record": "med:multiple-system-atrophy-nhs"
    },
@@ -56907,6 +57163,14 @@
    {
     "claim": "spondylolisthesis-nhs-coverage",
     "record": "med:spondylolisthesis-nhs"
+   },
+   {
+    "claim": "tendinitis-medlineplus-c8",
+    "record": "med:tendinitis-medlineplus"
+   },
+   {
+    "claim": "tendonitis-nhs-c15",
+    "record": "med:tendonitis-nhs"
    },
    {
     "claim": "cmt-m-c6-treat",

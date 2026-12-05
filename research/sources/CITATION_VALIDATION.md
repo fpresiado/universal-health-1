@@ -2404,3 +2404,18 @@ Scope: the 5 records added in batch 48, 5 unique source URLs. Status by HTTP GET
 | https://medlineplus.gov/taysachsdisease.html | 200 | 2025-12-06 | medlineplus 'Last updated' |
 
 Result: 5 of 5 URLs HTTP 200, dates recorded. No link failures.
+
+## 57. Citation check, GAP2 batch 49 (agent A, 2026-12-05; pin f010c0c)
+
+Scope: the 6 records added in batch 49, 6 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/temporomandibulardisorders.html | 200 | 2024-05-07 | medlineplus 'Last updated' |
+| https://medlineplus.gov/telehealth.html | 200 | 2020-05-04 | medlineplus 'Last updated' |
+| https://medlineplus.gov/tendinitis.html | 200 | 2026-09-01 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/tendonitis/ | 200 | 2026-04-15 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/teensexualhealth.html | 200 | 2025-02-03 | medlineplus 'Last updated' |
+| https://medlineplus.gov/teenviolence.html | 200 | 2026-10-28 | medlineplus 'Last updated' |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.

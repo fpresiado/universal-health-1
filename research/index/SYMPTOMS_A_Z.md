@@ -4,8 +4,9 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## anxiety (71 claims)
+## anxiety (72 claims)
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c19`
 - `med:acne` / `ac-c2-symptoms-and-types`
 - `med:labyrinthitis-nhs` / `lab-n-rehab`
 - `med:earthquakes-medlineplus` / `eq-c6-prepared`
@@ -519,10 +520,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-diseases-medlineplus` / `bdis-c3-see`
 - `med:mastitis-nhs` / `mas-n-symp`
 
-## dizziness (28 claims)
+## dizziness (29 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c10`
 - `med:labyrinthitis-nhs` / `lab-n-sym`
 - `med:labyrinthitis-nhs` / `lab-n-rehab`
 - `med:menieres-disease-medlineplus` / `men-m-symp`
@@ -1114,7 +1116,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (517 claims)
+## pain (529 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1138,6 +1140,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:oral-health-who` / `oh2-c6-periodontal`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-sym`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-worse`
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c3`
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c8`
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c9`
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c15`
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c19`
 - `med:actinic-keratoses-nhs` / `ak-c4-treat`
 - `med:blisters-medlineplus-nhs` / `bli-nhs-c5-dressing`
 - `med:erythema-nodosum-nhs` / `en-c4-heal`
@@ -1440,6 +1447,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tailbone-coccyx-pain-nhs` / `tb-self`
 - `med:tailbone-coccyx-pain-nhs` / `tb-gp`
 - `med:tailbone-coccyx-pain-nhs` / `tailbone-coccyx-pain-nhs-coverage`
+- `med:tendinitis-medlineplus` / `tendinitis-medlineplus-c6`
+- `med:tendonitis-nhs` / `tendonitis-nhs-c2`
+- `med:tendonitis-nhs` / `tendonitis-nhs-c7`
+- `med:tendonitis-nhs` / `tendonitis-nhs-c8`
+- `med:tendonitis-nhs` / `tendonitis-nhs-c10`
+- `med:tendonitis-nhs` / `tendonitis-nhs-c12`
+- `med:tendonitis-nhs` / `tendonitis-nhs-c13`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c3-symptoms`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c4-meds`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c9-treat`
@@ -1783,9 +1797,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lupus-medlineplus-nhs` / `lup-m-symp`
 - `med:itching-medlineplus` / `itch-c4-rash`
 
-## seizure (16 claims)
+## seizure (17 claims)
 - `med:febrile-seizures` / `fs-c1-definition`
 - `med:febrile-seizures` / `fs-c3-hospital`
+- `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c19`
 - `med:drowning-medlineplus` / `dr-c4-seizure`
 - `med:long-qt-syndrome-nhs` / `lqt-n-symp`
 - `med:long-qt-syndrome-nhs` / `lqt-n-999`
@@ -1851,7 +1866,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sore-throat-acute` / `st-c3-strep-tests`
 - `med:cold-and-cough-medicines` / `ccm-c1-relief`
 
-## swelling (115 claims)
+## swelling (117 claims)
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:deep-vein-thrombosis-medlineplus` / `dvt-c6-symptoms`
 - `med:heart-failure` / `hf-c4-symptoms`
@@ -1945,6 +1960,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sprains-and-strains-medlineplus` / `sprains-and-strains-medlineplus-c8`
 - `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c6`
 - `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c9`
+- `med:tendinitis-medlineplus` / `tendinitis-medlineplus-c1`
+- `med:tendinitis-medlineplus` / `tendinitis-medlineplus-c6`
 - `med:brain-abscess-nhs` / `ba-c7-emergency`
 - `med:encephalitis-medlineplus-nhs` / `enc-m-define`
 - `med:subdural-haematoma-nhs` / `subdural-haematoma-nhs-c4`
