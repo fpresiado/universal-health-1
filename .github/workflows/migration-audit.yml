@@ -1,0 +1,32 @@
+name: Legacy migration audit
+on:
+  push:
+    branches: [future/medical-governance]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify pinned source trees and stage migration
+        run: |
+          git switch -c future/migration-audit
+          python tools/import_legacy.py
+          git diff --cached --stat
+          cat governance/legacy-manifest.json
+          git ls-tree -r 46d24c2a3d9ad1bc96882ca77e1809aabcf3f0bf | wc -l
+          git ls-tree -r 5ca8ade7d3efffe66f81c5459038bd8d7c104967 | wc -l
+      - name: Verify unchanged source trees
+        run: |
+          tree=$(git write-tree)
+          git rev-parse "$tree:legacy/womens-health"
+          git rev-parse "$tree:legacy/pediatric-health"
+          test "$(git rev-parse "$tree:legacy/womens-health")" = "$(git rev-parse '46d24c2a3d9ad1bc96882ca77e1809aabcf3f0bf^{tree}')"
+          test "$(git rev-parse "$tree:legacy/pediatric-health")" = "$(git rev-parse '5ca8ade7d3efffe66f81c5459038bd8d7c104967^{tree}')"
