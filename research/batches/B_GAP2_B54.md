@@ -1,0 +1,14 @@
+# B-GAP2 batch 54
+
+Queue: research/batches/B_GAP_QUEUE.md (generated at e76e3b2). Items are GAP2 ids. Batch = six queue rows in order.
+
+| GAP2 id | Item | Decision | Record | Reads | Notes |
+|---|---|---|---|---|---|
+| GAP2-0319 | Toxoplasmosis | record written (NHS). MedlinePlus part log only: four body statements, below threshold | research/records/infectious-disease/med-toxoplasmosis-nhs.json | NHS cache 2381; MedlinePlus cache 2380 | NHS: statements from sentences 2 to 4, 7 to 9 and 11 to 14 recorded. MedlinePlus body statements: the parasite causes serious problems for some people, including people with weak immune systems and babies whose mothers become infected for the first time during pregnancy; problems can include damage to the brain, eyes and other organs; drugs are available to treat it for pregnant women and people with weak immune systems. Sentence 2 of the MedlinePlus text was counted as the first statement, so this is four statements. |
+| GAP2-0320 | Tracheal Disorders | record written (MedlinePlus) | research/records/lungs-and-breathing/med-tracheal-disorders-medlineplus.json | MedlinePlus cache 2382 | Statements from sentences 2 to 8 recorded. |
+| GAP2-0321 | Traumatic Brain Injury | record written (MedlinePlus) | research/records/injury-and-poisoning/med-traumatic-brain-injury-medlineplus.json | MedlinePlus cache 2383 | Statements from sentences 2 to 9, 11 to 22 and 25 to 30 recorded. Sentence 10 and the diagnosis lines in sentences 23 and 24 are not recorded. Sentences 31 to 41 were not reviewed. |
+| GAP2-0322 | Traveler's Health | record written (MedlinePlus) | research/records/travel-medicine/med-travelers-health-medlineplus.json | MedlinePlus cache 2384 | Statements from sentences 2 to 11 recorded. |
+| GAP2-0323 | Tremor | record written (MedlinePlus) | research/records/neurological/med-tremor-medlineplus.json | MedlinePlus cache 2385 | Statements from sentences 2 to 25 and 27 to 30 recorded. Sentence 26 is not recorded. Sentences 31 to 39 were not reviewed. |
+| GAP2-0324 | Trigeminal Neuralgia | records written (MedlinePlus and NHS, one record per source) | research/records/neurological/med-trigeminal-neuralgia-medlineplus.json and research/records/neurological/med-trigeminal-neuralgia-nhs.json | MedlinePlus cache 2386; NHS cache 2387 | MedlinePlus: statements from sentences 2 to 10 recorded. NHS: statements from sentences 1 to 9, 11 to 27 and 29 recorded; sentence 10 (truncated advice line), sentence 28 (truncated) and sentence 30 (post-herpetic neuralgia, a different condition) are not recorded. |
+
+- Batch 54: seven records written (toxoplasmosis from NHS, tracheal disorders, traumatic brain injury, traveler's health, tremor from MedlinePlus, trigeminal neuralgia from MedlinePlus and NHS). GAP2-0319 MedlinePlus (toxoplasmosis) is log only (four body statements, below the six-statement threshold).
