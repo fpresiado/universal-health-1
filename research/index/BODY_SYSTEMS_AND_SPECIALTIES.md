@@ -671,7 +671,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (208)
+## infectious-disease (209)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -869,6 +869,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tinea-infections-medlineplus`
 - `med:toxic-shock-syndrome`
 - `med:toxocariasis-nhs`
+- `med:toxoplasmosis-nhs`
 - `med:trichomoniasis-medlineplus-nhs-who`
 - `med:trypanosomiasis-human-african-who`
 - `med:tuberculosis`
@@ -881,7 +882,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:zika-virus-medlineplus-nhs-who`
 - `med:zoonoses-who`
 
-## injury-and-poisoning (8)
+## injury-and-poisoning (9)
 - `med:ankle-injuries-medlineplus`
 - `med:back-injuries-medlineplus`
 - `med:barotrauma-medlineplus`
@@ -890,6 +891,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:motor-vehicle-safety-medlineplus`
 - `med:neck-injuries-and-disorders-medlineplus`
 - `med:sports-injuries-medlineplus`
+- `med:traumatic-brain-injury-medlineplus`
 
 ## kidneys-and-urinary (16)
 - `med:autosomal-dominant-polycystic-kidney-disease-nhs`
@@ -915,7 +917,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:how-much-exercise-do-i-need-medlineplus`
 - `med:sports-fitness-medlineplus`
 
-## lungs-and-breathing (20)
+## lungs-and-breathing (21)
 - `med:acute-bronchitis-medlineplus`
 - `med:asbestosis-nhs`
 - `med:bronchitis-nhs`
@@ -936,6 +938,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sarcoidosis-nhs`
 - `med:silicosis-nhs`
 - `med:snoring-medlineplus`
+- `med:tracheal-disorders-medlineplus`
 
 ## mens-health (16)
 - `med:benign-prostatic-hyperplasia-alpha-blockers`
@@ -1129,7 +1132,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:thoracic-outlet-syndrome-nhs`
 - `med:toe-injuries-and-disorders-medlineplus`
 
-## neurological (74)
+## neurological (77)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -1204,6 +1207,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tics-nhs`
 - `med:tourette-syndrome-medlineplus`
 - `med:tourette-syndrome-nhs`
+- `med:tremor-medlineplus`
+- `med:trigeminal-neuralgia-medlineplus`
+- `med:trigeminal-neuralgia-nhs`
 
 ## neurology (10)
 - `med:acoustic-neuroma-medlineplus`
@@ -1610,9 +1616,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:traditional-medicine-who-overview`
 - `med:who-global-traditional-medicine-centre`
 
-## travel-medicine (2)
+## travel-medicine (3)
 - `med:altitude-sickness-nhs`
 - `med:jet-lag-nhs`
+- `med:travelers-health-medlineplus`
 
 ## violence-and-injury (4)
 - `med:bullying-and-cyberbullying-medlineplus`

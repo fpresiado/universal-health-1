@@ -460,4 +460,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:tooth-decay-medlineplus` ↔ `med:tooth-decay-nhs` — duplicate topic; both kept (X-423)
 - `med:tooth-disorders-medlineplus` ↔ `med:tooth-decay-medlineplus` — related topic; cross-reference only (X-424)
 - `med:tourette-syndrome-medlineplus` ↔ `med:tourette-syndrome-nhs` — duplicate topic; both kept (X-426)
+- `med:traumatic-brain-injury-medlineplus` ↔ `med:chronic-traumatic-encephalopathy-nhs` — related topic; cross-reference only (X-429)
+- `med:trigeminal-neuralgia-medlineplus` ↔ `med:post-herpetic-neuralgia-nhs` — related topic; cross-reference only (X-428)
+- `med:trigeminal-neuralgia-medlineplus` ↔ `med:trigeminal-neuralgia-nhs` — duplicate topic; both kept (X-427)
 - `med:urinary-incontinence-nhs` ↔ `med:bowel-incontinence-nhs` — related topic; cross-reference only (X-165)

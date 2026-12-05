@@ -2479,3 +2479,19 @@ Scope: the 8 records added in batch 53, 8 unique source URLs. Status by HTTP GET
 | https://www.nhs.uk/conditions/tourette-syndrome/ | 200 | 2025-05-21 | nhs JSON-LD dateModified |
 
 Result: 8 of 8 URLs HTTP 200, dates recorded. No link failures.
+
+## 62. Citation check, GAP2 batch 54 (agent A, 2026-12-05; pin c1b39b2)
+
+Scope: the 7 records added in batch 54, 7 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://www.nhs.uk/conditions/toxoplasmosis/ | 200 | 2025-06-04 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/traumaticbraininjury.html | 200 | 2024-02-12 | medlineplus 'Last updated' |
+| https://medlineplus.gov/trachealdisorders.html | 200 | 2026-09-25 | medlineplus 'Last updated' |
+| https://medlineplus.gov/tremor.html | 200 | 2023-10-27 | medlineplus 'Last updated' |
+| https://medlineplus.gov/trigeminalneuralgia.html | 200 | 2024-08-23 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/trigeminal-neuralgia/ | 200 | 2026-08-11 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/travelershealth.html | 200 | 2021-08-03 | medlineplus 'Last updated' |
+
+Result: 7 of 7 URLs HTTP 200, dates recorded. No link failures.

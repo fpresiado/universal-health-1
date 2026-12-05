@@ -7541,6 +7541,16 @@
    "title": "Toxocariasis"
   },
   {
+   "file": "research/records/infectious-disease/med-toxoplasmosis-nhs.json",
+   "record": "med:toxoplasmosis-nhs",
+   "title": "Toxoplasmosis"
+  },
+  {
+   "file": "research/records/lungs-and-breathing/med-tracheal-disorders-medlineplus.json",
+   "record": "med:tracheal-disorders-medlineplus",
+   "title": "Tracheal disorders"
+  },
+  {
    "file": "research/records/traditional/med-traditional-medicine-who-overview.json",
    "record": "med:traditional-medicine-who-overview",
    "title": "Traditional medicine: WHO definition and scope (WHO health topic page)"
@@ -7551,9 +7561,34 @@
    "title": "Trans fat (WHO fact sheet)"
   },
   {
+   "file": "research/records/injury-and-poisoning/med-traumatic-brain-injury-medlineplus.json",
+   "record": "med:traumatic-brain-injury-medlineplus",
+   "title": "Traumatic brain injury"
+  },
+  {
+   "file": "research/records/travel-medicine/med-travelers-health-medlineplus.json",
+   "record": "med:travelers-health-medlineplus",
+   "title": "Traveler's health"
+  },
+  {
+   "file": "research/records/neurological/med-tremor-medlineplus.json",
+   "record": "med:tremor-medlineplus",
+   "title": "Tremor"
+  },
+  {
    "file": "research/records/infectious-disease/med-trichomoniasis-medlineplus-nhs-who.json",
    "record": "med:trichomoniasis-medlineplus-nhs-who",
    "title": "Trichomoniasis (MedlinePlus, NHS, WHO fact sheet)"
+  },
+  {
+   "file": "research/records/neurological/med-trigeminal-neuralgia-medlineplus.json",
+   "record": "med:trigeminal-neuralgia-medlineplus",
+   "title": "Trigeminal neuralgia"
+  },
+  {
+   "file": "research/records/neurological/med-trigeminal-neuralgia-nhs.json",
+   "record": "med:trigeminal-neuralgia-nhs",
+   "title": "Trigeminal neuralgia"
   },
   {
    "file": "research/records/infectious-disease/med-trypanosomiasis-human-african-who.json",
@@ -10540,6 +10575,24 @@
    "shared_sources": []
   },
   {
+   "a": "med:traumatic-brain-injury-medlineplus",
+   "b": "med:chronic-traumatic-encephalopathy-nhs",
+   "reason": "related topic; cross-reference only (X-429)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:trigeminal-neuralgia-medlineplus",
+   "b": "med:post-herpetic-neuralgia-nhs",
+   "reason": "related topic; cross-reference only (X-428)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:trigeminal-neuralgia-medlineplus",
+   "b": "med:trigeminal-neuralgia-nhs",
+   "reason": "duplicate topic; both kept (X-427)",
+   "shared_sources": []
+  },
+  {
    "a": "med:urinary-incontinence-nhs",
    "b": "med:bowel-incontinence-nhs",
    "reason": "related topic; cross-reference only (X-165)",
@@ -12874,6 +12927,7 @@
    "med:tinea-infections-medlineplus",
    "med:toxic-shock-syndrome",
    "med:toxocariasis-nhs",
+   "med:toxoplasmosis-nhs",
    "med:trichomoniasis-medlineplus-nhs-who",
    "med:trypanosomiasis-human-african-who",
    "med:tuberculosis",
@@ -12894,7 +12948,8 @@
    "med:fire-safety-medlineplus",
    "med:motor-vehicle-safety-medlineplus",
    "med:neck-injuries-and-disorders-medlineplus",
-   "med:sports-injuries-medlineplus"
+   "med:sports-injuries-medlineplus",
+   "med:traumatic-brain-injury-medlineplus"
   ],
   "kidneys-and-urinary": [
    "med:autosomal-dominant-polycystic-kidney-disease-nhs",
@@ -12940,7 +12995,8 @@
    "med:sarcoidosis-medlineplus",
    "med:sarcoidosis-nhs",
    "med:silicosis-nhs",
-   "med:snoring-medlineplus"
+   "med:snoring-medlineplus",
+   "med:tracheal-disorders-medlineplus"
   ],
   "mens-health": [
    "med:benign-prostatic-hyperplasia-alpha-blockers",
@@ -13208,7 +13264,10 @@
    "med:syringomyelia-medlineplus",
    "med:tics-nhs",
    "med:tourette-syndrome-medlineplus",
-   "med:tourette-syndrome-nhs"
+   "med:tourette-syndrome-nhs",
+   "med:tremor-medlineplus",
+   "med:trigeminal-neuralgia-medlineplus",
+   "med:trigeminal-neuralgia-nhs"
   ],
   "neurology": [
    "med:acoustic-neuroma-medlineplus",
@@ -13617,7 +13676,8 @@
   ],
   "travel-medicine": [
    "med:altitude-sickness-nhs",
-   "med:jet-lag-nhs"
+   "med:jet-lag-nhs",
+   "med:travelers-health-medlineplus"
   ],
   "violence-and-injury": [
    "med:bullying-and-cyberbullying-medlineplus",
@@ -17161,6 +17221,10 @@
     "record": "med:motor-vehicle-safety-medlineplus"
    },
    {
+    "claim": "traumatic-brain-injury-medlineplus-c8",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
     "claim": "adpkd-c1-onset",
     "record": "med:autosomal-dominant-polycystic-kidney-disease-nhs"
    },
@@ -19167,6 +19231,14 @@
     "record": "med:syphilis-medlineplus-nhs-who"
    },
    {
+    "claim": "toxoplasmosis-nhs-c2",
+    "record": "med:toxoplasmosis-nhs"
+   },
+   {
+    "claim": "toxoplasmosis-nhs-c6",
+    "record": "med:toxoplasmosis-nhs"
+   },
+   {
     "claim": "tri-c3-pregnancy",
     "record": "med:trichomoniasis-medlineplus-nhs-who"
    },
@@ -20029,6 +20101,10 @@
     "record": "med:syphilis-medlineplus-nhs-who"
    },
    {
+    "claim": "traumatic-brain-injury-medlineplus-c9",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
     "claim": "bps-c3-who",
     "record": "med:bladder-pain-syndrome-nhs"
    },
@@ -20283,6 +20359,10 @@
    {
     "claim": "stammering-nhs-c18",
     "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c16",
+    "record": "med:trigeminal-neuralgia-nhs"
    },
    {
     "claim": "als-c6-risk",
@@ -20991,6 +21071,14 @@
     "record": "med:motor-vehicle-safety-medlineplus"
    },
    {
+    "claim": "traumatic-brain-injury-medlineplus-c7",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
+    "claim": "traumatic-brain-injury-medlineplus-c10",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
     "claim": "arpkd-c1-onset",
     "record": "med:autosomal-recessive-polycystic-kidney-disease-nhs"
    },
@@ -21233,6 +21321,10 @@
    {
     "claim": "stammering-nhs-c7",
     "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "tremor-medlineplus-c15",
+    "record": "med:tremor-medlineplus"
    },
    {
     "claim": "bal-c3-causes",
@@ -22011,6 +22103,14 @@
    {
     "claim": "threadworms-nhs-c5",
     "record": "med:threadworms-nhs"
+   },
+   {
+    "claim": "toxoplasmosis-nhs-c6",
+    "record": "med:toxoplasmosis-nhs"
+   },
+   {
+    "claim": "toxoplasmosis-nhs-c10",
+    "record": "med:toxoplasmosis-nhs"
    },
    {
     "claim": "tri-c3-pregnancy",
@@ -23295,6 +23395,10 @@
     "record": "med:trichomoniasis-medlineplus-nhs-who"
    },
    {
+    "claim": "traumatic-brain-injury-medlineplus-c9",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
     "claim": "bps-c3-who",
     "record": "med:bladder-pain-syndrome-nhs"
    },
@@ -23445,6 +23549,14 @@
    {
     "claim": "stammering-nhs-c18",
     "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-medlineplus-c5",
+    "record": "med:trigeminal-neuralgia-medlineplus"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c16",
+    "record": "med:trigeminal-neuralgia-nhs"
    },
    {
     "claim": "pn-c2-needs",
@@ -31466,6 +31578,15 @@
    "title": "Toxocariasis"
   },
   {
+   "claims": 11,
+   "file": "research/records/infectious-disease/med-toxoplasmosis-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:toxoplasmosis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Toxoplasmosis"
+  },
+  {
    "claims": 12,
    "file": "research/records/infectious-disease/med-trichomoniasis-medlineplus-nhs-who.json",
    "folder": "infectious-disease",
@@ -31635,6 +31756,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Sports injuries"
+  },
+  {
+   "claims": 22,
+   "file": "research/records/injury-and-poisoning/med-traumatic-brain-injury-medlineplus.json",
+   "folder": "injury-and-poisoning",
+   "id": "med:traumatic-brain-injury-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Traumatic brain injury"
   },
   {
    "claims": 7,
@@ -31995,6 +32125,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Snoring"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/lungs-and-breathing/med-tracheal-disorders-medlineplus.json",
+   "folder": "lungs-and-breathing",
+   "id": "med:tracheal-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tracheal disorders"
   },
   {
    "claims": 4,
@@ -34317,6 +34456,33 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Tourette syndrome"
+  },
+  {
+   "claims": 26,
+   "file": "research/records/neurological/med-tremor-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:tremor-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tremor"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/neurological/med-trigeminal-neuralgia-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:trigeminal-neuralgia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Trigeminal neuralgia"
+  },
+  {
+   "claims": 26,
+   "file": "research/records/neurological/med-trigeminal-neuralgia-nhs.json",
+   "folder": "neurological",
+   "id": "med:trigeminal-neuralgia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Trigeminal neuralgia"
   },
   {
    "claims": 8,
@@ -37622,6 +37788,15 @@
    "title": "Jet lag (NHS)"
   },
   {
+   "claims": 11,
+   "file": "research/records/travel-medicine/med-travelers-health-medlineplus.json",
+   "folder": "travel-medicine",
+   "id": "med:travelers-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Traveler's health"
+  },
+  {
    "claims": 8,
    "file": "research/records/violence-and-injury/med-bullying-and-cyberbullying-medlineplus.json",
    "folder": "violence-and-injury",
@@ -39337,6 +39512,10 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "traumatic-brain-injury-medlineplus-c14",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
     "claim": "rf-high-co2",
     "record": "med:respiratory-failure-medlineplus"
    },
@@ -39765,6 +39944,10 @@
    {
     "claim": "pnd-sym-other",
     "record": "med:peripheral-nerve-disorders-medlineplus"
+   },
+   {
+    "claim": "travelers-health-medlineplus-c3",
+    "record": "med:travelers-health-medlineplus"
    },
    {
     "claim": "pain-other",
@@ -41369,6 +41552,14 @@
     "record": "med:yellow-fever-nhs-who"
    },
    {
+    "claim": "traumatic-brain-injury-medlineplus-c13",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
+    "claim": "traumatic-brain-injury-medlineplus-c17",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
     "claim": "ch-c8-prevent",
     "record": "med:cluster-headaches-nhs"
    },
@@ -42283,6 +42474,10 @@
     "record": "med:staphylococcal-infections-medlineplus"
    },
    {
+    "claim": "traumatic-brain-injury-medlineplus-c13",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
     "claim": "oou-c1-types",
     "record": "med:opioids-and-opioid-use-disorder"
    },
@@ -42371,6 +42566,10 @@
    {
     "claim": "sh-c5-symptoms",
     "record": "med:shingles-who"
+   },
+   {
+    "claim": "traumatic-brain-injury-medlineplus-c14",
+    "record": "med:traumatic-brain-injury-medlineplus"
    },
    {
     "claim": "por-acute",
@@ -43219,6 +43418,10 @@
     "record": "med:sports-injuries-medlineplus"
    },
    {
+    "claim": "traumatic-brain-injury-medlineplus-c17",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
     "claim": "bps-c1-cure",
     "record": "med:bladder-pain-syndrome-nhs"
    },
@@ -43985,6 +44188,58 @@
    {
     "claim": "syringomyelia-medlineplus-c3",
     "record": "med:syringomyelia-medlineplus"
+   },
+   {
+    "claim": "trigeminal-neuralgia-medlineplus-c1",
+    "record": "med:trigeminal-neuralgia-medlineplus"
+   },
+   {
+    "claim": "trigeminal-neuralgia-medlineplus-c2",
+    "record": "med:trigeminal-neuralgia-medlineplus"
+   },
+   {
+    "claim": "trigeminal-neuralgia-medlineplus-c4",
+    "record": "med:trigeminal-neuralgia-medlineplus"
+   },
+   {
+    "claim": "trigeminal-neuralgia-medlineplus-c8",
+    "record": "med:trigeminal-neuralgia-medlineplus"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c1",
+    "record": "med:trigeminal-neuralgia-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c3",
+    "record": "med:trigeminal-neuralgia-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c4",
+    "record": "med:trigeminal-neuralgia-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c6",
+    "record": "med:trigeminal-neuralgia-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c9",
+    "record": "med:trigeminal-neuralgia-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c11",
+    "record": "med:trigeminal-neuralgia-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c14",
+    "record": "med:trigeminal-neuralgia-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c20",
+    "record": "med:trigeminal-neuralgia-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c22",
+    "record": "med:trigeminal-neuralgia-nhs"
    },
    {
     "claim": "ans-c1-parts",
@@ -46113,6 +46368,90 @@
    {
     "claim": "pd-c4-symptoms",
     "record": "med:parkinsons-disease"
+   },
+   {
+    "claim": "tremor-medlineplus-c1",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c2",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c3",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c4",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c5",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c6",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c7",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c8",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c9",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c10",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c11",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c12",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c14",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c15",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c16",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c17",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c18",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c21",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c22",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c23",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-coverage",
+    "record": "med:tremor-medlineplus"
    }
   ],
   "vomiting": [
@@ -46305,6 +46644,10 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "traumatic-brain-injury-medlineplus-c13",
+    "record": "med:traumatic-brain-injury-medlineplus"
+   },
+   {
     "claim": "por-acute",
     "record": "med:porphyria-medlineplus"
    },
@@ -46457,6 +46800,10 @@
    {
     "claim": "pmrn-other",
     "record": "med:polymyalgia-rheumatica-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c8",
+    "record": "med:trigeminal-neuralgia-nhs"
    },
    {
     "claim": "diet-c3-portion",
@@ -52483,6 +52830,10 @@
     "record": "med:skin-infections-medlineplus"
    },
    {
+    "claim": "toxoplasmosis-nhs-c4",
+    "record": "med:toxoplasmosis-nhs"
+   },
+   {
     "claim": "kt-c5-gfr",
     "record": "med:kidney-tests-medlineplus"
    },
@@ -56769,6 +57120,10 @@
     "record": "med:respiratory-failure-medlineplus"
    },
    {
+    "claim": "tracheal-disorders-medlineplus-c1",
+    "record": "med:tracheal-disorders-medlineplus"
+   },
+   {
     "claim": "mito-m-role",
     "record": "med:mitochondrial-diseases-medlineplus"
    },
@@ -58007,6 +58362,22 @@
    {
     "claim": "syringomyelia-medlineplus-c7",
     "record": "med:syringomyelia-medlineplus"
+   },
+   {
+    "claim": "tremor-medlineplus-c24",
+    "record": "med:tremor-medlineplus"
+   },
+   {
+    "claim": "trigeminal-neuralgia-medlineplus-c9",
+    "record": "med:trigeminal-neuralgia-medlineplus"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-c25",
+    "record": "med:trigeminal-neuralgia-nhs"
+   },
+   {
+    "claim": "trigeminal-neuralgia-nhs-coverage",
+    "record": "med:trigeminal-neuralgia-nhs"
    },
    {
     "claim": "ac-c6-treatment",

@@ -118,7 +118,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause` / `men-c2-fsh`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-dx`
 
-## blood tests (69 claims)
+## blood tests (70 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -153,6 +153,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:long-covid-medlineplus-nhs` / `lc-n-tests`
 - `med:meningitis-medlineplus` / `men-c6-tests`
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c11`
+- `med:toxoplasmosis-nhs` / `toxoplasmosis-nhs-c4`
 - `med:kidney-tests-medlineplus` / `kt-c5-gfr`
 - `med:pleurisy-nhs` / `pl-tests`
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c22`

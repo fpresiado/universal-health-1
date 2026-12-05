@@ -251,6 +251,7 @@ DUPLICATE_PAIRS = [
     ("med:tooth-decay-medlineplus", "med:tooth-decay-nhs", "X-423"),
     ("med:tonsillitis-medlineplus", "med:tonsillitis-nhs", "X-425"),
     ("med:tourette-syndrome-medlineplus", "med:tourette-syndrome-nhs", "X-426"),
+    ("med:trigeminal-neuralgia-medlineplus", "med:trigeminal-neuralgia-nhs", "X-427"),
     ("med:temporomandibular-disorders-medlineplus", "med:temporomandibular-disorder-nhs", "X-412"),
     ("med:tendinitis-medlineplus", "med:tendonitis-nhs", "X-413"),
 ]
@@ -495,6 +496,8 @@ RELATED_PAIRS = [
     ("med:tongue-disorders-medlineplus", "med:tongue-tie-nhs", "X-421"),
     ("med:toe-injuries-and-disorders-medlineplus", "med:ankle-injuries-medlineplus", "X-422"),
     ("med:tooth-disorders-medlineplus", "med:tooth-decay-medlineplus", "X-424"),
+    ("med:trigeminal-neuralgia-medlineplus", "med:post-herpetic-neuralgia-nhs", "X-428"),
+    ("med:traumatic-brain-injury-medlineplus", "med:chronic-traumatic-encephalopathy-nhs", "X-429"),
     ("med:tennis-elbow-nhs", "med:elbow-injuries-and-disorders-medlineplus", "X-417"),
     ("med:teen-sexual-health-medlineplus", "med:teen-violence-medlineplus", "X-414"),
     ("med:thoracic-outlet-syndrome-medlineplus", "med:thoracic-outlet-syndrome-nhs", "X-415"),

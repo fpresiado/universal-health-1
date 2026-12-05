@@ -300,7 +300,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia` / `pn-c4-warning-signs`
 - `med:lupus-medlineplus-nhs` / `lup-m-symp`
 
-## confusion (22 claims)
+## confusion (23 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:heat-illness-medlineplus` / `hi2-stroke-sym`
@@ -316,6 +316,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c15`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:tuberculosis` / `tb-c9-emergency`
+- `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c14`
 - `med:respiratory-failure-medlineplus` / `rf-high-co2`
 - `med:migraine` / `mig-c3-symptoms-phases`
 - `med:balance-problems-medlineplus` / `bal-c1-symptoms`
@@ -416,7 +417,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cough` / `cou-c2-gp`
 - `med:cough` / `cou-c3-scope`
 
-## diarrhea (12 claims)
+## diarrhea (13 claims)
 - `med:radiation-exposure-medlineplus` / `re-ars`
 - `med:malabsorption-syndromes-medlineplus` / `mal-m-symp`
 - `med:chagas-disease-medlineplus` / `ch-early`
@@ -428,6 +429,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c13`
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c15`
 - `med:peripheral-nerve-disorders-medlineplus` / `pnd-sym-other`
+- `med:travelers-health-medlineplus` / `travelers-health-medlineplus-c3`
 - `med:period-pain-medlineplus` / `pain-other`
 
 ## diarrhoea (64 claims)
@@ -798,7 +800,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fever-medlineplus` / `fev-c5-causes`
 - `med:fever-medlineplus` / `fev-c6-medicine`
 
-## headache (71 claims)
+## headache (73 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-sym`
@@ -839,6 +841,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c4-symptoms`
+- `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c13`
+- `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c17`
 - `med:cluster-headaches-nhs` / `ch-c8-prevent`
 - `med:encephalitis-medlineplus-nhs` / `enc-n-flu`
 - `med:headache-disorders` / `hd-c1-burden`
@@ -1046,7 +1050,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:breast-diseases-medlineplus` / `bdis-c3-see`
 - `med:mastitis-nhs` / `mas-n-symp`
 
-## nausea (46 claims)
+## nausea (47 claims)
 - `med:heart-failure` / `hf-c4-symptoms`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:labyrinthitis-nhs` / `lab-n-sym`
@@ -1078,6 +1082,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:norovirus-infections-medlineplus` / `nvi-symp`
 - `med:salmonella-infections-medlineplus` / `salmonella-infections-medlineplus-c4`
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c13`
+- `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c13`
 - `med:opioids-and-opioid-use-disorder` / `oou-c1-types`
 - `med:dizziness-and-vertigo-medlineplus` / `dzv-c5-other`
 - `med:hydrocephalus-medlineplus-nhs` / `hyd-m-sym`
@@ -1094,7 +1099,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 - `med:period-pain-medlineplus` / `pain-other`
 
-## numbness (28 claims)
+## numbness (29 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c6`
@@ -1102,6 +1107,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:peripheral-arterial-disease-medlineplus` / `pad-sym`
 - `med:raynauds-nhs` / `rn-sym`
 - `med:shingles-who` / `sh-c5-symptoms`
+- `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c14`
 - `med:porphyria-medlineplus` / `por-acute`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-m-c1-define`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-m-c4-tendons`
@@ -1124,7 +1130,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (539 claims)
+## pain (553 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1315,6 +1321,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c4`
 - `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c7`
 - `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c8`
+- `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c17`
 - `med:bladder-pain-syndrome-nhs` / `bps-c1-cure`
 - `med:bladder-stones-nhs` / `bs-c6-anaesthetic`
 - `med:hydronephrosis-nhs` / `hyd-n-drain`
@@ -1507,6 +1514,19 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sciatica-nhs` / `sciatica-nhs-c7`
 - `med:sciatica-nhs` / `sciatica-nhs-coverage`
 - `med:syringomyelia-medlineplus` / `syringomyelia-medlineplus-c3`
+- `med:trigeminal-neuralgia-medlineplus` / `trigeminal-neuralgia-medlineplus-c1`
+- `med:trigeminal-neuralgia-medlineplus` / `trigeminal-neuralgia-medlineplus-c2`
+- `med:trigeminal-neuralgia-medlineplus` / `trigeminal-neuralgia-medlineplus-c4`
+- `med:trigeminal-neuralgia-medlineplus` / `trigeminal-neuralgia-medlineplus-c8`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c1`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c3`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c4`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c6`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c9`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c11`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c14`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c20`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c22`
 - `med:autonomic-nervous-system-disorders-medlineplus` / `ans-c1-parts`
 - `med:caffeine-medlineplus` / `caf-c1-sources`
 - `med:bile-duct-cancer-medlineplus` / `bd-c3-symptoms`
@@ -2048,11 +2068,32 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lupus-medlineplus-nhs` / `lup-n-symp`
 - `med:fatigue-medlineplus` / `fat2-define`
 
-## tremor (2 claims)
+## tremor (23 claims)
 - `med:movement-disorders-medlineplus` / `move-m-tremor`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c1`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c2`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c3`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c4`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c5`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c6`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c7`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c8`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c9`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c10`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c11`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c12`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c14`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c15`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c16`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c17`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c18`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c21`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c22`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c23`
+- `med:tremor-medlineplus` / `tremor-medlineplus-coverage`
 
-## vomiting (66 claims)
+## vomiting (67 claims)
 - `med:common-infant-and-newborn-problems` / `cin-c1-common`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:motion-sickness-medlineplus-nhs` / `mot-m-start`
@@ -2100,6 +2141,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c13`
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c15`
 - `med:tuberculosis` / `tb-c4-symptoms`
+- `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c13`
 - `med:porphyria-medlineplus` / `por-acute`
 - `med:dizziness-and-vertigo-medlineplus` / `dzv-c5-other`
 - `med:hydrocephalus-medlineplus-nhs` / `hyd-m-sym`
@@ -2120,7 +2162,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginger` / `gi-c1-pregnancy-nausea`
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 
-## weight loss (29 claims)
+## weight loss (30 claims)
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
 - `med:diabetes-medicines` / `dm-c2-treat`
 - `med:diabetes-type-2` / `t2d-c6-lifestyle`
@@ -2140,6 +2182,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:polymyalgia-rheumatica-medlineplus` / `pmr-sym`
 - `med:polymyalgia-rheumatica-nhs` / `pmrn-other`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c8`
 - `med:diets-medlineplus` / `diet-c3-portion`
 - `med:diets-medlineplus` / `diet-c6-fad`
 - `med:bowel-cancer` / `bo-c2-symptoms`

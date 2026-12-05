@@ -2140,3 +2140,17 @@ Sample: five claims drawn with seed 53 over the non-coverage claims of the eight
 | 53 | med-tourette-syndrome-medlineplus | tourette-syndrome-medlineplus-c5 | MedlinePlus says the tics usually start in childhood and may be worst in the early teens. | "The tics usually start in childhood and may be worst in the early teens." | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 54. Fidelity sample, GAP2 batch 54 (agent A, 2026-12-05; pin c1b39b2)
+
+Sample: five claims drawn with seed 54 over the non-coverage claims of the seven batch 54 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text; the best-match sentences for the traumatic brain injury and tremor claims were partial, so those were checked in full.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 54 | med-trigeminal-neuralgia-medlineplus | trigeminal-neuralgia-medlineplus-c9 | MedlinePlus says treatment options for TN include medicines, surgery, and complementary techniques. | "Treatment options include medicines, surgery, and complementary techniques." | faithful |
+| 54 | med-tremor-medlineplus | tremor-medlineplus-c19 | MedlinePlus says in some cases the symptoms may be so mild that treatment is not needed. | "In some cases, the symptoms may be so mild that you do not need treatment." | faithful |
+| 54 | med-tremor-medlineplus | tremor-medlineplus-c1 | MedlinePlus says a tremor is a neurological condition that includes shaking or trembling movements in one or more parts of the body. | "A tremor is a neurological condition that includes shaking or trembling movements in one or more parts of your body." | faithful |
+| 54 | med-tremor-medlineplus | tremor-medlineplus-c24 | MedlinePlus says surgery may be used for severe cases that do not get better with medicines, and the most common type is deep brain stimulation (DBS). | "Surgery may be used for severe cases that do not get better with medicines. The most common type is deep brain stimulation (DBS)." | faithful |
+| 54 | med-traumatic-brain-injury-medlineplus | traumatic-brain-injury-medlineplus-c8 | MedlinePlus says sports injuries, being struck by an object, and child abuse are listed among the common causes of a closed head injury. | "Some of the common causes of a closed head injury include Falls ... Sports injuries ... Being struck by an object ... Child abuse" (full page text) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

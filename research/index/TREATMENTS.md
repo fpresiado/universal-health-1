@@ -751,7 +751,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-cure`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-drill`
 
-## oxygen (63 claims)
+## oxygen (64 claims)
 - `med:bronchiolitis-children` / `bro-c3-oxygen-saturation`
 - `med:bronchiolitis-children` / `bro-c4-respiratory-failure`
 - `med:bronchiolitis-children` / `bro-c5-oximeter`
@@ -802,6 +802,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:respiratory-failure-medlineplus` / `rf-test`
 - `med:respiratory-failure-medlineplus` / `rf-tx`
 - `med:respiratory-failure-medlineplus` / `respiratory-failure-medlineplus-coverage`
+- `med:tracheal-disorders-medlineplus` / `tracheal-disorders-medlineplus-c1`
 - `med:mitochondrial-diseases-medlineplus` / `mito-m-role`
 - `med:mitochondrial-diseases-medlineplus` / `mito-m-defect`
 - `med:porphyria-medlineplus` / `por-heme`
@@ -892,7 +893,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (364 claims)
+## surgery (368 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -1121,6 +1122,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:subarachnoid-haemorrhage` / `sah-c4-treatment`
 - `med:subdural-haematoma-nhs` / `subdural-haematoma-nhs-c5`
 - `med:syringomyelia-medlineplus` / `syringomyelia-medlineplus-c7`
+- `med:tremor-medlineplus` / `tremor-medlineplus-c24`
+- `med:trigeminal-neuralgia-medlineplus` / `trigeminal-neuralgia-medlineplus-c9`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-c25`
+- `med:trigeminal-neuralgia-nhs` / `trigeminal-neuralgia-nhs-coverage`
 - `med:acoustic-neuroma-medlineplus` / `ac-c6-treatment`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 - `med:brain-aneurysm-nhs` / `ba-c5-surgery`

@@ -430,6 +430,9 @@ Scope: the 170 committed records on the branch at 3a1b2a5 (Batch Q14 included; t
 | X-424 | Related topic: tooth-disorders-medlineplus / tooth-decay-medlineplus | tooth-disorders-medlineplus (GAP2 batch 53) / tooth-decay-medlineplus (GAP2 batch 53) | Related: tooth disorders in general / tooth decay (one tooth disorder; both new in batch 53; topic match). Topic match only; cross-reference only (D-091). | none | Closed as related, cross-reference only |
 | X-425 | Duplicate topic: tonsillitis-medlineplus / tonsillitis-nhs | tonsillitis-medlineplus (GAP2 batch 53) / tonsillitis-nhs (earlier) | Same condition (tonsillitis) in two records, the MedlinePlus record and the existing NHS record (topic match). Kept, cross-referenced (D-091). | none | Closed as duplicate, both kept |
 | X-426 | Duplicate topic: tourette-syndrome-medlineplus / tourette-syndrome-nhs | tourette-syndrome-medlineplus (GAP2 batch 53) / tourette-syndrome-nhs (GAP2 batch 53) | Same condition (Tourette syndrome) in two records (topic match; sampled claims compared, section 53). Kept, cross-referenced (D-091). | none | Closed as duplicate, both kept |
+| X-427 | Duplicate topic: trigeminal-neuralgia-medlineplus / trigeminal-neuralgia-nhs | trigeminal-neuralgia-medlineplus (GAP2 batch 54) / trigeminal-neuralgia-nhs (GAP2 batch 54) | Same condition (trigeminal neuralgia) in two records (topic match; sampled claims compared, section 54). Kept, cross-referenced (D-092). | none | Closed as duplicate, both kept |
+| X-428 | Related topic: trigeminal-neuralgia-medlineplus / post-herpetic-neuralgia-nhs | trigeminal-neuralgia-medlineplus (GAP2 batch 54) / post-herpetic-neuralgia-nhs (earlier) | Related: trigeminal neuralgia / post-herpetic neuralgia (both neuralgias, nerve pain; topic match). Topic match only; cross-reference only (D-092). | none | Closed as related, cross-reference only |
+| X-429 | Related topic: traumatic-brain-injury-medlineplus / chronic-traumatic-encephalopathy-nhs | traumatic-brain-injury-medlineplus (GAP2 batch 54) / chronic-traumatic-encephalopathy-nhs (earlier) | Related: traumatic brain injury / chronic traumatic encephalopathy (long-term brain change after repeated head injury; topic match). Topic match only; cross-reference only (D-092). | none | Closed as related, cross-reference only |
 
 Summary: 10 claim-level conflicts (CRQ-048 to CRQ-052 and CRQ-055 to CRQ-064 cover them). Cross-record items needing a reviewer: X-01 (new), X-02 and X-03 (already listed). The other cross-record checks found no conflict.
 
@@ -488,3 +491,5 @@ Batch 50 (pin 07a2828, 6 new records): X-415 and X-416 duplicate topic (kept, cr
 Batches 51 and 52 (pin 506ea4e, 10 new records): X-418 to X-420 (batch 51) and X-421, X-422 (batch 52) related (cross-reference only; topic match). No duplicate pairs. Next number: X-423.
 
 Batch 53 (pin 7dab369, 8 new records): X-423, X-425 and X-426 duplicate topic (kept, cross-referenced); X-424 related (cross-reference only; topic match). Next number: X-427.
+
+Batch 54 (pin c1b39b2, 7 new records): X-427 duplicate topic (kept, cross-referenced); X-428 and X-429 related (cross-reference only; topic match). Next number: X-430.

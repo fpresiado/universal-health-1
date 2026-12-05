@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "6a48915",
+ "generated_from_commit": "3c2aacb",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8640,8 +8640,10 @@
    "slug": "toxoplasmosis",
    "name": "Toxoplasmosis",
    "url": "https://www.nhs.uk/conditions/toxoplasmosis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:toxoplasmosis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8682,8 +8684,10 @@
    "slug": "trigeminal-neuralgia",
    "name": "Trigeminal neuralgia",
    "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:trigeminal-neuralgia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25534,8 +25538,10 @@
    "slug": "trachealdisorders",
    "name": "Tracheal Disorders",
    "url": "https://medlineplus.gov/trachealdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tracheal-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25562,8 +25568,10 @@
    "slug": "traumaticbraininjury",
    "name": "Traumatic Brain Injury",
    "url": "https://medlineplus.gov/traumaticbraininjury.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:traumatic-brain-injury-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25574,8 +25582,10 @@
    "slug": "travelershealth",
    "name": "Traveler's Health",
    "url": "https://medlineplus.gov/travelershealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:travelers-health-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25586,8 +25596,10 @@
    "slug": "tremor",
    "name": "Tremor",
    "url": "https://medlineplus.gov/tremor.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tremor-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25612,8 +25624,10 @@
    "slug": "trigeminalneuralgia",
    "name": "Trigeminal Neuralgia",
    "url": "https://medlineplus.gov/trigeminalneuralgia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:trigeminal-neuralgia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
