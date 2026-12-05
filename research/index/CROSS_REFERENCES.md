@@ -456,4 +456,8 @@ Two records are listed as related when they cite at least one source in common.
 - `med:tick-borne-encephalitis-nhs` ↔ `med:encephalitis-medlineplus-nhs` — related topic; cross-reference only (X-420)
 - `med:toe-injuries-and-disorders-medlineplus` ↔ `med:ankle-injuries-medlineplus` — related topic; cross-reference only (X-422)
 - `med:tongue-disorders-medlineplus` ↔ `med:tongue-tie-nhs` — related topic; cross-reference only (X-421)
+- `med:tonsillitis-medlineplus` ↔ `med:tonsillitis-nhs` — duplicate topic; both kept (X-425)
+- `med:tooth-decay-medlineplus` ↔ `med:tooth-decay-nhs` — duplicate topic; both kept (X-423)
+- `med:tooth-disorders-medlineplus` ↔ `med:tooth-decay-medlineplus` — related topic; cross-reference only (X-424)
+- `med:tourette-syndrome-medlineplus` ↔ `med:tourette-syndrome-nhs` — duplicate topic; both kept (X-426)
 - `med:urinary-incontinence-nhs` ↔ `med:bowel-incontinence-nhs` — related topic; cross-reference only (X-165)

@@ -56,7 +56,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (59 claims)
+## blood test (60 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -101,6 +101,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:huntingtons-disease-medlineplus-nhs` / `hd-m-test`
 - `med:myasthenia-gravis-nhs` / `mgn-tests`
 - `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c8`
+- `med:tourette-syndrome-nhs` / `tourette-syndrome-nhs-c8`
 - `med:myelodysplastic-syndromes-medlineplus` / `mds-early`
 - `med:prostate-cancer` / `pc-c4-psa-test-and-when-to-seek-help`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
@@ -243,7 +244,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ct-scans-medlineplus` / `ct-c2-slices`
 - `med:kidney-stones` / `ks-c3-diagnosis`
 
-## culture (8 claims)
+## culture (11 claims)
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c14`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c15`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c16`
 - `med:cellulitis-medlineplus` / `cell-c5-tests`
 - `med:chromoblastomycosis-who` / `cb-c4-dx`
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c9`
@@ -332,7 +336,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mammography-medlineplus` / `mam-m-abnormal`
 - `med:mammography-medlineplus` / `mammography-medlineplus-coverage`
 
-## mri (37 claims)
+## mri (38 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:neurofibromatosis-type-2-nhs` / `nf2-tests`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c13`
@@ -351,6 +355,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:myasthenia-gravis-nhs` / `mgn-tests`
 - `med:parkinsons-disease` / `pd-g2-no-structural-mri-diagnosis`
 - `med:subdural-haematoma-nhs` / `subdural-haematoma-nhs-c3`
+- `med:tourette-syndrome-nhs` / `tourette-syndrome-nhs-c8`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:breast-cancer` / `bcr-g2-no-routine-preop-mri`
 - `med:lung-cancer` / `lc-c5-research-pci`

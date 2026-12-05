@@ -248,6 +248,9 @@ DUPLICATE_PAIRS = [
     ("med:sprains-and-strains-medlineplus", "med:sprains-and-strains-nhs", "X-397"),
     ("med:staphylococcal-infections-medlineplus", "med:staphylococcal-infections-nhs", "X-400"),
     ("med:stillbirth-medlineplus", "med:stillbirth-nhs", "X-401"),
+    ("med:tooth-decay-medlineplus", "med:tooth-decay-nhs", "X-423"),
+    ("med:tonsillitis-medlineplus", "med:tonsillitis-nhs", "X-425"),
+    ("med:tourette-syndrome-medlineplus", "med:tourette-syndrome-nhs", "X-426"),
     ("med:temporomandibular-disorders-medlineplus", "med:temporomandibular-disorder-nhs", "X-412"),
     ("med:tendinitis-medlineplus", "med:tendonitis-nhs", "X-413"),
 ]
@@ -491,6 +494,7 @@ RELATED_PAIRS = [
     ("med:tick-borne-encephalitis-nhs", "med:encephalitis-medlineplus-nhs", "X-420"),
     ("med:tongue-disorders-medlineplus", "med:tongue-tie-nhs", "X-421"),
     ("med:toe-injuries-and-disorders-medlineplus", "med:ankle-injuries-medlineplus", "X-422"),
+    ("med:tooth-disorders-medlineplus", "med:tooth-decay-medlineplus", "X-424"),
     ("med:tennis-elbow-nhs", "med:elbow-injuries-and-disorders-medlineplus", "X-417"),
     ("med:teen-sexual-health-medlineplus", "med:teen-violence-medlineplus", "X-414"),
     ("med:thoracic-outlet-syndrome-medlineplus", "med:thoracic-outlet-syndrome-nhs", "X-415"),

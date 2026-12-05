@@ -76,7 +76,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-ab`
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 
-## antibiotics (148 claims)
+## antibiotics (149 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-prev`
 - `med:rheumatic-fever-nhs` / `rf-return`
@@ -98,6 +98,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labyrinthitis-nhs` / `lab-n-viral`
 - `med:mastoiditis-nhs` / `most-n-treat`
 - `med:sinusitis-medlineplus` / `sinusitis-medlineplus-c9`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c19`
 - `med:animal-and-human-bites` / `ah-c3-treat`
 - `med:biodiversity-who` / `bio-c2-medicines`
 - `med:acute-cholecystitis-nhs` / `chol-c5-serious`
@@ -891,7 +892,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (363 claims)
+## surgery (364 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -1038,6 +1039,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:shingles-nhs` / `shingles-nhs-c25`
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c19`
 - `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c13`
+- `med:toxocariasis-nhs` / `toxocariasis-nhs-c14`
 - `med:back-injuries-medlineplus` / `bi-c4-treat`
 - `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c8`
 - `med:bladder-pain-syndrome-nhs` / `bps-c6-surgery`

@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1544 committed records at HEAD 506ea4e)
+## 4. Record review priority (generated 2026-12-05 from the 1552 committed records at HEAD 7dab369)
 
-Priority counts: HIGH 1181, MEDIUM 0, LOW 363 (1544 records). GAP2 batches 51 and 52 (10 records added in this pass): HIGH 7, LOW 3, MEDIUM 0.
+Priority counts: HIGH 1188, MEDIUM 0, LOW 364 (1552 records). GAP2 batch 53 (8 records added in this pass): HIGH 7, LOW 1, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1280,9 +1280,16 @@ Priority counts: HIGH 1181, MEDIUM 0, LOW 363 (1544 records). GAP2 batches 51 an
 | med:toddler-health | adolescent-paediatric | HIGH | yes: folder; keywords: child, vaccin | paediatrician | none | - | B-GAP 1-20 |
 | med:toe-injuries-and-disorders-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 52 |
 | med:tongue-tie-nhs | dental-oral-health | HIGH | yes: keywords: babies | dentist | none | - | GAP2 batch 52 |
+| med:tonsillitis-medlineplus | ear-nose-throat | HIGH | yes: keywords: child, medicine | GP or relevant specialist | none | - | GAP2 batch 53 |
 | med:tonsillitis-nhs | ear-nose-throat | HIGH | yes: keywords: 999, child, emergency | GP or relevant specialist | none | - | GAP2 batch 28 |
+| med:tooth-decay-medlineplus | dental-oral-health | HIGH | yes: keywords: babies | dentist | none | - | GAP2 batch 53 |
+| med:tooth-decay-nhs | dental-oral-health | HIGH | yes: keywords: child | dentist | none | - | GAP2 batch 53 |
 | med:top-10-causes-of-death-who | epidemiology | HIGH | yes: dose text | GP or relevant specialist | none | 1 | B-GAP 68 |
+| med:tornadoes-medlineplus | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | GAP2 batch 53 |
+| med:tourette-syndrome-medlineplus | neurological | HIGH | yes: keywords: child | neurologist | none | - | GAP2 batch 53 |
+| med:tourette-syndrome-nhs | neurological | HIGH | yes: keywords: child, medicine | neurologist | none | - | GAP2 batch 53 |
 | med:toxic-shock-syndrome | infectious-disease | HIGH | yes: keywords: 999, antibiotic | infectious diseases physician or GP | none | - | B-GAP 1-20 |
+| med:toxocariasis-nhs | infectious-disease | HIGH | yes: keywords: medicine | infectious diseases physician or GP | none | - | GAP2 batch 53 |
 | med:traditional-medicine-who-overview | traditional | HIGH | yes: folder; keywords: medicine | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | 1 | - |
 | med:trans-fat-who | nutrition | HIGH | yes: dose text | dietitian or public health nutritionist | none | 1 | B-GAP 68 |
 | med:trichomoniasis-medlineplus-nhs-who | infectious-disease | HIGH | yes: keywords: drug, pregnan | infectious diseases physician or GP | none | 1 | B-GAP 68 |
@@ -1670,6 +1677,7 @@ Priority counts: HIGH 1181, MEDIUM 0, LOW 363 (1544 records). GAP2 batches 51 an
 | med:tinnitus-nhs | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | GAP2 batch 52 |
 | med:toddler-nutrition | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 1-20 |
 | med:tongue-disorders-medlineplus | dental-oral-health | LOW | no | dentist | none | - | GAP2 batch 52 |
+| med:tooth-disorders-medlineplus | dental-oral-health | LOW | no | dentist | none | - | GAP2 batch 53 |
 | med:tungiasis-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 68 |
 | med:universal-health-coverage-who | health-systems | LOW | no | GP or relevant specialist | none | 1 | B-GAP 68 |
 | med:urinary-incontinence-nhs | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | B-GAP batch 138 |

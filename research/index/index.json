@@ -7491,14 +7491,54 @@
    "title": "Tongue-tie"
   },
   {
+   "file": "research/records/ear-nose-throat/med-tonsillitis-medlineplus.json",
+   "record": "med:tonsillitis-medlineplus",
+   "title": "Tonsillitis"
+  },
+  {
    "file": "research/records/ear-nose-throat/med-tonsillitis-nhs.json",
    "record": "med:tonsillitis-nhs",
    "title": "Tonsillitis (quinsy) (NHS)"
   },
   {
+   "file": "research/records/dental-oral-health/med-tooth-decay-medlineplus.json",
+   "record": "med:tooth-decay-medlineplus",
+   "title": "Tooth decay"
+  },
+  {
+   "file": "research/records/dental-oral-health/med-tooth-decay-nhs.json",
+   "record": "med:tooth-decay-nhs",
+   "title": "Tooth decay"
+  },
+  {
+   "file": "research/records/dental-oral-health/med-tooth-disorders-medlineplus.json",
+   "record": "med:tooth-disorders-medlineplus",
+   "title": "Tooth disorders"
+  },
+  {
+   "file": "research/records/emergency-injury/med-tornadoes-medlineplus.json",
+   "record": "med:tornadoes-medlineplus",
+   "title": "Tornadoes"
+  },
+  {
+   "file": "research/records/neurological/med-tourette-syndrome-medlineplus.json",
+   "record": "med:tourette-syndrome-medlineplus",
+   "title": "Tourette syndrome"
+  },
+  {
+   "file": "research/records/neurological/med-tourette-syndrome-nhs.json",
+   "record": "med:tourette-syndrome-nhs",
+   "title": "Tourette syndrome"
+  },
+  {
    "file": "research/records/infectious-disease/med-toxic-shock-syndrome.json",
    "record": "med:toxic-shock-syndrome",
    "title": "Toxic shock syndrome"
+  },
+  {
+   "file": "research/records/infectious-disease/med-toxocariasis-nhs.json",
+   "record": "med:toxocariasis-nhs",
+   "title": "Toxocariasis"
   },
   {
    "file": "research/records/traditional/med-traditional-medicine-who-overview.json",
@@ -10476,6 +10516,30 @@
    "shared_sources": []
   },
   {
+   "a": "med:tonsillitis-medlineplus",
+   "b": "med:tonsillitis-nhs",
+   "reason": "duplicate topic; both kept (X-425)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:tooth-decay-medlineplus",
+   "b": "med:tooth-decay-nhs",
+   "reason": "duplicate topic; both kept (X-423)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:tooth-disorders-medlineplus",
+   "b": "med:tooth-decay-medlineplus",
+   "reason": "related topic; cross-reference only (X-424)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:tourette-syndrome-medlineplus",
+   "b": "med:tourette-syndrome-nhs",
+   "reason": "duplicate topic; both kept (X-426)",
+   "shared_sources": []
+  },
+  {
    "a": "med:urinary-incontinence-nhs",
    "b": "med:bowel-incontinence-nhs",
    "reason": "related topic; cross-reference only (X-165)",
@@ -12105,7 +12169,10 @@
    "med:temporomandibular-disorder-nhs",
    "med:temporomandibular-disorders-medlineplus",
    "med:tongue-disorders-medlineplus",
-   "med:tongue-tie-nhs"
+   "med:tongue-tie-nhs",
+   "med:tooth-decay-medlineplus",
+   "med:tooth-decay-nhs",
+   "med:tooth-disorders-medlineplus"
   ],
   "dermatology": [
    "med:acanthosis-nigricans-nhs",
@@ -12212,6 +12279,7 @@
    "med:sore-throat-medlineplus",
    "med:taste-and-smell-disorders-medlineplus",
    "med:tinnitus-nhs",
+   "med:tonsillitis-medlineplus",
    "med:tonsillitis-nhs"
   ],
   "emergency-injury": [
@@ -12259,6 +12327,7 @@
    "med:snakebite-envenoming",
    "med:spider-bites",
    "med:tick-bites",
+   "med:tornadoes-medlineplus",
    "med:winter-weather-emergencies"
   ],
   "emergency-poisoning": [
@@ -12804,6 +12873,7 @@
    "med:tick-borne-encephalitis-nhs",
    "med:tinea-infections-medlineplus",
    "med:toxic-shock-syndrome",
+   "med:toxocariasis-nhs",
    "med:trichomoniasis-medlineplus-nhs-who",
    "med:trypanosomiasis-human-african-who",
    "med:tuberculosis",
@@ -13136,7 +13206,9 @@
    "med:subarachnoid-haemorrhage",
    "med:subdural-haematoma-nhs",
    "med:syringomyelia-medlineplus",
-   "med:tics-nhs"
+   "med:tics-nhs",
+   "med:tourette-syndrome-medlineplus",
+   "med:tourette-syndrome-nhs"
   ],
   "neurology": [
    "med:acoustic-neuroma-medlineplus",
@@ -15957,6 +16029,18 @@
     "record": "med:tongue-tie-nhs"
    },
    {
+    "claim": "tooth-decay-nhs-c1",
+    "record": "med:tooth-decay-nhs"
+   },
+   {
+    "claim": "tooth-decay-nhs-c11",
+    "record": "med:tooth-decay-nhs"
+   },
+   {
+    "claim": "tooth-decay-nhs-c12",
+    "record": "med:tooth-decay-nhs"
+   },
+   {
     "claim": "acn-g-not-covered-phase3",
     "record": "med:acne"
    },
@@ -16115,6 +16199,38 @@
    {
     "claim": "sore-throat-medlineplus-c3",
     "record": "med:sore-throat-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c7",
+    "record": "med:tonsillitis-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c8",
+    "record": "med:tonsillitis-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c12",
+    "record": "med:tonsillitis-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c13",
+    "record": "med:tonsillitis-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c16",
+    "record": "med:tonsillitis-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c19",
+    "record": "med:tonsillitis-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c20",
+    "record": "med:tonsillitis-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c21",
+    "record": "med:tonsillitis-medlineplus"
    },
    {
     "claim": "tn-gargle",
@@ -17513,6 +17629,14 @@
     "record": "med:stuttering-medlineplus"
    },
    {
+    "claim": "tourette-syndrome-nhs-c6",
+    "record": "med:tourette-syndrome-nhs"
+   },
+   {
+    "claim": "tourette-syndrome-nhs-c14",
+    "record": "med:tourette-syndrome-nhs"
+   },
+   {
     "claim": "afm-c6-age",
     "record": "med:acute-flaccid-myelitis-medlineplus"
    },
@@ -18601,6 +18725,10 @@
    {
     "claim": "tongue-tie-nhs-c7",
     "record": "med:tongue-tie-nhs"
+   },
+   {
+    "claim": "tooth-decay-medlineplus-c16",
+    "record": "med:tooth-decay-medlineplus"
    },
    {
     "claim": "ae-c1-definition",
@@ -20469,6 +20597,10 @@
    {
     "claim": "tongue-tie-nhs-c6",
     "record": "med:tongue-tie-nhs"
+   },
+   {
+    "claim": "tooth-decay-medlineplus-c17",
+    "record": "med:tooth-decay-medlineplus"
    },
    {
     "claim": "p3-not-covered-a6",
@@ -25376,6 +25508,33 @@
    "title": "Tongue-tie"
   },
   {
+   "claims": 21,
+   "file": "research/records/dental-oral-health/med-tooth-decay-medlineplus.json",
+   "folder": "dental-oral-health",
+   "id": "med:tooth-decay-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tooth decay"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/dental-oral-health/med-tooth-decay-nhs.json",
+   "folder": "dental-oral-health",
+   "id": "med:tooth-decay-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tooth decay"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/dental-oral-health/med-tooth-disorders-medlineplus.json",
+   "folder": "dental-oral-health",
+   "id": "med:tooth-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tooth disorders"
+  },
+  {
    "claims": 7,
    "file": "research/records/dermatology/med-acanthosis-nigricans-nhs.json",
    "folder": "dermatology",
@@ -26294,6 +26453,15 @@
    "title": "Tinnitus"
   },
   {
+   "claims": 22,
+   "file": "research/records/ear-nose-throat/med-tonsillitis-medlineplus.json",
+   "folder": "ear-nose-throat",
+   "id": "med:tonsillitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tonsillitis"
+  },
+  {
    "claims": 12,
    "file": "research/records/ear-nose-throat/med-tonsillitis-nhs.json",
    "folder": "ear-nose-throat",
@@ -26697,6 +26865,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Tick bites"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/emergency-injury/med-tornadoes-medlineplus.json",
+   "folder": "emergency-injury",
+   "id": "med:tornadoes-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tornadoes"
   },
   {
    "claims": 4,
@@ -31280,6 +31457,15 @@
    "title": "Toxic shock syndrome"
   },
   {
+   "claims": 16,
+   "file": "research/records/infectious-disease/med-toxocariasis-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:toxocariasis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Toxocariasis"
+  },
+  {
    "claims": 12,
    "file": "research/records/infectious-disease/med-trichomoniasis-medlineplus-nhs-who.json",
    "folder": "infectious-disease",
@@ -34113,6 +34299,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Tics"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/neurological/med-tourette-syndrome-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:tourette-syndrome-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tourette syndrome"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/neurological/med-tourette-syndrome-nhs.json",
+   "folder": "neurological",
+   "id": "med:tourette-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tourette syndrome"
   },
   {
    "claims": 8,
@@ -37953,6 +38157,10 @@
     "record": "med:hurricanes-medlineplus"
    },
    {
+    "claim": "tornadoes-medlineplus-c7",
+    "record": "med:tornadoes-medlineplus"
+   },
+   {
     "claim": "wf-c4-prep",
     "record": "med:wildfires-medlineplus-who"
    },
@@ -38171,6 +38379,10 @@
    {
     "claim": "stuttering-medlineplus-c19",
     "record": "med:stuttering-medlineplus"
+   },
+   {
+    "claim": "tourette-syndrome-medlineplus-c3",
+    "record": "med:tourette-syndrome-medlineplus"
    },
    {
     "claim": "liv-c4-support",
@@ -40411,6 +40623,10 @@
     "record": "med:leukoplakia-nhs"
    },
    {
+    "claim": "tooth-decay-medlineplus-c20",
+    "record": "med:tooth-decay-medlineplus"
+   },
+   {
     "claim": "ae-c1-definition",
     "record": "med:atopic-eczema"
    },
@@ -42357,6 +42573,18 @@
    {
     "claim": "tongue-disorders-medlineplus-c1",
     "record": "med:tongue-disorders-medlineplus"
+   },
+   {
+    "claim": "tooth-decay-medlineplus-c4",
+    "record": "med:tooth-decay-medlineplus"
+   },
+   {
+    "claim": "tooth-decay-medlineplus-c20",
+    "record": "med:tooth-decay-medlineplus"
+   },
+   {
+    "claim": "tooth-disorders-medlineplus-c9",
+    "record": "med:tooth-disorders-medlineplus"
    },
    {
     "claim": "ak-c4-treat",
@@ -45263,6 +45491,10 @@
     "record": "med:tongue-disorders-medlineplus"
    },
    {
+    "claim": "tooth-decay-medlineplus-c20",
+    "record": "med:tooth-decay-medlineplus"
+   },
+   {
     "claim": "ae-c1-definition",
     "record": "med:atopic-eczema"
    },
@@ -45309,6 +45541,10 @@
    {
     "claim": "salivary-gland-disorders-medlineplus-c6",
     "record": "med:salivary-gland-disorders-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c4",
+    "record": "med:tonsillitis-medlineplus"
    },
    {
     "claim": "spb-c3-reaction",
@@ -52045,6 +52281,10 @@
     "record": "med:spinal-muscular-atrophy-nhs"
    },
    {
+    "claim": "tourette-syndrome-nhs-c8",
+    "record": "med:tourette-syndrome-nhs"
+   },
+   {
     "claim": "mds-early",
     "record": "med:myelodysplastic-syndromes-medlineplus"
    },
@@ -52575,6 +52815,18 @@
   ],
   "culture": [
    {
+    "claim": "tonsillitis-medlineplus-c14",
+    "record": "med:tonsillitis-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c15",
+    "record": "med:tonsillitis-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c16",
+    "record": "med:tonsillitis-medlineplus"
+   },
+   {
     "claim": "cell-c5-tests",
     "record": "med:cellulitis-medlineplus"
    },
@@ -52929,6 +53181,10 @@
    {
     "claim": "subdural-haematoma-nhs-c3",
     "record": "med:subdural-haematoma-nhs"
+   },
+   {
+    "claim": "tourette-syndrome-nhs-c8",
+    "record": "med:tourette-syndrome-nhs"
    },
    {
     "claim": "bc-c5-diagnosis",
@@ -53791,6 +54047,10 @@
    {
     "claim": "sinusitis-medlineplus-c9",
     "record": "med:sinusitis-medlineplus"
+   },
+   {
+    "claim": "tonsillitis-medlineplus-c19",
+    "record": "med:tonsillitis-medlineplus"
    },
    {
     "claim": "ah-c3-treat",
@@ -57419,6 +57679,10 @@
    {
     "claim": "streptococcal-infections-medlineplus-c13",
     "record": "med:streptococcal-infections-medlineplus"
+   },
+   {
+    "claim": "toxocariasis-nhs-c14",
+    "record": "med:toxocariasis-nhs"
    },
    {
     "claim": "bi-c4-treat",

@@ -133,7 +133,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (674 claims)
+## children (687 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -260,6 +260,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sealant-versus-fluoride-varnish` / `sv-c1-no-difference`
 - `med:sugars-dental-caries-who` / `sdc-c2-children`
 - `med:tongue-tie-nhs` / `tongue-tie-nhs-c6`
+- `med:tooth-decay-nhs` / `tooth-decay-nhs-c1`
+- `med:tooth-decay-nhs` / `tooth-decay-nhs-c11`
+- `med:tooth-decay-nhs` / `tooth-decay-nhs-c12`
 - `med:acne` / `acn-g-not-covered-phase3`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:atopic-eczema` / `ae-c2-symptoms`
@@ -300,6 +303,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sinusitis-nhs` / `sinusitis-nhs-c9`
 - `med:sinusitis-nhs` / `sinusitis-nhs-c11`
 - `med:sore-throat-medlineplus` / `sore-throat-medlineplus-c3`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c7`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c8`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c12`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c13`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c16`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c19`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c20`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c21`
 - `med:tonsillitis-nhs` / `tn-gargle`
 - `med:animal-bites` / `ab2-c4-dog`
 - `med:burns` / `bur-c2-children`
@@ -649,6 +660,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stuttering-medlineplus` / `stuttering-medlineplus-c16`
 - `med:stuttering-medlineplus` / `stuttering-medlineplus-c17`
 - `med:stuttering-medlineplus` / `stuttering-medlineplus-c18`
+- `med:tourette-syndrome-nhs` / `tourette-syndrome-nhs-c6`
+- `med:tourette-syndrome-nhs` / `tourette-syndrome-nhs-c14`
 - `med:acute-flaccid-myelitis-medlineplus` / `afm-c6-age`
 - `med:calcium-medlineplus` / `cal-c3-deficiency`
 - `med:calcium-medlineplus` / `cal-c4-conditions`
@@ -809,7 +822,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (383 claims)
+## infants and babies (384 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -923,6 +936,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tongue-tie-nhs` / `tongue-tie-nhs-c4`
 - `med:tongue-tie-nhs` / `tongue-tie-nhs-c6`
 - `med:tongue-tie-nhs` / `tongue-tie-nhs-c7`
+- `med:tooth-decay-medlineplus` / `tooth-decay-medlineplus-c16`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:atopic-eczema` / `ae-c2-symptoms`
 - `med:atopic-eczema` / `ae-c4-self-care`
@@ -1370,7 +1384,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-pain-medlineplus` / `pp-other`
 - `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 
-## older adults (236 claims)
+## older adults (237 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1393,6 +1407,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:prader-willi-syndrome-medlineplus` / `prader-willi-syndrome-medlineplus-coverage`
 - `med:rett-syndrome-nhs` / `rett-vary`
 - `med:tongue-tie-nhs` / `tongue-tie-nhs-c6`
+- `med:tooth-decay-medlineplus` / `tooth-decay-medlineplus-c17`
 - `med:acne` / `p3-not-covered-a6`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:birthmarks-medlineplus-nhs` / `bm-mp-c5-course`

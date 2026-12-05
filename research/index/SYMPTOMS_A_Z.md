@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## anxiety (72 claims)
+## anxiety (74 claims)
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
 - `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c19`
 - `med:acne` / `ac-c2-symptoms-and-types`
@@ -12,6 +12,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:earthquakes-medlineplus` / `eq-c6-prepared`
 - `med:floods-medlineplus` / `fl-c7-prep`
 - `med:hurricanes-medlineplus` / `hur-c6-prep`
+- `med:tornadoes-medlineplus` / `tornadoes-medlineplus-c7`
 - `med:wildfires-medlineplus-who` / `wf-c4-prep`
 - `med:chemical-emergencies` / `che-c4-protect`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
@@ -67,6 +68,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:night-terrors-nightmares-nhs` / `nt-cbt`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 - `med:stuttering-medlineplus` / `stuttering-medlineplus-c19`
+- `med:tourette-syndrome-medlineplus` / `tourette-syndrome-medlineplus-c3`
 - `med:living-with-cancer-medlineplus` / `liv-c4-support`
 - `med:pregnancy-care-overview` / `preg-c2-nhs-topics`
 - `med:copd` / `copd-c5-related-conditions`
@@ -625,7 +627,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-sympt`
 - `med:period-pain-medlineplus` / `pain-pms`
 
-## fever (168 claims)
+## fever (169 claims)
 - `med:febrile-seizures` / `fs-c1-definition`
 - `med:fever-under-5s` / `f5-c3-duration`
 - `med:fever-under-5s` / `f5-c4-dehydration`
@@ -649,6 +651,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rheumatic-heart-disease-who` / `rhd-c2-cause`
 - `med:cardiovascular-diseases-overview` / `cvd-c6-rheumatic`
 - `med:leukoplakia-nhs` / `leuk-n-hairy`
+- `med:tooth-decay-medlineplus` / `tooth-decay-medlineplus-c20`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:atopic-eczema` / `ae-c3-causes-and-triggers`
 - `med:sweat-medlineplus` / `sweat-medlineplus-c4`
@@ -1121,7 +1124,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (536 claims)
+## pain (539 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1151,6 +1154,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c15`
 - `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c19`
 - `med:tongue-disorders-medlineplus` / `tongue-disorders-medlineplus-c1`
+- `med:tooth-decay-medlineplus` / `tooth-decay-medlineplus-c4`
+- `med:tooth-decay-medlineplus` / `tooth-decay-medlineplus-c20`
+- `med:tooth-disorders-medlineplus` / `tooth-disorders-medlineplus-c9`
 - `med:actinic-keratoses-nhs` / `ak-c4-treat`
 - `med:blisters-medlineplus-nhs` / `bli-nhs-c5-dressing`
 - `med:erythema-nodosum-nhs` / `en-c4-heal`
@@ -1881,11 +1887,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sore-throat-acute` / `st-c3-strep-tests`
 - `med:cold-and-cough-medicines` / `ccm-c1-relief`
 
-## swelling (119 claims)
+## swelling (121 claims)
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:deep-vein-thrombosis-medlineplus` / `dvt-c6-symptoms`
 - `med:heart-failure` / `hf-c4-symptoms`
 - `med:tongue-disorders-medlineplus` / `tongue-disorders-medlineplus-c2`
+- `med:tooth-decay-medlineplus` / `tooth-decay-medlineplus-c20`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:erythema-nodosum-nhs` / `en-c4-heal`
 - `med:heat-rash-prickly-heat-nhs` / `hr-n-sym`
@@ -1898,6 +1905,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:skin-abscess-nhs` / `skin-abscess-nhs-c2`
 - `med:mastoiditis-nhs` / `most-n-symp`
 - `med:salivary-gland-disorders-medlineplus` / `salivary-gland-disorders-medlineplus-c6`
+- `med:tonsillitis-medlineplus` / `tonsillitis-medlineplus-c4`
 - `med:spider-bites` / `spb-c3-reaction`
 - `med:diabetes-complications-medlineplus` / `dcomp-c3-eye`
 - `med:goitre-nhs` / `goi-n-sym`

@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "506ea4e",
+ "generated_from_commit": "6a48915",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8584,8 +8584,10 @@
    "slug": "tooth-decay",
    "name": "Tooth decay",
    "url": "https://www.nhs.uk/conditions/tooth-decay/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tooth-decay-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8596,8 +8598,10 @@
    "slug": "tourette-syndrome",
    "name": "Tourette syndrome",
    "url": "https://www.nhs.uk/conditions/tourette-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tourette-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8622,8 +8626,10 @@
    "slug": "toxocariasis",
    "name": "Toxocariasis",
    "url": "https://www.nhs.uk/conditions/toxocariasis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:toxocariasis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25446,8 +25452,10 @@
    "slug": "tonsillitis",
    "name": "Tonsillitis",
    "url": "https://medlineplus.gov/tonsillitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tonsillitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25458,8 +25466,10 @@
    "slug": "toothdecay",
    "name": "Tooth Decay",
    "url": "https://medlineplus.gov/toothdecay.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tooth-decay-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25470,8 +25480,10 @@
    "slug": "toothdisorders",
    "name": "Tooth Disorders",
    "url": "https://medlineplus.gov/toothdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tooth-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25482,8 +25494,10 @@
    "slug": "tornadoes",
    "name": "Tornadoes",
    "url": "https://medlineplus.gov/tornadoes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tornadoes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25494,8 +25508,10 @@
    "slug": "tourettesyndrome",
    "name": "Tourette Syndrome",
    "url": "https://medlineplus.gov/tourettesyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tourette-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

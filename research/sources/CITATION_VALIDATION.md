@@ -2462,3 +2462,20 @@ Scope: the 6 records added in batch 52, 6 unique source URLs. Status by HTTP GET
 | https://www.nhs.uk/conditions/tics/ | 200 | 2025-03-24 | nhs JSON-LD dateModified |
 
 Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+## 61. Citation check, GAP2 batch 53 (agent A, 2026-12-05; pin 7dab369)
+
+Scope: the 8 records added in batch 53, 8 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/toothdecay.html | 200 | 2022-11-16 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/tooth-decay/ | 200 | 2025-09-05 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/toothdisorders.html | 200 | 2024-01-18 | medlineplus 'Last updated' |
+| https://medlineplus.gov/tonsillitis.html | 200 | 2025-08-16 | medlineplus 'Last updated' |
+| https://medlineplus.gov/tornadoes.html | 200 | 2024-08-08 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/toxocariasis/ | 200 | 2025-08-07 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/tourettesyndrome.html | 200 | 2025-12-07 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/tourette-syndrome/ | 200 | 2025-05-21 | nhs JSON-LD dateModified |
+
+Result: 8 of 8 URLs HTTP 200, dates recorded. No link failures.

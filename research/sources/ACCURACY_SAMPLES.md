@@ -2126,3 +2126,17 @@ Sample: five claims drawn with seed 52 over the non-coverage claims of the batch
 | 52 | med-tinea-infections-medlineplus | tinea-infections-medlineplus-c7 | MedlinePlus says jock itch causes an itchy, burning rash in the groin area. | "Jock itch causes an itchy, burning rash in your groin area." | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 53. Fidelity sample, GAP2 batch 53 (agent A, 2026-12-05; pin 7dab369)
+
+Sample: five claims drawn with seed 53 over the non-coverage claims of the eight batch 53 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 53 | med-toxocariasis-nhs | toxocariasis-nhs-c7 | NHS says the eggs can hatch into larvae, which is the stage before they become worms. | "The eggs can hatch into larvae (this is the stage before they become worms)." | faithful |
+| 53 | med-tooth-decay-nhs | tooth-decay-nhs-c8 | NHS says if tooth decay has reached the soft tissue (pulp) in the middle of the tooth, root canal treatment may be needed. | "If tooth decay has reached the soft tissue (pulp) in the middle of your tooth, you may need root canal treatment" | faithful |
+| 53 | med-tonsillitis-medlineplus | tonsillitis-medlineplus-c16 | MedlinePlus says if the rapid strep test is negative, the provider may also do a throat culture to make sure the child does not have strep. | "So sometimes if the rapid strep test is negative ... the provider will also do a throat culture just to make sure that your child does not have strep." | faithful |
+| 53 | med-tornadoes-medlineplus | tornadoes-medlineplus-c1 | MedlinePlus says tornadoes are nature's most violent storms. | "Tornadoes are nature's most violent storms." | faithful |
+| 53 | med-tourette-syndrome-medlineplus | tourette-syndrome-medlineplus-c5 | MedlinePlus says the tics usually start in childhood and may be worst in the early teens. | "The tics usually start in childhood and may be worst in the early teens." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

@@ -144,7 +144,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:spina-bifida-nhs`
 - `med:thalassaemia`
 
-## dental-oral-health (20)
+## dental-oral-health (23)
 - `med:bad-breath-medlineplus`
 - `med:canker-sores-medlineplus`
 - `med:child-dental-health`
@@ -165,6 +165,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:temporomandibular-disorders-medlineplus`
 - `med:tongue-disorders-medlineplus`
 - `med:tongue-tie-nhs`
+- `med:tooth-decay-medlineplus`
+- `med:tooth-decay-nhs`
+- `med:tooth-disorders-medlineplus`
 
 ## dermatology (72)
 - `med:acanthosis-nigricans-nhs`
@@ -240,7 +243,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
-## ear-nose-throat (31)
+## ear-nose-throat (32)
 - `med:adenoids-medlineplus`
 - `med:auditory-processing-disorder-nhs`
 - `med:broken-nose-nhs`
@@ -271,9 +274,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sore-throat-medlineplus`
 - `med:taste-and-smell-disorders-medlineplus`
 - `med:tinnitus-nhs`
+- `med:tonsillitis-medlineplus`
 - `med:tonsillitis-nhs`
 
-## emergency-injury (45)
+## emergency-injury (46)
 - `med:acid-and-chemical-burns`
 - `med:animal-and-human-bites`
 - `med:animal-bites`
@@ -318,6 +322,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:snakebite-envenoming`
 - `med:spider-bites`
 - `med:tick-bites`
+- `med:tornadoes-medlineplus`
 - `med:winter-weather-emergencies`
 
 ## emergency-poisoning (7)
@@ -666,7 +671,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (207)
+## infectious-disease (208)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -863,6 +868,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tick-borne-encephalitis-nhs`
 - `med:tinea-infections-medlineplus`
 - `med:toxic-shock-syndrome`
+- `med:toxocariasis-nhs`
 - `med:trichomoniasis-medlineplus-nhs-who`
 - `med:trypanosomiasis-human-african-who`
 - `med:tuberculosis`
@@ -1123,7 +1129,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:thoracic-outlet-syndrome-nhs`
 - `med:toe-injuries-and-disorders-medlineplus`
 
-## neurological (72)
+## neurological (74)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -1196,6 +1202,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:subdural-haematoma-nhs`
 - `med:syringomyelia-medlineplus`
 - `med:tics-nhs`
+- `med:tourette-syndrome-medlineplus`
+- `med:tourette-syndrome-nhs`
 
 ## neurology (10)
 - `med:acoustic-neuroma-medlineplus`
