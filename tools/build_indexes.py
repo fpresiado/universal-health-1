@@ -465,6 +465,9 @@ RELATED_PAIRS = [
     ("med:smoking-and-youth-medlineplus", "med:smoking-medlineplus", "X-389"),
     ("med:sore-throat-acute", "med:sore-throat-medlineplus", "X-392"),
     ("med:sodium-medlineplus", "med:sodium-reduction-who", "X-393"),
+    ("med:spinal-muscular-atrophy-medlineplus", "med:spinal-muscular-atrophy-nhs", "X-394"),
+    ("med:spondylolisthesis-nhs", "med:spinal-stenosis-medlineplus", "X-395"),
+    ("med:spinal-muscular-atrophy-nhs", "med:muscular-dystrophy-nhs", "X-396"),
     ("med:slipped-disc-nhs", "med:sciatica-medlineplus", "X-390"),
 ]
 

@@ -526,7 +526,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:older-adult-health-medlineplus`
 - `med:vascular-dementia`
 
-## haematology (27)
+## haematology (28)
 - `med:amyloidosis-medlineplus-nhs`
 - `med:antiphospholipid-syndrome-nhs`
 - `med:aplastic-anaemia-medlineplus`
@@ -553,6 +553,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:platelet-disorders-medlineplus`
 - `med:sickle-cell-disease`
 - `med:sickle-cell-disease-medlineplus-nhs-who`
+- `med:spleen-diseases-medlineplus`
 - `med:vitamin-b12-folate-deficiency-anaemia`
 
 ## harmful-practices (8)
@@ -996,7 +997,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:phenylketonuria-medlineplus`
 - `med:porphyria-medlineplus`
 
-## musculoskeletal (80)
+## musculoskeletal (82)
 - `med:bakers-cyst-nhs`
 - `med:bone-cyst-nhs`
 - `med:bone-density-medlineplus`
@@ -1076,9 +1077,11 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:shoulder-impingement-nhs`
 - `med:shoulder-injuries-and-disorders-medlineplus`
 - `med:slipped-disc-nhs`
+- `med:spinal-stenosis-medlineplus`
+- `med:spondylolisthesis-nhs`
 - `med:tailbone-coccyx-pain-nhs`
 
-## neurological (65)
+## neurological (67)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -1143,6 +1146,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sciatica-nhs`
 - `med:seizures`
 - `med:sleepwalking-nhs`
+- `med:spinal-muscular-atrophy-medlineplus`
+- `med:spinal-muscular-atrophy-nhs`
 - `med:subarachnoid-haemorrhage`
 
 ## neurology (10)

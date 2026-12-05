@@ -397,6 +397,9 @@ Scope: the 170 committed records on the branch at 3a1b2a5 (Batch Q14 included; t
 | X-391 | Duplicate topic: spina-bifida-medlineplus / spina-bifida-nhs | spina-bifida-medlineplus (GAP2 batch 41) / spina-bifida-nhs (GAP2 batch 41) | Same condition (spina bifida) in two records (topic match; sampled claims compared, section 41). Kept, cross-referenced (D-079). | none | Closed as duplicate, both kept |
 | X-392 | Related topic: sore-throat-acute / sore-throat-medlineplus | sore-throat-acute (earlier) / sore-throat-medlineplus (GAP2 batch 41) | Related: acute sore throat / sore throat (topic match). Topic match only; cross-reference only (D-079). | none | Closed as related, cross-reference only |
 | X-393 | Related topic: sodium-medlineplus / sodium-reduction-who | sodium-medlineplus (GAP2 batch 41) / sodium-reduction-who (earlier) | Related: sodium (salt intake) / sodium reduction (topic match). Topic match only; cross-reference only (D-079). | none | Closed as related, cross-reference only |
+| X-394 | Duplicate topic: spinal-muscular-atrophy-medlineplus / spinal-muscular-atrophy-nhs | spinal-muscular-atrophy-medlineplus (GAP2 batch 42) / spinal-muscular-atrophy-nhs (GAP2 batch 42) | Same condition (spinal muscular atrophy) in two records (topic match; sampled claims compared, section 42). Kept, cross-referenced (D-080). | none | Closed as duplicate, both kept |
+| X-395 | Related topic: spondylolisthesis-nhs / spinal-stenosis-medlineplus | spondylolisthesis-nhs (GAP2 batch 42) / spinal-stenosis-medlineplus (GAP2 batch 42) | Related: spondylolisthesis / spinal stenosis (both narrow or displace the spine's structures; topic match). Topic match only; cross-reference only (D-080). | none | Closed as related, cross-reference only |
+| X-396 | Related topic: spinal-muscular-atrophy-nhs / muscular-dystrophy-nhs | spinal-muscular-atrophy-nhs (GAP2 batch 42) / muscular-dystrophy-nhs (earlier) | Related: spinal muscular atrophy / muscular dystrophy (both inherited neuromuscular conditions; topic match). Topic match only; cross-reference only (D-080). | none | Closed as related, cross-reference only |
 
 Summary: 10 claim-level conflicts (CRQ-048 to CRQ-052 and CRQ-055 to CRQ-064 cover them). Cross-record items needing a reviewer: X-01 (new), X-02 and X-03 (already listed). The other cross-record checks found no conflict.
 
@@ -435,3 +438,5 @@ Batches 38 and 39 (pin b6937ac, 12 new records): X-383 and X-384 duplicate topic
 Batch 40 (pin 3207e9e, 4 new records): X-387 to X-390 related (cross-reference only; topic match). Next number: X-391.
 
 Batch 41 (pin bd88c51, 5 new records): X-391 duplicate topic (kept, cross-referenced); X-392 and X-393 related (cross-reference only; topic match). Next number: X-394.
+
+Batch 42 (pin e0047bf, 5 new records): X-394 duplicate topic (kept, cross-referenced); X-395 and X-396 related (cross-reference only; topic match). Next number: X-397.

@@ -1971,3 +1971,18 @@ Sample: five claims drawn with seed 41 over the non-coverage claims of the five 
 | 41 | med-snoring-medlineplus | snoring-medlineplus-c2 | MedlinePlus says snoring is common, especially among older people and people who are overweight. | "Snoring is common, especially among older people and people who are overweight" | faithful |
 
 Result: 5 claims read against full page text, 5 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.
+
+
+## 42. Fidelity sample, GAP2 batch 42 (agent A, 2026-12-05; pin e0047bf)
+
+Sample: five claims drawn with seed 42 over the non-coverage claims of the five batch 42 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence; "Type I" in the SMA claim corresponds to "this type" in the page's sentence about the type being discussed.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 42 | med-spinal-stenosis-medlineplus | spinal-stenosis-medlineplus-c8 | MedlinePlus says doctors diagnose spinal stenosis with a physical exam and imaging tests. | "Doctors diagnose spinal stenosis with a physical exam and imaging tests" | faithful |
+| 42 | med-spleen-diseases-medlineplus | spleen-diseases-medlineplus-c4 | MedlinePlus says certain diseases might cause the spleen to swell. | "Certain diseases might cause your spleen to swell" | faithful |
+| 42 | med-spinal-muscular-atrophy-medlineplus | spinal-muscular-atrophy-medlineplus-c9 | MedlinePlus says without treatment, many children with Type I will die before 2 years of age. | "Without treatment, many children with this type will die before 2 years of age" | faithful |
+| 42 | med-spinal-muscular-atrophy-medlineplus | spinal-muscular-atrophy-medlineplus-c5 | MedlinePlus says the types of SMA are based on how serious the disease is and when symptoms start. | "They are based on how serious the disease is and when the symptoms start" | faithful |
+| 42 | med-spinal-muscular-atrophy-medlineplus | spinal-muscular-atrophy-medlineplus-c2 | MedlinePlus says motor neurons are a type of nerve cell in the spinal cord and lower part of the brain. | "Motor neurons are a type of nerve cell in the spinal cord and lower part of the brain" | faithful |
+
+Result: 5 claims read against full page text, 5 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.

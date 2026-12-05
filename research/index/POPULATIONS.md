@@ -120,7 +120,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (623 claims)
+## children (634 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -588,6 +588,17 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:parkinsons-disease` / `par-g-not-covered-phase3`
 - `med:progressive-supranuclear-palsy-nhs` / `psn-gene`
 - `med:sleepwalking-nhs` / `sleepwalking-nhs-c9`
+- `med:spinal-muscular-atrophy-medlineplus` / `spinal-muscular-atrophy-medlineplus-c9`
+- `med:spinal-muscular-atrophy-medlineplus` / `spinal-muscular-atrophy-medlineplus-c10`
+- `med:spinal-muscular-atrophy-medlineplus` / `spinal-muscular-atrophy-medlineplus-c11`
+- `med:spinal-muscular-atrophy-medlineplus` / `spinal-muscular-atrophy-medlineplus-c13`
+- `med:spinal-muscular-atrophy-medlineplus` / `spinal-muscular-atrophy-medlineplus-c14`
+- `med:spinal-muscular-atrophy-medlineplus` / `spinal-muscular-atrophy-medlineplus-c19`
+- `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c5`
+- `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c6`
+- `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c8`
+- `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c9`
+- `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c14`
 - `med:acute-flaccid-myelitis-medlineplus` / `afm-c6-age`
 - `med:calcium-medlineplus` / `cal-c3-deficiency`
 - `med:calcium-medlineplus` / `cal-c4-conditions`
@@ -745,7 +756,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (366 claims)
+## infants and babies (369 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -1001,6 +1012,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hydrocephalus-medlineplus-nhs` / `hyd-n-perm`
 - `med:migraine` / `mig-c9-urgent-and-emergency`
 - `med:myasthenia-gravis-medlineplus` / `mg-neonatal`
+- `med:spinal-muscular-atrophy-medlineplus` / `spinal-muscular-atrophy-medlineplus-c6`
+- `med:spinal-muscular-atrophy-medlineplus` / `spinal-muscular-atrophy-medlineplus-c8`
+- `med:spinal-muscular-atrophy-medlineplus` / `spinal-muscular-atrophy-medlineplus-c21`
 - `med:dehydration` / `deh-c2-risk`
 - `med:infant-and-newborn-nutrition` / `inn-c1-formula`
 - `med:infant-and-newborn-nutrition` / `inn-c2-solids`
@@ -1286,7 +1300,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-pain-medlineplus` / `pp-other`
 - `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 
-## older adults (230 claims)
+## older adults (231 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1453,6 +1467,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:repetitive-strain-injury-nhs` / `rsi-common`
 - `med:rheumatoid-arthritis` / `ra-c2-burden`
 - `med:scoliosis-nhs` / `scoliosis-nhs-c11`
+- `med:spinal-stenosis-medlineplus` / `spinal-stenosis-medlineplus-c3`
 - `med:dizziness-and-vertigo-medlineplus` / `dzv-c6-age`
 - `med:epilepsy` / `p3-not-covered-a6`
 - `med:lambert-eaton-myasthenic-syndrome-nhs` / `lems-n-cancer`
@@ -1518,7 +1533,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
 - `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
 
-## pregnancy (360 claims)
+## pregnancy (361 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1685,6 +1700,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:myasthenia-gravis-medlineplus` / `mg-neonatal`
 - `med:parkinsons-disease` / `par-g-not-covered-phase3`
 - `med:restless-legs-medlineplus` / `rlsm-cause`
+- `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c10`
 - `med:bells-palsy-medlineplus-nhs` / `bp-mp-c2-risk`
 - `med:pregnancy-and-nutrition` / `pn-c2-needs`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`

@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "bd88c51",
+ "generated_from_commit": "e0047bf",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8034,8 +8034,10 @@
    "slug": "spinal-muscular-atrophy-sma",
    "name": "Spinal muscular atrophy (SMA)",
    "url": "https://www.nhs.uk/conditions/spinal-muscular-atrophy-sma/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:spinal-muscular-atrophy-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8046,8 +8048,10 @@
    "slug": "spondylolisthesis",
    "name": "Spondylolisthesis",
    "url": "https://www.nhs.uk/conditions/spondylolisthesis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:spondylolisthesis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24472,8 +24476,10 @@
    "slug": "spinalmuscularatrophy",
    "name": "Spinal Muscular Atrophy",
    "url": "https://medlineplus.gov/spinalmuscularatrophy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:spinal-muscular-atrophy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24484,8 +24490,10 @@
    "slug": "spinalstenosis",
    "name": "Spinal Stenosis",
    "url": "https://medlineplus.gov/spinalstenosis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:spinal-stenosis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24521,8 +24529,10 @@
    "slug": "spleendiseases",
    "name": "Spleen Diseases",
    "url": "https://medlineplus.gov/spleendiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:spleen-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

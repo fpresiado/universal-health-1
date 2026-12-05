@@ -6986,6 +6986,31 @@
    "title": "Spinal cord injury (WHO fact sheet)"
   },
   {
+   "file": "research/records/neurological/med-spinal-muscular-atrophy-medlineplus.json",
+   "record": "med:spinal-muscular-atrophy-medlineplus",
+   "title": "Spinal muscular atrophy"
+  },
+  {
+   "file": "research/records/neurological/med-spinal-muscular-atrophy-nhs.json",
+   "record": "med:spinal-muscular-atrophy-nhs",
+   "title": "Spinal muscular atrophy"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-spinal-stenosis-medlineplus.json",
+   "record": "med:spinal-stenosis-medlineplus",
+   "title": "Spinal stenosis"
+  },
+  {
+   "file": "research/records/haematology/med-spleen-diseases-medlineplus.json",
+   "record": "med:spleen-diseases-medlineplus",
+   "title": "Spleen diseases"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-spondylolisthesis-nhs.json",
+   "record": "med:spondylolisthesis-nhs",
+   "title": "Spondylolisthesis"
+  },
+  {
    "file": "research/records/infectious-disease/med-sporotrichosis-who.json",
    "record": "med:sporotrichosis-who",
    "title": "Sporotrichosis (WHO fact sheet)"
@@ -9983,6 +10008,24 @@
    "shared_sources": []
   },
   {
+   "a": "med:spinal-muscular-atrophy-medlineplus",
+   "b": "med:spinal-muscular-atrophy-nhs",
+   "reason": "related topic; cross-reference only (X-394)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:spinal-muscular-atrophy-nhs",
+   "b": "med:muscular-dystrophy-nhs",
+   "reason": "related topic; cross-reference only (X-396)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:spondylolisthesis-nhs",
+   "b": "med:spinal-stenosis-medlineplus",
+   "reason": "related topic; cross-reference only (X-395)",
+   "shared_sources": []
+  },
+  {
    "a": "med:statins",
    "b": "med:cholesterol-medicines",
    "reason": "duplicate topic; both kept (X-14)",
@@ -11993,6 +12036,7 @@
    "med:platelet-disorders-medlineplus",
    "med:sickle-cell-disease-medlineplus-nhs-who",
    "med:sickle-cell-disease",
+   "med:spleen-diseases-medlineplus",
    "med:vitamin-b12-folate-deficiency-anaemia"
   ],
   "harmful-practices": [
@@ -12516,6 +12560,8 @@
    "med:shoulder-impingement-nhs",
    "med:shoulder-injuries-and-disorders-medlineplus",
    "med:slipped-disc-nhs",
+   "med:spinal-stenosis-medlineplus",
+   "med:spondylolisthesis-nhs",
    "med:tailbone-coccyx-pain-nhs"
   ],
   "neurological": [
@@ -12583,6 +12629,8 @@
    "med:sciatica-nhs",
    "med:seizures",
    "med:sleepwalking-nhs",
+   "med:spinal-muscular-atrophy-medlineplus",
+   "med:spinal-muscular-atrophy-nhs",
    "med:subarachnoid-haemorrhage"
   ],
   "neurology": [
@@ -16639,6 +16687,50 @@
     "record": "med:sleepwalking-nhs"
    },
    {
+    "claim": "spinal-muscular-atrophy-medlineplus-c9",
+    "record": "med:spinal-muscular-atrophy-medlineplus"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-medlineplus-c10",
+    "record": "med:spinal-muscular-atrophy-medlineplus"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-medlineplus-c11",
+    "record": "med:spinal-muscular-atrophy-medlineplus"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-medlineplus-c13",
+    "record": "med:spinal-muscular-atrophy-medlineplus"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-medlineplus-c14",
+    "record": "med:spinal-muscular-atrophy-medlineplus"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-medlineplus-c19",
+    "record": "med:spinal-muscular-atrophy-medlineplus"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-nhs-c5",
+    "record": "med:spinal-muscular-atrophy-nhs"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-nhs-c6",
+    "record": "med:spinal-muscular-atrophy-nhs"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-nhs-c8",
+    "record": "med:spinal-muscular-atrophy-nhs"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-nhs-c9",
+    "record": "med:spinal-muscular-atrophy-nhs"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-nhs-c14",
+    "record": "med:spinal-muscular-atrophy-nhs"
+   },
+   {
     "claim": "afm-c6-age",
     "record": "med:acute-flaccid-myelitis-medlineplus"
    },
@@ -18283,6 +18375,18 @@
    {
     "claim": "mg-neonatal",
     "record": "med:myasthenia-gravis-medlineplus"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-medlineplus-c6",
+    "record": "med:spinal-muscular-atrophy-medlineplus"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-medlineplus-c8",
+    "record": "med:spinal-muscular-atrophy-medlineplus"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-medlineplus-c21",
+    "record": "med:spinal-muscular-atrophy-medlineplus"
    },
    {
     "claim": "deh-c2-risk",
@@ -20081,6 +20185,10 @@
     "record": "med:scoliosis-nhs"
    },
    {
+    "claim": "spinal-stenosis-medlineplus-c3",
+    "record": "med:spinal-stenosis-medlineplus"
+   },
+   {
     "claim": "dzv-c6-age",
     "record": "med:dizziness-and-vertigo-medlineplus"
    },
@@ -21001,6 +21109,10 @@
    {
     "claim": "rlsm-cause",
     "record": "med:restless-legs-medlineplus"
+   },
+   {
+    "claim": "spinal-muscular-atrophy-nhs-c10",
+    "record": "med:spinal-muscular-atrophy-nhs"
    },
    {
     "claim": "bp-mp-c2-risk",
@@ -27542,6 +27654,15 @@
    "title": "Sickle cell disease: newer therapies (systematic review)"
   },
   {
+   "claims": 8,
+   "file": "research/records/haematology/med-spleen-diseases-medlineplus.json",
+   "folder": "haematology",
+   "id": "med:spleen-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Spleen diseases"
+  },
+  {
    "claims": 5,
    "file": "research/records/haematology/med-vitamin-b12-folate-deficiency-anaemia.json",
    "folder": "haematology",
@@ -31979,6 +32100,24 @@
    "title": "Slipped disc"
   },
   {
+   "claims": 10,
+   "file": "research/records/musculoskeletal/med-spinal-stenosis-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:spinal-stenosis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Spinal stenosis"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/musculoskeletal/med-spondylolisthesis-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:spondylolisthesis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Spondylolisthesis"
+  },
+  {
    "claims": 8,
    "file": "research/records/musculoskeletal/med-tailbone-coccyx-pain-nhs.json",
    "folder": "musculoskeletal",
@@ -32562,6 +32701,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Sleepwalking"
+  },
+  {
+   "claims": 26,
+   "file": "research/records/neurological/med-spinal-muscular-atrophy-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:spinal-muscular-atrophy-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Spinal muscular atrophy"
+  },
+  {
+   "claims": 16,
+   "file": "research/records/neurological/med-spinal-muscular-atrophy-nhs.json",
+   "folder": "neurological",
+   "id": "med:spinal-muscular-atrophy-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Spinal muscular atrophy"
   },
   {
    "claims": 6,
@@ -40484,6 +40641,14 @@
     "record": "med:mortons-neuroma-nhs"
    },
    {
+    "claim": "spinal-stenosis-medlineplus-c7",
+    "record": "med:spinal-stenosis-medlineplus"
+   },
+   {
+    "claim": "spondylolisthesis-nhs-c6",
+    "record": "med:spondylolisthesis-nhs"
+   },
+   {
     "claim": "chi-m-c3-symptoms",
     "record": "med:chiari-malformation-medlineplus-nhs"
    },
@@ -41720,6 +41885,18 @@
    {
     "claim": "slipped-disc-nhs-c10",
     "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "spinal-stenosis-medlineplus-c2",
+    "record": "med:spinal-stenosis-medlineplus"
+   },
+   {
+    "claim": "spinal-stenosis-medlineplus-c7",
+    "record": "med:spinal-stenosis-medlineplus"
+   },
+   {
+    "claim": "spondylolisthesis-nhs-c6",
+    "record": "med:spondylolisthesis-nhs"
    },
    {
     "claim": "tb-loc",
@@ -43436,6 +43613,10 @@
    {
     "claim": "uh-n-baby",
     "record": "med:umbilical-hernia-nhs"
+   },
+   {
+    "claim": "spleen-diseases-medlineplus-coverage",
+    "record": "med:spleen-diseases-medlineplus"
    },
    {
     "claim": "lip-n-lymph",
@@ -50036,6 +50217,10 @@
     "record": "med:myasthenia-gravis-nhs"
    },
    {
+    "claim": "spinal-muscular-atrophy-nhs-c8",
+    "record": "med:spinal-muscular-atrophy-nhs"
+   },
+   {
     "claim": "mds-early",
     "record": "med:myelodysplastic-syndromes-medlineplus"
    },
@@ -50854,6 +51039,10 @@
     "record": "med:slipped-disc-nhs"
    },
    {
+    "claim": "spondylolisthesis-nhs-c6",
+    "record": "med:spondylolisthesis-nhs"
+   },
+   {
     "claim": "chi-n-c8-asymptomatic",
     "record": "med:chiari-malformation-medlineplus-nhs"
    },
@@ -51322,6 +51511,10 @@
    {
     "claim": "scoliosis-nhs-c7",
     "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "spondylolisthesis-nhs-c5",
+    "record": "med:spondylolisthesis-nhs"
    },
    {
     "claim": "ct-c1-define",
@@ -52966,6 +53159,10 @@
     "record": "med:scoliosis-nhs"
    },
    {
+    "claim": "spinal-muscular-atrophy-medlineplus-c23",
+    "record": "med:spinal-muscular-atrophy-medlineplus"
+   },
+   {
     "claim": "anto-c3-diet",
     "record": "med:antioxidants-medlineplus"
    },
@@ -54462,6 +54659,10 @@
     "record": "med:slipped-disc-nhs"
    },
    {
+    "claim": "spondylolisthesis-nhs-c8",
+    "record": "med:spondylolisthesis-nhs"
+   },
+   {
     "claim": "msa-treat",
     "record": "med:multiple-system-atrophy-nhs"
    },
@@ -55092,6 +55293,10 @@
     "record": "med:hemophilia-medlineplus"
    },
    {
+    "claim": "spleen-diseases-medlineplus-c5",
+    "record": "med:spleen-diseases-medlineplus"
+   },
+   {
     "claim": "an-mp-c6-treat",
     "record": "med:aneurysms-medlineplus"
    },
@@ -55378,6 +55583,26 @@
    {
     "claim": "scoliosis-nhs-c13",
     "record": "med:scoliosis-nhs"
+   },
+   {
+    "claim": "spinal-stenosis-medlineplus-c9",
+    "record": "med:spinal-stenosis-medlineplus"
+   },
+   {
+    "claim": "spondylolisthesis-nhs-c9",
+    "record": "med:spondylolisthesis-nhs"
+   },
+   {
+    "claim": "spondylolisthesis-nhs-c10",
+    "record": "med:spondylolisthesis-nhs"
+   },
+   {
+    "claim": "spondylolisthesis-nhs-c11",
+    "record": "med:spondylolisthesis-nhs"
+   },
+   {
+    "claim": "spondylolisthesis-nhs-coverage",
+    "record": "med:spondylolisthesis-nhs"
    },
    {
     "claim": "cmt-m-c6-treat",

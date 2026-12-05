@@ -54,7 +54,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 
-## blood test (57 claims)
+## blood test (58 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -97,6 +97,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rheumatoid-arthritis` / `ra-g1-rheumatoid-factor-test`
 - `med:huntingtons-disease-medlineplus-nhs` / `hd-m-test`
 - `med:myasthenia-gravis-nhs` / `mgn-tests`
+- `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c8`
 - `med:myelodysplastic-syndromes-medlineplus` / `mds-early`
 - `med:prostate-cancer` / `pc-c4-psa-test-and-when-to-seek-help`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
@@ -320,7 +321,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mammography-medlineplus` / `mam-m-abnormal`
 - `med:mammography-medlineplus` / `mammography-medlineplus-coverage`
 
-## mri (34 claims)
+## mri (35 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:neurofibromatosis-type-2-nhs` / `nf2-tests`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c13`
@@ -330,6 +331,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kyphosis-nhs` / `kyp-n-tests`
 - `med:rotator-cuff-injuries-medlineplus` / `rotator-cuff-injuries-medlineplus-c11`
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-c13`
+- `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c6`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c8-asymptomatic`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:migraine` / `mig-c6-diagnosis`
@@ -431,7 +433,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 
-## x-ray (31 claims)
+## x-ray (32 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:heart-health-tests-medlineplus` / `hht-c6-cad`
@@ -458,6 +460,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:osteophyte-nhs` / `osp-often`
 - `med:rheumatoid-arthritis` / `ra-g3-target-remission-high-risk`
 - `med:scoliosis-nhs` / `scoliosis-nhs-c7`
+- `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c5`
 - `med:ct-scans-medlineplus` / `ct-c1-define`
 - `med:mammography-medlineplus` / `mam-m-def`
 - `med:copd` / `copd-c6-diagnosis`

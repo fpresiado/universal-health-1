@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1485 committed records at HEAD bd88c51)
+## 4. Record review priority (generated 2026-12-04 from the 1490 committed records at HEAD e0047bf)
 
-Priority counts: HIGH 1142, MEDIUM 0, LOW 343 (1485 records). GAP2 batch 41 (5 records added in this pass): HIGH 3, LOW 2, MEDIUM 0.
+Priority counts: HIGH 1145, MEDIUM 0, LOW 345 (1490 records). GAP2 batch 42 (5 records added in this pass): HIGH 3, LOW 2, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1208,6 +1208,9 @@ Priority counts: HIGH 1142, MEDIUM 0, LOW 343 (1485 records). GAP2 batch 41 (5 r
 | med:spina-bifida-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: baby, pregnan | clinical geneticist or paediatrician | none | - | GAP2 batch 41 |
 | med:spina-bifida-nhs | congenital-genetic | HIGH | yes: folder; keywords: babies, baby, child, pregnan | clinical geneticist or paediatrician | none | - | GAP2 batch 41 |
 | med:spinal-cord-injury | rehabilitation | HIGH | yes: keywords: medicine | rehabilitation physician or physiotherapist | none | - | - |
+| med:spinal-muscular-atrophy-medlineplus | neurological | HIGH | yes: keywords: babies, child, newborn | neurologist | none | - | GAP2 batch 42 |
+| med:spinal-muscular-atrophy-nhs | neurological | HIGH | yes: keywords: child, medicine, pregnan | neurologist | none | - | GAP2 batch 42 |
+| med:spinal-stenosis-medlineplus | musculoskeletal | HIGH | yes: keywords: medication | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 42 |
 | med:sporotrichosis-who | infectious-disease | HIGH | yes: keywords: drug | infectious diseases physician or GP | none | 1 | B-GAP 67 |
 | med:st-johns-wort | traditional | HIGH | yes: folder; keywords: interaction, medicine, paediatric, pregnan | clinical pharmacist or pharmacologist (herbal/supplement safety) | 1 conflicting | - | - |
 | med:statins | cardiovascular | HIGH | yes: keywords: dose, medicine; dose text | cardiologist or GP | none | - | B-GAP 1-20 |
@@ -1603,6 +1606,8 @@ Priority counts: HIGH 1142, MEDIUM 0, LOW 343 (1485 records). GAP2 batch 41 (5 r
 | med:snoring-medlineplus | lungs-and-breathing | LOW | no | GP or relevant specialist | none | - | GAP2 batch 41 |
 | med:sodium-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | GAP2 batch 41 |
 | med:spinal-cord-injury-who | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | 1 | B-GAP 67 |
+| med:spleen-diseases-medlineplus | haematology | LOW | no | haematologist | none | - | GAP2 batch 42 |
+| med:spondylolisthesis-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 42 |
 | med:stroke-rehabilitation | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
 | med:stroke-rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |
 | med:sudden-cardiac-arrest | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 1-20 |

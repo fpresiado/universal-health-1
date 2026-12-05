@@ -386,7 +386,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c5-treatment-overview`
 - `med:kidney-disease-who` / `kd-c6-failure`
 
-## diet (91 claims)
+## diet (92 claims)
 - `med:acute-coronary-syndromes` / `acs-c2-prevention`
 - `med:dyslipidaemia-who` / `dyl-c4-lifestyle`
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
@@ -426,6 +426,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
 - `med:rickets-medlineplus` / `rk-tx`
 - `med:scoliosis-nhs` / `scoliosis-nhs-c20`
+- `med:spinal-muscular-atrophy-medlineplus` / `spinal-muscular-atrophy-medlineplus-c23`
 - `med:antioxidants-medlineplus` / `anto-c3-diet`
 - `med:body-weight-medlineplus` / `bw-c2-factors`
 - `med:dietary-fats-medlineplus` / `fat-c1-some`
@@ -789,7 +790,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:epiglottitis-nhs` / `epg-c4-treat`
 - `med:pneumonia` / `pn-c5-course-and-treatment-overview`
 
-## physiotherapy (28 claims)
+## physiotherapy (29 claims)
 - `med:flat-head-syndrome-nhs` / `fh-c7-physio`
 - `med:down-syndrome` / `ds-c3-health-needs`
 - `med:labyrinthitis-nhs` / `lab-n-refer`
@@ -812,6 +813,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:shin-splints-nhs` / `shin-splints-nhs-c8`
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-c14`
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-coverage`
+- `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c8`
 - `med:multiple-system-atrophy-nhs` / `msa-treat`
 - `med:parkinsons-disease` / `pd-c7-treatment-overview`
 - `med:broken-hip` / `bh-c4-physio`
@@ -856,7 +858,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (336 claims)
+## surgery (342 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -977,6 +979,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:blood-transfusion-and-donation-medlineplus` / `btd-c1-need`
 - `med:blood-transfusion-and-donation-medlineplus` / `btd-c5-schedule`
 - `med:hemophilia-medlineplus` / `hem-c2-bleed`
+- `med:spleen-diseases-medlineplus` / `spleen-diseases-medlineplus-c5`
 - `med:aneurysms-medlineplus` / `an-mp-c6-treat`
 - `med:angioplasty-medlineplus` / `angioplasty-medlineplus-coverage`
 - `med:pacemakers-icd-medlineplus` / `pm-surg`
@@ -1049,6 +1052,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:scoliosis-nhs` / `scoliosis-nhs-c8`
 - `med:scoliosis-nhs` / `scoliosis-nhs-c12`
 - `med:scoliosis-nhs` / `scoliosis-nhs-c13`
+- `med:spinal-stenosis-medlineplus` / `spinal-stenosis-medlineplus-c9`
+- `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c9`
+- `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c10`
+- `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c11`
+- `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-coverage`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `cmt-m-c6-treat`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c5-surgery`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c10-surgery`

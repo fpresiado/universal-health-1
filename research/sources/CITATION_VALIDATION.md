@@ -2303,3 +2303,18 @@ Scope: the 5 records added since pin 1e630d3 (batch 41), 5 unique source URLs. S
 | https://medlineplus.gov/sodium.html | 200 | 2023-04-17 | medlineplus 'Last updated' |
 
 Result: 5 of 5 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 50. Citation check, GAP2 batch 42 (agent A, 2026-12-05; pin e0047bf)
+
+Scope: the 5 records added since pin 817a049 (batch 42), 5 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/spleendiseases.html | 200 | 2025-06-01 | medlineplus 'Last updated' |
+| https://medlineplus.gov/spinalstenosis.html | 200 | 2025-09-24 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/spondylolisthesis/ | 200 | 2026-03-24 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/spinalmuscularatrophy.html | 200 | 2023-12-27 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/spinal-muscular-atrophy-sma/ | 200 | 2026-10-08 | nhs JSON-LD dateModified |
+
+Result: 5 of 5 URLs HTTP 200, dates recorded. No link failures.

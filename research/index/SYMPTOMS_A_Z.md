@@ -1064,7 +1064,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 - `med:period-pain-medlineplus` / `pain-other`
 
-## numbness (24 claims)
+## numbness (26 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c6`
@@ -1082,6 +1082,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c4-symptoms-leg-pain`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:mortons-neuroma-nhs` / `mort-n-sympt`
+- `med:spinal-stenosis-medlineplus` / `spinal-stenosis-medlineplus-c7`
+- `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c6`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c3-symptoms`
 - `med:guillain-barre-nhs` / `gbs2-c3-early`
 - `med:migraine` / `mig-c3-symptoms-phases`
@@ -1090,7 +1092,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (497 claims)
+## pain (500 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1393,6 +1395,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-c7`
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-c8`
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-c10`
+- `med:spinal-stenosis-medlineplus` / `spinal-stenosis-medlineplus-c2`
+- `med:spinal-stenosis-medlineplus` / `spinal-stenosis-medlineplus-c7`
+- `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c6`
 - `med:tailbone-coccyx-pain-nhs` / `tb-loc`
 - `med:tailbone-coccyx-pain-nhs` / `tb-feel`
 - `med:tailbone-coccyx-pain-nhs` / `tb-worse`
@@ -1802,7 +1807,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sore-throat-acute` / `st-c3-strep-tests`
 - `med:cold-and-cough-medicines` / `ccm-c1-relief`
 
-## swelling (106 claims)
+## swelling (107 claims)
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:deep-vein-thrombosis-medlineplus` / `dvt-c6-symptoms`
 - `med:heart-failure` / `hf-c4-symptoms`
@@ -1831,6 +1836,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:intestinal-obstruction-medlineplus` / `io-swell`
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
 - `med:umbilical-hernia-nhs` / `uh-n-baby`
+- `med:spleen-diseases-medlineplus` / `spleen-diseases-medlineplus-coverage`
 - `med:lipoedema-nhs` / `lip-n-lymph`
 - `med:lipoedema-nhs` / `lip-n-gp`
 - `med:oedema-nhs` / `oed-c1-def`
