@@ -15,7 +15,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:a1c-medlineplus` / `a1c-c5-frequency`
 - `med:a1c-medlineplus` / `a1c-c6-goal`
 
-## biopsy (36 claims)
+## biopsy (37 claims)
 - `med:epidermolysis-bullosa-nhs` / `eb-c5-biopsy`
 - `med:erythema-nodosum-nhs` / `en-c7-biopsy`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c4-dx`
@@ -24,6 +24,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-biliary-cholangitis-nhs` / `primary-biliary-cholangitis-nhs-coverage`
 - `med:mastocytosis-nhs` / `mast-n-diag`
 - `med:pneumocystis-infections-medlineplus` / `pcp-dx`
+- `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c10`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:kidney-tests-medlineplus` / `kt-c9-biopsy`
 - `med:prostate-diseases-medlineplus` / `pd-dx`
@@ -112,7 +113,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause` / `men-c2-fsh`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-dx`
 
-## blood tests (65 claims)
+## blood tests (66 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -143,6 +144,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:latex-allergy-medlineplus` / `lat-c5-diag`
 - `med:long-covid-medlineplus-nhs` / `lc-n-tests`
 - `med:meningitis-medlineplus` / `men-c6-tests`
+- `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c11`
 - `med:kidney-tests-medlineplus` / `kt-c5-gfr`
 - `med:pleurisy-nhs` / `pl-tests`
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c22`
@@ -232,9 +234,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ct-scans-medlineplus` / `ct-c2-slices`
 - `med:kidney-stones` / `ks-c3-diagnosis`
 
-## culture (4 claims)
+## culture (6 claims)
 - `med:cellulitis-medlineplus` / `cell-c5-tests`
 - `med:chromoblastomycosis-who` / `cb-c4-dx`
+- `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c9`
+- `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c10`
 - `med:sporotrichosis-who` / `spo-c6-diagnosis`
 - `med:personality-disorders-medlineplus` / `pers-c1-def`
 

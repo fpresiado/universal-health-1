@@ -6,6 +6,7 @@ Two records are listed as related when they cite at least one source in common.
 
 - `med:abdominal-aortic-aneurysm` ↔ `med:aortic-aneurysm-medlineplus` — related topic; cross-reference only (X-72)
 - `med:abdominal-pain-medlineplus` ↔ `med:abdominal-pain-adults` — duplicate topic; both kept (X-62)
+- `med:abscess-medlineplus` ↔ `med:skin-abscess-nhs` — related topic; cross-reference only (X-385)
 - `med:acoustic-neuroma-medlineplus` ↔ `med:acoustic-neuroma-nhs` — duplicate topic; both kept (X-65)
 - `med:acupuncture-medlineplus` ↔ `med:acupuncture-chronic-pain` — related topic; cross-reference only (X-66)
 - `med:addison-disease-medlineplus` ↔ `med:addisons-disease-nhs` — duplicate topic; both kept (X-63)
@@ -411,6 +412,9 @@ Two records are listed as related when they cite at least one source in common.
 - `med:short-sightedness-nhs` ↔ `med:myopia-outdoor-time` — related topic; cross-reference only (X-288)
 - `med:sickle-cell-disease-medlineplus-nhs-who` ↔ `med:sickle-cell-disease` — duplicate topic; both kept (X-59)
 - `med:sinusitis-acute` ↔ `med:sinusitis-medlineplus` — related topic; cross-reference only (X-382)
+- `med:sinusitis-acute` ↔ `med:sinusitis-nhs` — related topic; cross-reference only (X-386)
+- `med:sinusitis-medlineplus` ↔ `med:sinusitis-nhs` — duplicate topic; both kept (X-384)
+- `med:sjogrens-disease-medlineplus` ↔ `med:sjogrens-syndrome-nhs` — duplicate topic; both kept (X-383)
 - `med:spinal-cord-injury-who` ↔ `med:spinal-cord-injury` — duplicate topic; both kept (X-61)
 - `med:statins` ↔ `med:cholesterol-medicines` — duplicate topic; both kept (X-14)
 - `med:stomach-ulcer-nhs` ↔ `med:peptic-ulcer-medlineplus` — duplicate topic; both kept (X-324)

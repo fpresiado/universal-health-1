@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "91b5a11",
+ "generated_from_commit": "a0edf1b",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -7850,8 +7850,10 @@
    "slug": "sinusitis-sinus-infection",
    "name": "Sinusitis (sinus infection)",
    "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sinusitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7862,8 +7864,10 @@
    "slug": "sjogrens-syndrome",
    "name": "Sjögren's syndrome",
    "url": "https://www.nhs.uk/conditions/sjogrens-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sjogrens-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7874,8 +7878,10 @@
    "slug": "skin-abscess",
    "name": "Skin abscess",
    "url": "https://www.nhs.uk/conditions/skin-abscess/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:skin-abscess-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7886,8 +7892,10 @@
    "slug": "skin-cyst",
    "name": "Skin cyst",
    "url": "https://www.nhs.uk/conditions/skin-cyst/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:skin-cyst-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7898,8 +7906,10 @@
    "slug": "skin-tags",
    "name": "Skin tags",
    "url": "https://www.nhs.uk/conditions/skin-tags/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:skin-tags-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7910,8 +7920,10 @@
    "slug": "slapped-cheek-syndrome",
    "name": "Slapped cheek syndrome",
    "url": "https://www.nhs.uk/conditions/slapped-cheek-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:slapped-cheek-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -7950,8 +7962,10 @@
    "slug": "sleepwalking",
    "name": "Sleepwalking",
    "url": "https://www.nhs.uk/conditions/sleepwalking/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sleepwalking-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24137,8 +24151,10 @@
    "slug": "sjogrensdisease",
    "name": "Sjögren's Disease",
    "url": "https://medlineplus.gov/sjogrensdisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sjogrens-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24149,8 +24165,10 @@
    "slug": "skinaging",
    "name": "Skin Aging",
    "url": "https://medlineplus.gov/skinaging.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:skin-aging-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24175,8 +24193,10 @@
    "slug": "skinconditions",
    "name": "Skin Conditions",
    "url": "https://medlineplus.gov/skinconditions.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:skin-conditions-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24187,8 +24207,10 @@
    "slug": "skininfections",
    "name": "Skin Infections",
    "url": "https://medlineplus.gov/skininfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:skin-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24199,8 +24221,10 @@
    "slug": "skinpigmentationdisorders",
    "name": "Skin Pigmentation Disorders",
    "url": "https://medlineplus.gov/skinpigmentationdisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:skin-pigmentation-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

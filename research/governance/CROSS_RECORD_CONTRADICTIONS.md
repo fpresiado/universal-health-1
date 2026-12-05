@@ -386,6 +386,10 @@ Scope: the 170 committed records on the branch at 3a1b2a5 (Batch Q14 included; t
 | X-380 | Related topic: dislocated-shoulder-medlineplus-nhs / shoulder-injuries-and-disorders-medlineplus | dislocated-shoulder-medlineplus-nhs (earlier) / shoulder-injuries-and-disorders-medlineplus (GAP2 batch 37) | Related: dislocated shoulder / shoulder injuries and disorders (topic match). Topic match only; cross-reference only (D-076). | none | Closed as related, cross-reference only |
 | X-381 | Related topic: child-sexual-abuse / sexual-assault-medlineplus | child-sexual-abuse (earlier) / sexual-assault-medlineplus (GAP2 batch 36) | Related: child sexual abuse / sexual assault (topic match). Topic match only; cross-reference only (D-076). | none | Closed as related, cross-reference only |
 | X-382 | Related topic: sinusitis-acute / sinusitis-medlineplus | sinusitis-acute (earlier) / sinusitis-medlineplus (GAP2 batch 37) | Related: acute sinusitis / sinusitis (topic match). Topic match only; cross-reference only (D-076). | none | Closed as related, cross-reference only |
+| X-383 | Duplicate topic: sjogrens-disease-medlineplus / sjogrens-syndrome-nhs | sjogrens-disease-medlineplus (GAP2 batch 38) / sjogrens-syndrome-nhs (GAP2 batch 38) | Same condition (Sjögren's disease / syndrome) in two records (topic match; sampled claims compared, section 39). Kept, cross-referenced (D-077). | none | Closed as duplicate, both kept |
+| X-384 | Duplicate topic: sinusitis-medlineplus / sinusitis-nhs | sinusitis-medlineplus (GAP2 batch 37) / sinusitis-nhs (GAP2 batch 38) | Same condition (sinusitis) in two records (topic match; claims not compared line by line). Kept, cross-referenced (D-077). | none | Closed as duplicate, both kept |
+| X-385 | Related topic: abscess-medlineplus / skin-abscess-nhs | abscess-medlineplus (earlier) / skin-abscess-nhs (GAP2 batch 38) | Related: abscess / skin abscess (topic match). Topic match only; cross-reference only (D-077). | none | Closed as related, cross-reference only |
+| X-386 | Related topic: sinusitis-acute / sinusitis-nhs | sinusitis-acute (earlier) / sinusitis-nhs (GAP2 batch 38) | Related: acute sinusitis / sinusitis (topic match). Topic match only; cross-reference only (D-077). | none | Closed as related, cross-reference only |
 
 Summary: 10 claim-level conflicts (CRQ-048 to CRQ-052 and CRQ-055 to CRQ-064 cover them). Cross-record items needing a reviewer: X-01 (new), X-02 and X-03 (already listed). The other cross-record checks found no conflict.
 
@@ -418,3 +422,5 @@ Batches 28 to 33 (pin 94b3b86, 33 new records): X-356 to X-360 duplicate topic (
 Batches 34 and 35 (pin de6dfb5, 16 new records): X-366 to X-371 duplicate topic (kept, cross-referenced); X-372 and X-373 related (cross-reference only; topic match). Next number: X-374.
 
 Batches 36 and 37 (pin 8dd50fb, 11 new records): X-374 to X-376 duplicate topic (kept, cross-referenced); X-377 to X-382 related (cross-reference only; topic match). Next number: X-383.
+
+Batches 38 and 39 (pin b6937ac, 12 new records): X-383 and X-384 duplicate topic (kept, cross-referenced); X-385 and X-386 related (cross-reference only; topic match). Next number: X-387.

@@ -242,6 +242,8 @@ DUPLICATE_PAIRS = [
     ("med:shingles-medlineplus", "med:shingles-nhs", "X-374"),
     ("med:shingles-who", "med:shingles-medlineplus", "X-375"),
     ("med:shingles-who", "med:shingles-nhs", "X-376"),
+    ("med:sjogrens-disease-medlineplus", "med:sjogrens-syndrome-nhs", "X-383"),
+    ("med:sinusitis-medlineplus", "med:sinusitis-nhs", "X-384"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -455,6 +457,8 @@ RELATED_PAIRS = [
     ("med:dislocated-shoulder-medlineplus-nhs", "med:shoulder-injuries-and-disorders-medlineplus", "X-380"),
     ("med:child-sexual-abuse", "med:sexual-assault-medlineplus", "X-381"),
     ("med:sinusitis-acute", "med:sinusitis-medlineplus", "X-382"),
+    ("med:abscess-medlineplus", "med:skin-abscess-nhs", "X-385"),
+    ("med:sinusitis-acute", "med:sinusitis-nhs", "X-386"),
 ]
 
 

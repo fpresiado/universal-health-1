@@ -158,7 +158,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sugars-dental-caries-who`
 - `med:temporomandibular-disorder-nhs`
 
-## dermatology (60)
+## dermatology (66)
 - `med:acanthosis-nigricans-nhs`
 - `med:acne`
 - `med:actinic-keratoses-nhs`
@@ -217,10 +217,16 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:scabies-medlineplus-nhs-who`
 - `med:scars-medlineplus`
 - `med:scars-nhs`
+- `med:skin-abscess-nhs`
+- `med:skin-aging-medlineplus`
+- `med:skin-conditions-medlineplus`
+- `med:skin-cyst-nhs`
+- `med:skin-pigmentation-disorders-medlineplus`
+- `med:skin-tags-nhs`
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
-## ear-nose-throat (27)
+## ear-nose-throat (28)
 - `med:adenoids-medlineplus`
 - `med:auditory-processing-disorder-nhs`
 - `med:broken-nose-nhs`
@@ -247,6 +253,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:salivary-gland-disorders-medlineplus`
 - `med:salivary-gland-stones-nhs`
 - `med:sinusitis-medlineplus`
+- `med:sinusitis-nhs`
 - `med:tonsillitis-nhs`
 
 ## emergency-injury (45)
@@ -633,7 +640,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (195)
+## infectious-disease (197)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -813,6 +820,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:shingles-medlineplus`
 - `med:shingles-nhs`
 - `med:shingles-who`
+- `med:skin-infections-medlineplus`
+- `med:slapped-cheek-syndrome-nhs`
 - `med:soil-transmitted-helminth-who`
 - `med:sporotrichosis-who`
 - `med:syphilis-medlineplus-nhs-who`
@@ -1063,7 +1072,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:shoulder-injuries-and-disorders-medlineplus`
 - `med:tailbone-coccyx-pain-nhs`
 
-## neurological (64)
+## neurological (65)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -1127,6 +1136,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sciatica-medlineplus`
 - `med:sciatica-nhs`
 - `med:seizures`
+- `med:sleepwalking-nhs`
 - `med:subarachnoid-haemorrhage`
 
 ## neurology (10)
@@ -1437,7 +1447,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:pneumonia`
 - `med:pulmonary-embolism`
 
-## rheumatology (11)
+## rheumatology (13)
 - `med:ankylosing-spondylitis-medlineplus-nhs`
 - `med:arthritis-medlineplus-nhs`
 - `med:giant-cell-arteritis-medlineplus`
@@ -1448,6 +1458,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:psoriatic-arthritis-nhs`
 - `med:scleroderma-medlineplus`
 - `med:scleroderma-nhs`
+- `med:sjogrens-disease-medlineplus`
+- `med:sjogrens-syndrome-nhs`
 - `med:temporal-arteritis-nhs`
 
 ## sexual-health (19)

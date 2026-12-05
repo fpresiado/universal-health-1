@@ -2252,3 +2252,25 @@ Scope: the 11 records added since pin de6dfb5 (batches 36 and 37), 11 unique sou
 | https://medlineplus.gov/sexualproblemsinwomen.html | 200 | 2024-03-25 | medlineplus 'Last updated' |
 
 Result: 11 of 11 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 47. Citation check, GAP2 batches 38 and 39 (agent A, 2026-12-05; pin b6937ac)
+
+Scope: the 12 records added since pin 8dd50fb (batches 38 and 39), 12 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py (NHS JSON-LD dateModified; MedlinePlus 'Last updated').
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://www.nhs.uk/conditions/skin-abscess/ | 200 | 2026-10-15 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/skinaging.html | 200 | 2026-08-23 | medlineplus 'Last updated' |
+| https://medlineplus.gov/skinconditions.html | 200 | 2024-04-23 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/skin-cyst/ | 200 | 2025-06-02 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/skinpigmentationdisorders.html | 200 | 2025-09-19 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/skin-tags/ | 200 | 2026-06-25 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/sinusitis-sinus-infection/ | 200 | 2026-07-09 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/skininfections.html | 200 | 2024-04-24 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/slapped-cheek-syndrome/ | 200 | 2026-09-30 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/sleepwalking/ | 200 | 2026-10-22 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/sjogrensdisease.html | 200 | 2026-10-22 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/sjogrens-syndrome/ | 200 | 2026-11-30 | nhs JSON-LD dateModified |
+
+Result: 12 of 12 URLs HTTP 200, dates recorded. No link failures.

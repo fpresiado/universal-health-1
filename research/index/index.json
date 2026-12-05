@@ -6806,9 +6806,64 @@
    "title": "Sinusitis"
   },
   {
+   "file": "research/records/ear-nose-throat/med-sinusitis-nhs.json",
+   "record": "med:sinusitis-nhs",
+   "title": "Sinusitis"
+  },
+  {
+   "file": "research/records/rheumatology/med-sjogrens-disease-medlineplus.json",
+   "record": "med:sjogrens-disease-medlineplus",
+   "title": "Sjögren's disease"
+  },
+  {
+   "file": "research/records/rheumatology/med-sjogrens-syndrome-nhs.json",
+   "record": "med:sjogrens-syndrome-nhs",
+   "title": "Sjögren's syndrome"
+  },
+  {
+   "file": "research/records/dermatology/med-skin-abscess-nhs.json",
+   "record": "med:skin-abscess-nhs",
+   "title": "Skin abscess"
+  },
+  {
+   "file": "research/records/dermatology/med-skin-aging-medlineplus.json",
+   "record": "med:skin-aging-medlineplus",
+   "title": "Skin aging"
+  },
+  {
    "file": "research/records/oncology/med-skin-cancer-medlineplus.json",
    "record": "med:skin-cancer-medlineplus",
    "title": "Skin cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/dermatology/med-skin-conditions-medlineplus.json",
+   "record": "med:skin-conditions-medlineplus",
+   "title": "Skin conditions"
+  },
+  {
+   "file": "research/records/dermatology/med-skin-cyst-nhs.json",
+   "record": "med:skin-cyst-nhs",
+   "title": "Skin cyst"
+  },
+  {
+   "file": "research/records/infectious-disease/med-skin-infections-medlineplus.json",
+   "record": "med:skin-infections-medlineplus",
+   "title": "Skin infections"
+  },
+  {
+   "file": "research/records/dermatology/med-skin-pigmentation-disorders-medlineplus.json",
+   "record": "med:skin-pigmentation-disorders-medlineplus",
+   "title": "Skin pigmentation disorders"
+  },
+  {
+   "file": "research/records/dermatology/med-skin-tags-nhs.json",
+   "record": "med:skin-tags-nhs",
+   "title": "Skin tags"
+  },
+  {
+   "file": "research/records/infectious-disease/med-slapped-cheek-syndrome-nhs.json",
+   "record": "med:slapped-cheek-syndrome-nhs",
+   "title": "Slapped cheek syndrome"
   },
   {
    "file": "research/records/mental-health/med-sleep-apnea-medlineplus.json",
@@ -6829,6 +6884,11 @@
    "file": "research/records/mental-health/med-sleep-paralysis-nhs.json",
    "record": "med:sleep-paralysis-nhs",
    "title": "Sleep paralysis (NHS)"
+  },
+  {
+   "file": "research/records/neurological/med-sleepwalking-nhs.json",
+   "record": "med:sleepwalking-nhs",
+   "title": "Sleepwalking"
   },
   {
    "file": "research/records/emergency-injury/med-snake-bites.json",
@@ -7332,6 +7392,12 @@
    "a": "med:abdominal-pain-medlineplus",
    "b": "med:abdominal-pain-adults",
    "reason": "duplicate topic; both kept (X-62)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:abscess-medlineplus",
+   "b": "med:skin-abscess-nhs",
+   "reason": "related topic; cross-reference only (X-385)",
    "shared_sources": []
   },
   {
@@ -9806,6 +9872,24 @@
    "shared_sources": []
   },
   {
+   "a": "med:sinusitis-acute",
+   "b": "med:sinusitis-nhs",
+   "reason": "related topic; cross-reference only (X-386)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:sinusitis-medlineplus",
+   "b": "med:sinusitis-nhs",
+   "reason": "duplicate topic; both kept (X-384)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:sjogrens-disease-medlineplus",
+   "b": "med:sjogrens-syndrome-nhs",
+   "reason": "duplicate topic; both kept (X-383)",
+   "shared_sources": []
+  },
+  {
    "a": "med:spinal-cord-injury-who",
    "b": "med:spinal-cord-injury",
    "reason": "duplicate topic; both kept (X-61)",
@@ -9887,6 +9971,14 @@
    {
     "claim": "most-n-urgent",
     "record": "med:mastoiditis-nhs"
+   },
+   {
+    "claim": "sinusitis-nhs-c11",
+    "record": "med:sinusitis-nhs"
+   },
+   {
+    "claim": "sinusitis-nhs-coverage",
+    "record": "med:sinusitis-nhs"
    },
    {
     "claim": "concussion-nhs-coverage",
@@ -10003,6 +10095,14 @@
    {
     "claim": "shingles-nhs-c14",
     "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "slapped-cheek-syndrome-nhs-c10",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "slapped-cheek-syndrome-nhs-coverage",
+    "record": "med:slapped-cheek-syndrome-nhs"
    },
    {
     "claim": "tb-c9-emergency",
@@ -11470,6 +11570,12 @@
    "med:scabies-medlineplus-nhs-who",
    "med:scars-medlineplus",
    "med:scars-nhs",
+   "med:skin-abscess-nhs",
+   "med:skin-aging-medlineplus",
+   "med:skin-conditions-medlineplus",
+   "med:skin-cyst-nhs",
+   "med:skin-pigmentation-disorders-medlineplus",
+   "med:skin-tags-nhs",
    "med:tungiasis-who",
    "med:varicose-eczema-nhs"
   ],
@@ -11500,6 +11606,7 @@
    "med:salivary-gland-disorders-medlineplus",
    "med:salivary-gland-stones-nhs",
    "med:sinusitis-medlineplus",
+   "med:sinusitis-nhs",
    "med:tonsillitis-nhs"
   ],
   "emergency-injury": [
@@ -12066,6 +12173,8 @@
    "med:shingles-medlineplus",
    "med:shingles-nhs",
    "med:shingles-who",
+   "med:skin-infections-medlineplus",
+   "med:slapped-cheek-syndrome-nhs",
    "med:soil-transmitted-helminth-who",
    "med:sporotrichosis-who",
    "med:syphilis-medlineplus-nhs-who",
@@ -12380,6 +12489,7 @@
    "med:sciatica-medlineplus",
    "med:sciatica-nhs",
    "med:seizures",
+   "med:sleepwalking-nhs",
    "med:subarachnoid-haemorrhage"
   ],
   "neurology": [
@@ -12701,6 +12811,8 @@
    "med:psoriatic-arthritis-nhs",
    "med:scleroderma-medlineplus",
    "med:scleroderma-nhs",
+   "med:sjogrens-disease-medlineplus",
+   "med:sjogrens-syndrome-nhs",
    "med:temporal-arteritis-nhs"
   ],
   "sexual-health": [
@@ -15171,6 +15283,18 @@
     "record": "med:nosebleed-nhs"
    },
    {
+    "claim": "sinusitis-nhs-c4",
+    "record": "med:sinusitis-nhs"
+   },
+   {
+    "claim": "sinusitis-nhs-c9",
+    "record": "med:sinusitis-nhs"
+   },
+   {
+    "claim": "sinusitis-nhs-c11",
+    "record": "med:sinusitis-nhs"
+   },
+   {
     "claim": "tn-gargle",
     "record": "med:tonsillitis-nhs"
    },
@@ -15979,6 +16103,14 @@
     "record": "med:sepsis"
    },
    {
+    "claim": "slapped-cheek-syndrome-nhs-c8",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "slapped-cheek-syndrome-nhs-c13",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
     "claim": "sth-c4-children",
     "record": "med:soil-transmitted-helminth-who"
    },
@@ -16369,6 +16501,10 @@
    {
     "claim": "psn-gene",
     "record": "med:progressive-supranuclear-palsy-nhs"
+   },
+   {
+    "claim": "sleepwalking-nhs-c9",
+    "record": "med:sleepwalking-nhs"
    },
    {
     "claim": "afm-c6-age",
@@ -18995,6 +19131,10 @@
     "record": "med:scleroderma-medlineplus"
    },
    {
+    "claim": "sjogrens-syndrome-nhs-c17",
+    "record": "med:sjogrens-syndrome-nhs"
+   },
+   {
     "claim": "ejac-c1-define",
     "record": "med:ejaculation-problems-nhs"
    },
@@ -19211,6 +19351,10 @@
    {
     "claim": "hdd-c2-causes",
     "record": "med:hearing-disorders-and-deafness-medlineplus"
+   },
+   {
+    "claim": "sinusitis-nhs-c9",
+    "record": "med:sinusitis-nhs"
    },
    {
     "claim": "hi2-risk",
@@ -20165,6 +20309,10 @@
    {
     "claim": "pso-g-not-covered-phase3",
     "record": "med:psoriasis"
+   },
+   {
+    "claim": "skin-pigmentation-disorders-medlineplus-c5",
+    "record": "med:skin-pigmentation-disorders-medlineplus"
    },
    {
     "claim": "eard-c6-shape",
@@ -21215,6 +21363,10 @@
     "record": "med:scleroderma-nhs"
    },
    {
+    "claim": "sjogrens-syndrome-nhs-c14",
+    "record": "med:sjogrens-syndrome-nhs"
+   },
+   {
     "claim": "gon-m-spread",
     "record": "med:gonorrhea-medlineplus"
    },
@@ -22187,6 +22339,10 @@
    {
     "claim": "scleroderma-nhs-c19",
     "record": "med:scleroderma-nhs"
+   },
+   {
+    "claim": "sjogrens-syndrome-nhs-c17",
+    "record": "med:sjogrens-syndrome-nhs"
    },
    {
     "claim": "chl-c5-young",
@@ -24368,6 +24524,60 @@
    "title": "Scars"
   },
   {
+   "claims": 13,
+   "file": "research/records/dermatology/med-skin-abscess-nhs.json",
+   "folder": "dermatology",
+   "id": "med:skin-abscess-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Skin abscess"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dermatology/med-skin-aging-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:skin-aging-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Skin aging"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/dermatology/med-skin-conditions-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:skin-conditions-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Skin conditions"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/dermatology/med-skin-cyst-nhs.json",
+   "folder": "dermatology",
+   "id": "med:skin-cyst-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Skin cyst"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/dermatology/med-skin-pigmentation-disorders-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:skin-pigmentation-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Skin pigmentation disorders"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/dermatology/med-skin-tags-nhs.json",
+   "folder": "dermatology",
+   "id": "med:skin-tags-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Skin tags"
+  },
+  {
    "claims": 9,
    "file": "research/records/dermatology/med-tungiasis-who.json",
    "folder": "dermatology",
@@ -24615,6 +24825,15 @@
    "file": "research/records/ear-nose-throat/med-sinusitis-medlineplus.json",
    "folder": "ear-nose-throat",
    "id": "med:sinusitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sinusitis"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/ear-nose-throat/med-sinusitis-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:sinusitis-nhs",
    "proposed_folder": null,
    "sources": 1,
    "title": "Sinusitis"
@@ -29372,6 +29591,24 @@
    "title": "Shingles (herpes zoster) (WHO fact sheet)"
   },
   {
+   "claims": 15,
+   "file": "research/records/infectious-disease/med-skin-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:skin-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Skin infections"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/infectious-disease/med-slapped-cheek-syndrome-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:slapped-cheek-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Slapped cheek syndrome"
+  },
+  {
    "claims": 7,
    "file": "research/records/infectious-disease/med-soil-transmitted-helminth-who.json",
    "folder": "infectious-disease",
@@ -32036,6 +32273,15 @@
    "title": "Seizures"
   },
   {
+   "claims": 13,
+   "file": "research/records/neurological/med-sleepwalking-nhs.json",
+   "folder": "neurological",
+   "id": "med:sleepwalking-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sleepwalking"
+  },
+  {
    "claims": 6,
    "file": "research/records/neurological/med-subarachnoid-haemorrhage.json",
    "folder": "neurological",
@@ -34655,6 +34901,24 @@
    "title": "Scleroderma"
   },
   {
+   "claims": 22,
+   "file": "research/records/rheumatology/med-sjogrens-disease-medlineplus.json",
+   "folder": "rheumatology",
+   "id": "med:sjogrens-disease-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sjögren's disease"
+  },
+  {
+   "claims": 19,
+   "file": "research/records/rheumatology/med-sjogrens-syndrome-nhs.json",
+   "folder": "rheumatology",
+   "id": "med:sjogrens-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sjögren's syndrome"
+  },
+  {
    "claims": 8,
    "file": "research/records/rheumatology/med-temporal-arteritis-nhs.json",
    "folder": "rheumatology",
@@ -36065,6 +36329,10 @@
     "record": "med:moles-medlineplus-nhs"
    },
    {
+    "claim": "skin-tags-nhs-c11",
+    "record": "med:skin-tags-nhs"
+   },
+   {
     "claim": "chs-c7-packing",
     "record": "med:cholesteatoma-nhs"
    },
@@ -36533,6 +36801,10 @@
    {
     "claim": "ra-itch",
     "record": "med:rashes-medlineplus"
+   },
+   {
+    "claim": "skin-pigmentation-disorders-medlineplus-c9",
+    "record": "med:skin-pigmentation-disorders-medlineplus"
    },
    {
     "claim": "ibs-c6-mites",
@@ -38847,6 +39119,10 @@
     "record": "med:shingles-nhs"
    },
    {
+    "claim": "slapped-cheek-syndrome-nhs-c3",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -39101,6 +39377,10 @@
     "record": "med:scabies-medlineplus-nhs-who"
    },
    {
+    "claim": "skin-conditions-medlineplus-c2",
+    "record": "med:skin-conditions-medlineplus"
+   },
+   {
     "claim": "tun-c2-symptoms",
     "record": "med:tungiasis-who"
    },
@@ -39155,6 +39435,10 @@
    {
     "claim": "sh-c5-symptoms",
     "record": "med:shingles-who"
+   },
+   {
+    "claim": "skin-infections-medlineplus-c8",
+    "record": "med:skin-infections-medlineplus"
    },
    {
     "claim": "por-skin",
@@ -39509,6 +39793,14 @@
    {
     "claim": "lipo-n-scan",
     "record": "med:lipoma-nhs"
+   },
+   {
+    "claim": "skin-abscess-nhs-c2",
+    "record": "med:skin-abscess-nhs"
+   },
+   {
+    "claim": "skin-abscess-nhs-c4",
+    "record": "med:skin-abscess-nhs"
    },
    {
     "claim": "ibs-c3-symptoms",
@@ -40021,6 +40313,10 @@
     "record": "med:psoriasis"
    },
    {
+    "claim": "skin-abscess-nhs-c7",
+    "record": "med:skin-abscess-nhs"
+   },
+   {
     "claim": "tun-c2-symptoms",
     "record": "med:tungiasis-who"
    },
@@ -40491,6 +40787,14 @@
    {
     "claim": "sh-c5-symptoms",
     "record": "med:shingles-who"
+   },
+   {
+    "claim": "skin-infections-medlineplus-c8",
+    "record": "med:skin-infections-medlineplus"
+   },
+   {
+    "claim": "slapped-cheek-syndrome-nhs-c8",
+    "record": "med:slapped-cheek-syndrome-nhs"
    },
    {
     "claim": "tri-c6-nhs-symptoms",
@@ -41513,6 +41817,14 @@
     "record": "med:scleroderma-medlineplus"
    },
    {
+    "claim": "sjogrens-disease-medlineplus-c19",
+    "record": "med:sjogrens-disease-medlineplus"
+   },
+   {
+    "claim": "sjogrens-syndrome-nhs-c10",
+    "record": "med:sjogrens-syndrome-nhs"
+   },
+   {
     "claim": "tar-n-pmr",
     "record": "med:temporal-arteritis-nhs"
    },
@@ -42289,6 +42601,34 @@
     "record": "med:shingles-who"
    },
    {
+    "claim": "slapped-cheek-syndrome-nhs-c3",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "slapped-cheek-syndrome-nhs-c4",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "slapped-cheek-syndrome-nhs-c5",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "slapped-cheek-syndrome-nhs-c6",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "slapped-cheek-syndrome-nhs-c7",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "slapped-cheek-syndrome-nhs-c12",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
+    "claim": "slapped-cheek-syndrome-nhs-coverage",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -42579,6 +42919,10 @@
     "record": "med:scarlet-fever-nhs"
    },
    {
+    "claim": "slapped-cheek-syndrome-nhs-c3",
+    "record": "med:slapped-cheek-syndrome-nhs"
+   },
+   {
     "claim": "st-c3-strep-tests",
     "record": "med:sore-throat-acute"
    },
@@ -42635,6 +42979,10 @@
    {
     "claim": "ra-tx",
     "record": "med:rashes-medlineplus"
+   },
+   {
+    "claim": "skin-abscess-nhs-c2",
+    "record": "med:skin-abscess-nhs"
    },
    {
     "claim": "most-n-symp",
@@ -42803,6 +43151,10 @@
    {
     "claim": "mn-other",
     "record": "med:mumps-nhs"
+   },
+   {
+    "claim": "skin-infections-medlineplus-c8",
+    "record": "med:skin-infections-medlineplus"
    },
    {
     "claim": "cbr-c4-mucus",
@@ -49005,6 +49357,10 @@
     "record": "med:pneumocystis-infections-medlineplus"
    },
    {
+    "claim": "skin-infections-medlineplus-c10",
+    "record": "med:skin-infections-medlineplus"
+   },
+   {
     "claim": "tb-c6-diagnosis",
     "record": "med:tuberculosis"
    },
@@ -49469,6 +49825,10 @@
     "record": "med:meningitis-medlineplus"
    },
    {
+    "claim": "skin-infections-medlineplus-c11",
+    "record": "med:skin-infections-medlineplus"
+   },
+   {
     "claim": "kt-c5-gfr",
     "record": "med:kidney-tests-medlineplus"
    },
@@ -49799,6 +50159,14 @@
    {
     "claim": "cb-c4-dx",
     "record": "med:chromoblastomycosis-who"
+   },
+   {
+    "claim": "skin-infections-medlineplus-c9",
+    "record": "med:skin-infections-medlineplus"
+   },
+   {
+    "claim": "skin-infections-medlineplus-c10",
+    "record": "med:skin-infections-medlineplus"
    },
    {
     "claim": "spo-c6-diagnosis",
@@ -50893,6 +51261,18 @@
    {
     "claim": "pg-tx",
     "record": "med:pyoderma-gangrenosum-nhs"
+   },
+   {
+    "claim": "skin-abscess-nhs-c8",
+    "record": "med:skin-abscess-nhs"
+   },
+   {
+    "claim": "skin-abscess-nhs-c9",
+    "record": "med:skin-abscess-nhs"
+   },
+   {
+    "claim": "skin-abscess-nhs-coverage",
+    "record": "med:skin-abscess-nhs"
    },
    {
     "claim": "ei-m-treat",
@@ -53967,6 +54347,18 @@
     "record": "med:pyoderma-gangrenosum-nhs"
    },
    {
+    "claim": "skin-abscess-nhs-c8",
+    "record": "med:skin-abscess-nhs"
+   },
+   {
+    "claim": "skin-abscess-nhs-c9",
+    "record": "med:skin-abscess-nhs"
+   },
+   {
+    "claim": "skin-tags-nhs-c10",
+    "record": "med:skin-tags-nhs"
+   },
+   {
     "claim": "chs-c4-surgery",
     "record": "med:cholesteatoma-nhs"
    },
@@ -54017,6 +54409,14 @@
    {
     "claim": "otosclerosis-nhs-coverage",
     "record": "med:otosclerosis-nhs"
+   },
+   {
+    "claim": "sinusitis-nhs-c12",
+    "record": "med:sinusitis-nhs"
+   },
+   {
+    "claim": "sinusitis-nhs-coverage",
+    "record": "med:sinusitis-nhs"
    },
    {
     "claim": "burns-medlineplus-coverage",

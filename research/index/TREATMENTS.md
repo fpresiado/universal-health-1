@@ -74,7 +74,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-ab`
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 
-## antibiotics (137 claims)
+## antibiotics (140 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-prev`
 - `med:rheumatic-fever-nhs` / `rf-return`
@@ -89,6 +89,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pompholyx-nhs` / `pom-infect`
 - `med:pompholyx-nhs` / `pompholyx-nhs-coverage`
 - `med:pyoderma-gangrenosum-nhs` / `pg-tx`
+- `med:skin-abscess-nhs` / `skin-abscess-nhs-c8`
+- `med:skin-abscess-nhs` / `skin-abscess-nhs-c9`
+- `med:skin-abscess-nhs` / `skin-abscess-nhs-coverage`
 - `med:ear-infections-medlineplus-nhs` / `ei-m-treat`
 - `med:labyrinthitis-nhs` / `lab-n-viral`
 - `med:mastoiditis-nhs` / `most-n-treat`
@@ -848,7 +851,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (327 claims)
+## surgery (332 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -890,6 +893,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pilonidal-sinus-nhs` / `pil-excision`
 - `med:pilonidal-sinus-nhs` / `pilonidal-sinus-nhs-coverage`
 - `med:pyoderma-gangrenosum-nhs` / `pg-tx`
+- `med:skin-abscess-nhs` / `skin-abscess-nhs-c8`
+- `med:skin-abscess-nhs` / `skin-abscess-nhs-c9`
+- `med:skin-tags-nhs` / `skin-tags-nhs-c10`
 - `med:cholesteatoma-nhs` / `chs-c4-surgery`
 - `med:cholesteatoma-nhs` / `chs-c6-hearing`
 - `med:ear-infections-medlineplus-nhs` / `ei-m-tubes`
@@ -903,6 +909,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:otosclerosis-nhs` / `ot-treat`
 - `med:otosclerosis-nhs` / `ot-surg`
 - `med:otosclerosis-nhs` / `otosclerosis-nhs-coverage`
+- `med:sinusitis-nhs` / `sinusitis-nhs-c12`
+- `med:sinusitis-nhs` / `sinusitis-nhs-coverage`
 - `med:burns-medlineplus` / `burns-medlineplus-coverage`
 - `med:diabetes-medicines` / `dm-c2-treat`
 - `med:obesity-adults` / `obA-c3-surgery-threshold`

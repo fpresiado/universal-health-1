@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (75 claims)
+## 111 (79 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -16,6 +16,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labyrinthitis-nhs` / `lab-n-urgent`
 - `med:laryngitis-nhs` / `lar-n-111`
 - `med:mastoiditis-nhs` / `most-n-urgent`
+- `med:sinusitis-nhs` / `sinusitis-nhs-c11`
+- `med:sinusitis-nhs` / `sinusitis-nhs-coverage`
 - `med:concussion-nhs` / `concussion-nhs-coverage`
 - `med:eye-injuries-nhs` / `ei-n-gp`
 - `med:diabetes-type-2` / `t2d-c9-emergency`
@@ -45,6 +47,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:necrotising-fasciitis-nhs` / `necrotising-fasciitis-nhs-coverage`
 - `med:shingles-nhs` / `shingles-nhs-c2`
 - `med:shingles-nhs` / `shingles-nhs-c14`
+- `med:slapped-cheek-syndrome-nhs` / `slapped-cheek-syndrome-nhs-c10`
+- `med:slapped-cheek-syndrome-nhs` / `slapped-cheek-syndrome-nhs-coverage`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c6-urgent`
 - `med:kidney-infection-nhs` / `ki-n-111`
