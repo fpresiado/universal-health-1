@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "f674fa8",
+ "generated_from_commit": "506ea4e",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8470,8 +8470,10 @@
    "slug": "thrombophilia",
    "name": "Thrombophilia",
    "url": "https://www.nhs.uk/conditions/thrombophilia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:thrombophilia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8482,8 +8484,10 @@
    "slug": "thrush-in-men-and-women",
    "name": "Thrush in men and women",
    "url": "https://www.nhs.uk/conditions/thrush-in-men-and-women/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:thrush-in-men-and-women-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8510,8 +8514,10 @@
    "slug": "tick-borne-encephalitis",
    "name": "Tick-borne encephalitis (TBE)",
    "url": "https://www.nhs.uk/conditions/tick-borne-encephalitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tick-borne-encephalitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8522,8 +8528,10 @@
    "slug": "tics",
    "name": "Tics",
    "url": "https://www.nhs.uk/conditions/tics/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tics-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8534,8 +8542,10 @@
    "slug": "tinnitus",
    "name": "Tinnitus",
    "url": "https://www.nhs.uk/conditions/tinnitus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tinnitus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8546,8 +8556,10 @@
    "slug": "tongue-tie",
    "name": "Tongue-tie",
    "url": "https://www.nhs.uk/conditions/tongue-tie/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tongue-tie-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13343,7 +13355,8 @@
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
-    "med:shoulder-injuries-and-disorders-medlineplus"
+    "med:shoulder-injuries-and-disorders-medlineplus",
+    "med:toe-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -17954,7 +17967,8 @@
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
-    "med:shoulder-injuries-and-disorders-medlineplus"
+    "med:shoulder-injuries-and-disorders-medlineplus",
+    "med:toe-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18531,7 +18545,8 @@
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
-    "med:shoulder-injuries-and-disorders-medlineplus"
+    "med:shoulder-injuries-and-disorders-medlineplus",
+    "med:toe-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18836,7 +18851,8 @@
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
-    "med:shoulder-injuries-and-disorders-medlineplus"
+    "med:shoulder-injuries-and-disorders-medlineplus",
+    "med:toe-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -24553,7 +24569,8 @@
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
-    "med:shoulder-injuries-and-disorders-medlineplus"
+    "med:shoulder-injuries-and-disorders-medlineplus",
+    "med:toe-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -25305,8 +25322,10 @@
    "slug": "thyroidtests",
    "name": "Thyroid Tests",
    "url": "https://medlineplus.gov/thyroidtests.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:thyroid-tests-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25331,8 +25350,10 @@
    "slug": "tineainfections",
    "name": "Tinea Infections",
    "url": "https://medlineplus.gov/tineainfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tinea-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25397,23 +25418,12 @@
    "slug": "toeinjuriesanddisorders",
    "name": "Toe Injuries and Disorders",
    "url": "https://medlineplus.gov/toeinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus",
-    "med:chest-injuries-and-disorders-medlineplus",
-    "med:elbow-injuries-and-disorders-medlineplus",
-    "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus",
-    "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus",
-    "med:neck-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus",
-    "med:shoulder-injuries-and-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:toe-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -25422,8 +25432,10 @@
    "slug": "tonguedisorders",
    "name": "Tongue Disorders",
    "url": "https://medlineplus.gov/tonguedisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tongue-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26467,7 +26479,8 @@
     "med:leg-injuries-and-disorders-medlineplus",
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
-    "med:shoulder-injuries-and-disorders-medlineplus"
+    "med:shoulder-injuries-and-disorders-medlineplus",
+    "med:toe-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"

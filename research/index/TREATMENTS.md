@@ -891,7 +891,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (359 claims)
+## surgery (363 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -932,6 +932,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:leukoplakia-nhs` / `leukoplakia-nhs-coverage`
 - `med:noma-who` / `noma-who-coverage`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-specialist`
+- `med:tongue-tie-nhs` / `tongue-tie-nhs-c6`
+- `med:tongue-tie-nhs` / `tongue-tie-nhs-c7`
+- `med:tongue-tie-nhs` / `tongue-tie-nhs-coverage`
 - `med:birthmarks-medlineplus-nhs` / `bm-mp-c4-treat`
 - `med:moles-medlineplus-nhs` / `mole-n-treat`
 - `med:pilonidal-sinus-nhs` / `pil-excision`
@@ -1098,6 +1101,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tendonitis-nhs` / `tendonitis-nhs-c15`
 - `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c2`
 - `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c10`
+- `med:toe-injuries-and-disorders-medlineplus` / `toe-injuries-and-disorders-medlineplus-c6`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `cmt-m-c6-treat`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c5-surgery`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c10-surgery`
@@ -1348,7 +1352,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cervical-cancer` / `cc-c4-nhs-prevention`
 - `med:cervical-cancer-screening-medlineplus` / `cervical-cancer-screening-medlineplus-coverage`
 
-## vaccine (94 claims)
+## vaccine (97 claims)
 - `med:toddler-health` / `toddler-health-coverage`
 - `med:animal-bites` / `ab2-c5-rabies`
 - `med:animal-bites` / `animal-bites-coverage`
@@ -1431,6 +1435,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:shingles-who` / `shingles-who-coverage`
 - `med:smallpox-medlineplus` / `smallpox-medlineplus-c8`
 - `med:smallpox-medlineplus` / `smallpox-medlineplus-c9`
+- `med:tick-borne-encephalitis-nhs` / `tick-borne-encephalitis-nhs-c14`
+- `med:tick-borne-encephalitis-nhs` / `tick-borne-encephalitis-nhs-c16`
+- `med:tick-borne-encephalitis-nhs` / `tick-borne-encephalitis-nhs-coverage`
 - `med:tuberculosis` / `tb-c8-prevention-vaccine`
 - `med:typhoid` / `typ-c3-vaccine`
 - `med:west-nile-virus-medlineplus-who` / `wnv-c8-notreat`

@@ -7401,6 +7401,16 @@
    "title": "Throat cancer (MedlinePlus)"
   },
   {
+   "file": "research/records/heart-and-circulation/med-thrombophilia-nhs.json",
+   "record": "med:thrombophilia-nhs",
+   "title": "Thrombophilia"
+  },
+  {
+   "file": "research/records/infectious-disease/med-thrush-in-men-and-women-nhs.json",
+   "record": "med:thrush-in-men-and-women-nhs",
+   "title": "Thrush in men and women"
+  },
+  {
    "file": "research/records/oncology/med-thymus-cancer-medlineplus.json",
    "record": "med:thymus-cancer-medlineplus",
    "title": "Thymus cancer (MedlinePlus)"
@@ -7411,14 +7421,39 @@
    "title": "Thyroid cancer (MedlinePlus)"
   },
   {
+   "file": "research/records/endocrinology/med-thyroid-tests-medlineplus.json",
+   "record": "med:thyroid-tests-medlineplus",
+   "title": "Thyroid tests"
+  },
+  {
    "file": "research/records/emergency-injury/med-tick-bites.json",
    "record": "med:tick-bites",
    "title": "Tick bites"
   },
   {
+   "file": "research/records/infectious-disease/med-tick-borne-encephalitis-nhs.json",
+   "record": "med:tick-borne-encephalitis-nhs",
+   "title": "Tick-borne encephalitis"
+  },
+  {
+   "file": "research/records/neurological/med-tics-nhs.json",
+   "record": "med:tics-nhs",
+   "title": "Tics"
+  },
+  {
    "file": "research/records/mens-health/med-tight-foreskin-phimosis-nhs.json",
    "record": "med:tight-foreskin-phimosis-nhs",
    "title": "Tight foreskin (phimosis) (NHS)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-tinea-infections-medlineplus.json",
+   "record": "med:tinea-infections-medlineplus",
+   "title": "Tinea infections"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-tinnitus-nhs.json",
+   "record": "med:tinnitus-nhs",
+   "title": "Tinnitus"
   },
   {
    "file": "research/records/mental-health/med-tobacco-use.json",
@@ -7439,6 +7474,21 @@
    "file": "research/records/nutrition/med-toddler-nutrition.json",
    "record": "med:toddler-nutrition",
    "title": "Toddler nutrition"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-toe-injuries-and-disorders-medlineplus.json",
+   "record": "med:toe-injuries-and-disorders-medlineplus",
+   "title": "Toe injuries and disorders"
+  },
+  {
+   "file": "research/records/dental-oral-health/med-tongue-disorders-medlineplus.json",
+   "record": "med:tongue-disorders-medlineplus",
+   "title": "Tongue disorders"
+  },
+  {
+   "file": "research/records/dental-oral-health/med-tongue-tie-nhs.json",
+   "record": "med:tongue-tie-nhs",
+   "title": "Tongue-tie"
   },
   {
    "file": "research/records/ear-nose-throat/med-tonsillitis-nhs.json",
@@ -10396,6 +10446,36 @@
    "shared_sources": []
   },
   {
+   "a": "med:thrush-in-men-and-women-nhs",
+   "b": "med:oral-thrush-nhs",
+   "reason": "related topic; cross-reference only (X-419)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:thyroid-tests-medlineplus",
+   "b": "med:laboratory-tests-medlineplus",
+   "reason": "related topic; cross-reference only (X-418)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:tick-borne-encephalitis-nhs",
+   "b": "med:encephalitis-medlineplus-nhs",
+   "reason": "related topic; cross-reference only (X-420)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:toe-injuries-and-disorders-medlineplus",
+   "b": "med:ankle-injuries-medlineplus",
+   "reason": "related topic; cross-reference only (X-422)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:tongue-disorders-medlineplus",
+   "b": "med:tongue-tie-nhs",
+   "reason": "related topic; cross-reference only (X-421)",
+   "shared_sources": []
+  },
+  {
    "a": "med:urinary-incontinence-nhs",
    "b": "med:bowel-incontinence-nhs",
    "reason": "related topic; cross-reference only (X-165)",
@@ -12023,7 +12103,9 @@
    "med:sealant-versus-fluoride-varnish",
    "med:sugars-dental-caries-who",
    "med:temporomandibular-disorder-nhs",
-   "med:temporomandibular-disorders-medlineplus"
+   "med:temporomandibular-disorders-medlineplus",
+   "med:tongue-disorders-medlineplus",
+   "med:tongue-tie-nhs"
   ],
   "dermatology": [
    "med:acanthosis-nigricans-nhs",
@@ -12129,6 +12211,7 @@
    "med:sinusitis-nhs",
    "med:sore-throat-medlineplus",
    "med:taste-and-smell-disorders-medlineplus",
+   "med:tinnitus-nhs",
    "med:tonsillitis-nhs"
   ],
   "emergency-injury": [
@@ -12229,7 +12312,8 @@
    "med:islet-cell-transplantation-medlineplus",
    "med:low-blood-sugar-hypoglycaemia-nhs",
    "med:parathyroid-disorders-medlineplus",
-   "med:phaeochromocytoma-nhs"
+   "med:phaeochromocytoma-nhs",
+   "med:thyroid-tests-medlineplus"
   ],
   "environmental-health": [
    "med:air-pollution-medlineplus",
@@ -12484,7 +12568,8 @@
    "med:pulmonary-hypertension-medlineplus",
    "med:pulmonary-hypertension-nhs",
    "med:raynaud-phenomenon-medlineplus",
-   "med:raynauds-nhs"
+   "med:raynauds-nhs",
+   "med:thrombophilia-nhs"
   ],
   "immunisation": [
    "med:childhood-immunisation-schedules",
@@ -12715,6 +12800,9 @@
    "med:taeniasis-cysticercosis-who",
    "med:tetanus-medlineplus",
    "med:threadworms-nhs",
+   "med:thrush-in-men-and-women-nhs",
+   "med:tick-borne-encephalitis-nhs",
+   "med:tinea-infections-medlineplus",
    "med:toxic-shock-syndrome",
    "med:trichomoniasis-medlineplus-nhs-who",
    "med:trypanosomiasis-human-african-who",
@@ -12973,7 +13061,8 @@
    "med:tendonitis-nhs",
    "med:tennis-elbow-nhs",
    "med:thoracic-outlet-syndrome-medlineplus",
-   "med:thoracic-outlet-syndrome-nhs"
+   "med:thoracic-outlet-syndrome-nhs",
+   "med:toe-injuries-and-disorders-medlineplus"
   ],
   "neurological": [
    "med:alzheimers-disease",
@@ -13046,7 +13135,8 @@
    "med:stuttering-medlineplus",
    "med:subarachnoid-haemorrhage",
    "med:subdural-haematoma-nhs",
-   "med:syringomyelia-medlineplus"
+   "med:syringomyelia-medlineplus",
+   "med:tics-nhs"
   ],
   "neurology": [
    "med:acoustic-neuroma-medlineplus",
@@ -15005,6 +15095,10 @@
     "record": "med:cardiovascular-diseases-overview"
    },
    {
+    "claim": "tongue-tie-nhs-c4",
+    "record": "med:tongue-tie-nhs"
+   },
+   {
     "claim": "acn-g-not-covered-phase3",
     "record": "med:acne"
    },
@@ -15857,6 +15951,10 @@
    {
     "claim": "sdc-c2-children",
     "record": "med:sugars-dental-caries-who"
+   },
+   {
+    "claim": "tongue-tie-nhs-c6",
+    "record": "med:tongue-tie-nhs"
    },
    {
     "claim": "acn-g-not-covered-phase3",
@@ -18493,6 +18591,18 @@
     "record": "med:knocked-out-tooth-nhs"
    },
    {
+    "claim": "tongue-tie-nhs-c4",
+    "record": "med:tongue-tie-nhs"
+   },
+   {
+    "claim": "tongue-tie-nhs-c6",
+    "record": "med:tongue-tie-nhs"
+   },
+   {
+    "claim": "tongue-tie-nhs-c7",
+    "record": "med:tongue-tie-nhs"
+   },
+   {
     "claim": "ae-c1-definition",
     "record": "med:atopic-eczema"
    },
@@ -20357,6 +20467,10 @@
     "record": "med:rett-syndrome-nhs"
    },
    {
+    "claim": "tongue-tie-nhs-c6",
+    "record": "med:tongue-tie-nhs"
+   },
+   {
     "claim": "p3-not-covered-a6",
     "record": "med:acne"
    },
@@ -21545,6 +21659,18 @@
    {
     "claim": "eth-m-abort",
     "record": "med:medical-ethics-medlineplus"
+   },
+   {
+    "claim": "thrombophilia-nhs-c12",
+    "record": "med:thrombophilia-nhs"
+   },
+   {
+    "claim": "thrombophilia-nhs-c13",
+    "record": "med:thrombophilia-nhs"
+   },
+   {
+    "claim": "thrombophilia-nhs-coverage",
+    "record": "med:thrombophilia-nhs"
    },
    {
     "claim": "fs-c3-risk",
@@ -25233,6 +25359,24 @@
   },
   {
    "claims": 7,
+   "file": "research/records/dental-oral-health/med-tongue-disorders-medlineplus.json",
+   "folder": "dental-oral-health",
+   "id": "med:tongue-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tongue disorders"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dental-oral-health/med-tongue-tie-nhs.json",
+   "folder": "dental-oral-health",
+   "id": "med:tongue-tie-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tongue-tie"
+  },
+  {
+   "claims": 7,
    "file": "research/records/dermatology/med-acanthosis-nigricans-nhs.json",
    "folder": "dermatology",
    "id": "med:acanthosis-nigricans-nhs",
@@ -26142,6 +26286,15 @@
   },
   {
    "claims": 12,
+   "file": "research/records/ear-nose-throat/med-tinnitus-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:tinnitus-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tinnitus"
+  },
+  {
+   "claims": 12,
    "file": "research/records/ear-nose-throat/med-tonsillitis-nhs.json",
    "folder": "ear-nose-throat",
    "id": "med:tonsillitis-nhs",
@@ -26976,6 +27129,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Phaeochromocytoma (NHS)"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/endocrinology/med-thyroid-tests-medlineplus.json",
+   "folder": "endocrinology",
+   "id": "med:thyroid-tests-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Thyroid tests"
   },
   {
    "claims": 6,
@@ -29075,6 +29237,15 @@
    "title": "Raynaud's (NHS)"
   },
   {
+   "claims": 14,
+   "file": "research/records/heart-and-circulation/med-thrombophilia-nhs.json",
+   "folder": "heart-and-circulation",
+   "id": "med:thrombophilia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Thrombophilia"
+  },
+  {
    "claims": 3,
    "file": "research/records/immunisation/med-childhood-immunisation-schedules.json",
    "folder": "immunisation",
@@ -31071,6 +31242,33 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Threadworms"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/infectious-disease/med-thrush-in-men-and-women-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:thrush-in-men-and-women-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Thrush in men and women"
+  },
+  {
+   "claims": 19,
+   "file": "research/records/infectious-disease/med-tick-borne-encephalitis-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:tick-borne-encephalitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tick-borne encephalitis"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/infectious-disease/med-tinea-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:tinea-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tinea infections"
   },
   {
    "claims": 4,
@@ -33260,6 +33458,15 @@
    "title": "Thoracic outlet syndrome"
   },
   {
+   "claims": 7,
+   "file": "research/records/musculoskeletal/med-toe-injuries-and-disorders-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:toe-injuries-and-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Toe injuries and disorders"
+  },
+  {
    "claims": 4,
    "file": "research/records/neurological/med-alzheimers-disease.json",
    "folder": "neurological",
@@ -33897,6 +34104,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Syringomyelia"
+  },
+  {
+   "claims": 18,
+   "file": "research/records/neurological/med-tics-nhs.json",
+   "folder": "neurological",
+   "id": "med:tics-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tics"
   },
   {
    "claims": 8,
@@ -39627,6 +39843,14 @@
     "record": "med:impetigo-medlineplus-nhs"
    },
    {
+    "claim": "thrush-in-men-and-women-nhs-c2",
+    "record": "med:thrush-in-men-and-women-nhs"
+   },
+   {
+    "claim": "thrush-in-men-and-women-nhs-c3",
+    "record": "med:thrush-in-men-and-women-nhs"
+   },
+   {
     "claim": "tri-c2-symptoms",
     "record": "med:trichomoniasis-medlineplus-nhs-who"
    },
@@ -41235,6 +41459,10 @@
     "record": "med:skin-infections-medlineplus"
    },
    {
+    "claim": "tinea-infections-medlineplus-c6",
+    "record": "med:tinea-infections-medlineplus"
+   },
+   {
     "claim": "por-skin",
     "record": "med:porphyria-medlineplus"
    },
@@ -42127,6 +42355,10 @@
     "record": "med:temporomandibular-disorders-medlineplus"
    },
    {
+    "claim": "tongue-disorders-medlineplus-c1",
+    "record": "med:tongue-disorders-medlineplus"
+   },
+   {
     "claim": "ak-c4-treat",
     "record": "med:actinic-keratoses-nhs"
    },
@@ -42497,6 +42729,10 @@
    {
     "claim": "rn-sym",
     "record": "med:raynauds-nhs"
+   },
+   {
+    "claim": "thrombophilia-nhs-c2",
+    "record": "med:thrombophilia-nhs"
    },
    {
     "claim": "pol-mild",
@@ -43377,6 +43613,10 @@
    {
     "claim": "thoracic-outlet-syndrome-nhs-c9",
     "record": "med:thoracic-outlet-syndrome-nhs"
+   },
+   {
+    "claim": "toe-injuries-and-disorders-medlineplus-c4",
+    "record": "med:toe-injuries-and-disorders-medlineplus"
    },
    {
     "claim": "chi-m-c3-symptoms",
@@ -44667,6 +44907,18 @@
     "record": "med:staphylococcal-infections-medlineplus"
    },
    {
+    "claim": "thrush-in-men-and-women-nhs-c3",
+    "record": "med:thrush-in-men-and-women-nhs"
+   },
+   {
+    "claim": "tinea-infections-medlineplus-c4",
+    "record": "med:tinea-infections-medlineplus"
+   },
+   {
+    "claim": "tinea-infections-medlineplus-c7",
+    "record": "med:tinea-infections-medlineplus"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -45007,6 +45259,10 @@
     "record": "med:heart-failure"
    },
    {
+    "claim": "tongue-disorders-medlineplus-c2",
+    "record": "med:tongue-disorders-medlineplus"
+   },
+   {
     "claim": "ae-c1-definition",
     "record": "med:atopic-eczema"
    },
@@ -45133,6 +45389,10 @@
    {
     "claim": "oed-c4-advice",
     "record": "med:oedema-nhs"
+   },
+   {
+    "claim": "thrombophilia-nhs-c2",
+    "record": "med:thrombophilia-nhs"
    },
    {
     "claim": "ang-c1-definition",
@@ -45563,6 +45823,10 @@
    {
     "claim": "mig-c3-symptoms-phases",
     "record": "med:migraine"
+   },
+   {
+    "claim": "tics-nhs-c12",
+    "record": "med:tics-nhs"
    },
    {
     "claim": "all-c4-symptoms",
@@ -51899,6 +52163,14 @@
     "record": "med:diabetes-insipidus-medlineplus-nhs"
    },
    {
+    "claim": "thyroid-tests-medlineplus-c4",
+    "record": "med:thyroid-tests-medlineplus"
+   },
+   {
+    "claim": "thyroid-tests-medlineplus-c5",
+    "record": "med:thyroid-tests-medlineplus"
+   },
+   {
     "claim": "re-tx-assess",
     "record": "med:radiation-exposure-medlineplus"
    },
@@ -52841,6 +53113,10 @@
     "record": "med:hyperparathyroidism-nhs"
    },
    {
+    "claim": "thyroid-tests-medlineplus-c6",
+    "record": "med:thyroid-tests-medlineplus"
+   },
+   {
     "claim": "gs-nice-investigation",
     "record": "med:gallstones"
    },
@@ -52855,6 +53131,10 @@
    {
     "claim": "dvt-c3-ultrasound",
     "record": "med:deep-vein-thrombosis"
+   },
+   {
+    "claim": "thrombophilia-nhs-c4",
+    "record": "med:thrombophilia-nhs"
    },
    {
     "claim": "tb-c6-diagnosis",
@@ -56717,6 +56997,18 @@
     "record": "med:temporomandibular-disorder-nhs"
    },
    {
+    "claim": "tongue-tie-nhs-c6",
+    "record": "med:tongue-tie-nhs"
+   },
+   {
+    "claim": "tongue-tie-nhs-c7",
+    "record": "med:tongue-tie-nhs"
+   },
+   {
+    "claim": "tongue-tie-nhs-coverage",
+    "record": "med:tongue-tie-nhs"
+   },
+   {
     "claim": "bm-mp-c4-treat",
     "record": "med:birthmarks-medlineplus-nhs"
    },
@@ -57379,6 +57671,10 @@
    {
     "claim": "thoracic-outlet-syndrome-nhs-c10",
     "record": "med:thoracic-outlet-syndrome-nhs"
+   },
+   {
+    "claim": "toe-injuries-and-disorders-medlineplus-c6",
+    "record": "med:toe-injuries-and-disorders-medlineplus"
    },
    {
     "claim": "cmt-m-c6-treat",
@@ -58693,6 +58989,18 @@
    {
     "claim": "smallpox-medlineplus-c9",
     "record": "med:smallpox-medlineplus"
+   },
+   {
+    "claim": "tick-borne-encephalitis-nhs-c14",
+    "record": "med:tick-borne-encephalitis-nhs"
+   },
+   {
+    "claim": "tick-borne-encephalitis-nhs-c16",
+    "record": "med:tick-borne-encephalitis-nhs"
+   },
+   {
+    "claim": "tick-borne-encephalitis-nhs-coverage",
+    "record": "med:tick-borne-encephalitis-nhs"
    },
    {
     "claim": "tb-c8-prevention-vaccine",

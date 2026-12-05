@@ -494,13 +494,15 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acute-kidney-injury` / `aki-c4-acei-arb-illness`
 - `med:preterm-labour` / `pl-c3-symptoms`
 
-## discharge (24 claims)
+## discharge (26 claims)
 - `med:mastoiditis-nhs` / `most-n-symp`
 - `med:head-injury` / `hi-c4-coverage`
 - `med:sanitation-who` / `san-c4-wastewater`
 - `med:anal-disorders-medlineplus` / `anal-c2-symptoms`
 - `med:chlamydia-who` / `chl-c2-symptoms`
 - `med:impetigo-medlineplus-nhs` / `imp-m-spread`
+- `med:thrush-in-men-and-women-nhs` / `thrush-in-men-and-women-nhs-c2`
+- `med:thrush-in-men-and-women-nhs` / `thrush-in-men-and-women-nhs-c3`
 - `med:trichomoniasis-medlineplus-nhs-who` / `tri-c2-symptoms`
 - `med:trichomoniasis-medlineplus-nhs-who` / `tri-c6-nhs-symptoms`
 - `med:trichomoniasis-medlineplus-nhs-who` / `tri-c10-who-hiv`
@@ -888,7 +890,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:night-terrors-nightmares-nhs` / `nt-cbt`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 
-## itching (42 claims)
+## itching (43 claims)
 - `med:hay-fever-medlineplus` / `hf-m-sym`
 - `med:cold-sores-medlineplus-nhs` / `cs-n-c7-start`
 - `med:heat-rash-prickly-heat-nhs` / `hr-n-itch`
@@ -915,6 +917,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:shingles-medlineplus` / `shingles-medlineplus-c20`
 - `med:shingles-who` / `sh-c5-symptoms`
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c8`
+- `med:tinea-infections-medlineplus` / `tinea-infections-medlineplus-c6`
 - `med:porphyria-medlineplus` / `por-skin`
 - `med:hearing-loss` / `hl-c3-causes`
 - `med:eye-infections-medlineplus` / `eyei-c4-symptoms`
@@ -1118,7 +1121,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (533 claims)
+## pain (536 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1147,6 +1150,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c9`
 - `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c15`
 - `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c19`
+- `med:tongue-disorders-medlineplus` / `tongue-disorders-medlineplus-c1`
 - `med:actinic-keratoses-nhs` / `ak-c4-treat`
 - `med:blisters-medlineplus-nhs` / `bli-nhs-c5-dressing`
 - `med:erythema-nodosum-nhs` / `en-c4-heal`
@@ -1240,6 +1244,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:peripheral-arterial-disease-pad-nhs` / `peripheral-arterial-disease-pad-nhs-coverage`
 - `med:pulmonary-hypertension-nhs` / `phn-gp`
 - `med:raynauds-nhs` / `rn-sym`
+- `med:thrombophilia-nhs` / `thrombophilia-nhs-c2`
 - `med:polio-and-post-polio-syndrome-medlineplus` / `pol-mild`
 - `med:polio-and-post-polio-syndrome-medlineplus` / `pol-tx`
 - `med:mastocytosis-nhs` / `mast-n-episode`
@@ -1460,6 +1465,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tennis-elbow-nhs` / `tennis-elbow-nhs-c2`
 - `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c4`
 - `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c9`
+- `med:toe-injuries-and-disorders-medlineplus` / `toe-injuries-and-disorders-medlineplus-c4`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c3-symptoms`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c4-meds`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c9-treat`
@@ -1663,7 +1669,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:generalised-anxiety-disorder` / `gad-c3-symptoms`
 - `med:copd` / `copd-c8-emergency`
 
-## rash (138 claims)
+## rash (141 claims)
 - `med:common-infant-and-newborn-problems` / `cin-c1-common`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
 - `med:bullous-pemphigoid-nhs` / `bp-c2-symptoms`
@@ -1785,6 +1791,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:slapped-cheek-syndrome-nhs` / `slapped-cheek-syndrome-nhs-coverage`
 - `med:smallpox-medlineplus` / `smallpox-medlineplus-c5`
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c15`
+- `med:thrush-in-men-and-women-nhs` / `thrush-in-men-and-women-nhs-c3`
+- `med:tinea-infections-medlineplus` / `tinea-infections-medlineplus-c4`
+- `med:tinea-infections-medlineplus` / `tinea-infections-medlineplus-c7`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:typhoid` / `typ-c2-symptoms`
 - `med:zika-virus-medlineplus-nhs-who` / `zika-c4-symptoms`
@@ -1872,10 +1881,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sore-throat-acute` / `st-c3-strep-tests`
 - `med:cold-and-cough-medicines` / `ccm-c1-relief`
 
-## swelling (117 claims)
+## swelling (119 claims)
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:deep-vein-thrombosis-medlineplus` / `dvt-c6-symptoms`
 - `med:heart-failure` / `hf-c4-symptoms`
+- `med:tongue-disorders-medlineplus` / `tongue-disorders-medlineplus-c2`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:erythema-nodosum-nhs` / `en-c4-heal`
 - `med:heat-rash-prickly-heat-nhs` / `hr-n-sym`
@@ -1908,6 +1918,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:oedema-nhs` / `oed-c2-signs`
 - `med:oedema-nhs` / `oed-c3-ease`
 - `med:oedema-nhs` / `oed-c4-advice`
+- `med:thrombophilia-nhs` / `thrombophilia-nhs-c2`
 - `med:angioedema` / `ang-c1-definition`
 - `med:angioedema` / `ang-c3-hives`
 - `med:angioedema` / `ang-c4-treatment`
@@ -1991,7 +2002,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ovarian-cysts-medlineplus` / `oc2-symp`
 - `med:postpartum-care-medlineplus` / `ppc-physical`
 
-## tiredness (35 claims)
+## tiredness (36 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:thalassaemia` / `thal-c3-complications`
@@ -2017,6 +2028,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:polymyalgia-rheumatica-nhs` / `pmrn-other`
 - `med:chronic-fatigue-syndrome-nhs` / `mec-c5-living`
 - `med:migraine` / `mig-c3-symptoms-phases`
+- `med:tics-nhs` / `tics-nhs-c12`
 - `med:acute-lymphocytic-leukaemia-medlineplus` / `all-c4-symptoms`
 - `med:hearing-loss` / `hl-c2-symptoms`
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`

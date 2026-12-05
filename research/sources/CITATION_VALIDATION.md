@@ -2434,3 +2434,31 @@ Scope: the 6 records added in batch 50, 6 unique source URLs. Status by HTTP GET
 | https://www.nhs.uk/conditions/thoracic-outlet-syndrome/ | 200 | 2026-11-12 | nhs JSON-LD dateModified |
 
 Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+## 59. Citation check, GAP2 batch 51 (agent A, 2026-12-05; pin 506ea4e)
+
+Scope: the 4 records added in batch 51, 4 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/thyroidtests.html | 200 | 2023-11-08 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/thrombophilia/ | 200 | 2025-11-14 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/thrush-in-men-and-women/ | 200 | 2025-06-02 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/tick-borne-encephalitis/ | 200 | 2025-11-25 | nhs JSON-LD dateModified |
+
+Result: 4 of 4 URLs HTTP 200, dates recorded. No link failures.
+
+## 60. Citation check, GAP2 batch 52 (agent A, 2026-12-05; pin 506ea4e)
+
+Scope: the 6 records added in batch 52, 6 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/tonguedisorders.html | 200 | 2024-01-09 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/tongue-tie/ | 200 | 2025-06-03 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/tinnitus/ | 200 | 2026-05-06 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/tineainfections.html | 200 | 2024-10-12 | medlineplus 'Last updated' |
+| https://medlineplus.gov/toeinjuriesanddisorders.html | 200 | 2026-08-26 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/tics/ | 200 | 2025-03-24 | nhs JSON-LD dateModified |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.

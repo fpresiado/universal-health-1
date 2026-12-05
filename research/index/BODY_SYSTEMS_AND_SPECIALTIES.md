@@ -144,7 +144,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:spina-bifida-nhs`
 - `med:thalassaemia`
 
-## dental-oral-health (18)
+## dental-oral-health (20)
 - `med:bad-breath-medlineplus`
 - `med:canker-sores-medlineplus`
 - `med:child-dental-health`
@@ -163,6 +163,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sugars-dental-caries-who`
 - `med:temporomandibular-disorder-nhs`
 - `med:temporomandibular-disorders-medlineplus`
+- `med:tongue-disorders-medlineplus`
+- `med:tongue-tie-nhs`
 
 ## dermatology (72)
 - `med:acanthosis-nigricans-nhs`
@@ -238,7 +240,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
-## ear-nose-throat (30)
+## ear-nose-throat (31)
 - `med:adenoids-medlineplus`
 - `med:auditory-processing-disorder-nhs`
 - `med:broken-nose-nhs`
@@ -268,6 +270,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sinusitis-nhs`
 - `med:sore-throat-medlineplus`
 - `med:taste-and-smell-disorders-medlineplus`
+- `med:tinnitus-nhs`
 - `med:tonsillitis-nhs`
 
 ## emergency-injury (45)
@@ -338,7 +341,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:obesity-adults`
 - `med:prediabetes-medlineplus`
 
-## endocrinology (30)
+## endocrinology (31)
 - `med:a1c-medlineplus`
 - `med:acromegaly-nhs`
 - `med:addison-disease-medlineplus`
@@ -369,6 +372,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:low-blood-sugar-hypoglycaemia-nhs`
 - `med:parathyroid-disorders-medlineplus`
 - `med:phaeochromocytoma-nhs`
+- `med:thyroid-tests-medlineplus`
 
 ## environmental-health (11)
 - `med:air-pollution-medlineplus`
@@ -600,7 +604,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:universal-health-coverage-who`
 - `med:urban-health-who`
 
-## heart-and-circulation (23)
+## heart-and-circulation (24)
 - `med:aneurysms-medlineplus`
 - `med:angina-medlineplus-nhs`
 - `med:angioplasty-medlineplus`
@@ -624,6 +628,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:pulmonary-hypertension-nhs`
 - `med:raynaud-phenomenon-medlineplus`
 - `med:raynauds-nhs`
+- `med:thrombophilia-nhs`
 
 ## immunisation (13)
 - `med:childhood-immunisation-schedules`
@@ -661,7 +666,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (204)
+## infectious-disease (207)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -854,6 +859,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:taeniasis-cysticercosis-who`
 - `med:tetanus-medlineplus`
 - `med:threadworms-nhs`
+- `med:thrush-in-men-and-women-nhs`
+- `med:tick-borne-encephalitis-nhs`
+- `med:tinea-infections-medlineplus`
 - `med:toxic-shock-syndrome`
 - `med:trichomoniasis-medlineplus-nhs-who`
 - `med:trypanosomiasis-human-african-who`
@@ -1023,7 +1031,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:phenylketonuria-medlineplus`
 - `med:porphyria-medlineplus`
 
-## musculoskeletal (89)
+## musculoskeletal (90)
 - `med:bakers-cyst-nhs`
 - `med:bone-cyst-nhs`
 - `med:bone-density-medlineplus`
@@ -1113,8 +1121,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tennis-elbow-nhs`
 - `med:thoracic-outlet-syndrome-medlineplus`
 - `med:thoracic-outlet-syndrome-nhs`
+- `med:toe-injuries-and-disorders-medlineplus`
 
-## neurological (71)
+## neurological (72)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -1186,6 +1195,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:subarachnoid-haemorrhage`
 - `med:subdural-haematoma-nhs`
 - `med:syringomyelia-medlineplus`
+- `med:tics-nhs`
 
 ## neurology (10)
 - `med:acoustic-neuroma-medlineplus`

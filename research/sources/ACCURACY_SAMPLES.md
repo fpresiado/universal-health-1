@@ -2098,3 +2098,31 @@ Sample: five claims drawn with seed 50 over the non-coverage claims of the six b
 | 50 | med-tennis-elbow-nhs | tennis-elbow-nhs-c7 | NHS says a person can get tennis elbow if they do activities that involve gripping something and repeatedly twisting the wrist and forearm. | "You can get tennis elbow if you do activities that involve gripping something and repeatedly twisting your wrist and forearm." | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 51. Fidelity sample, GAP2 batch 51 (agent A, 2026-12-05; pin 506ea4e)
+
+Sample: five claims drawn with seed 51 over the non-coverage claims of the batch 51 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 51 | med-thrombophilia-nhs | thrombophilia-nhs-c7 | NHS says if a doctor thinks the overall risk of a blood clot is low, treatment may not be needed. | "If your doctor thinks your overall risk of a blood clot is low, you may not need any treatment." | faithful |
+| 51 | med-tick-borne-encephalitis-nhs | tick-borne-encephalitis-nhs-c18 | NHS says TBE can be life-threatening if it spreads to the brain, and a person who is seriously unwell needs to be treated in hospital. | "Tick-borne encephalitis (TBE) can be life-threatening if it spreads to your brain. You'll need to be treated in hospital if you're seriously unwell." (full page text) | faithful |
+| 51 | med-thrush-in-men-and-women-nhs | thrush-in-men-and-women-nhs-c11 | NHS says antifungal medicine should not be used more than twice in 6 months without speaking to a pharmacist or doctor. | "You should not use antifungal medicine more than twice in 6 months without speaking to a pharmacist or doctor." | faithful |
+| 51 | med-thrush-in-men-and-women-nhs | thrush-in-men-and-women-nhs-c14 | NHS says thrush tends to grow in warm, moist conditions, and develops if the balance of bacteria changes. | "Thrush tends to grow in warm, moist conditions and develops if the balance of bacteria changes." | faithful |
+| 51 | med-thrombophilia-nhs | thrombophilia-nhs-c2 | NHS says pain and swelling may be felt in the arm or tummy instead, depending on where the blood clot is. | "You may get pain and swelling in your arm or tummy instead if that's where the blood clot is." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 52. Fidelity sample, GAP2 batch 52 (agent A, 2026-12-05; pin 506ea4e)
+
+Sample: five claims drawn with seed 52 over the non-coverage claims of the batch 52 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 52 | med-tinnitus-nhs | tinnitus-nhs-c5 | NHS says the sounds may come and go, or a person may hear them all the time. | "They may come and go, or you might hear them all the time." | faithful |
+| 52 | med-tongue-disorders-medlineplus | tongue-disorders-medlineplus-c4 | MedlinePlus lists abnormal movement or difficulty moving the tongue as a problem with the tongue. | "Abnormal movement or difficulty moving the tongue" (list item) | faithful |
+| 52 | med-tics-nhs | tics-nhs-c9 | NHS says a GP does not always need to be seen if tics are mild and not causing problems. | "You do not always need to see a GP if they're mild and not causing problems." | faithful |
+| 52 | med-toe-injuries-and-disorders-medlineplus | toe-injuries-and-disorders-medlineplus-c1 | MedlinePlus says the toes, particularly the big toe, help a person move and keep their balance. | "The toes, particularly your big toe, help you move and keep your balance." | faithful |
+| 52 | med-tinea-infections-medlineplus | tinea-infections-medlineplus-c7 | MedlinePlus says jock itch causes an itchy, burning rash in the groin area. | "Jock itch causes an itchy, burning rash in your groin area." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

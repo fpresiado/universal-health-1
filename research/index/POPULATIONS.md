@@ -38,11 +38,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:violence-against-women-who` / `vaw-c7-discrimination`
 - `med:menstrual-health-who` / `mh-c2-number`
 
-## breastfeeding (92 claims)
+## breastfeeding (93 claims)
 - `med:atrial-fibrillation` / `atr-g-not-covered-phase3`
 - `med:heart-failure` / `hea-g-not-covered-phase3`
 - `med:hypertension-adult` / `hyp-g-not-covered-phase3`
 - `med:cardiovascular-diseases-overview` / `car-g-not-covered-phase3`
+- `med:tongue-tie-nhs` / `tongue-tie-nhs-c4`
 - `med:acne` / `acn-g-not-covered-phase3`
 - `med:atopic-eczema` / `ae-c4-self-care`
 - `med:atopic-eczema` / `ato-g-not-covered-phase3`
@@ -132,7 +133,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (673 claims)
+## children (674 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -258,6 +259,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:oral-health-local-approaches` / `oh-c3-toothbrushing`
 - `med:sealant-versus-fluoride-varnish` / `sv-c1-no-difference`
 - `med:sugars-dental-caries-who` / `sdc-c2-children`
+- `med:tongue-tie-nhs` / `tongue-tie-nhs-c6`
 - `med:acne` / `acn-g-not-covered-phase3`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:atopic-eczema` / `ae-c2-symptoms`
@@ -807,7 +809,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (380 claims)
+## infants and babies (383 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -918,6 +920,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:child-dental-health` / `cdh-c1-start`
 - `med:child-dental-health` / `cdh-c2-bottle`
 - `med:knocked-out-tooth-nhs` / `kot-n-baby`
+- `med:tongue-tie-nhs` / `tongue-tie-nhs-c4`
+- `med:tongue-tie-nhs` / `tongue-tie-nhs-c6`
+- `med:tongue-tie-nhs` / `tongue-tie-nhs-c7`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:atopic-eczema` / `ae-c2-symptoms`
 - `med:atopic-eczema` / `ae-c4-self-care`
@@ -1365,7 +1370,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-pain-medlineplus` / `pp-other`
 - `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 
-## older adults (235 claims)
+## older adults (236 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1387,6 +1392,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:oesophageal-atresia-nhs` / `oa-outlook`
 - `med:prader-willi-syndrome-medlineplus` / `prader-willi-syndrome-medlineplus-coverage`
 - `med:rett-syndrome-nhs` / `rett-vary`
+- `med:tongue-tie-nhs` / `tongue-tie-nhs-c6`
 - `med:acne` / `p3-not-covered-a6`
 - `med:atopic-eczema` / `ae-c1-definition`
 - `med:birthmarks-medlineplus-nhs` / `bm-mp-c5-course`
@@ -1602,7 +1608,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
 - `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
 
-## pregnancy (372 claims)
+## pregnancy (375 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1686,6 +1692,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:iron-deficiency-anaemia-adults` / `ida-c1-cause`
 - `med:medicaid-medlineplus` / `med-m-req`
 - `med:medical-ethics-medlineplus` / `eth-m-abort`
+- `med:thrombophilia-nhs` / `thrombophilia-nhs-c12`
+- `med:thrombophilia-nhs` / `thrombophilia-nhs-c13`
+- `med:thrombophilia-nhs` / `thrombophilia-nhs-coverage`
 - `med:flu-shot-medlineplus` / `fs-c3-risk`
 - `med:chagas-disease-medlineplus` / `ch-spread`
 - `med:chagas-disease-who` / `ch-c2-transmission`

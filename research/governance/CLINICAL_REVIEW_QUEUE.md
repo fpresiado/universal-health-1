@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1534 committed records at HEAD 07a2828)
+## 4. Record review priority (generated 2026-12-05 from the 1544 committed records at HEAD 506ea4e)
 
-Priority counts: HIGH 1174, MEDIUM 0, LOW 360 (1534 records). GAP2 batch 50 (6 records added in this pass): HIGH 3, LOW 3, MEDIUM 0.
+Priority counts: HIGH 1181, MEDIUM 0, LOW 363 (1544 records). GAP2 batches 51 and 52 (10 records added in this pass): HIGH 7, LOW 3, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1266,13 +1266,20 @@ Priority counts: HIGH 1174, MEDIUM 0, LOW 360 (1534 records). GAP2 batch 50 (6 r
 | med:thoracic-outlet-syndrome-nhs | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 50 |
 | med:threadworms-nhs | infectious-disease | HIGH | yes: keywords: child, medicine | infectious diseases physician or GP | none | - | GAP2 batch 50 |
 | med:throat-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
+| med:thrombophilia-nhs | heart-and-circulation | HIGH | yes: keywords: medicine, pregnan | GP or relevant specialist | none | - | GAP2 batch 51 |
+| med:thrush-in-men-and-women-nhs | infectious-disease | HIGH | yes: keywords: medicine | infectious diseases physician or GP | none | - | GAP2 batch 51 |
 | med:thymus-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, child | oncologist | none | - | B-GAP 21-37 |
 | med:thyroid-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
+| med:thyroid-tests-medlineplus | endocrinology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 51 |
 | med:tick-bites | emergency-injury | HIGH | yes: folder; keywords: child | emergency medicine physician | none | - | B-GAP 21-37 |
+| med:tick-borne-encephalitis-nhs | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | GAP2 batch 51 |
+| med:tics-nhs | neurological | HIGH | yes: keywords: child | neurologist | none | - | GAP2 batch 52 |
 | med:tight-foreskin-phimosis-nhs | mens-health | HIGH | yes: keywords: babies, emergency | urologist or GP | none | - | - |
 | med:tobacco-use | mental-health | HIGH | yes: keywords: pregnan | psychiatrist or mental-health clinician | none | 1 | - |
 | med:toddler-development | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | B-GAP 1-20 |
 | med:toddler-health | adolescent-paediatric | HIGH | yes: folder; keywords: child, vaccin | paediatrician | none | - | B-GAP 1-20 |
+| med:toe-injuries-and-disorders-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 52 |
+| med:tongue-tie-nhs | dental-oral-health | HIGH | yes: keywords: babies | dentist | none | - | GAP2 batch 52 |
 | med:tonsillitis-nhs | ear-nose-throat | HIGH | yes: keywords: 999, child, emergency | GP or relevant specialist | none | - | GAP2 batch 28 |
 | med:top-10-causes-of-death-who | epidemiology | HIGH | yes: dose text | GP or relevant specialist | none | 1 | B-GAP 68 |
 | med:toxic-shock-syndrome | infectious-disease | HIGH | yes: keywords: 999, antibiotic | infectious diseases physician or GP | none | - | B-GAP 1-20 |
@@ -1659,7 +1666,10 @@ Priority counts: HIGH 1174, MEDIUM 0, LOW 360 (1534 records). GAP2 batch 50 (6 r
 | med:tension-headaches | symptoms | LOW | no | GP | none | - | - |
 | med:tetanus-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | GAP2 batch 50 |
 | med:thalassemia-medlineplus | haematology | LOW | no | haematologist | none | - | GAP2 batch 50 |
+| med:tinea-infections-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | GAP2 batch 52 |
+| med:tinnitus-nhs | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | GAP2 batch 52 |
 | med:toddler-nutrition | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 1-20 |
+| med:tongue-disorders-medlineplus | dental-oral-health | LOW | no | dentist | none | - | GAP2 batch 52 |
 | med:tungiasis-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 68 |
 | med:universal-health-coverage-who | health-systems | LOW | no | GP or relevant specialist | none | 1 | B-GAP 68 |
 | med:urinary-incontinence-nhs | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | B-GAP batch 138 |

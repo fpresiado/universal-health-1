@@ -117,7 +117,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause` / `men-c2-fsh`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-dx`
 
-## blood tests (67 claims)
+## blood tests (69 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -132,6 +132,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:prediabetes-medlineplus` / `prediabetes-medlineplus-coverage`
 - `med:cushings-syndrome-nhs` / `cush-n-c6-tests`
 - `med:diabetes-insipidus-medlineplus-nhs` / `di-m-tests`
+- `med:thyroid-tests-medlineplus` / `thyroid-tests-medlineplus-c4`
+- `med:thyroid-tests-medlineplus` / `thyroid-tests-medlineplus-c5`
 - `med:radiation-exposure-medlineplus` / `re-tx-assess`
 - `med:acute-pancreatitis-nhs` / `ap-c3-diagnosis`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c4-dx`
@@ -393,7 +395,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stomach-ulcer-nhs` / `su-tests`
 - `med:salmonella-infections-medlineplus` / `salmonella-infections-medlineplus-c6`
 
-## ultrasound (46 claims)
+## ultrasound (48 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
@@ -402,10 +404,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:oesophageal-atresia-nhs` / `oa-diag`
 - `med:patau-syndrome-nhs` / `pat-screen`
 - `med:hyperparathyroidism-nhs` / `hpt-n-scans`
+- `med:thyroid-tests-medlineplus` / `thyroid-tests-medlineplus-c6`
 - `med:gallstones` / `gs-nice-investigation`
 - `med:gallstones` / `gs-nice-mrcp-eus`
 - `med:primary-biliary-cholangitis-nhs` / `pbc-dx`
 - `med:deep-vein-thrombosis` / `dvt-c3-ultrasound`
+- `med:thrombophilia-nhs` / `thrombophilia-nhs-c4`
 - `med:tuberculosis` / `tb-c6-diagnosis`
 - `med:pleurisy-nhs` / `pl-tests`
 - `med:prostate-diseases-medlineplus` / `pd-dx`
