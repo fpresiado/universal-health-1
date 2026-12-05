@@ -1,0 +1,84 @@
+{
+  "id": "med:blood-disorders-medlineplus",
+  "title": "[AI-assisted draft] Blood disorders",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "blood-disorders-medlineplus-c1",
+      "text": "MedlinePlus says blood is made of plasma, which is mostly water, salts and protein, and a solid part that contains red blood cells, white blood cells and platelets.",
+      "source_ids": [
+        "src-mp-blood-disorders-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood Disorders); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "blood-disorders-medlineplus-c2",
+      "text": "MedlinePlus says blood disorders affect one or more parts of the blood and prevent the blood from doing its job, and they can be acute or chronic.",
+      "source_ids": [
+        "src-mp-blood-disorders-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood Disorders); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "blood-disorders-medlineplus-c3",
+      "text": "MedlinePlus says many blood disorders are inherited, and other causes include other diseases, side effects of medicines, and a lack of certain nutrients in the diet.",
+      "source_ids": [
+        "src-mp-blood-disorders-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood Disorders); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "blood-disorders-medlineplus-c4",
+      "text": "MedlinePlus says platelet disorders, excessive clotting, and bleeding problems affect how the blood clots.",
+      "source_ids": [
+        "src-mp-blood-disorders-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood Disorders); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "blood-disorders-medlineplus-c5",
+      "text": "MedlinePlus says anemia happens when the blood does not carry enough oxygen to the rest of the body.",
+      "source_ids": [
+        "src-mp-blood-disorders-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Blood Disorders); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "blood-disorders-medlineplus-coverage",
+      "text": "MedlinePlus says the Summary section covers the parts of the blood, what blood disorders are, their causes, and the first types of blood disorder listed (the list was read to anemia).",
+      "source_ids": [
+        "src-mp-blood-disorders-medlineplus-mp"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: records the scope of the claims above, as read on the pages. Not clinically reviewed. Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-blood-disorders-medlineplus-mp",
+      "title": "Blood Disorders",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/blooddisorders.html",
+      "accessed": "2026-12-05",
+      "locator": "Summary section of the page, read to the anemia item. Page read 2026-12-05 (cache 1434).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

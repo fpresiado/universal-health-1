@@ -1,0 +1,95 @@
+{
+  "id": "med:bone-marrow-diseases-medlineplus",
+  "title": "[AI-assisted draft] Bone marrow diseases",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bone-marrow-diseases-medlineplus-c1",
+      "text": "MedlinePlus says bone marrow is the spongy tissue inside some bones, such as the hip and thigh bones, and it contains stem cells.",
+      "source_ids": [
+        "src-mp-bone-marrow-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Marrow Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-marrow-diseases-medlineplus-c2",
+      "text": "MedlinePlus says the stem cells in bone marrow can develop into red blood cells, white blood cells, and platelets.",
+      "source_ids": [
+        "src-mp-bone-marrow-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Marrow Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-marrow-diseases-medlineplus-c3",
+      "text": "MedlinePlus says in leukemia, a cancer of the blood, the bone marrow makes abnormal white blood cells.",
+      "source_ids": [
+        "src-mp-bone-marrow-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Marrow Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-marrow-diseases-medlineplus-c4",
+      "text": "MedlinePlus says in aplastic anemia, the bone marrow does not make red blood cells.",
+      "source_ids": [
+        "src-mp-bone-marrow-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Marrow Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-marrow-diseases-medlineplus-c5",
+      "text": "MedlinePlus says in myeloproliferative disorders, the bone marrow makes too many white blood cells.",
+      "source_ids": [
+        "src-mp-bone-marrow-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Marrow Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-marrow-diseases-medlineplus-c6",
+      "text": "MedlinePlus says other diseases, such as lymphoma, can spread into the bone marrow and affect the production of blood cells.",
+      "source_ids": [
+        "src-mp-bone-marrow-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Marrow Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-marrow-diseases-medlineplus-coverage",
+      "text": "MedlinePlus says the Summary section covers what bone marrow is and the main bone marrow diseases (the causes sentence was reached but its list was not read).",
+      "source_ids": [
+        "src-mp-bone-marrow-diseases-medlineplus-mp"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: records the scope of the claims above, as read on the pages. Not clinically reviewed. Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-bone-marrow-diseases-medlineplus-mp",
+      "title": "Bone Marrow Diseases",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/bonemarrowdiseases.html",
+      "accessed": "2026-12-05",
+      "locator": "Summary section of the page, read to the causes sentence. Page read 2026-12-05 (cache 1447).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

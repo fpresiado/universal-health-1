@@ -1,0 +1,95 @@
+{
+  "id": "med:bone-diseases-medlineplus",
+  "title": "[AI-assisted draft] Bone diseases",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bone-diseases-medlineplus-c1",
+      "text": "MedlinePlus says bones help a person move, give shape and support the body, and are living tissues that rebuild constantly throughout life.",
+      "source_ids": [
+        "src-mp-bone-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-diseases-medlineplus-c2",
+      "text": "MedlinePlus says after about age 20, a person can lose bone faster than they make bone.",
+      "source_ids": [
+        "src-mp-bone-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-diseases-medlineplus-c3",
+      "text": "MedlinePlus says to have strong bones when young, and to prevent bone loss when older, a person needs enough calcium, vitamin D and exercise, and should avoid smoking and drinking too much alcohol.",
+      "source_ids": [
+        "src-mp-bone-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-diseases-medlineplus-c4",
+      "text": "MedlinePlus says bone diseases can make bones easy to break.",
+      "source_ids": [
+        "src-mp-bone-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-diseases-medlineplus-c5",
+      "text": "MedlinePlus says low bone density and osteoporosis make bones weak and more likely to break.",
+      "source_ids": [
+        "src-mp-bone-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-diseases-medlineplus-c6",
+      "text": "MedlinePlus says osteogenesis imperfecta makes bones brittle.",
+      "source_ids": [
+        "src-mp-bone-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bone Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bone-diseases-medlineplus-coverage",
+      "text": "MedlinePlus says the Summary section covers how bones develop and change over life, the factors for strong bones, and the first bone conditions listed (the list was read to osteogenesis imperfecta).",
+      "source_ids": [
+        "src-mp-bone-diseases-medlineplus-mp"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: records the scope of the claims above, as read on the pages. Not clinically reviewed. Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-bone-diseases-medlineplus-mp",
+      "title": "Bone Diseases",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/bonediseases.html",
+      "accessed": "2026-12-05",
+      "locator": "Summary section of the page, read to the list of bone problems. Page read 2026-12-05 (cache 1444).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}

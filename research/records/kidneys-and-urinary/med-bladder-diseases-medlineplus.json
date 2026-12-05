@@ -1,0 +1,95 @@
+{
+  "id": "med:bladder-diseases-medlineplus",
+  "title": "[AI-assisted draft] Bladder diseases",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "bladder-diseases-medlineplus-c1",
+      "text": "MedlinePlus says the bladder is a hollow organ in the lower abdomen that stores urine.",
+      "source_ids": [
+        "src-mp-bladder-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bladder-diseases-medlineplus-c2",
+      "text": "MedlinePlus says common conditions that can affect the bladder include cystitis (inflammation of the bladder, often from an infection), urinary incontinence (loss of bladder control), overactive bladder, interstitial cystitis, and bladder cancer.",
+      "source_ids": [
+        "src-mp-bladder-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bladder-diseases-medlineplus-c3",
+      "text": "MedlinePlus says overactive bladder is a condition in which the bladder squeezes urine out at the wrong time.",
+      "source_ids": [
+        "src-mp-bladder-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bladder-diseases-medlineplus-c4",
+      "text": "MedlinePlus says interstitial cystitis is a chronic problem that causes bladder pain and frequent, urgent urination.",
+      "source_ids": [
+        "src-mp-bladder-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bladder-diseases-medlineplus-c5",
+      "text": "MedlinePlus says doctors diagnose bladder diseases using tests that include urine tests, x-rays, and an examination of the bladder wall with a scope called a cystoscope.",
+      "source_ids": [
+        "src-mp-bladder-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bladder-diseases-medlineplus-c6",
+      "text": "MedlinePlus says treatment depends on the cause of the problem and may include medicines and, in severe cases, surgery.",
+      "source_ids": [
+        "src-mp-bladder-diseases-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Bladder Diseases); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "bladder-diseases-medlineplus-coverage",
+      "text": "MedlinePlus says the Summary section covers what the bladder does, the common bladder conditions, how they are diagnosed, and how they are treated.",
+      "source_ids": [
+        "src-mp-bladder-diseases-medlineplus-mp"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: records the scope of the claims above, as read on the pages. Not clinically reviewed. Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-bladder-diseases-medlineplus-mp",
+      "title": "Bladder Diseases",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/bladderdiseases.html",
+      "accessed": "2026-12-05",
+      "locator": "Summary section of the page. Page read 2026-12-05 (cache 1425).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
