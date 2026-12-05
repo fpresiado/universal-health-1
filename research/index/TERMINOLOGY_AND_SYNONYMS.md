@@ -1136,6 +1136,7 @@ Terms in parentheses in record titles (as the record writes them).
 - pressure sores — `med:pressure-ulcers-nhs`
 - prickly heat — `med:heat-rash-prickly-heat-nhs`
 - quinsy — `med:tonsillitis-nhs`
+- recreational — `med:water-safety-recreational-medlineplus`
 - RSI — `med:repetitive-strain-injury-nhs`
 - RSV — `med:rsv-nhs`
 - RSV — `med:rsv-who`
@@ -1161,6 +1162,7 @@ Terms in parentheses in record titles (as the record writes them).
 - UK — `med:snake-bites`
 - urticaria — `med:hives`
 - UTI — `med:urinary-tract-infection`
+- vulval pain — `med:vulvodynia-nhs`
 - WHO — `med:adolescent-pregnancy`
 - WHO — `med:asbestos-related-disease`
 - WHO — `med:assistive-technology-who`

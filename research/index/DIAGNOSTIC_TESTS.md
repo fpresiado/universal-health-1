@@ -57,7 +57,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
 - `med:uterine-diseases-medlineplus` / `uterine-diseases-medlineplus-c12`
 
-## blood test (63 claims)
+## blood test (64 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
 - `med:coronary-heart-disease-nhs` / `chn-c6-dx`
 - `med:high-cholesterol-children-teens` / `hc-c2-symptoms`
@@ -83,6 +83,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:turner-syndrome-medlineplus` / `turner-syndrome-medlineplus-c8`
 - `med:g6pd-deficiency-medlineplus` / `g6-c7-test`
 - `med:low-white-blood-cell-count-nhs` / `lwbc-n-test`
+- `med:vldl-cholesterol-medlineplus` / `vldl-cholesterol-medlineplus-c10`
 - `med:bone-infections-medlineplus` / `bi-c5-tests`
 - `med:brucellosis-nhs-who` / `bru-c3-dx`
 - `med:cellulitis-medlineplus` / `cell-c5-tests`
@@ -196,7 +197,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-tests`
 - `med:vaginal-bleeding` / `vb-c3-tests`
 
-## bone density (7 claims)
+## bone density (8 claims)
 - `med:hyperparathyroidism-nhs` / `hpt-n-scans`
 - `med:bone-density-medlineplus` / `bdn-c1-remodel`
 - `med:bone-density-medlineplus` / `bdn-c2-measure`
@@ -204,17 +205,20 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bone-density-medlineplus` / `bdn-c4-scan`
 - `med:bone-density-medlineplus` / `bdn-c5-shows`
 - `med:fractures-medlineplus` / `frac-c6-bone`
+- `med:womens-health-medlineplus` / `womens-health-medlineplus-c5`
 
-## cervical screening (4 claims)
+## cervical screening (5 claims)
 - `med:cervical-cancer` / `cc-c4-nhs-prevention`
 - `med:vaginal-cancer-medlineplus-nhs` / `vag-c8-screening`
 - `med:cervical-screening` / `cs-c1-purpose`
 - `med:cervical-screening` / `cs-c2-invitation`
+- `med:vaginismus-nhs` / `vaginismus-nhs-c6`
 
-## chest x-ray (9 claims)
+## chest x-ray (10 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:hiatal-hernia-medlineplus` / `hia-c7-dx`
+- `med:x-rays-medlineplus` / `x-rays-medlineplus-c11`
 - `med:pericarditis-nhs` / `peri-confirm`
 - `med:respiratory-syncytial-virus-infections-medlineplus` / `rsv-dx`
 - `med:tuberculosis` / `tb-c6-diagnosis`
@@ -335,7 +339,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## lung function (1 claims)
 - `med:inhalation-injuries-medlineplus` / `inj-c5-diag`
 
-## mammogram (7 claims)
+## mammogram (8 claims)
 - `med:breast-cancer` / `bc-c4-prevention`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:mammography-medlineplus` / `mam-m-def`
@@ -343,6 +347,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mammography-medlineplus` / `mam-m-results`
 - `med:mammography-medlineplus` / `mam-m-abnormal`
 - `med:mammography-medlineplus` / `mammography-medlineplus-coverage`
+- `med:womens-health-checkup-medlineplus` / `womens-health-checkup-medlineplus-c12`
 
 ## mri (38 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
@@ -394,8 +399,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:prostate-cancer-screening` / `pcs-c1-psa`
 - `med:prostate-cancer-screening` / `pcs-c2-other-causes`
 
-## smear test (2 claims)
+## smear test (3 claims)
 - `med:cervical-screening` / `cs-c1-purpose`
+- `med:vaginismus-nhs` / `vaginismus-nhs-c6`
 - `med:cervix-disorders-medlineplus` / `cvx-c3-symptoms`
 
 ## spirometry (3 claims)
@@ -408,9 +414,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stomach-ulcer-nhs` / `su-tests`
 - `med:salmonella-infections-medlineplus` / `salmonella-infections-medlineplus-c6`
 
-## ultrasound (48 claims)
+## ultrasound (49 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
+- `med:venous-leg-ulcer-nhs` / `venous-leg-ulcer-nhs-c7`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
 - `med:noonan-syndrome-nhs` / `noo-prenatal`
@@ -464,7 +471,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 
-## x-ray (34 claims)
+## x-ray (41 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:heart-health-tests-medlineplus` / `hht-c6-cad`
@@ -475,6 +482,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hirschsprungs-disease-nhs` / `hir-n-xray`
 - `med:peptic-ulcer-medlineplus` / `pu-test`
 - `med:peptic-ulcer-medlineplus` / `peptic-ulcer-medlineplus-coverage`
+- `med:x-rays-medlineplus` / `x-rays-medlineplus-c1`
+- `med:x-rays-medlineplus` / `x-rays-medlineplus-c3`
+- `med:x-rays-medlineplus` / `x-rays-medlineplus-c9`
+- `med:x-rays-medlineplus` / `x-rays-medlineplus-c11`
+- `med:x-rays-medlineplus` / `x-rays-medlineplus-c13`
+- `med:x-rays-medlineplus` / `x-rays-medlineplus-coverage`
 - `med:pericarditis-nhs` / `peri-confirm`
 - `med:bone-infections-medlineplus` / `bi-c5-tests`
 - `med:respiratory-syncytial-virus-infections-medlineplus` / `rsv-dx`
@@ -499,4 +512,5 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c6-diagnosis`
 - `med:ankylosing-spondylitis-medlineplus-nhs` / `as-c6-xray`
 - `med:ankylosing-spondylitis-medlineplus-nhs` / `as-c7-similar`
+- `med:womens-health-checkup-medlineplus` / `womens-health-checkup-medlineplus-c12`
 

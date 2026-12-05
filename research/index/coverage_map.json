@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "7d610b9",
+ "generated_from_commit": "e580806",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8922,8 +8922,10 @@
    "slug": "vaginismus",
    "name": "Vaginismus",
    "url": "https://www.nhs.uk/conditions/vaginismus/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vaginismus-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8934,8 +8936,10 @@
    "slug": "vaginitis",
    "name": "Vaginitis",
    "url": "https://www.nhs.uk/conditions/vaginitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vaginitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8960,8 +8964,10 @@
    "slug": "varicose-veins",
    "name": "Varicose veins",
    "url": "https://www.nhs.uk/conditions/varicose-veins/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:varicose-veins-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8986,8 +8992,10 @@
    "slug": "vasculitis",
    "name": "Vasculitis",
    "url": "https://www.nhs.uk/conditions/vasculitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vasculitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8998,8 +9006,10 @@
    "slug": "venous-leg-ulcer",
    "name": "Venous leg ulcer",
    "url": "https://www.nhs.uk/conditions/venous-leg-ulcer/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:venous-leg-ulcer-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9010,8 +9020,10 @@
    "slug": "vertigo",
    "name": "Vertigo",
    "url": "https://www.nhs.uk/conditions/vertigo/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vertigo-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9022,8 +9034,10 @@
    "slug": "vision-loss",
    "name": "Vision loss",
    "url": "https://www.nhs.uk/conditions/vision-loss/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vision-loss-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9048,8 +9062,10 @@
    "slug": "vitiligo",
    "name": "Vitiligo",
    "url": "https://www.nhs.uk/conditions/vitiligo/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vitiligo-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9060,8 +9076,10 @@
    "slug": "von-willebrand-disease",
    "name": "Von Willebrand disease",
    "url": "https://www.nhs.uk/conditions/von-willebrand-disease/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:von-willebrand-disease-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9086,8 +9104,10 @@
    "slug": "vulvodynia",
    "name": "Vaginal pain, see Vulvodynia (vulval pain)",
    "url": "https://www.nhs.uk/conditions/vulvodynia/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vulvodynia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9098,8 +9118,10 @@
    "slug": "warts-and-verrucas",
    "name": "Verrucas, see Warts and verrucas",
    "url": "https://www.nhs.uk/conditions/warts-and-verrucas/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:warts-and-verrucas-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9110,8 +9132,10 @@
    "slug": "whiplash",
    "name": "Whiplash",
    "url": "https://www.nhs.uk/conditions/whiplash/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:whiplash-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -9136,8 +9160,10 @@
    "slug": "wolff-parkinson-white-syndrome",
    "name": "Wolff-Parkinson-White syndrome",
    "url": "https://www.nhs.uk/conditions/wolff-parkinson-white-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:wolff-parkinson-white-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -13382,7 +13408,8 @@
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
     "med:shoulder-injuries-and-disorders-medlineplus",
-    "med:toe-injuries-and-disorders-medlineplus"
+    "med:toe-injuries-and-disorders-medlineplus",
+    "med:wrist-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -17994,7 +18021,8 @@
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
     "med:shoulder-injuries-and-disorders-medlineplus",
-    "med:toe-injuries-and-disorders-medlineplus"
+    "med:toe-injuries-and-disorders-medlineplus",
+    "med:wrist-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18572,7 +18600,8 @@
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
     "med:shoulder-injuries-and-disorders-medlineplus",
-    "med:toe-injuries-and-disorders-medlineplus"
+    "med:toe-injuries-and-disorders-medlineplus",
+    "med:wrist-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -18878,7 +18907,8 @@
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
     "med:shoulder-injuries-and-disorders-medlineplus",
-    "med:toe-injuries-and-disorders-medlineplus"
+    "med:toe-injuries-and-disorders-medlineplus",
+    "med:wrist-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -24596,7 +24626,8 @@
     "med:neck-injuries-and-disorders-medlineplus",
     "med:nose-injuries-medlineplus",
     "med:shoulder-injuries-and-disorders-medlineplus",
-    "med:toe-injuries-and-disorders-medlineplus"
+    "med:toe-injuries-and-disorders-medlineplus",
+    "med:wrist-injuries-and-disorders-medlineplus"
    ],
    "safety": "other",
    "body_system": "injury and poisoning"
@@ -26018,8 +26049,10 @@
    "slug": "vaginaldiseases",
    "name": "Vaginal Diseases",
    "url": "https://medlineplus.gov/vaginaldiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vaginal-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26030,8 +26063,10 @@
    "slug": "vaginitis",
    "name": "Vaginitis",
    "url": "https://medlineplus.gov/vaginitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vaginitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26042,12 +26077,12 @@
    "slug": "valleyfever",
    "name": "Valley Fever",
    "url": "https://medlineplus.gov/valleyfever.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:rift-valley-fever-who"
+   "covered": true,
+   "cited_by": [
+    "med:valley-fever-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -26056,8 +26091,10 @@
    "slug": "varicoseveins",
    "name": "Varicose Veins",
    "url": "https://medlineplus.gov/varicoseveins.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:varicose-veins-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26068,8 +26105,10 @@
    "slug": "vasculardiseases",
    "name": "Vascular Diseases",
    "url": "https://medlineplus.gov/vasculardiseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vascular-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26080,8 +26119,10 @@
    "slug": "vasculitis",
    "name": "Vasculitis",
    "url": "https://medlineplus.gov/vasculitis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vasculitis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26092,8 +26133,10 @@
    "slug": "vasectomy",
    "name": "Vasectomy",
    "url": "https://medlineplus.gov/vasectomy.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vasectomy-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26104,8 +26147,10 @@
    "slug": "vegetariandiet",
    "name": "Vegetarian Diet",
    "url": "https://medlineplus.gov/vegetariandiet.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vegetarian-diet-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26116,8 +26161,10 @@
    "slug": "veteransandmilitaryfamilyhealth",
    "name": "Veterans and Military Family Health",
    "url": "https://medlineplus.gov/veteransandmilitaryfamilyhealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:veterans-and-military-family-health-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26128,8 +26175,10 @@
    "slug": "veteransandmilitaryhealth",
    "name": "Veterans and Military Health",
    "url": "https://medlineplus.gov/veteransandmilitaryhealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:veterans-and-military-health-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26140,8 +26189,10 @@
    "slug": "viralinfections",
    "name": "Viral Infections",
    "url": "https://medlineplus.gov/viralinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:viral-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26152,12 +26203,12 @@
    "slug": "visionimpairmentandblindness",
    "name": "Vision Impairment and Blindness",
    "url": "https://medlineplus.gov/visionimpairmentandblindness.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:blindness-and-vision-impairment-who"
+   "covered": true,
+   "cited_by": [
+    "med:vision-impairment-and-blindness-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "eyes and ears"
   },
@@ -26166,8 +26217,10 @@
    "slug": "vitalsigns",
    "name": "Vital Signs",
    "url": "https://medlineplus.gov/vitalsigns.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vital-signs-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26178,8 +26231,10 @@
    "slug": "vitamina",
    "name": "Vitamin A",
    "url": "https://medlineplus.gov/vitamina.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vitamin-a-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26190,8 +26245,10 @@
    "slug": "vitaminc",
    "name": "Vitamin C",
    "url": "https://medlineplus.gov/vitaminc.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vitamin-c-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26202,8 +26259,10 @@
    "slug": "vitamind",
    "name": "Vitamin D",
    "url": "https://medlineplus.gov/vitamind.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vitamin-d-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26214,12 +26273,12 @@
    "slug": "vitaminddeficiency",
    "name": "Vitamin D Deficiency",
    "url": "https://medlineplus.gov/vitaminddeficiency.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:vitamin-b12-folate-deficiency-anaemia"
+   "covered": true,
+   "cited_by": [
+    "med:vitamin-d-deficiency-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "hormones and metabolism"
   },
@@ -26228,8 +26287,10 @@
    "slug": "vitamine",
    "name": "Vitamin E",
    "url": "https://medlineplus.gov/vitamine.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vitamin-e-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26240,8 +26301,10 @@
    "slug": "vitamink",
    "name": "Vitamin K",
    "url": "https://medlineplus.gov/vitamink.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vitamin-k-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26252,8 +26315,10 @@
    "slug": "vitamins",
    "name": "Vitamins",
    "url": "https://medlineplus.gov/vitamins.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vitamins-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26264,8 +26329,10 @@
    "slug": "vitiligo",
    "name": "Vitiligo",
    "url": "https://medlineplus.gov/vitiligo.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vitiligo-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26276,8 +26343,10 @@
    "slug": "vldlcholesterol",
    "name": "VLDL Cholesterol",
    "url": "https://medlineplus.gov/vldlcholesterol.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vldl-cholesterol-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26288,8 +26357,10 @@
    "slug": "voicedisorders",
    "name": "Voice Disorders",
    "url": "https://medlineplus.gov/voicedisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:voice-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26300,8 +26371,10 @@
    "slug": "volcanoes",
    "name": "Volcanoes",
    "url": "https://medlineplus.gov/volcanoes.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:volcanoes-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26312,8 +26385,10 @@
    "slug": "vonhippellindausyndrome",
    "name": "Von Hippel-Lindau Syndrome",
    "url": "https://medlineplus.gov/vonhippellindausyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:von-hippel-lindau-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26338,8 +26413,10 @@
    "slug": "vulvardisorders",
    "name": "Vulvar Disorders",
    "url": "https://medlineplus.gov/vulvardisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:vulvar-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26350,8 +26427,10 @@
    "slug": "walkingproblems",
    "name": "Walking Problems",
    "url": "https://medlineplus.gov/walkingproblems.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:walking-problems-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26362,8 +26441,10 @@
    "slug": "warts",
    "name": "Warts",
    "url": "https://medlineplus.gov/warts.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:warts-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26374,8 +26455,10 @@
    "slug": "waterpollution",
    "name": "Water Pollution",
    "url": "https://medlineplus.gov/waterpollution.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:water-pollution-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26386,8 +26469,10 @@
    "slug": "watersafetyrecreational",
    "name": "Water Safety (Recreational)",
    "url": "https://medlineplus.gov/watersafetyrecreational.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:water-safety-recreational-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26398,8 +26483,10 @@
    "slug": "weightcontrol",
    "name": "Weight Control",
    "url": "https://medlineplus.gov/weightcontrol.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:weight-control-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26410,8 +26497,10 @@
    "slug": "weightlosssurgery",
    "name": "Weight Loss Surgery",
    "url": "https://medlineplus.gov/weightlosssurgery.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:weight-loss-surgery-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26480,8 +26569,10 @@
    "slug": "wilsondisease",
    "name": "Wilson Disease",
    "url": "https://medlineplus.gov/wilsondisease.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:wilson-disease-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26506,8 +26597,10 @@
    "slug": "womenshealth",
    "name": "Women's Health",
    "url": "https://medlineplus.gov/womenshealth.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:womens-health-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26518,12 +26611,12 @@
    "slug": "womenshealthcheckup",
    "name": "Women's Health Checkup",
    "url": "https://medlineplus.gov/womenshealthcheckup.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:baby-health-checkup"
+   "covered": true,
+   "cited_by": [
+    "med:womens-health-checkup-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -26532,8 +26625,10 @@
    "slug": "woundsandinjuries",
    "name": "Wounds and Injuries",
    "url": "https://medlineplus.gov/woundsandinjuries.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:wounds-and-injuries-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26544,24 +26639,12 @@
    "slug": "wristinjuriesanddisorders",
    "name": "Wrist Injuries and Disorders",
    "url": "https://medlineplus.gov/wristinjuriesanddisorders.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:ankle-injuries-medlineplus",
-    "med:chest-injuries-and-disorders-medlineplus",
-    "med:elbow-injuries-and-disorders-medlineplus",
-    "med:facial-injuries-and-disorders-medlineplus",
-    "med:finger-injuries-and-disorders-medlineplus",
-    "med:hip-injuries-and-disorders-medlineplus",
-    "med:jaw-injuries-and-disorders-medlineplus",
-    "med:knee-injuries-and-disorders-medlineplus",
-    "med:leg-injuries-and-disorders-medlineplus",
-    "med:neck-injuries-and-disorders-medlineplus",
-    "med:nose-injuries-medlineplus",
-    "med:shoulder-injuries-and-disorders-medlineplus",
-    "med:toe-injuries-and-disorders-medlineplus"
+   "covered": true,
+   "cited_by": [
+    "med:wrist-injuries-and-disorders-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "injury and poisoning"
   },
@@ -26570,8 +26653,10 @@
    "slug": "xrays",
    "name": "X-Rays",
    "url": "https://medlineplus.gov/xrays.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:x-rays-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -26582,8 +26667,10 @@
    "slug": "yeastinfections",
    "name": "Yeast Infections",
    "url": "https://medlineplus.gov/yeastinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:yeast-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

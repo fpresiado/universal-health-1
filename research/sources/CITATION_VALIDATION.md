@@ -2557,3 +2557,155 @@ Scope: the 6 records added in batch 58, 6 unique source URLs. Status by HTTP GET
 | https://medlineplus.gov/uterinefibroids.html | 200 | 2025-03-24 | medlineplus 'Last updated' |
 
 Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+## 67. Citation check, GAP2 batch 59 (agent A, 2026-12-05; pin 16b83cc)
+
+Scope: the 8 records added in batch 59, 8 unique source URLs. Status by HTTP GET through the proxy; dates from the page's own 'Last updated' or JSON-LD dateModified field.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/varicoseveins.html | 200 | 2025-06-27 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/varicose-veins/ | 200 | 2026-08-18 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/valleyfever.html | 200 | 2025-12-01 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/vaginismus/ | 200 | 2025-06-04 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/vaginitis/ | 200 | 2026-05-08 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/vulvodynia/ | 200 | 2025-11-11 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/vaginaldiseases.html | 200 | 2024-08-05 | medlineplus 'Last updated' |
+| https://medlineplus.gov/vaginitis.html | 200 | 2024-08-05 | medlineplus 'Last updated' |
+
+Result: 8 of 8 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 68. Citation check, GAP2 batch 60 (agent A, 2026-12-05; pin 16b83cc)
+
+Scope: the 7 records added in batch 60, 7 unique source URLs. Status by HTTP GET through the proxy; dates from the page's own 'Last updated' or JSON-LD dateModified field.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/vasculardiseases.html | 200 | 2024-07-01 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/venous-leg-ulcer/ | 200 | 2026-12-03 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/warts-and-verrucas/ | 200 | 2025-07-21 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/vasculitis.html | 200 | 2024-04-22 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/vasculitis/ | 200 | 2026-05-06 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/vasectomy.html | 200 | 2024-06-01 | medlineplus 'Last updated' |
+| https://medlineplus.gov/vegetariandiet.html | 200 | 2023-05-25 | medlineplus 'Last updated' |
+
+Result: 7 of 7 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 69. Citation check, GAP2 batch 61 (agent A, 2026-12-05; pin 16b83cc)
+
+Scope: the 5 records added in batch 61, 5 unique source URLs. Status by HTTP GET through the proxy; dates from the page's own 'Last updated' or JSON-LD dateModified field.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://www.nhs.uk/conditions/vertigo/ | 200 | 2025-11-25 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/veteransandmilitaryhealth.html | 200 | 2024-04-16 | medlineplus 'Last updated' |
+| https://medlineplus.gov/viralinfections.html | 200 | 2023-11-08 | medlineplus 'Last updated' |
+| https://medlineplus.gov/visionimpairmentandblindness.html | 200 | 2026-10-25 | medlineplus 'Last updated' |
+| https://medlineplus.gov/veteransandmilitaryfamilyhealth.html | 200 | 2024-04-16 | medlineplus 'Last updated' |
+
+Result: 5 of 5 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 70. Citation check, GAP2 batch 62 (agent A, 2026-12-05; pin 16b83cc)
+
+Scope: the 6 records added in batch 62, 6 unique source URLs. Status by HTTP GET through the proxy; dates from the page's own 'Last updated' or JSON-LD dateModified field.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/vitamina.html | 200 | 2021-09-23 | medlineplus 'Last updated' |
+| https://medlineplus.gov/vitaminc.html | 200 | 2021-09-23 | medlineplus 'Last updated' |
+| https://medlineplus.gov/vitaminddeficiency.html | 200 | 2024-04-22 | medlineplus 'Last updated' |
+| https://medlineplus.gov/vitamind.html | 200 | 2024-05-10 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/vision-loss/ | 200 | 2026-11-10 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/vitalsigns.html | 200 | 2023-04-18 | medlineplus 'Last updated' |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 71. Citation check, GAP2 batch 63 (agent A, 2026-12-05; pin 16b83cc)
+
+Scope: the 7 records added in batch 63, 7 unique source URLs. Status by HTTP GET through the proxy; dates from the page's own 'Last updated' or JSON-LD dateModified field.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/vitiligo.html | 200 | December 3, 2025 | page text "Last updated" |
+| https://www.nhs.uk/conditions/vitiligo/ | 200 | 2026-07-29T11:17:34+00:00 | JSON-LD dateModified |
+| https://medlineplus.gov/voicedisorders.html | 200 | December 8, 2025 | page text "Last updated" |
+| https://medlineplus.gov/vldlcholesterol.html | 200 | August 25, 2025 | page text "Last updated" |
+| https://medlineplus.gov/vitamine.html | 200 | September 27, 2021 | page text "Last updated" |
+| https://medlineplus.gov/vitamink.html | 200 | September 27, 2021 | page text "Last updated" |
+| https://medlineplus.gov/vitamins.html | 200 | July 17, 2024 | page text "Last updated" |
+
+Result: 7 of 7 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 72. Citation check, GAP2 batch 64 (agent A, 2026-12-05; pin 16b83cc)
+
+Scope: the 6 records added in batch 64, 6 unique source URLs. Status by HTTP GET through the proxy; dates from the page's own 'Last updated' or JSON-LD dateModified field.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/warts.html | 200 | January 3, 2025 | page text "Last updated" |
+| https://medlineplus.gov/volcanoes.html | 200 | August 8, 2024 | page text "Last updated" |
+| https://medlineplus.gov/vonhippellindausyndrome.html | 200 | October 22, 2026 | page text "Last updated" |
+| https://www.nhs.uk/conditions/von-willebrand-disease/ | 200 | 2026-11-03T10:24:28+00:00 | JSON-LD dateModified |
+| https://medlineplus.gov/walkingproblems.html | 200 | October 23, 2023 | page text "Last updated" |
+| https://medlineplus.gov/vulvardisorders.html | 200 | September 15, 2026 | page text "Last updated" |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+## 73. Citation check, GAP2 batch 65 (agent A, 2026-12-05; pin e580806)
+
+Scope: the 6 records added in batch 65, 6 unique source URLs. Status by HTTP GET through the proxy; dates from the page's own 'Last updated' or JSON-LD dateModified field.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/watersafetyrecreational.html | 200 | June 20, 2026 | page text "Last updated" |
+| https://medlineplus.gov/waterpollution.html | 200 | August 31, 2026 | page text "Last updated" |
+| https://medlineplus.gov/wilsondisease.html | 200 | December 5, 2024 | page text "Last updated" |
+| https://www.nhs.uk/conditions/whiplash/ | 200 | 2026-08-21T13:42:28+00:00 | JSON-LD dateModified |
+| https://medlineplus.gov/weightlosssurgery.html | 200 | September 20, 2026 | page text "Last updated" |
+| https://medlineplus.gov/weightcontrol.html | 200 | August 27, 2025 | page text "Last updated" |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 74. Citation check, GAP2 batch 66 (agent A, 2026-12-05; pin e580806)
+
+Scope: the 6 records added in batch 66, 6 unique source URLs. Status by HTTP GET through the proxy; dates from the page's own 'Last updated' or JSON-LD dateModified field.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://www.nhs.uk/conditions/wolff-parkinson-white-syndrome/ | 200 | 2025-10-17T12:46:15+00:00 | JSON-LD dateModified |
+| https://medlineplus.gov/xrays.html | 200 | January 22, 2026 | page text "Last updated" |
+| https://medlineplus.gov/woundsandinjuries.html | 200 | March 10, 2023 | page text "Last updated" |
+| https://medlineplus.gov/wristinjuriesanddisorders.html | 200 | August 10, 2025 | page text "Last updated" |
+| https://medlineplus.gov/womenshealthcheckup.html | 200 | May 13, 2025 | page text "Last updated" |
+| https://medlineplus.gov/womenshealth.html | 200 | June 5, 2024 | page text "Last updated" |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 75. Citation check, GAP2 batch 67 (agent A, 2026-12-05; pin e580806)
+
+Scope: the 1 records added in batch 67, 1 unique source URLs. Status by HTTP GET through the proxy; dates from the page's own 'Last updated' or JSON-LD dateModified field.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/yeastinfections.html | 200 | November 17, 2025 | page text "Last updated" |
+
+Result: 1 of 1 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 76. Citation check, GAP2 batch 68 (agent A, 2026-12-05; pin e580806)
+
+Scope: the 2 records added in batch 68, 2 unique source URLs. Status by HTTP GET through the proxy; dates from the page's own 'Last updated' or JSON-LD dateModified field.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://www.nhs.uk/symptoms/hair-loss/ | 200 | 2025-07-07T13:25:19+00:00 | JSON-LD dateModified |
+| https://www.nhs.uk/symptoms/foot-pain/heel-pain/ | 200 | 2026-07-09T14:59:56+00:00 | JSON-LD dateModified |
+
+Result: 2 of 2 URLs HTTP 200, dates recorded. No link failures.

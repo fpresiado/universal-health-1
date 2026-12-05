@@ -119,7 +119,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (34 claims)
+## ibuprofen (35 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c15`
@@ -135,6 +135,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:respiratory-tract-infections-nhs` / `rti-pharm`
 - `med:respiratory-tract-infections-nhs` / `respiratory-tract-infections-nhs-coverage`
 - `med:strep-a-nhs` / `strep-a-nhs-c7`
+- `med:whiplash-nhs` / `whiplash-nhs-c6`
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c21`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:costochondritis-nhs` / `cost-c3-painkillers`
@@ -214,8 +215,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-tests`
 
-## iron (34 claims)
+## iron (37 claims)
 - `med:thalassaemia` / `thal-c3-complications`
+- `med:hair-loss-nhs` / `hair-loss-nhs-c6`
 - `med:haemochromatosis-nhs` / `hae-n-iron`
 - `med:haemochromatosis-nhs` / `hae-n-late`
 - `med:hemochromatosis-medlineplus` / `hc-c1-toxic`
@@ -247,6 +249,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:malnutrition-medlineplus-nhs` / `mal-m-vit`
 - `med:minerals-medlineplus` / `min-m-trace`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
+- `med:vegetarian-diet-medlineplus` / `vegetarian-diet-medlineplus-c9`
+- `med:vitamin-c-medlineplus` / `vitamin-c-medlineplus-c5`
 - `med:pregnancy-overview` / `po-c3-nutrients`
 - `med:menstrual-health-who` / `mh-c4-bleeding`
 
@@ -300,7 +304,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (36 claims)
+## paracetamol (38 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:pilonidal-sinus-nhs` / `pil-pain`
@@ -318,9 +322,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:respiratory-tract-infections-nhs` / `rti-pharm`
 - `med:respiratory-tract-infections-nhs` / `respiratory-tract-infections-nhs-coverage`
 - `med:strep-a-nhs` / `strep-a-nhs-c7`
+- `med:whiplash-nhs` / `whiplash-nhs-c6`
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c21`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:growing-pains-nhs` / `gp-n-para`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c16`
 - `med:kyphosis-nhs` / `kyp-n-meds`
 - `med:leg-cramps-nhs` / `lc-n-para`
 - `med:low-back-pain` / `lbp-c6-treatment-overview`
@@ -370,7 +376,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## turmeric (1 claims)
 - `med:curcumin-turmeric` / `tc-c3-traditional-use`
 
-## vitamin d (24 claims)
+## vitamin d (54 claims)
 - `med:cholesterol-medlineplus` / `chol-m-c2-need`
 - `med:actinic-keratoses-nhs` / `actinic-keratoses-nhs-coverage`
 - `med:psoriasis` / `ps-c5-treatment-overview`
@@ -392,6 +398,36 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rickets-osteomalacia-nhs` / `rk-prev`
 - `med:rickets-osteomalacia-nhs` / `rk-uk`
 - `med:rickets-osteomalacia-nhs` / `rickets-osteomalacia-nhs-coverage`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c1`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c2`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c3`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c4`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c5`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c6`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c7`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c8`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c9`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c10`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c11`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c12`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c13`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c15`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-c16`
+- `med:vitamin-d-deficiency-medlineplus` / `vitamin-d-deficiency-medlineplus-coverage`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c2`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c3`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c4`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c5`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c6`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c7`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c8`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c10`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c11`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c12`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c13`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-c14`
+- `med:vitamin-d-medlineplus` / `vitamin-d-medlineplus-coverage`
+- `med:vitamins-medlineplus` / `vitamins-medlineplus-c3`
 - `med:miscarriage` / `mc-c5-causes-and-risk-factors`
 - `med:pms-nhs` / `pms-comp`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-calcium`
@@ -404,10 +440,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:blood-thinners-medlineplus` / `bt-c2-anticoag`
 - `med:st-johns-wort` / `sj-c3-documented-drug-interactions`
 
-## zinc (5 claims)
+## zinc (6 claims)
 - `med:acne` / `ac-c4-self-care`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
 - `med:diarrhoea` / `dia-g2-who-feeding-statement`
 - `med:diarrhoea` / `dia-g-not-covered-phase3`
 - `med:minerals-medlineplus` / `min-m-trace`
+- `med:vegetarian-diet-medlineplus` / `vegetarian-diet-medlineplus-c11`
 

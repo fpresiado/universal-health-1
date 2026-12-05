@@ -2210,3 +2210,151 @@ Sample: five claims drawn with seed 58 over the non-coverage claims of the batch
 | 58 | med-urinary-incontinence-medlineplus | urinary-incontinence-medlineplus-c14 | MedlinePlus says a health care provider may use a medical history, a bladder diary, a physical exam, urine and/or blood tests, bladder function tests, and imaging tests to diagnose UI. | "Your health care provider may use many tools to make a diagnosis: a medical history ... a bladder diary ... a physical exam ... Bladder function tests. Imaging tests." (full page text) | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 59. Fidelity sample, GAP2 batch 59 (agent A, 2026-12-05; pin 16b83cc)
+
+Sample: five claims spread evenly across the batch's claim list. Page text was re-read in full for each source (fetched through the proxy, tags stripped); low-overlap claims were also searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 59 | med-valley-fever-medlineplus | valley-fever-medlineplus-c3 | MedlinePlus says a person gets Valley Fever from inhaling the spores of the fungus. | "You get it from inhaling the spores of the fungus." (full page text) | faithful |
+| 59 | med-varicose-veins-medlineplus | varicose-veins-medlineplus-c11 | MedlinePlus says wearing loose clothing and avoiding long periods of standing can also help. | "Wearing loose clothing and avoiding long periods of standing can also help." (full page text) | faithful |
+| 59 | med-vaginal-diseases-medlineplus | vaginal-diseases-medlineplus-c9 | MedlinePlus lists vaginal cancer as a problem that affects the vagina. | "Other problems that affect the vagina include sexually transmitted infections (STIs), vaginal cancer, and vulvar cancer." (full page text) | faithful |
+| 59 | med-vaginitis-nhs | vaginitis-nhs-c8 | NHS says yellow, green or smelly discharge, or pain when peeing or having sex, may be caused by a sexually transmitted infection such as trichomoniasis or chlamydia. | "Yellow, green or smelly discharge, pain when peeing or having sex ... A sexually transmitted infection like trichomoniasis or chlamydia." (full page text) | faithful |
+| 59 | med-varicose-veins-medlineplus | varicose-veins-medlineplus-c3 | MedlinePlus says hemorrhoids are a type of varicose vein. | "Hemorrhoids are a type of varicose vein." (full page text) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+
+## 60. Fidelity sample, GAP2 batch 60 (agent A, 2026-12-05; pin 16b83cc)
+
+Sample: five claims spread evenly across the batch's claim list. Page text was re-read in full for each source (fetched through the proxy, tags stripped); low-overlap claims were also searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 60 | med-warts-and-verrucas-nhs | warts-and-verrucas-nhs-c12 | NHS says if treatment has not worked, or the wart is on the face, the GP might refer the person to a skin specialist (dermatologist). | "If treatment has not worked or you have a wart on your face, the GP might refer you to a skin specialist (dermatologist)." (full page text) | faithful |
+| 60 | med-warts-and-verrucas-nhs | warts-and-verrucas-nhs-c9 | NHS says these treatments can take up to 3 months to complete, may irritate the skin, and do not always work. | "These treatments can take up to 3 months to complete, may irritate your skin and do not always work." (full page text) | faithful |
+| 60 | med-vasectomy-medlineplus | vasectomy-medlineplus-c7 | MedlinePlus says a man may have some discomfort, bruising, and swelling for a few days, and in most cases will fully recover in less than a week. | "You may have some discomfort, bruising, and swelling for a few days. In most cases, you will fully recover in less than a week." | faithful |
+| 60 | med-venous-leg-ulcer-nhs | venous-leg-ulcer-nhs-c4 | NHS says the wound may leak pus or fluid, can sometimes be painful, and may get bigger over time. | "It may leak pus or fluid and can sometimes be painful. Over time the ulcer may get bigger." (full page text) | faithful |
+| 60 | med-warts-and-verrucas-nhs | warts-and-verrucas-nhs-c6 | NHS says verrucas are more likely to be painful, like standing on a needle. | "Verrucas are more likely to be painful – like standing on a needle." (full page text) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+
+## 61. Fidelity sample, GAP2 batch 61 (agent A, 2026-12-05; pin 16b83cc)
+
+Sample: five claims spread evenly across the batch's claim list. Page text was re-read in full for each source (fetched through the proxy, tags stripped); low-overlap claims were also searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 61 | med-veterans-and-military-family-health-medlineplus | veterans-and-military-family-health-medlineplus-c5 | MedlinePlus lists coping as a single parent while a partner is deployed as a challenge for military families. | "Coping as a single parent while their partner is deployed." (in the list of challenges; full page text) | faithful |
+| 61 | med-veterans-and-military-health-medlineplus | veterans-and-military-health-medlineplus-c11 | MedlinePlus lists lost limbs as injuries service members may face. | "Shrapnel and gunshot wounds. Lost limbs." (full page text) | faithful |
+| 61 | med-veterans-and-military-health-medlineplus | veterans-and-military-health-medlineplus-c15 | MedlinePlus lists depression, post-traumatic stress disorder (PTSD), anxiety, and alcohol and drug use disorders as mental health risks for service members and veterans. | "...at risk for mental health problems, including: Depression; Post-traumatic stress disorder (PTSD); Anxiety; Alcohol and drug use disorders." (full page text) | faithful |
+| 61 | med-viral-infections-medlineplus | viral-infections-medlineplus-c13 | MedlinePlus says for most viral infections, treatments can only help with symptoms while the immune system fights off the virus. | "For most viral infections, treatments can only help with symptoms while you wait for your immune system to fight off the virus." (full page text) | faithful |
+| 61 | med-viral-infections-medlineplus | viral-infections-medlineplus-c9 | MedlinePlus says viruses can be spread by being bitten by an infected insect or animal. | "By being bitten by an infected insect or animal." (full page text, transmission list) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+
+## 62. Fidelity sample, GAP2 batch 62 (agent A, 2026-12-05; pin 16b83cc)
+
+Sample: five claims spread evenly across the batch's claim list. Page text was re-read in full for each source (fetched through the proxy, tags stripped); low-overlap claims were also searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 62 | med-vital-signs-medlineplus | vital-signs-medlineplus-c8 | MedlinePlus says a problem with heart rate may be an arrhythmia. | "A problem with your heart rate may be an arrhythmia." (full page text) | faithful |
+| 62 | med-vitamin-c-medlineplus | vitamin-c-medlineplus-c9 | MedlinePlus says pregnant or breastfeeding women may need extra vitamin C. | "Some people may need extra vitamin C: Pregnant/breastfeeding women ..." (full page text) | faithful |
+| 62 | med-vitamin-a-medlineplus | vitamin-a-medlineplus-c9 | MedlinePlus says plant sources of vitamin A include colorful fruits and vegetables. | "It can come from plant or animal sources. Plant sources include colorful fruits and vegetables." (full page text) | faithful |
+| 62 | med-vitamin-d-deficiency-medlineplus | vitamin-d-deficiency-medlineplus-c5 | MedlinePlus says the recommended amount of vitamin D for babies from birth to 12 months is 400 IU a day. | "Birth to 12 months: 400 IU" (full page text; the page gives the amounts as a daily recommendation) | faithful |
+| 62 | med-vision-loss-nhs | vision-loss-nhs-c4 | NHS says the main symptom of vision loss is not being able to see properly, which can gradually get worse over time or happen suddenly. | "The main symptom of vision loss is not being able to see properly. It can gradually get worse over time or happen suddenly." (full page text) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+
+## 63. Fidelity sample, GAP2 batch 63 (agent A, 2026-12-05; pin 16b83cc)
+
+Sample: five claims spread evenly across the batch's claim list. Page text was re-read in full for each source (fetched through the proxy, tags stripped); low-overlap claims were also searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 63 | med-vitiligo-medlineplus | vitiligo-medlineplus-c1 | MedlinePlus says vitiligo causes white patches on the skin. | "Vitiligo causes white patches on your skin." (full page text) | faithful |
+| 63 | med-vitiligo-nhs | vitiligo-nhs-c12 | NHS says the white patches are usually permanent. | "The white patches are usually permanent." (full page text) | faithful |
+| 63 | med-vldl-cholesterol-medlineplus | vldl-cholesterol-medlineplus-c7 | MedlinePlus says VLDL is similar to LDL cholesterol, but LDL mainly carries cholesterol to the tissues instead of triglycerides. | "VLDL is similar to LDL cholesterol, but LDL mainly carries cholesterol to your tissues instead of triglycerides." (full page text) | faithful |
+| 63 | med-vitamin-k-medlineplus | vitamin-k-medlineplus-c1 | MedlinePlus says vitamins are substances that the body needs to grow and develop normally. | "Vitamins are substances that your body needs to grow and develop normally." (full page text, vitamin K page) | faithful |
+| 63 | med-vitamins-medlineplus | vitamins-medlineplus-coverage | MedlinePlus says the page gives an overview of the vitamins the body needs, where they come from, and when supplements may be needed. | Summary: "There are 13 vitamins your body needs ... You can usually get all your vitamins from the foods you eat ... People who eat a vegetarian diet may need to take a vitamin B12 supplement." (coverage statement; paraphrase of the summary) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+
+## 64. Fidelity sample, GAP2 batch 64 (agent A, 2026-12-05; pin 16b83cc)
+
+Sample: five claims spread evenly across the batch's claim list. Page text was re-read in full for each source (fetched through the proxy, tags stripped); low-overlap claims were also searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 64 | med-warts-medlineplus | warts-medlineplus-c1 | MedlinePlus says warts are growths on the skin caused by an infection with human papillomavirus (HPV). | "Warts are growths on your skin caused by an infection with humanpapilloma virus, or HPV." (page text has the term run together; HPV expansion matches) | faithful |
+| 64 | med-von-hippel-lindau-syndrome-medlineplus | von-hippel-lindau-syndrome-medlineplus-c1 | MedlinePlus says Von Hippel-Lindau syndrome (VHL), also known as Von Hippel-Lindau disease, is a rare condition that causes tumors and cysts (fluid-filled sacs) to grow in the body. | "Von Hippel-Lindau syndrome (VHL), also known as Von Hippel-Lindau disease, is a rare condition that causes tumors and cysts (fluid-filled sacs) to grow in your body." (full page text) | faithful |
+| 64 | med-von-willebrand-disease-nhs | von-willebrand-disease-nhs-c5 | NHS lists bruising easily, frequent nosebleeds, bleeding gums, bleeding more than usual after an injury or cut, and heavy periods as symptoms of von Willebrand disease. | "bruising easily, frequent nosebleeds, bleeding gums, bleeding more than usual after an injury or cut, and heavy periods" (full page text, symptom list) | faithful |
+| 64 | med-walking-problems-medlineplus | walking-problems-medlineplus-c11 | MedlinePlus lists foot problems, including corns and calluses, sores, and warts, as a cause of walking problems. | "Foot problems, including corns and calluses, sores, and warts" (in the causes list; full page text) | faithful |
+| 64 | med-vulvar-disorders-medlineplus | vulvar-disorders-medlineplus-coverage | MedlinePlus says the page covers what vulvar disorders are, the common types, who is more likely to get them, and their symptoms. | "Who is more likely to develop vulvar disorders?", "Common vulvar disorders include ...", "These problems may cause pain, itching, or skin changes" (coverage statement; full page text) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 65. Fidelity sample, GAP2 batch 65 (agent A, 2026-12-05; pin e580806)
+
+Sample: five claims spread evenly across the batch's claim list. Page text was re-read in full for each source (fetched through the proxy, tags stripped); low-overlap claims were also searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 65 | med-water-safety-recreational-medlineplus | water-safety-recreational-medlineplus-c1 | MedlinePlus says playing in the water, whether swimming, boating or diving, can be fun but can also be dangerous, especially for children. | "Playing in the water - whether swimming, boating or diving - can be fun. It can also be dangerous, especially for children." (full page text) | faithful |
+| 65 | med-water-pollution-medlineplus | water-pollution-medlineplus-c8 | MedlinePlus says household products such as cleansers, beauty products, medicines, auto fluids, paint, and lawn care products should not be poured down the drain, but taken to a hazardous waste collection site. | "...down the drain. Take them to a hazardous waste collection site." (full page text) | faithful |
+| 65 | med-wilson-disease-medlineplus | wilson-disease-medlineplus-coverage | MedlinePlus says the page covers what Wilson disease is, how it affects the body, how it is diagnosed, and how it is treated. | "The most characteristic sign is a rusty brown ring around the cornea of the eye. A physical exam and laboratory tests can diagnose it. Treatment is with drugs to remove the extra copper from your body." (coverage statement; full page text) | faithful |
+| 65 | med-weight-loss-surgery-medlineplus | weight-loss-surgery-medlineplus-c4 | MedlinePlus says some types of weight loss surgery also affect how a person digests food and absorbs nutrients. | "Some types of surgery also affect how you digest food and absorb nutrients." (full page text) | faithful |
+| 65 | med-weight-control-medlineplus | weight-control-medlineplus-coverage | MedlinePlus says the page covers why weight control matters, the factors that affect weight, and the health risks linked to extra weight. | "What factors affect weight and health?" and "Having this extra weight raises your risk for many health conditions" (coverage statement; full page text) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+
+## 66. Fidelity sample, GAP2 batch 66 (agent A, 2026-12-05; pin e580806)
+
+Sample: five claims spread evenly across the batch's claim list. Page text was re-read in full for each source (fetched through the proxy, tags stripped); low-overlap claims were also searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 66 | med-wolff-parkinson-white-syndrome-nhs | wolff-parkinson-white-syndrome-nhs-c1 | NHS says Wolff-Parkinson-White syndrome is a heart condition that can cause a very fast heartbeat. | "The main symptom of Wolff-Parkinson-White syndrome is suddenly getting a very fast heartbeat." (full page text). The phrase "is a heart condition" is not in the page text as read; the very fast heartbeat part matches. WORDING MISMATCH, logged to B. | partly supported (wording) |
+| 66 | med-x-rays-medlineplus | x-rays-medlineplus-c9 | MedlinePlus says in most cases little or no preparation is needed for an x-ray. | "In most cases, little or no preparation is needed." (full page text) | faithful |
+| 66 | med-wrist-injuries-and-disorders-medlineplus | wrist-injuries-and-disorders-medlineplus-c2 | MedlinePlus says the wrist is not one big joint, but has several small joints, which make it flexible. | "It is not one big joint; it has several small joints. This makes it flexible..." (full page text) | faithful |
+| 66 | med-womens-health-checkup-medlineplus | womens-health-checkup-medlineplus-c8 | MedlinePlus says a Pap test checks for cervical cancer and for abnormal cells that could turn into cancer. | "A Pap test checks for cervical cancer and for abnormal cells that could turn into cancer." (full page text) | faithful |
+| 66 | med-womens-health-medlineplus | womens-health-medlineplus-coverage | MedlinePlus says the page covers the health issues that are unique to women or affect women differently, and the screenings women should get. | "Women have unique health issues. And some of the health issues that affect both men and women can affect women differently." and the screenings list (coverage statement; full page text) | faithful |
+
+Result: 5 claims re-read in full; 4 faithful, 1 wording mismatch (wolff-parkinson-white-syndrome-nhs-c1: "is a heart condition" is not on the page as read). Logged to B as a B- line.
+
+
+## 67. Fidelity sample, GAP2 batch 67 (agent A, 2026-12-05; pin e580806)
+
+Sample: five claims spread evenly across the batch's claim list. Page text was re-read in full for each source (fetched through the proxy, tags stripped); low-overlap claims were also searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 67 | med-yeast-infections-medlineplus | yeast-infections-medlineplus-c1 | MedlinePlus says candida is the scientific name for yeast. | "Candida is the scientific name for yeast." (full page text) | faithful |
+| 67 | med-yeast-infections-medlineplus | yeast-infections-medlineplus-c4 | MedlinePlus says if a person is sick or taking antibiotics, yeast can multiply and cause an infection. | "If you are sick or taking antibiotics, it can multiply and cause an infection." (full page text) | faithful |
+| 67 | med-yeast-infections-medlineplus | yeast-infections-medlineplus-c7 | MedlinePlus says women can get vaginal yeast infections, which cause vaginitis. | "Women can get vaginal yeast infections, causing vaginitis" (full page text) | faithful |
+| 67 | med-yeast-infections-medlineplus | yeast-infections-medlineplus-c9 | MedlinePlus says yeast infections in the bloodstream can be life-threatening. | "Yeast infections in your bloodstream can be life-threatening" (full page text) | faithful |
+| 67 | med-yeast-infections-medlineplus | yeast-infections-medlineplus-coverage | MedlinePlus says the page covers what yeast infections are, the parts of the body they affect, and how they are treated. | "Yeast infections affect different parts of the body in different ways"; Treatments and Therapies section (coverage statement; full page text) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+
+## 68. Fidelity sample, GAP2 batch 68 (agent A, 2026-12-05; pin e580806)
+
+Sample: five claims spread evenly across the batch's claim list. Page text was re-read in full for each source (fetched through the proxy, tags stripped); low-overlap claims were also searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 68 | med-hair-loss-nhs | hair-loss-nhs-c1 | NHS says losing hair is not usually anything to be worried about, but it can be upsetting. | "Hair loss is not usually anything to be worried about, but occasionally it can be a sign of a medical condition." and "Losing hair can be upsetting." (full page text) | faithful |
+| 68 | med-hair-loss-nhs | hair-loss-nhs-c9 | NHS says a person should see a GP to get an idea of what is causing their hair loss before thinking about going to a commercial hair clinic. | "See a GP to get an idea about what's causing your hair loss before thinking about going to a commercial hair clinic." (full page text) | faithful |
+| 68 | med-hair-loss-nhs | hair-loss-nhs-coverage | NHS says the page covers the causes of hair loss, when to see a GP, the treatments for pattern baldness, and wigs. | "male and female pattern baldness" and the Wigs section (coverage statement; full page text) | faithful |
+| 68 | med-heel-pain-nhs | heel-pain-nhs-c9 | NHS says if a person thinks they may have broken their heel bone, they should not try to treat it themselves, and should contact NHS 111 to find out what to do. | "If you think you might have broken your heel bone, do not try to treat it yourself. Contact NHS 111 to find out what to do." (full page text) | faithful |
+| 68 | med-heel-pain-nhs | heel-pain-nhs-coverage | NHS says the page covers the causes of heel pain, the symptoms that point to each cause, when to get help, and self-care steps. | "Self-care", "Causes" and "Things you can do to ease heel pain include resting and raising your heel" (coverage statement; full page text; the symptoms list was not separately quoted) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

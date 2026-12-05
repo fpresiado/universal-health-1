@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1585 committed records at HEAD 4f7a7e3)
+## 4. Record review priority (generated 2026-12-04 from the 1639 committed records at HEAD e580806)
 
-Priority counts: HIGH 1214, MEDIUM 0, LOW 371 (1585 records). GAP2 batches 57 and 58 (12 records added in this pass): HIGH 10, LOW 2, MEDIUM 0.
+Priority counts: HIGH 1255, MEDIUM 0, LOW 384 (1639 records). GAP2 batches 59 to 68 (54 records added in this pass): HIGH 41, LOW 13, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -624,6 +624,7 @@ Priority counts: HIGH 1214, MEDIUM 0, LOW 371 (1585 records). GAP2 batches 57 an
 | med:haemophilus-influenzae-type-b-hib-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, babies, child, emergency, medicine, vaccin | infectious diseases physician or GP | none | - | B-GAP 127 |
 | med:haemorrhagic-fevers | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | B-GAP 1-20 |
 | med:hair-loss-medlineplus | dermatology | HIGH | yes: keywords: cancer, medicine | dermatologist | none | - | B-GAP 128 |
+| med:hair-loss-nhs | dermatology | HIGH | yes: keywords: cancer; dose text | dermatologist | none | - | GAP2 batch 68 |
 | med:hand-foot-mouth-disease-nhs | infectious-disease | HIGH | yes: keywords: antibiotic, child, pregnan | infectious diseases physician or GP | none | - | B-GAP batch 179 |
 | med:hantavirus-infections-medlineplus | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | - | B-GAP 128 |
 | med:hantavirus-who | infectious-disease | HIGH | yes: dose text | infectious diseases physician or GP | none | 1 | B-GAP 63 |
@@ -653,6 +654,7 @@ Priority counts: HIGH 1214, MEDIUM 0, LOW 371 (1585 records). GAP2 batches 57 an
 | med:heat-exhaustion-and-heatstroke | emergency-injury | HIGH | yes: folder; keywords: emergency | emergency medicine physician | none | - | B-GAP 1-20 |
 | med:heat-illness-medlineplus | emergency-injury | HIGH | yes: folder; keywords: child, medicine | emergency medicine physician | none | - | B-GAP batch 130 |
 | med:heat-rash-prickly-heat-nhs | dermatology | HIGH | yes: keywords: child | dermatologist | none | - | B-GAP batch 131 |
+| med:heel-pain-nhs | musculoskeletal | HIGH | yes: keywords: 111 | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 68 |
 | med:helicobacter-pylori-infections-medlineplus | gastrointestinal | HIGH | yes: keywords: cancer | gastroenterologist | none | - | B-GAP batch 131 |
 | med:hemochromatosis-medlineplus | haematology | HIGH | yes: keywords: medicine | haematologist | none | - | B-GAP batch 131 |
 | med:hemorrhagic-stroke-medlineplus | cardiovascular | HIGH | yes: keywords: emergency | cardiologist or GP | none | - | B-GAP 38-57 |
@@ -1333,18 +1335,57 @@ Priority counts: HIGH 1214, MEDIUM 0, LOW 371 (1585 records). GAP2 batches 57 an
 | med:vaccines-overview | immunisation | HIGH | yes: folder; keywords: vaccin | public health or immunisation clinician (paediatric) | none | - | B-GAP 1-20 |
 | med:vaginal-bleeding | womens-health | HIGH | yes: keywords: medicine, pregnan | gynaecologist or GP | none | - | B-GAP 1-20 |
 | med:vaginal-cancer-medlineplus-nhs | oncology | HIGH | yes: folder; keywords: cancer, vaccin | oncologist | none | - | B-GAP 21-37 |
+| med:vaginal-diseases-medlineplus | womens-health | HIGH | yes: keywords: cancer | gynaecologist or GP | none | - | GAP2 batch 59 |
+| med:vaginitis-medlineplus | womens-health | HIGH | yes: keywords: antibiotic, pregnan | gynaecologist or GP | none | - | GAP2 batch 59 |
+| med:vaginitis-nhs | sexual-health | HIGH | yes: keywords: breastfe | GP or relevant specialist | none | - | GAP2 batch 59 |
+| med:valley-fever-medlineplus | infectious-disease | HIGH | yes: keywords: drug, pregnan | infectious diseases physician or GP | none | - | GAP2 batch 59 |
+| med:varicose-veins-medlineplus | heart-and-circulation | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | GAP2 batch 59 |
+| med:vascular-diseases-medlineplus | cardiovascular | HIGH | yes: keywords: medicine | cardiologist or GP | none | - | GAP2 batch 60 |
+| med:vasculitis-medlineplus | heart-and-circulation | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 60 |
+| med:vasculitis-nhs | heart-and-circulation | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 60 |
+| med:vasectomy-medlineplus | mens-health | HIGH | yes: keywords: pregnan | urologist or GP | none | - | GAP2 batch 60 |
 | med:vector-borne-diseases-who | infectious-disease | HIGH | yes: keywords: child; dose text | infectious diseases physician or GP | none | 1 | B-GAP 69 |
+| med:veterans-and-military-health-medlineplus | environmental-occupational | HIGH | yes: keywords: drug, suicid | occupational physician or public health clinician | none | - | GAP2 batch 61 |
 | med:violence-against-children | harmful-practices | HIGH | yes: folder; keywords: child, infant | safeguarding or FGM specialist clinician | none | 2 | B-GAP 1-20 |
 | med:violence-against-women-who | violence-and-injury | HIGH | yes: dose text | GP or relevant specialist | none | 1 | B-GAP 69 |
+| med:viral-infections-medlineplus | infectious-disease | HIGH | yes: keywords: medicine, pregnan, vaccin | infectious diseases physician or GP | none | - | GAP2 batch 61 |
+| med:vision-impairment-and-blindness-medlineplus | ophthalmology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 61 |
+| med:vision-loss-nhs | ophthalmology | HIGH | yes: keywords: child | GP or relevant specialist | none | - | GAP2 batch 62 |
+| med:vital-signs-medlineplus | preventive-screening | HIGH | yes: keywords: emergency, medicine | public health clinician | none | - | GAP2 batch 62 |
+| med:vitamin-a-medlineplus | nutrition | HIGH | yes: keywords: child, supplement | dietitian or public health nutritionist | none | - | GAP2 batch 62 |
+| med:vitamin-c-medlineplus | nutrition | HIGH | yes: keywords: pregnan | dietitian or public health nutritionist | none | - | GAP2 batch 62 |
+| med:vitamin-d-deficiency-medlineplus | nutrition | HIGH | yes: keywords: babies, breastfe, cancer, child, pregnan; dose text | dietitian or public health nutritionist | none | - | GAP2 batch 62 |
+| med:vitamin-d-medlineplus | nutrition | HIGH | yes: keywords: cancer, supplement | dietitian or public health nutritionist | none | - | GAP2 batch 62 |
+| med:vitamin-e-medlineplus | nutrition | HIGH | yes: keywords: supplement | dietitian or public health nutritionist | none | - | GAP2 batch 63 |
+| med:vitamin-k-medlineplus | nutrition | HIGH | yes: keywords: newborn | dietitian or public health nutritionist | none | - | GAP2 batch 63 |
+| med:vitamins-medlineplus | nutrition | HIGH | yes: keywords: dose, supplement; dose text | dietitian or public health nutritionist | none | - | GAP2 batch 63 |
+| med:vitiligo-medlineplus | dermatology | HIGH | yes: keywords: medicine | dermatologist | none | - | GAP2 batch 63 |
+| med:vldl-cholesterol-medlineplus | heart-and-circulation | HIGH | yes: keywords: medicine; dose text | GP or relevant specialist | none | - | GAP2 batch 63 |
+| med:voice-disorders-medlineplus | ear-nose-throat | HIGH | yes: keywords: cancer | GP or relevant specialist | none | - | GAP2 batch 63 |
+| med:volcanoes-medlineplus | emergency-injury | HIGH | yes: folder; keywords: infant, poison | emergency medicine physician | none | - | GAP2 batch 64 |
+| med:von-hippel-lindau-syndrome-medlineplus | genetics | HIGH | yes: keywords: tumor | GP or relevant specialist | none | - | GAP2 batch 64 |
+| med:von-willebrand-disease-nhs | haematology | HIGH | yes: keywords: cancer, child | haematologist | none | - | GAP2 batch 64 |
 | med:vulvar-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
+| med:vulvar-disorders-medlineplus | womens-health | HIGH | yes: keywords: cancer | gynaecologist or GP | none | - | GAP2 batch 64 |
+| med:warts-medlineplus | dermatology | HIGH | yes: keywords: child | dermatologist | none | - | GAP2 batch 64 |
+| med:water-pollution-medlineplus | environmental-health | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 65 |
+| med:water-safety-recreational-medlineplus | emergency-injury | HIGH | yes: folder; keywords: child | emergency medicine physician | none | - | GAP2 batch 65 |
+| med:weight-control-medlineplus | nutrition | HIGH | yes: keywords: cancer, medicine | dietitian or public health nutritionist | none | - | GAP2 batch 65 |
 | med:west-nile-virus-medlineplus-who | infectious-disease | HIGH | yes: keywords: pregnan, vaccin | infectious diseases physician or GP | none | 1 | B-GAP 69 |
 | med:who-global-traditional-medicine-centre | traditional | HIGH | yes: folder; keywords: medicine | clinical pharmacist or pharmacologist (herbal/supplement safety) | none | 1 | - |
 | med:whooping-cough | infectious-disease | HIGH | yes: keywords: babies | infectious diseases physician or GP | none | - | - |
 | med:wildfires-medlineplus-who | environmental-health | HIGH | yes: keywords: emergency; dose text | GP or relevant specialist | none | 1 | B-GAP 69 |
 | med:wilms-tumour-medlineplus | oncology | HIGH | yes: folder; keywords: child, tumour | oncologist | none | - | B-GAP 21-37 |
+| med:wilson-disease-medlineplus | genetics | HIGH | yes: keywords: drug, medicine, poison | GP or relevant specialist | none | - | GAP2 batch 65 |
 | med:winter-weather-emergencies | emergency-injury | HIGH | yes: folder; keywords: poison | emergency medicine physician | none | - | B-GAP 1-20 |
+| med:wolff-parkinson-white-syndrome-nhs | cardiovascular | HIGH | yes: keywords: child | cardiologist or GP | none | - | GAP2 batch 66 |
 | med:womb-cancer-nhs | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
+| med:womens-health-checkup-medlineplus | womens-health | HIGH | yes: keywords: cancer, vaccin | gynaecologist or GP | none | - | GAP2 batch 66 |
+| med:womens-health-medlineplus | womens-health | HIGH | yes: keywords: cancer, pregnan | gynaecologist or GP | none | - | GAP2 batch 66 |
+| med:wrist-injuries-and-disorders-medlineplus | musculoskeletal | HIGH | yes: keywords: cancer | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 66 |
+| med:x-rays-medlineplus | health-systems | HIGH | yes: keywords: cancer, pregnan | GP or relevant specialist | none | - | GAP2 batch 66 |
 | med:yaws-who | infectious-disease | HIGH | yes: keywords: child, dose; dose text | infectious diseases physician or GP | none | 1 | B-GAP 69 |
+| med:yeast-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic, medicine | infectious diseases physician or GP | none | - | GAP2 batch 67 |
 | med:yellow-fever-nhs-who | infectious-disease | HIGH | yes: keywords: 111, vaccin; dose text | infectious diseases physician or GP | none | 1 | B-GAP 69 |
 | med:zika-virus-medlineplus-nhs-who | infectious-disease | HIGH | yes: keywords: babies, baby, child, emergency, pregnan, vaccin | infectious diseases physician or GP | none | 1 | B-GAP 70 |
 | med:zoonoses-who | infectious-disease | HIGH | yes: keywords: vaccin | infectious diseases physician or GP | none | 1 | B-GAP 70 |
@@ -1714,8 +1755,21 @@ Priority counts: HIGH 1214, MEDIUM 0, LOW 371 (1585 records). GAP2 batches 57 an
 | med:urinary-incontinence-nhs | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | B-GAP batch 138 |
 | med:urine-and-urination-medlineplus | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | GAP2 batch 58 |
 | med:usher-syndrome-medlineplus | genetics | LOW | no | GP or relevant specialist | none | - | GAP2 batch 58 |
+| med:vaginismus-nhs | sexual-health | LOW | no | GP or relevant specialist | none | - | GAP2 batch 59 |
 | med:varicose-eczema-nhs | dermatology | LOW | no | dermatologist | none | - | - |
+| med:varicose-veins-nhs | heart-and-circulation | LOW | no | GP or relevant specialist | none | - | GAP2 batch 59 |
 | med:vascular-dementia | geriatric | LOW | no | geriatrician | none | - | - |
+| med:vegetarian-diet-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | GAP2 batch 60 |
+| med:venous-leg-ulcer-nhs | cardiovascular | LOW | no | cardiologist or GP | none | - | GAP2 batch 60 |
+| med:vertigo-nhs | ear-nose-throat | LOW | no | GP or relevant specialist | none | - | GAP2 batch 61 |
+| med:veterans-and-military-family-health-medlineplus | social-care | LOW | no | GP or relevant specialist | none | - | GAP2 batch 61 |
 | med:vitamin-b12-folate-deficiency-anaemia | haematology | LOW | no | haematologist | none | 1 | - |
+| med:vitiligo-nhs | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 63 |
+| med:vulvodynia-nhs | sexual-health | LOW | no | GP or relevant specialist | none | - | GAP2 batch 59 |
+| med:walking-problems-medlineplus | neurological | LOW | no | neurologist | none | - | GAP2 batch 64 |
+| med:warts-and-verrucas-nhs | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 60 |
+| med:weight-loss-surgery-medlineplus | metabolic | LOW | no | GP or relevant specialist | none | - | GAP2 batch 65 |
+| med:whiplash-nhs | injury-and-poisoning | LOW | no | GP or relevant specialist | none | - | GAP2 batch 65 |
 | med:white-phosphorus-who | pharmacology-toxicology | LOW | no | GP or relevant specialist | none | 1 | B-GAP 69 |
+| med:wounds-and-injuries-medlineplus | injury-and-poisoning | LOW | no | GP or relevant specialist | none | - | GAP2 batch 66 |
 | med:youth-violence-who | violence-and-injury | LOW | no | GP or relevant specialist | none | 1 | B-GAP 69 |

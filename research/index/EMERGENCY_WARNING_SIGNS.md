@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (82 claims)
+## 111 (83 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -61,6 +61,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:broken-finger-nhs` / `bf-c3-111`
 - `med:broken-finger-nhs` / `broken-finger-nhs-coverage`
 - `med:costochondritis-nhs` / `cost-c6-urgent`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c9`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:mallet-finger-nhs` / `mf-n-urgent`
 - `med:shin-splints-nhs` / `shin-splints-nhs-c9`
@@ -208,7 +209,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:copd` / `copd-c8-emergency`
 - `med:pneumonia` / `pn-c4-warning-signs`
 
-## emergency (83 claims)
+## emergency (84 claims)
 - `med:febrile-seizures` / `fs-c3-hospital`
 - `med:heart-attack-medlineplus-nhs` / `ha-c5-def`
 - `med:heart-surgery-medlineplus` / `hs-c2-emerg`
@@ -279,6 +280,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:glaucoma` / `gl-c3-urgent-advice`
 - `med:herpes-simplex-eye-infections-nhs` / `herpes-simplex-eye-infections-nhs-coverage`
 - `med:abdominal-aortic-aneurysm` / `aaa-c4-rupture`
+- `med:vital-signs-medlineplus` / `vital-signs-medlineplus-c2`
 - `med:caesarean-delivery` / `cd-c3-anaesth`
 - `med:ectopic-pregnancy` / `ep-c2-burst`
 - `med:intrauterine-devices-who` / `iud-c6-emergency`
@@ -293,7 +295,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (83 claims)
+## urgent (84 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -341,6 +343,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:toxic-shock-syndrome` / `tss-c2-onset`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c6-urgent`
+- `med:whiplash-nhs` / `whiplash-nhs-c11`
 - `med:prostatitis` / `pros-c2-urgent`
 - `med:prostatitis` / `pros-c3-antibiotics`
 - `med:bone-cyst-nhs` / `bone-cyst-nhs-coverage`

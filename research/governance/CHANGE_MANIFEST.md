@@ -610,3 +610,16 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 - Records: 6 new record files (batch 57) and 6 new record files (batch 58). Committed records: 1585.
 - Checks: sections 65 and 66 (citations), sections 57 and 58 (fidelity samples, 5 claims each, 0 mismatches), duplicate pairs X-435 and X-436, related pair X-437, no-body list unchanged at 108 items, CRQ section 4 regenerated at 4f7a7e3.
 - Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout, 1585 records).
+
+## Integration of GAP2 batches 59 to 64 (agent A, 2026-12-05; pin 16b83cc)
+
+- Records: 8 (batch 59), 7 (batch 60), 5 (batch 61), 6 (batch 62), 7 (batch 63) and 6 (batch 64) new record files, 39 in total. Committed records: 1624.
+- Checks: sections 67 to 72 (citations, HTTP 200 for every URL), sections 59 to 64 (fidelity samples, 5 claims each, 0 mismatches), duplicate pairs X-438 to X-443, related pairs X-444 to X-457, no-body list updated (GAP2-0364, batch 61, log only: 109 items), CRQ section 4 regenerated at 16b83cc.
+- Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout, 1624 records).
+
+## Integration of GAP2 batches 65 to 68 (agent A, 2026-12-05; pin e580806)
+
+- Records: 6 (batch 65), 6 (batch 66), 1 (batch 67) and 2 (batch 68) new record files, 15 in total. Committed records: 1639.
+- Checks: sections 73 to 76 (citations, HTTP 200 for every URL), sections 65 to 68 (fidelity samples, 5 claims each; one wording mismatch in batch 66 logged to B), duplicate pair X-458, related pairs X-459 to X-469, no-body list unchanged (109 items; no log-only rows in batches 65 to 68), CRQ section 4 regenerated at e580806.
+- Commit subject note: the batch 67 commit 08c90ed has the subject "queue rows 397 to 402". Its log shows one record and GAP2-0397 as the last queue row, so the range should read 397 only. The subject is not rewritten (no history rewrite); this note is the correction of record.
+- Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout, 1639 records).

@@ -3331,6 +3331,11 @@
    "title": "Haemorrhagic fevers"
   },
   {
+   "file": "research/records/dermatology/med-hair-loss-nhs.json",
+   "record": "med:hair-loss-nhs",
+   "title": "Hair loss"
+  },
+  {
    "file": "research/records/dermatology/med-hair-loss-medlineplus.json",
    "record": "med:hair-loss-medlineplus",
    "title": "Hair loss (MedlinePlus)"
@@ -3534,6 +3539,11 @@
    "file": "research/records/womens-health/med-heavy-menstrual-bleeding.json",
    "record": "med:heavy-menstrual-bleeding",
    "title": "Heavy menstrual bleeding: assessment and management (NICE NG88)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-heel-pain-nhs.json",
+   "record": "med:heel-pain-nhs",
+   "title": "Heel pain"
   },
   {
    "file": "research/records/gastrointestinal/med-helicobacter-pylori-infections-medlineplus.json",
@@ -7826,9 +7836,44 @@
    "title": "Vaginal cancer (MedlinePlus and NHS)"
   },
   {
+   "file": "research/records/womens-health/med-vaginal-diseases-medlineplus.json",
+   "record": "med:vaginal-diseases-medlineplus",
+   "title": "Vaginal diseases"
+  },
+  {
+   "file": "research/records/sexual-health/med-vaginismus-nhs.json",
+   "record": "med:vaginismus-nhs",
+   "title": "Vaginismus"
+  },
+  {
+   "file": "research/records/sexual-health/med-vaginitis-nhs.json",
+   "record": "med:vaginitis-nhs",
+   "title": "Vaginitis"
+  },
+  {
+   "file": "research/records/womens-health/med-vaginitis-medlineplus.json",
+   "record": "med:vaginitis-medlineplus",
+   "title": "Vaginitis"
+  },
+  {
+   "file": "research/records/infectious-disease/med-valley-fever-medlineplus.json",
+   "record": "med:valley-fever-medlineplus",
+   "title": "Valley fever"
+  },
+  {
    "file": "research/records/dermatology/med-varicose-eczema-nhs.json",
    "record": "med:varicose-eczema-nhs",
    "title": "Varicose eczema (NHS)"
+  },
+  {
+   "file": "research/records/heart-and-circulation/med-varicose-veins-medlineplus.json",
+   "record": "med:varicose-veins-medlineplus",
+   "title": "Varicose veins"
+  },
+  {
+   "file": "research/records/heart-and-circulation/med-varicose-veins-nhs.json",
+   "record": "med:varicose-veins-nhs",
+   "title": "Varicose veins"
   },
   {
    "file": "research/records/geriatric/med-vascular-dementia.json",
@@ -7836,9 +7881,54 @@
    "title": "Vascular dementia: definition, cause and early treatment (NHS)"
   },
   {
+   "file": "research/records/cardiovascular/med-vascular-diseases-medlineplus.json",
+   "record": "med:vascular-diseases-medlineplus",
+   "title": "Vascular diseases"
+  },
+  {
+   "file": "research/records/heart-and-circulation/med-vasculitis-medlineplus.json",
+   "record": "med:vasculitis-medlineplus",
+   "title": "Vasculitis"
+  },
+  {
+   "file": "research/records/heart-and-circulation/med-vasculitis-nhs.json",
+   "record": "med:vasculitis-nhs",
+   "title": "Vasculitis"
+  },
+  {
+   "file": "research/records/mens-health/med-vasectomy-medlineplus.json",
+   "record": "med:vasectomy-medlineplus",
+   "title": "Vasectomy"
+  },
+  {
    "file": "research/records/infectious-disease/med-vector-borne-diseases-who.json",
    "record": "med:vector-borne-diseases-who",
    "title": "Vector-borne diseases (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/nutrition/med-vegetarian-diet-medlineplus.json",
+   "record": "med:vegetarian-diet-medlineplus",
+   "title": "Vegetarian diet"
+  },
+  {
+   "file": "research/records/cardiovascular/med-venous-leg-ulcer-nhs.json",
+   "record": "med:venous-leg-ulcer-nhs",
+   "title": "Venous leg ulcer"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-vertigo-nhs.json",
+   "record": "med:vertigo-nhs",
+   "title": "Vertigo"
+  },
+  {
+   "file": "research/records/social-care/med-veterans-and-military-family-health-medlineplus.json",
+   "record": "med:veterans-and-military-family-health-medlineplus",
+   "title": "Veterans and military family health"
+  },
+  {
+   "file": "research/records/environmental-occupational/med-veterans-and-military-health-medlineplus.json",
+   "record": "med:veterans-and-military-health-medlineplus",
+   "title": "Veterans and military health"
   },
   {
    "file": "research/records/harmful-practices/med-violence-against-children.json",
@@ -7851,9 +7941,99 @@
    "title": "Violence against women (WHO fact sheet)"
   },
   {
+   "file": "research/records/infectious-disease/med-viral-infections-medlineplus.json",
+   "record": "med:viral-infections-medlineplus",
+   "title": "Viral infections"
+  },
+  {
+   "file": "research/records/ophthalmology/med-vision-impairment-and-blindness-medlineplus.json",
+   "record": "med:vision-impairment-and-blindness-medlineplus",
+   "title": "Vision impairment and blindness"
+  },
+  {
+   "file": "research/records/ophthalmology/med-vision-loss-nhs.json",
+   "record": "med:vision-loss-nhs",
+   "title": "Vision loss"
+  },
+  {
+   "file": "research/records/preventive-screening/med-vital-signs-medlineplus.json",
+   "record": "med:vital-signs-medlineplus",
+   "title": "Vital signs"
+  },
+  {
+   "file": "research/records/nutrition/med-vitamin-a-medlineplus.json",
+   "record": "med:vitamin-a-medlineplus",
+   "title": "Vitamin A"
+  },
+  {
    "file": "research/records/haematology/med-vitamin-b12-folate-deficiency-anaemia.json",
    "record": "med:vitamin-b12-folate-deficiency-anaemia",
    "title": "Vitamin B12 or folate deficiency anaemia: definition, effects and diet-related causes (NHS, WHO, MedlinePlus)"
+  },
+  {
+   "file": "research/records/nutrition/med-vitamin-c-medlineplus.json",
+   "record": "med:vitamin-c-medlineplus",
+   "title": "Vitamin C"
+  },
+  {
+   "file": "research/records/nutrition/med-vitamin-d-medlineplus.json",
+   "record": "med:vitamin-d-medlineplus",
+   "title": "Vitamin D"
+  },
+  {
+   "file": "research/records/nutrition/med-vitamin-d-deficiency-medlineplus.json",
+   "record": "med:vitamin-d-deficiency-medlineplus",
+   "title": "Vitamin D deficiency"
+  },
+  {
+   "file": "research/records/nutrition/med-vitamin-e-medlineplus.json",
+   "record": "med:vitamin-e-medlineplus",
+   "title": "Vitamin E"
+  },
+  {
+   "file": "research/records/nutrition/med-vitamin-k-medlineplus.json",
+   "record": "med:vitamin-k-medlineplus",
+   "title": "Vitamin K"
+  },
+  {
+   "file": "research/records/nutrition/med-vitamins-medlineplus.json",
+   "record": "med:vitamins-medlineplus",
+   "title": "Vitamins"
+  },
+  {
+   "file": "research/records/dermatology/med-vitiligo-medlineplus.json",
+   "record": "med:vitiligo-medlineplus",
+   "title": "Vitiligo"
+  },
+  {
+   "file": "research/records/dermatology/med-vitiligo-nhs.json",
+   "record": "med:vitiligo-nhs",
+   "title": "Vitiligo"
+  },
+  {
+   "file": "research/records/heart-and-circulation/med-vldl-cholesterol-medlineplus.json",
+   "record": "med:vldl-cholesterol-medlineplus",
+   "title": "VLDL cholesterol"
+  },
+  {
+   "file": "research/records/ear-nose-throat/med-voice-disorders-medlineplus.json",
+   "record": "med:voice-disorders-medlineplus",
+   "title": "Voice disorders"
+  },
+  {
+   "file": "research/records/emergency-injury/med-volcanoes-medlineplus.json",
+   "record": "med:volcanoes-medlineplus",
+   "title": "Volcanoes"
+  },
+  {
+   "file": "research/records/genetics/med-von-hippel-lindau-syndrome-medlineplus.json",
+   "record": "med:von-hippel-lindau-syndrome-medlineplus",
+   "title": "Von Hippel-Lindau syndrome"
+  },
+  {
+   "file": "research/records/haematology/med-von-willebrand-disease-nhs.json",
+   "record": "med:von-willebrand-disease-nhs",
+   "title": "Von Willebrand disease"
   },
   {
    "file": "research/records/oncology/med-vulvar-cancer-medlineplus.json",
@@ -7861,9 +8041,59 @@
    "title": "Vulvar cancer (MedlinePlus)"
   },
   {
+   "file": "research/records/womens-health/med-vulvar-disorders-medlineplus.json",
+   "record": "med:vulvar-disorders-medlineplus",
+   "title": "Vulvar disorders"
+  },
+  {
+   "file": "research/records/sexual-health/med-vulvodynia-nhs.json",
+   "record": "med:vulvodynia-nhs",
+   "title": "Vulvodynia (vulval pain)"
+  },
+  {
+   "file": "research/records/neurological/med-walking-problems-medlineplus.json",
+   "record": "med:walking-problems-medlineplus",
+   "title": "Walking problems"
+  },
+  {
+   "file": "research/records/dermatology/med-warts-medlineplus.json",
+   "record": "med:warts-medlineplus",
+   "title": "Warts"
+  },
+  {
+   "file": "research/records/dermatology/med-warts-and-verrucas-nhs.json",
+   "record": "med:warts-and-verrucas-nhs",
+   "title": "Warts and verrucas"
+  },
+  {
+   "file": "research/records/environmental-health/med-water-pollution-medlineplus.json",
+   "record": "med:water-pollution-medlineplus",
+   "title": "Water pollution"
+  },
+  {
+   "file": "research/records/emergency-injury/med-water-safety-recreational-medlineplus.json",
+   "record": "med:water-safety-recreational-medlineplus",
+   "title": "Water safety (recreational)"
+  },
+  {
+   "file": "research/records/nutrition/med-weight-control-medlineplus.json",
+   "record": "med:weight-control-medlineplus",
+   "title": "Weight control"
+  },
+  {
+   "file": "research/records/metabolic/med-weight-loss-surgery-medlineplus.json",
+   "record": "med:weight-loss-surgery-medlineplus",
+   "title": "Weight loss surgery"
+  },
+  {
    "file": "research/records/infectious-disease/med-west-nile-virus-medlineplus-who.json",
    "record": "med:west-nile-virus-medlineplus-who",
    "title": "West Nile virus (MedlinePlus, WHO fact sheet)"
+  },
+  {
+   "file": "research/records/injury-and-poisoning/med-whiplash-nhs.json",
+   "record": "med:whiplash-nhs",
+   "title": "Whiplash"
   },
   {
    "file": "research/records/pharmacology-toxicology/med-white-phosphorus-who.json",
@@ -7891,9 +8121,19 @@
    "title": "Wilms tumour (MedlinePlus)"
   },
   {
+   "file": "research/records/genetics/med-wilson-disease-medlineplus.json",
+   "record": "med:wilson-disease-medlineplus",
+   "title": "Wilson disease"
+  },
+  {
    "file": "research/records/emergency-injury/med-winter-weather-emergencies.json",
    "record": "med:winter-weather-emergencies",
    "title": "Winter weather emergencies"
+  },
+  {
+   "file": "research/records/cardiovascular/med-wolff-parkinson-white-syndrome-nhs.json",
+   "record": "med:wolff-parkinson-white-syndrome-nhs",
+   "title": "Wolff-Parkinson-White syndrome"
   },
   {
    "file": "research/records/oncology/med-womb-cancer-nhs.json",
@@ -7901,9 +8141,39 @@
    "title": "Womb cancer (NHS)"
   },
   {
+   "file": "research/records/womens-health/med-womens-health-medlineplus.json",
+   "record": "med:womens-health-medlineplus",
+   "title": "Women's health"
+  },
+  {
+   "file": "research/records/womens-health/med-womens-health-checkup-medlineplus.json",
+   "record": "med:womens-health-checkup-medlineplus",
+   "title": "Women's health checkup"
+  },
+  {
+   "file": "research/records/injury-and-poisoning/med-wounds-and-injuries-medlineplus.json",
+   "record": "med:wounds-and-injuries-medlineplus",
+   "title": "Wounds and injuries"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-wrist-injuries-and-disorders-medlineplus.json",
+   "record": "med:wrist-injuries-and-disorders-medlineplus",
+   "title": "Wrist injuries and disorders"
+  },
+  {
+   "file": "research/records/health-systems/med-x-rays-medlineplus.json",
+   "record": "med:x-rays-medlineplus",
+   "title": "X-rays"
+  },
+  {
    "file": "research/records/infectious-disease/med-yaws-who.json",
    "record": "med:yaws-who",
    "title": "Yaws (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-yeast-infections-medlineplus.json",
+   "record": "med:yeast-infections-medlineplus",
+   "title": "Yeast infections"
   },
   {
    "file": "research/records/infectious-disease/med-yellow-fever-nhs-who.json",
@@ -8502,6 +8772,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:dizziness-and-vertigo-medlineplus",
+   "b": "med:vertigo-nhs",
+   "reason": "duplicate topic; both kept (X-442)",
+   "shared_sources": []
+  },
+  {
    "a": "med:down-syndrome-medlineplus",
    "b": "med:down-syndrome",
    "reason": "duplicate topic; both kept (X-101)",
@@ -8620,6 +8896,12 @@
    "a": "med:fever-medlineplus",
    "b": "med:fever-under-5s",
    "reason": "related topic; cross-reference only (X-126)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:fever-medlineplus",
+   "b": "med:valley-fever-medlineplus",
+   "reason": "related topic; cross-reference only (X-445)",
    "shared_sources": []
   },
   {
@@ -8781,6 +9063,12 @@
    "shared_sources": []
   },
   {
+   "a": "med:hair-loss-medlineplus",
+   "b": "med:hair-loss-nhs",
+   "reason": "duplicate topic; both kept (X-458)",
+   "shared_sources": []
+  },
+  {
    "a": "med:hantavirus-who",
    "b": "med:hantavirus-nhs",
    "reason": "duplicate topic; both kept (X-44)",
@@ -8853,6 +9141,12 @@
    "a": "med:heartburn-medlineplus",
    "b": "med:gastro-oesophageal-reflux-disease",
    "reason": "related topic; cross-reference only (X-148)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:heel-pain-nhs",
+   "b": "med:plantar-fasciitis-nhs",
+   "reason": "related topic; cross-reference only (X-468)",
    "shared_sources": []
   },
   {
@@ -10775,6 +11069,174 @@
    "b": "med:fibroids-nhs",
    "reason": "duplicate topic; both kept (X-436)",
    "shared_sources": []
+  },
+  {
+   "a": "med:vaginal-diseases-medlineplus",
+   "b": "med:vaginal-cancer-medlineplus-nhs",
+   "reason": "related topic; cross-reference only (X-446)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vaginitis-medlineplus",
+   "b": "med:vaginitis-nhs",
+   "reason": "duplicate topic; both kept (X-439)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:varicose-veins-medlineplus",
+   "b": "med:varicose-eczema-nhs",
+   "reason": "related topic; cross-reference only (X-444)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:varicose-veins-medlineplus",
+   "b": "med:varicose-veins-nhs",
+   "reason": "duplicate topic; both kept (X-438)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vasculitis-medlineplus",
+   "b": "med:vasculitis-nhs",
+   "reason": "duplicate topic; both kept (X-440)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vegetarian-diet-medlineplus",
+   "b": "med:healthy-diet-who",
+   "reason": "related topic; cross-reference only (X-456)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:veterans-and-military-health-medlineplus",
+   "b": "med:veterans-and-military-family-health-medlineplus",
+   "reason": "related topic; cross-reference only (X-457)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vision-impairment-and-blindness-medlineplus",
+   "b": "med:blindness-and-vision-impairment-who",
+   "reason": "related topic; cross-reference only (X-454)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vision-loss-nhs",
+   "b": "med:vision-impairment-and-blindness-medlineplus",
+   "reason": "related topic; cross-reference only (X-455)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vitamin-a-medlineplus",
+   "b": "med:vitamin-c-medlineplus",
+   "reason": "related topic; cross-reference only (X-452)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vitamin-d-deficiency-medlineplus",
+   "b": "med:vitamin-d-medlineplus",
+   "reason": "related topic; cross-reference only (X-450)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vitamins-medlineplus",
+   "b": "med:b-vitamins-medlineplus",
+   "reason": "related topic; cross-reference only (X-451)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vitiligo-medlineplus",
+   "b": "med:vitiligo-nhs",
+   "reason": "duplicate topic; both kept (X-441)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vldl-cholesterol-medlineplus",
+   "b": "med:cholesterol-medlineplus",
+   "reason": "related topic; cross-reference only (X-453)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vulvar-disorders-medlineplus",
+   "b": "med:vaginal-diseases-medlineplus",
+   "reason": "related topic; cross-reference only (X-448)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:vulvar-disorders-medlineplus",
+   "b": "med:vulvar-cancer-medlineplus",
+   "reason": "related topic; cross-reference only (X-447)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:warts-medlineplus",
+   "b": "med:genital-warts",
+   "reason": "related topic; cross-reference only (X-449)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:warts-medlineplus",
+   "b": "med:warts-and-verrucas-nhs",
+   "reason": "duplicate topic; both kept (X-443)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:water-pollution-medlineplus",
+   "b": "med:drinking-water-medlineplus",
+   "reason": "related topic; cross-reference only (X-461)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:water-safety-recreational-medlineplus",
+   "b": "med:water-pollution-medlineplus",
+   "reason": "related topic; cross-reference only (X-462)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:weight-control-medlineplus",
+   "b": "med:obesity-medlineplus",
+   "reason": "related topic; cross-reference only (X-459)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:weight-loss-surgery-medlineplus",
+   "b": "med:obesity-medlineplus",
+   "reason": "related topic; cross-reference only (X-460)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:wolff-parkinson-white-syndrome-nhs",
+   "b": "med:arrhythmia-medlineplus",
+   "reason": "related topic; cross-reference only (X-463)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:womens-health-medlineplus",
+   "b": "med:womens-health-checkup-medlineplus",
+   "reason": "related topic; cross-reference only (X-465)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:wounds-and-injuries-medlineplus",
+   "b": "med:wrist-injuries-and-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-469)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:wrist-injuries-and-disorders-medlineplus",
+   "b": "med:broken-arm-or-wrist-nhs",
+   "reason": "related topic; cross-reference only (X-464)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:yeast-infections-medlineplus",
+   "b": "med:oral-thrush-nhs",
+   "reason": "related topic; cross-reference only (X-466)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:yeast-infections-medlineplus",
+   "b": "med:vaginitis-medlineplus",
+   "reason": "related topic; cross-reference only (X-467)",
+   "shared_sources": []
   }
  ],
  "emergency_signs": {
@@ -11002,6 +11464,10 @@
    {
     "claim": "cost-c6-urgent",
     "record": "med:costochondritis-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c9",
+    "record": "med:heel-pain-nhs"
    },
    {
     "claim": "lbp-c8-when-to-seek-help",
@@ -11852,6 +12318,10 @@
     "record": "med:abdominal-aortic-aneurysm"
    },
    {
+    "claim": "vital-signs-medlineplus-c2",
+    "record": "med:vital-signs-medlineplus"
+   },
+   {
     "claim": "cd-c3-anaesth",
     "record": "med:caesarean-delivery"
    },
@@ -12092,6 +12562,10 @@
    {
     "claim": "yf-c6-urgent",
     "record": "med:yellow-fever-nhs-who"
+   },
+   {
+    "claim": "whiplash-nhs-c11",
+    "record": "med:whiplash-nhs"
    },
    {
     "claim": "pros-c2-urgent",
@@ -12341,6 +12815,9 @@
    "med:stroke-medlineplus",
    "med:sudden-cardiac-arrest",
    "med:supraventricular-tachycardia-nhs",
+   "med:vascular-diseases-medlineplus",
+   "med:venous-leg-ulcer-nhs",
+   "med:wolff-parkinson-white-syndrome-nhs",
    "med:cardiovascular-diseases-overview"
   ],
   "complementary-medicine": [
@@ -12430,6 +12907,7 @@
    "med:fungal-nail-infection-nhs",
    "med:granuloma-annulare-nhs",
    "med:hair-loss-medlineplus",
+   "med:hair-loss-nhs",
    "med:heat-rash-prickly-heat-nhs",
    "med:hidradenitis-suppurativa-medlineplus",
    "med:hidradenitis-suppurativa-nhs",
@@ -12478,7 +12956,11 @@
    "med:sweat-medlineplus",
    "med:tanning-medlineplus",
    "med:tungiasis-who",
-   "med:varicose-eczema-nhs"
+   "med:varicose-eczema-nhs",
+   "med:vitiligo-medlineplus",
+   "med:vitiligo-nhs",
+   "med:warts-and-verrucas-nhs",
+   "med:warts-medlineplus"
   ],
   "ear-nose-throat": [
    "med:adenoids-medlineplus",
@@ -12512,7 +12994,9 @@
    "med:taste-and-smell-disorders-medlineplus",
    "med:tinnitus-nhs",
    "med:tonsillitis-medlineplus",
-   "med:tonsillitis-nhs"
+   "med:tonsillitis-nhs",
+   "med:vertigo-nhs",
+   "med:voice-disorders-medlineplus"
   ],
   "emergency-injury": [
    "med:acid-and-chemical-burns",
@@ -12561,6 +13045,8 @@
    "med:tick-bites",
    "med:tornadoes-medlineplus",
    "med:tsunamis-medlineplus",
+   "med:volcanoes-medlineplus",
+   "med:water-safety-recreational-medlineplus",
    "med:winter-weather-emergencies"
   ],
   "emergency-poisoning": [
@@ -12628,6 +13114,7 @@
    "med:pesticides-medlineplus",
    "med:radiation-exposure-medlineplus",
    "med:secondhand-smoke-medlineplus",
+   "med:water-pollution-medlineplus",
    "med:wildfires-medlineplus-who"
   ],
   "environmental-occupational": [
@@ -12664,7 +13151,8 @@
    "med:radon-who",
    "med:reproductive-hazards-medlineplus",
    "med:sand-dust-storms-who",
-   "med:sanitation-who"
+   "med:sanitation-who",
+   "med:veterans-and-military-health-medlineplus"
   ],
   "epidemiology": [
    "med:top-10-causes-of-death-who",
@@ -12776,7 +13264,9 @@
    "med:tay-sachs-disease-medlineplus",
    "med:turner-syndrome-medlineplus",
    "med:turner-syndrome-nhs",
-   "med:usher-syndrome-medlineplus"
+   "med:usher-syndrome-medlineplus",
+   "med:von-hippel-lindau-syndrome-medlineplus",
+   "med:wilson-disease-medlineplus"
   ],
   "geriatric": [
    "med:ageing-and-health",
@@ -12822,7 +13312,8 @@
    "med:sickle-cell-disease",
    "med:spleen-diseases-medlineplus",
    "med:thalassemia-medlineplus",
-   "med:vitamin-b12-folate-deficiency-anaemia"
+   "med:vitamin-b12-folate-deficiency-anaemia",
+   "med:von-willebrand-disease-nhs"
   ],
   "harmful-practices": [
    "med:child-abuse",
@@ -12851,7 +13342,8 @@
    "med:talking-with-your-doctor-medlineplus",
    "med:telehealth-medlineplus",
    "med:universal-health-coverage-who",
-   "med:urban-health-who"
+   "med:urban-health-who",
+   "med:x-rays-medlineplus"
   ],
   "heart-and-circulation": [
    "med:aneurysms-medlineplus",
@@ -12877,7 +13369,12 @@
    "med:pulmonary-hypertension-nhs",
    "med:raynaud-phenomenon-medlineplus",
    "med:raynauds-nhs",
-   "med:thrombophilia-nhs"
+   "med:thrombophilia-nhs",
+   "med:varicose-veins-medlineplus",
+   "med:varicose-veins-nhs",
+   "med:vasculitis-medlineplus",
+   "med:vasculitis-nhs",
+   "med:vldl-cholesterol-medlineplus"
   ],
   "immunisation": [
    "med:childhood-immunisation-schedules",
@@ -13121,10 +13618,13 @@
    "med:typhoid-fever-nhs",
    "med:typhoid",
    "med:typhus-nhs",
+   "med:valley-fever-medlineplus",
    "med:vector-borne-diseases-who",
+   "med:viral-infections-medlineplus",
    "med:west-nile-virus-medlineplus-who",
    "med:whooping-cough",
    "med:yaws-who",
+   "med:yeast-infections-medlineplus",
    "med:yellow-fever-nhs-who",
    "med:zika-virus-medlineplus-nhs-who",
    "med:zoonoses-who"
@@ -13138,7 +13638,9 @@
    "med:motor-vehicle-safety-medlineplus",
    "med:neck-injuries-and-disorders-medlineplus",
    "med:sports-injuries-medlineplus",
-   "med:traumatic-brain-injury-medlineplus"
+   "med:traumatic-brain-injury-medlineplus",
+   "med:whiplash-nhs",
+   "med:wounds-and-injuries-medlineplus"
   ],
   "kidneys-and-urinary": [
    "med:autosomal-dominant-polycystic-kidney-disease-nhs",
@@ -13209,7 +13711,8 @@
    "med:prostate-diseases-medlineplus",
    "med:prostatitis",
    "med:tight-foreskin-phimosis-nhs",
-   "med:undescended-testicles-nhs"
+   "med:undescended-testicles-nhs",
+   "med:vasectomy-medlineplus"
   ],
   "mental-health": [
    "med:adhd-adults-nhs",
@@ -13292,7 +13795,8 @@
    "med:mitochondrial-diseases-medlineplus",
    "med:phenylketonuria-medlineplus",
    "med:porphyria-medlineplus",
-   "med:triglycerides-medlineplus"
+   "med:triglycerides-medlineplus",
+   "med:weight-loss-surgery-medlineplus"
   ],
   "musculoskeletal": [
    "med:bakers-cyst-nhs",
@@ -13330,6 +13834,7 @@
    "med:growing-pains-nhs",
    "med:guide-to-good-posture-medlineplus",
    "med:hamstring-injury-nhs",
+   "med:heel-pain-nhs",
    "med:herniated-disk-medlineplus",
    "med:hip-injuries-and-disorders-medlineplus",
    "med:hip-replacement-medlineplus",
@@ -13385,7 +13890,8 @@
    "med:thoracic-outlet-syndrome-medlineplus",
    "med:thoracic-outlet-syndrome-nhs",
    "med:toe-injuries-and-disorders-medlineplus",
-   "med:trigger-finger-nhs"
+   "med:trigger-finger-nhs",
+   "med:wrist-injuries-and-disorders-medlineplus"
   ],
   "neurological": [
    "med:alzheimers-disease",
@@ -13464,7 +13970,8 @@
    "med:tourette-syndrome-nhs",
    "med:tremor-medlineplus",
    "med:trigeminal-neuralgia-medlineplus",
-   "med:trigeminal-neuralgia-nhs"
+   "med:trigeminal-neuralgia-nhs",
+   "med:walking-problems-medlineplus"
   ],
   "neurology": [
    "med:acoustic-neuroma-medlineplus",
@@ -13515,7 +14022,16 @@
    "med:sodium-medlineplus",
    "med:sodium-reduction-who",
    "med:toddler-nutrition",
-   "med:trans-fat-who"
+   "med:trans-fat-who",
+   "med:vegetarian-diet-medlineplus",
+   "med:vitamin-a-medlineplus",
+   "med:vitamin-c-medlineplus",
+   "med:vitamin-d-deficiency-medlineplus",
+   "med:vitamin-d-medlineplus",
+   "med:vitamin-e-medlineplus",
+   "med:vitamin-k-medlineplus",
+   "med:vitamins-medlineplus",
+   "med:weight-control-medlineplus"
   ],
   "oncology": [
    "med:acute-lymphocytic-leukaemia-medlineplus",
@@ -13620,7 +14136,9 @@
    "med:short-sightedness-nhs",
    "med:squint-nhs",
    "med:stye-nhs",
-   "med:uveitis-nhs"
+   "med:uveitis-nhs",
+   "med:vision-impairment-and-blindness-medlineplus",
+   "med:vision-loss-nhs"
   ],
   "ophthalmology-ent": [
    "med:cataract",
@@ -13692,7 +14210,8 @@
    "med:quality-health-services-who",
    "med:refugee-migrant-health-who",
    "med:self-care-who",
-   "med:social-determinants-health-who"
+   "med:social-determinants-health-who",
+   "med:vital-signs-medlineplus"
   ],
   "rehabilitation": [
    "med:artificial-limbs-medlineplus",
@@ -13819,7 +14338,10 @@
    "med:sexual-problems-in-women-medlineplus",
    "med:teen-sexual-health-medlineplus",
    "med:tubal-ligation-medlineplus",
-   "med:urethritis-nhs"
+   "med:urethritis-nhs",
+   "med:vaginismus-nhs",
+   "med:vaginitis-nhs",
+   "med:vulvodynia-nhs"
   ],
   "social-care": [
    "med:assisted-living-medlineplus",
@@ -13828,7 +14350,8 @@
    "med:disabilities-medlineplus",
    "med:family-issues-medlineplus",
    "med:home-care-services-medlineplus",
-   "med:homelessness-and-health-medlineplus"
+   "med:homelessness-and-health-medlineplus",
+   "med:veterans-and-military-family-health-medlineplus"
   ],
   "substance-use": [
    "med:alcohol-medlineplus",
@@ -13943,7 +14466,12 @@
    "med:primary-ovarian-insufficiency-medlineplus",
    "med:uterine-diseases-medlineplus",
    "med:uterine-fibroids-medlineplus",
-   "med:vaginal-bleeding"
+   "med:vaginal-bleeding",
+   "med:vaginal-diseases-medlineplus",
+   "med:vaginitis-medlineplus",
+   "med:vulvar-disorders-medlineplus",
+   "med:womens-health-checkup-medlineplus",
+   "med:womens-health-medlineplus"
   ]
  },
  "medicines": {
@@ -14343,6 +14871,10 @@
     "record": "med:strep-a-nhs"
    },
    {
+    "claim": "whiplash-nhs-c6",
+    "record": "med:whiplash-nhs"
+   },
+   {
     "claim": "sarcoidosis-nhs-c21",
     "record": "med:sarcoidosis-nhs"
    },
@@ -14655,6 +15187,10 @@
     "record": "med:thalassaemia"
    },
    {
+    "claim": "hair-loss-nhs-c6",
+    "record": "med:hair-loss-nhs"
+   },
+   {
     "claim": "hae-n-iron",
     "record": "med:haemochromatosis-nhs"
    },
@@ -14777,6 +15313,14 @@
    {
     "claim": "pn-c3-folic",
     "record": "med:pregnancy-and-nutrition"
+   },
+   {
+    "claim": "vegetarian-diet-medlineplus-c9",
+    "record": "med:vegetarian-diet-medlineplus"
+   },
+   {
+    "claim": "vitamin-c-medlineplus-c5",
+    "record": "med:vitamin-c-medlineplus"
    },
    {
     "claim": "po-c3-nutrients",
@@ -14985,6 +15529,10 @@
     "record": "med:strep-a-nhs"
    },
    {
+    "claim": "whiplash-nhs-c6",
+    "record": "med:whiplash-nhs"
+   },
+   {
     "claim": "sarcoidosis-nhs-c21",
     "record": "med:sarcoidosis-nhs"
    },
@@ -14995,6 +15543,10 @@
    {
     "claim": "gp-n-para",
     "record": "med:growing-pains-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c16",
+    "record": "med:heel-pain-nhs"
    },
    {
     "claim": "kyp-n-meds",
@@ -15221,6 +15773,126 @@
     "record": "med:rickets-osteomalacia-nhs"
    },
    {
+    "claim": "vitamin-d-deficiency-medlineplus-c1",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c2",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c3",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c4",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c5",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c6",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c7",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c8",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c9",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c10",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c11",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c12",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c13",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c15",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c16",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-coverage",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c2",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c3",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c4",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c5",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c6",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c7",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c8",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c10",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c11",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c12",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c13",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-c14",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-medlineplus-coverage",
+    "record": "med:vitamin-d-medlineplus"
+   },
+   {
+    "claim": "vitamins-medlineplus-c3",
+    "record": "med:vitamins-medlineplus"
+   },
+   {
     "claim": "mc-c5-causes-and-risk-factors",
     "record": "med:miscarriage"
    },
@@ -15279,6 +15951,10 @@
    {
     "claim": "min-m-trace",
     "record": "med:minerals-medlineplus"
+   },
+   {
+    "claim": "vegetarian-diet-medlineplus-c11",
+    "record": "med:vegetarian-diet-medlineplus"
    }
   ]
  },
@@ -15595,6 +16271,18 @@
     "record": "med:scurvy-nhs"
    },
    {
+    "claim": "vitamin-c-medlineplus-c9",
+    "record": "med:vitamin-c-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c8",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c11",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
     "claim": "bow-g-not-covered-phase3",
     "record": "med:bowel-cancer"
    },
@@ -15723,6 +16411,10 @@
     "record": "med:hiv-prep-and-pep-medlineplus"
    },
    {
+    "claim": "vaginitis-nhs-c9",
+    "record": "med:vaginitis-nhs"
+   },
+   {
     "claim": "qs-notsuit",
     "record": "med:quitting-smoking-medlineplus"
    },
@@ -15785,6 +16477,10 @@
    {
     "claim": "ppc-breast",
     "record": "med:postpartum-care-medlineplus"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c12",
+    "record": "med:vaginitis-medlineplus"
    }
   ],
   "children": [
@@ -16063,6 +16759,10 @@
    {
     "claim": "rf-children",
     "record": "med:rheumatic-fever-nhs"
+   },
+   {
+    "claim": "wolff-parkinson-white-syndrome-nhs-c9",
+    "record": "med:wolff-parkinson-white-syndrome-nhs"
    },
    {
     "claim": "cvd-c6-rheumatic",
@@ -16381,6 +17081,10 @@
     "record": "med:sunburn-nhs"
    },
    {
+    "claim": "warts-medlineplus-c6",
+    "record": "med:warts-medlineplus"
+   },
+   {
     "claim": "apd-c4-gp",
     "record": "med:auditory-processing-disorder-nhs"
    },
@@ -16547,6 +17251,18 @@
    {
     "claim": "tb-c5-prevention",
     "record": "med:tick-bites"
+   },
+   {
+    "claim": "water-safety-recreational-medlineplus-c1",
+    "record": "med:water-safety-recreational-medlineplus"
+   },
+   {
+    "claim": "water-safety-recreational-medlineplus-c7",
+    "record": "med:water-safety-recreational-medlineplus"
+   },
+   {
+    "claim": "water-safety-recreational-medlineplus-c8",
+    "record": "med:water-safety-recreational-medlineplus"
    },
    {
     "claim": "dct-c2-t2",
@@ -16865,6 +17581,10 @@
     "record": "med:turner-syndrome-nhs"
    },
    {
+    "claim": "von-hippel-lindau-syndrome-medlineplus-c2",
+    "record": "med:von-hippel-lindau-syndrome-medlineplus"
+   },
+   {
     "claim": "ag-c1-population-change",
     "record": "med:ageing-and-health"
    },
@@ -16891,6 +17611,18 @@
    {
     "claim": "ida-c4-coverage",
     "record": "med:iron-deficiency-anaemia-children"
+   },
+   {
+    "claim": "von-willebrand-disease-nhs-c8",
+    "record": "med:von-willebrand-disease-nhs"
+   },
+   {
+    "claim": "von-willebrand-disease-nhs-c9",
+    "record": "med:von-willebrand-disease-nhs"
+   },
+   {
+    "claim": "von-willebrand-disease-nhs-c10",
+    "record": "med:von-willebrand-disease-nhs"
    },
    {
     "claim": "ca-c1-neglect",
@@ -18013,6 +18745,14 @@
     "record": "med:obesity-in-children"
    },
    {
+    "claim": "vitamin-a-medlineplus-c12",
+    "record": "med:vitamin-a-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c6",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
     "claim": "all-c2-children",
     "record": "med:acute-lymphocytic-leukaemia-medlineplus"
    },
@@ -18239,6 +18979,10 @@
    {
     "claim": "squint-nhs-c12",
     "record": "med:squint-nhs"
+   },
+   {
+    "claim": "vision-loss-nhs-c8",
+    "record": "med:vision-loss-nhs"
    },
    {
     "claim": "so-c5-safety",
@@ -19095,6 +19839,10 @@
     "record": "med:ear-infections-medlineplus-nhs"
    },
    {
+    "claim": "volcanoes-medlineplus-c4",
+    "record": "med:volcanoes-medlineplus"
+   },
+   {
     "claim": "dp-c4-effects",
     "record": "med:diabetes-and-pregnancy"
    },
@@ -19503,6 +20251,10 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "viral-infections-medlineplus-c7",
+    "record": "med:viral-infections-medlineplus"
+   },
+   {
     "claim": "wnv-c5-pregnancy",
     "record": "med:west-nile-virus-medlineplus-who"
    },
@@ -19701,6 +20453,18 @@
    {
     "claim": "pn-c4-weight",
     "record": "med:pregnancy-and-nutrition"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c5",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c11",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-k-medlineplus-coverage",
+    "record": "med:vitamin-k-medlineplus"
    },
    {
     "claim": "cc-c2-diagnosis",
@@ -20197,6 +20961,10 @@
     "record": "med:ldl-bad-cholesterol-medlineplus"
    },
    {
+    "claim": "wolff-parkinson-white-syndrome-nhs-c10",
+    "record": "med:wolff-parkinson-white-syndrome-nhs"
+   },
+   {
     "claim": "cvd-c5-warning-symptoms",
     "record": "med:cardiovascular-diseases-overview"
    },
@@ -20211,6 +20979,14 @@
    {
     "claim": "hl-c2-men",
     "record": "med:hair-loss-medlineplus"
+   },
+   {
+    "claim": "hair-loss-nhs-c5",
+    "record": "med:hair-loss-nhs"
+   },
+   {
+    "claim": "hair-loss-nhs-c13",
+    "record": "med:hair-loss-nhs"
    },
    {
     "claim": "hsn-n-sex",
@@ -20557,6 +21333,26 @@
     "record": "med:undescended-testicles-nhs"
    },
    {
+    "claim": "vasectomy-medlineplus-c1",
+    "record": "med:vasectomy-medlineplus"
+   },
+   {
+    "claim": "vasectomy-medlineplus-c4",
+    "record": "med:vasectomy-medlineplus"
+   },
+   {
+    "claim": "vasectomy-medlineplus-c6",
+    "record": "med:vasectomy-medlineplus"
+   },
+   {
+    "claim": "vasectomy-medlineplus-c7",
+    "record": "med:vasectomy-medlineplus"
+   },
+   {
+    "claim": "vasectomy-medlineplus-c9",
+    "record": "med:vasectomy-medlineplus"
+   },
+   {
     "claim": "adhd-c3-women",
     "record": "med:adhd-adults-nhs"
    },
@@ -20883,6 +21679,22 @@
    {
     "claim": "pelvic-pain-medlineplus-coverage",
     "record": "med:pelvic-pain-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c2",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c6",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c7",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c9",
+    "record": "med:womens-health-medlineplus"
    }
   ],
   "older adults": [
@@ -20999,6 +21811,10 @@
     "record": "med:hair-loss-medlineplus"
    },
    {
+    "claim": "hair-loss-nhs-c10",
+    "record": "med:hair-loss-nhs"
+   },
+   {
     "claim": "ps-c2-symptoms-and-sites",
     "record": "med:psoriasis"
    },
@@ -21025,6 +21841,10 @@
    {
     "claim": "lid-m-disease",
     "record": "med:leg-injuries-and-disorders-medlineplus"
+   },
+   {
+    "claim": "volcanoes-medlineplus-c4",
+    "record": "med:volcanoes-medlineplus"
    },
    {
     "claim": "p3-not-covered-a6",
@@ -21255,6 +22075,10 @@
     "record": "med:peripheral-arterial-disease-medlineplus"
    },
    {
+    "claim": "varicose-veins-medlineplus-c7",
+    "record": "med:varicose-veins-medlineplus"
+   },
+   {
     "claim": "fs-c3-risk",
     "record": "med:flu-shot-medlineplus"
    },
@@ -21361,6 +22185,10 @@
    {
     "claim": "p3-not-covered-a6",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "valley-fever-medlineplus-c5",
+    "record": "med:valley-fever-medlineplus"
    },
    {
     "claim": "mvs-m-links",
@@ -21655,6 +22483,14 @@
     "record": "med:obesity-medlineplus"
    },
    {
+    "claim": "vitamin-d-deficiency-medlineplus-c7",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c12",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
     "claim": "bl-c3-risk",
     "record": "med:bladder-cancer-medlineplus"
    },
@@ -21721,6 +22557,14 @@
    {
     "claim": "re-presby",
     "record": "med:refractive-errors-medlineplus"
+   },
+   {
+    "claim": "vision-impairment-and-blindness-medlineplus-c5",
+    "record": "med:vision-impairment-and-blindness-medlineplus"
+   },
+   {
+    "claim": "vision-loss-nhs-c7",
+    "record": "med:vision-loss-nhs"
    },
    {
     "claim": "asdev-c3-who",
@@ -22197,6 +23041,10 @@
     "record": "med:medical-ethics-medlineplus"
    },
    {
+    "claim": "x-rays-medlineplus-c12",
+    "record": "med:x-rays-medlineplus"
+   },
+   {
     "claim": "thrombophilia-nhs-c12",
     "record": "med:thrombophilia-nhs"
    },
@@ -22207,6 +23055,10 @@
    {
     "claim": "thrombophilia-nhs-coverage",
     "record": "med:thrombophilia-nhs"
+   },
+   {
+    "claim": "varicose-veins-medlineplus-c8",
+    "record": "med:varicose-veins-medlineplus"
    },
    {
     "claim": "fs-c3-risk",
@@ -22433,6 +23285,14 @@
     "record": "med:tuberculosis"
    },
    {
+    "claim": "valley-fever-medlineplus-c8",
+    "record": "med:valley-fever-medlineplus"
+   },
+   {
+    "claim": "viral-infections-medlineplus-c7",
+    "record": "med:viral-infections-medlineplus"
+   },
+   {
     "claim": "wnv-c5-pregnancy",
     "record": "med:west-nile-virus-medlineplus-who"
    },
@@ -22479,6 +23339,14 @@
    {
     "claim": "undescended-testicles-nhs-c13",
     "record": "med:undescended-testicles-nhs"
+   },
+   {
+    "claim": "vasectomy-medlineplus-c1",
+    "record": "med:vasectomy-medlineplus"
+   },
+   {
+    "claim": "vasectomy-medlineplus-c4",
+    "record": "med:vasectomy-medlineplus"
    },
    {
     "claim": "dep-c2-burden",
@@ -22591,6 +23459,14 @@
    {
     "claim": "scurvy-nhs-c11",
     "record": "med:scurvy-nhs"
+   },
+   {
+    "claim": "vitamin-c-medlineplus-c9",
+    "record": "med:vitamin-c-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c8",
+    "record": "med:vitamin-d-deficiency-medlineplus"
    },
    {
     "claim": "bow-g-not-covered-phase3",
@@ -23435,6 +24311,22 @@
    {
     "claim": "vb-c5-coverage",
     "record": "med:vaginal-bleeding"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c9",
+    "record": "med:vaginitis-medlineplus"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c12",
+    "record": "med:vaginitis-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c3",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c4",
+    "record": "med:womens-health-medlineplus"
    }
   ],
   "women": [
@@ -23489,6 +24381,18 @@
    {
     "claim": "hl-c2-men",
     "record": "med:hair-loss-medlineplus"
+   },
+   {
+    "claim": "hair-loss-nhs-c5",
+    "record": "med:hair-loss-nhs"
+   },
+   {
+    "claim": "hair-loss-nhs-c13",
+    "record": "med:hair-loss-nhs"
+   },
+   {
+    "claim": "hair-loss-nhs-c14",
+    "record": "med:hair-loss-nhs"
    },
    {
     "claim": "hsn-n-sex",
@@ -23651,6 +24555,10 @@
     "record": "med:pulmonary-hypertension-medlineplus"
    },
    {
+    "claim": "varicose-veins-medlineplus-c7",
+    "record": "med:varicose-veins-medlineplus"
+   },
+   {
     "claim": "hpv-c3-burden",
     "record": "med:human-papillomavirus"
    },
@@ -23771,6 +24679,14 @@
     "record": "med:trichomoniasis-medlineplus-nhs-who"
    },
    {
+    "claim": "valley-fever-medlineplus-c8",
+    "record": "med:valley-fever-medlineplus"
+   },
+   {
+    "claim": "yeast-infections-medlineplus-c7",
+    "record": "med:yeast-infections-medlineplus"
+   },
+   {
     "claim": "traumatic-brain-injury-medlineplus-c9",
     "record": "med:traumatic-brain-injury-medlineplus"
    },
@@ -23813,6 +24729,14 @@
    {
     "claim": "mh-m-compare",
     "record": "med:mens-health-medlineplus"
+   },
+   {
+    "claim": "vasectomy-medlineplus-c1",
+    "record": "med:vasectomy-medlineplus"
+   },
+   {
+    "claim": "vasectomy-medlineplus-c4",
+    "record": "med:vasectomy-medlineplus"
    },
    {
     "claim": "adhd-c3-women",
@@ -23953,6 +24877,14 @@
    {
     "claim": "pn-c4-weight",
     "record": "med:pregnancy-and-nutrition"
+   },
+   {
+    "claim": "vitamin-c-medlineplus-c9",
+    "record": "med:vitamin-c-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c8",
+    "record": "med:vitamin-d-deficiency-medlineplus"
    },
    {
     "claim": "bc-c1-burden",
@@ -24339,6 +25271,14 @@
     "record": "med:teen-sexual-health-medlineplus"
    },
    {
+    "claim": "vaginismus-nhs-c3",
+    "record": "med:vaginismus-nhs"
+   },
+   {
+    "claim": "vulvodynia-nhs-c3",
+    "record": "med:vulvodynia-nhs"
+   },
+   {
     "claim": "gi-c1-pregnancy-nausea",
     "record": "med:ginger"
    },
@@ -24689,6 +25629,98 @@
    {
     "claim": "uterine-fibroids-medlineplus-c8",
     "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
+    "claim": "vaginal-diseases-medlineplus-c1",
+    "record": "med:vaginal-diseases-medlineplus"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c2",
+    "record": "med:vaginitis-medlineplus"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c4",
+    "record": "med:vaginitis-medlineplus"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c6",
+    "record": "med:vaginitis-medlineplus"
+   },
+   {
+    "claim": "vulvar-disorders-medlineplus-c1",
+    "record": "med:vulvar-disorders-medlineplus"
+   },
+   {
+    "claim": "vulvar-disorders-medlineplus-c11",
+    "record": "med:vulvar-disorders-medlineplus"
+   },
+   {
+    "claim": "womens-health-checkup-medlineplus-c2",
+    "record": "med:womens-health-checkup-medlineplus"
+   },
+   {
+    "claim": "womens-health-checkup-medlineplus-c4",
+    "record": "med:womens-health-checkup-medlineplus"
+   },
+   {
+    "claim": "womens-health-checkup-medlineplus-c13",
+    "record": "med:womens-health-checkup-medlineplus"
+   },
+   {
+    "claim": "womens-health-checkup-medlineplus-c14",
+    "record": "med:womens-health-checkup-medlineplus"
+   },
+   {
+    "claim": "womens-health-checkup-medlineplus-c15",
+    "record": "med:womens-health-checkup-medlineplus"
+   },
+   {
+    "claim": "womens-health-checkup-medlineplus-coverage",
+    "record": "med:womens-health-checkup-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c1",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c2",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c3",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c4",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c5",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c6",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c7",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c8",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c9",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c10",
+    "record": "med:womens-health-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-coverage",
+    "record": "med:womens-health-medlineplus"
    }
   ]
  },
@@ -25558,6 +26590,33 @@
    "title": "Supraventricular tachycardia (SVT)"
   },
   {
+   "claims": 17,
+   "file": "research/records/cardiovascular/med-vascular-diseases-medlineplus.json",
+   "folder": "cardiovascular",
+   "id": "med:vascular-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vascular diseases"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/cardiovascular/med-venous-leg-ulcer-nhs.json",
+   "folder": "cardiovascular",
+   "id": "med:venous-leg-ulcer-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Venous leg ulcer"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/cardiovascular/med-wolff-parkinson-white-syndrome-nhs.json",
+   "folder": "cardiovascular",
+   "id": "med:wolff-parkinson-white-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Wolff-Parkinson-White syndrome"
+  },
+  {
    "claims": 9,
    "file": "research/records/cardiovascular/who-cardiovascular-diseases-overview.json",
    "folder": "cardiovascular",
@@ -26287,6 +27346,15 @@
    "title": "Hair loss (MedlinePlus)"
   },
   {
+   "claims": 18,
+   "file": "research/records/dermatology/med-hair-loss-nhs.json",
+   "folder": "dermatology",
+   "id": "med:hair-loss-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Hair loss"
+  },
+  {
    "claims": 10,
    "file": "research/records/dermatology/med-heat-rash-prickly-heat-nhs.json",
    "folder": "dermatology",
@@ -26728,6 +27796,42 @@
    "title": "Varicose eczema (NHS)"
   },
   {
+   "claims": 13,
+   "file": "research/records/dermatology/med-vitiligo-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:vitiligo-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vitiligo"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/dermatology/med-vitiligo-nhs.json",
+   "folder": "dermatology",
+   "id": "med:vitiligo-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vitiligo"
+  },
+  {
+   "claims": 18,
+   "file": "research/records/dermatology/med-warts-and-verrucas-nhs.json",
+   "folder": "dermatology",
+   "id": "med:warts-and-verrucas-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Warts and verrucas"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/dermatology/med-warts-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:warts-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Warts"
+  },
+  {
    "claims": 5,
    "file": "research/records/ear-nose-throat/med-adenoids-medlineplus.json",
    "folder": "ear-nose-throat",
@@ -27014,6 +28118,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Tonsillitis (quinsy) (NHS)"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/ear-nose-throat/med-vertigo-nhs.json",
+   "folder": "ear-nose-throat",
+   "id": "med:vertigo-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vertigo"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/ear-nose-throat/med-voice-disorders-medlineplus.json",
+   "folder": "ear-nose-throat",
+   "id": "med:voice-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Voice disorders"
   },
   {
    "claims": 6,
@@ -27428,6 +28550,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Tsunamis"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/emergency-injury/med-volcanoes-medlineplus.json",
+   "folder": "emergency-injury",
+   "id": "med:volcanoes-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Volcanoes"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/emergency-injury/med-water-safety-recreational-medlineplus.json",
+   "folder": "emergency-injury",
+   "id": "med:water-safety-recreational-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Water safety (recreational)"
   },
   {
    "claims": 4,
@@ -27961,6 +29101,15 @@
    "title": "Secondhand smoke"
   },
   {
+   "claims": 11,
+   "file": "research/records/environmental-health/med-water-pollution-medlineplus.json",
+   "folder": "environmental-health",
+   "id": "med:water-pollution-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Water pollution"
+  },
+  {
    "claims": 12,
    "file": "research/records/environmental-health/med-wildfires-medlineplus-who.json",
    "folder": "environmental-health",
@@ -28274,6 +29423,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Sanitation (WHO fact sheet)"
+  },
+  {
+   "claims": 17,
+   "file": "research/records/environmental-occupational/med-veterans-and-military-health-medlineplus.json",
+   "folder": "environmental-occupational",
+   "id": "med:veterans-and-military-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Veterans and military health"
   },
   {
    "claims": 9,
@@ -29212,6 +30370,24 @@
    "title": "Usher syndrome"
   },
   {
+   "claims": 15,
+   "file": "research/records/genetics/med-von-hippel-lindau-syndrome-medlineplus.json",
+   "folder": "genetics",
+   "id": "med:von-hippel-lindau-syndrome-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Von Hippel-Lindau syndrome"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/genetics/med-wilson-disease-medlineplus.json",
+   "folder": "genetics",
+   "id": "med:wilson-disease-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Wilson disease"
+  },
+  {
    "claims": 7,
    "file": "research/records/geriatric/med-ageing-and-health.json",
    "folder": "geriatric",
@@ -29590,6 +30766,15 @@
    "title": "Vitamin B12 or folate deficiency anaemia: definition, effects and diet-related causes (NHS, WHO, MedlinePlus)"
   },
   {
+   "claims": 13,
+   "file": "research/records/haematology/med-von-willebrand-disease-nhs.json",
+   "folder": "haematology",
+   "id": "med:von-willebrand-disease-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Von Willebrand disease"
+  },
+  {
    "claims": 5,
    "file": "research/records/harmful-practices/med-child-abuse.json",
    "folder": "harmful-practices",
@@ -29815,6 +31000,15 @@
    "title": "Urban health (WHO fact sheet)"
   },
   {
+   "claims": 15,
+   "file": "research/records/health-systems/med-x-rays-medlineplus.json",
+   "folder": "health-systems",
+   "id": "med:x-rays-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "X-rays"
+  },
+  {
    "claims": 7,
    "file": "research/records/heart-and-circulation/med-aneurysms-medlineplus.json",
    "folder": "heart-and-circulation",
@@ -30029,6 +31223,51 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Thrombophilia"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/heart-and-circulation/med-varicose-veins-medlineplus.json",
+   "folder": "heart-and-circulation",
+   "id": "med:varicose-veins-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Varicose veins"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/heart-and-circulation/med-varicose-veins-nhs.json",
+   "folder": "heart-and-circulation",
+   "id": "med:varicose-veins-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Varicose veins"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/heart-and-circulation/med-vasculitis-medlineplus.json",
+   "folder": "heart-and-circulation",
+   "id": "med:vasculitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vasculitis"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/heart-and-circulation/med-vasculitis-nhs.json",
+   "folder": "heart-and-circulation",
+   "id": "med:vasculitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vasculitis"
+  },
+  {
+   "claims": 16,
+   "file": "research/records/heart-and-circulation/med-vldl-cholesterol-medlineplus.json",
+   "folder": "heart-and-circulation",
+   "id": "med:vldl-cholesterol-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "VLDL cholesterol"
   },
   {
    "claims": 3,
@@ -32146,6 +33385,15 @@
    "title": "Typhus"
   },
   {
+   "claims": 14,
+   "file": "research/records/infectious-disease/med-valley-fever-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:valley-fever-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Valley fever"
+  },
+  {
    "claims": 9,
    "file": "research/records/infectious-disease/med-vector-borne-diseases-who.json",
    "folder": "infectious-disease",
@@ -32153,6 +33401,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Vector-borne diseases (WHO fact sheet)"
+  },
+  {
+   "claims": 17,
+   "file": "research/records/infectious-disease/med-viral-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:viral-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Viral infections"
   },
   {
    "claims": 12,
@@ -32180,6 +33437,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Yaws (WHO fact sheet)"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/infectious-disease/med-yeast-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:yeast-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Yeast infections"
   },
   {
    "claims": 11,
@@ -32288,6 +33554,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Traumatic brain injury"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/injury-and-poisoning/med-whiplash-nhs.json",
+   "folder": "injury-and-poisoning",
+   "id": "med:whiplash-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Whiplash"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/injury-and-poisoning/med-wounds-and-injuries-medlineplus.json",
+   "folder": "injury-and-poisoning",
+   "id": "med:wounds-and-injuries-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Wounds and injuries"
   },
   {
    "claims": 7,
@@ -32855,6 +34139,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Undescended testicles"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/mens-health/med-vasectomy-medlineplus.json",
+   "folder": "mens-health",
+   "id": "med:vasectomy-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vasectomy"
   },
   {
    "claims": 7,
@@ -33568,6 +34861,15 @@
    "title": "Triglycerides"
   },
   {
+   "claims": 9,
+   "file": "research/records/metabolic/med-weight-loss-surgery-medlineplus.json",
+   "folder": "metabolic",
+   "id": "med:weight-loss-surgery-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Weight loss surgery"
+  },
+  {
    "claims": 6,
    "file": "research/records/musculoskeletal/med-bakers-cyst-nhs.json",
    "folder": "musculoskeletal",
@@ -33881,6 +35183,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Hamstring injury (NHS)"
+  },
+  {
+   "claims": 17,
+   "file": "research/records/musculoskeletal/med-heel-pain-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:heel-pain-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Heel pain"
   },
   {
    "claims": 6,
@@ -34385,6 +35696,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Trigger finger"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/musculoskeletal/med-wrist-injuries-and-disorders-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:wrist-injuries-and-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Wrist injuries and disorders"
   },
   {
    "claims": 4,
@@ -35080,6 +36400,15 @@
    "title": "Trigeminal neuralgia"
   },
   {
+   "claims": 16,
+   "file": "research/records/neurological/med-walking-problems-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:walking-problems-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Walking problems"
+  },
+  {
    "claims": 8,
    "file": "research/records/neurology/med-acoustic-neuroma-medlineplus.json",
    "folder": "neurology",
@@ -35501,6 +36830,87 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Trans fat (WHO fact sheet)"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/nutrition/med-vegetarian-diet-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:vegetarian-diet-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vegetarian diet"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/nutrition/med-vitamin-a-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:vitamin-a-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vitamin A"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/nutrition/med-vitamin-c-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:vitamin-c-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vitamin C"
+  },
+  {
+   "claims": 17,
+   "file": "research/records/nutrition/med-vitamin-d-deficiency-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:vitamin-d-deficiency-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vitamin D deficiency"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/nutrition/med-vitamin-d-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:vitamin-d-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vitamin D"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/nutrition/med-vitamin-e-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:vitamin-e-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vitamin E"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/nutrition/med-vitamin-k-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:vitamin-k-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vitamin K"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/nutrition/med-vitamins-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:vitamins-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vitamins"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/nutrition/med-weight-control-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:weight-control-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Weight control"
   },
   {
    "claims": 7,
@@ -36484,6 +37894,24 @@
    "title": "Uveitis"
   },
   {
+   "claims": 15,
+   "file": "research/records/ophthalmology/med-vision-impairment-and-blindness-medlineplus.json",
+   "folder": "ophthalmology",
+   "id": "med:vision-impairment-and-blindness-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vision impairment and blindness"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/ophthalmology/med-vision-loss-nhs.json",
+   "folder": "ophthalmology",
+   "id": "med:vision-loss-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vision loss"
+  },
+  {
    "claims": 5,
    "file": "research/records/palliative-care/med-advance-directives.json",
    "folder": "palliative-care",
@@ -36950,6 +38378,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Social determinants of health (WHO fact sheet)"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/preventive-screening/med-vital-signs-medlineplus.json",
+   "folder": "preventive-screening",
+   "id": "med:vital-signs-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vital signs"
   },
   {
    "claims": 4,
@@ -37987,6 +39424,33 @@
    "title": "Urethritis"
   },
   {
+   "claims": 13,
+   "file": "research/records/sexual-health/med-vaginismus-nhs.json",
+   "folder": "sexual-health",
+   "id": "med:vaginismus-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vaginismus"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/sexual-health/med-vaginitis-nhs.json",
+   "folder": "sexual-health",
+   "id": "med:vaginitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vaginitis"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/sexual-health/med-vulvodynia-nhs.json",
+   "folder": "sexual-health",
+   "id": "med:vulvodynia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vulvodynia (vulval pain)"
+  },
+  {
    "claims": 7,
    "file": "research/records/social-care/med-assisted-living-medlineplus.json",
    "folder": "social-care",
@@ -38048,6 +39512,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Homelessness and health (MedlinePlus)"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/social-care/med-veterans-and-military-family-health-medlineplus.json",
+   "folder": "social-care",
+   "id": "med:veterans-and-military-family-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Veterans and military family health"
   },
   {
    "claims": 6,
@@ -38957,6 +40430,51 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Vaginal bleeding"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/womens-health/med-vaginal-diseases-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:vaginal-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vaginal diseases"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/womens-health/med-vaginitis-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:vaginitis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vaginitis"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/womens-health/med-vulvar-disorders-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:vulvar-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Vulvar disorders"
+  },
+  {
+   "claims": 16,
+   "file": "research/records/womens-health/med-womens-health-checkup-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:womens-health-checkup-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Women's health checkup"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/womens-health/med-womens-health-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:womens-health-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Women's health"
   }
  ],
  "symptoms": {
@@ -38976,6 +40494,10 @@
    {
     "claim": "lab-n-rehab",
     "record": "med:labyrinthitis-nhs"
+   },
+   {
+    "claim": "vertigo-nhs-c10",
+    "record": "med:vertigo-nhs"
    },
    {
     "claim": "eq-c6-prepared",
@@ -38998,12 +40520,20 @@
     "record": "med:tsunamis-medlineplus"
    },
    {
+    "claim": "volcanoes-medlineplus-c8",
+    "record": "med:volcanoes-medlineplus"
+   },
+   {
     "claim": "wf-c4-prep",
     "record": "med:wildfires-medlineplus-who"
    },
    {
     "claim": "che-c4-protect",
     "record": "med:chemical-emergencies"
+   },
+   {
+    "claim": "veterans-and-military-health-medlineplus-c15",
+    "record": "med:veterans-and-military-health-medlineplus"
    },
    {
     "claim": "gerd-c3-causes-risk",
@@ -39260,6 +40790,10 @@
    {
     "claim": "poi-mood",
     "record": "med:primary-ovarian-insufficiency-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c7",
+    "record": "med:womens-health-medlineplus"
    }
   ],
   "bleeding": [
@@ -39428,6 +40962,18 @@
     "record": "med:platelet-disorders-medlineplus"
    },
    {
+    "claim": "von-willebrand-disease-nhs-c4",
+    "record": "med:von-willebrand-disease-nhs"
+   },
+   {
+    "claim": "von-willebrand-disease-nhs-c5",
+    "record": "med:von-willebrand-disease-nhs"
+   },
+   {
+    "claim": "von-willebrand-disease-nhs-c6",
+    "record": "med:von-willebrand-disease-nhs"
+   },
+   {
     "claim": "an-mp-c2-burst",
     "record": "med:aneurysms-medlineplus"
    },
@@ -39440,6 +40986,10 @@
     "record": "med:aortic-aneurysm-medlineplus"
    },
    {
+    "claim": "vasculitis-medlineplus-c6",
+    "record": "med:vasculitis-medlineplus"
+   },
+   {
     "claim": "mening-m-sept",
     "record": "med:meningococcal-disease-medlineplus"
    },
@@ -39450,6 +41000,10 @@
    {
     "claim": "typhoid-fever-nhs-c9",
     "record": "med:typhoid-fever-nhs"
+   },
+   {
+    "claim": "wounds-and-injuries-medlineplus-c9",
+    "record": "med:wounds-and-injuries-medlineplus"
    },
    {
     "claim": "urethral-disorders-medlineplus-c9",
@@ -39550,6 +41104,10 @@
    {
     "claim": "gon-m-women",
     "record": "med:gonorrhea-medlineplus"
+   },
+   {
+    "claim": "vaginitis-nhs-c4",
+    "record": "med:vaginitis-nhs"
    },
    {
     "claim": "ble-c1-types",
@@ -39670,6 +41228,10 @@
    {
     "claim": "vb-c5-coverage",
     "record": "med:vaginal-bleeding"
+   },
+   {
+    "claim": "vaginal-diseases-medlineplus-c5",
+    "record": "med:vaginal-diseases-medlineplus"
    }
   ],
   "blisters": [
@@ -40062,6 +41624,10 @@
    {
     "claim": "mvp-m-sympt",
     "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
+    "claim": "wolff-parkinson-white-syndrome-nhs-c5",
+    "record": "med:wolff-parkinson-white-syndrome-nhs"
    },
    {
     "claim": "hbn-c6-chest",
@@ -40488,6 +42054,10 @@
    {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "valley-fever-medlineplus-c10",
+    "record": "med:valley-fever-medlineplus"
    },
    {
     "claim": "wc-c1-definition",
@@ -41020,6 +42590,18 @@
     "record": "med:urethritis-nhs"
    },
    {
+    "claim": "vaginitis-nhs-c3",
+    "record": "med:vaginitis-nhs"
+   },
+   {
+    "claim": "vaginitis-nhs-c7",
+    "record": "med:vaginitis-nhs"
+   },
+   {
+    "claim": "vaginitis-nhs-c8",
+    "record": "med:vaginitis-nhs"
+   },
+   {
     "claim": "bart-c4-infected",
     "record": "med:bartholins-cyst-nhs"
    },
@@ -41030,6 +42612,14 @@
    {
     "claim": "mas-n-symp",
     "record": "med:mastitis-nhs"
+   },
+   {
+    "claim": "vaginal-diseases-medlineplus-c6",
+    "record": "med:vaginal-diseases-medlineplus"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c3",
+    "record": "med:vaginitis-medlineplus"
    }
   ],
   "dizziness": [
@@ -41088,6 +42678,10 @@
    {
     "claim": "hi2-stroke-sym",
     "record": "med:heat-illness-medlineplus"
+   },
+   {
+    "claim": "von-hippel-lindau-syndrome-medlineplus-c10",
+    "record": "med:von-hippel-lindau-syndrome-medlineplus"
    },
    {
     "claim": "apl-c4-symptoms",
@@ -41556,6 +43150,10 @@
     "record": "med:kawasaki-disease-medlineplus-nhs"
    },
    {
+    "claim": "vasculitis-medlineplus-c7",
+    "record": "med:vasculitis-medlineplus"
+   },
+   {
     "claim": "pol-mild",
     "record": "med:polio-and-post-polio-syndrome-medlineplus"
    },
@@ -41996,6 +43594,34 @@
     "record": "med:typhoid-fever-nhs"
    },
    {
+    "claim": "valley-fever-medlineplus-c1",
+    "record": "med:valley-fever-medlineplus"
+   },
+   {
+    "claim": "valley-fever-medlineplus-c3",
+    "record": "med:valley-fever-medlineplus"
+   },
+   {
+    "claim": "valley-fever-medlineplus-c5",
+    "record": "med:valley-fever-medlineplus"
+   },
+   {
+    "claim": "valley-fever-medlineplus-c9",
+    "record": "med:valley-fever-medlineplus"
+   },
+   {
+    "claim": "valley-fever-medlineplus-c10",
+    "record": "med:valley-fever-medlineplus"
+   },
+   {
+    "claim": "valley-fever-medlineplus-c12",
+    "record": "med:valley-fever-medlineplus"
+   },
+   {
+    "claim": "valley-fever-medlineplus-coverage",
+    "record": "med:valley-fever-medlineplus"
+   },
+   {
     "claim": "yf-c1-where",
     "record": "med:yellow-fever-nhs-who"
    },
@@ -42082,6 +43708,10 @@
    {
     "claim": "hl-c3-causes",
     "record": "med:hearing-loss"
+   },
+   {
+    "claim": "vital-signs-medlineplus-c13",
+    "record": "med:vital-signs-medlineplus"
    },
    {
     "claim": "ks-c2-symptoms",
@@ -42296,6 +43926,10 @@
    {
     "claim": "typhus-nhs-c10",
     "record": "med:typhus-nhs"
+   },
+   {
+    "claim": "valley-fever-medlineplus-c10",
+    "record": "med:valley-fever-medlineplus"
    },
    {
     "claim": "yf-c4-symptoms",
@@ -42576,6 +44210,10 @@
     "record": "med:cirrhosis-medlineplus-nhs"
    },
    {
+    "claim": "varicose-veins-nhs-c6",
+    "record": "med:varicose-veins-nhs"
+   },
+   {
     "claim": "mast-n-episode",
     "record": "med:mastocytosis-nhs"
    },
@@ -42620,6 +44258,10 @@
     "record": "med:tinea-infections-medlineplus"
    },
    {
+    "claim": "yeast-infections-medlineplus-c8",
+    "record": "med:yeast-infections-medlineplus"
+   },
+   {
     "claim": "por-skin",
     "record": "med:porphyria-medlineplus"
    },
@@ -42642,6 +44284,10 @@
    {
     "claim": "pl-symptom",
     "record": "med:pubic-lice-medlineplus"
+   },
+   {
+    "claim": "vaginitis-nhs-c7",
+    "record": "med:vaginitis-nhs"
    },
    {
     "claim": "her-c7-effects",
@@ -42682,6 +44328,26 @@
    {
     "claim": "bv-c3-symptoms",
     "record": "med:bacterial-vaginosis-nhs-who"
+   },
+   {
+    "claim": "vaginal-diseases-medlineplus-c2",
+    "record": "med:vaginal-diseases-medlineplus"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c3",
+    "record": "med:vaginitis-medlineplus"
+   },
+   {
+    "claim": "vulvar-disorders-medlineplus-c2",
+    "record": "med:vulvar-disorders-medlineplus"
+   },
+   {
+    "claim": "vulvar-disorders-medlineplus-c5",
+    "record": "med:vulvar-disorders-medlineplus"
+   },
+   {
+    "claim": "vulvar-disorders-medlineplus-c14",
+    "record": "med:vulvar-disorders-medlineplus"
    }
   ],
   "jaundice": [
@@ -43314,6 +44980,10 @@
     "record": "med:raynauds-nhs"
    },
    {
+    "claim": "vasculitis-nhs-c8",
+    "record": "med:vasculitis-nhs"
+   },
+   {
     "claim": "sh-c5-symptoms",
     "record": "med:shingles-who"
    },
@@ -43458,6 +45128,10 @@
    {
     "claim": "mvp-m-sympt",
     "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
+    "claim": "wolff-parkinson-white-syndrome-nhs-c5",
+    "record": "med:wolff-parkinson-white-syndrome-nhs"
    },
    {
     "claim": "cvd-c5-warning-symptoms",
@@ -43692,6 +45366,10 @@
     "record": "med:lead-poisoning-medlineplus"
    },
    {
+    "claim": "veterans-and-military-health-medlineplus-c2",
+    "record": "med:veterans-and-military-health-medlineplus"
+   },
+   {
     "claim": "abd-c1-source",
     "record": "med:abdominal-pain-medlineplus"
    },
@@ -43868,6 +45546,10 @@
     "record": "med:hemochromatosis-medlineplus"
    },
    {
+    "claim": "von-willebrand-disease-nhs-c6",
+    "record": "med:von-willebrand-disease-nhs"
+   },
+   {
     "claim": "angi-c1-symptom",
     "record": "med:angina-medlineplus-nhs"
    },
@@ -43922,6 +45604,22 @@
    {
     "claim": "thrombophilia-nhs-c2",
     "record": "med:thrombophilia-nhs"
+   },
+   {
+    "claim": "varicose-veins-nhs-c5",
+    "record": "med:varicose-veins-nhs"
+   },
+   {
+    "claim": "vasculitis-nhs-c7",
+    "record": "med:vasculitis-nhs"
+   },
+   {
+    "claim": "vasculitis-nhs-c11",
+    "record": "med:vasculitis-nhs"
+   },
+   {
+    "claim": "vasculitis-nhs-c12",
+    "record": "med:vasculitis-nhs"
    },
    {
     "claim": "pol-mild",
@@ -44184,6 +45882,18 @@
     "record": "med:traumatic-brain-injury-medlineplus"
    },
    {
+    "claim": "whiplash-nhs-c4",
+    "record": "med:whiplash-nhs"
+   },
+   {
+    "claim": "whiplash-nhs-c6",
+    "record": "med:whiplash-nhs"
+   },
+   {
+    "claim": "whiplash-nhs-c12",
+    "record": "med:whiplash-nhs"
+   },
+   {
     "claim": "bps-c1-cure",
     "record": "med:bladder-pain-syndrome-nhs"
    },
@@ -44406,6 +46116,46 @@
    {
     "claim": "ham-n-pain",
     "record": "med:hamstring-injury-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c1",
+    "record": "med:heel-pain-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c2",
+    "record": "med:heel-pain-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c3",
+    "record": "med:heel-pain-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c4",
+    "record": "med:heel-pain-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c5",
+    "record": "med:heel-pain-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c6",
+    "record": "med:heel-pain-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c7",
+    "record": "med:heel-pain-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c8",
+    "record": "med:heel-pain-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c12",
+    "record": "med:heel-pain-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-coverage",
+    "record": "med:heel-pain-nhs"
    },
    {
     "claim": "hd3-age",
@@ -45380,6 +47130,66 @@
     "record": "med:urethritis-nhs"
    },
    {
+    "claim": "vaginismus-nhs-c5",
+    "record": "med:vaginismus-nhs"
+   },
+   {
+    "claim": "vaginismus-nhs-c10",
+    "record": "med:vaginismus-nhs"
+   },
+   {
+    "claim": "vaginismus-nhs-coverage",
+    "record": "med:vaginismus-nhs"
+   },
+   {
+    "claim": "vaginitis-nhs-c3",
+    "record": "med:vaginitis-nhs"
+   },
+   {
+    "claim": "vaginitis-nhs-c8",
+    "record": "med:vaginitis-nhs"
+   },
+   {
+    "claim": "vaginitis-nhs-c9",
+    "record": "med:vaginitis-nhs"
+   },
+   {
+    "claim": "vulvodynia-nhs-c1",
+    "record": "med:vulvodynia-nhs"
+   },
+   {
+    "claim": "vulvodynia-nhs-c4",
+    "record": "med:vulvodynia-nhs"
+   },
+   {
+    "claim": "vulvodynia-nhs-c6",
+    "record": "med:vulvodynia-nhs"
+   },
+   {
+    "claim": "vulvodynia-nhs-c7",
+    "record": "med:vulvodynia-nhs"
+   },
+   {
+    "claim": "vulvodynia-nhs-c8",
+    "record": "med:vulvodynia-nhs"
+   },
+   {
+    "claim": "vulvodynia-nhs-c9",
+    "record": "med:vulvodynia-nhs"
+   },
+   {
+    "claim": "vulvodynia-nhs-c11",
+    "record": "med:vulvodynia-nhs"
+   },
+   {
+    "claim": "vulvodynia-nhs-c12",
+    "record": "med:vulvodynia-nhs"
+   },
+   {
+    "claim": "vulvodynia-nhs-coverage",
+    "record": "med:vulvodynia-nhs"
+   },
+   {
     "claim": "can-c6-chs",
     "record": "med:cannabis-medlineplus"
    },
@@ -45658,6 +47468,26 @@
    {
     "claim": "uterine-fibroids-medlineplus-c14",
     "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
+    "claim": "vaginal-diseases-medlineplus-c4",
+    "record": "med:vaginal-diseases-medlineplus"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c3",
+    "record": "med:vaginitis-medlineplus"
+   },
+   {
+    "claim": "vulvar-disorders-medlineplus-c2",
+    "record": "med:vulvar-disorders-medlineplus"
+   },
+   {
+    "claim": "vulvar-disorders-medlineplus-c7",
+    "record": "med:vulvar-disorders-medlineplus"
+   },
+   {
+    "claim": "vulvar-disorders-medlineplus-c14",
+    "record": "med:vulvar-disorders-medlineplus"
    }
   ],
   "palpitations": [
@@ -45672,6 +47502,10 @@
    {
     "claim": "mvp-m-sympt",
     "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
+    "claim": "wolff-parkinson-white-syndrome-nhs-c5",
+    "record": "med:wolff-parkinson-white-syndrome-nhs"
    },
    {
     "claim": "phe-hormones",
@@ -46204,6 +48038,10 @@
     "record": "med:typhus-nhs"
    },
    {
+    "claim": "valley-fever-medlineplus-c10",
+    "record": "med:valley-fever-medlineplus"
+   },
+   {
     "claim": "zika-c4-symptoms",
     "record": "med:zika-virus-medlineplus-nhs-who"
    },
@@ -46350,6 +48188,10 @@
    {
     "claim": "mvp-m-sympt",
     "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
+    "claim": "wolff-parkinson-white-syndrome-nhs-c5",
+    "record": "med:wolff-parkinson-white-syndrome-nhs"
    },
    {
     "claim": "thal-c3-complications",
@@ -46536,6 +48378,14 @@
     "record": "med:heart-failure"
    },
    {
+    "claim": "venous-leg-ulcer-nhs-c5",
+    "record": "med:venous-leg-ulcer-nhs"
+   },
+   {
+    "claim": "venous-leg-ulcer-nhs-c11",
+    "record": "med:venous-leg-ulcer-nhs"
+   },
+   {
     "claim": "tongue-disorders-medlineplus-c2",
     "record": "med:tongue-disorders-medlineplus"
    },
@@ -46652,6 +48502,10 @@
     "record": "med:spleen-diseases-medlineplus"
    },
    {
+    "claim": "von-willebrand-disease-nhs-c6",
+    "record": "med:von-willebrand-disease-nhs"
+   },
+   {
     "claim": "lip-n-lymph",
     "record": "med:lipoedema-nhs"
    },
@@ -46678,6 +48532,10 @@
    {
     "claim": "thrombophilia-nhs-c2",
     "record": "med:thrombophilia-nhs"
+   },
+   {
+    "claim": "vasculitis-medlineplus-c7",
+    "record": "med:vasculitis-medlineplus"
    },
    {
     "claim": "ang-c1-definition",
@@ -46792,6 +48650,10 @@
     "record": "med:prostate-diseases-medlineplus"
    },
    {
+    "claim": "vasectomy-medlineplus-c7",
+    "record": "med:vasectomy-medlineplus"
+   },
+   {
     "claim": "por-skin",
     "record": "med:porphyria-medlineplus"
    },
@@ -46822,6 +48684,14 @@
    {
     "claim": "gout-c4-mp-arthritis",
     "record": "med:gout"
+   },
+   {
+    "claim": "heel-pain-nhs-c5",
+    "record": "med:heel-pain-nhs"
+   },
+   {
+    "claim": "heel-pain-nhs-c8",
+    "record": "med:heel-pain-nhs"
    },
    {
     "claim": "hr2-oa",
@@ -46996,6 +48866,10 @@
     "record": "med:scleroderma-medlineplus"
    },
    {
+    "claim": "vaginitis-nhs-c1",
+    "record": "med:vaginitis-nhs"
+   },
+   {
     "claim": "bdis-c4-fibrocystic",
     "record": "med:breast-diseases-medlineplus"
    },
@@ -47010,6 +48884,14 @@
    {
     "claim": "uterine-diseases-medlineplus-c5",
     "record": "med:uterine-diseases-medlineplus"
+   },
+   {
+    "claim": "vulvar-disorders-medlineplus-c4",
+    "record": "med:vulvar-disorders-medlineplus"
+   },
+   {
+    "claim": "vulvar-disorders-medlineplus-c14",
+    "record": "med:vulvar-disorders-medlineplus"
    }
   ],
   "tiredness": [
@@ -47056,6 +48938,10 @@
    {
     "claim": "lwbc-n-symp",
     "record": "med:low-white-blood-cell-count-nhs"
+   },
+   {
+    "claim": "vasculitis-nhs-c7",
+    "record": "med:vasculitis-nhs"
    },
    {
     "claim": "mast-n-episode",
@@ -47532,6 +49418,10 @@
     "record": "med:high-cholesterol-children-teens"
    },
    {
+    "claim": "hair-loss-nhs-c6",
+    "record": "med:hair-loss-nhs"
+   },
+   {
     "claim": "dm-c2-treat",
     "record": "med:diabetes-medicines"
    },
@@ -47576,6 +49466,10 @@
     "record": "med:hemochromatosis-medlineplus"
    },
    {
+    "claim": "vasculitis-nhs-c7",
+    "record": "med:vasculitis-nhs"
+   },
+   {
     "claim": "crypto-c5-symptoms",
     "record": "med:cryptosporidiosis-medlineplus"
    },
@@ -47594,6 +49488,34 @@
    {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c1",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c2",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c3",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c4",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c5",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c8",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-coverage",
+    "record": "med:weight-loss-surgery-medlineplus"
    },
    {
     "claim": "lbp-c8-when-to-seek-help",
@@ -48621,6 +50543,10 @@
   {
    "record": "med:snakebite-envenoming",
    "term": "WHO"
+  },
+  {
+   "record": "med:water-safety-recreational-medlineplus",
+   "term": "recreational"
   },
   {
    "record": "med:alcohol-poisoning",
@@ -52675,6 +54601,10 @@
    "term": "NHS"
   },
   {
+   "record": "med:vulvodynia-nhs",
+   "term": "vulval pain"
+  },
+  {
    "record": "med:assisted-living-medlineplus",
    "term": "MedlinePlus"
   },
@@ -53362,6 +55292,10 @@
     "record": "med:low-white-blood-cell-count-nhs"
    },
    {
+    "claim": "vldl-cholesterol-medlineplus-c10",
+    "record": "med:vldl-cholesterol-medlineplus"
+   },
+   {
     "claim": "bi-c5-tests",
     "record": "med:bone-infections-medlineplus"
    },
@@ -53832,6 +55766,10 @@
    {
     "claim": "frac-c6-bone",
     "record": "med:fractures-medlineplus"
+   },
+   {
+    "claim": "womens-health-medlineplus-c5",
+    "record": "med:womens-health-medlineplus"
    }
   ],
   "cervical screening": [
@@ -53850,6 +55788,10 @@
    {
     "claim": "cs-c2-invitation",
     "record": "med:cervical-screening"
+   },
+   {
+    "claim": "vaginismus-nhs-c6",
+    "record": "med:vaginismus-nhs"
    }
   ],
   "chest x-ray": [
@@ -53864,6 +55806,10 @@
    {
     "claim": "hia-c7-dx",
     "record": "med:hiatal-hernia-medlineplus"
+   },
+   {
+    "claim": "x-rays-medlineplus-c11",
+    "record": "med:x-rays-medlineplus"
    },
    {
     "claim": "peri-confirm",
@@ -54292,6 +56238,10 @@
    {
     "claim": "mammography-medlineplus-coverage",
     "record": "med:mammography-medlineplus"
+   },
+   {
+    "claim": "womens-health-checkup-medlineplus-c12",
+    "record": "med:womens-health-checkup-medlineplus"
    }
   ],
   "mri": [
@@ -54488,6 +56438,10 @@
     "record": "med:cervical-screening"
    },
    {
+    "claim": "vaginismus-nhs-c6",
+    "record": "med:vaginismus-nhs"
+   },
+   {
     "claim": "cvx-c3-symptoms",
     "record": "med:cervix-disorders-medlineplus"
    }
@@ -54528,6 +56482,10 @@
    {
     "claim": "mvp-m-diag",
     "record": "med:mitral-valve-prolapse-medlineplus"
+   },
+   {
+    "claim": "venous-leg-ulcer-nhs-c7",
+    "record": "med:venous-leg-ulcer-nhs"
    },
    {
     "claim": "cleft-n-c10-scan",
@@ -54774,6 +56732,30 @@
     "record": "med:peptic-ulcer-medlineplus"
    },
    {
+    "claim": "x-rays-medlineplus-c1",
+    "record": "med:x-rays-medlineplus"
+   },
+   {
+    "claim": "x-rays-medlineplus-c3",
+    "record": "med:x-rays-medlineplus"
+   },
+   {
+    "claim": "x-rays-medlineplus-c9",
+    "record": "med:x-rays-medlineplus"
+   },
+   {
+    "claim": "x-rays-medlineplus-c11",
+    "record": "med:x-rays-medlineplus"
+   },
+   {
+    "claim": "x-rays-medlineplus-c13",
+    "record": "med:x-rays-medlineplus"
+   },
+   {
+    "claim": "x-rays-medlineplus-coverage",
+    "record": "med:x-rays-medlineplus"
+   },
+   {
     "claim": "peri-confirm",
     "record": "med:pericarditis-nhs"
    },
@@ -54868,6 +56850,10 @@
    {
     "claim": "as-c7-similar",
     "record": "med:ankylosing-spondylitis-medlineplus-nhs"
+   },
+   {
+    "claim": "womens-health-checkup-medlineplus-c12",
+    "record": "med:womens-health-checkup-medlineplus"
    }
   ]
  },
@@ -55610,6 +57596,14 @@
     "record": "med:typhus-nhs"
    },
    {
+    "claim": "viral-infections-medlineplus-c14",
+    "record": "med:viral-infections-medlineplus"
+   },
+   {
+    "claim": "yeast-infections-medlineplus-c4",
+    "record": "med:yeast-infections-medlineplus"
+   },
+   {
     "claim": "ki-n-gp",
     "record": "med:kidney-infection-nhs"
    },
@@ -55764,6 +57758,14 @@
    {
     "claim": "mas-n-ab",
     "record": "med:mastitis-nhs"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c7",
+    "record": "med:vaginitis-medlineplus"
+   },
+   {
+    "claim": "vaginitis-medlineplus-c9",
+    "record": "med:vaginitis-medlineplus"
    }
   ],
   "antiviral": [
@@ -55838,6 +57840,10 @@
    {
     "claim": "sh-c7-antiviral",
     "record": "med:shingles-who"
+   },
+   {
+    "claim": "viral-infections-medlineplus-c14",
+    "record": "med:viral-infections-medlineplus"
    },
    {
     "claim": "gh-n-antiviral",
@@ -56512,6 +58518,10 @@
     "record": "med:klinefelter-syndrome-medlineplus-nhs"
    },
    {
+    "claim": "wilson-disease-medlineplus-c11",
+    "record": "med:wilson-disease-medlineplus"
+   },
+   {
     "claim": "nao-def",
     "record": "med:nutrition-older-adults-medlineplus"
    },
@@ -56522,6 +58532,10 @@
    {
     "claim": "b12-c5-mp-diet",
     "record": "med:vitamin-b12-folate-deficiency-anaemia"
+   },
+   {
+    "claim": "vldl-cholesterol-medlineplus-c13",
+    "record": "med:vldl-cholesterol-medlineplus"
    },
    {
     "claim": "ex-c4-weight",
@@ -56554,6 +58568,14 @@
    {
     "claim": "phenylketonuria-medlineplus-coverage",
     "record": "med:phenylketonuria-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c2",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c7",
+    "record": "med:weight-loss-surgery-medlineplus"
    },
    {
     "claim": "bdn-c6-prevent",
@@ -56732,6 +58754,38 @@
     "record": "med:trans-fat-who"
    },
    {
+    "claim": "vegetarian-diet-medlineplus-c1",
+    "record": "med:vegetarian-diet-medlineplus"
+   },
+   {
+    "claim": "vegetarian-diet-medlineplus-c2",
+    "record": "med:vegetarian-diet-medlineplus"
+   },
+   {
+    "claim": "vegetarian-diet-medlineplus-c3",
+    "record": "med:vegetarian-diet-medlineplus"
+   },
+   {
+    "claim": "vegetarian-diet-medlineplus-c4",
+    "record": "med:vegetarian-diet-medlineplus"
+   },
+   {
+    "claim": "vegetarian-diet-medlineplus-c5",
+    "record": "med:vegetarian-diet-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c10",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
+    "claim": "vitamins-medlineplus-c7",
+    "record": "med:vitamins-medlineplus"
+   },
+   {
+    "claim": "vitamins-medlineplus-c11",
+    "record": "med:vitamins-medlineplus"
+   },
+   {
     "claim": "bo-c7-prevention",
     "record": "med:bowel-cancer"
    },
@@ -56838,6 +58892,10 @@
     "record": "med:diabetes-type-2"
    },
    {
+    "claim": "veterans-and-military-health-medlineplus-c6",
+    "record": "med:veterans-and-military-health-medlineplus"
+   },
+   {
     "claim": "con-c4-prevent",
     "record": "med:constipation-medlineplus"
    },
@@ -56892,6 +58950,14 @@
    {
     "claim": "pad-life",
     "record": "med:peripheral-arterial-disease-medlineplus"
+   },
+   {
+    "claim": "varicose-veins-medlineplus-c7",
+    "record": "med:varicose-veins-medlineplus"
+   },
+   {
+    "claim": "vldl-cholesterol-medlineplus-c13",
+    "record": "med:vldl-cholesterol-medlineplus"
    },
    {
     "claim": "polio-and-post-polio-syndrome-medlineplus-coverage",
@@ -57012,6 +59078,14 @@
    {
     "claim": "mets-n-risk",
     "record": "med:metabolic-syndrome-medlineplus-nhs"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c2",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c7",
+    "record": "med:weight-loss-surgery-medlineplus"
    },
    {
     "claim": "cs-c5-gp",
@@ -57168,6 +59242,10 @@
    {
     "claim": "ob-treat",
     "record": "med:obesity-medlineplus"
+   },
+   {
+    "claim": "vital-signs-medlineplus-c11",
+    "record": "med:vital-signs-medlineplus"
    },
    {
     "claim": "ecr-c1-hrqol",
@@ -57818,6 +59896,10 @@
     "record": "med:ischemic-stroke-medlineplus"
    },
    {
+    "claim": "vascular-diseases-medlineplus-c2",
+    "record": "med:vascular-diseases-medlineplus"
+   },
+   {
     "claim": "thal-c1-definition",
     "record": "med:thalassaemia"
    },
@@ -58312,6 +60394,10 @@
     "record": "med:minerals-medlineplus"
    },
    {
+    "claim": "vitamins-medlineplus-c7",
+    "record": "med:vitamins-medlineplus"
+   },
+   {
     "claim": "hm-c1-def",
     "record": "med:herbal-medicine"
    }
@@ -58524,6 +60610,10 @@
    {
     "claim": "skin-tags-nhs-c10",
     "record": "med:skin-tags-nhs"
+   },
+   {
+    "claim": "vitiligo-medlineplus-c11",
+    "record": "med:vitiligo-medlineplus"
    },
    {
     "claim": "chs-c4-surgery",
@@ -58814,6 +60904,10 @@
     "record": "med:marfan-syndrome-medlineplus-nhs"
    },
    {
+    "claim": "von-hippel-lindau-syndrome-medlineplus-c12",
+    "record": "med:von-hippel-lindau-syndrome-medlineplus"
+   },
+   {
     "claim": "btd-c1-need",
     "record": "med:blood-transfusion-and-donation-medlineplus"
    },
@@ -58828,6 +60922,10 @@
    {
     "claim": "spleen-diseases-medlineplus-c5",
     "record": "med:spleen-diseases-medlineplus"
+   },
+   {
+    "claim": "von-willebrand-disease-nhs-c4",
+    "record": "med:von-willebrand-disease-nhs"
    },
    {
     "claim": "an-mp-c6-treat",
@@ -58926,6 +61024,10 @@
     "record": "med:sports-injuries-medlineplus"
    },
    {
+    "claim": "wounds-and-injuries-medlineplus-c6",
+    "record": "med:wounds-and-injuries-medlineplus"
+   },
+   {
     "claim": "bps-c6-surgery",
     "record": "med:bladder-pain-syndrome-nhs"
    },
@@ -58984,6 +61086,46 @@
    {
     "claim": "undescended-testicles-nhs-c10",
     "record": "med:undescended-testicles-nhs"
+   },
+   {
+    "claim": "vasectomy-medlineplus-c1",
+    "record": "med:vasectomy-medlineplus"
+   },
+   {
+    "claim": "vasectomy-medlineplus-c5",
+    "record": "med:vasectomy-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c1",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c2",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c3",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c4",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c5",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c6",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-c8",
+    "record": "med:weight-loss-surgery-medlineplus"
+   },
+   {
+    "claim": "weight-loss-surgery-medlineplus-coverage",
+    "record": "med:weight-loss-surgery-medlineplus"
    },
    {
     "claim": "bcy-c1-serious",
@@ -59302,6 +61444,14 @@
     "record": "med:obesity-medlineplus"
    },
    {
+    "claim": "vitamin-c-medlineplus-c11",
+    "record": "med:vitamin-c-medlineplus"
+   },
+   {
+    "claim": "vitamin-d-deficiency-medlineplus-c16",
+    "record": "med:vitamin-d-deficiency-medlineplus"
+   },
+   {
     "claim": "adr-c4-treatment",
     "record": "med:adrenal-gland-cancer-medlineplus"
    },
@@ -59604,6 +61754,14 @@
    {
     "claim": "squint-nhs-c7",
     "record": "med:squint-nhs"
+   },
+   {
+    "claim": "vision-impairment-and-blindness-medlineplus-c4",
+    "record": "med:vision-impairment-and-blindness-medlineplus"
+   },
+   {
+    "claim": "vision-impairment-and-blindness-medlineplus-c13",
+    "record": "med:vision-impairment-and-blindness-medlineplus"
    },
    {
     "claim": "so-c1-def",

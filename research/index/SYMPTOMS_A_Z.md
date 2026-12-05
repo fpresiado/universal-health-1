@@ -4,18 +4,21 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## anxiety (75 claims)
+## anxiety (79 claims)
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
 - `med:temporomandibular-disorders-medlineplus` / `temporomandibular-disorders-medlineplus-c19`
 - `med:acne` / `ac-c2-symptoms-and-types`
 - `med:labyrinthitis-nhs` / `lab-n-rehab`
+- `med:vertigo-nhs` / `vertigo-nhs-c10`
 - `med:earthquakes-medlineplus` / `eq-c6-prepared`
 - `med:floods-medlineplus` / `fl-c7-prep`
 - `med:hurricanes-medlineplus` / `hur-c6-prep`
 - `med:tornadoes-medlineplus` / `tornadoes-medlineplus-c7`
 - `med:tsunamis-medlineplus` / `tsunamis-medlineplus-c7`
+- `med:volcanoes-medlineplus` / `volcanoes-medlineplus-c8`
 - `med:wildfires-medlineplus-who` / `wf-c4-prep`
 - `med:chemical-emergencies` / `che-c4-protect`
+- `med:veterans-and-military-health-medlineplus` / `veterans-and-military-health-medlineplus-c15`
 - `med:gastro-oesophageal-reflux-disease` / `gerd-c3-causes-risk`
 - `med:klinefelter-syndrome-medlineplus-nhs` / `kls-n-lifestyle`
 - `med:dementia` / `dm-c6-treatment-and-care`
@@ -80,8 +83,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:endometriosis-nhs-who` / `endo-c6-impact`
 - `med:premenstrual-syndrome-medlineplus` / `pmsm-med`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-mood`
+- `med:womens-health-medlineplus` / `womens-health-medlineplus-c7`
 
-## bleeding (102 claims)
+## bleeding (109 claims)
 - `med:atrial-fibrillation` / `af-g1-doac-anticoagulation`
 - `med:hemorrhagic-stroke-medlineplus` / `hs-c3-def`
 - `med:hemorrhagic-stroke-medlineplus` / `hs-c4-pressure`
@@ -123,12 +127,17 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:hemophilia-medlineplus` / `hem-c5-severe`
 - `med:platelet-disorders-medlineplus` / `pd-clot`
 - `med:platelet-disorders-medlineplus` / `pd-low`
+- `med:von-willebrand-disease-nhs` / `von-willebrand-disease-nhs-c4`
+- `med:von-willebrand-disease-nhs` / `von-willebrand-disease-nhs-c5`
+- `med:von-willebrand-disease-nhs` / `von-willebrand-disease-nhs-c6`
 - `med:aneurysms-medlineplus` / `an-mp-c2-burst`
 - `med:aortic-aneurysm-medlineplus` / `aoa-c2-rupture`
 - `med:aortic-aneurysm-medlineplus` / `aoa-c6-emergency`
+- `med:vasculitis-medlineplus` / `vasculitis-medlineplus-c6`
 - `med:meningococcal-disease-medlineplus` / `mening-m-sept`
 - `med:plague-medlineplus` / `pl-c5-septicemic`
 - `med:typhoid-fever-nhs` / `typhoid-fever-nhs-c9`
+- `med:wounds-and-injuries-medlineplus` / `wounds-and-injuries-medlineplus-c9`
 - `med:urethral-disorders-medlineplus` / `urethral-disorders-medlineplus-c9`
 - `med:cavernoma-nhs` / `cav-c5-bleed`
 - `med:hydrocephalus-medlineplus-nhs` / `hyd-m-causes`
@@ -154,6 +163,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:preterm-labour` / `pl-c3-symptoms`
 - `med:genital-warts` / `gw-m-symp`
 - `med:gonorrhea-medlineplus` / `gon-m-women`
+- `med:vaginitis-nhs` / `vaginitis-nhs-c4`
 - `med:bleeding` / `ble-c1-types`
 - `med:bleeding` / `ble-c2-symptom`
 - `med:bleeding` / `ble-c3-clotting`
@@ -184,6 +194,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:vaginal-bleeding` / `vb-c3-tests`
 - `med:vaginal-bleeding` / `vb-c4-treatment`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
+- `med:vaginal-diseases-medlineplus` / `vaginal-diseases-medlineplus-c5`
 
 ## blisters (58 claims)
 - `med:blisters-medlineplus-nhs` / `bli-mp-c1-what`
@@ -277,7 +288,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:polyhydramnios-nhs` / `pyh-sym`
 - `med:copd` / `copd-c8-emergency`
 
-## chest pain (30 claims)
+## chest pain (31 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -288,6 +299,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chest-pain` / `cp-c4-scope`
 - `med:ldl-bad-cholesterol-medlineplus` / `ldl-c5-chd`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
+- `med:wolff-parkinson-white-syndrome-nhs` / `wolff-parkinson-white-syndrome-nhs-c5`
 - `med:heartburn-medlineplus` / `hbn-c6-chest`
 - `med:hiatal-hernia-medlineplus` / `hia-c7-dx`
 - `med:angina-medlineplus-nhs` / `angi-c4-chest`
@@ -366,7 +378,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:polyhydramnios-nhs` / `pyh-sym`
 - `med:postpartum-care-medlineplus` / `ppc-physical`
 
-## cough (59 claims)
+## cough (60 claims)
 - `med:heart-failure` / `hf-c4-symptoms`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
 - `med:cystic-fibrosis` / `cf-c4-lung-symptom`
@@ -399,6 +411,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis-medlineplus` / `tuberculosis-medlineplus-c9`
 - `med:tuberculosis` / `tb-c1-definition-transmission`
 - `med:tuberculosis` / `tb-c4-symptoms`
+- `med:valley-fever-medlineplus` / `valley-fever-medlineplus-c10`
 - `med:whooping-cough` / `wc-c1-definition`
 - `med:whooping-cough` / `wc-c2-vaccination`
 - `med:acute-bronchitis-medlineplus` / `ab-c3-course`
@@ -510,7 +523,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acute-kidney-injury` / `aki-c4-acei-arb-illness`
 - `med:preterm-labour` / `pl-c3-symptoms`
 
-## discharge (28 claims)
+## discharge (33 claims)
 - `med:mastoiditis-nhs` / `most-n-symp`
 - `med:head-injury` / `hi-c4-coverage`
 - `med:sanitation-who` / `san-c4-wastewater`
@@ -536,11 +549,16 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gonorrhea-medlineplus` / `gon-m-women`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-exam`
 - `med:urethritis-nhs` / `urethritis-nhs-c5`
+- `med:vaginitis-nhs` / `vaginitis-nhs-c3`
+- `med:vaginitis-nhs` / `vaginitis-nhs-c7`
+- `med:vaginitis-nhs` / `vaginitis-nhs-c8`
 - `med:bartholins-cyst-nhs` / `bart-c4-infected`
 - `med:breast-diseases-medlineplus` / `bdis-c3-see`
 - `med:mastitis-nhs` / `mas-n-symp`
+- `med:vaginal-diseases-medlineplus` / `vaginal-diseases-medlineplus-c6`
+- `med:vaginitis-medlineplus` / `vaginitis-medlineplus-c3`
 
-## dizziness (29 claims)
+## dizziness (30 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
@@ -555,6 +573,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:motion-sickness-medlineplus-nhs` / `mot-n-symp`
 - `med:concussion` / `con-c3-symptoms`
 - `med:heat-illness-medlineplus` / `hi2-stroke-sym`
+- `med:von-hippel-lindau-syndrome-medlineplus` / `von-hippel-lindau-syndrome-medlineplus-c10`
 - `med:aplastic-anaemia-medlineplus` / `apl-c4-symptoms`
 - `med:low-blood-pressure-medlineplus` / `lbp-m-problem`
 - `med:hantavirus-infections-medlineplus` / `hv-c6-sym`
@@ -643,7 +662,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-sympt`
 - `med:period-pain-medlineplus` / `pain-pms`
 
-## fever (177 claims)
+## fever (186 claims)
 - `med:febrile-seizures` / `fs-c1-definition`
 - `med:fever-under-5s` / `f5-c3-duration`
 - `med:fever-under-5s` / `f5-c4-dehydration`
@@ -676,6 +695,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:eosinophilic-esophagitis-medlineplus` / `eoe-c7-risk`
 - `med:kawasaki-disease-medlineplus-nhs` / `kd-n-fever`
 - `med:kawasaki-disease-medlineplus-nhs` / `kd-n-risk`
+- `med:vasculitis-medlineplus` / `vasculitis-medlineplus-c7`
 - `med:polio-and-post-polio-syndrome-medlineplus` / `pol-mild`
 - `med:vaccine-safety` / `vs-c1-side`
 - `med:biodefense-and-bioterrorism-medlineplus` / `bio-c3-concern`
@@ -786,6 +806,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:typhoid-fever-nhs` / `typhoid-fever-nhs-c8`
 - `med:typhoid-fever-nhs` / `typhoid-fever-nhs-c9`
 - `med:typhoid-fever-nhs` / `typhoid-fever-nhs-coverage`
+- `med:valley-fever-medlineplus` / `valley-fever-medlineplus-c1`
+- `med:valley-fever-medlineplus` / `valley-fever-medlineplus-c3`
+- `med:valley-fever-medlineplus` / `valley-fever-medlineplus-c5`
+- `med:valley-fever-medlineplus` / `valley-fever-medlineplus-c9`
+- `med:valley-fever-medlineplus` / `valley-fever-medlineplus-c10`
+- `med:valley-fever-medlineplus` / `valley-fever-medlineplus-c12`
+- `med:valley-fever-medlineplus` / `valley-fever-medlineplus-coverage`
 - `med:yellow-fever-nhs-who` / `yf-c1-where`
 - `med:yellow-fever-nhs-who` / `yf-c2-transmit`
 - `med:yellow-fever-nhs-who` / `yf-c3-vaccine`
@@ -808,6 +835,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:leukaemia-medlineplus` / `lk-c6-symptoms`
 - `med:wilms-tumour-medlineplus` / `wil-c4-symptoms`
 - `med:hearing-loss` / `hl-c3-causes`
+- `med:vital-signs-medlineplus` / `vital-signs-medlineplus-c13`
 - `med:kidney-stones` / `ks-c2-symptoms`
 - `med:urinary-tract-infection` / `uti-c2-symptoms`
 - `med:copd` / `copd-c8-emergency`
@@ -822,7 +850,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:fever-medlineplus` / `fev-c5-causes`
 - `med:fever-medlineplus` / `fev-c6-medicine`
 
-## headache (74 claims)
+## headache (75 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-sym`
@@ -863,6 +891,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:typhus-nhs` / `typhus-nhs-c10`
+- `med:valley-fever-medlineplus` / `valley-fever-medlineplus-c10`
 - `med:yellow-fever-nhs-who` / `yf-c4-symptoms`
 - `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c13`
 - `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c17`
@@ -920,7 +949,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:night-terrors-nightmares-nhs` / `nt-cbt`
 - `med:parkinsons-disease` / `pd-c4-symptoms`
 
-## itching (43 claims)
+## itching (51 claims)
 - `med:hay-fever-medlineplus` / `hf-m-sym`
 - `med:cold-sores-medlineplus-nhs` / `cs-n-c7-start`
 - `med:heat-rash-prickly-heat-nhs` / `hr-n-itch`
@@ -937,6 +966,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetes-type-2` / `t2d-c4-symptoms`
 - `med:anal-disorders-medlineplus` / `anal-c2-symptoms`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c2-complications`
+- `med:varicose-veins-nhs` / `varicose-veins-nhs-c6`
 - `med:mastocytosis-nhs` / `mast-n-episode`
 - `med:athletes-foot-medlineplus-nhs` / `af-mp-c2-symptoms`
 - `med:chickenpox-medlineplus` / `chk-c5-relief`
@@ -948,12 +978,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:shingles-who` / `sh-c5-symptoms`
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c8`
 - `med:tinea-infections-medlineplus` / `tinea-infections-medlineplus-c6`
+- `med:yeast-infections-medlineplus` / `yeast-infections-medlineplus-c8`
 - `med:porphyria-medlineplus` / `por-skin`
 - `med:hearing-loss` / `hl-c3-causes`
 - `med:eye-infections-medlineplus` / `eyei-c4-symptoms`
 - `med:pink-eye-medlineplus` / `pe-sym`
 - `med:genital-warts` / `gw-m-symp`
 - `med:pubic-lice-medlineplus` / `pl-symptom`
+- `med:vaginitis-nhs` / `vaginitis-nhs-c7`
 - `med:heroin-medlineplus` / `her-c7-effects`
 - `med:methamphetamine-medlineplus` / `meth-m-medical`
 - `med:itching-medlineplus` / `itch-c1-def`
@@ -964,6 +996,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:itching-medlineplus` / `itch-c6-treat`
 - `med:itching-medlineplus` / `itching-medlineplus-coverage`
 - `med:bacterial-vaginosis-nhs-who` / `bv-c3-symptoms`
+- `med:vaginal-diseases-medlineplus` / `vaginal-diseases-medlineplus-c2`
+- `med:vaginitis-medlineplus` / `vaginitis-medlineplus-c3`
+- `med:vulvar-disorders-medlineplus` / `vulvar-disorders-medlineplus-c2`
+- `med:vulvar-disorders-medlineplus` / `vulvar-disorders-medlineplus-c5`
+- `med:vulvar-disorders-medlineplus` / `vulvar-disorders-medlineplus-c14`
 
 ## jaundice (66 claims)
 - `med:neonatal-jaundice` / `nj-c1-definition`
@@ -1122,13 +1159,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 - `med:period-pain-medlineplus` / `pain-other`
 
-## numbness (29 claims)
+## numbness (30 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c6`
 - `med:diabetic-foot-medlineplus` / `df-c3-neuropathy`
 - `med:peripheral-arterial-disease-medlineplus` / `pad-sym`
 - `med:raynauds-nhs` / `rn-sym`
+- `med:vasculitis-nhs` / `vasculitis-nhs-c8`
 - `med:shingles-who` / `sh-c5-symptoms`
 - `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c14`
 - `med:porphyria-medlineplus` / `por-acute`
@@ -1153,7 +1191,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (563 claims)
+## pain (603 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1167,6 +1205,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dvt-nhs` / `dvt-n-tummy`
 - `med:ldl-bad-cholesterol-medlineplus` / `ldl-c5-chd`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
+- `med:wolff-parkinson-white-syndrome-nhs` / `wolff-parkinson-white-syndrome-nhs-c5`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:acupuncture-medlineplus` / `acu-c2-mech`
 - `med:gaucher-disease-medlineplus` / `gau-c4-type1`
@@ -1225,6 +1264,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:diabetic-foot-medlineplus` / `df-c3-neuropathy`
 - `med:diabetic-foot-medlineplus` / `df-c4-unnoticed`
 - `med:lead-poisoning-medlineplus` / `lp-c2-body`
+- `med:veterans-and-military-health-medlineplus` / `veterans-and-military-health-medlineplus-c2`
 - `med:abdominal-pain-medlineplus` / `abd-c1-source`
 - `med:abdominal-pain-medlineplus` / `abd-c2-severity`
 - `med:abdominal-pain-medlineplus` / `abd-c3-advice`
@@ -1269,6 +1309,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:falls` / `fa-c3-urgent-advice`
 - `med:falls` / `fa-c4-what-to-do-after-a-fall`
 - `med:hemochromatosis-medlineplus` / `hc-c5-sym`
+- `med:von-willebrand-disease-nhs` / `von-willebrand-disease-nhs-c6`
 - `med:angina-medlineplus-nhs` / `angi-c1-symptom`
 - `med:angina-medlineplus-nhs` / `angi-c4-chest`
 - `med:angina-medlineplus-nhs` / `angi-c5-nhs-symptom`
@@ -1283,6 +1324,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pulmonary-hypertension-nhs` / `phn-gp`
 - `med:raynauds-nhs` / `rn-sym`
 - `med:thrombophilia-nhs` / `thrombophilia-nhs-c2`
+- `med:varicose-veins-nhs` / `varicose-veins-nhs-c5`
+- `med:vasculitis-nhs` / `vasculitis-nhs-c7`
+- `med:vasculitis-nhs` / `vasculitis-nhs-c11`
+- `med:vasculitis-nhs` / `vasculitis-nhs-c12`
 - `med:polio-and-post-polio-syndrome-medlineplus` / `pol-mild`
 - `med:polio-and-post-polio-syndrome-medlineplus` / `pol-tx`
 - `med:mastocytosis-nhs` / `mast-n-episode`
@@ -1348,6 +1393,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c7`
 - `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c8`
 - `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c17`
+- `med:whiplash-nhs` / `whiplash-nhs-c4`
+- `med:whiplash-nhs` / `whiplash-nhs-c6`
+- `med:whiplash-nhs` / `whiplash-nhs-c12`
 - `med:bladder-pain-syndrome-nhs` / `bps-c1-cure`
 - `med:bladder-stones-nhs` / `bs-c6-anaesthetic`
 - `med:hydronephrosis-nhs` / `hyd-n-drain`
@@ -1404,6 +1452,16 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:growing-pains-nhs` / `gp-n-para`
 - `med:guide-to-good-posture-medlineplus` / `gp2-prevent`
 - `med:hamstring-injury-nhs` / `ham-n-pain`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c1`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c2`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c3`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c4`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c5`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c6`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c7`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c8`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c12`
+- `med:heel-pain-nhs` / `heel-pain-nhs-coverage`
 - `med:herniated-disk-medlineplus` / `hd3-age`
 - `med:herniated-disk-medlineplus` / `hd3-treat`
 - `med:hip-injuries-and-disorders-medlineplus` / `hip-c4-oa`
@@ -1647,6 +1705,21 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-pain`
 - `med:pelvic-inflammatory-disease-nhs` / `pelvic-inflammatory-disease-nhs-coverage`
 - `med:urethritis-nhs` / `urethritis-nhs-c5`
+- `med:vaginismus-nhs` / `vaginismus-nhs-c5`
+- `med:vaginismus-nhs` / `vaginismus-nhs-c10`
+- `med:vaginismus-nhs` / `vaginismus-nhs-coverage`
+- `med:vaginitis-nhs` / `vaginitis-nhs-c3`
+- `med:vaginitis-nhs` / `vaginitis-nhs-c8`
+- `med:vaginitis-nhs` / `vaginitis-nhs-c9`
+- `med:vulvodynia-nhs` / `vulvodynia-nhs-c1`
+- `med:vulvodynia-nhs` / `vulvodynia-nhs-c4`
+- `med:vulvodynia-nhs` / `vulvodynia-nhs-c6`
+- `med:vulvodynia-nhs` / `vulvodynia-nhs-c7`
+- `med:vulvodynia-nhs` / `vulvodynia-nhs-c8`
+- `med:vulvodynia-nhs` / `vulvodynia-nhs-c9`
+- `med:vulvodynia-nhs` / `vulvodynia-nhs-c11`
+- `med:vulvodynia-nhs` / `vulvodynia-nhs-c12`
+- `med:vulvodynia-nhs` / `vulvodynia-nhs-coverage`
 - `med:cannabis-medlineplus` / `can-c6-chs`
 - `med:chronic-pain-medlineplus` / `cp-c1-define`
 - `med:chronic-pain-medlineplus` / `cp-c2-variation`
@@ -1717,18 +1790,24 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:uterine-diseases-medlineplus` / `uterine-diseases-medlineplus-c11`
 - `med:uterine-diseases-medlineplus` / `uterine-diseases-medlineplus-c13`
 - `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c14`
+- `med:vaginal-diseases-medlineplus` / `vaginal-diseases-medlineplus-c4`
+- `med:vaginitis-medlineplus` / `vaginitis-medlineplus-c3`
+- `med:vulvar-disorders-medlineplus` / `vulvar-disorders-medlineplus-c2`
+- `med:vulvar-disorders-medlineplus` / `vulvar-disorders-medlineplus-c7`
+- `med:vulvar-disorders-medlineplus` / `vulvar-disorders-medlineplus-c14`
 
-## palpitations (8 claims)
+## palpitations (9 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:brugada-syndrome-nhs` / `brg-c3-possible`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
+- `med:wolff-parkinson-white-syndrome-nhs` / `wolff-parkinson-white-syndrome-nhs-c5`
 - `med:phaeochromocytoma-nhs` / `phe-hormones`
 - `med:long-qt-syndrome-nhs` / `lqt-n-symp`
 - `med:pulmonary-hypertension-nhs` / `phn-gp`
 - `med:generalised-anxiety-disorder` / `gad-c3-symptoms`
 - `med:copd` / `copd-c8-emergency`
 
-## rash (142 claims)
+## rash (143 claims)
 - `med:common-infant-and-newborn-problems` / `cin-c1-common`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
 - `med:bullous-pemphigoid-nhs` / `bp-c2-symptoms`
@@ -1856,6 +1935,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:typhoid` / `typ-c2-symptoms`
 - `med:typhus-nhs` / `typhus-nhs-c10`
+- `med:valley-fever-medlineplus` / `valley-fever-medlineplus-c10`
 - `med:zika-virus-medlineplus-nhs-who` / `zika-c4-symptoms`
 - `med:sarcoidosis-medlineplus` / `sarcoidosis-medlineplus-c10`
 - `med:myositis-medlineplus` / `my-derm`
@@ -1891,11 +1971,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:seizures` / `sz-c5-coverage`
 - `med:non-cancerous-brain-tumours-nhs` / `nbt-c4-999`
 
-## shortness of breath (23 claims)
+## shortness of breath (24 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:brugada-syndrome-nhs` / `brg-c3-possible`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-sympt`
+- `med:wolff-parkinson-white-syndrome-nhs` / `wolff-parkinson-white-syndrome-nhs-c5`
 - `med:thalassaemia` / `thal-c3-complications`
 - `med:aplastic-anaemia-medlineplus` / `apl-c4-symptoms`
 - `med:g6pd-deficiency-medlineplus` / `g6-c6-sym`
@@ -1941,10 +2022,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sore-throat-acute` / `st-c3-strep-tests`
 - `med:cold-and-cough-medicines` / `ccm-c1-relief`
 
-## swelling (122 claims)
+## swelling (132 claims)
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:deep-vein-thrombosis-medlineplus` / `dvt-c6-symptoms`
 - `med:heart-failure` / `hf-c4-symptoms`
+- `med:venous-leg-ulcer-nhs` / `venous-leg-ulcer-nhs-c5`
+- `med:venous-leg-ulcer-nhs` / `venous-leg-ulcer-nhs-c11`
 - `med:tongue-disorders-medlineplus` / `tongue-disorders-medlineplus-c2`
 - `med:tooth-decay-medlineplus` / `tooth-decay-medlineplus-c20`
 - `med:atopic-eczema` / `ae-c1-definition`
@@ -1974,6 +2057,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:irritable-bowel-syndrome` / `ibs-c3-diagnosis`
 - `med:umbilical-hernia-nhs` / `uh-n-baby`
 - `med:spleen-diseases-medlineplus` / `spleen-diseases-medlineplus-coverage`
+- `med:von-willebrand-disease-nhs` / `von-willebrand-disease-nhs-c6`
 - `med:lipoedema-nhs` / `lip-n-lymph`
 - `med:lipoedema-nhs` / `lip-n-gp`
 - `med:oedema-nhs` / `oed-c1-def`
@@ -1981,6 +2065,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:oedema-nhs` / `oed-c3-ease`
 - `med:oedema-nhs` / `oed-c4-advice`
 - `med:thrombophilia-nhs` / `thrombophilia-nhs-c2`
+- `med:vasculitis-medlineplus` / `vasculitis-medlineplus-c7`
 - `med:angioedema` / `ang-c1-definition`
 - `med:angioedema` / `ang-c3-hives`
 - `med:angioedema` / `ang-c4-treatment`
@@ -2009,6 +2094,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-bronchitis-medlineplus` / `cbr-c4-mucus`
 - `med:silicosis-nhs` / `silicosis-nhs-c3`
 - `med:prostate-diseases-medlineplus` / `pd-types`
+- `med:vasectomy-medlineplus` / `vasectomy-medlineplus-c7`
 - `med:porphyria-medlineplus` / `por-skin`
 - `med:bakers-cyst-nhs` / `bc-c4-emergency`
 - `med:broken-arm-or-wrist-nhs` / `bar-c5-cast`
@@ -2017,6 +2103,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:compartment-syndrome-nhs` / `cs-c5-gp`
 - `med:foot-health-medlineplus` / `fh-c4-swell`
 - `med:gout` / `gout-c4-mp-arthritis`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c5`
+- `med:heel-pain-nhs` / `heel-pain-nhs-c8`
 - `med:hip-replacement-medlineplus` / `hr2-oa`
 - `med:infectious-arthritis-medlineplus` / `iart-c3-sym`
 - `med:juvenile-arthritis-medlineplus` / `ja-c2-sym`
@@ -2060,12 +2148,15 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:giant-cell-arteritis-medlineplus` / `gca-c3-aorta`
 - `med:psoriatic-arthritis-medlineplus` / `psa-link`
 - `med:scleroderma-medlineplus` / `scleroderma-medlineplus-c18`
+- `med:vaginitis-nhs` / `vaginitis-nhs-c1`
 - `med:breast-diseases-medlineplus` / `bdis-c4-fibrocystic`
 - `med:ovarian-cysts-medlineplus` / `oc2-symp`
 - `med:postpartum-care-medlineplus` / `ppc-physical`
 - `med:uterine-diseases-medlineplus` / `uterine-diseases-medlineplus-c5`
+- `med:vulvar-disorders-medlineplus` / `vulvar-disorders-medlineplus-c4`
+- `med:vulvar-disorders-medlineplus` / `vulvar-disorders-medlineplus-c14`
 
-## tiredness (37 claims)
+## tiredness (38 claims)
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:thalassaemia` / `thal-c3-complications`
@@ -2077,6 +2168,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ulcerative-colitis-medlineplus` / `ulcerative-colitis-medlineplus-c6`
 - `med:iron-deficiency-anaemia-adults` / `ida-c2-symptoms`
 - `med:low-white-blood-cell-count-nhs` / `lwbc-n-symp`
+- `med:vasculitis-nhs` / `vasculitis-nhs-c7`
 - `med:mastocytosis-nhs` / `mast-n-episode`
 - `med:chickenpox-medlineplus` / `chk-c4-other`
 - `med:cytomegalovirus-cmv-nhs` / `cmv-n-flu`
@@ -2198,8 +2290,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginger` / `gi-c1-pregnancy-nausea`
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 
-## weight loss (31 claims)
+## weight loss (40 claims)
 - `med:high-cholesterol-children-teens` / `hc-c3-lifestyle`
+- `med:hair-loss-nhs` / `hair-loss-nhs-c6`
 - `med:diabetes-medicines` / `dm-c2-treat`
 - `med:diabetes-type-2` / `t2d-c6-lifestyle`
 - `med:obesity-adults` / `obA-c3-surgery-threshold`
@@ -2211,11 +2304,19 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pancreatitis-medlineplus` / `pan-sym`
 - `med:steatotic-liver-disease-medlineplus` / `steatotic-liver-disease-medlineplus-c23`
 - `med:hemochromatosis-medlineplus` / `hc-c5-sym`
+- `med:vasculitis-nhs` / `vasculitis-nhs-c7`
 - `med:cryptosporidiosis-medlineplus` / `crypto-c5-symptoms`
 - `med:giardia-infections-medlineplus` / `gia-c4-weight`
 - `med:leishmaniasis-medlineplus` / `leish-c2-visceral`
 - `med:leishmaniasis-who` / `ls-c5-vl-signs`
 - `med:tuberculosis` / `tb-c4-symptoms`
+- `med:weight-loss-surgery-medlineplus` / `weight-loss-surgery-medlineplus-c1`
+- `med:weight-loss-surgery-medlineplus` / `weight-loss-surgery-medlineplus-c2`
+- `med:weight-loss-surgery-medlineplus` / `weight-loss-surgery-medlineplus-c3`
+- `med:weight-loss-surgery-medlineplus` / `weight-loss-surgery-medlineplus-c4`
+- `med:weight-loss-surgery-medlineplus` / `weight-loss-surgery-medlineplus-c5`
+- `med:weight-loss-surgery-medlineplus` / `weight-loss-surgery-medlineplus-c8`
+- `med:weight-loss-surgery-medlineplus` / `weight-loss-surgery-medlineplus-coverage`
 - `med:low-back-pain` / `lbp-c8-when-to-seek-help`
 - `med:polymyalgia-rheumatica-medlineplus` / `pmr-sym`
 - `med:polymyalgia-rheumatica-nhs` / `pmrn-other`
