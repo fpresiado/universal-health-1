@@ -1,0 +1,84 @@
+{
+  "id": "med:brain-aneurysm-medlineplus",
+  "title": "[AI-assisted draft] Brain aneurysm",
+  "status": "draft",
+  "claims": [
+    {
+      "id": "brain-aneurysm-medlineplus-c1",
+      "text": "MedlinePlus says a brain aneurysm is an abnormal bulge or ballooning in the wall of an artery in the brain, and is sometimes called a berry aneurysm because it is often the size of a small berry.",
+      "source_ids": [
+        "src-mp-brain-aneurysm-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain Aneurysm); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brain-aneurysm-medlineplus-c2",
+      "text": "MedlinePlus says most brain aneurysms produce no symptoms until they become large, begin to leak blood, or burst.",
+      "source_ids": [
+        "src-mp-brain-aneurysm-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain Aneurysm); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brain-aneurysm-medlineplus-c3",
+      "text": "MedlinePlus says if a brain aneurysm presses on nerves in the brain, it can cause a droopy eyelid, double vision or other changes in vision, pain above or behind the eye, a dilated pupil, and numbness or weakness on one side of the face or body.",
+      "source_ids": [
+        "src-mp-brain-aneurysm-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain Aneurysm); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brain-aneurysm-medlineplus-c4",
+      "text": "MedlinePlus says treatment depends on the size and location of the aneurysm, whether it is infected, and whether it has burst.",
+      "source_ids": [
+        "src-mp-brain-aneurysm-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain Aneurysm); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brain-aneurysm-medlineplus-c5",
+      "text": "MedlinePlus says if a brain aneurysm bursts, symptoms can include a sudden, severe headache, nausea and vomiting, stiff neck, loss of consciousness, and signs of a stroke, and any of these symptoms requires immediate medical attention.",
+      "source_ids": [
+        "src-mp-brain-aneurysm-medlineplus-mp"
+      ],
+      "population": "General",
+      "jurisdiction": "United States (MedlinePlus)",
+      "evidence": "insufficient",
+      "limitations": "Statement as stated on the page. Not clinically reviewed. Single source (Brain Aneurysm); no second page for this claim was read in this batch. Index: MedlinePlus. GRADING: source type: MedlinePlus patient-information page (secondary; no evidence grade on the page read). Evidence grade stated by the cited source: none in the text read. Enum value 'insufficient' is the enum fallback for a claim whose cited source gives no grade; it does not state that the evidence is insufficient. Not independently graded."
+    },
+    {
+      "id": "brain-aneurysm-medlineplus-coverage",
+      "text": "MedlinePlus says the Summary section covers what a brain aneurysm is, its symptoms, what affects its treatment, and the symptoms of a burst aneurysm.",
+      "source_ids": [
+        "src-mp-brain-aneurysm-medlineplus-mp"
+      ],
+      "population": "Not applicable",
+      "jurisdiction": "Not applicable",
+      "evidence": "insufficient",
+      "limitations": "Coverage statement: records the scope of the claims above, as read on the pages. Not clinically reviewed. Enum value 'insufficient' is the enum fallback; it does not state that the evidence is insufficient. Not independently graded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mp-brain-aneurysm-medlineplus-mp",
+      "title": "Brain Aneurysm",
+      "issuer": "MedlinePlus, US National Library of Medicine (NIH)",
+      "url": "https://medlineplus.gov/brainaneurysm.html",
+      "accessed": "2026-12-05",
+      "locator": "Summary section of the page. Page read 2026-12-05 (cache 1458).",
+      "license": "MedlinePlus copyright page (read 2026-12-04): health-topic summaries are public domain; labelled copyrighted content not used. Attribution: \"Source: MedlinePlus, National Library of Medicine, accessed 2026-12-04.\""
+    }
+  ]
+}
