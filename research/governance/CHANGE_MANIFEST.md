@@ -604,3 +604,9 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 - Records: 8 new record files. Committed records: 1573.
 - Checks: section 64 (citations), section 56 (fidelity sample, 5 claims, 0 mismatches), duplicate pairs X-432 and X-433, related pair X-434, no-body list unchanged at 108 items, CRQ section 4 regenerated at 7b515f8.
 - Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout, 1573 records).
+
+## Integration of GAP2 batches 57 and 58 (agent A, 2026-12-05; pin 4f7a7e3)
+
+- Records: 6 new record files (batch 57) and 6 new record files (batch 58). Committed records: 1585.
+- Checks: sections 65 and 66 (citations), sections 57 and 58 (fidelity samples, 5 claims each, 0 mismatches), duplicate pairs X-435 and X-436, related pair X-437, no-body list unchanged at 108 items, CRQ section 4 regenerated at 4f7a7e3.
+- Generated: build_indexes, coverage_measure (twice), state_check --write, check_indexes, validator (scratch layout, 1585 records).

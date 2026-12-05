@@ -2527,3 +2527,33 @@ Scope: the 8 records added in batch 56, 8 unique source URLs. Status by HTTP GET
 | https://medlineplus.gov/underagedrinking.html | 200 | 2023-04-20 | medlineplus 'Last updated' |
 
 Result: 8 of 8 URLs HTTP 200, dates recorded. No link failures.
+
+## 65. Citation check, GAP2 batch 57 (agent A, 2026-12-05; pin 4f7a7e3)
+
+Scope: the 6 records added in batch 57, 6 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/understandingmedicalresearch.html | 200 | 2024-10-11 | medlineplus 'Last updated' |
+| https://medlineplus.gov/ureteraldisorders.html | 200 | 2024-10-09 | medlineplus 'Last updated' |
+| https://medlineplus.gov/urethraldisorders.html | 200 | 2025-12-07 | medlineplus 'Last updated' |
+| https://medlineplus.gov/urinalysis.html | 200 | 2024-10-09 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/undescended-testicles/ | 200 | 2025-06-25 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/urethritis/ | 200 | 2026-04-02 | nhs JSON-LD dateModified |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.
+
+## 66. Citation check, GAP2 batch 58 (agent A, 2026-12-05; pin 4f7a7e3)
+
+Scope: the 6 records added in batch 58, 6 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/ushersyndrome.html | 200 | 2025-01-19 | medlineplus 'Last updated' |
+| https://medlineplus.gov/urinaryincontinence.html | 200 | 2024-01-09 | medlineplus 'Last updated' |
+| https://medlineplus.gov/urineandurination.html | 200 | 2025-11-24 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/uveitis/ | 200 | 2025-07-11 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/uterinediseases.html | 200 | 2025-08-13 | medlineplus 'Last updated' |
+| https://medlineplus.gov/uterinefibroids.html | 200 | 2025-03-24 | medlineplus 'Last updated' |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.

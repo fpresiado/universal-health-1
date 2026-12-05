@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1573 committed records at HEAD 7b515f8)
+## 4. Record review priority (generated 2026-12-05 from the 1585 committed records at HEAD 4f7a7e3)
 
-Priority counts: HIGH 1204, MEDIUM 0, LOW 369 (1573 records). GAP2 batch 56 (8 records added in this pass): HIGH 6, LOW 2, MEDIUM 0.
+Priority counts: HIGH 1214, MEDIUM 0, LOW 371 (1585 records). GAP2 batches 57 and 58 (12 records added in this pass): HIGH 10, LOW 2, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1315,9 +1315,19 @@ Priority counts: HIGH 1204, MEDIUM 0, LOW 369 (1573 records). GAP2 batch 56 (8 r
 | med:umbilical-hernia-nhs | gastrointestinal | HIGH | yes: keywords: babies, child | gastroenterologist | none | - | B-GAP batch 132 |
 | med:uncommon-infant-and-newborn-problems | adolescent-paediatric | HIGH | yes: folder; keywords: baby | paediatrician | none | - | B-GAP 1-20 |
 | med:underage-drinking-medlineplus | substance-use | HIGH | yes: keywords: child | GP or relevant specialist | none | - | GAP2 batch 56 |
+| med:understanding-medical-research-medlineplus | epidemiology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 57 |
+| med:undescended-testicles-nhs | mens-health | HIGH | yes: keywords: baby, child, newborn | urologist or GP | none | - | GAP2 batch 57 |
 | med:urban-health-who | health-systems | HIGH | yes: dose text | GP or relevant specialist | none | 1 | B-GAP 68 |
+| med:ureteral-disorders-medlineplus | kidneys-and-urinary | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 57 |
+| med:urethral-disorders-medlineplus | kidneys-and-urinary | HIGH | yes: keywords: cancer, medicine | GP or relevant specialist | none | - | GAP2 batch 57 |
+| med:urethritis-nhs | sexual-health | HIGH | yes: keywords: antibiotic | GP or relevant specialist | none | - | GAP2 batch 57 |
+| med:urinalysis-medlineplus | kidneys-and-urinary | HIGH | yes: keywords: pregnan | GP or relevant specialist | none | - | GAP2 batch 57 |
+| med:urinary-incontinence-medlineplus | kidneys-and-urinary | HIGH | yes: keywords: child, medicine, pregnan | GP or relevant specialist | none | - | GAP2 batch 58 |
 | med:urinary-tract-infection | renal-urological | HIGH | yes: keywords: 111, antibiotic, child, contraindicat, pregnan; dose text | nephrologist or urologist | none | - | - |
 | med:uterine-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer | oncologist | none | - | B-GAP 21-37 |
+| med:uterine-diseases-medlineplus | womens-health | HIGH | yes: keywords: cancer, medicine, pregnan | gynaecologist or GP | none | - | GAP2 batch 58 |
+| med:uterine-fibroids-medlineplus | womens-health | HIGH | yes: keywords: cancer, pregnan, tumor | gynaecologist or GP | none | - | GAP2 batch 58 |
+| med:uveitis-nhs | ophthalmology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | - | GAP2 batch 58 |
 | med:vaccine-preventable-diseases-overview | immunisation | HIGH | yes: folder; keywords: child, dose, vaccin; dose text | public health or immunisation clinician (paediatric) | none | 1 | - |
 | med:vaccine-safety | immunisation | HIGH | yes: folder; keywords: vaccin | public health or immunisation clinician (paediatric) | none | - | B-GAP 1-20 |
 | med:vaccines-overview | immunisation | HIGH | yes: folder; keywords: vaccin | public health or immunisation clinician (paediatric) | none | - | B-GAP 1-20 |
@@ -1702,6 +1712,8 @@ Priority counts: HIGH 1204, MEDIUM 0, LOW 369 (1573 records). GAP2 batch 56 (8 r
 | med:ulcerative-colitis-nhs | gastroenterology | LOW | no | GP or relevant specialist | none | - | GAP2 batch 56 |
 | med:universal-health-coverage-who | health-systems | LOW | no | GP or relevant specialist | none | 1 | B-GAP 68 |
 | med:urinary-incontinence-nhs | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | B-GAP batch 138 |
+| med:urine-and-urination-medlineplus | kidneys-and-urinary | LOW | no | GP or relevant specialist | none | - | GAP2 batch 58 |
+| med:usher-syndrome-medlineplus | genetics | LOW | no | GP or relevant specialist | none | - | GAP2 batch 58 |
 | med:varicose-eczema-nhs | dermatology | LOW | no | dermatologist | none | - | - |
 | med:vascular-dementia | geriatric | LOW | no | geriatrician | none | - | - |
 | med:vitamin-b12-folate-deficiency-anaemia | haematology | LOW | no | haematologist | none | 1 | - |

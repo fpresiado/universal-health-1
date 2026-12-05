@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "7b515f8",
+ "generated_from_commit": "7d610b9",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8838,8 +8838,10 @@
    "slug": "undescended-testicles",
    "name": "Undescended testicles",
    "url": "https://www.nhs.uk/conditions/undescended-testicles/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:undescended-testicles-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8850,8 +8852,10 @@
    "slug": "urethritis",
    "name": "Urethritis",
    "url": "https://www.nhs.uk/conditions/urethritis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:urethritis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8890,8 +8894,10 @@
    "slug": "uveitis",
    "name": "Uveitis",
    "url": "https://www.nhs.uk/conditions/uveitis/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:uveitis-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25802,8 +25808,10 @@
    "slug": "understandingmedicalresearch",
    "name": "Understanding Medical Research",
    "url": "https://medlineplus.gov/understandingmedicalresearch.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:understanding-medical-research-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25814,8 +25822,10 @@
    "slug": "ureteraldisorders",
    "name": "Ureteral Disorders",
    "url": "https://medlineplus.gov/ureteraldisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:ureteral-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25826,8 +25836,10 @@
    "slug": "urethraldisorders",
    "name": "Urethral Disorders",
    "url": "https://medlineplus.gov/urethraldisorders.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:urethral-disorders-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25838,8 +25850,10 @@
    "slug": "urinalysis",
    "name": "Urinalysis",
    "url": "https://medlineplus.gov/urinalysis.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:urinalysis-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25850,12 +25864,12 @@
    "slug": "urinaryincontinence",
    "name": "Urinary Incontinence",
    "url": "https://medlineplus.gov/urinaryincontinence.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:urinary-incontinence-nhs"
+   "covered": true,
+   "cited_by": [
+    "med:urinary-incontinence-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "liver and kidneys and urinary"
   },
@@ -25878,8 +25892,10 @@
    "slug": "urineandurination",
    "name": "Urine and Urination",
    "url": "https://medlineplus.gov/urineandurination.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:urine-and-urination-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25890,8 +25906,10 @@
    "slug": "ushersyndrome",
    "name": "Usher Syndrome",
    "url": "https://medlineplus.gov/ushersyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:usher-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25916,8 +25934,10 @@
    "slug": "uterinediseases",
    "name": "Uterine Diseases",
    "url": "https://medlineplus.gov/uterinediseases.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:uterine-diseases-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25928,8 +25948,10 @@
    "slug": "uterinefibroids",
    "name": "Uterine Fibroids",
    "url": "https://medlineplus.gov/uterinefibroids.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:uterine-fibroids-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

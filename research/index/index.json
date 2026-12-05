@@ -7716,6 +7716,16 @@
    "title": "Underage drinking"
   },
   {
+   "file": "research/records/epidemiology/med-understanding-medical-research-medlineplus.json",
+   "record": "med:understanding-medical-research-medlineplus",
+   "title": "Understanding medical research"
+  },
+  {
+   "file": "research/records/mens-health/med-undescended-testicles-nhs.json",
+   "record": "med:undescended-testicles-nhs",
+   "title": "Undescended testicles"
+  },
+  {
    "file": "research/records/health-systems/med-universal-health-coverage-who.json",
    "record": "med:universal-health-coverage-who",
    "title": "Universal health coverage (UHC) (WHO fact sheet)"
@@ -7724,6 +7734,31 @@
    "file": "research/records/health-systems/med-urban-health-who.json",
    "record": "med:urban-health-who",
    "title": "Urban health (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-ureteral-disorders-medlineplus.json",
+   "record": "med:ureteral-disorders-medlineplus",
+   "title": "Ureteral disorders"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-urethral-disorders-medlineplus.json",
+   "record": "med:urethral-disorders-medlineplus",
+   "title": "Urethral disorders"
+  },
+  {
+   "file": "research/records/sexual-health/med-urethritis-nhs.json",
+   "record": "med:urethritis-nhs",
+   "title": "Urethritis"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-urinalysis-medlineplus.json",
+   "record": "med:urinalysis-medlineplus",
+   "title": "Urinalysis"
+  },
+  {
+   "file": "research/records/kidneys-and-urinary/med-urinary-incontinence-medlineplus.json",
+   "record": "med:urinary-incontinence-medlineplus",
+   "title": "Urinary incontinence"
   },
   {
    "file": "research/records/kidneys-and-urinary/med-urinary-incontinence-nhs.json",
@@ -7736,9 +7771,34 @@
    "title": "Urinary tract infection (UTI): definition and burden, symptoms in adults, children and older people, diagnosis and treatment overview, recurrence, when to seek help"
   },
   {
+   "file": "research/records/kidneys-and-urinary/med-urine-and-urination-medlineplus.json",
+   "record": "med:urine-and-urination-medlineplus",
+   "title": "Urine and urination"
+  },
+  {
+   "file": "research/records/genetics/med-usher-syndrome-medlineplus.json",
+   "record": "med:usher-syndrome-medlineplus",
+   "title": "Usher syndrome"
+  },
+  {
    "file": "research/records/oncology/med-uterine-cancer-medlineplus.json",
    "record": "med:uterine-cancer-medlineplus",
    "title": "Uterine cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/womens-health/med-uterine-diseases-medlineplus.json",
+   "record": "med:uterine-diseases-medlineplus",
+   "title": "Uterine diseases"
+  },
+  {
+   "file": "research/records/womens-health/med-uterine-fibroids-medlineplus.json",
+   "record": "med:uterine-fibroids-medlineplus",
+   "title": "Uterine fibroids"
+  },
+  {
+   "file": "research/records/ophthalmology/med-uveitis-nhs.json",
+   "record": "med:uveitis-nhs",
+   "title": "Uveitis"
   },
   {
    "file": "research/records/immunisation/med-vaccine-safety.json",
@@ -10693,9 +10753,27 @@
    "shared_sources": []
   },
   {
+   "a": "med:urinary-incontinence-medlineplus",
+   "b": "med:urinary-incontinence-nhs",
+   "reason": "duplicate topic; both kept (X-435)",
+   "shared_sources": []
+  },
+  {
    "a": "med:urinary-incontinence-nhs",
    "b": "med:bowel-incontinence-nhs",
    "reason": "related topic; cross-reference only (X-165)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:uterine-diseases-medlineplus",
+   "b": "med:uterine-fibroids-medlineplus",
+   "reason": "related topic; cross-reference only (X-437)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:uterine-fibroids-medlineplus",
+   "b": "med:fibroids-nhs",
+   "reason": "duplicate topic; both kept (X-436)",
    "shared_sources": []
   }
  ],
@@ -12589,7 +12667,8 @@
    "med:sanitation-who"
   ],
   "epidemiology": [
-   "med:top-10-causes-of-death-who"
+   "med:top-10-causes-of-death-who",
+   "med:understanding-medical-research-medlineplus"
   ],
   "gastroenterology": [
    "med:abdominal-pain-medlineplus",
@@ -12696,7 +12775,8 @@
    "med:stem-cells-medlineplus",
    "med:tay-sachs-disease-medlineplus",
    "med:turner-syndrome-medlineplus",
-   "med:turner-syndrome-nhs"
+   "med:turner-syndrome-nhs",
+   "med:usher-syndrome-medlineplus"
   ],
   "geriatric": [
    "med:ageing-and-health",
@@ -13076,7 +13156,12 @@
    "med:kidney-tests-medlineplus",
    "med:kidney-transplantation-medlineplus",
    "med:overactive-bladder-medlineplus",
-   "med:urinary-incontinence-nhs"
+   "med:ureteral-disorders-medlineplus",
+   "med:urethral-disorders-medlineplus",
+   "med:urinalysis-medlineplus",
+   "med:urinary-incontinence-medlineplus",
+   "med:urinary-incontinence-nhs",
+   "med:urine-and-urination-medlineplus"
   ],
   "lifestyle": [
    "med:benefits-of-exercise-medlineplus",
@@ -13123,7 +13208,8 @@
    "med:peyronies-disease-nhs",
    "med:prostate-diseases-medlineplus",
    "med:prostatitis",
-   "med:tight-foreskin-phimosis-nhs"
+   "med:tight-foreskin-phimosis-nhs",
+   "med:undescended-testicles-nhs"
   ],
   "mental-health": [
    "med:adhd-adults-nhs",
@@ -13533,7 +13619,8 @@
    "med:retinal-ocular-migraine-nhs",
    "med:short-sightedness-nhs",
    "med:squint-nhs",
-   "med:stye-nhs"
+   "med:stye-nhs",
+   "med:uveitis-nhs"
   ],
   "ophthalmology-ent": [
    "med:cataract",
@@ -13731,7 +13818,8 @@
    "med:sexual-problems-in-men-medlineplus",
    "med:sexual-problems-in-women-medlineplus",
    "med:teen-sexual-health-medlineplus",
-   "med:tubal-ligation-medlineplus"
+   "med:tubal-ligation-medlineplus",
+   "med:urethritis-nhs"
   ],
   "social-care": [
    "med:assisted-living-medlineplus",
@@ -13853,6 +13941,8 @@
    "med:postpartum-care-medlineplus",
    "med:premenstrual-syndrome-medlineplus",
    "med:primary-ovarian-insufficiency-medlineplus",
+   "med:uterine-diseases-medlineplus",
+   "med:uterine-fibroids-medlineplus",
    "med:vaginal-bleeding"
   ]
  },
@@ -17379,6 +17469,10 @@
     "record": "med:kidney-infection-nhs"
    },
    {
+    "claim": "urinary-incontinence-medlineplus-c10",
+    "record": "med:urinary-incontinence-medlineplus"
+   },
+   {
     "claim": "bronchitis-nhs-coverage",
     "record": "med:bronchitis-nhs"
    },
@@ -17397,6 +17491,30 @@
    {
     "claim": "pd-risk-cancer",
     "record": "med:prostate-diseases-medlineplus"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c3",
+    "record": "med:undescended-testicles-nhs"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c4",
+    "record": "med:undescended-testicles-nhs"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c8",
+    "record": "med:undescended-testicles-nhs"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c9",
+    "record": "med:undescended-testicles-nhs"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c10",
+    "record": "med:undescended-testicles-nhs"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c11",
+    "record": "med:undescended-testicles-nhs"
    },
    {
     "claim": "adhd-adults-nhs-coverage",
@@ -19445,6 +19563,14 @@
     "record": "med:tight-foreskin-phimosis-nhs"
    },
    {
+    "claim": "undescended-testicles-nhs-c5",
+    "record": "med:undescended-testicles-nhs"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c13",
+    "record": "med:undescended-testicles-nhs"
+   },
+   {
     "claim": "ins-n-hours",
     "record": "med:insomnia-medlineplus-nhs"
    },
@@ -20267,6 +20393,18 @@
     "record": "med:bladder-stones-nhs"
    },
    {
+    "claim": "urethral-disorders-medlineplus-c2",
+    "record": "med:urethral-disorders-medlineplus"
+   },
+   {
+    "claim": "urethral-disorders-medlineplus-c5",
+    "record": "med:urethral-disorders-medlineplus"
+   },
+   {
+    "claim": "urinary-incontinence-medlineplus-c6",
+    "record": "med:urinary-incontinence-medlineplus"
+   },
+   {
     "claim": "bph-c1-gland",
     "record": "med:enlarged-prostate-bph-medlineplus"
    },
@@ -20413,6 +20551,10 @@
    {
     "claim": "pros-c1-definition",
     "record": "med:prostatitis"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c6",
+    "record": "med:undescended-testicles-nhs"
    },
    {
     "claim": "adhd-c3-women",
@@ -21241,6 +21383,14 @@
     "record": "med:kidney-infection-nhs"
    },
    {
+    "claim": "urinary-incontinence-medlineplus-c5",
+    "record": "med:urinary-incontinence-medlineplus"
+   },
+   {
+    "claim": "urinary-incontinence-medlineplus-c13",
+    "record": "med:urinary-incontinence-medlineplus"
+   },
+   {
     "claim": "pn-risk",
     "record": "med:pneumonia-medlineplus"
    },
@@ -21703,6 +21853,10 @@
    {
     "claim": "primary-ovarian-insufficiency-medlineplus-coverage",
     "record": "med:primary-ovarian-insufficiency-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c7",
+    "record": "med:uterine-fibroids-medlineplus"
    }
   ],
   "pregnancy": [
@@ -22307,12 +22461,24 @@
     "record": "med:kidney-infection-nhs"
    },
    {
+    "claim": "urinalysis-medlineplus-c3",
+    "record": "med:urinalysis-medlineplus"
+   },
+   {
+    "claim": "urinary-incontinence-medlineplus-c13",
+    "record": "med:urinary-incontinence-medlineplus"
+   },
+   {
     "claim": "lsc-n-fert",
     "record": "med:low-sperm-count-nhs"
    },
    {
     "claim": "lsc-n-gp",
     "record": "med:low-sperm-count-nhs"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c13",
+    "record": "med:undescended-testicles-nhs"
    },
    {
     "claim": "dep-c2-burden",
@@ -23235,6 +23401,38 @@
     "record": "med:primary-ovarian-insufficiency-medlineplus"
    },
    {
+    "claim": "uterine-diseases-medlineplus-c1",
+    "record": "med:uterine-diseases-medlineplus"
+   },
+   {
+    "claim": "uterine-diseases-medlineplus-c3",
+    "record": "med:uterine-diseases-medlineplus"
+   },
+   {
+    "claim": "uterine-diseases-medlineplus-c9",
+    "record": "med:uterine-diseases-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c5",
+    "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c6",
+    "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c10",
+    "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c11",
+    "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c14",
+    "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
     "claim": "vb-c5-coverage",
     "record": "med:vaginal-bleeding"
    }
@@ -23595,6 +23793,14 @@
    {
     "claim": "ki-n-women",
     "record": "med:kidney-infection-nhs"
+   },
+   {
+    "claim": "urethral-disorders-medlineplus-c3",
+    "record": "med:urethral-disorders-medlineplus"
+   },
+   {
+    "claim": "urinary-incontinence-medlineplus-c13",
+    "record": "med:urinary-incontinence-medlineplus"
    },
    {
     "claim": "mi-m-share",
@@ -24463,6 +24669,26 @@
    {
     "claim": "poi-calcium",
     "record": "med:primary-ovarian-insufficiency-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c1",
+    "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c2",
+    "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c5",
+    "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c7",
+    "record": "med:uterine-fibroids-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c8",
+    "record": "med:uterine-fibroids-medlineplus"
    }
   ]
  },
@@ -28059,6 +28285,15 @@
    "title": "The top 10 causes of death (WHO fact sheet)"
   },
   {
+   "claims": 12,
+   "file": "research/records/epidemiology/med-understanding-medical-research-medlineplus.json",
+   "folder": "epidemiology",
+   "id": "med:understanding-medical-research-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Understanding medical research"
+  },
+  {
    "claims": 4,
    "file": "research/records/gastroenterology/med-abdominal-pain-medlineplus.json",
    "folder": "gastroenterology",
@@ -28966,6 +29201,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Turner syndrome"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/genetics/med-usher-syndrome-medlineplus.json",
+   "folder": "genetics",
+   "id": "med:usher-syndrome-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Usher syndrome"
   },
   {
    "claims": 7,
@@ -32181,6 +32425,42 @@
    "title": "Overactive Bladder (MedlinePlus)"
   },
   {
+   "claims": 10,
+   "file": "research/records/kidneys-and-urinary/med-ureteral-disorders-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:ureteral-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Ureteral disorders"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/kidneys-and-urinary/med-urethral-disorders-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:urethral-disorders-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Urethral disorders"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/kidneys-and-urinary/med-urinalysis-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:urinalysis-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Urinalysis"
+  },
+  {
+   "claims": 17,
+   "file": "research/records/kidneys-and-urinary/med-urinary-incontinence-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:urinary-incontinence-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Urinary incontinence"
+  },
+  {
    "claims": 8,
    "file": "research/records/kidneys-and-urinary/med-urinary-incontinence-nhs.json",
    "folder": "kidneys-and-urinary",
@@ -32188,6 +32468,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Urinary incontinence (NHS)"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/kidneys-and-urinary/med-urine-and-urination-medlineplus.json",
+   "folder": "kidneys-and-urinary",
+   "id": "med:urine-and-urination-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Urine and urination"
   },
   {
    "claims": 7,
@@ -32557,6 +32846,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Tight foreskin (phimosis) (NHS)"
+  },
+  {
+   "claims": 14,
+   "file": "research/records/mens-health/med-undescended-testicles-nhs.json",
+   "folder": "mens-health",
+   "id": "med:undescended-testicles-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Undescended testicles"
   },
   {
    "claims": 7,
@@ -36177,6 +36475,15 @@
    "title": "Stye"
   },
   {
+   "claims": 13,
+   "file": "research/records/ophthalmology/med-uveitis-nhs.json",
+   "folder": "ophthalmology",
+   "id": "med:uveitis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Uveitis"
+  },
+  {
    "claims": 5,
    "file": "research/records/palliative-care/med-advance-directives.json",
    "folder": "palliative-care",
@@ -37671,6 +37978,15 @@
    "title": "Tubal ligation"
   },
   {
+   "claims": 14,
+   "file": "research/records/sexual-health/med-urethritis-nhs.json",
+   "folder": "sexual-health",
+   "id": "med:urethritis-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Urethritis"
+  },
+  {
    "claims": 7,
    "file": "research/records/social-care/med-assisted-living-medlineplus.json",
    "folder": "social-care",
@@ -38616,6 +38932,24 @@
    "title": "Primary ovarian insufficiency (MedlinePlus)"
   },
   {
+   "claims": 14,
+   "file": "research/records/womens-health/med-uterine-diseases-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:uterine-diseases-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Uterine diseases"
+  },
+  {
+   "claims": 15,
+   "file": "research/records/womens-health/med-uterine-fibroids-medlineplus.json",
+   "folder": "womens-health",
+   "id": "med:uterine-fibroids-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Uterine fibroids"
+  },
+  {
    "claims": 5,
    "file": "research/records/womens-health/med-vaginal-bleeding.json",
    "folder": "womens-health",
@@ -39118,6 +39452,10 @@
     "record": "med:typhoid-fever-nhs"
    },
    {
+    "claim": "urethral-disorders-medlineplus-c9",
+    "record": "med:urethral-disorders-medlineplus"
+   },
+   {
     "claim": "cav-c5-bleed",
     "record": "med:cavernoma-nhs"
    },
@@ -39300,6 +39638,18 @@
    {
     "claim": "postpartum-care-medlineplus-coverage",
     "record": "med:postpartum-care-medlineplus"
+   },
+   {
+    "claim": "uterine-diseases-medlineplus-c10",
+    "record": "med:uterine-diseases-medlineplus"
+   },
+   {
+    "claim": "uterine-diseases-medlineplus-c11",
+    "record": "med:uterine-diseases-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c14",
+    "record": "med:uterine-fibroids-medlineplus"
    },
    {
     "claim": "vb-c1-def",
@@ -39616,6 +39966,10 @@
    {
     "claim": "re-types",
     "record": "med:refractive-errors-medlineplus"
+   },
+   {
+    "claim": "uveitis-nhs-c5",
+    "record": "med:uveitis-nhs"
    },
    {
     "claim": "pe-c2-symptoms",
@@ -40610,6 +40964,10 @@
     "record": "med:trichomoniasis-medlineplus-nhs-who"
    },
    {
+    "claim": "urethral-disorders-medlineplus-c9",
+    "record": "med:urethral-disorders-medlineplus"
+   },
+   {
     "claim": "ptsd-c4-transition",
     "record": "med:ptsd"
    },
@@ -40656,6 +41014,10 @@
    {
     "claim": "pidn-exam",
     "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
+    "claim": "urethritis-nhs-c5",
+    "record": "med:urethritis-nhs"
    },
    {
     "claim": "bart-c4-infected",
@@ -43858,6 +44220,10 @@
     "record": "med:kidney-infection-nhs"
    },
    {
+    "claim": "urethral-disorders-medlineplus-c8",
+    "record": "med:urethral-disorders-medlineplus"
+   },
+   {
     "claim": "sports-fitness-medlineplus-c4",
     "record": "med:sports-fitness-medlineplus"
    },
@@ -44746,6 +45112,14 @@
     "record": "med:stye-nhs"
    },
    {
+    "claim": "uveitis-nhs-c5",
+    "record": "med:uveitis-nhs"
+   },
+   {
+    "claim": "uveitis-nhs-c12",
+    "record": "med:uveitis-nhs"
+   },
+   {
     "claim": "so-c1-def",
     "record": "med:safe-opioid-use"
    },
@@ -45000,6 +45374,10 @@
    {
     "claim": "pelvic-inflammatory-disease-nhs-coverage",
     "record": "med:pelvic-inflammatory-disease-nhs"
+   },
+   {
+    "claim": "urethritis-nhs-c5",
+    "record": "med:urethritis-nhs"
    },
    {
     "claim": "can-c6-chs",
@@ -45268,6 +45646,18 @@
    {
     "claim": "period-pain-medlineplus-coverage",
     "record": "med:period-pain-medlineplus"
+   },
+   {
+    "claim": "uterine-diseases-medlineplus-c11",
+    "record": "med:uterine-diseases-medlineplus"
+   },
+   {
+    "claim": "uterine-diseases-medlineplus-c13",
+    "record": "med:uterine-diseases-medlineplus"
+   },
+   {
+    "claim": "uterine-fibroids-medlineplus-c14",
+    "record": "med:uterine-fibroids-medlineplus"
    }
   ],
   "palpitations": [
@@ -46616,6 +47006,10 @@
    {
     "claim": "ppc-physical",
     "record": "med:postpartum-care-medlineplus"
+   },
+   {
+    "claim": "uterine-diseases-medlineplus-c5",
+    "record": "med:uterine-diseases-medlineplus"
    }
   ],
   "tiredness": [
@@ -52860,6 +53254,10 @@
    {
     "claim": "en-c5-biopsy",
     "record": "med:endometriosis-medlineplus"
+   },
+   {
+    "claim": "uterine-diseases-medlineplus-c12",
+    "record": "med:uterine-diseases-medlineplus"
    }
   ],
   "blood test": [
@@ -53264,6 +53662,10 @@
    {
     "claim": "kt-c5-gfr",
     "record": "med:kidney-tests-medlineplus"
+   },
+   {
+    "claim": "urinary-incontinence-medlineplus-c14",
+    "record": "med:urinary-incontinence-medlineplus"
    },
    {
     "claim": "pl-tests",
@@ -55336,6 +55738,14 @@
     "record": "med:pelvic-inflammatory-disease-nhs"
    },
    {
+    "claim": "urethritis-nhs-c2",
+    "record": "med:urethritis-nhs"
+   },
+   {
+    "claim": "urethritis-nhs-c9",
+    "record": "med:urethritis-nhs"
+   },
+   {
     "claim": "bra-c2-gp",
     "record": "med:breast-abscess-nhs"
    },
@@ -55454,6 +55864,10 @@
    {
     "claim": "uti-c4-when-to-seek-help",
     "record": "med:urinary-tract-infection"
+   },
+   {
+    "claim": "urethritis-nhs-c13",
+    "record": "med:urethritis-nhs"
    }
   ],
   "cbt": [
@@ -57274,6 +57688,10 @@
     "record": "med:kidney-cysts-medlineplus"
    },
    {
+    "claim": "urinary-incontinence-medlineplus-c16",
+    "record": "med:urinary-incontinence-medlineplus"
+   },
+   {
     "claim": "sarcoidosis-medlineplus-c18",
     "record": "med:sarcoidosis-medlineplus"
    },
@@ -58520,6 +58938,18 @@
     "record": "med:hydronephrosis-nhs"
    },
    {
+    "claim": "ureteral-disorders-medlineplus-c9",
+    "record": "med:ureteral-disorders-medlineplus"
+   },
+   {
+    "claim": "urethral-disorders-medlineplus-c11",
+    "record": "med:urethral-disorders-medlineplus"
+   },
+   {
+    "claim": "urinalysis-medlineplus-c3",
+    "record": "med:urinalysis-medlineplus"
+   },
+   {
     "claim": "cll-surg",
     "record": "med:collapsed-lung-medlineplus"
    },
@@ -58546,6 +58976,14 @@
    {
     "claim": "tf-n-circ",
     "record": "med:tight-foreskin-phimosis-nhs"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c2",
+    "record": "med:undescended-testicles-nhs"
+   },
+   {
+    "claim": "undescended-testicles-nhs-c10",
+    "record": "med:undescended-testicles-nhs"
    },
    {
     "claim": "bcy-c1-serious",
@@ -59390,6 +59828,10 @@
    {
     "claim": "poi-premature",
     "record": "med:primary-ovarian-insufficiency-medlineplus"
+   },
+   {
+    "claim": "uterine-diseases-medlineplus-c13",
+    "record": "med:uterine-diseases-medlineplus"
    },
    {
     "claim": "vb-c4-treatment",

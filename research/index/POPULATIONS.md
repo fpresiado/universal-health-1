@@ -133,7 +133,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (693 claims)
+## children (700 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -554,11 +554,18 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:autosomal-recessive-polycystic-kidney-disease-nhs` / `arpkd-c3-cause`
 - `med:bladder-stones-nhs` / `bs-c2-who`
 - `med:kidney-infection-nhs` / `kidney-infection-nhs-coverage`
+- `med:urinary-incontinence-medlineplus` / `urinary-incontinence-medlineplus-c10`
 - `med:bronchitis-nhs` / `bronchitis-nhs-coverage`
 - `med:chest-infection-nhs` / `chi-c4-honey`
 - `med:chest-infection-nhs` / `chi-c5-cough-medicine`
 - `med:pneumonia-medlineplus` / `pn-risk`
 - `med:prostate-diseases-medlineplus` / `pd-risk-cancer`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c3`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c4`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c8`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c9`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c10`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c11`
 - `med:adhd-adults-nhs` / `adhd-adults-nhs-coverage`
 - `med:adhd-children-nhs` / `adhd-c1-symptoms`
 - `med:adhd-children-nhs` / `adhd-c7-lifestyle`
@@ -828,7 +835,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (391 claims)
+## infants and babies (393 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -1072,6 +1079,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-sperm-count-nhs` / `lsc-n-life`
 - `med:male-infertility-medlineplus` / `mi-m-babies`
 - `med:tight-foreskin-phimosis-nhs` / `tf-n-normal`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c5`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c13`
 - `med:insomnia-medlineplus-nhs` / `ins-n-hours`
 - `med:carbohydrate-metabolism-disorders-medlineplus` / `cmd-c4-screen`
 - `med:lipid-metabolism-disorders-medlineplus` / `lmd-m-screen`
@@ -1221,7 +1230,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:postpartum-care-medlineplus` / `ppc-tasks`
 - `med:postpartum-care-medlineplus` / `ppc-mood`
 
-## men (176 claims)
+## men (180 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:endocarditis-medlineplus-nhs` / `end-n-who`
@@ -1279,6 +1288,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c9`
 - `med:bladder-pain-syndrome-nhs` / `bps-c3-who`
 - `med:bladder-stones-nhs` / `bs-c2-who`
+- `med:urethral-disorders-medlineplus` / `urethral-disorders-medlineplus-c2`
+- `med:urethral-disorders-medlineplus` / `urethral-disorders-medlineplus-c5`
+- `med:urinary-incontinence-medlineplus` / `urinary-incontinence-medlineplus-c6`
 - `med:enlarged-prostate-bph-medlineplus` / `bph-c1-gland`
 - `med:enlarged-prostate-bph-medlineplus` / `bph-c6-weak`
 - `med:enlarged-prostate` / `bph-c2-age`
@@ -1316,6 +1328,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:peyronies-disease-nhs` / `pey-dup`
 - `med:prostate-diseases-medlineplus` / `pd-gland`
 - `med:prostatitis` / `pros-c1-definition`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c6`
 - `med:adhd-adults-nhs` / `adhd-c3-women`
 - `med:anabolic-steroid-misuse` / `asm-c1-def`
 - `med:anabolic-steroids` / `as-c1-def`
@@ -1399,7 +1412,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-pain-medlineplus` / `pp-other`
 - `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 
-## older adults (240 claims)
+## older adults (243 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1524,6 +1537,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:traumatic-brain-injury-medlineplus` / `traumatic-brain-injury-medlineplus-c10`
 - `med:autosomal-recessive-polycystic-kidney-disease-nhs` / `arpkd-c1-onset`
 - `med:kidney-infection-nhs` / `ki-n-older`
+- `med:urinary-incontinence-medlineplus` / `urinary-incontinence-medlineplus-c5`
+- `med:urinary-incontinence-medlineplus` / `urinary-incontinence-medlineplus-c13`
 - `med:pneumonia-medlineplus` / `pn-risk`
 - `med:pneumonia-medlineplus` / `pn-older`
 - `med:pneumonia-medlineplus` / `pneumonia-medlineplus-coverage`
@@ -1640,8 +1655,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-floor-disorders-medlineplus` / `pf-causes`
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
 - `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c7`
 
-## pregnancy (383 claims)
+## pregnancy (394 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1792,8 +1808,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:zika-virus-medlineplus-nhs-who` / `zika-c9-nhs-baby`
 - `med:hydronephrosis-nhs` / `hyd-n-antenatal`
 - `med:kidney-infection-nhs` / `ki-n-hosp`
+- `med:urinalysis-medlineplus` / `urinalysis-medlineplus-c3`
+- `med:urinary-incontinence-medlineplus` / `urinary-incontinence-medlineplus-c13`
 - `med:low-sperm-count-nhs` / `lsc-n-fert`
 - `med:low-sperm-count-nhs` / `lsc-n-gp`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c13`
 - `med:depression` / `dep-c2-burden`
 - `med:depression` / `dep-g-not-covered-phase3`
 - `med:generalised-anxiety-disorder` / `gen-g-not-covered-phase3`
@@ -2024,9 +2043,17 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-pregnancy`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `polyendocrine-metabolic-ovarian-syndrome-nhs-coverage`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-ivf`
+- `med:uterine-diseases-medlineplus` / `uterine-diseases-medlineplus-c1`
+- `med:uterine-diseases-medlineplus` / `uterine-diseases-medlineplus-c3`
+- `med:uterine-diseases-medlineplus` / `uterine-diseases-medlineplus-c9`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c5`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c6`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c10`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c11`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c14`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (306 claims)
+## women (313 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
@@ -2116,6 +2143,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:interstitial-cystitis-medlineplus` / `ic-c3-period`
 - `med:interstitial-cystitis-medlineplus` / `ic-c4-sex`
 - `med:kidney-infection-nhs` / `ki-n-women`
+- `med:urethral-disorders-medlineplus` / `urethral-disorders-medlineplus-c3`
+- `med:urinary-incontinence-medlineplus` / `urinary-incontinence-medlineplus-c13`
 - `med:male-infertility-medlineplus` / `mi-m-share`
 - `med:male-infertility-medlineplus` / `male-infertility-medlineplus-coverage`
 - `med:mens-health-medlineplus` / `mh-m-compare`
@@ -2333,4 +2362,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-eye`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-osteo`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-calcium`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c1`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c2`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c5`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c7`
+- `med:uterine-fibroids-medlineplus` / `uterine-fibroids-medlineplus-c8`
 

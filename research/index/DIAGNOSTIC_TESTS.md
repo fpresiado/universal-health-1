@@ -15,7 +15,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:a1c-medlineplus` / `a1c-c5-frequency`
 - `med:a1c-medlineplus` / `a1c-c6-goal`
 
-## biopsy (39 claims)
+## biopsy (40 claims)
 - `med:epidermolysis-bullosa-nhs` / `eb-c5-biopsy`
 - `med:erythema-nodosum-nhs` / `en-c7-biopsy`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c4-dx`
@@ -55,6 +55,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:prostate-cancer-screening` / `pcs-c4-guideline`
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
+- `med:uterine-diseases-medlineplus` / `uterine-diseases-medlineplus-c12`
 
 ## blood test (63 claims)
 - `med:cholesterol-levels-what-you-need-to-know-medlineplus` / `cll-c3-test`
@@ -121,7 +122,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause` / `men-c2-fsh`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-dx`
 
-## blood tests (71 claims)
+## blood tests (72 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -159,6 +160,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c11`
 - `med:toxoplasmosis-nhs` / `toxoplasmosis-nhs-c4`
 - `med:kidney-tests-medlineplus` / `kt-c5-gfr`
+- `med:urinary-incontinence-medlineplus` / `urinary-incontinence-medlineplus-c14`
 - `med:pleurisy-nhs` / `pl-tests`
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c22`
 - `med:medically-unexplained-symptoms-nhs` / `mus-n-gp`

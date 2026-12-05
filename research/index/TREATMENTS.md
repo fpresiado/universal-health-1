@@ -76,7 +76,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-ab`
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 
-## antibiotics (152 claims)
+## antibiotics (154 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-prev`
 - `med:rheumatic-fever-nhs` / `rf-return`
@@ -224,6 +224,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-early`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-tx`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-abstain`
+- `med:urethritis-nhs` / `urethritis-nhs-c2`
+- `med:urethritis-nhs` / `urethritis-nhs-c9`
 - `med:breast-abscess-nhs` / `bra-c2-gp`
 - `med:breast-abscess-nhs` / `bra-c3-review`
 - `med:breast-abscess-nhs` / `bra-c4-treat`
@@ -251,12 +253,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:shingles-who` / `sh-c7-antiviral`
 - `med:genital-herpes` / `gh-n-antiviral`
 
-## catheter (5 claims)
+## catheter (6 claims)
 - `med:heart-health-tests-medlineplus` / `hht-c4-cath`
 - `med:heart-health-tests-medlineplus` / `hht-c5-angio`
 - `med:hydronephrosis-nhs` / `hyd-n-catheter`
 - `med:urinary-tract-infection` / `uti-c2-symptoms`
 - `med:urinary-tract-infection` / `uti-c4-when-to-seek-help`
+- `med:urethritis-nhs` / `urethritis-nhs-c13`
 
 ## cbt (11 claims)
 - `med:depression` / `dep-c7-treatment-overview`
@@ -697,7 +700,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:gestational-diabetes` / `gdm-c4-treatment-need`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-tests`
 
-## lifestyle changes (56 claims)
+## lifestyle changes (57 claims)
 - `med:blood-pressure-medicines` / `bpm-c3-medicine`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
 - `med:cholesterol-medicines` / `cm-c3-lifestyle`
@@ -731,6 +734,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:peripheral-arterial-disease-medlineplus` / `pad-life`
 - `med:postural-tachycardia-syndrome-nhs` / `pots-life`
 - `med:kidney-cysts-medlineplus` / `kc-c7-treat`
+- `med:urinary-incontinence-medlineplus` / `urinary-incontinence-medlineplus-c16`
 - `med:sarcoidosis-medlineplus` / `sarcoidosis-medlineplus-c18`
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c21`
 - `med:erectile-dysfunction` / `ed-c2-lifestyle`
@@ -897,7 +901,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (374 claims)
+## surgery (380 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -1053,6 +1057,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bladder-pain-syndrome-nhs` / `bps-c6-surgery`
 - `med:bladder-stones-nhs` / `bs-c5-procedure`
 - `med:hydronephrosis-nhs` / `hyd-n-meds`
+- `med:ureteral-disorders-medlineplus` / `ureteral-disorders-medlineplus-c9`
+- `med:urethral-disorders-medlineplus` / `urethral-disorders-medlineplus-c11`
+- `med:urinalysis-medlineplus` / `urinalysis-medlineplus-c3`
 - `med:collapsed-lung-medlineplus` / `cll-surg`
 - `med:pulmonary-rehabilitation-medlineplus` / `pr-surgery`
 - `med:pulmonary-rehabilitation-medlineplus` / `pulmonary-rehabilitation-medlineplus-coverage`
@@ -1060,6 +1067,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:male-infertility-medlineplus` / `mi-m-treat`
 - `med:prostate-diseases-medlineplus` / `pd-risk-prostatitis`
 - `med:tight-foreskin-phimosis-nhs` / `tf-n-circ`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c2`
+- `med:undescended-testicles-nhs` / `undescended-testicles-nhs-c10`
 - `med:bone-cyst-nhs` / `bcy-c1-serious`
 - `med:broken-collarbone-nhs` / `bc-c3-surgery`
 - `med:bunions-nhs` / `bun-c1-surgery`
@@ -1271,6 +1280,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-floor-disorders-medlineplus` / `pf-causes`
 - `med:pmdd-nhs` / `pmdd-surg`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-premature`
+- `med:uterine-diseases-medlineplus` / `uterine-diseases-medlineplus-c13`
 - `med:vaginal-bleeding` / `vb-c4-treatment`
 
 ## transplant (50 claims)

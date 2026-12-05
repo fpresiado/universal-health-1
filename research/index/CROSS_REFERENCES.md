@@ -468,4 +468,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:turner-syndrome-medlineplus` ↔ `med:turner-syndrome-nhs` — duplicate topic; both kept (X-433)
 - `med:typhoid-fever-nhs` ↔ `med:typhus-nhs` — related topic; cross-reference only (X-434)
 - `med:ulcerative-colitis-medlineplus` ↔ `med:ulcerative-colitis-nhs` — duplicate topic; both kept (X-432)
+- `med:urinary-incontinence-medlineplus` ↔ `med:urinary-incontinence-nhs` — duplicate topic; both kept (X-435)
 - `med:urinary-incontinence-nhs` ↔ `med:bowel-incontinence-nhs` — related topic; cross-reference only (X-165)
+- `med:uterine-diseases-medlineplus` ↔ `med:uterine-fibroids-medlineplus` — related topic; cross-reference only (X-437)
+- `med:uterine-fibroids-medlineplus` ↔ `med:fibroids-nhs` — duplicate topic; both kept (X-436)

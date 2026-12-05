@@ -430,8 +430,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sand-dust-storms-who`
 - `med:sanitation-who`
 
-## epidemiology (1)
+## epidemiology (2)
 - `med:top-10-causes-of-death-who`
+- `med:understanding-medical-research-medlineplus`
 
 ## gastroenterology (35)
 - `med:abdominal-pain-medlineplus`
@@ -518,7 +519,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:stomach-ulcer-nhs`
 - `med:umbilical-hernia-nhs`
 
-## genetics (20)
+## genetics (21)
 - `med:albinism-nhs`
 - `med:alpha-1-antitrypsin-deficiency-medlineplus`
 - `med:androgen-insensitivity-syndrome-nhs`
@@ -539,6 +540,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tay-sachs-disease-medlineplus`
 - `med:turner-syndrome-medlineplus`
 - `med:turner-syndrome-nhs`
+- `med:usher-syndrome-medlineplus`
 
 ## geriatric (13)
 - `med:ageing-and-health`
@@ -902,7 +904,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sports-injuries-medlineplus`
 - `med:traumatic-brain-injury-medlineplus`
 
-## kidneys-and-urinary (16)
+## kidneys-and-urinary (21)
 - `med:autosomal-dominant-polycystic-kidney-disease-nhs`
 - `med:autosomal-recessive-polycystic-kidney-disease-nhs`
 - `med:bladder-pain-syndrome-nhs`
@@ -918,7 +920,12 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:kidney-tests-medlineplus`
 - `med:kidney-transplantation-medlineplus`
 - `med:overactive-bladder-medlineplus`
+- `med:ureteral-disorders-medlineplus`
+- `med:urethral-disorders-medlineplus`
+- `med:urinalysis-medlineplus`
+- `med:urinary-incontinence-medlineplus`
 - `med:urinary-incontinence-nhs`
+- `med:urine-and-urination-medlineplus`
 
 ## lifestyle (4)
 - `med:benefits-of-exercise-medlineplus`
@@ -949,7 +956,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:snoring-medlineplus`
 - `med:tracheal-disorders-medlineplus`
 
-## mens-health (16)
+## mens-health (17)
 - `med:benign-prostatic-hyperplasia-alpha-blockers`
 - `med:circumcision-medlineplus`
 - `med:enlarged-prostate`
@@ -966,6 +973,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:prostate-diseases-medlineplus`
 - `med:prostatitis`
 - `med:tight-foreskin-phimosis-nhs`
+- `med:undescended-testicles-nhs`
 
 ## mental-health (68)
 - `med:adhd-adults-nhs`
@@ -1348,7 +1356,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:wilms-tumour-medlineplus`
 - `med:womb-cancer-nhs`
 
-## ophthalmology (27)
+## ophthalmology (28)
 - `med:amblyopia-medlineplus`
 - `med:astigmatism-nhs`
 - `med:blepharitis-nhs`
@@ -1376,6 +1384,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:short-sightedness-nhs`
 - `med:squint-nhs`
 - `med:stye-nhs`
+- `med:uveitis-nhs`
 
 ## ophthalmology-ent (8)
 - `med:cataract`
@@ -1552,7 +1561,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sjogrens-syndrome-nhs`
 - `med:temporal-arteritis-nhs`
 
-## sexual-health (21)
+## sexual-health (22)
 - `med:balanitis-nhs`
 - `med:chlamydia-infections-medlineplus`
 - `med:ejaculation-problems-nhs`
@@ -1574,6 +1583,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sexual-problems-in-women-medlineplus`
 - `med:teen-sexual-health-medlineplus`
 - `med:tubal-ligation-medlineplus`
+- `med:urethritis-nhs`
 
 ## social-care (7)
 - `med:assisted-living-medlineplus`
@@ -1651,7 +1661,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:eyewear-medlineplus`
 - `med:myopia-outdoor-time`
 
-## womens-health (44)
+## womens-health (46)
 - `med:adenomyosis-nhs`
 - `med:assisted-reproductive-technology-medlineplus`
 - `med:bacterial-vaginosis-nhs-who`
@@ -1695,6 +1705,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:postpartum-care-medlineplus`
 - `med:premenstrual-syndrome-medlineplus`
 - `med:primary-ovarian-insufficiency-medlineplus`
+- `med:uterine-diseases-medlineplus`
+- `med:uterine-fibroids-medlineplus`
 - `med:vaginal-bleeding`
 
 ## Placement folders (index only; agent B moved the first six files in a4cd969)

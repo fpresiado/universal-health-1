@@ -2182,3 +2182,31 @@ Sample: five claims drawn with seed 56 over the non-coverage claims of the eight
 | 56 | med-typhus-nhs | typhus-nhs-c13 | NHS says antibiotics are used to treat a typhus infection. | "Antibiotics are used to treat a typhus infection." | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 57. Fidelity sample, GAP2 batch 57 (agent A, 2026-12-05; pin 4f7a7e3)
+
+Sample: five claims drawn with seed 57 over the non-coverage claims of the batch 57 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text, because several best-match sentences were partial.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 57 | med-understanding-medical-research-medlineplus | understanding-medical-research-medlineplus-c6 | MedlinePlus says larger studies may get more reliable results than smaller studies. | "Larger studies may get more reliable results than smaller studies." | faithful |
+| 57 | med-undescended-testicles-nhs | undescended-testicles-nhs-c6 | NHS says it is rare for adult men to have undescended testicles. | "It's rare for adult men to have undescended testicles." | faithful |
+| 57 | med-understanding-medical-research-medlineplus | understanding-medical-research-medlineplus-c3 | MedlinePlus says the results of one study may seem to disagree with another study, possibly because the studies had different designs and asked different questions. | "Sometimes the results of one study seem to disagree with the results of another study. That could be because the studies could have different designs and asked different questions." (full page text) | faithful |
+| 57 | med-urethral-disorders-medlineplus | urethral-disorders-medlineplus-c9 | MedlinePlus says a person may also have bleeding or discharge from the urethra. | "You may also have bleeding or discharge from the urethra." | faithful |
+| 57 | med-urethritis-nhs | urethritis-nhs-c11 | NHS says a person should avoid having sex, including oral sex, until they and any sexual partners have finished treatment and the symptoms have gone. | "Avoid having sex (including oral sex) until you and any sexual partners have finished treatment and the symptoms have gone." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 58. Fidelity sample, GAP2 batch 58 (agent A, 2026-12-05; pin 4f7a7e3)
+
+Sample: five claims drawn with seed 58 over the non-coverage claims of the batch 58 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text, because several best-match sentences were partial.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 58 | med-uterine-fibroids-medlineplus | uterine-fibroids-medlineplus-c12 | MedlinePlus says no one knows what causes uterine fibroids, though genetics and growth hormones may play a part. | "No one knows what causes uterine fibroids. A few things that might play a part in getting uterine fibroids include genetics and growth hormones." (full page text) | faithful |
+| 58 | med-urinary-incontinence-medlineplus | urinary-incontinence-medlineplus-c15 | MedlinePlus says treatment depends on the type and cause of UI, and a person may need a combination of treatments. | "Treatment depends on the type and cause of your UI. You may need a combination of treatments." | faithful |
+| 58 | med-urinary-incontinence-medlineplus | urinary-incontinence-medlineplus-c16 | MedlinePlus says a health care provider may first suggest self-care treatments, including lifestyle changes to reduce leaks. | "Your provider may first suggest self-care treatments, including: Lifestyle changes to reduce leaks ..." (full page text) | faithful |
+| 58 | med-usher-syndrome-medlineplus | usher-syndrome-medlineplus-c6 | MedlinePlus says people with type II have moderate to severe hearing loss and normal balance. | "People with type II have moderate to severe hearing loss and normal balance." | faithful |
+| 58 | med-urinary-incontinence-medlineplus | urinary-incontinence-medlineplus-c14 | MedlinePlus says a health care provider may use a medical history, a bladder diary, a physical exam, urine and/or blood tests, bladder function tests, and imaging tests to diagnose UI. | "Your health care provider may use many tools to make a diagnosis: a medical history ... a bladder diary ... a physical exam ... Bladder function tests. Imaging tests." (full page text) | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
