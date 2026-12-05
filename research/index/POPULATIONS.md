@@ -120,7 +120,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (634 claims)
+## children (647 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -599,6 +599,16 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c8`
 - `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c9`
 - `med:spinal-muscular-atrophy-nhs` / `spinal-muscular-atrophy-nhs-c14`
+- `med:stammering-nhs` / `stammering-nhs-c3`
+- `med:stammering-nhs` / `stammering-nhs-c6`
+- `med:stammering-nhs` / `stammering-nhs-c7`
+- `med:stammering-nhs` / `stammering-nhs-c9`
+- `med:stammering-nhs` / `stammering-nhs-c10`
+- `med:stammering-nhs` / `stammering-nhs-c11`
+- `med:stammering-nhs` / `stammering-nhs-c12`
+- `med:stammering-nhs` / `stammering-nhs-c13`
+- `med:stammering-nhs` / `stammering-nhs-c16`
+- `med:stammering-nhs` / `stammering-nhs-c17`
 - `med:acute-flaccid-myelitis-medlineplus` / `afm-c6-age`
 - `med:calcium-medlineplus` / `cal-c3-deficiency`
 - `med:calcium-medlineplus` / `cal-c4-conditions`
@@ -670,6 +680,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:short-sightedness-nhs` / `my-myopia`
 - `med:short-sightedness-nhs` / `my-ortho`
 - `med:short-sightedness-nhs` / `short-sightedness-nhs-coverage`
+- `med:squint-nhs` / `squint-nhs-c1`
+- `med:squint-nhs` / `squint-nhs-c9`
+- `med:squint-nhs` / `squint-nhs-c12`
 - `med:safe-opioid-use` / `so-c5-safety`
 - `med:safe-opioid-use` / `so-c6-child`
 - `med:essential-medicines` / `em-c2-list`
@@ -1127,7 +1140,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:postpartum-care-medlineplus` / `ppc-tasks`
 - `med:postpartum-care-medlineplus` / `ppc-mood`
 
-## men (171 claims)
+## men (172 claims)
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:endocarditis-medlineplus-nhs` / `end-n-who`
@@ -1244,6 +1257,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:myasthenia-gravis-medlineplus` / `mg-who`
 - `med:myasthenia-gravis-nhs` / `mgn-age`
 - `med:parkinsons-disease` / `pd-c3-onset-and-sex`
+- `med:stammering-nhs` / `stammering-nhs-c18`
 - `med:amyotrophic-lateral-sclerosis-medlineplus` / `als-c6-risk`
 - `med:bladder-cancer-medlineplus` / `bl-c3-risk`
 - `med:breast-cancer-who-factsheet` / `bc-c2-men`
@@ -1300,7 +1314,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-pain-medlineplus` / `pp-other`
 - `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 
-## older adults (231 claims)
+## older adults (232 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1476,6 +1490,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:myasthenia-gravis-medlineplus` / `mg-who`
 - `med:parkinsons-disease` / `pd-c3-onset-and-sex`
 - `med:post-herpetic-neuralgia-nhs` / `phn-risk`
+- `med:stammering-nhs` / `stammering-nhs-c7`
 - `med:balance-problems-medlineplus` / `bal-c3-causes`
 - `med:body-weight-medlineplus` / `bw-c5-bmi-limit`
 - `med:dehydration` / `deh-c2-risk`
@@ -1896,7 +1911,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-ivf`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (292 claims)
+## women (293 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
@@ -2014,6 +2029,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:myasthenia-gravis-nhs` / `mgn-age`
 - `med:neuromyelitis-optica-nhs` / `nmo-risk`
 - `med:parkinsons-disease` / `pd-c3-onset-and-sex`
+- `med:stammering-nhs` / `stammering-nhs-c18`
 - `med:pregnancy-and-nutrition` / `pn-c2-needs`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:pregnancy-and-nutrition` / `pn-c4-weight`

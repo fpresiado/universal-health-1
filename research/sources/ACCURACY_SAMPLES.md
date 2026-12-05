@@ -1986,3 +1986,17 @@ Sample: five claims drawn with seed 42 over the non-coverage claims of the five 
 | 42 | med-spinal-muscular-atrophy-medlineplus | spinal-muscular-atrophy-medlineplus-c2 | MedlinePlus says motor neurons are a type of nerve cell in the spinal cord and lower part of the brain. | "Motor neurons are a type of nerve cell in the spinal cord and lower part of the brain" | faithful |
 
 Result: 5 claims read against full page text, 5 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.
+
+## 43. Fidelity sample, GAP2 batch 43 (agent A, 2026-12-05; pin 9c93280)
+
+Sample: five claims drawn with seed 43 over the non-coverage claims of the six batch 43 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 43 | med-sports-injuries-medlineplus | sports-injuries-medlineplus-c5 | MedlinePlus says if a person gets hurt, they should stop playing. | "If you get hurt, stop playing." | faithful |
+| 43 | med-sprains-and-strains-nhs | sprains-and-strains-nhs-c13 | NHS says sprains and strains happen when a muscle is overstretched or twisted, and not warming up before exercising, tired muscles and playing sport are common causes. | "Sprains and strains happen when you overstretch or twist a muscle." and "Not warming up before exercising, tired muscles and playing sport are common causes." | faithful (paraphrase; the same two causes are named) |
+| 43 | med-sprains-and-strains-medlineplus | sprains-and-strains-medlineplus-c5 | MedlinePlus says a strain is a stretched or torn muscle or tendon. | "A strain is a stretched or torn muscle or tendon." | faithful |
+| 43 | med-squint-nhs | squint-nhs-c2 | NHS says in a squint one of the eyes may turn in, out, up or down while the other eye looks ahead. | "One of the eyes may turn in, out, up or down while the other eye looks ahead." | faithful |
+| 43 | med-stammering-nhs | stammering-nhs-c8 | NHS says stammering is more common in boys than girls. | "Stammering is more common in boys than girls." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

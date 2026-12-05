@@ -433,7 +433,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 
-## x-ray (32 claims)
+## x-ray (33 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:heart-health-tests-medlineplus` / `hht-c6-cad`
@@ -461,6 +461,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rheumatoid-arthritis` / `ra-g3-target-remission-high-risk`
 - `med:scoliosis-nhs` / `scoliosis-nhs-c7`
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c5`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c15`
 - `med:ct-scans-medlineplus` / `ct-c1-define`
 - `med:mammography-medlineplus` / `mam-m-def`
 - `med:copd` / `copd-c6-diagnosis`

@@ -480,7 +480,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (94 claims)
+## exercise (99 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -511,6 +511,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lymphedema-medlineplus` / `lme-m-treat`
 - `med:neck-injuries-and-disorders-medlineplus` / `nk-sleep`
 - `med:neck-injuries-and-disorders-medlineplus` / `neck-injuries-and-disorders-medlineplus-coverage`
+- `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c6`
 - `med:benefits-of-exercise-medlineplus` / `ex-c4-weight`
 - `med:benefits-of-exercise-medlineplus` / `ex-c5-heart`
 - `med:benefits-of-exercise-medlineplus` / `benefits-of-exercise-medlineplus-coverage`
@@ -524,6 +525,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:how-much-exercise-do-i-need-medlineplus` / `ex-c4-chunks`
 - `med:how-much-exercise-do-i-need-medlineplus` / `ex-c5-small`
 - `med:how-much-exercise-do-i-need-medlineplus` / `how-much-exercise-do-i-need-medlineplus-coverage`
+- `med:sports-fitness-medlineplus` / `sports-fitness-medlineplus-coverage`
 - `med:pulmonary-rehabilitation-medlineplus` / `pr-setting`
 - `med:pulmonary-rehabilitation-medlineplus` / `pr-exercise`
 - `med:pulmonary-rehabilitation-medlineplus` / `pulmonary-rehabilitation-medlineplus-coverage`
@@ -561,6 +563,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-c1`
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-c6`
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-c7`
+- `med:sprains-and-strains-medlineplus` / `sprains-and-strains-medlineplus-c10`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c2`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c11`
 - `med:dyspraxia-in-adults-nhs` / `dysp-c9-exercise`
 - `med:migraine` / `mig-c4-causes-triggers`
 - `med:migraine` / `mig-c8-prevention-self-care`
@@ -790,7 +795,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:epiglottitis-nhs` / `epg-c4-treat`
 - `med:pneumonia` / `pn-c5-course-and-treatment-overview`
 
-## physiotherapy (29 claims)
+## physiotherapy (31 claims)
 - `med:flat-head-syndrome-nhs` / `fh-c7-physio`
 - `med:down-syndrome` / `ds-c3-health-needs`
 - `med:labyrinthitis-nhs` / `lab-n-refer`
@@ -814,6 +819,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-c14`
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-coverage`
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c8`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c16`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-coverage`
 - `med:multiple-system-atrophy-nhs` / `msa-treat`
 - `med:parkinsons-disease` / `pd-c7-treatment-overview`
 - `med:broken-hip` / `bh-c4-physio`
@@ -858,7 +865,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (342 claims)
+## surgery (344 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -1000,6 +1007,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:orf-nhs` / `orf-treat`
 - `med:shingles-nhs` / `shingles-nhs-c25`
 - `med:back-injuries-medlineplus` / `bi-c4-treat`
+- `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c8`
 - `med:bladder-pain-syndrome-nhs` / `bps-c6-surgery`
 - `med:bladder-stones-nhs` / `bs-c5-procedure`
 - `med:hydronephrosis-nhs` / `hyd-n-meds`
@@ -1153,6 +1161,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:retinal-detachment-medlineplus` / `rd-tx`
 - `med:retinal-disorders-medlineplus` / `rdi-tx`
 - `med:short-sightedness-nhs` / `short-sightedness-nhs-coverage`
+- `med:squint-nhs` / `squint-nhs-c7`
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:after-surgery-medlineplus` / `as-c2-complications`
 - `med:after-surgery-medlineplus` / `as-c4-expect`

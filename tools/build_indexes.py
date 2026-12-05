@@ -245,6 +245,7 @@ DUPLICATE_PAIRS = [
     ("med:sjogrens-disease-medlineplus", "med:sjogrens-syndrome-nhs", "X-383"),
     ("med:sinusitis-medlineplus", "med:sinusitis-nhs", "X-384"),
     ("med:spina-bifida-medlineplus", "med:spina-bifida-nhs", "X-391"),
+    ("med:sprains-and-strains-medlineplus", "med:sprains-and-strains-nhs", "X-397"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -469,6 +470,8 @@ RELATED_PAIRS = [
     ("med:spondylolisthesis-nhs", "med:spinal-stenosis-medlineplus", "X-395"),
     ("med:spinal-muscular-atrophy-nhs", "med:muscular-dystrophy-nhs", "X-396"),
     ("med:slipped-disc-nhs", "med:sciatica-medlineplus", "X-390"),
+    ("med:sports-fitness-medlineplus", "med:exercise-and-physical-fitness-medlineplus", "X-398"),
+    ("med:sports-injuries-medlineplus", "med:sprains-and-strains-medlineplus", "X-399"),
 ]
 
 

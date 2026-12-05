@@ -7016,9 +7016,39 @@
    "title": "Sporotrichosis (WHO fact sheet)"
   },
   {
+   "file": "research/records/lifestyle/med-sports-fitness-medlineplus.json",
+   "record": "med:sports-fitness-medlineplus",
+   "title": "Sports fitness"
+  },
+  {
+   "file": "research/records/injury-and-poisoning/med-sports-injuries-medlineplus.json",
+   "record": "med:sports-injuries-medlineplus",
+   "title": "Sports injuries"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-sprains-and-strains-medlineplus.json",
+   "record": "med:sprains-and-strains-medlineplus",
+   "title": "Sprains and strains"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-sprains-and-strains-nhs.json",
+   "record": "med:sprains-and-strains-nhs",
+   "title": "Sprains and strains"
+  },
+  {
+   "file": "research/records/ophthalmology/med-squint-nhs.json",
+   "record": "med:squint-nhs",
+   "title": "Squint"
+  },
+  {
    "file": "research/records/traditional/med-st-johns-wort.json",
    "record": "med:st-johns-wort",
    "title": "St John's wort: depression evidence, traditional use, documented drug interactions and safety segments"
+  },
+  {
+   "file": "research/records/neurological/med-stammering-nhs.json",
+   "record": "med:stammering-nhs",
+   "title": "Stammering"
   },
   {
    "file": "research/records/cardiovascular/med-statins.json",
@@ -10026,6 +10056,24 @@
    "shared_sources": []
   },
   {
+   "a": "med:sports-fitness-medlineplus",
+   "b": "med:exercise-and-physical-fitness-medlineplus",
+   "reason": "related topic; cross-reference only (X-398)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:sports-injuries-medlineplus",
+   "b": "med:sprains-and-strains-medlineplus",
+   "reason": "related topic; cross-reference only (X-399)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:sprains-and-strains-medlineplus",
+   "b": "med:sprains-and-strains-nhs",
+   "reason": "duplicate topic; both kept (X-397)",
+   "shared_sources": []
+  },
+  {
    "a": "med:statins",
    "b": "med:cholesterol-medicines",
    "reason": "duplicate topic; both kept (X-14)",
@@ -11381,6 +11429,14 @@
     "record": "med:septic-arthritis-nhs"
    },
    {
+    "claim": "sprains-and-strains-nhs-c14",
+    "record": "med:sprains-and-strains-nhs"
+   },
+   {
+    "claim": "sprains-and-strains-nhs-c15",
+    "record": "med:sprains-and-strains-nhs"
+   },
+   {
     "claim": "enc-n-life",
     "record": "med:encephalitis-medlineplus-nhs"
    },
@@ -12334,7 +12390,8 @@
    "med:bruises-medlineplus",
    "med:fire-safety-medlineplus",
    "med:motor-vehicle-safety-medlineplus",
-   "med:neck-injuries-and-disorders-medlineplus"
+   "med:neck-injuries-and-disorders-medlineplus",
+   "med:sports-injuries-medlineplus"
   ],
   "kidneys-and-urinary": [
    "med:autosomal-dominant-polycystic-kidney-disease-nhs",
@@ -12357,7 +12414,8 @@
   "lifestyle": [
    "med:benefits-of-exercise-medlineplus",
    "med:exercise-and-physical-fitness-medlineplus",
-   "med:how-much-exercise-do-i-need-medlineplus"
+   "med:how-much-exercise-do-i-need-medlineplus",
+   "med:sports-fitness-medlineplus"
   ],
   "lungs-and-breathing": [
    "med:acute-bronchitis-medlineplus",
@@ -12562,6 +12620,8 @@
    "med:slipped-disc-nhs",
    "med:spinal-stenosis-medlineplus",
    "med:spondylolisthesis-nhs",
+   "med:sprains-and-strains-medlineplus",
+   "med:sprains-and-strains-nhs",
    "med:tailbone-coccyx-pain-nhs"
   ],
   "neurological": [
@@ -12631,6 +12691,7 @@
    "med:sleepwalking-nhs",
    "med:spinal-muscular-atrophy-medlineplus",
    "med:spinal-muscular-atrophy-nhs",
+   "med:stammering-nhs",
    "med:subarachnoid-haemorrhage"
   ],
   "neurology": [
@@ -12784,7 +12845,8 @@
    "med:retinal-detachment-medlineplus",
    "med:retinal-disorders-medlineplus",
    "med:retinal-ocular-migraine-nhs",
-   "med:short-sightedness-nhs"
+   "med:short-sightedness-nhs",
+   "med:squint-nhs"
   ],
   "ophthalmology-ent": [
    "med:cataract",
@@ -13511,6 +13573,10 @@
     "record": "med:slipped-disc-nhs"
    },
    {
+    "claim": "sprains-and-strains-nhs-c9",
+    "record": "med:sprains-and-strains-nhs"
+   },
+   {
     "claim": "tb-treat",
     "record": "med:tailbone-coccyx-pain-nhs"
    },
@@ -14117,6 +14183,10 @@
    {
     "claim": "mort-n-self",
     "record": "med:mortons-neuroma-nhs"
+   },
+   {
+    "claim": "sprains-and-strains-nhs-c9",
+    "record": "med:sprains-and-strains-nhs"
    },
    {
     "claim": "ch-c7-painkillers",
@@ -16731,6 +16801,46 @@
     "record": "med:spinal-muscular-atrophy-nhs"
    },
    {
+    "claim": "stammering-nhs-c3",
+    "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "stammering-nhs-c6",
+    "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "stammering-nhs-c7",
+    "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "stammering-nhs-c9",
+    "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "stammering-nhs-c10",
+    "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "stammering-nhs-c11",
+    "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "stammering-nhs-c12",
+    "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "stammering-nhs-c13",
+    "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "stammering-nhs-c16",
+    "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "stammering-nhs-c17",
+    "record": "med:stammering-nhs"
+   },
+   {
     "claim": "afm-c6-age",
     "record": "med:acute-flaccid-myelitis-medlineplus"
    },
@@ -17013,6 +17123,18 @@
    {
     "claim": "short-sightedness-nhs-coverage",
     "record": "med:short-sightedness-nhs"
+   },
+   {
+    "claim": "squint-nhs-c1",
+    "record": "med:squint-nhs"
+   },
+   {
+    "claim": "squint-nhs-c9",
+    "record": "med:squint-nhs"
+   },
+   {
+    "claim": "squint-nhs-c12",
+    "record": "med:squint-nhs"
    },
    {
     "claim": "so-c5-safety",
@@ -19299,6 +19421,10 @@
     "record": "med:parkinsons-disease"
    },
    {
+    "claim": "stammering-nhs-c18",
+    "record": "med:stammering-nhs"
+   },
+   {
     "claim": "als-c6-risk",
     "record": "med:amyotrophic-lateral-sclerosis-medlineplus"
    },
@@ -20219,6 +20345,10 @@
    {
     "claim": "phn-risk",
     "record": "med:post-herpetic-neuralgia-nhs"
+   },
+   {
+    "claim": "stammering-nhs-c7",
+    "record": "med:stammering-nhs"
    },
    {
     "claim": "bal-c3-causes",
@@ -22359,6 +22489,10 @@
    {
     "claim": "pd-c3-onset-and-sex",
     "record": "med:parkinsons-disease"
+   },
+   {
+    "claim": "stammering-nhs-c18",
+    "record": "med:stammering-nhs"
    },
    {
     "claim": "pn-c2-needs",
@@ -30201,6 +30335,15 @@
    "title": "Neck Injuries and Disorders (MedlinePlus)"
   },
   {
+   "claims": 9,
+   "file": "research/records/injury-and-poisoning/med-sports-injuries-medlineplus.json",
+   "folder": "injury-and-poisoning",
+   "id": "med:sports-injuries-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sports injuries"
+  },
+  {
    "claims": 7,
    "file": "research/records/kidneys-and-urinary/med-autosomal-dominant-polycystic-kidney-disease-nhs.json",
    "folder": "kidneys-and-urinary",
@@ -30370,6 +30513,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "How much exercise do I need? (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/lifestyle/med-sports-fitness-medlineplus.json",
+   "folder": "lifestyle",
+   "id": "med:sports-fitness-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sports fitness"
   },
   {
    "claims": 8,
@@ -32118,6 +32270,24 @@
    "title": "Spondylolisthesis"
   },
   {
+   "claims": 11,
+   "file": "research/records/musculoskeletal/med-sprains-and-strains-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:sprains-and-strains-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sprains and strains"
+  },
+  {
+   "claims": 17,
+   "file": "research/records/musculoskeletal/med-sprains-and-strains-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:sprains-and-strains-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sprains and strains"
+  },
+  {
    "claims": 8,
    "file": "research/records/musculoskeletal/med-tailbone-coccyx-pain-nhs.json",
    "folder": "musculoskeletal",
@@ -32719,6 +32889,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Spinal muscular atrophy"
+  },
+  {
+   "claims": 19,
+   "file": "research/records/neurological/med-stammering-nhs.json",
+   "folder": "neurological",
+   "id": "med:stammering-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Stammering"
   },
   {
    "claims": 6,
@@ -34105,6 +34284,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Short-sightedness (myopia) (NHS)"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/ophthalmology/med-squint-nhs.json",
+   "folder": "ophthalmology",
+   "id": "med:squint-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Squint"
   },
   {
    "claims": 5,
@@ -41367,6 +41555,18 @@
     "record": "med:neck-injuries-and-disorders-medlineplus"
    },
    {
+    "claim": "sports-injuries-medlineplus-c4",
+    "record": "med:sports-injuries-medlineplus"
+   },
+   {
+    "claim": "sports-injuries-medlineplus-c7",
+    "record": "med:sports-injuries-medlineplus"
+   },
+   {
+    "claim": "sports-injuries-medlineplus-c8",
+    "record": "med:sports-injuries-medlineplus"
+   },
+   {
     "claim": "bps-c1-cure",
     "record": "med:bladder-pain-syndrome-nhs"
    },
@@ -41401,6 +41601,10 @@
    {
     "claim": "ki-n-gp",
     "record": "med:kidney-infection-nhs"
+   },
+   {
+    "claim": "sports-fitness-medlineplus-c4",
+    "record": "med:sports-fitness-medlineplus"
    },
    {
     "claim": "pl-symptom",
@@ -41897,6 +42101,22 @@
    {
     "claim": "spondylolisthesis-nhs-c6",
     "record": "med:spondylolisthesis-nhs"
+   },
+   {
+    "claim": "sprains-and-strains-medlineplus-c3",
+    "record": "med:sprains-and-strains-medlineplus"
+   },
+   {
+    "claim": "sprains-and-strains-medlineplus-c8",
+    "record": "med:sprains-and-strains-medlineplus"
+   },
+   {
+    "claim": "sprains-and-strains-nhs-c7",
+    "record": "med:sprains-and-strains-nhs"
+   },
+   {
+    "claim": "sprains-and-strains-nhs-c9",
+    "record": "med:sprains-and-strains-nhs"
    },
    {
     "claim": "tb-loc",
@@ -43731,6 +43951,10 @@
     "record": "med:skin-infections-medlineplus"
    },
    {
+    "claim": "sports-injuries-medlineplus-c7",
+    "record": "med:sports-injuries-medlineplus"
+   },
+   {
     "claim": "cbr-c4-mucus",
     "record": "med:chronic-bronchitis-medlineplus"
    },
@@ -43845,6 +44069,22 @@
    {
     "claim": "shoulder-injuries-and-disorders-medlineplus-c6",
     "record": "med:shoulder-injuries-and-disorders-medlineplus"
+   },
+   {
+    "claim": "sprains-and-strains-medlineplus-c3",
+    "record": "med:sprains-and-strains-medlineplus"
+   },
+   {
+    "claim": "sprains-and-strains-medlineplus-c8",
+    "record": "med:sprains-and-strains-medlineplus"
+   },
+   {
+    "claim": "sprains-and-strains-nhs-c6",
+    "record": "med:sprains-and-strains-nhs"
+   },
+   {
+    "claim": "sprains-and-strains-nhs-c9",
+    "record": "med:sprains-and-strains-nhs"
    },
    {
     "claim": "ba-c7-emergency",
@@ -51517,6 +51757,10 @@
     "record": "med:spondylolisthesis-nhs"
    },
    {
+    "claim": "sprains-and-strains-nhs-c15",
+    "record": "med:sprains-and-strains-nhs"
+   },
+   {
     "claim": "ct-c1-define",
     "record": "med:ct-scans-medlineplus"
    },
@@ -53493,6 +53737,10 @@
     "record": "med:neck-injuries-and-disorders-medlineplus"
    },
    {
+    "claim": "sports-injuries-medlineplus-c6",
+    "record": "med:sports-injuries-medlineplus"
+   },
+   {
     "claim": "ex-c4-weight",
     "record": "med:benefits-of-exercise-medlineplus"
    },
@@ -53543,6 +53791,10 @@
    {
     "claim": "how-much-exercise-do-i-need-medlineplus-coverage",
     "record": "med:how-much-exercise-do-i-need-medlineplus"
+   },
+   {
+    "claim": "sports-fitness-medlineplus-coverage",
+    "record": "med:sports-fitness-medlineplus"
    },
    {
     "claim": "pr-setting",
@@ -53691,6 +53943,18 @@
    {
     "claim": "slipped-disc-nhs-c7",
     "record": "med:slipped-disc-nhs"
+   },
+   {
+    "claim": "sprains-and-strains-medlineplus-c10",
+    "record": "med:sprains-and-strains-medlineplus"
+   },
+   {
+    "claim": "sprains-and-strains-nhs-c2",
+    "record": "med:sprains-and-strains-nhs"
+   },
+   {
+    "claim": "sprains-and-strains-nhs-c11",
+    "record": "med:sprains-and-strains-nhs"
    },
    {
     "claim": "dysp-c9-exercise",
@@ -54663,6 +54927,14 @@
     "record": "med:spondylolisthesis-nhs"
    },
    {
+    "claim": "sprains-and-strains-nhs-c16",
+    "record": "med:sprains-and-strains-nhs"
+   },
+   {
+    "claim": "sprains-and-strains-nhs-coverage",
+    "record": "med:sprains-and-strains-nhs"
+   },
+   {
     "claim": "msa-treat",
     "record": "med:multiple-system-atrophy-nhs"
    },
@@ -55377,6 +55649,10 @@
     "record": "med:back-injuries-medlineplus"
    },
    {
+    "claim": "sports-injuries-medlineplus-c8",
+    "record": "med:sports-injuries-medlineplus"
+   },
+   {
     "claim": "bps-c6-surgery",
     "record": "med:bladder-pain-syndrome-nhs"
    },
@@ -55987,6 +56263,10 @@
    {
     "claim": "short-sightedness-nhs-coverage",
     "record": "med:short-sightedness-nhs"
+   },
+   {
+    "claim": "squint-nhs-c7",
+    "record": "med:squint-nhs"
    },
    {
     "claim": "so-c1-def",

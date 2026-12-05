@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1490 committed records at HEAD e0047bf)
+## 4. Record review priority (generated 2026-12-05 from the 1496 committed records at HEAD 9c93280)
 
-Priority counts: HIGH 1145, MEDIUM 0, LOW 345 (1490 records). GAP2 batch 42 (5 records added in this pass): HIGH 3, LOW 2, MEDIUM 0.
+Priority counts: HIGH 1148, MEDIUM 0, LOW 348 (1496 records). GAP2 batch 43 (6 records added in this pass): HIGH 3, LOW 3, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1212,7 +1212,10 @@ Priority counts: HIGH 1145, MEDIUM 0, LOW 345 (1490 records). GAP2 batch 42 (5 r
 | med:spinal-muscular-atrophy-nhs | neurological | HIGH | yes: keywords: child, medicine, pregnan | neurologist | none | - | GAP2 batch 42 |
 | med:spinal-stenosis-medlineplus | musculoskeletal | HIGH | yes: keywords: medication | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 42 |
 | med:sporotrichosis-who | infectious-disease | HIGH | yes: keywords: drug | infectious diseases physician or GP | none | 1 | B-GAP 67 |
+| med:sprains-and-strains-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 43 |
+| med:squint-nhs | ophthalmology | HIGH | yes: keywords: child | GP or relevant specialist | none | - | GAP2 batch 43 |
 | med:st-johns-wort | traditional | HIGH | yes: folder; keywords: interaction, medicine, paediatric, pregnan | clinical pharmacist or pharmacologist (herbal/supplement safety) | 1 conflicting | - | - |
+| med:stammering-nhs | neurological | HIGH | yes: keywords: child, drug | neurologist | none | - | GAP2 batch 43 |
 | med:statins | cardiovascular | HIGH | yes: keywords: dose, medicine; dose text | cardiologist or GP | none | - | B-GAP 1-20 |
 | med:steroids | immunology-allergy | HIGH | yes: keywords: dose; dose text | immunologist or allergist | none | - | B-GAP 1-20 |
 | med:stomach-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
@@ -1608,6 +1611,9 @@ Priority counts: HIGH 1145, MEDIUM 0, LOW 345 (1490 records). GAP2 batch 42 (5 r
 | med:spinal-cord-injury-who | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | 1 | B-GAP 67 |
 | med:spleen-diseases-medlineplus | haematology | LOW | no | haematologist | none | - | GAP2 batch 42 |
 | med:spondylolisthesis-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 42 |
+| med:sports-fitness-medlineplus | lifestyle | LOW | no | GP or relevant specialist | none | - | GAP2 batch 43 |
+| med:sports-injuries-medlineplus | injury-and-poisoning | LOW | no | GP or relevant specialist | none | - | GAP2 batch 43 |
+| med:sprains-and-strains-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 43 |
 | med:stroke-rehabilitation | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
 | med:stroke-rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |
 | med:sudden-cardiac-arrest | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 1-20 |

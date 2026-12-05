@@ -1092,7 +1092,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (500 claims)
+## pain (508 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1265,6 +1265,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:neck-injuries-and-disorders-medlineplus` / `nk-falls`
 - `med:neck-injuries-and-disorders-medlineplus` / `nk-tx`
 - `med:neck-injuries-and-disorders-medlineplus` / `neck-injuries-and-disorders-medlineplus-coverage`
+- `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c4`
+- `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c7`
+- `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c8`
 - `med:bladder-pain-syndrome-nhs` / `bps-c1-cure`
 - `med:bladder-stones-nhs` / `bs-c6-anaesthetic`
 - `med:hydronephrosis-nhs` / `hyd-n-drain`
@@ -1274,6 +1277,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:kidney-cysts-medlineplus` / `kc-c5-sym`
 - `med:kidney-infection-nhs` / `ki-n-sym`
 - `med:kidney-infection-nhs` / `ki-n-gp`
+- `med:sports-fitness-medlineplus` / `sports-fitness-medlineplus-c4`
 - `med:pleurisy-nhs` / `pl-symptom`
 - `med:sarcoidosis-medlineplus` / `sarcoidosis-medlineplus-c10`
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c11`
@@ -1398,6 +1402,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:spinal-stenosis-medlineplus` / `spinal-stenosis-medlineplus-c2`
 - `med:spinal-stenosis-medlineplus` / `spinal-stenosis-medlineplus-c7`
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c6`
+- `med:sprains-and-strains-medlineplus` / `sprains-and-strains-medlineplus-c3`
+- `med:sprains-and-strains-medlineplus` / `sprains-and-strains-medlineplus-c8`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c7`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c9`
 - `med:tailbone-coccyx-pain-nhs` / `tb-loc`
 - `med:tailbone-coccyx-pain-nhs` / `tb-feel`
 - `med:tailbone-coccyx-pain-nhs` / `tb-worse`
@@ -1807,7 +1815,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sore-throat-acute` / `st-c3-strep-tests`
 - `med:cold-and-cough-medicines` / `ccm-c1-relief`
 
-## swelling (107 claims)
+## swelling (112 claims)
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:deep-vein-thrombosis-medlineplus` / `dvt-c6-symptoms`
 - `med:heart-failure` / `hf-c4-symptoms`
@@ -1865,6 +1873,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mumps-nhs` / `mn-side`
 - `med:mumps-nhs` / `mn-other`
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c8`
+- `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c7`
 - `med:chronic-bronchitis-medlineplus` / `cbr-c4-mucus`
 - `med:silicosis-nhs` / `silicosis-nhs-c3`
 - `med:prostate-diseases-medlineplus` / `pd-types`
@@ -1894,6 +1903,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rheumatoid-arthritis` / `ra-c1-definition`
 - `med:rheumatoid-arthritis` / `ra-c3-symptoms`
 - `med:shoulder-injuries-and-disorders-medlineplus` / `shoulder-injuries-and-disorders-medlineplus-c6`
+- `med:sprains-and-strains-medlineplus` / `sprains-and-strains-medlineplus-c3`
+- `med:sprains-and-strains-medlineplus` / `sprains-and-strains-medlineplus-c8`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c6`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c9`
 - `med:brain-abscess-nhs` / `ba-c7-emergency`
 - `med:encephalitis-medlineplus-nhs` / `enc-m-define`
 - `med:breast-cancer` / `bc-c2-symptoms`

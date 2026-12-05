@@ -287,7 +287,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:emergency-contraception` / `ec-c4-pills`
 - `med:emergency-contraception` / `ec-c5-mode`
 
-## urgent (81 claims)
+## urgent (83 claims)
 - `med:dvt-nhs` / `dvt-nhs-coverage`
 - `med:endocarditis-medlineplus-nhs` / `end-n-rare`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -343,6 +343,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:meniscus-tear-nhs` / `meniscus-tear-nhs-coverage`
 - `med:septic-arthritis-nhs` / `septic-arthritis-nhs-c3`
 - `med:septic-arthritis-nhs` / `septic-arthritis-nhs-coverage`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c14`
+- `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c15`
 - `med:encephalitis-medlineplus-nhs` / `enc-n-life`
 - `med:epilepsy` / `ep-c8-emergency`
 - `med:guillain-barre-nhs` / `gbs2-c1-serious`

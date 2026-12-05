@@ -844,7 +844,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:zika-virus-medlineplus-nhs-who`
 - `med:zoonoses-who`
 
-## injury-and-poisoning (7)
+## injury-and-poisoning (8)
 - `med:ankle-injuries-medlineplus`
 - `med:back-injuries-medlineplus`
 - `med:barotrauma-medlineplus`
@@ -852,6 +852,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:fire-safety-medlineplus`
 - `med:motor-vehicle-safety-medlineplus`
 - `med:neck-injuries-and-disorders-medlineplus`
+- `med:sports-injuries-medlineplus`
 
 ## kidneys-and-urinary (16)
 - `med:autosomal-dominant-polycystic-kidney-disease-nhs`
@@ -871,10 +872,11 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:overactive-bladder-medlineplus`
 - `med:urinary-incontinence-nhs`
 
-## lifestyle (3)
+## lifestyle (4)
 - `med:benefits-of-exercise-medlineplus`
 - `med:exercise-and-physical-fitness-medlineplus`
 - `med:how-much-exercise-do-i-need-medlineplus`
+- `med:sports-fitness-medlineplus`
 
 ## lungs-and-breathing (20)
 - `med:acute-bronchitis-medlineplus`
@@ -997,7 +999,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:phenylketonuria-medlineplus`
 - `med:porphyria-medlineplus`
 
-## musculoskeletal (82)
+## musculoskeletal (84)
 - `med:bakers-cyst-nhs`
 - `med:bone-cyst-nhs`
 - `med:bone-density-medlineplus`
@@ -1079,9 +1081,11 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:slipped-disc-nhs`
 - `med:spinal-stenosis-medlineplus`
 - `med:spondylolisthesis-nhs`
+- `med:sprains-and-strains-medlineplus`
+- `med:sprains-and-strains-nhs`
 - `med:tailbone-coccyx-pain-nhs`
 
-## neurological (67)
+## neurological (68)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -1148,6 +1152,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sleepwalking-nhs`
 - `med:spinal-muscular-atrophy-medlineplus`
 - `med:spinal-muscular-atrophy-nhs`
+- `med:stammering-nhs`
 - `med:subarachnoid-haemorrhage`
 
 ## neurology (10)
@@ -1276,7 +1281,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:wilms-tumour-medlineplus`
 - `med:womb-cancer-nhs`
 
-## ophthalmology (25)
+## ophthalmology (26)
 - `med:amblyopia-medlineplus`
 - `med:astigmatism-nhs`
 - `med:blepharitis-nhs`
@@ -1302,6 +1307,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:retinal-disorders-medlineplus`
 - `med:retinal-ocular-migraine-nhs`
 - `med:short-sightedness-nhs`
+- `med:squint-nhs`
 
 ## ophthalmology-ent (8)
 - `med:cataract`

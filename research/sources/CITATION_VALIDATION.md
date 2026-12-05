@@ -2318,3 +2318,18 @@ Scope: the 5 records added since pin 817a049 (batch 42), 5 unique source URLs. S
 | https://www.nhs.uk/conditions/spinal-muscular-atrophy-sma/ | 200 | 2026-10-08 | nhs JSON-LD dateModified |
 
 Result: 5 of 5 URLs HTTP 200, dates recorded. No link failures.
+
+## 51. Citation check, GAP2 batch 43 (agent A, 2026-12-05; pin 9c93280)
+
+Scope: the 6 records added in batch 43, 6 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/sportsinjuries.html | 200 | 2025-09-22 | medlineplus 'Last updated' |
+| https://medlineplus.gov/sportsfitness.html | 200 | 2024-07-15 | medlineplus 'Last updated' |
+| https://medlineplus.gov/sprainsandstrains.html | 200 | 2025-09-22 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/sprains-and-strains/ | 200 | 2026-07-09 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/stammering/ | 200 | 2025-07-09 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/squint/ | 200 | 2026-10-28 | nhs JSON-LD dateModified |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.

@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "e0047bf",
+ "generated_from_commit": "9c93280",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8062,8 +8062,10 @@
    "slug": "sprains-and-strains",
    "name": "Sprains and strains",
    "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sprains-and-strains-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8074,8 +8076,10 @@
    "slug": "squint",
    "name": "Squint",
    "url": "https://www.nhs.uk/conditions/squint/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:squint-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8086,8 +8090,10 @@
    "slug": "stammering",
    "name": "Stammering",
    "url": "https://www.nhs.uk/conditions/stammering/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stammering-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24543,8 +24549,10 @@
    "slug": "sportsfitness",
    "name": "Sports Fitness",
    "url": "https://medlineplus.gov/sportsfitness.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sports-fitness-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24555,8 +24563,10 @@
    "slug": "sportsinjuries",
    "name": "Sports Injuries",
    "url": "https://medlineplus.gov/sportsinjuries.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sports-injuries-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24579,8 +24589,10 @@
    "slug": "sprainsandstrains",
    "name": "Sprains and Strains",
    "url": "https://medlineplus.gov/sprainsandstrains.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sprains-and-strains-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
