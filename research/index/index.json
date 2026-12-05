@@ -7106,6 +7106,26 @@
    "title": "Stomach ulcer (NHS)"
   },
   {
+   "file": "research/records/infectious-disease/med-strep-a-nhs.json",
+   "record": "med:strep-a-nhs",
+   "title": "Strep A"
+  },
+  {
+   "file": "research/records/infectious-disease/med-streptococcal-infections-medlineplus.json",
+   "record": "med:streptococcal-infections-medlineplus",
+   "title": "Streptococcal infections"
+  },
+  {
+   "file": "research/records/mental-health/med-stress-medlineplus.json",
+   "record": "med:stress-medlineplus",
+   "title": "Stress"
+  },
+  {
+   "file": "research/records/dermatology/med-stretch-marks-nhs.json",
+   "record": "med:stretch-marks-nhs",
+   "title": "Stretch marks"
+  },
+  {
    "file": "research/records/cardiovascular/med-stroke-medlineplus.json",
    "record": "med:stroke-medlineplus",
    "title": "Stroke (MedlinePlus)"
@@ -7124,6 +7144,11 @@
    "file": "research/records/rehabilitation/med-stroke-rehabilitation.json",
    "record": "med:stroke-rehabilitation",
    "title": "Stroke rehabilitation in adults (NICE NG236)"
+  },
+  {
+   "file": "research/records/neurological/med-stuttering-medlineplus.json",
+   "record": "med:stuttering-medlineplus",
+   "title": "Stuttering"
   },
   {
    "file": "research/records/neurological/med-subarachnoid-haemorrhage.json",
@@ -10139,6 +10164,24 @@
    "shared_sources": []
   },
   {
+   "a": "med:strep-a-nhs",
+   "b": "med:group-b-strep-nhs",
+   "reason": "related topic; cross-reference only (X-404)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:strep-a-nhs",
+   "b": "med:streptococcal-infections-medlineplus",
+   "reason": "related topic; cross-reference only (X-403)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:stress-medlineplus",
+   "b": "med:post-traumatic-stress-disorder-medlineplus",
+   "reason": "related topic; cross-reference only (X-405)",
+   "shared_sources": []
+  },
+  {
    "a": "med:stroke-rehabilitation",
    "b": "med:stroke-rehabilitation-medlineplus",
    "reason": "duplicate topic; both kept (X-28)",
@@ -10338,6 +10381,10 @@
    {
     "claim": "staphylococcal-infections-nhs-c9",
     "record": "med:staphylococcal-infections-nhs"
+   },
+   {
+    "claim": "strep-a-nhs-c9",
+    "record": "med:strep-a-nhs"
    },
    {
     "claim": "tb-c9-emergency",
@@ -11834,6 +11881,7 @@
    "med:skin-pigmentation-disorders-medlineplus",
    "med:skin-tags-nhs",
    "med:stevens-johnson-syndrome-nhs",
+   "med:stretch-marks-nhs",
    "med:tungiasis-who",
    "med:varicose-eczema-nhs"
   ],
@@ -12442,6 +12490,8 @@
    "med:sporotrichosis-who",
    "med:staphylococcal-infections-medlineplus",
    "med:staphylococcal-infections-nhs",
+   "med:strep-a-nhs",
+   "med:streptococcal-infections-medlineplus",
    "med:syphilis-medlineplus-nhs-who",
    "med:taeniasis-cysticercosis-who",
    "med:toxic-shock-syndrome",
@@ -12594,6 +12644,7 @@
    "med:sleep-apnoea-nhs",
    "med:sleep-disorders-medlineplus",
    "med:sleep-paralysis-nhs",
+   "med:stress-medlineplus",
    "med:suicide-medlineplus",
    "med:suicide-prevention-overview",
    "med:teen-depression-medlineplus",
@@ -12766,6 +12817,7 @@
    "med:spinal-muscular-atrophy-medlineplus",
    "med:spinal-muscular-atrophy-nhs",
    "med:stammering-nhs",
+   "med:stuttering-medlineplus",
    "med:subarachnoid-haemorrhage"
   ],
   "neurology": [
@@ -13621,6 +13673,10 @@
     "record": "med:respiratory-tract-infections-nhs"
    },
    {
+    "claim": "strep-a-nhs-c7",
+    "record": "med:strep-a-nhs"
+   },
+   {
     "claim": "sarcoidosis-nhs-c21",
     "record": "med:sarcoidosis-nhs"
    },
@@ -14237,6 +14293,10 @@
    {
     "claim": "respiratory-tract-infections-nhs-coverage",
     "record": "med:respiratory-tract-infections-nhs"
+   },
+   {
+    "claim": "strep-a-nhs-c7",
+    "record": "med:strep-a-nhs"
    },
    {
     "claim": "sarcoidosis-nhs-c21",
@@ -16447,6 +16507,38 @@
     "record": "med:soil-transmitted-helminth-who"
    },
    {
+    "claim": "strep-a-nhs-c4",
+    "record": "med:strep-a-nhs"
+   },
+   {
+    "claim": "strep-a-nhs-c5",
+    "record": "med:strep-a-nhs"
+   },
+   {
+    "claim": "strep-a-nhs-c6",
+    "record": "med:strep-a-nhs"
+   },
+   {
+    "claim": "strep-a-nhs-c7",
+    "record": "med:strep-a-nhs"
+   },
+   {
+    "claim": "strep-a-nhs-c8",
+    "record": "med:strep-a-nhs"
+   },
+   {
+    "claim": "strep-a-nhs-c9",
+    "record": "med:strep-a-nhs"
+   },
+   {
+    "claim": "strep-a-nhs-c12",
+    "record": "med:strep-a-nhs"
+   },
+   {
+    "claim": "streptococcal-infections-medlineplus-c4",
+    "record": "med:streptococcal-infections-medlineplus"
+   },
+   {
     "claim": "tb-c4-symptoms",
     "record": "med:tuberculosis"
    },
@@ -16921,6 +17013,38 @@
    {
     "claim": "stammering-nhs-c17",
     "record": "med:stammering-nhs"
+   },
+   {
+    "claim": "stuttering-medlineplus-c6",
+    "record": "med:stuttering-medlineplus"
+   },
+   {
+    "claim": "stuttering-medlineplus-c10",
+    "record": "med:stuttering-medlineplus"
+   },
+   {
+    "claim": "stuttering-medlineplus-c12",
+    "record": "med:stuttering-medlineplus"
+   },
+   {
+    "claim": "stuttering-medlineplus-c14",
+    "record": "med:stuttering-medlineplus"
+   },
+   {
+    "claim": "stuttering-medlineplus-c15",
+    "record": "med:stuttering-medlineplus"
+   },
+   {
+    "claim": "stuttering-medlineplus-c16",
+    "record": "med:stuttering-medlineplus"
+   },
+   {
+    "claim": "stuttering-medlineplus-c17",
+    "record": "med:stuttering-medlineplus"
+   },
+   {
+    "claim": "stuttering-medlineplus-c18",
+    "record": "med:stuttering-medlineplus"
    },
    {
     "claim": "afm-c6-age",
@@ -18423,6 +18547,10 @@
    {
     "claim": "shingles-nhs-c21",
     "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "streptococcal-infections-medlineplus-c18",
+    "record": "med:streptococcal-infections-medlineplus"
    },
    {
     "claim": "syp-c2-pregnancy",
@@ -20217,6 +20345,10 @@
     "record": "med:shingles-medlineplus"
    },
    {
+    "claim": "streptococcal-infections-medlineplus-c6",
+    "record": "med:streptococcal-infections-medlineplus"
+   },
+   {
     "claim": "p3-not-covered-a6",
     "record": "med:tuberculosis"
    },
@@ -21213,6 +21345,14 @@
    {
     "claim": "shingles-nhs-coverage",
     "record": "med:shingles-nhs"
+   },
+   {
+    "claim": "streptococcal-infections-medlineplus-c14",
+    "record": "med:streptococcal-infections-medlineplus"
+   },
+   {
+    "claim": "streptococcal-infections-medlineplus-c18",
+    "record": "med:streptococcal-infections-medlineplus"
    },
    {
     "claim": "syp-c2-pregnancy",
@@ -22475,6 +22615,10 @@
    {
     "claim": "sth-c4-children",
     "record": "med:soil-transmitted-helminth-who"
+   },
+   {
+    "claim": "streptococcal-infections-medlineplus-c18",
+    "record": "med:streptococcal-infections-medlineplus"
    },
    {
     "claim": "syp-c1-spread",
@@ -25227,6 +25371,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Stevens-Johnson syndrome"
+  },
+  {
+   "claims": 10,
+   "file": "research/records/dermatology/med-stretch-marks-nhs.json",
+   "folder": "dermatology",
+   "id": "med:stretch-marks-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Stretch marks"
   },
   {
    "claims": 9,
@@ -30341,6 +30494,24 @@
    "title": "Staphylococcal infections"
   },
   {
+   "claims": 16,
+   "file": "research/records/infectious-disease/med-strep-a-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:strep-a-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Strep A"
+  },
+  {
+   "claims": 19,
+   "file": "research/records/infectious-disease/med-streptococcal-infections-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:streptococcal-infections-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Streptococcal infections"
+  },
+  {
    "claims": 9,
    "file": "research/records/infectious-disease/med-syphilis-medlineplus-nhs-who.json",
    "folder": "infectious-disease",
@@ -31599,6 +31770,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Sleep paralysis (NHS)"
+  },
+  {
+   "claims": 17,
+   "file": "research/records/mental-health/med-stress-medlineplus.json",
+   "folder": "mental-health",
+   "id": "med:stress-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Stress"
   },
   {
    "claims": 6,
@@ -33093,6 +33273,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Stammering"
+  },
+  {
+   "claims": 20,
+   "file": "research/records/neurological/med-stuttering-medlineplus.json",
+   "folder": "neurological",
+   "id": "med:stuttering-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Stuttering"
   },
   {
    "claims": 6,
@@ -37118,6 +37307,10 @@
     "record": "med:parkinsons-disease"
    },
    {
+    "claim": "stuttering-medlineplus-c19",
+    "record": "med:stuttering-medlineplus"
+   },
+   {
     "claim": "liv-c4-support",
     "record": "med:living-with-cancer-medlineplus"
    },
@@ -37748,6 +37941,10 @@
    {
     "claim": "staphylococcal-infections-nhs-c4",
     "record": "med:staphylococcal-infections-nhs"
+   },
+   {
+    "claim": "streptococcal-infections-medlineplus-c9",
+    "record": "med:streptococcal-infections-medlineplus"
    },
    {
     "claim": "por-skin",
@@ -41792,6 +41989,10 @@
     "record": "med:staphylococcal-infections-medlineplus"
    },
    {
+    "claim": "streptococcal-infections-medlineplus-c9",
+    "record": "med:streptococcal-infections-medlineplus"
+   },
+   {
     "claim": "tri-c6-nhs-symptoms",
     "record": "med:trichomoniasis-medlineplus-nhs-who"
    },
@@ -44262,6 +44463,10 @@
    {
     "claim": "staphylococcal-infections-medlineplus-c11",
     "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "streptococcal-infections-medlineplus-c9",
+    "record": "med:streptococcal-infections-medlineplus"
    },
    {
     "claim": "sports-injuries-medlineplus-c7",
@@ -51328,6 +51533,10 @@
     "record": "med:staphylococcal-infections-medlineplus"
    },
    {
+    "claim": "streptococcal-infections-medlineplus-c12",
+    "record": "med:streptococcal-infections-medlineplus"
+   },
+   {
     "claim": "pers-c1-def",
     "record": "med:personality-disorders-medlineplus"
    }
@@ -52810,6 +53019,26 @@
     "record": "med:staphylococcal-infections-nhs"
    },
    {
+    "claim": "strep-a-nhs-c11",
+    "record": "med:strep-a-nhs"
+   },
+   {
+    "claim": "strep-a-nhs-c12",
+    "record": "med:strep-a-nhs"
+   },
+   {
+    "claim": "strep-a-nhs-c13",
+    "record": "med:strep-a-nhs"
+   },
+   {
+    "claim": "streptococcal-infections-medlineplus-c16",
+    "record": "med:streptococcal-infections-medlineplus"
+   },
+   {
+    "claim": "streptococcal-infections-medlineplus-c18",
+    "record": "med:streptococcal-infections-medlineplus"
+   },
+   {
     "claim": "syp-c3-early",
     "record": "med:syphilis-medlineplus-nhs-who"
    },
@@ -54192,6 +54421,10 @@
    {
     "claim": "gad-c7-self-care-and-cautions",
     "record": "med:generalised-anxiety-disorder"
+   },
+   {
+    "claim": "stress-medlineplus-c13",
+    "record": "med:stress-medlineplus"
    },
    {
     "claim": "mets-n-risk",
@@ -56024,6 +56257,10 @@
    {
     "claim": "staphylococcal-infections-medlineplus-c19",
     "record": "med:staphylococcal-infections-medlineplus"
+   },
+   {
+    "claim": "streptococcal-infections-medlineplus-c13",
+    "record": "med:streptococcal-infections-medlineplus"
    },
    {
     "claim": "bi-c4-treat",

@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1503 committed records at HEAD 4a9be9f)
+## 4. Record review priority (generated 2026-12-05 from the 1508 committed records at HEAD 85fd49e)
 
-Priority counts: HIGH 1155, MEDIUM 0, LOW 348 (1503 records). GAP2 batch 44 (7 records added in this pass): HIGH 7, LOW 0, MEDIUM 0.
+Priority counts: HIGH 1158, MEDIUM 0, LOW 350 (1508 records). GAP2 batch 45 (5 records added in this pass): HIGH 3, LOW 2, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1227,9 +1227,12 @@ Priority counts: HIGH 1155, MEDIUM 0, LOW 348 (1503 records). GAP2 batch 44 (7 r
 | med:stillbirth-nhs | reproductive-maternal-neonatal | HIGH | yes: folder; keywords: baby, pregnan | obstetrician or midwife (neonatal: neonatologist) | none | - | GAP2 batch 44 |
 | med:stomach-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
 | med:stomach-ulcer-nhs | gastrointestinal | HIGH | yes: keywords: antibiotic, medicine | gastroenterologist | none | - | GAP2 batch 17 |
+| med:strep-a-nhs | infectious-disease | HIGH | yes: keywords: 111, antibiotic, child | infectious diseases physician or GP | none | - | GAP2 batch 45 |
+| med:streptococcal-infections-medlineplus | infectious-disease | HIGH | yes: keywords: antibiotic, child, newborn, pregnan | infectious diseases physician or GP | none | - | GAP2 batch 45 |
 | med:stroke-and-tia | cardiovascular | HIGH | yes: keywords: 999, contraindicat, emergency; dose text | cardiologist or GP | none | 1 | - |
 | med:stroke-medlineplus | cardiovascular | HIGH | yes: keywords: 911; dose text | cardiologist or GP | none | - | B-GAP 38-57 |
 | med:strong-opioids-palliative | palliative-care | HIGH | yes: folder; keywords: dose; dose text | palliative care physician | none | - | - |
+| med:stuttering-medlineplus | neurological | HIGH | yes: keywords: child, medicine; dose text | neurologist | none | - | GAP2 batch 45 |
 | med:subarachnoid-haemorrhage | neurological | HIGH | yes: keywords: emergency | neurologist | none | - | B-GAP 1-20 |
 | med:substandard-falsified-medical-products-who | pharmacology-toxicology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | 1 | B-GAP 67 |
 | med:sudden-infant-death-syndrome | adolescent-paediatric | HIGH | yes: folder; keywords: babies, baby, child | paediatrician | none | - | B-GAP 1-20 |
@@ -1621,6 +1624,8 @@ Priority counts: HIGH 1155, MEDIUM 0, LOW 348 (1503 records). GAP2 batch 44 (7 r
 | med:sports-fitness-medlineplus | lifestyle | LOW | no | GP or relevant specialist | none | - | GAP2 batch 43 |
 | med:sports-injuries-medlineplus | injury-and-poisoning | LOW | no | GP or relevant specialist | none | - | GAP2 batch 43 |
 | med:sprains-and-strains-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 43 |
+| med:stress-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | GAP2 batch 45 |
+| med:stretch-marks-nhs | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 45 |
 | med:stroke-rehabilitation | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
 | med:stroke-rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |
 | med:sudden-cardiac-arrest | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 1-20 |

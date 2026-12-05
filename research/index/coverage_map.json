@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "4a9be9f",
+ "generated_from_commit": "85fd49e",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8176,8 +8176,10 @@
    "slug": "strep-a",
    "name": "Strep A",
    "url": "https://www.nhs.uk/conditions/strep-a/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:strep-a-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8188,8 +8190,10 @@
    "slug": "stretch-marks",
    "name": "Stretch marks",
    "url": "https://www.nhs.uk/conditions/stretch-marks/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stretch-marks-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24719,8 +24723,10 @@
    "slug": "streptococcalinfections",
    "name": "Streptococcal Infections",
    "url": "https://medlineplus.gov/streptococcalinfections.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:streptococcal-infections-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24731,8 +24737,10 @@
    "slug": "stress",
    "name": "Stress",
    "url": "https://medlineplus.gov/stress.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stress-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24773,8 +24781,10 @@
    "slug": "stuttering",
    "name": "Stuttering",
    "url": "https://medlineplus.gov/stuttering.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stuttering-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

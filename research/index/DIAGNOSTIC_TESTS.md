@@ -237,13 +237,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ct-scans-medlineplus` / `ct-c2-slices`
 - `med:kidney-stones` / `ks-c3-diagnosis`
 
-## culture (7 claims)
+## culture (8 claims)
 - `med:cellulitis-medlineplus` / `cell-c5-tests`
 - `med:chromoblastomycosis-who` / `cb-c4-dx`
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c9`
 - `med:skin-infections-medlineplus` / `skin-infections-medlineplus-c10`
 - `med:sporotrichosis-who` / `spo-c6-diagnosis`
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c17`
+- `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c12`
 - `med:personality-disorders-medlineplus` / `pers-c1-def`
 
 ## cystoscopy (2 claims)

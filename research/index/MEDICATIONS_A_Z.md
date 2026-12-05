@@ -119,7 +119,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (28 claims)
+## ibuprofen (29 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:laryngitis-nhs` / `lar-n-pharm`
@@ -132,6 +132,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
 - `med:respiratory-tract-infections-nhs` / `rti-pharm`
 - `med:respiratory-tract-infections-nhs` / `respiratory-tract-infections-nhs-coverage`
+- `med:strep-a-nhs` / `strep-a-nhs-c7`
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c21`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:costochondritis-nhs` / `cost-c3-painkillers`
@@ -293,7 +294,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (32 claims)
+## paracetamol (33 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:pilonidal-sinus-nhs` / `pil-pain`
@@ -309,6 +310,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:common-cold-medlineplus-nhs` / `cc-n-c10-medicines`
 - `med:respiratory-tract-infections-nhs` / `rti-pharm`
 - `med:respiratory-tract-infections-nhs` / `respiratory-tract-infections-nhs-coverage`
+- `med:strep-a-nhs` / `strep-a-nhs-c7`
 - `med:sarcoidosis-nhs` / `sarcoidosis-nhs-c21`
 - `med:carpal-tunnel-syndrome-medlineplus-nhs` / `cts-n-c11-painkillers`
 - `med:growing-pains-nhs` / `gp-n-para`

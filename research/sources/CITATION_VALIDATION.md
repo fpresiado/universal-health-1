@@ -2349,3 +2349,17 @@ Scope: the 7 records added in batch 44, 7 unique source URLs. Status by HTTP GET
 | https://www.nhs.uk/conditions/stillbirth/ | 200 | 2026-05-19 | nhs JSON-LD dateModified |
 
 Result: 7 of 7 URLs HTTP 200, dates recorded. No link failures.
+
+## 53. Citation check, GAP2 batch 45 (agent A, 2026-12-05; pin 85fd49e)
+
+Scope: the 5 records added in batch 45, 5 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://www.nhs.uk/conditions/stretch-marks/ | 200 | 2025-07-09 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/strep-a/ | 200 | 2026-09-09 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/streptococcalinfections.html | 200 | 2026-08-05 | medlineplus 'Last updated' |
+| https://medlineplus.gov/stress.html | 200 | 2023-10-20 | medlineplus 'Last updated' |
+| https://medlineplus.gov/stuttering.html | 200 | 2021-05-05 | medlineplus 'Last updated' |
+
+Result: 5 of 5 URLs HTTP 200, dates recorded. No link failures.

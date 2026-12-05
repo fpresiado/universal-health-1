@@ -2014,3 +2014,17 @@ Sample: five claims drawn with seed 44 over the non-coverage claims of the seven
 | 44 | med-steatotic-liver-disease-medlineplus | steatotic-liver-disease-medlineplus-c2 | MedlinePlus says steatotic liver disease, formerly called fatty liver disease, happens when too much fat builds up in the liver. | "Steatotic liver disease, formerly called fatty liver disease, happens when too much fat builds up in your liver." | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.
+
+## 45. Fidelity sample, GAP2 batch 45 (agent A, 2026-12-05; pin 85fd49e)
+
+Sample: five claims drawn with seed 45 over the non-coverage claims of the five batch 45 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 45 | med-streptococcal-infections-medlineplus | streptococcal-infections-medlineplus-c11 | MedlinePlus says group B strep may cause blood infections, pneumonia and meningitis in newborns, and urinary tract infections, blood infections, skin infections and pneumonia in adults. | "Group B strep may cause: Blood infections, pneumonia and meningitis in newborns. Urinary tract infections, blood infections, skin infections, and pneumonia in adults." | faithful |
+| 45 | med-streptococcal-infections-medlineplus | streptococcal-infections-medlineplus-c9 | MedlinePlus lists a skin infection that causes sores or blisters, often around the mouth, nose, or on the arms and legs, and a skin infection that causes redness, swelling and pain, usually on the legs. | "Impetigo: a skin infection that causes sores or blisters, often around the mouth, nose, or on the arms and legs. Cellulitis: a skin infection that causes redness, swelling, and pain, usually on the legs." | faithful |
+| 45 | med-stress-medlineplus | stress-medlineplus-c12 | MedlinePlus says when there is a lot of stress in life, it is important to pay attention to how it affects a person so they can do something about it. | "So when there's a lot of stress in your life, it's important to pay attention to how it affects you so you can do something about it." | faithful |
+| 45 | med-stuttering-medlineplus | stuttering-medlineplus-c5 | MedlinePlus says there are two main types of stuttering, which have different causes. | "There are two main types of stuttering, and they have different causes." | faithful |
+| 45 | med-strep-a-nhs | strep-a-nhs-c2 | NHS says most strep A infections are not serious and will get better on their own. | "Most strep A infections are not serious and will get better on their own." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none (B corrected its own draft wording before publishing; see its batch 45 log).

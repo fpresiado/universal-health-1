@@ -160,7 +160,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sugars-dental-caries-who`
 - `med:temporomandibular-disorder-nhs`
 
-## dermatology (67)
+## dermatology (68)
 - `med:acanthosis-nigricans-nhs`
 - `med:acne`
 - `med:actinic-keratoses-nhs`
@@ -226,6 +226,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:skin-pigmentation-disorders-medlineplus`
 - `med:skin-tags-nhs`
 - `med:stevens-johnson-syndrome-nhs`
+- `med:stretch-marks-nhs`
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
@@ -647,7 +648,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (200)
+## infectious-disease (202)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -834,6 +835,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sporotrichosis-who`
 - `med:staphylococcal-infections-medlineplus`
 - `med:staphylococcal-infections-nhs`
+- `med:strep-a-nhs`
+- `med:streptococcal-infections-medlineplus`
 - `med:syphilis-medlineplus-nhs-who`
 - `med:taeniasis-cysticercosis-who`
 - `med:toxic-shock-syndrome`
@@ -923,7 +926,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:prostatitis`
 - `med:tight-foreskin-phimosis-nhs`
 
-## mental-health (67)
+## mental-health (68)
 - `med:adhd-adults-nhs`
 - `med:adhd-children-nhs`
 - `med:adolescent-mental-health-who`
@@ -986,6 +989,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sleep-apnoea-nhs`
 - `med:sleep-disorders-medlineplus`
 - `med:sleep-paralysis-nhs`
+- `med:stress-medlineplus`
 - `med:suicide-medlineplus`
 - `med:suicide-prevention-overview`
 - `med:teen-depression-medlineplus`
@@ -1090,7 +1094,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sprains-and-strains-nhs`
 - `med:tailbone-coccyx-pain-nhs`
 
-## neurological (68)
+## neurological (69)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -1158,6 +1162,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:spinal-muscular-atrophy-medlineplus`
 - `med:spinal-muscular-atrophy-nhs`
 - `med:stammering-nhs`
+- `med:stuttering-medlineplus`
 - `med:subarachnoid-haemorrhage`
 
 ## neurology (10)

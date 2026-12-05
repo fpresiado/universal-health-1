@@ -120,7 +120,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (647 claims)
+## children (663 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -490,6 +490,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:slapped-cheek-syndrome-nhs` / `slapped-cheek-syndrome-nhs-c8`
 - `med:slapped-cheek-syndrome-nhs` / `slapped-cheek-syndrome-nhs-c13`
 - `med:soil-transmitted-helminth-who` / `sth-c4-children`
+- `med:strep-a-nhs` / `strep-a-nhs-c4`
+- `med:strep-a-nhs` / `strep-a-nhs-c5`
+- `med:strep-a-nhs` / `strep-a-nhs-c6`
+- `med:strep-a-nhs` / `strep-a-nhs-c7`
+- `med:strep-a-nhs` / `strep-a-nhs-c8`
+- `med:strep-a-nhs` / `strep-a-nhs-c9`
+- `med:strep-a-nhs` / `strep-a-nhs-c12`
+- `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c4`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:tuberculosis` / `tb-c8-prevention-vaccine`
 - `med:tuberculosis` / `tub-g-not-covered-phase3`
@@ -609,6 +617,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stammering-nhs` / `stammering-nhs-c13`
 - `med:stammering-nhs` / `stammering-nhs-c16`
 - `med:stammering-nhs` / `stammering-nhs-c17`
+- `med:stuttering-medlineplus` / `stuttering-medlineplus-c6`
+- `med:stuttering-medlineplus` / `stuttering-medlineplus-c10`
+- `med:stuttering-medlineplus` / `stuttering-medlineplus-c12`
+- `med:stuttering-medlineplus` / `stuttering-medlineplus-c14`
+- `med:stuttering-medlineplus` / `stuttering-medlineplus-c15`
+- `med:stuttering-medlineplus` / `stuttering-medlineplus-c16`
+- `med:stuttering-medlineplus` / `stuttering-medlineplus-c17`
+- `med:stuttering-medlineplus` / `stuttering-medlineplus-c18`
 - `med:acute-flaccid-myelitis-medlineplus` / `afm-c6-age`
 - `med:calcium-medlineplus` / `cal-c3-deficiency`
 - `med:calcium-medlineplus` / `cal-c4-conditions`
@@ -769,7 +785,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (378 claims)
+## infants and babies (379 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -986,6 +1002,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rubella-nhs` / `rub-n-preg`
 - `med:salmonella-infections-medlineplus` / `salmonella-infections-medlineplus-c7`
 - `med:shingles-nhs` / `shingles-nhs-c21`
+- `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c18`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c2-pregnancy`
 - `med:trichomoniasis-medlineplus-nhs-who` / `tri-c3-pregnancy`
 - `med:tuberculosis` / `tb-c8-prevention-vaccine`
@@ -1323,7 +1340,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-pain-medlineplus` / `pp-other`
 - `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 
-## older adults (232 claims)
+## older adults (233 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1437,6 +1454,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:shingles-medlineplus` / `shingles-medlineplus-c3`
 - `med:shingles-medlineplus` / `shingles-medlineplus-c7`
 - `med:shingles-medlineplus` / `shingles-medlineplus-c21`
+- `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c6`
 - `med:tuberculosis` / `p3-not-covered-a6`
 - `med:motor-vehicle-safety-medlineplus` / `mvs-m-links`
 - `med:autosomal-recessive-polycystic-kidney-disease-nhs` / `arpkd-c1-onset`
@@ -1557,7 +1575,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
 - `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
 
-## pregnancy (367 claims)
+## pregnancy (369 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1688,6 +1706,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:scarlet-fever-nhs` / `scarlet-fever-nhs-c16`
 - `med:shingles-nhs` / `shingles-nhs-c21`
 - `med:shingles-nhs` / `shingles-nhs-coverage`
+- `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c14`
+- `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c18`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c2-pregnancy`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c8-who-pregnancy`
 - `med:trichomoniasis-medlineplus-nhs-who` / `tri-c3-pregnancy`
@@ -1926,7 +1946,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-ivf`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (295 claims)
+## women (296 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
@@ -2005,6 +2025,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pinworms-medlineplus` / `pw-eggs`
 - `med:respiratory-tract-infections-nhs` / `rti-pharm`
 - `med:soil-transmitted-helminth-who` / `sth-c4-children`
+- `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c18`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c1-spread`
 - `med:trichomoniasis-medlineplus-nhs-who` / `tri-c2-symptoms`
 - `med:trichomoniasis-medlineplus-nhs-who` / `tri-c3-pregnancy`

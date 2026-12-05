@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (80 claims)
+## 111 (81 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -50,6 +50,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:slapped-cheek-syndrome-nhs` / `slapped-cheek-syndrome-nhs-c10`
 - `med:slapped-cheek-syndrome-nhs` / `slapped-cheek-syndrome-nhs-coverage`
 - `med:staphylococcal-infections-nhs` / `staphylococcal-infections-nhs-c9`
+- `med:strep-a-nhs` / `strep-a-nhs-c9`
 - `med:tuberculosis` / `tb-c9-emergency`
 - `med:yellow-fever-nhs-who` / `yf-c6-urgent`
 - `med:kidney-infection-nhs` / `ki-n-111`

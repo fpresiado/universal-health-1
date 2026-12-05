@@ -76,7 +76,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mastitis-nhs` / `mas-n-ab`
 - `med:mastitis-nhs` / `mastitis-nhs-coverage`
 
-## antibiotics (143 claims)
+## antibiotics (148 claims)
 - `med:gangrene` / `gang-m-treat`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-prev`
 - `med:rheumatic-fever-nhs` / `rf-return`
@@ -180,6 +180,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c18`
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c20`
 - `med:staphylococcal-infections-nhs` / `staphylococcal-infections-nhs-c1`
+- `med:strep-a-nhs` / `strep-a-nhs-c11`
+- `med:strep-a-nhs` / `strep-a-nhs-c12`
+- `med:strep-a-nhs` / `strep-a-nhs-c13`
+- `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c16`
+- `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c18`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c3-early`
 - `med:tuberculosis` / `tb-c1-definition-transmission`
 - `med:tuberculosis` / `tb-c7-treatment-overview`
@@ -486,7 +491,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (100 claims)
+## exercise (101 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -541,6 +546,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:adolescent-mental-health-who` / `am-c5-habits`
 - `med:depression` / `dep-c7-treatment-overview`
 - `med:generalised-anxiety-disorder` / `gad-c7-self-care-and-cautions`
+- `med:stress-medlineplus` / `stress-medlineplus-c13`
 - `med:metabolic-syndrome-medlineplus-nhs` / `mets-n-risk`
 - `med:compartment-syndrome-nhs` / `cs-c5-gp`
 - `med:hip-replacement-medlineplus` / `hr2-other`
@@ -874,7 +880,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (347 claims)
+## surgery (348 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -1017,6 +1023,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:orf-nhs` / `orf-treat`
 - `med:shingles-nhs` / `shingles-nhs-c25`
 - `med:staphylococcal-infections-medlineplus` / `staphylococcal-infections-medlineplus-c19`
+- `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c13`
 - `med:back-injuries-medlineplus` / `bi-c4-treat`
 - `med:sports-injuries-medlineplus` / `sports-injuries-medlineplus-c8`
 - `med:bladder-pain-syndrome-nhs` / `bps-c6-surgery`

@@ -475,6 +475,9 @@ RELATED_PAIRS = [
     ("med:sports-fitness-medlineplus", "med:exercise-and-physical-fitness-medlineplus", "X-398"),
     ("med:sports-injuries-medlineplus", "med:sprains-and-strains-medlineplus", "X-399"),
     ("med:steatotic-liver-disease-medlineplus", "med:non-alcoholic-fatty-liver-disease-nhs", "X-402"),
+    ("med:strep-a-nhs", "med:streptococcal-infections-medlineplus", "X-403"),
+    ("med:strep-a-nhs", "med:group-b-strep-nhs", "X-404"),
+    ("med:stress-medlineplus", "med:post-traumatic-stress-disorder-medlineplus", "X-405"),
 ]
 
 
