@@ -1088,7 +1088,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 - `med:period-pain-medlineplus` / `pain-other`
 
-## numbness (26 claims)
+## numbness (28 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c6`
@@ -1108,6 +1108,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mortons-neuroma-nhs` / `mort-n-sympt`
 - `med:spinal-stenosis-medlineplus` / `spinal-stenosis-medlineplus-c7`
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c6`
+- `med:thoracic-outlet-syndrome-medlineplus` / `thoracic-outlet-syndrome-medlineplus-c3`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c5`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c3-symptoms`
 - `med:guillain-barre-nhs` / `gbs2-c3-early`
 - `med:migraine` / `mig-c3-symptoms-phases`
@@ -1116,7 +1118,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (529 claims)
+## pain (533 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1454,6 +1456,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:tendonitis-nhs` / `tendonitis-nhs-c10`
 - `med:tendonitis-nhs` / `tendonitis-nhs-c12`
 - `med:tendonitis-nhs` / `tendonitis-nhs-c13`
+- `med:tennis-elbow-nhs` / `tennis-elbow-nhs-c1`
+- `med:tennis-elbow-nhs` / `tennis-elbow-nhs-c2`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c4`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c9`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c3-symptoms`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c4-meds`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c9-treat`

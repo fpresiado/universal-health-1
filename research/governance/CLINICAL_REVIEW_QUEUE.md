@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1528 committed records at HEAD f010c0c)
+## 4. Record review priority (generated 2026-12-05 from the 1534 committed records at HEAD 07a2828)
 
-Priority counts: HIGH 1171, MEDIUM 0, LOW 357 (1528 records). GAP2 batch 49 (6 records added in this pass): HIGH 4, LOW 2, MEDIUM 0.
+Priority counts: HIGH 1174, MEDIUM 0, LOW 360 (1534 records). GAP2 batch 50 (6 records added in this pass): HIGH 3, LOW 3, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1262,6 +1262,9 @@ Priority counts: HIGH 1171, MEDIUM 0, LOW 357 (1528 records). GAP2 batch 49 (6 r
 | med:tetanus | immunisation | HIGH | yes: folder; keywords: vaccin | public health or immunisation clinician (paediatric) | none | 1 | - |
 | med:tetanus-diphtheria-pertussis-vaccines | immunisation | HIGH | yes: folder; keywords: dose, vaccin; dose text | public health or immunisation clinician (paediatric) | none | - | B-GAP 1-20 |
 | med:thalassaemia | congenital-genetic | HIGH | yes: folder | clinical geneticist or paediatrician | none | - | - |
+| med:thoracic-outlet-syndrome-medlineplus | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 50 |
+| med:thoracic-outlet-syndrome-nhs | musculoskeletal | HIGH | yes: keywords: medicine | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 50 |
+| med:threadworms-nhs | infectious-disease | HIGH | yes: keywords: child, medicine | infectious diseases physician or GP | none | - | GAP2 batch 50 |
 | med:throat-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
 | med:thymus-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, child | oncologist | none | - | B-GAP 21-37 |
 | med:thyroid-cancer-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, drug | oncologist | none | - | B-GAP 21-37 |
@@ -1652,7 +1655,10 @@ Priority counts: HIGH 1171, MEDIUM 0, LOW 357 (1528 records). GAP2 batch 49 (6 r
 | med:teen-violence-medlineplus | violence-and-injury | LOW | no | GP or relevant specialist | none | - | GAP2 batch 49 |
 | med:temporomandibular-disorder-nhs | dental-oral-health | LOW | no | dentist | none | - | B-GAP batch 145 |
 | med:tendonitis-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 49 |
+| med:tennis-elbow-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 50 |
 | med:tension-headaches | symptoms | LOW | no | GP | none | - | - |
+| med:tetanus-medlineplus | infectious-disease | LOW | no | infectious diseases physician or GP | none | - | GAP2 batch 50 |
+| med:thalassemia-medlineplus | haematology | LOW | no | haematologist | none | - | GAP2 batch 50 |
 | med:toddler-nutrition | nutrition | LOW | no | dietitian or public health nutritionist | none | - | B-GAP 1-20 |
 | med:tungiasis-who | dermatology | LOW | no | dermatologist | none | 1 | B-GAP 68 |
 | med:universal-health-coverage-who | health-systems | LOW | no | GP or relevant specialist | none | 1 | B-GAP 68 |

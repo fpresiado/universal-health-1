@@ -750,7 +750,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-cure`
 - `med:polyendocrine-metabolic-ovarian-syndrome-nhs` / `pmos-drill`
 
-## oxygen (62 claims)
+## oxygen (63 claims)
 - `med:bronchiolitis-children` / `bro-c3-oxygen-saturation`
 - `med:bronchiolitis-children` / `bro-c4-respiratory-failure`
 - `med:bronchiolitis-children` / `bro-c5-oximeter`
@@ -768,6 +768,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:jaundice-medlineplus` / `jau-m-bili`
 - `med:blood-medlineplus` / `bld-c2-roles`
 - `med:g6pd-deficiency-medlineplus` / `g6-c2-rbc`
+- `med:thalassemia-medlineplus` / `thalassemia-medlineplus-c2`
 - `med:aneurysms-medlineplus` / `an-mp-c1-artery`
 - `med:arteriovenous-malformations-medlineplus` / `avm-c3-flow`
 - `med:arteriovenous-malformations-medlineplus` / `avm-c4-damage`
@@ -814,7 +815,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:epiglottitis-nhs` / `epg-c4-treat`
 - `med:pneumonia` / `pn-c5-course-and-treatment-overview`
 
-## physiotherapy (33 claims)
+## physiotherapy (37 claims)
 - `med:flat-head-syndrome-nhs` / `fh-c7-physio`
 - `med:down-syndrome` / `ds-c3-health-needs`
 - `med:labyrinthitis-nhs` / `lab-n-refer`
@@ -842,6 +843,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-coverage`
 - `med:tendonitis-nhs` / `tendonitis-nhs-c12`
 - `med:tendonitis-nhs` / `tendonitis-nhs-c14`
+- `med:tennis-elbow-nhs` / `tennis-elbow-nhs-c4`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c2`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c8`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c10`
 - `med:multiple-system-atrophy-nhs` / `msa-treat`
 - `med:parkinsons-disease` / `pd-c7-treatment-overview`
 - `med:broken-hip` / `bh-c4-physio`
@@ -886,7 +891,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (357 claims)
+## surgery (359 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -1091,6 +1096,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-coverage`
 - `med:tendinitis-medlineplus` / `tendinitis-medlineplus-c8`
 - `med:tendonitis-nhs` / `tendonitis-nhs-c15`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c2`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c10`
 - `med:charcot-marie-tooth-disease-medlineplus-nhs` / `cmt-m-c6-treat`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-m-c5-surgery`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c10-surgery`
@@ -1245,7 +1252,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-premature`
 - `med:vaginal-bleeding` / `vb-c4-treatment`
 
-## transplant (49 claims)
+## transplant (50 claims)
 - `med:heart-failure` / `hf-c6-treatment-overview`
 - `med:heart-transplantation-medlineplus` / `ht-c1-donor`
 - `med:heart-transplantation-medlineplus` / `ht-c4-risks`
@@ -1272,6 +1279,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:steatotic-liver-disease-medlineplus` / `steatotic-liver-disease-medlineplus-c29`
 - `med:bone-marrow-transplantation-medlineplus` / `bmt-c2-define`
 - `med:bone-marrow-transplantation-medlineplus` / `bmt-c3-prep`
+- `med:thalassemia-medlineplus` / `thalassemia-medlineplus-c10`
 - `med:organ-transplantation-medlineplus` / `ot-def`
 - `med:organ-transplantation-medlineplus` / `ot-wait`
 - `med:organ-transplantation-medlineplus` / `ot-match`

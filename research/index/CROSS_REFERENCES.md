@@ -448,4 +448,7 @@ Two records are listed as related when they cite at least one source in common.
 - `med:temporal-arteritis-nhs` ↔ `med:giant-cell-arteritis-medlineplus` — duplicate topic; both kept (X-129)
 - `med:temporomandibular-disorders-medlineplus` ↔ `med:temporomandibular-disorder-nhs` — duplicate topic; both kept (X-412)
 - `med:tendinitis-medlineplus` ↔ `med:tendonitis-nhs` — duplicate topic; both kept (X-413)
+- `med:tennis-elbow-nhs` ↔ `med:elbow-injuries-and-disorders-medlineplus` — related topic; cross-reference only (X-417)
+- `med:tetanus-medlineplus` ↔ `med:tetanus` — related topic; cross-reference only (X-416)
+- `med:thoracic-outlet-syndrome-medlineplus` ↔ `med:thoracic-outlet-syndrome-nhs` — related topic; cross-reference only (X-415)
 - `med:urinary-incontinence-nhs` ↔ `med:bowel-incontinence-nhs` — related topic; cross-reference only (X-165)

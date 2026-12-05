@@ -117,7 +117,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menopause` / `men-c2-fsh`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-dx`
 
-## blood tests (66 claims)
+## blood tests (67 claims)
 - `med:hay-fever-medlineplus` / `hf-m-tests`
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
@@ -143,6 +143,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:dementia` / `dm-c5-diagnosis`
 - `med:bleeding-disorders` / `bd-c3-tests`
 - `med:blood-thinners-medlineplus` / `bt-c5-tests`
+- `med:thalassemia-medlineplus` / `thalassemia-medlineplus-c7`
 - `med:pericarditis-nhs` / `peri-confirm`
 - `med:postural-tachycardia-syndrome-nhs` / `pots-tests`
 - `med:latex-allergy-medlineplus` / `lat-c5-diag`
@@ -329,7 +330,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mammography-medlineplus` / `mam-m-abnormal`
 - `med:mammography-medlineplus` / `mammography-medlineplus-coverage`
 
-## mri (36 claims)
+## mri (37 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:neurofibromatosis-type-2-nhs` / `nf2-tests`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c13`
@@ -340,6 +341,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rotator-cuff-injuries-medlineplus` / `rotator-cuff-injuries-medlineplus-c11`
 - `med:slipped-disc-nhs` / `slipped-disc-nhs-c13`
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c6`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c7`
 - `med:chiari-malformation-medlineplus-nhs` / `chi-n-c8-asymptomatic`
 - `med:epilepsy` / `ep-c4-diagnosis`
 - `med:migraine` / `mig-c6-diagnosis`
@@ -391,7 +393,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:stomach-ulcer-nhs` / `su-tests`
 - `med:salmonella-infections-medlineplus` / `salmonella-infections-medlineplus-c6`
 
-## ultrasound (45 claims)
+## ultrasound (46 claims)
 - `med:dvt-nhs` / `dvt-n-scan`
 - `med:mitral-valve-prolapse-medlineplus` / `mvp-m-diag`
 - `med:cleft-lip-and-palate-medlineplus-nhs` / `cleft-n-c10-scan`
@@ -413,6 +415,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:foot-drop-nhs` / `fd2-refer`
 - `med:rotator-cuff-injuries-medlineplus` / `rotator-cuff-injuries-medlineplus-c11`
 - `med:tendinitis-medlineplus` / `tendinitis-medlineplus-c8`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c7`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:neuroblastoma-medlineplus` / `nb-diag`
 - `med:prostate-cancer` / `pc-c5-diagnosis`
@@ -444,7 +447,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 
-## x-ray (33 claims)
+## x-ray (34 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:heart-health-tests-medlineplus` / `hht-c6-cad`
@@ -473,6 +476,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:scoliosis-nhs` / `scoliosis-nhs-c7`
 - `med:spondylolisthesis-nhs` / `spondylolisthesis-nhs-c5`
 - `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c15`
+- `med:thoracic-outlet-syndrome-nhs` / `thoracic-outlet-syndrome-nhs-c7`
 - `med:ct-scans-medlineplus` / `ct-c1-define`
 - `med:mammography-medlineplus` / `mam-m-def`
 - `med:copd` / `copd-c6-diagnosis`

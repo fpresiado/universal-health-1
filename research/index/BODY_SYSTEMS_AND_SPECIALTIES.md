@@ -540,7 +540,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:older-adult-health-medlineplus`
 - `med:vascular-dementia`
 
-## haematology (28)
+## haematology (29)
 - `med:amyloidosis-medlineplus-nhs`
 - `med:antiphospholipid-syndrome-nhs`
 - `med:aplastic-anaemia-medlineplus`
@@ -568,6 +568,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sickle-cell-disease`
 - `med:sickle-cell-disease-medlineplus-nhs-who`
 - `med:spleen-diseases-medlineplus`
+- `med:thalassemia-medlineplus`
 - `med:vitamin-b12-folate-deficiency-anaemia`
 
 ## harmful-practices (8)
@@ -660,7 +661,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mastocytosis-nhs`
 - `med:steroids`
 
-## infectious-disease (202)
+## infectious-disease (204)
 - `med:abscess-medlineplus`
 - `med:actinomycosis-nhs`
 - `med:animal-diseases-medlineplus`
@@ -851,6 +852,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:streptococcal-infections-medlineplus`
 - `med:syphilis-medlineplus-nhs-who`
 - `med:taeniasis-cysticercosis-who`
+- `med:tetanus-medlineplus`
+- `med:threadworms-nhs`
 - `med:toxic-shock-syndrome`
 - `med:trichomoniasis-medlineplus-nhs-who`
 - `med:trypanosomiasis-human-african-who`
@@ -1020,7 +1023,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:phenylketonuria-medlineplus`
 - `med:porphyria-medlineplus`
 
-## musculoskeletal (86)
+## musculoskeletal (89)
 - `med:bakers-cyst-nhs`
 - `med:bone-cyst-nhs`
 - `med:bone-density-medlineplus`
@@ -1107,6 +1110,9 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tailbone-coccyx-pain-nhs`
 - `med:tendinitis-medlineplus`
 - `med:tendonitis-nhs`
+- `med:tennis-elbow-nhs`
+- `med:thoracic-outlet-syndrome-medlineplus`
+- `med:thoracic-outlet-syndrome-nhs`
 
 ## neurological (71)
 - `med:alzheimers-disease`

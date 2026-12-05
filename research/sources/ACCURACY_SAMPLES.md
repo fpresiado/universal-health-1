@@ -2084,3 +2084,17 @@ Sample: five claims drawn with seed 49 over the non-coverage claims of the six b
 | 49 | med-tendonitis-nhs | tendonitis-nhs-c4 | NHS says to put an ice pack, or a bag of frozen peas, wrapped in a tea towel on the tendon for up to 20 minutes every 2 to 3 hours. | "Ice: put an ice pack (or try a bag of frozen peas) wrapped in a tea towel on the tendon for up to 20 minutes every 2 to 3 hours." | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none. B has raised a locator correction for med-teen-sexual-health-medlineplus.json (sentences 8 and 22 omitted from the exclusions); it does not affect the claims sampled here.
+
+## 50. Fidelity sample, GAP2 batch 50 (agent A, 2026-12-05; pin 07a2828)
+
+Sample: five claims drawn with seed 50 over the non-coverage claims of the six batch 50 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text, because two of the best-match sentences were the page title or a merged list.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 50 | med-threadworms-nhs | threadworms-nhs-c15 | NHS says the larvae hatch from the eggs in the gut after they are swallowed, and take 1 to 2 months to mature into threadworms. | "The larvae hatch from the eggs in your gut after you swallow them, and take 1 to 2 months to mature into threadworms." | faithful |
+| 50 | med-thoracic-outlet-syndrome-nhs | thoracic-outlet-syndrome-nhs-c6 | NHS says a GP will usually check the arms, chest and neck, and ask the person to do a range of movements to look for a possible cause of the symptoms. | "If you have symptoms of thoracic outlet syndrome, a GP will usually check your arms, chest and neck and ask you to do a range of movements to look for a possible cause of your symptoms." (full page text; the sentence splitter had merged the list) | faithful |
+| 50 | med-threadworms-nhs | threadworms-nhs-c1 | NHS says threadworms can be spotted in the poo. | "Threadworms (pinworms) are tiny worms in your poo." and "You can spot threadworms in your poo." (full page text; the best-match sentence was the page title) | faithful |
+| 50 | med-threadworms-nhs | threadworms-nhs-c7 | NHS says if medicine cannot be taken, threadworms can be treated by using hygiene methods for 6 weeks. | "If you cannot take medicine you can treat threadworms by using hygiene methods for 6 weeks." | faithful |
+| 50 | med-tennis-elbow-nhs | tennis-elbow-nhs-c7 | NHS says a person can get tennis elbow if they do activities that involve gripping something and repeatedly twisting the wrist and forearm. | "You can get tennis elbow if you do activities that involve gripping something and repeatedly twisting your wrist and forearm." | faithful |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

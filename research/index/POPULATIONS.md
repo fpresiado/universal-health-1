@@ -38,7 +38,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:violence-against-women-who` / `vaw-c7-discrimination`
 - `med:menstrual-health-who` / `mh-c2-number`
 
-## breastfeeding (91 claims)
+## breastfeeding (92 claims)
 - `med:atrial-fibrillation` / `atr-g-not-covered-phase3`
 - `med:heart-failure` / `hea-g-not-covered-phase3`
 - `med:hypertension-adult` / `hyp-g-not-covered-phase3`
@@ -65,6 +65,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:htlv-1-who` / `htlv-c6-mtct`
 - `med:influenza-seasonal` / `inf-g-not-covered-phase3`
 - `med:measles` / `mea-g-not-covered-phase3`
+- `med:threadworms-nhs` / `threadworms-nhs-c5`
 - `med:tuberculosis` / `tub-g-not-covered-phase3`
 - `med:west-nile-virus-medlineplus-who` / `wnv-c5-pregnancy`
 - `med:depression` / `dep-g-not-covered-phase3`
@@ -131,7 +132,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (668 claims)
+## children (673 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -514,6 +515,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:strep-a-nhs` / `strep-a-nhs-c9`
 - `med:strep-a-nhs` / `strep-a-nhs-c12`
 - `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c4`
+- `med:threadworms-nhs` / `threadworms-nhs-c2`
+- `med:threadworms-nhs` / `threadworms-nhs-c3`
+- `med:threadworms-nhs` / `threadworms-nhs-c5`
+- `med:threadworms-nhs` / `threadworms-nhs-c16`
+- `med:threadworms-nhs` / `threadworms-nhs-c17`
 - `med:tuberculosis` / `tb-c4-symptoms`
 - `med:tuberculosis` / `tb-c8-prevention-vaccine`
 - `med:tuberculosis` / `tub-g-not-covered-phase3`
@@ -1596,7 +1602,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
 - `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
 
-## pregnancy (371 claims)
+## pregnancy (372 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1731,6 +1737,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:streptococcal-infections-medlineplus` / `streptococcal-infections-medlineplus-c18`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c2-pregnancy`
 - `med:syphilis-medlineplus-nhs-who` / `syp-c8-who-pregnancy`
+- `med:threadworms-nhs` / `threadworms-nhs-c5`
 - `med:trichomoniasis-medlineplus-nhs-who` / `tri-c3-pregnancy`
 - `med:tuberculosis` / `tub-g-not-covered-phase3`
 - `med:west-nile-virus-medlineplus-who` / `wnv-c5-pregnancy`

@@ -7331,6 +7331,11 @@
    "title": "Tendonitis"
   },
   {
+   "file": "research/records/musculoskeletal/med-tennis-elbow-nhs.json",
+   "record": "med:tennis-elbow-nhs",
+   "title": "Tennis elbow"
+  },
+  {
    "file": "research/records/symptoms/med-tension-headaches.json",
    "record": "med:tension-headaches",
    "title": "Tension headaches: commonness, self-care with painkillers, GP referral and duration (NHS)"
@@ -7339,6 +7344,11 @@
    "file": "research/records/oncology/med-testicular-cancer-medlineplus.json",
    "record": "med:testicular-cancer-medlineplus",
    "title": "Testicular cancer (MedlinePlus)"
+  },
+  {
+   "file": "research/records/infectious-disease/med-tetanus-medlineplus.json",
+   "record": "med:tetanus-medlineplus",
+   "title": "Tetanus"
   },
   {
    "file": "research/records/immunisation/med-tetanus-diphtheria-pertussis-vaccines.json",
@@ -7356,6 +7366,11 @@
    "title": "Thalassaemia: inherited haemoglobin conditions, severity and transfusion-related iron (NHS)"
   },
   {
+   "file": "research/records/haematology/med-thalassemia-medlineplus.json",
+   "record": "med:thalassemia-medlineplus",
+   "title": "Thalassemia"
+  },
+  {
    "file": "research/records/mens-health/med-male-menopause-nhs.json",
    "record": "med:male-menopause-nhs",
    "title": "The 'male menopause' (NHS)"
@@ -7364,6 +7379,21 @@
    "file": "research/records/epidemiology/med-top-10-causes-of-death-who.json",
    "record": "med:top-10-causes-of-death-who",
    "title": "The top 10 causes of death (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-thoracic-outlet-syndrome-medlineplus.json",
+   "record": "med:thoracic-outlet-syndrome-medlineplus",
+   "title": "Thoracic outlet syndrome"
+  },
+  {
+   "file": "research/records/musculoskeletal/med-thoracic-outlet-syndrome-nhs.json",
+   "record": "med:thoracic-outlet-syndrome-nhs",
+   "title": "Thoracic outlet syndrome"
+  },
+  {
+   "file": "research/records/infectious-disease/med-threadworms-nhs.json",
+   "record": "med:threadworms-nhs",
+   "title": "Threadworms"
   },
   {
    "file": "research/records/oncology/med-throat-cancer-medlineplus.json",
@@ -10348,6 +10378,24 @@
    "shared_sources": []
   },
   {
+   "a": "med:tennis-elbow-nhs",
+   "b": "med:elbow-injuries-and-disorders-medlineplus",
+   "reason": "related topic; cross-reference only (X-417)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:tetanus-medlineplus",
+   "b": "med:tetanus",
+   "reason": "related topic; cross-reference only (X-416)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:thoracic-outlet-syndrome-medlineplus",
+   "b": "med:thoracic-outlet-syndrome-nhs",
+   "reason": "related topic; cross-reference only (X-415)",
+   "shared_sources": []
+  },
+  {
    "a": "med:urinary-incontinence-nhs",
    "b": "med:bowel-incontinence-nhs",
    "reason": "related topic; cross-reference only (X-165)",
@@ -12381,6 +12429,7 @@
    "med:sickle-cell-disease-medlineplus-nhs-who",
    "med:sickle-cell-disease",
    "med:spleen-diseases-medlineplus",
+   "med:thalassemia-medlineplus",
    "med:vitamin-b12-folate-deficiency-anaemia"
   ],
   "harmful-practices": [
@@ -12664,6 +12713,8 @@
    "med:streptococcal-infections-medlineplus",
    "med:syphilis-medlineplus-nhs-who",
    "med:taeniasis-cysticercosis-who",
+   "med:tetanus-medlineplus",
+   "med:threadworms-nhs",
    "med:toxic-shock-syndrome",
    "med:trichomoniasis-medlineplus-nhs-who",
    "med:trypanosomiasis-human-african-who",
@@ -12919,7 +12970,10 @@
    "med:sprains-and-strains-nhs",
    "med:tailbone-coccyx-pain-nhs",
    "med:tendinitis-medlineplus",
-   "med:tendonitis-nhs"
+   "med:tendonitis-nhs",
+   "med:tennis-elbow-nhs",
+   "med:thoracic-outlet-syndrome-medlineplus",
+   "med:thoracic-outlet-syndrome-nhs"
   ],
   "neurological": [
    "med:alzheimers-disease",
@@ -14227,6 +14281,10 @@
     "record": "med:iron-deficiency-anaemia-children"
    },
    {
+    "claim": "thalassemia-medlineplus-c8",
+    "record": "med:thalassemia-medlineplus"
+   },
+   {
     "claim": "b12-c5-mp-diet",
     "record": "med:vitamin-b12-folate-deficiency-anaemia"
    },
@@ -15033,6 +15091,10 @@
    {
     "claim": "mea-g-not-covered-phase3",
     "record": "med:measles"
+   },
+   {
+    "claim": "threadworms-nhs-c5",
+    "record": "med:threadworms-nhs"
    },
    {
     "claim": "tub-g-not-covered-phase3",
@@ -16823,6 +16885,26 @@
    {
     "claim": "streptococcal-infections-medlineplus-c4",
     "record": "med:streptococcal-infections-medlineplus"
+   },
+   {
+    "claim": "threadworms-nhs-c2",
+    "record": "med:threadworms-nhs"
+   },
+   {
+    "claim": "threadworms-nhs-c3",
+    "record": "med:threadworms-nhs"
+   },
+   {
+    "claim": "threadworms-nhs-c5",
+    "record": "med:threadworms-nhs"
+   },
+   {
+    "claim": "threadworms-nhs-c16",
+    "record": "med:threadworms-nhs"
+   },
+   {
+    "claim": "threadworms-nhs-c17",
+    "record": "med:threadworms-nhs"
    },
    {
     "claim": "tb-c4-symptoms",
@@ -21667,6 +21749,10 @@
    {
     "claim": "syp-c8-who-pregnancy",
     "record": "med:syphilis-medlineplus-nhs-who"
+   },
+   {
+    "claim": "threadworms-nhs-c5",
+    "record": "med:threadworms-nhs"
    },
    {
     "claim": "tri-c3-pregnancy",
@@ -28539,6 +28625,15 @@
    "title": "Spleen diseases"
   },
   {
+   "claims": 11,
+   "file": "research/records/haematology/med-thalassemia-medlineplus.json",
+   "folder": "haematology",
+   "id": "med:thalassemia-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Thalassemia"
+  },
+  {
    "claims": 5,
    "file": "research/records/haematology/med-vitamin-b12-folate-deficiency-anaemia.json",
    "folder": "haematology",
@@ -30960,6 +31055,24 @@
    "title": "Taeniasis and cysticercosis (WHO fact sheet)"
   },
   {
+   "claims": 8,
+   "file": "research/records/infectious-disease/med-tetanus-medlineplus.json",
+   "folder": "infectious-disease",
+   "id": "med:tetanus-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tetanus"
+  },
+  {
+   "claims": 18,
+   "file": "research/records/infectious-disease/med-threadworms-nhs.json",
+   "folder": "infectious-disease",
+   "id": "med:threadworms-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Threadworms"
+  },
+  {
    "claims": 4,
    "file": "research/records/infectious-disease/med-toxic-shock-syndrome.json",
    "folder": "infectious-disease",
@@ -33118,6 +33231,33 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Tendonitis"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/musculoskeletal/med-tennis-elbow-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:tennis-elbow-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Tennis elbow"
+  },
+  {
+   "claims": 9,
+   "file": "research/records/musculoskeletal/med-thoracic-outlet-syndrome-medlineplus.json",
+   "folder": "musculoskeletal",
+   "id": "med:thoracic-outlet-syndrome-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Thoracic outlet syndrome"
+  },
+  {
+   "claims": 12,
+   "file": "research/records/musculoskeletal/med-thoracic-outlet-syndrome-nhs.json",
+   "folder": "musculoskeletal",
+   "id": "med:thoracic-outlet-syndrome-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Thoracic outlet syndrome"
   },
   {
    "claims": 4,
@@ -41837,6 +41977,14 @@
     "record": "med:spondylolisthesis-nhs"
    },
    {
+    "claim": "thoracic-outlet-syndrome-medlineplus-c3",
+    "record": "med:thoracic-outlet-syndrome-medlineplus"
+   },
+   {
+    "claim": "thoracic-outlet-syndrome-nhs-c5",
+    "record": "med:thoracic-outlet-syndrome-nhs"
+   },
+   {
     "claim": "chi-m-c3-symptoms",
     "record": "med:chiari-malformation-medlineplus-nhs"
    },
@@ -43213,6 +43361,22 @@
    {
     "claim": "tendonitis-nhs-c13",
     "record": "med:tendonitis-nhs"
+   },
+   {
+    "claim": "tennis-elbow-nhs-c1",
+    "record": "med:tennis-elbow-nhs"
+   },
+   {
+    "claim": "tennis-elbow-nhs-c2",
+    "record": "med:tennis-elbow-nhs"
+   },
+   {
+    "claim": "thoracic-outlet-syndrome-nhs-c4",
+    "record": "med:thoracic-outlet-syndrome-nhs"
+   },
+   {
+    "claim": "thoracic-outlet-syndrome-nhs-c9",
+    "record": "med:thoracic-outlet-syndrome-nhs"
    },
    {
     "claim": "chi-m-c3-symptoms",
@@ -51779,6 +51943,10 @@
     "record": "med:blood-thinners-medlineplus"
    },
    {
+    "claim": "thalassemia-medlineplus-c7",
+    "record": "med:thalassemia-medlineplus"
+   },
+   {
     "claim": "peri-confirm",
     "record": "med:pericarditis-nhs"
    },
@@ -52459,6 +52627,10 @@
     "record": "med:spondylolisthesis-nhs"
    },
    {
+    "claim": "thoracic-outlet-syndrome-nhs-c7",
+    "record": "med:thoracic-outlet-syndrome-nhs"
+   },
+   {
     "claim": "chi-n-c8-asymptomatic",
     "record": "med:chiari-malformation-medlineplus-nhs"
    },
@@ -52721,6 +52893,10 @@
     "record": "med:tendinitis-medlineplus"
    },
    {
+    "claim": "thoracic-outlet-syndrome-nhs-c7",
+    "record": "med:thoracic-outlet-syndrome-nhs"
+   },
+   {
     "claim": "bc-c5-diagnosis",
     "record": "med:breast-cancer"
    },
@@ -52947,6 +53123,10 @@
    {
     "claim": "sprains-and-strains-nhs-c15",
     "record": "med:sprains-and-strains-nhs"
+   },
+   {
+    "claim": "thoracic-outlet-syndrome-nhs-c7",
+    "record": "med:thoracic-outlet-syndrome-nhs"
    },
    {
     "claim": "ct-c1-define",
@@ -55917,6 +56097,10 @@
     "record": "med:g6pd-deficiency-medlineplus"
    },
    {
+    "claim": "thalassemia-medlineplus-c2",
+    "record": "med:thalassemia-medlineplus"
+   },
+   {
     "claim": "an-mp-c1-artery",
     "record": "med:aneurysms-medlineplus"
    },
@@ -56205,6 +56389,22 @@
    {
     "claim": "tendonitis-nhs-c14",
     "record": "med:tendonitis-nhs"
+   },
+   {
+    "claim": "tennis-elbow-nhs-c4",
+    "record": "med:tennis-elbow-nhs"
+   },
+   {
+    "claim": "thoracic-outlet-syndrome-nhs-c2",
+    "record": "med:thoracic-outlet-syndrome-nhs"
+   },
+   {
+    "claim": "thoracic-outlet-syndrome-nhs-c8",
+    "record": "med:thoracic-outlet-syndrome-nhs"
+   },
+   {
+    "claim": "thoracic-outlet-syndrome-nhs-c10",
+    "record": "med:thoracic-outlet-syndrome-nhs"
    },
    {
     "claim": "msa-treat",
@@ -57173,6 +57373,14 @@
     "record": "med:tendonitis-nhs"
    },
    {
+    "claim": "thoracic-outlet-syndrome-nhs-c2",
+    "record": "med:thoracic-outlet-syndrome-nhs"
+   },
+   {
+    "claim": "thoracic-outlet-syndrome-nhs-c10",
+    "record": "med:thoracic-outlet-syndrome-nhs"
+   },
+   {
     "claim": "cmt-m-c6-treat",
     "record": "med:charcot-marie-tooth-disease-medlineplus-nhs"
    },
@@ -57889,6 +58097,10 @@
    {
     "claim": "bmt-c3-prep",
     "record": "med:bone-marrow-transplantation-medlineplus"
+   },
+   {
+    "claim": "thalassemia-medlineplus-c10",
+    "record": "med:thalassemia-medlineplus"
    },
    {
     "claim": "ot-def",

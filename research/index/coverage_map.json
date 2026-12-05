@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "6dd4b1a",
+ "generated_from_commit": "f674fa8",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8370,8 +8370,10 @@
    "slug": "tennis-elbow",
    "name": "Tennis elbow",
    "url": "https://www.nhs.uk/conditions/tennis-elbow/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tennis-elbow-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8440,8 +8442,10 @@
    "slug": "thoracic-outlet-syndrome",
    "name": "Thoracic outlet syndrome",
    "url": "https://www.nhs.uk/conditions/thoracic-outlet-syndrome/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:thoracic-outlet-syndrome-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8452,8 +8456,10 @@
    "slug": "threadworms",
    "name": "Threadworms",
    "url": "https://www.nhs.uk/conditions/threadworms/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:threadworms-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25177,8 +25183,10 @@
    "slug": "tetanus",
    "name": "Tetanus",
    "url": "https://medlineplus.gov/tetanus.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:tetanus-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25203,8 +25211,10 @@
    "slug": "thalassemia",
    "name": "Thalassemia",
    "url": "https://medlineplus.gov/thalassemia.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:thalassemia-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -25215,8 +25225,10 @@
    "slug": "thoracicoutletsyndrome",
    "name": "Thoracic Outlet Syndrome",
    "url": "https://medlineplus.gov/thoracicoutletsyndrome.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:thoracic-outlet-syndrome-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

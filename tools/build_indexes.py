@@ -486,7 +486,10 @@ RELATED_PAIRS = [
     ("med:teen-development-medlineplus", "med:teen-health-medlineplus", "X-410"),
     ("med:sunburn-nhs", "med:sun-exposure-medlineplus", "X-409"),
     ("med:tanning-medlineplus", "med:sun-exposure-medlineplus", "X-411"),
+    ("med:tennis-elbow-nhs", "med:elbow-injuries-and-disorders-medlineplus", "X-417"),
     ("med:teen-sexual-health-medlineplus", "med:teen-violence-medlineplus", "X-414"),
+    ("med:thoracic-outlet-syndrome-medlineplus", "med:thoracic-outlet-syndrome-nhs", "X-415"),
+    ("med:tetanus-medlineplus", "med:tetanus", "X-416"),
 ]
 
 
