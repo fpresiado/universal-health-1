@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-04 from the 1480 committed records at HEAD 3207e9e)
+## 4. Record review priority (generated 2026-12-04 from the 1485 committed records at HEAD bd88c51)
 
-Priority counts: HIGH 1139, MEDIUM 0, LOW 341 (1480 records). GAP2 batch 40 (4 records added in this pass): HIGH 3, LOW 1, MEDIUM 0.
+Priority counts: HIGH 1142, MEDIUM 0, LOW 343 (1485 records). GAP2 batch 41 (5 records added in this pass): HIGH 3, LOW 2, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1202,8 +1202,11 @@ Priority counts: HIGH 1139, MEDIUM 0, LOW 341 (1480 records). GAP2 batch 40 (4 r
 | med:soft-tissue-sarcoma-medlineplus | oncology | HIGH | yes: folder; keywords: cancer, tumour | oncologist | none | - | B-GAP 21-37 |
 | med:soil-transmitted-helminth-who | infectious-disease | HIGH | yes: keywords: child, medicine; dose text | infectious diseases physician or GP | none | 1 | B-GAP 67 |
 | med:sore-throat-acute | ophthalmology-ent | HIGH | yes: keywords: antibiotic | ophthalmologist or ENT surgeon | none | - | - |
+| med:sore-throat-medlineplus | ear-nose-throat | HIGH | yes: keywords: child | GP or relevant specialist | none | - | GAP2 batch 41 |
 | med:speech-and-language-problems-children | adolescent-paediatric | HIGH | yes: folder; keywords: child | paediatrician | none | - | B-GAP 1-20 |
 | med:spider-bites | emergency-injury | HIGH | yes: folder | emergency medicine physician | none | - | B-GAP 21-37 |
+| med:spina-bifida-medlineplus | congenital-genetic | HIGH | yes: folder; keywords: baby, pregnan | clinical geneticist or paediatrician | none | - | GAP2 batch 41 |
+| med:spina-bifida-nhs | congenital-genetic | HIGH | yes: folder; keywords: babies, baby, child, pregnan | clinical geneticist or paediatrician | none | - | GAP2 batch 41 |
 | med:spinal-cord-injury | rehabilitation | HIGH | yes: keywords: medicine | rehabilitation physician or physiotherapist | none | - | - |
 | med:sporotrichosis-who | infectious-disease | HIGH | yes: keywords: drug | infectious diseases physician or GP | none | 1 | B-GAP 67 |
 | med:st-johns-wort | traditional | HIGH | yes: folder; keywords: interaction, medicine, paediatric, pregnan | clinical pharmacist or pharmacologist (herbal/supplement safety) | 1 conflicting | - | - |
@@ -1597,6 +1600,8 @@ Priority counts: HIGH 1139, MEDIUM 0, LOW 341 (1480 records). GAP2 batch 40 (4 r
 | med:sleep-apnoea-nhs | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:sleep-disorders-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:slipped-disc-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | GAP2 batch 40 |
+| med:snoring-medlineplus | lungs-and-breathing | LOW | no | GP or relevant specialist | none | - | GAP2 batch 41 |
+| med:sodium-medlineplus | nutrition | LOW | no | dietitian or public health nutritionist | none | - | GAP2 batch 41 |
 | med:spinal-cord-injury-who | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | 1 | B-GAP 67 |
 | med:stroke-rehabilitation | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
 | med:stroke-rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |

@@ -1956,3 +1956,18 @@ Sample: five claims drawn with seed 40 over the non-coverage claims of the four 
 | 40 | med-slipped-disc-nhs | slipped-disc-nhs-c7 | NHS says the type of exercise is not important, as long as it does not cause pain or make back pain worse. | "The type of exercise is not important as long as it does not cause pain or make your back pain worse" | faithful |
 
 Result: 5 claims read against full page text, 5 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.
+
+
+## 41. Fidelity sample, GAP2 batch 41 (agent A, 2026-12-05; pin bd88c51)
+
+Sample: five claims drawn with seed 41 over the non-coverage claims of the five batch 41 records (four of them from spina bifida, NHS). Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence; the two clauses that matched only in part (the diagnosis-by-scan wording and the "most people do not know" wording) were searched in the full text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 41 | med-spina-bifida-nhs | spina-bifida-nhs-c16 | NHS says people may need long-term treatment and support to manage the symptoms of spina bifida. | "You may also need long-term treatment and support to manage symptoms of spina bifida" | faithful |
+| 41 | med-spina-bifida-nhs | spina-bifida-nhs-c13 | NHS says milder closed types, such as spina bifida occulta, can be diagnosed by a scan of the spine such as an X-ray, MRI or CT scan, and are often diagnosed when a scan  | "Milder types of closed spina bifida, such as spina bifida occulta, can be diagnosed by a scan of your spine such as an X-ray, MRI or CT scan"; "they're often only diagnosed when you're having a scan for another reason" | faithful |
+| 41 | med-spina-bifida-nhs | spina-bifida-nhs-c6 | NHS says closed types of spina bifida (including occulta and lipomyelomeningocele) have a small gap in the spine covered with skin, so the spinal cord does not push outwa | "Where there's a small gap in your spine, but it's covered with skin so your spinal cord does not push outwards"; "Most people do not know they have it because they do not have symptoms" | faithful |
+| 41 | med-spina-bifida-nhs | spina-bifida-nhs-c2 | NHS says the spinal cord is a long bundle of nerves that connects the brain to the rest of the body, and it is surrounded by the bones in the spine (vertebrae). | "The spinal cord is a long bundle of nerves that connects your brain to the rest of your body" | faithful |
+| 41 | med-snoring-medlineplus | snoring-medlineplus-c2 | MedlinePlus says snoring is common, especially among older people and people who are overweight. | "Snoring is common, especially among older people and people who are overweight" | faithful |
+
+Result: 5 claims read against full page text, 5 faithful, 0 mismatches, 0 unsupported. Mismatches reported to B: none. B-lines: none.

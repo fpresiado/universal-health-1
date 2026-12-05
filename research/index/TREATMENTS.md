@@ -856,7 +856,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (332 claims)
+## surgery (336 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -889,6 +889,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:osteogenesis-imperfecta-medlineplus` / `oi-treat`
 - `med:restricted-growth-nhs` / `rg-c8-surgery`
 - `med:rett-syndrome-nhs` / `rett-tx`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c14`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c15`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c17`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c18`
 - `med:leukoplakia-nhs` / `leuk-n-surgery`
 - `med:leukoplakia-nhs` / `leukoplakia-nhs-coverage`
 - `med:noma-who` / `noma-who-coverage`

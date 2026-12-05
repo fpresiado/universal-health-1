@@ -394,6 +394,9 @@ Scope: the 170 committed records on the branch at 3a1b2a5 (Batch Q14 included; t
 | X-388 | Related topic: smoking-and-youth-medlineplus / quitting-smoking-medlineplus | smoking-and-youth-medlineplus (GAP2 batch 40) / quitting-smoking-medlineplus (GAP2 batch 28) | Related: smoking and youth / quitting smoking (topic match). Topic match only; cross-reference only (D-078). | none | Closed as related, cross-reference only |
 | X-389 | Related topic: smoking-and-youth-medlineplus / smoking-medlineplus | smoking-and-youth-medlineplus (GAP2 batch 40) / smoking-medlineplus (GAP2 batch 40) | Related: smoking and youth / smoking (topic match). Topic match only; cross-reference only (D-078). | none | Closed as related, cross-reference only |
 | X-390 | Related topic: slipped-disc-nhs / sciatica-medlineplus | slipped-disc-nhs (GAP2 batch 40) / sciatica-medlineplus (GAP2 batch 35) | Related: slipped disc / sciatica (a cause of sciatica is a ruptured disc) (topic match). Topic match only; cross-reference only (D-078). | none | Closed as related, cross-reference only |
+| X-391 | Duplicate topic: spina-bifida-medlineplus / spina-bifida-nhs | spina-bifida-medlineplus (GAP2 batch 41) / spina-bifida-nhs (GAP2 batch 41) | Same condition (spina bifida) in two records (topic match; sampled claims compared, section 41). Kept, cross-referenced (D-079). | none | Closed as duplicate, both kept |
+| X-392 | Related topic: sore-throat-acute / sore-throat-medlineplus | sore-throat-acute (earlier) / sore-throat-medlineplus (GAP2 batch 41) | Related: acute sore throat / sore throat (topic match). Topic match only; cross-reference only (D-079). | none | Closed as related, cross-reference only |
+| X-393 | Related topic: sodium-medlineplus / sodium-reduction-who | sodium-medlineplus (GAP2 batch 41) / sodium-reduction-who (earlier) | Related: sodium (salt intake) / sodium reduction (topic match). Topic match only; cross-reference only (D-079). | none | Closed as related, cross-reference only |
 
 Summary: 10 claim-level conflicts (CRQ-048 to CRQ-052 and CRQ-055 to CRQ-064 cover them). Cross-record items needing a reviewer: X-01 (new), X-02 and X-03 (already listed). The other cross-record checks found no conflict.
 
@@ -430,3 +433,5 @@ Batches 36 and 37 (pin 8dd50fb, 11 new records): X-374 to X-376 duplicate topic 
 Batches 38 and 39 (pin b6937ac, 12 new records): X-383 and X-384 duplicate topic (kept, cross-referenced); X-385 and X-386 related (cross-reference only; topic match). Next number: X-387.
 
 Batch 40 (pin 3207e9e, 4 new records): X-387 to X-390 related (cross-reference only; topic match). Next number: X-391.
+
+Batch 41 (pin bd88c51, 5 new records): X-391 duplicate topic (kept, cross-referenced); X-392 and X-393 related (cross-reference only; topic match). Next number: X-394.

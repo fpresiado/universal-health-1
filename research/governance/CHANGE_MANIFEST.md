@@ -514,3 +514,9 @@ Limits: duplicate scan compared titles; accuracy samples test wording and figure
 
 - Records: 4 new record files. Committed records: 1480.
 - Checks: section 48 (citations), section 40 (fidelity sample, 5 claims, 0 mismatches), related pairs X-387 to X-390, no-body list 94 items (GAP2-0236 and GAP2-0238 added), CRQ section 4 regenerated at 3207e9e.
+
+
+## Integration of GAP2 batch 41 (agent A, 2026-12-05; pin bd88c51)
+
+- Records: 5 new record files. Committed records: 1485.
+- Checks: section 49 (citations), section 41 (fidelity sample, 5 claims, 0 mismatches), duplicate and related pairs X-391 to X-393, no-body list 96 items (GAP2-0244 and GAP2-0246 added), CRQ section 4 regenerated at bd88c51.

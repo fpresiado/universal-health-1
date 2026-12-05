@@ -6921,9 +6921,19 @@
    "title": "Snakebite envenoming: annual bites, envenomings and permanent disability (WHO)"
   },
   {
+   "file": "research/records/lungs-and-breathing/med-snoring-medlineplus.json",
+   "record": "med:snoring-medlineplus",
+   "title": "Snoring"
+  },
+  {
    "file": "research/records/preventive-screening/med-social-determinants-health-who.json",
    "record": "med:social-determinants-health-who",
    "title": "Social determinants of health (WHO fact sheet)"
+  },
+  {
+   "file": "research/records/nutrition/med-sodium-medlineplus.json",
+   "record": "med:sodium-medlineplus",
+   "title": "Sodium"
   },
   {
    "file": "research/records/nutrition/med-sodium-reduction-who.json",
@@ -6941,6 +6951,11 @@
    "title": "Soil-transmitted helminth infections (WHO fact sheet)"
   },
   {
+   "file": "research/records/ear-nose-throat/med-sore-throat-medlineplus.json",
+   "record": "med:sore-throat-medlineplus",
+   "title": "Sore throat"
+  },
+  {
    "file": "research/records/adolescent-paediatric/med-speech-and-language-problems-children.json",
    "record": "med:speech-and-language-problems-children",
    "title": "Speech and language problems in children"
@@ -6949,6 +6964,16 @@
    "file": "research/records/emergency-injury/med-spider-bites.json",
    "record": "med:spider-bites",
    "title": "Spider bites"
+  },
+  {
+   "file": "research/records/congenital-genetic/med-spina-bifida-medlineplus.json",
+   "record": "med:spina-bifida-medlineplus",
+   "title": "Spina bifida"
+  },
+  {
+   "file": "research/records/congenital-genetic/med-spina-bifida-nhs.json",
+   "record": "med:spina-bifida-nhs",
+   "title": "Spina bifida"
   },
   {
    "file": "research/records/rehabilitation/med-spinal-cord-injury.json",
@@ -9934,6 +9959,24 @@
    "shared_sources": []
   },
   {
+   "a": "med:sodium-medlineplus",
+   "b": "med:sodium-reduction-who",
+   "reason": "related topic; cross-reference only (X-393)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:sore-throat-acute",
+   "b": "med:sore-throat-medlineplus",
+   "reason": "related topic; cross-reference only (X-392)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:spina-bifida-medlineplus",
+   "b": "med:spina-bifida-nhs",
+   "reason": "duplicate topic; both kept (X-391)",
+   "shared_sources": []
+  },
+  {
    "a": "med:spinal-cord-injury-who",
    "b": "med:spinal-cord-injury",
    "reason": "duplicate topic; both kept (X-61)",
@@ -11534,6 +11577,8 @@
    "med:prader-willi-syndrome-nhs",
    "med:restricted-growth-nhs",
    "med:rett-syndrome-nhs",
+   "med:spina-bifida-medlineplus",
+   "med:spina-bifida-nhs",
    "med:thalassaemia"
   ],
   "dental-oral-health": [
@@ -11651,6 +11696,7 @@
    "med:salivary-gland-stones-nhs",
    "med:sinusitis-medlineplus",
    "med:sinusitis-nhs",
+   "med:sore-throat-medlineplus",
    "med:tonsillitis-nhs"
   ],
   "emergency-injury": [
@@ -12288,7 +12334,8 @@
    "med:respiratory-failure-medlineplus",
    "med:sarcoidosis-medlineplus",
    "med:sarcoidosis-nhs",
-   "med:silicosis-nhs"
+   "med:silicosis-nhs",
+   "med:snoring-medlineplus"
   ],
   "mens-health": [
    "med:benign-prostatic-hyperplasia-alpha-blockers",
@@ -12584,6 +12631,7 @@
    "med:pregnancy-and-nutrition",
    "med:rickets-osteomalacia-nhs",
    "med:scurvy-nhs",
+   "med:sodium-medlineplus",
    "med:sodium-reduction-who",
    "med:toddler-nutrition",
    "med:trans-fat-who"
@@ -13107,6 +13155,10 @@
     "record": "med:nasal-polyps-nhs"
    },
    {
+    "claim": "sore-throat-medlineplus-c3",
+    "record": "med:sore-throat-medlineplus"
+   },
+   {
     "claim": "cut-c3-painkillers",
     "record": "med:cuts-and-grazes-nhs"
    },
@@ -13269,6 +13321,18 @@
    {
     "claim": "ca-c2-prevention",
     "record": "med:congenital-anomalies"
+   },
+   {
+    "claim": "spina-bifida-medlineplus-c8",
+    "record": "med:spina-bifida-medlineplus"
+   },
+   {
+    "claim": "spina-bifida-medlineplus-c9",
+    "record": "med:spina-bifida-medlineplus"
+   },
+   {
+    "claim": "spina-bifida-medlineplus-coverage",
+    "record": "med:spina-bifida-medlineplus"
    },
    {
     "claim": "b12-c5-mp-diet",
@@ -15167,6 +15231,18 @@
     "record": "med:rett-syndrome-nhs"
    },
    {
+    "claim": "spina-bifida-nhs-c10",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c21",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c22",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
     "claim": "cdh-c1-start",
     "record": "med:child-dental-health"
    },
@@ -15345,6 +15421,10 @@
    {
     "claim": "sinusitis-nhs-c11",
     "record": "med:sinusitis-nhs"
+   },
+   {
+    "claim": "sore-throat-medlineplus-c3",
+    "record": "med:sore-throat-medlineplus"
    },
    {
     "claim": "tn-gargle",
@@ -17585,6 +17665,34 @@
     "record": "med:prader-willi-syndrome-nhs"
    },
    {
+    "claim": "spina-bifida-medlineplus-c3",
+    "record": "med:spina-bifida-medlineplus"
+   },
+   {
+    "claim": "spina-bifida-medlineplus-c8",
+    "record": "med:spina-bifida-medlineplus"
+   },
+   {
+    "claim": "spina-bifida-nhs-c7",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c9",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c10",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c17",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c18",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
     "claim": "cdh-c1-start",
     "record": "med:child-dental-health"
    },
@@ -19789,6 +19897,10 @@
     "record": "med:pneumonia-medlineplus"
    },
    {
+    "claim": "snoring-medlineplus-c2",
+    "record": "med:snoring-medlineplus"
+   },
+   {
     "claim": "mm-n-uncommon",
     "record": "med:male-menopause-nhs"
    },
@@ -20341,6 +20453,34 @@
    {
     "claim": "pat-genetic",
     "record": "med:patau-syndrome-nhs"
+   },
+   {
+    "claim": "spina-bifida-medlineplus-c1",
+    "record": "med:spina-bifida-medlineplus"
+   },
+   {
+    "claim": "spina-bifida-medlineplus-c2",
+    "record": "med:spina-bifida-medlineplus"
+   },
+   {
+    "claim": "spina-bifida-medlineplus-c9",
+    "record": "med:spina-bifida-medlineplus"
+   },
+   {
+    "claim": "spina-bifida-nhs-c1",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c5",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c11",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c12",
+    "record": "med:spina-bifida-nhs"
    },
    {
     "claim": "ac-c3-causes-and-myths",
@@ -21679,6 +21819,10 @@
    {
     "claim": "ntd-time",
     "record": "med:neural-tube-defects-medlineplus"
+   },
+   {
+    "claim": "spina-bifida-medlineplus-c9",
+    "record": "med:spina-bifida-medlineplus"
    },
    {
     "claim": "hl-c2-men",
@@ -23924,6 +24068,24 @@
    "title": "Rett syndrome (NHS)"
   },
   {
+   "claims": 10,
+   "file": "research/records/congenital-genetic/med-spina-bifida-medlineplus.json",
+   "folder": "congenital-genetic",
+   "id": "med:spina-bifida-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Spina bifida"
+  },
+  {
+   "claims": 24,
+   "file": "research/records/congenital-genetic/med-spina-bifida-nhs.json",
+   "folder": "congenital-genetic",
+   "id": "med:spina-bifida-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Spina bifida"
+  },
+  {
    "claims": 3,
    "file": "research/records/congenital-genetic/med-thalassaemia.json",
    "folder": "congenital-genetic",
@@ -24921,6 +25083,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Sinusitis"
+  },
+  {
+   "claims": 4,
+   "file": "research/records/ear-nose-throat/med-sore-throat-medlineplus.json",
+   "folder": "ear-nose-throat",
+   "id": "med:sore-throat-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sore throat"
   },
   {
    "claims": 12,
@@ -30251,6 +30422,15 @@
    "title": "Silicosis"
   },
   {
+   "claims": 7,
+   "file": "research/records/lungs-and-breathing/med-snoring-medlineplus.json",
+   "folder": "lungs-and-breathing",
+   "id": "med:snoring-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Snoring"
+  },
+  {
    "claims": 4,
    "file": "research/records/mens-health/med-benign-prostatic-hyperplasia-alpha-blockers.json",
    "folder": "mens-health",
@@ -32778,6 +32958,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Scurvy"
+  },
+  {
+   "claims": 11,
+   "file": "research/records/nutrition/med-sodium-medlineplus.json",
+   "folder": "nutrition",
+   "id": "med:sodium-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sodium"
   },
   {
    "claims": 8,
@@ -39915,6 +40104,10 @@
   ],
   "lump": [
    {
+    "claim": "spina-bifida-nhs-c12",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
     "claim": "ip-n-treat-lump",
     "record": "med:infected-piercings-nhs"
    },
@@ -40231,6 +40424,10 @@
     "record": "med:cardiovascular-diseases-overview"
    },
    {
+    "claim": "spina-bifida-nhs-c6",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
     "claim": "df-c3-neuropathy",
     "record": "med:diabetic-foot-medlineplus"
    },
@@ -40385,6 +40582,10 @@
     "record": "med:osteogenesis-imperfecta-medlineplus"
    },
    {
+    "claim": "spina-bifida-nhs-c6",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
     "claim": "can-c5-relief",
     "record": "med:canker-sores-medlineplus"
    },
@@ -40487,6 +40688,18 @@
    {
     "claim": "sinusitis-medlineplus-c9",
     "record": "med:sinusitis-medlineplus"
+   },
+   {
+    "claim": "sore-throat-medlineplus-c2",
+    "record": "med:sore-throat-medlineplus"
+   },
+   {
+    "claim": "sore-throat-medlineplus-c3",
+    "record": "med:sore-throat-medlineplus"
+   },
+   {
+    "claim": "sore-throat-medlineplus-coverage",
+    "record": "med:sore-throat-medlineplus"
    },
    {
     "claim": "eyin-c5-chem",
@@ -43041,6 +43254,14 @@
    {
     "claim": "lar-n-pharm",
     "record": "med:laryngitis-nhs"
+   },
+   {
+    "claim": "sore-throat-medlineplus-c1",
+    "record": "med:sore-throat-medlineplus"
+   },
+   {
+    "claim": "sore-throat-medlineplus-coverage",
+    "record": "med:sore-throat-medlineplus"
    },
    {
     "claim": "lwbc-n-symp",
@@ -50275,6 +50496,10 @@
     "record": "med:neurofibromatosis-type-2-nhs"
    },
    {
+    "claim": "spina-bifida-nhs-c13",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
     "claim": "chs-c3-referral",
     "record": "med:cholesteatoma-nhs"
    },
@@ -50599,6 +50824,10 @@
    {
     "claim": "nf2-tests",
     "record": "med:neurofibromatosis-type-2-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c13",
+    "record": "med:spina-bifida-nhs"
    },
    {
     "claim": "mn-refer",
@@ -51005,6 +51234,10 @@
    {
     "claim": "oa-diag",
     "record": "med:oesophageal-atresia-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c13",
+    "record": "med:spina-bifida-nhs"
    },
    {
     "claim": "kot-n-treat",
@@ -54505,6 +54738,22 @@
    {
     "claim": "rett-tx",
     "record": "med:rett-syndrome-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c14",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c15",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c17",
+    "record": "med:spina-bifida-nhs"
+   },
+   {
+    "claim": "spina-bifida-nhs-c18",
+    "record": "med:spina-bifida-nhs"
    },
    {
     "claim": "leuk-n-surgery",

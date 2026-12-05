@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "232ab44",
+ "generated_from_commit": "bd88c51",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8020,8 +8020,10 @@
    "slug": "spina-bifida",
    "name": "Spina bifida",
    "url": "https://www.nhs.uk/conditions/spina-bifida/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:spina-bifida-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24331,8 +24333,10 @@
    "slug": "snoring",
    "name": "Snoring",
    "url": "https://medlineplus.gov/snoring.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:snoring-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24343,8 +24347,10 @@
    "slug": "sodium",
    "name": "Sodium",
    "url": "https://medlineplus.gov/sodium.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sodium-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24369,12 +24375,12 @@
    "slug": "sorethroat",
    "name": "Sore Throat",
    "url": "https://medlineplus.gov/sorethroat.html",
-   "covered": false,
-   "cited_by": [],
-   "manual_alias_records": [],
-   "title_candidates": [
-    "med:sore-throat-acute"
+   "covered": true,
+   "cited_by": [
+    "med:sore-throat-medlineplus"
    ],
+   "manual_alias_records": [],
+   "title_candidates": [],
    "safety": "other",
    "body_system": "not classified by keyword rules"
   },
@@ -24423,8 +24429,10 @@
    "slug": "spinabifida",
    "name": "Spina Bifida",
    "url": "https://medlineplus.gov/spinabifida.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:spina-bifida-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

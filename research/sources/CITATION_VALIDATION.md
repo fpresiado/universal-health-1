@@ -2288,3 +2288,18 @@ Scope: the 4 records added since pin b6937ac (batch 40), 4 unique source URLs. S
 | https://medlineplus.gov/smoking.html | 200 | 2024-07-23 | medlineplus 'Last updated' |
 
 Result: 4 of 4 URLs HTTP 200, dates recorded. No link failures.
+
+
+## 49. Citation check, GAP2 batch 41 (agent A, 2026-12-05; pin bd88c51)
+
+Scope: the 5 records added since pin 1e630d3 (batch 41), 5 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://medlineplus.gov/spinabifida.html | 200 | 2026-01-02 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/spina-bifida/ | 200 | 2025-11-12 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/sorethroat.html | 200 | 2025-06-29 | medlineplus 'Last updated' |
+| https://medlineplus.gov/snoring.html | 200 | 2025-11-30 | medlineplus 'Last updated' |
+| https://medlineplus.gov/sodium.html | 200 | 2023-04-17 | medlineplus 'Last updated' |
+
+Result: 5 of 5 URLs HTTP 200, dates recorded. No link failures.

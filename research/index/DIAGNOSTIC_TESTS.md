@@ -219,8 +219,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bowel-cancer` / `bo-c5b-us-tests`
 - `med:bowel-cancer` / `bo-c5d-uk-colonoscopy`
 
-## ct scan (13 claims)
+## ct scan (14 claims)
 - `med:neurofibromatosis-type-2-nhs` / `nf2-tests`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c13`
 - `med:cholesteatoma-nhs` / `chs-c3-referral`
 - `med:acute-pancreatitis-nhs` / `ap-c3-diagnosis`
 - `med:tuberculosis` / `tb-c6-diagnosis`
@@ -319,9 +320,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mammography-medlineplus` / `mam-m-abnormal`
 - `med:mammography-medlineplus` / `mammography-medlineplus-coverage`
 
-## mri (33 claims)
+## mri (34 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:neurofibromatosis-type-2-nhs` / `nf2-tests`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c13`
 - `med:menieres-disease-nhs` / `mn-refer`
 - `med:polio-and-post-polio-syndrome-medlineplus` / `pol-dx`
 - `med:bakers-cyst-nhs` / `bc-c5-tests`
@@ -429,11 +431,12 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:chronic-kidney-disease` / `ckd-c2-symptoms-and-detection`
 - `med:urinary-tract-infection` / `uti-c3-diagnosis-and-treatment`
 
-## x-ray (30 claims)
+## x-ray (31 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:heart-health-tests-medlineplus` / `hht-c6-cad`
 - `med:oesophageal-atresia-nhs` / `oa-diag`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c13`
 - `med:knocked-out-tooth-nhs` / `kot-n-treat`
 - `med:hiatal-hernia-medlineplus` / `hia-c7-dx`
 - `med:hirschsprungs-disease-nhs` / `hir-n-xray`

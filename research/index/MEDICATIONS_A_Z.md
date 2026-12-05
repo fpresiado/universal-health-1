@@ -29,7 +29,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## anti-d (1 claims)
 - `med:miscarriage` / `mc-c6-diagnosis-and-treatment-options`
 
-## aspirin (27 claims)
+## aspirin (28 claims)
 - `med:reyes-syndrome-nhs` / `rs-gp`
 - `med:reyes-syndrome-nhs` / `rs-cause`
 - `med:reyes-syndrome-nhs` / `rs-mcad`
@@ -38,6 +38,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:atrial-fibrillation` / `af-g2-no-aspirin-monotherapy`
 - `med:stroke-and-tia` / `sat-c4-tia-aspirin`
 - `med:nasal-polyps-nhs` / `np-risk`
+- `med:sore-throat-medlineplus` / `sore-throat-medlineplus-c3`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
 - `med:diarrhoea` / `dia-c5-treatment-overview`
 - `med:peptic-ulcer-medlineplus` / `pu-nsaid`
@@ -95,8 +96,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 ## fluoxetine (1 claims)
 - `med:ejaculation-problems-nhs` / `ejac-c5-ssri`
 
-## folic acid (4 claims)
+## folic acid (7 claims)
 - `med:congenital-anomalies` / `ca-c2-prevention`
+- `med:spina-bifida-medlineplus` / `spina-bifida-medlineplus-c8`
+- `med:spina-bifida-medlineplus` / `spina-bifida-medlineplus-c9`
+- `med:spina-bifida-medlineplus` / `spina-bifida-medlineplus-coverage`
 - `med:vitamin-b12-folate-deficiency-anaemia` / `b12-c5-mp-diet`
 - `med:pregnancy-and-nutrition` / `pn-c3-folic`
 - `med:pregnancy-overview` / `po-c3-nutrients`

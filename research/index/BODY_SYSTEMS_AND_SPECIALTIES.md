@@ -107,7 +107,7 @@ Folders are the classification used by the records. Each folder is listed with i
 ## complementary-medicine (1)
 - `med:acupuncture-medlineplus`
 
-## congenital-genetic (30)
+## congenital-genetic (32)
 - `med:birth-defects`
 - `med:cleft-lip-and-palate-medlineplus-nhs`
 - `med:clubfoot-nhs`
@@ -137,6 +137,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:prader-willi-syndrome-nhs`
 - `med:restricted-growth-nhs`
 - `med:rett-syndrome-nhs`
+- `med:spina-bifida-medlineplus`
+- `med:spina-bifida-nhs`
 - `med:thalassaemia`
 
 ## dental-oral-health (17)
@@ -226,7 +228,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
-## ear-nose-throat (28)
+## ear-nose-throat (29)
 - `med:adenoids-medlineplus`
 - `med:auditory-processing-disorder-nhs`
 - `med:broken-nose-nhs`
@@ -254,6 +256,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:salivary-gland-stones-nhs`
 - `med:sinusitis-medlineplus`
 - `med:sinusitis-nhs`
+- `med:sore-throat-medlineplus`
 - `med:tonsillitis-nhs`
 
 ## emergency-injury (45)
@@ -872,7 +875,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:exercise-and-physical-fitness-medlineplus`
 - `med:how-much-exercise-do-i-need-medlineplus`
 
-## lungs-and-breathing (19)
+## lungs-and-breathing (20)
 - `med:acute-bronchitis-medlineplus`
 - `med:asbestosis-nhs`
 - `med:bronchitis-nhs`
@@ -892,6 +895,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sarcoidosis-medlineplus`
 - `med:sarcoidosis-nhs`
 - `med:silicosis-nhs`
+- `med:snoring-medlineplus`
 
 ## mens-health (16)
 - `med:benign-prostatic-hyperplasia-alpha-blockers`
@@ -1153,7 +1157,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:bells-palsy-medlineplus-nhs`
 - `med:brain-aneurysm-nhs`
 
-## nutrition (36)
+## nutrition (37)
 - `med:antioxidants-medlineplus`
 - `med:b-vitamins-medlineplus`
 - `med:body-weight-medlineplus`
@@ -1187,6 +1191,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:pregnancy-and-nutrition`
 - `med:rickets-osteomalacia-nhs`
 - `med:scurvy-nhs`
+- `med:sodium-medlineplus`
 - `med:sodium-reduction-who`
 - `med:toddler-nutrition`
 - `med:trans-fat-who`

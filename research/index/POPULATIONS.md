@@ -120,7 +120,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (619 claims)
+## children (623 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -236,6 +236,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rett-syndrome-nhs` / `rett-s1`
 - `med:rett-syndrome-nhs` / `rett-dx`
 - `med:rett-syndrome-nhs` / `rett-carers`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c10`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c21`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c22`
 - `med:child-dental-health` / `cdh-c1-start`
 - `med:child-dental-health` / `cdh-c3-fluoride`
 - `med:knocked-out-tooth-nhs` / `kot-n-cost`
@@ -281,6 +284,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sinusitis-nhs` / `sinusitis-nhs-c4`
 - `med:sinusitis-nhs` / `sinusitis-nhs-c9`
 - `med:sinusitis-nhs` / `sinusitis-nhs-c11`
+- `med:sore-throat-medlineplus` / `sore-throat-medlineplus-c3`
 - `med:tonsillitis-nhs` / `tn-gargle`
 - `med:animal-bites` / `ab2-c4-dog`
 - `med:burns` / `bur-c2-children`
@@ -741,7 +745,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:labial-fusion-nhs` / `lf-n-gp`
 - `med:pelvic-organ-prolapse-nhs` / `pop-tx`
 
-## infants and babies (359 claims)
+## infants and babies (366 claims)
 - `med:baby-health-checkup` / `bhc-c1-purpose`
 - `med:baby-health-checkup` / `bhc-c3-frequency`
 - `med:baby-health-checkup` / `bhc-c4-development`
@@ -842,6 +846,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:prader-willi-syndrome-medlineplus` / `pws-baby`
 - `med:prader-willi-syndrome-medlineplus` / `prader-willi-syndrome-medlineplus-coverage`
 - `med:prader-willi-syndrome-nhs` / `pwsn-dx`
+- `med:spina-bifida-medlineplus` / `spina-bifida-medlineplus-c3`
+- `med:spina-bifida-medlineplus` / `spina-bifida-medlineplus-c8`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c7`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c9`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c10`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c17`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c18`
 - `med:child-dental-health` / `cdh-c1-start`
 - `med:child-dental-health` / `cdh-c2-bottle`
 - `med:knocked-out-tooth-nhs` / `kot-n-baby`
@@ -1275,7 +1286,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-pain-medlineplus` / `pp-other`
 - `med:pelvic-pain-medlineplus` / `pelvic-pain-medlineplus-coverage`
 
-## older adults (229 claims)
+## older adults (230 claims)
 - `med:developmental-coordination-disorder` / `dcd-c2-milestones`
 - `med:flat-head-syndrome-nhs` / `fh-c1-worry`
 - `med:infant-and-newborn-care` / `inc-c2-issues`
@@ -1396,6 +1407,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pneumonia-medlineplus` / `pn-risk`
 - `med:pneumonia-medlineplus` / `pn-older`
 - `med:pneumonia-medlineplus` / `pneumonia-medlineplus-coverage`
+- `med:snoring-medlineplus` / `snoring-medlineplus-c2`
 - `med:male-menopause-nhs` / `mm-n-uncommon`
 - `med:prostate-diseases-medlineplus` / `pd-bph`
 - `med:prostate-diseases-medlineplus` / `pd-cancer`
@@ -1506,7 +1518,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pelvic-organ-prolapse-nhs` / `pop-age`
 - `med:primary-ovarian-insufficiency-medlineplus` / `primary-ovarian-insufficiency-medlineplus-coverage`
 
-## pregnancy (353 claims)
+## pregnancy (360 claims)
 - `med:adolescent-young-adult-health-who` / `adolescent-young-adult-health-who-coverage`
 - `med:infant-safe-sleep` / `ism-c10-smoke`
 - `med:sudden-infant-death-syndrome` / `sids-c5-reduce`
@@ -1536,6 +1548,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:noonan-syndrome-nhs` / `noo-prenatal`
 - `med:patau-syndrome-nhs` / `pat-screen`
 - `med:patau-syndrome-nhs` / `pat-genetic`
+- `med:spina-bifida-medlineplus` / `spina-bifida-medlineplus-c1`
+- `med:spina-bifida-medlineplus` / `spina-bifida-medlineplus-c2`
+- `med:spina-bifida-medlineplus` / `spina-bifida-medlineplus-c9`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c1`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c5`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c11`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c12`
 - `med:acne` / `ac-c3-causes-and-myths`
 - `med:acne` / `acn-g-not-covered-phase3`
 - `med:atopic-eczema` / `ae-c3-causes-and-triggers`
@@ -1861,7 +1880,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-ivf`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## women (291 claims)
+## women (292 claims)
 - `med:coronary-artery-disease-medlineplus` / `cad-c1-common`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c3-age`
 - `med:how-to-prevent-heart-disease-medlineplus` / `hph-c4-estrogen`
@@ -1872,6 +1891,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
 - `med:edwards-syndrome-nhs` / `edw-c7-combined`
 - `med:neural-tube-defects-medlineplus` / `ntd-time`
+- `med:spina-bifida-medlineplus` / `spina-bifida-medlineplus-c9`
 - `med:hair-loss-medlineplus` / `hl-c2-men`
 - `med:hidradenitis-suppurativa-nhs` / `hsn-n-sex`
 - `med:lichen-sclerosus-nhs` / `ls-n-who`

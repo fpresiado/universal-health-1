@@ -983,7 +983,8 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c4-symptoms-leg-pain`
 - `med:postpartum-care-medlineplus` / `postpartum-care-medlineplus-coverage`
 
-## lump (31 claims)
+## lump (32 claims)
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c12`
 - `med:infected-piercings-nhs` / `ip-n-treat-lump`
 - `med:lipoma-nhs` / `lipo-n-harmless`
 - `med:lipoma-nhs` / `lipo-n-gp`
@@ -1063,9 +1064,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:ginger` / `gi-c3-chemotherapy-nausea-subgroup`
 - `med:period-pain-medlineplus` / `pain-other`
 
-## numbness (23 claims)
+## numbness (24 claims)
 - `med:atrial-fibrillation` / `af-c7-emergency`
 - `med:cardiovascular-diseases-overview` / `cvd-c5-warning-symptoms`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c6`
 - `med:diabetic-foot-medlineplus` / `df-c3-neuropathy`
 - `med:peripheral-arterial-disease-medlineplus` / `pad-sym`
 - `med:raynauds-nhs` / `rn-sym`
@@ -1088,7 +1090,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (493 claims)
+## pain (497 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1106,6 +1108,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acupuncture-medlineplus` / `acu-c2-mech`
 - `med:gaucher-disease-medlineplus` / `gau-c4-type1`
 - `med:osteogenesis-imperfecta-medlineplus` / `oi-treat`
+- `med:spina-bifida-nhs` / `spina-bifida-nhs-c6`
 - `med:canker-sores-medlineplus` / `can-c5-relief`
 - `med:mouth-ulcers` / `mou-pm-first-aid`
 - `med:oral-health-who` / `oh2-c6-periodontal`
@@ -1132,6 +1135,9 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:salivary-gland-disorders-medlineplus` / `salivary-gland-disorders-medlineplus-c6`
 - `med:sinusitis-medlineplus` / `sinusitis-medlineplus-c4`
 - `med:sinusitis-medlineplus` / `sinusitis-medlineplus-c9`
+- `med:sore-throat-medlineplus` / `sore-throat-medlineplus-c2`
+- `med:sore-throat-medlineplus` / `sore-throat-medlineplus-c3`
+- `med:sore-throat-medlineplus` / `sore-throat-medlineplus-coverage`
 - `med:eye-injuries-medlineplus` / `eyin-c5-chem`
 - `med:eye-injuries-nhs` / `ei-n-sight`
 - `med:eye-injuries-nhs` / `ei-n-home`
@@ -1772,12 +1778,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mers-who` / `mers-c2-symptoms`
 - `med:pneumonia` / `pn-c2-symptoms`
 
-## sore throat (20 claims)
+## sore throat (22 claims)
 - `med:rheumatic-heart-disease-who` / `rhd-c3-start`
 - `med:cardiovascular-diseases-overview` / `cvd-c6-rheumatic`
 - `med:pityriasis-rosea-nhs` / `pr-flu`
 - `med:laryngitis-nhs` / `lar-n-sym`
 - `med:laryngitis-nhs` / `lar-n-pharm`
+- `med:sore-throat-medlineplus` / `sore-throat-medlineplus-c1`
+- `med:sore-throat-medlineplus` / `sore-throat-medlineplus-coverage`
 - `med:low-white-blood-cell-count-nhs` / `lwbc-n-symp`
 - `med:polio-and-post-polio-syndrome-medlineplus` / `pol-mild`
 - `med:common-cold-medlineplus-nhs` / `cc-m-c5-symptoms`

@@ -244,6 +244,7 @@ DUPLICATE_PAIRS = [
     ("med:shingles-who", "med:shingles-nhs", "X-376"),
     ("med:sjogrens-disease-medlineplus", "med:sjogrens-syndrome-nhs", "X-383"),
     ("med:sinusitis-medlineplus", "med:sinusitis-nhs", "X-384"),
+    ("med:spina-bifida-medlineplus", "med:spina-bifida-nhs", "X-391"),
 ]
 
 # Related topics (not duplicates): cross-reference only, no claim conflict found (X-33 to X-36).
@@ -462,6 +463,8 @@ RELATED_PAIRS = [
     ("med:smoking-medlineplus", "med:quitting-smoking-medlineplus", "X-387"),
     ("med:smoking-and-youth-medlineplus", "med:quitting-smoking-medlineplus", "X-388"),
     ("med:smoking-and-youth-medlineplus", "med:smoking-medlineplus", "X-389"),
+    ("med:sore-throat-acute", "med:sore-throat-medlineplus", "X-392"),
+    ("med:sodium-medlineplus", "med:sodium-reduction-who", "X-393"),
     ("med:slipped-disc-nhs", "med:sciatica-medlineplus", "X-390"),
 ]
 
