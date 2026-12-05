@@ -120,7 +120,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:menstruation-medlineplus` / `menst-m-change`
 - `med:postpartum-care-medlineplus` / `ppc-breast`
 
-## children (663 claims)
+## children (664 claims)
 - `med:adhd-diagnosis-management` / `adhd-c3-psych`
 - `med:autism-children` / `aut-c4-advice`
 - `med:bronchiolitis-children` / `bro-c1-definition`
@@ -264,6 +264,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:psoriasis` / `pso-g-not-covered-phase3`
 - `med:ringworm-nhs` / `rw-school`
 - `med:ringworm-who` / `rw-c6-children`
+- `med:sunburn-nhs` / `sunburn-nhs-c11`
 - `med:auditory-processing-disorder-nhs` / `apd-c4-gp`
 - `med:ear-infections-medlineplus-nhs` / `ei-m-children`
 - `med:ear-infections-medlineplus-nhs` / `ei-m-tubes`

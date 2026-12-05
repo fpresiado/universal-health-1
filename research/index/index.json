@@ -7151,9 +7151,19 @@
    "title": "Stuttering"
   },
   {
+   "file": "research/records/ophthalmology/med-stye-nhs.json",
+   "record": "med:stye-nhs",
+   "title": "Stye"
+  },
+  {
    "file": "research/records/neurological/med-subarachnoid-haemorrhage.json",
    "record": "med:subarachnoid-haemorrhage",
    "title": "Subarachnoid haemorrhage"
+  },
+  {
+   "file": "research/records/neurological/med-subdural-haematoma-nhs.json",
+   "record": "med:subdural-haematoma-nhs",
+   "title": "Subdural haematoma"
   },
   {
    "file": "research/records/pharmacology-toxicology/med-substandard-falsified-medical-products-who.json",
@@ -7184,6 +7194,26 @@
    "file": "research/records/mental-health/med-suicide-prevention-overview.json",
    "record": "med:suicide-prevention-overview",
    "title": "Suicide and self-harm: global burden, prevention strategies and self-harm assessment (WHO, NICE NG105 and NG225, NHS)"
+  },
+  {
+   "file": "research/records/dermatology/med-sun-exposure-medlineplus.json",
+   "record": "med:sun-exposure-medlineplus",
+   "title": "Sun exposure"
+  },
+  {
+   "file": "research/records/dermatology/med-sunburn-nhs.json",
+   "record": "med:sunburn-nhs",
+   "title": "Sunburn"
+  },
+  {
+   "file": "research/records/cardiovascular/med-supraventricular-tachycardia-nhs.json",
+   "record": "med:supraventricular-tachycardia-nhs",
+   "title": "Supraventricular tachycardia (SVT)"
+  },
+  {
+   "file": "research/records/perioperative-care/med-surgery-medlineplus.json",
+   "record": "med:surgery-medlineplus",
+   "title": "Surgery"
   },
   {
    "file": "research/records/emergency-poisoning/med-suspected-sepsis.json",
@@ -10188,6 +10218,30 @@
    "shared_sources": []
   },
   {
+   "a": "med:sun-exposure-medlineplus",
+   "b": "med:radiation-exposure-medlineplus",
+   "reason": "related topic; cross-reference only (X-407)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:sunburn-nhs",
+   "b": "med:sun-exposure-medlineplus",
+   "reason": "related topic; cross-reference only (X-409)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:supraventricular-tachycardia-nhs",
+   "b": "med:postural-tachycardia-syndrome-nhs",
+   "reason": "related topic; cross-reference only (X-406)",
+   "shared_sources": []
+  },
+  {
+   "a": "med:surgery-medlineplus",
+   "b": "med:after-surgery-medlineplus",
+   "reason": "related topic; cross-reference only (X-408)",
+   "shared_sources": []
+  },
+  {
    "a": "med:temporal-arteritis-nhs",
    "b": "med:giant-cell-arteritis-medlineplus",
    "reason": "duplicate topic; both kept (X-129)",
@@ -10233,6 +10287,10 @@
    {
     "claim": "scars-nhs-c6",
     "record": "med:scars-nhs"
+   },
+   {
+    "claim": "sunburn-nhs-c11",
+    "record": "med:sunburn-nhs"
    },
    {
     "claim": "lab-n-urgent",
@@ -11757,6 +11815,7 @@
    "med:stroke-and-tia",
    "med:stroke-medlineplus",
    "med:sudden-cardiac-arrest",
+   "med:supraventricular-tachycardia-nhs",
    "med:cardiovascular-diseases-overview"
   ],
   "complementary-medicine": [
@@ -11882,6 +11941,8 @@
    "med:skin-tags-nhs",
    "med:stevens-johnson-syndrome-nhs",
    "med:stretch-marks-nhs",
+   "med:sun-exposure-medlineplus",
+   "med:sunburn-nhs",
    "med:tungiasis-who",
    "med:varicose-eczema-nhs"
   ],
@@ -12818,7 +12879,8 @@
    "med:spinal-muscular-atrophy-nhs",
    "med:stammering-nhs",
    "med:stuttering-medlineplus",
-   "med:subarachnoid-haemorrhage"
+   "med:subarachnoid-haemorrhage",
+   "med:subdural-haematoma-nhs"
   ],
   "neurology": [
    "med:acoustic-neuroma-medlineplus",
@@ -12972,7 +13034,8 @@
    "med:retinal-disorders-medlineplus",
    "med:retinal-ocular-migraine-nhs",
    "med:short-sightedness-nhs",
-   "med:squint-nhs"
+   "med:squint-nhs",
+   "med:stye-nhs"
   ],
   "ophthalmology-ent": [
    "med:cataract",
@@ -13002,7 +13065,8 @@
   ],
   "perioperative-care": [
    "med:after-surgery-medlineplus",
-   "med:anesthesia-medlineplus"
+   "med:anesthesia-medlineplus",
+   "med:surgery-medlineplus"
   ],
   "pharmacology-toxicology": [
    "med:botox-medlineplus",
@@ -13633,6 +13697,10 @@
     "record": "med:temporomandibular-disorder-nhs"
    },
    {
+    "claim": "sunburn-nhs-c7",
+    "record": "med:sunburn-nhs"
+   },
+   {
     "claim": "lar-n-pharm",
     "record": "med:laryngitis-nhs"
    },
@@ -13723,6 +13791,10 @@
    {
     "claim": "pn-neuropathic",
     "record": "med:peripheral-neuropathy-nhs"
+   },
+   {
+    "claim": "stye-nhs-c6",
+    "record": "med:stye-nhs"
    },
    {
     "claim": "pr-nsaid",
@@ -14247,6 +14319,10 @@
     "record": "med:pilonidal-sinus-nhs"
    },
    {
+    "claim": "sunburn-nhs-c7",
+    "record": "med:sunburn-nhs"
+   },
+   {
     "claim": "bn-c3-painkiller",
     "record": "med:broken-nose-nhs"
    },
@@ -14345,6 +14421,10 @@
    {
     "claim": "pn-neuropathic",
     "record": "med:peripheral-neuropathy-nhs"
+   },
+   {
+    "claim": "stye-nhs-c6",
+    "record": "med:stye-nhs"
    },
    {
     "claim": "ks-g3-iv-paracetamol-alternative",
@@ -15601,6 +15681,10 @@
    {
     "claim": "rw-c6-children",
     "record": "med:ringworm-who"
+   },
+   {
+    "claim": "sunburn-nhs-c11",
+    "record": "med:sunburn-nhs"
    },
    {
     "claim": "apd-c4-gp",
@@ -24330,6 +24414,15 @@
   },
   {
    "claims": 9,
+   "file": "research/records/cardiovascular/med-supraventricular-tachycardia-nhs.json",
+   "folder": "cardiovascular",
+   "id": "med:supraventricular-tachycardia-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Supraventricular tachycardia (SVT)"
+  },
+  {
+   "claims": 9,
    "file": "research/records/cardiovascular/who-cardiovascular-diseases-overview.json",
    "folder": "cardiovascular",
    "id": "med:cardiovascular-diseases-overview",
@@ -25380,6 +25473,24 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Stretch marks"
+  },
+  {
+   "claims": 8,
+   "file": "research/records/dermatology/med-sun-exposure-medlineplus.json",
+   "folder": "dermatology",
+   "id": "med:sun-exposure-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sun exposure"
+  },
+  {
+   "claims": 13,
+   "file": "research/records/dermatology/med-sunburn-nhs.json",
+   "folder": "dermatology",
+   "id": "med:sunburn-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Sunburn"
   },
   {
    "claims": 9,
@@ -33293,6 +33404,15 @@
    "title": "Subarachnoid haemorrhage"
   },
   {
+   "claims": 10,
+   "file": "research/records/neurological/med-subdural-haematoma-nhs.json",
+   "folder": "neurological",
+   "id": "med:subdural-haematoma-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Subdural haematoma"
+  },
+  {
    "claims": 8,
    "file": "research/records/neurology/med-acoustic-neuroma-medlineplus.json",
    "folder": "neurology",
@@ -34679,6 +34799,15 @@
    "title": "Squint"
   },
   {
+   "claims": 11,
+   "file": "research/records/ophthalmology/med-stye-nhs.json",
+   "folder": "ophthalmology",
+   "id": "med:stye-nhs",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Stye"
+  },
+  {
    "claims": 5,
    "file": "research/records/palliative-care/med-advance-directives.json",
    "folder": "palliative-care",
@@ -34803,6 +34932,15 @@
    "proposed_folder": null,
    "sources": 1,
    "title": "Anaesthesia (MedlinePlus)"
+  },
+  {
+   "claims": 7,
+   "file": "research/records/perioperative-care/med-surgery-medlineplus.json",
+   "folder": "perioperative-care",
+   "id": "med:surgery-medlineplus",
+   "proposed_folder": null,
+   "sources": 1,
+   "title": "Surgery"
   },
   {
    "claims": 6,
@@ -37585,6 +37723,10 @@
     "record": "med:after-surgery-medlineplus"
    },
    {
+    "claim": "surgery-medlineplus-c5",
+    "record": "med:surgery-medlineplus"
+   },
+   {
     "claim": "caesarean-delivery-coverage",
     "record": "med:caesarean-delivery"
    },
@@ -37869,6 +38011,10 @@
    {
     "claim": "stevens-johnson-syndrome-nhs-c6",
     "record": "med:stevens-johnson-syndrome-nhs"
+   },
+   {
+    "claim": "sunburn-nhs-c9",
+    "record": "med:sunburn-nhs"
    },
    {
     "claim": "ibs-c6-mites",
@@ -41027,6 +41173,10 @@
     "record": "med:eyelid-disorders-medlineplus"
    },
    {
+    "claim": "stye-nhs-c2",
+    "record": "med:stye-nhs"
+   },
+   {
     "claim": "mam-m-types",
     "record": "med:mammography-medlineplus"
    },
@@ -41483,6 +41633,10 @@
    {
     "claim": "stevens-johnson-syndrome-nhs-c4",
     "record": "med:stevens-johnson-syndrome-nhs"
+   },
+   {
+    "claim": "sunburn-nhs-c7",
+    "record": "med:sunburn-nhs"
    },
    {
     "claim": "tun-c2-symptoms",
@@ -42873,6 +43027,10 @@
     "record": "med:macular-hole-nhs"
    },
    {
+    "claim": "stye-nhs-c6",
+    "record": "med:stye-nhs"
+   },
+   {
     "claim": "so-c1-def",
     "record": "med:safe-opioid-use"
    },
@@ -42891,6 +43049,14 @@
    {
     "claim": "ane-c1-def",
     "record": "med:anesthesia-medlineplus"
+   },
+   {
+    "claim": "surgery-medlineplus-c6",
+    "record": "med:surgery-medlineplus"
+   },
+   {
+    "claim": "surgery-medlineplus-coverage",
+    "record": "med:surgery-medlineplus"
    },
    {
     "claim": "bx-c3-side",
@@ -44613,6 +44779,10 @@
     "record": "med:encephalitis-medlineplus-nhs"
    },
    {
+    "claim": "subdural-haematoma-nhs-c4",
+    "record": "med:subdural-haematoma-nhs"
+   },
+   {
     "claim": "bc-c2-symptoms",
     "record": "med:breast-cancer"
    },
@@ -45510,6 +45680,10 @@
   {
    "record": "med:stroke-medlineplus",
    "term": "MedlinePlus"
+  },
+  {
+   "record": "med:supraventricular-tachycardia-nhs",
+   "term": "SVT"
   },
   {
    "record": "med:cardiovascular-diseases-overview",
@@ -50809,6 +50983,10 @@
     "record": "med:biopsy-medlineplus"
    },
    {
+    "claim": "surgery-medlineplus-c1",
+    "record": "med:surgery-medlineplus"
+   },
+   {
     "claim": "pcs-c4-guideline",
     "record": "med:prostate-cancer-screening"
    },
@@ -51495,6 +51673,10 @@
     "record": "med:myasthenia-gravis-nhs"
    },
    {
+    "claim": "subdural-haematoma-nhs-c3",
+    "record": "med:subdural-haematoma-nhs"
+   },
+   {
     "claim": "nb-diag",
     "record": "med:neuroblastoma-medlineplus"
    },
@@ -51577,6 +51759,10 @@
     "record": "med:heart-failure"
    },
    {
+    "claim": "supraventricular-tachycardia-nhs-c5",
+    "record": "med:supraventricular-tachycardia-nhs"
+   },
+   {
     "claim": "lqt-n-none",
     "record": "med:long-qt-syndrome-nhs"
    },
@@ -51643,6 +51829,10 @@
    {
     "claim": "hf-c5-diagnosis",
     "record": "med:heart-failure"
+   },
+   {
+    "claim": "supraventricular-tachycardia-nhs-c5",
+    "record": "med:supraventricular-tachycardia-nhs"
    },
    {
     "claim": "lqt-n-none",
@@ -51847,6 +52037,10 @@
    {
     "claim": "pd-g2-no-structural-mri-diagnosis",
     "record": "med:parkinsons-disease"
+   },
+   {
+    "claim": "subdural-haematoma-nhs-c3",
+    "record": "med:subdural-haematoma-nhs"
    },
    {
     "claim": "bc-c5-diagnosis",
@@ -54239,6 +54433,10 @@
     "record": "med:high-cholesterol-nhs"
    },
    {
+    "claim": "supraventricular-tachycardia-nhs-c4",
+    "record": "med:supraventricular-tachycardia-nhs"
+   },
+   {
     "claim": "oi-treat",
     "record": "med:osteogenesis-imperfecta-medlineplus"
    },
@@ -56559,6 +56757,10 @@
     "record": "med:subarachnoid-haemorrhage"
    },
    {
+    "claim": "subdural-haematoma-nhs-c5",
+    "record": "med:subdural-haematoma-nhs"
+   },
+   {
     "claim": "ac-c6-treatment",
     "record": "med:acoustic-neuroma-medlineplus"
    },
@@ -56901,6 +57103,26 @@
    {
     "claim": "ane-c1-def",
     "record": "med:anesthesia-medlineplus"
+   },
+   {
+    "claim": "surgery-medlineplus-c2",
+    "record": "med:surgery-medlineplus"
+   },
+   {
+    "claim": "surgery-medlineplus-c4",
+    "record": "med:surgery-medlineplus"
+   },
+   {
+    "claim": "surgery-medlineplus-c5",
+    "record": "med:surgery-medlineplus"
+   },
+   {
+    "claim": "surgery-medlineplus-c6",
+    "record": "med:surgery-medlineplus"
+   },
+   {
+    "claim": "surgery-medlineplus-coverage",
+    "record": "med:surgery-medlineplus"
    },
    {
     "claim": "aaa-c5-guideline",

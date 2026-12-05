@@ -491,7 +491,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pre-eclampsia` / `pe-c7-prevention-general`
 - `med:preterm-birth` / `pb-c4-antenatal-care-and-treatment`
 
-## exercise (101 claims)
+## exercise (102 claims)
 - `med:childrens-health` / `ch-c1-basics`
 - `med:exercise-for-children` / `efc-c2-benefits`
 - `med:exercise-for-children` / `efc-c4-ways`
@@ -500,6 +500,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:heart-valve-disease-nhs` / `hvd-n-life`
 - `med:high-cholesterol-children-teens` / `hc-c4-medicine`
 - `med:high-cholesterol-nhs` / `hc-c4-lower`
+- `med:supraventricular-tachycardia-nhs` / `supraventricular-tachycardia-nhs-c4`
 - `med:osteogenesis-imperfecta-medlineplus` / `oi-treat`
 - `med:prader-willi-syndrome-medlineplus` / `pws-tx`
 - `med:diabetes-children-teens` / `dct-c3-manage`
@@ -880,7 +881,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:minerals-medlineplus` / `minerals-medlineplus-coverage`
 - `med:herbal-medicine` / `hm-c1-def`
 
-## surgery (348 claims)
+## surgery (354 claims)
 - `med:reflux-in-babies` / `rib-c5-coverage`
 - `med:atrial-fibrillation` / `af-c3-risk-factors`
 - `med:cardiomyopathy-medlineplus-nhs` / `card-m-c5-treat`
@@ -1098,6 +1099,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:progressive-supranuclear-palsy-medlineplus` / `psp-gastro`
 - `med:sciatica-medlineplus` / `sciatica-medlineplus-c5`
 - `med:subarachnoid-haemorrhage` / `sah-c4-treatment`
+- `med:subdural-haematoma-nhs` / `subdural-haematoma-nhs-c5`
 - `med:acoustic-neuroma-medlineplus` / `ac-c6-treatment`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 - `med:brain-aneurysm-nhs` / `ba-c5-surgery`
@@ -1184,6 +1186,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:after-surgery-medlineplus` / `as-c2-complications`
 - `med:after-surgery-medlineplus` / `as-c4-expect`
 - `med:anesthesia-medlineplus` / `ane-c1-def`
+- `med:surgery-medlineplus` / `surgery-medlineplus-c2`
+- `med:surgery-medlineplus` / `surgery-medlineplus-c4`
+- `med:surgery-medlineplus` / `surgery-medlineplus-c5`
+- `med:surgery-medlineplus` / `surgery-medlineplus-c6`
+- `med:surgery-medlineplus` / `surgery-medlineplus-coverage`
 - `med:abdominal-aortic-aneurysm` / `aaa-c5-guideline`
 - `med:patient-safety-medlineplus` / `ps-c3-surgery`
 - `med:broken-hip` / `bh-c2-surgery`

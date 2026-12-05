@@ -1,6 +1,6 @@
 {
  "generated_utc_date": "2026-12-05",
- "generated_from_commit": "85fd49e",
+ "generated_from_commit": "998e187",
  "rule": "covered = a committed record cites the item's slug URL in the same index; title candidates are for manual check only",
  "manual_aliases": {
   "NHS:allergic-rhinitis": [
@@ -8218,8 +8218,10 @@
    "slug": "stye",
    "name": "Stye",
    "url": "https://www.nhs.uk/conditions/stye/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:stye-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8244,8 +8246,10 @@
    "slug": "subdural-haematoma",
    "name": "Subdural haematoma",
    "url": "https://www.nhs.uk/conditions/subdural-haematoma/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:subdural-haematoma-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8256,8 +8260,10 @@
    "slug": "sunburn",
    "name": "Sunburn",
    "url": "https://www.nhs.uk/conditions/sunburn/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sunburn-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -8268,8 +8274,10 @@
    "slug": "supraventricular-tachycardia-svt",
    "name": "Supraventricular tachycardia (SVT)",
    "url": "https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:supraventricular-tachycardia-nhs"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24837,8 +24845,10 @@
    "slug": "sunexposure",
    "name": "Sun Exposure",
    "url": "https://medlineplus.gov/sunexposure.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:sun-exposure-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",
@@ -24849,8 +24859,10 @@
    "slug": "surgery",
    "name": "Surgery",
    "url": "https://medlineplus.gov/surgery.html",
-   "covered": false,
-   "cited_by": [],
+   "covered": true,
+   "cited_by": [
+    "med:surgery-medlineplus"
+   ],
    "manual_alias_records": [],
    "title_candidates": [],
    "safety": "other",

@@ -2028,3 +2028,17 @@ Sample: five claims drawn with seed 45 over the non-coverage claims of the five 
 | 45 | med-strep-a-nhs | strep-a-nhs-c2 | NHS says most strep A infections are not serious and will get better on their own. | "Most strep A infections are not serious and will get better on their own." | faithful |
 
 Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none (B corrected its own draft wording before publishing; see its batch 45 log).
+
+## 46. Fidelity sample, GAP2 batch 46 (agent A, 2026-12-05; pin 998e187)
+
+Sample: five claims drawn with seed 46 over the non-coverage claims of the six batch 46 records. Page text was re-read in full for each source (fetched through the proxy, tags stripped). Each claim was checked against the best-matching sentence and then against the full page text.
+
+| Batch | Record | Claim | Recorded statement (abridged) | Page text (quoted) | Verdict |
+|---|---|---|---|---|---|
+| 46 | med-supraventricular-tachycardia-nhs | supraventricular-tachycardia-nhs-c5 | NHS says a person may need a test, such as an electrocardiogram (ECG), to find out what is going on. | "You might need a test, such as an electrocardiogram (ECG), to find out what's going on." | faithful |
+| 46 | med-supraventricular-tachycardia-nhs | supraventricular-tachycardia-nhs-c3 | NHS says with SVT, the heart rate suddenly goes above 100bpm. | "But with SVT your heart rate suddenly goes above 100bpm." | faithful |
+| 46 | med-sunburn-nhs | sunburn-nhs-c11 | NHS says a person can call 111 or get help from 111 online, and can call 111 for advice about a child under 5 years old. | "You can call 111 or get help from 111 online. Call 111 if you need advice for a child under 5 years old." | faithful |
+| 46 | med-stye-nhs | stye-nhs-c2 | NHS says a stye is a small, painful lump on or inside the eyelid or around the eye. | "A stye is a small, painful lump on or inside the eyelid or around the eye." | faithful |
+| 46 | med-sun-exposure-medlineplus | sun-exposure-medlineplus-c7 | MedlinePlus says to check the skin regularly for changes in the size, shape, colour or feel of birthmarks, moles and spots, because such changes are a sign of skin cancer. | "Check your skin regularly for changes in the size, shape, color, or feel of birthmarks, moles, and spots. Such changes are a sign of skin cancer." | faithful (spelling only differs) |
+
+Result: 5 claims re-read in full, 0 mismatches. Mismatches logged to B: none.

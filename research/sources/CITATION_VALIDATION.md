@@ -2363,3 +2363,18 @@ Scope: the 5 records added in batch 45, 5 unique source URLs. Status by HTTP GET
 | https://medlineplus.gov/stuttering.html | 200 | 2021-05-05 | medlineplus 'Last updated' |
 
 Result: 5 of 5 URLs HTTP 200, dates recorded. No link failures.
+
+## 54. Citation check, GAP2 batch 46 (agent A, 2026-12-05; pin 998e187)
+
+Scope: the 6 records added in batch 46, 6 unique source URLs. Status by HTTP GET through the proxy; dates from tools/citation_dates.py.
+
+| URL | HTTP | Date | Method |
+|---|---|---|---|
+| https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/ | 200 | 2024-07-01 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/sunexposure.html | 200 | 2026-08-25 | medlineplus 'Last updated' |
+| https://www.nhs.uk/conditions/sunburn/ | 200 | 2026-07-13 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/subdural-haematoma/ | 200 | 2025-07-28 | nhs JSON-LD dateModified |
+| https://www.nhs.uk/conditions/stye/ | 200 | 2026-05-12 | nhs JSON-LD dateModified |
+| https://medlineplus.gov/surgery.html | 200 | 2026-01-07 | medlineplus 'Last updated' |
+
+Result: 6 of 6 URLs HTTP 200, dates recorded. No link failures.

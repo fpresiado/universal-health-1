@@ -128,9 +128,9 @@ Every conflicting claim, every claim-level UNVERIFIED item and every item record
 | CRQ-080 | med-bowel-cancer / bo-c5-screening-and-diagnosis (oncology) and med-bowel-cancer-screening / bcs-c2-age (preventive-screening) | HIGH: cross-record threshold, cancer screening. MedlinePlus (US expert advice): start at 45, to at least 75. NHS programme: offered 50 to 74. | Should each record label its jurisdiction, and should one programme be shown? Which starting age is current for each jurisdiction? | two retrieved pages (read 2026-12-04); CROSS_RECORD_CONTRADICTIONS X-01 | reviewer type: medical oncologist or public health clinician (screening) | open, reviewers 0 |
 
 
-## 4. Record review priority (generated 2026-12-05 from the 1508 committed records at HEAD 85fd49e)
+## 4. Record review priority (generated 2026-12-05 from the 1514 committed records at HEAD 998e187)
 
-Priority counts: HIGH 1158, MEDIUM 0, LOW 350 (1508 records). GAP2 batch 45 (5 records added in this pass): HIGH 3, LOW 2, MEDIUM 0.
+Priority counts: HIGH 1161, MEDIUM 0, LOW 353 (1514 records). GAP2 batch 46 (6 records added in this pass): HIGH 3, LOW 3, MEDIUM 0.
 
 | Record | Folder | Priority | Safety-priority basis | Reviewer type | Open items | WHO licence entries | Added |
 |---|---|---|---|---|---|---|---|
@@ -1234,11 +1234,14 @@ Priority counts: HIGH 1158, MEDIUM 0, LOW 350 (1508 records). GAP2 batch 45 (5 r
 | med:strong-opioids-palliative | palliative-care | HIGH | yes: folder; keywords: dose; dose text | palliative care physician | none | - | - |
 | med:stuttering-medlineplus | neurological | HIGH | yes: keywords: child, medicine; dose text | neurologist | none | - | GAP2 batch 45 |
 | med:subarachnoid-haemorrhage | neurological | HIGH | yes: keywords: emergency | neurologist | none | - | B-GAP 1-20 |
+| med:subdural-haematoma-nhs | neurological | HIGH | yes: keywords: medicine | neurologist | none | - | GAP2 batch 46 |
 | med:substandard-falsified-medical-products-who | pharmacology-toxicology | HIGH | yes: keywords: medicine | GP or relevant specialist | none | 1 | B-GAP 67 |
 | med:sudden-infant-death-syndrome | adolescent-paediatric | HIGH | yes: folder; keywords: babies, baby, child | paediatrician | none | - | B-GAP 1-20 |
 | med:sugars-dental-caries-who | dental-oral-health | HIGH | yes: keywords: child; dose text | dentist | none | 1 | B-GAP 67 |
 | med:suicide-medlineplus | mental-health | HIGH | yes: keywords: suicid | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:suicide-prevention-overview | mental-health | HIGH | yes: keywords: self-harm, suicid | psychiatrist or mental-health clinician | none | 1 | - |
+| med:sun-exposure-medlineplus | dermatology | HIGH | yes: keywords: cancer; dose text | dermatologist | none | - | GAP2 batch 46 |
+| med:sunburn-nhs | dermatology | HIGH | yes: keywords: 111, cancer | dermatologist | none | - | GAP2 batch 46 |
 | med:suspected-sepsis | emergency-poisoning | HIGH | yes: folder; keywords: antibiotic; dose text | medical toxicologist or emergency physician | none | - | - |
 | med:syphilis-medlineplus-nhs-who | infectious-disease | HIGH | yes: keywords: antibiotic, baby, pregnan; dose text | infectious diseases physician or GP | none | 1 | B-GAP 67 |
 | med:taeniasis-cysticercosis-who | infectious-disease | HIGH | yes: dose text | infectious diseases physician or GP | none | 1 | B-GAP 68 |
@@ -1628,7 +1631,10 @@ Priority counts: HIGH 1158, MEDIUM 0, LOW 350 (1508 records). GAP2 batch 45 (5 r
 | med:stretch-marks-nhs | dermatology | LOW | no | dermatologist | none | - | GAP2 batch 45 |
 | med:stroke-rehabilitation | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | - |
 | med:stroke-rehabilitation-medlineplus | rehabilitation | LOW | no | rehabilitation physician or physiotherapist | none | - | B-GAP 38-57 |
+| med:stye-nhs | ophthalmology | LOW | no | GP or relevant specialist | none | - | GAP2 batch 46 |
 | med:sudden-cardiac-arrest | cardiovascular | LOW | no | cardiologist or GP | none | - | B-GAP 1-20 |
+| med:supraventricular-tachycardia-nhs | cardiovascular | LOW | no | cardiologist or GP | none | - | GAP2 batch 46 |
+| med:surgery-medlineplus | perioperative-care | LOW | no | GP or relevant specialist | none | - | GAP2 batch 46 |
 | med:tailbone-coccyx-pain-nhs | musculoskeletal | LOW | no | rheumatologist or orthopaedic clinician | none | - | B-GAP batch 173 |
 | med:teen-mental-health-medlineplus | mental-health | LOW | no | psychiatrist or mental-health clinician | none | - | B-GAP 21-37 |
 | med:temporomandibular-disorder-nhs | dental-oral-health | LOW | no | dentist | none | - | B-GAP batch 145 |

@@ -15,7 +15,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:a1c-medlineplus` / `a1c-c5-frequency`
 - `med:a1c-medlineplus` / `a1c-c6-goal`
 
-## biopsy (38 claims)
+## biopsy (39 claims)
 - `med:epidermolysis-bullosa-nhs` / `eb-c5-biopsy`
 - `med:erythema-nodosum-nhs` / `en-c7-biopsy`
 - `med:cirrhosis-medlineplus-nhs` / `cir-m-c4-dx`
@@ -51,6 +51,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:biopsy-medlineplus` / `bio-p-c1-path`
 - `med:biopsy-medlineplus` / `bio-p-c2-cancer`
 - `med:biopsy-medlineplus` / `bio-p-c4-needle`
+- `med:surgery-medlineplus` / `surgery-medlineplus-c1`
 - `med:prostate-cancer-screening` / `pcs-c4-guideline`
 - `med:nephrotic-syndrome` / `ns-pm-kdigo-children`
 - `med:endometriosis-medlineplus` / `en-c5-biopsy`
@@ -221,7 +222,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:bowel-cancer` / `bo-c5b-us-tests`
 - `med:bowel-cancer` / `bo-c5d-uk-colonoscopy`
 
-## ct scan (14 claims)
+## ct scan (15 claims)
 - `med:neurofibromatosis-type-2-nhs` / `nf2-tests`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c13`
 - `med:cholesteatoma-nhs` / `chs-c3-referral`
@@ -233,6 +234,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:brain-abscess-nhs` / `ba-c6-aspiration`
 - `med:migraine` / `mig-c6-diagnosis`
 - `med:myasthenia-gravis-nhs` / `mgn-tests`
+- `med:subdural-haematoma-nhs` / `subdural-haematoma-nhs-c3`
 - `med:neuroblastoma-medlineplus` / `nb-diag`
 - `med:ct-scans-medlineplus` / `ct-c2-slices`
 - `med:kidney-stones` / `ks-c3-diagnosis`
@@ -251,13 +253,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:lower-urinary-tract-symptoms-men` / `luts-c1-tests`
 - `med:prostate-diseases-medlineplus` / `pd-dx`
 
-## ecg (12 claims)
+## ecg (13 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:brugada-syndrome-nhs` / `brg-c2-symptoms`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
 - `med:heart-block-nhs` / `hb-n-dx`
 - `med:heart-block-nhs` / `hb-n-portable`
 - `med:heart-failure` / `hf-c5-diagnosis`
+- `med:supraventricular-tachycardia-nhs` / `supraventricular-tachycardia-nhs-c5`
 - `med:long-qt-syndrome-nhs` / `lqt-n-none`
 - `med:long-qt-syndrome-nhs` / `lqt-n-diag`
 - `med:long-qt-syndrome-nhs` / `long-qt-syndrome-nhs-coverage`
@@ -272,12 +275,13 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:pericarditis-nhs` / `peri-confirm`
 - `med:pulmonary-hypertension-nhs` / `phn-dx`
 
-## electrocardiogram (10 claims)
+## electrocardiogram (11 claims)
 - `med:atrial-fibrillation` / `af-c5-tests`
 - `med:brugada-syndrome-nhs` / `brg-c2-symptoms`
 - `med:heart-attack-medlineplus-nhs` / `ha-c6-dx`
 - `med:heart-block-nhs` / `hb-n-dx`
 - `med:heart-failure` / `hf-c5-diagnosis`
+- `med:supraventricular-tachycardia-nhs` / `supraventricular-tachycardia-nhs-c5`
 - `med:long-qt-syndrome-nhs` / `lqt-n-none`
 - `med:long-qt-syndrome-nhs` / `lqt-n-diag`
 - `med:pericarditis-nhs` / `peri-confirm`
@@ -324,7 +328,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:mammography-medlineplus` / `mam-m-abnormal`
 - `med:mammography-medlineplus` / `mammography-medlineplus-coverage`
 
-## mri (35 claims)
+## mri (36 claims)
 - `med:heart-failure` / `hf-c5-diagnosis`
 - `med:neurofibromatosis-type-2-nhs` / `nf2-tests`
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c13`
@@ -341,6 +345,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:motor-neurone-disease-nhs` / `mnd-n-diag`
 - `med:myasthenia-gravis-nhs` / `mgn-tests`
 - `med:parkinsons-disease` / `pd-g2-no-structural-mri-diagnosis`
+- `med:subdural-haematoma-nhs` / `subdural-haematoma-nhs-c3`
 - `med:breast-cancer` / `bc-c5-diagnosis`
 - `med:breast-cancer` / `bcr-g2-no-routine-preop-mri`
 - `med:lung-cancer` / `lc-c5-research-pci`

@@ -77,7 +77,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:premenstrual-syndrome-medlineplus` / `pmsm-med`
 - `med:primary-ovarian-insufficiency-medlineplus` / `poi-mood`
 
-## bleeding (94 claims)
+## bleeding (95 claims)
 - `med:atrial-fibrillation` / `af-g1-doac-anticoagulation`
 - `med:hemorrhagic-stroke-medlineplus` / `hs-c3-def`
 - `med:hemorrhagic-stroke-medlineplus` / `hs-c4-pressure`
@@ -136,6 +136,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:macular-hole-nhs` / `mh-n-comp`
 - `med:ct-scans-medlineplus` / `ct-c5-trauma`
 - `med:after-surgery-medlineplus` / `as-c2-complications`
+- `med:surgery-medlineplus` / `surgery-medlineplus-c5`
 - `med:caesarean-delivery` / `caesarean-delivery-coverage`
 - `med:ectopic-pregnancy` / `ep-c2-burst`
 - `med:miscarriage` / `mc-c3-symptoms`
@@ -173,7 +174,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:vaginal-bleeding` / `vb-c4-treatment`
 - `med:vaginal-bleeding` / `vb-c5-coverage`
 
-## blisters (57 claims)
+## blisters (58 claims)
 - `med:blisters-medlineplus-nhs` / `bli-mp-c1-what`
 - `med:blisters-medlineplus-nhs` / `bli-mp-c2-friction`
 - `med:blisters-medlineplus-nhs` / `bli-nhs-c6-blood`
@@ -209,6 +210,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:rashes-medlineplus` / `ra-itch`
 - `med:skin-pigmentation-disorders-medlineplus` / `skin-pigmentation-disorders-medlineplus-c9`
 - `med:stevens-johnson-syndrome-nhs` / `stevens-johnson-syndrome-nhs-c6`
+- `med:sunburn-nhs` / `sunburn-nhs-c9`
 - `med:insect-bites-and-stings` / `ibs-c6-mites`
 - `med:chickenpox-medlineplus` / `chk-c3-rash`
 - `med:chickenpox-nhs` / `cp-n-stages`
@@ -1000,7 +1002,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:low-back-pain` / `lbp-c4-symptoms-leg-pain`
 - `med:postpartum-care-medlineplus` / `postpartum-care-medlineplus-coverage`
 
-## lump (32 claims)
+## lump (33 claims)
 - `med:spina-bifida-nhs` / `spina-bifida-nhs-c12`
 - `med:infected-piercings-nhs` / `ip-n-treat-lump`
 - `med:lipoma-nhs` / `lipo-n-harmless`
@@ -1028,6 +1030,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:thyroid-cancer-medlineplus` / `thyc-c4-signs`
 - `med:wilms-tumour-medlineplus` / `wil-c4-symptoms`
 - `med:eyelid-disorders-medlineplus` / `eyel-c8-chalazion`
+- `med:stye-nhs` / `stye-nhs-c2`
 - `med:mammography-medlineplus` / `mam-m-types`
 - `med:bartholins-cyst-nhs` / `bart-c2-symptom`
 - `med:bartholins-cyst-nhs` / `bart-c6-tests`
@@ -1110,7 +1113,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:acoustic-neuroma-medlineplus` / `ac-c3-face`
 - `med:acoustic-neuroma-nhs` / `an-nhs-c6-treatment`
 
-## pain (512 claims)
+## pain (516 claims)
 - `med:acute-coronary-syndromes` / `acs-c3-symptoms`
 - `med:atrial-fibrillation` / `af-c4-symptoms`
 - `med:atrial-fibrillation` / `af-c7-emergency`
@@ -1147,6 +1150,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:psoriasis` / `ps-c7-when-to-seek-help`
 - `med:skin-abscess-nhs` / `skin-abscess-nhs-c7`
 - `med:stevens-johnson-syndrome-nhs` / `stevens-johnson-syndrome-nhs-c4`
+- `med:sunburn-nhs` / `sunburn-nhs-c7`
 - `med:tungiasis-who` / `tun-c2-symptoms`
 - `med:broken-nose-nhs` / `bn-c3-painkiller`
 - `med:ear-infections-medlineplus-nhs` / `ei-m-treat`
@@ -1494,11 +1498,14 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:eye-infections-medlineplus` / `eyei-c4-symptoms`
 - `med:herpes-simplex-eye-infections-nhs` / `hse-c5-gp`
 - `med:macular-hole-nhs` / `mh-n-symp`
+- `med:stye-nhs` / `stye-nhs-c6`
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:safe-opioid-use` / `so-c2-safe`
 - `med:safe-opioid-use` / `so-c6-child`
 - `med:strong-opioids-palliative` / `opi-c2-review`
 - `med:anesthesia-medlineplus` / `ane-c1-def`
+- `med:surgery-medlineplus` / `surgery-medlineplus-c6`
+- `med:surgery-medlineplus` / `surgery-medlineplus-coverage`
 - `med:botox-medlineplus` / `bx-c3-side`
 - `med:pain-relievers-medlineplus` / `pr-def`
 - `med:pain-relievers-medlineplus` / `pr-many`
@@ -1842,7 +1849,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sore-throat-acute` / `st-c3-strep-tests`
 - `med:cold-and-cough-medicines` / `ccm-c1-relief`
 
-## swelling (114 claims)
+## swelling (115 claims)
 - `med:cardiomyopathy-medlineplus-nhs` / `card-n-c8-failure`
 - `med:deep-vein-thrombosis-medlineplus` / `dvt-c6-symptoms`
 - `med:heart-failure` / `hf-c4-symptoms`
@@ -1938,6 +1945,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:sprains-and-strains-nhs` / `sprains-and-strains-nhs-c9`
 - `med:brain-abscess-nhs` / `ba-c7-emergency`
 - `med:encephalitis-medlineplus-nhs` / `enc-m-define`
+- `med:subdural-haematoma-nhs` / `subdural-haematoma-nhs-c4`
 - `med:breast-cancer` / `bc-c2-symptoms`
 - `med:breast-cancer` / `bc-c7-when-to-seek-help`
 - `med:soft-tissue-sarcoma-medlineplus` / `sts-c3-lump`

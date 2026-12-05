@@ -1145,6 +1145,7 @@ Terms in parentheses in record titles (as the record writes them).
 - sleeping sickness — `med:trypanosomiasis-human-african-who`
 - solar keratoses — `med:actinic-keratoses-nhs`
 - stomach ache — `med:abdominal-pain-adults`
+- SVT — `med:supraventricular-tachycardia-nhs`
 - swine flu — `med:h1n1-flu-swine-flu-medlineplus`
 - swollen ankles, feet and legs — `med:oedema-nhs`
 - systematic review — `med:anaphylaxis`

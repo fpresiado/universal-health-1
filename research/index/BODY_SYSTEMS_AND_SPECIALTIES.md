@@ -50,7 +50,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:hay-fever-medlineplus`
 - `med:hay-fever-nhs`
 
-## cardiovascular (52)
+## cardiovascular (53)
 - `med:acute-coronary-syndromes`
 - `med:atrial-fibrillation`
 - `med:blood-pressure-medicines`
@@ -103,6 +103,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:stroke-and-tia`
 - `med:stroke-medlineplus`
 - `med:sudden-cardiac-arrest`
+- `med:supraventricular-tachycardia-nhs`
 
 ## complementary-medicine (1)
 - `med:acupuncture-medlineplus`
@@ -160,7 +161,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sugars-dental-caries-who`
 - `med:temporomandibular-disorder-nhs`
 
-## dermatology (68)
+## dermatology (70)
 - `med:acanthosis-nigricans-nhs`
 - `med:acne`
 - `med:actinic-keratoses-nhs`
@@ -227,6 +228,8 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:skin-tags-nhs`
 - `med:stevens-johnson-syndrome-nhs`
 - `med:stretch-marks-nhs`
+- `med:sun-exposure-medlineplus`
+- `med:sunburn-nhs`
 - `med:tungiasis-who`
 - `med:varicose-eczema-nhs`
 
@@ -1094,7 +1097,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:sprains-and-strains-nhs`
 - `med:tailbone-coccyx-pain-nhs`
 
-## neurological (69)
+## neurological (70)
 - `med:alzheimers-disease`
 - `med:brain-abscess-nhs`
 - `med:brain-diseases-medlineplus`
@@ -1164,6 +1167,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:stammering-nhs`
 - `med:stuttering-medlineplus`
 - `med:subarachnoid-haemorrhage`
+- `med:subdural-haematoma-nhs`
 
 ## neurology (10)
 - `med:acoustic-neuroma-medlineplus`
@@ -1291,7 +1295,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:wilms-tumour-medlineplus`
 - `med:womb-cancer-nhs`
 
-## ophthalmology (26)
+## ophthalmology (27)
 - `med:amblyopia-medlineplus`
 - `med:astigmatism-nhs`
 - `med:blepharitis-nhs`
@@ -1318,6 +1322,7 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:retinal-ocular-migraine-nhs`
 - `med:short-sightedness-nhs`
 - `med:squint-nhs`
+- `med:stye-nhs`
 
 ## ophthalmology-ent (8)
 - `med:cataract`
@@ -1345,9 +1350,10 @@ Folders are the classification used by the records. Each folder is listed with i
 - `med:mri-scans-medlineplus`
 - `med:nuclear-scans-medlineplus`
 
-## perioperative-care (2)
+## perioperative-care (3)
 - `med:after-surgery-medlineplus`
 - `med:anesthesia-medlineplus`
+- `med:surgery-medlineplus`
 
 ## pharmacology-toxicology (11)
 - `med:botox-medlineplus`

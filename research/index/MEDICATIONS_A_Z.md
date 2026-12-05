@@ -119,9 +119,10 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## ibuprofen (29 claims)
+## ibuprofen (31 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
+- `med:sunburn-nhs` / `sunburn-nhs-c7`
 - `med:laryngitis-nhs` / `lar-n-pharm`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
 - `med:eye-injuries-nhs` / `ei-n-home`
@@ -145,6 +146,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:cluster-headaches-nhs` / `ch-c7-painkillers`
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:peripheral-neuropathy-nhs` / `pn-neuropathic`
+- `med:stye-nhs` / `stye-nhs-c6`
 - `med:pain-relievers-medlineplus` / `pr-nsaid`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-pain`
 - `med:fever-medlineplus` / `fev-c6-medicine`
@@ -294,10 +296,11 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:safe-opioid-use` / `so-c1-def`
 - `med:pregnancy-and-opioids` / `po2-c2-examples`
 
-## paracetamol (33 claims)
+## paracetamol (35 claims)
 - `med:febrile-seizures` / `fs-c4-treatment`
 - `med:temporomandibular-disorder-nhs` / `tmd-n-self`
 - `med:pilonidal-sinus-nhs` / `pil-pain`
+- `med:sunburn-nhs` / `sunburn-nhs-c7`
 - `med:broken-nose-nhs` / `bn-c3-painkiller`
 - `med:laryngitis-nhs` / `lar-n-pharm`
 - `med:cuts-and-grazes-nhs` / `cut-c3-painkillers`
@@ -323,6 +326,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:migraine` / `mig-c7-treatment-symptoms`
 - `med:migraine` / `mig-g3-tension-acute-analgesia`
 - `med:peripheral-neuropathy-nhs` / `pn-neuropathic`
+- `med:stye-nhs` / `stye-nhs-c6`
 - `med:kidney-stones` / `ks-g3-iv-paracetamol-alternative`
 - `med:miscarriage` / `mc-c7-recovery-recurrence-and-prevention`
 - `med:pelvic-inflammatory-disease-nhs` / `pidn-pain`

@@ -4,7 +4,7 @@
 
 Keyword match on claim text. An entry appears only where the term occurs in a claim. Terms are listed alphabetically.
 
-## 111 (81 claims)
+## 111 (82 claims)
 - `med:colic-nhs` / `colic-nhs-coverage`
 - `med:brugada-syndrome-nhs` / `brugada-syndrome-nhs-coverage`
 - `med:heart-failure` / `hf-c7-emergency`
@@ -13,6 +13,7 @@ Keyword match on claim text. An entry appears only where the term occurs in a cl
 - `med:infected-piercings-nhs` / `ip-n-gp`
 - `med:pityriasis-rosea-nhs` / `pr-pregnancy`
 - `med:scars-nhs` / `scars-nhs-c6`
+- `med:sunburn-nhs` / `sunburn-nhs-c11`
 - `med:labyrinthitis-nhs` / `lab-n-urgent`
 - `med:laryngitis-nhs` / `lar-n-111`
 - `med:mastoiditis-nhs` / `most-n-urgent`

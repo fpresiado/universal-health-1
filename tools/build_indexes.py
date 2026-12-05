@@ -478,6 +478,10 @@ RELATED_PAIRS = [
     ("med:strep-a-nhs", "med:streptococcal-infections-medlineplus", "X-403"),
     ("med:strep-a-nhs", "med:group-b-strep-nhs", "X-404"),
     ("med:stress-medlineplus", "med:post-traumatic-stress-disorder-medlineplus", "X-405"),
+    ("med:supraventricular-tachycardia-nhs", "med:postural-tachycardia-syndrome-nhs", "X-406"),
+    ("med:sun-exposure-medlineplus", "med:radiation-exposure-medlineplus", "X-407"),
+    ("med:surgery-medlineplus", "med:after-surgery-medlineplus", "X-408"),
+    ("med:sunburn-nhs", "med:sun-exposure-medlineplus", "X-409"),
 ]
 
 
